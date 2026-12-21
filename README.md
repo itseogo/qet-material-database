@@ -4,6 +4,10 @@ Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-For
 
 *Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, VDE core colors, and cable outer diameters in `Breite [mm]`).*
 
+> **Direkt-Download komplette Datenbank (alle 419 Artikel):**
+> 👉 [qet_material_list.csv herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
+> Oder gesamtes Repository als ZIP: **Code → Download ZIP**
+
 ---
 
 ## Aufbau / Structure

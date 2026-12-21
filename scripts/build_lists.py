@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-2.0-or-later
 """
 Build combined QElectroTech material list CSV files from the granular
 data/<Category>/<Manufacturer>/<Series>.csv source files.
