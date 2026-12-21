@@ -1,0 +1,5 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+EMU Electronic EMCT 31 Aufsteck-Stromwandler 100/5A 2.5VA Kl.1 30x10mm;EMU.CT.31.100;EMU Electronic;CT.31.100;;;1;stk;Stromwandler;;;EMCT 31 100/5A;Messtechnik;;100A;;;;;;;;
+EMU Electronic EMCT 31 Aufsteck-Stromwandler 250/5A 5VA Kl.0.5 30x10mm;EMU.CT.31.250;EMU Electronic;CT.31.250;;;1;stk;Stromwandler;;;EMCT 31 250/5A;Messtechnik;;250A;;;;;;;;
+EMU Electronic EMCT 31 Aufsteck-Stromwandler 400/5A 5VA Kl.0.5 30x10mm;EMU.CT.31.400;EMU Electronic;CT.31.400;;;1;stk;Stromwandler;;;EMCT 31 400/5A;Messtechnik;;400A;;;;;;;;

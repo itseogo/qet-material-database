@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 2,017 items, English categories):**
+> **Direct download – complete database (all 2,086 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -31,6 +31,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
    - [`en/Lighting/Lighting_all.csv`](en/Lighting/Lighting_all.csv)
    - [`en/Measurement/Measurement_all.csv`](en/Measurement/Measurement_all.csv)
    - [`en/Mechanics/Mechanics_all.csv`](en/Mechanics/Mechanics_all.csv)
+   - [`en/Photovoltaics/Photovoltaics_all.csv`](en/Photovoltaics/Photovoltaics_all.csv)
    - [`en/PLC/PLC_all.csv`](en/PLC/PLC_all.csv)
    - [`en/Power_Supplies/Power_Supplies_all.csv`](en/Power_Supplies/Power_Supplies_all.csv)
    - [`en/Protection/Protection_all.csv`](en/Protection/Protection_all.csv)
@@ -126,13 +127,18 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **R. STAHL** | [`R_Stahl_all.csv`](en/Lighting/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 Zone 1/21 LED linear luminaires & EXLUX 6009 emergency luminaires) |
 | **Rittal** | [`Rittal_all.csv`](en/Lighting/Rittal/Rittal_all.csv) | `SZ_LED_Systemleuchten` (SZ 2500.100–310 LED system lights 400–1200 lm) |
 
-#### `en/Measurement/` (40 items)
+#### `en/Measurement/` (62 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
+| **EMU Electronic** | [`EMU_all.csv`](en/Measurement/EMU/EMU_all.csv) | `EMU_EMCT_Stromwandler` (EMCT 31 100/250/400/5 A current transformers) |
 | **ifm electronic** | [`ifm_all.csv`](en/Measurement/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |
+| **Janitza** | [`Janitza_all.csv`](en/Measurement/Janitza/Janitza_all.csv) | `Janitza_Stromwandler` (ASK/CTB 100/250/400/5 A current transformers) |
+| **NZR** | [`NZR_all.csv`](en/Measurement/NZR/NZR_all.csv) | `NZR_ENZR_Stromwandler` (ENZR 3010 MessEV calibrated 100/250/400/5 A current transformers) |
 | **Oppermann Regelgeräte** | [`Oppermann_all.csv`](en/Measurement/Oppermann/Oppermann_all.csv) | `Oppermann_HLK_Sensoren_KRM` (PT1000 duct/strap-on/outdoor sensors & KRM-X duct smoke detectors) |
 | **Pepperl+Fuchs** | [`Pepperl_Fuchs_all.csv`](en/Measurement/Pepperl_Fuchs/Pepperl_Fuchs_all.csv) | `Pepperl_Fuchs_Sensoren_K-System` (NBB/NBN inductive, UC500 ultrasonic, KFD2 Ex i barriers) |
 | **VEGA** | [`VEGA_all.csv`](en/Measurement/VEGA/VEGA_all.csv) | `VEGA_Fuellstand_Druck` (VEGAPULS C 11–23, VEGABAR 28/38, VEGAPOINT 21, VEGASWING 51, VEGAMET 841, VEGAWELL 52, VEGABOX 03, VEGATRENN 141/142) |
+| **Wago** | [`Wago_all.csv`](en/Measurement/Wago/Wago_all.csv) | `WAGO_855_Stromwandler` (Series 855-305/301 plug-on & 855-4001 split-core current transformers 100–600 A) |
+| **ZIEHL** | [`Ziehl_all.csv`](en/Measurement/Ziehl/Ziehl_all.csv) | `Ziehl_STWA_Stromwandler` (STWA1/1H/1AH/2AH current transformers) |
 
 #### `en/Mechanics/` (102 items)
 | Manufacturer | Combined file | Individual series |
@@ -142,6 +148,15 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Hager** | [`Hager_all.csv`](en/Mechanics/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC flush-mount & VA12CN–VA48CN surface-mount), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
 | **Rittal** | [`Rittal_all.csv`](en/Mechanics/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (terminal boxes & E-Boxes IP66), `AX_Kompaktschaltschraenke` (compact enclosures 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (baying enclosures 600–1200×2000 mm IP55), `Montageplatten` (mounting plates for KX/AX/VX25) |
 | **Siemens** | [`Siemens_all.csv`](en/Mechanics/Siemens/Siemens_all.csv) | `ALPHA_SIMBOX_Schaltschraenke` (SIMBOX WP IP65 18–54 mod., ALPHA 400 wall cabinets & ALPHA 630 floor-standing cabinets) |
+
+#### `en/Photovoltaics/` (43 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **BYD** | [`BYD_all.csv`](en/Photovoltaics/BYD/BYD_all.csv) | `Battery_Box_Premium_HVS_HVM` (HVS 5.1–12.8 kWh & HVM 11.0–22.1 kWh HV battery systems & modules) |
+| **Fronius** | [`Fronius_all.csv`](en/Photovoltaics/Fronius/Fronius_all.csv) | `Symo_GEN24_Wechselrichter` (Symo GEN24 3.0–5.0 & GEN24 6.0–10.0 Plus hybrid inverters) |
+| **Huawei** | [`Huawei_all.csv`](en/Photovoltaics/Huawei/Huawei_all.csv) | `SUN2000_LUNA2000` (SUN2000-M1/MB0/M3 inverters 6–30 kW & LUNA2000-S0/S1 battery storage) |
+| **KOSTAL** | [`KOSTAL_all.csv`](en/Photovoltaics/KOSTAL/KOSTAL_all.csv) | `PLENTICORE_PIKO_Wechselrichter` (PLENTICORE G3 S/M/L hybrid & PIKO CI 30/50/100 commercial inverters) |
+| **SMA** | [`SMA_all.csv`](en/Photovoltaics/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage) |
 
 #### `en/PLC/` (88 items)
 | Manufacturer | Combined file | Individual series |
@@ -183,7 +198,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Contactors/Schneider_Electric/Schneider_Electric_all.csv) | `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2 NO / 4 NO REG) |
 | **Siemens** | [`Siemens_all.csv`](en/Contactors/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC, screw & spring-loaded), `Installationsschuetze_5TT5` (5TT5 20–63 A REG 230 V & 24 V) |
 
-#### `en/Protection/` (500 items)
+#### `en/Protection/` (504 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](en/Protection/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Type A 30/300 mA & DS201 RCBO), `SLS-Schalter_S751` (S751/3 40 mm busbar & S751/3DR DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
@@ -194,6 +209,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Mersen** | [`Mersen_all.csv`](en/Protection/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1P/3P 63 A D02 fuse disconnectors, NEOZED D01/D02 gG 2–63 A & gauge pieces), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
 | **Rittal** | [`Rittal_all.csv`](en/Protection/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 for 60 mm busbar) |
 | **Siemens** | [`Siemens_all.csv`](en/Protection/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Type A 30/300 mA & 5SU1/5SV1 RCBO), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1/3VA2 MCCB 100–630 A), `Netz_Not_Umschalter_3KC` (3KC0 manual 63–400 A 3p/4p & 3KC6 automatic transfer switches 63–160 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 panel & 60 mm busbar), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 gauge pieces) |
+| **ZIEHL** | [`Ziehl_all.csv`](en/Protection/Ziehl/Ziehl_all.csv) | `Ziehl_NA_Schutz_PAVE` (UFR1001E grid & plant protection VDE-AR-N 4105, EFR4001IP/4002IP PAV,E controllers & ER6 frame) |
 
 ### Usage in QElectroTech
 
@@ -226,7 +242,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 2.017 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.086 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -247,6 +263,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
    - [`data/Mechanik/Mechanik_all.csv`](data/Mechanik/Mechanik_all.csv)
    - [`data/Messtechnik/Messtechnik_all.csv`](data/Messtechnik/Messtechnik_all.csv)
    - [`data/Netzteile/Netzteile_all.csv`](data/Netzteile/Netzteile_all.csv)
+   - [`data/Photovoltaik/Photovoltaik_all.csv`](data/Photovoltaik/Photovoltaik_all.csv)
    - [`data/Relais/Relais_all.csv`](data/Relais/Relais_all.csv)
    - [`data/Schuetze/Schuetze_all.csv`](data/Schuetze/Schuetze_all.csv)
    - [`data/Schutzeinrichtung/Schutzeinrichtung_all.csv`](data/Schutzeinrichtung/Schutzeinrichtung_all.csv)
@@ -361,13 +378,18 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Rittal** | [`Rittal_all.csv`](data/Mechanik/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (Klemmenkästen & E-Boxen IP66), `AX_Kompaktschaltschraenke` (Kompaktschaltschränke 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (Anreih-Schaltschränke 600–1200×2000 mm IP55), `Montageplatten` (Montageplatten für KX/AX/VX25) |
 | **Siemens** | [`Siemens_all.csv`](data/Mechanik/Siemens/Siemens_all.csv) | `ALPHA_SIMBOX_Schaltschraenke` (SIMBOX WP IP65 18–54 TE, ALPHA 400 Wandverteiler & ALPHA 630 Standschränke) |
 
-#### `data/Messtechnik/` (40 Artikel)
+#### `data/Messtechnik/` (62 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
+| **EMU Electronic** | [`EMU_all.csv`](data/Messtechnik/EMU/EMU_all.csv) | `EMU_EMCT_Stromwandler` (EMCT 31 100/250/400/5 A Aufsteck-Stromwandler) |
 | **ifm electronic** | [`ifm_all.csv`](data/Messtechnik/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |
+| **Janitza** | [`Janitza_all.csv`](data/Messtechnik/Janitza/Janitza_all.csv) | `Janitza_Stromwandler` (ASK/CTB 100/250/400/5 A Aufsteck-Stromwandler) |
+| **NZR** | [`NZR_all.csv`](data/Messtechnik/NZR/NZR_all.csv) | `NZR_ENZR_Stromwandler` (ENZR 3010 MessEV geeicht 100/250/400/5 A Aufsteck-Stromwandler) |
 | **Oppermann Regelgeräte** | [`Oppermann_all.csv`](data/Messtechnik/Oppermann/Oppermann_all.csv) | `Oppermann_HLK_Sensoren_KRM` (PT1000 Kanal-/Anlege-/Außenfühler & KRM-X Kanalrauchmelder) |
 | **Pepperl+Fuchs** | [`Pepperl_Fuchs_all.csv`](data/Messtechnik/Pepperl_Fuchs/Pepperl_Fuchs_all.csv) | `Pepperl_Fuchs_Sensoren_K-System` (NBB/NBN Induktiv, UC500 Ultraschall, KFD2 Ex-i-Trennbarrieren) |
 | **VEGA** | [`VEGA_all.csv`](data/Messtechnik/VEGA/VEGA_all.csv) | `VEGA_Fuellstand_Druck` (VEGAPULS C 11–23, VEGABAR 28/38, VEGAPOINT 21, VEGASWING 51, VEGAMET 841, VEGAWELL 52, VEGABOX 03, VEGATRENN 141/142) |
+| **Wago** | [`Wago_all.csv`](data/Messtechnik/Wago/Wago_all.csv) | `WAGO_855_Stromwandler` (Serie 855-305/301 Aufsteck- & 855-4001 Kabelumbau-Stromwandler 100–600 A) |
+| **ZIEHL** | [`Ziehl_all.csv`](data/Messtechnik/Ziehl/Ziehl_all.csv) | `Ziehl_STWA_Stromwandler` (STWA1/1H/1AH/2AH Stromwandler) |
 
 #### `data/Netzteile/` (73 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
@@ -378,6 +400,15 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Siemens** | [`Siemens_all.csv`](data/Netzteile/Siemens/Siemens_all.csv) | `SITOP_PSU6200_Netzteile` (SITOP PSU6200 1-phasig 1,3–20 A & 3-phasig 20–40 A, 24 V DC) |
 | **Wago** | [`Wago_all.csv`](data/Netzteile/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1,25–20 A, 24 V DC) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data/Netzteile/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
+
+#### `data/Photovoltaik/` (43 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **BYD** | [`BYD_all.csv`](data/Photovoltaik/BYD/BYD_all.csv) | `Battery_Box_Premium_HVS_HVM` (HVS 5,1–12,8 kWh & HVM 11,0–22,1 kWh Hochvolt-Speicher & Module) |
+| **Fronius** | [`Fronius_all.csv`](data/Photovoltaik/Fronius/Fronius_all.csv) | `Symo_GEN24_Wechselrichter` (Symo GEN24 3.0–5.0 & GEN24 6.0–10.0 Plus Hybrid-Wechselrichter) |
+| **Huawei** | [`Huawei_all.csv`](data/Photovoltaik/Huawei/Huawei_all.csv) | `SUN2000_LUNA2000` (SUN2000-M1/MB0/M3 Wechselrichter 6–30 kW & LUNA2000-S0/S1 Batteriespeicher) |
+| **KOSTAL** | [`KOSTAL_all.csv`](data/Photovoltaik/KOSTAL/KOSTAL_all.csv) | `PLENTICORE_PIKO_Wechselrichter` (PLENTICORE G3 S/M/L Hybrid & PIKO CI 30/50/100 Gewerbe-Wechselrichter) |
+| **SMA** | [`SMA_all.csv`](data/Photovoltaik/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage) |
 
 #### `data/Relais/` (64 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
@@ -399,7 +430,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Schuetze/Schneider_Electric/Schneider_Electric_all.csv) | `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2S / 4S REG) |
 | **Siemens** | [`Siemens_all.csv`](data/Schuetze/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC, Schraub & Federzug), `Installationsschuetze_5TT5` (5TT5 20–63 A REG 230 V & 24 V) |
 
-#### `data/Schutzeinrichtung/` (500 Artikel)
+#### `data/Schutzeinrichtung/` (504 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data/Schutzeinrichtung/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Typ A 30/300 mA & DS201 FI/LS), `SLS-Schalter_S751` (S751/3 40 mm Sammelschiene & S751/3DR Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
@@ -410,6 +441,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Mersen** | [`Mersen_all.csv`](data/Schutzeinrichtung/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1p/3p 63 A D02 Lasttrennschalter, NEOZED D01/D02 gG 2–63 A & Passhülsen), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
 | **Rittal** | [`Rittal_all.csv`](data/Schutzeinrichtung/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 für 60 mm Sammelschiene) |
 | **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Typ A 30/300 mA & 5SU1/5SV1 FI/LS), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1/3VA2 Kompaktleistungsschalter 100–630 A), `Netz_Not_Umschalter_3KC` (3KC0 manuell 63–400 A 3p/4p & 3KC6 automatische Netzumschalter 63–160 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 Montageplatte & 60 mm Sammelschiene), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 Passhülsen) |
+| **ZIEHL** | [`Ziehl_all.csv`](data/Schutzeinrichtung/Ziehl/Ziehl_all.csv) | `Ziehl_NA_Schutz_PAVE` (UFR1001E Zentraler NA-Schutz VDE-AR-N 4105, EFR4001IP/4002IP PAV,E-Regler & ER6 Einbaurahmen) |
 
 ### Verwendung in QElectroTech
 

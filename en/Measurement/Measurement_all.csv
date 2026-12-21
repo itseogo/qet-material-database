@@ -1,5 +1,8 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+EMU Electronic EMCT 31 Aufsteck-Stromwandler 100/5A 2.5VA Kl.1 30x10mm;EMU.CT.31.100;EMU Electronic;CT.31.100;;;1;pcs;Stromwandler;;;EMCT 31 100/5A;Measurement;;100A;;;;;;;;
+EMU Electronic EMCT 31 Aufsteck-Stromwandler 250/5A 5VA Kl.0.5 30x10mm;EMU.CT.31.250;EMU Electronic;CT.31.250;;;1;pcs;Stromwandler;;;EMCT 31 250/5A;Measurement;;250A;;;;;;;;
+EMU Electronic EMCT 31 Aufsteck-Stromwandler 400/5A 5VA Kl.0.5 30x10mm;EMU.CT.31.400;EMU Electronic;CT.31.400;;;1;pcs;Stromwandler;;;EMCT 31 400/5A;Measurement;;400A;;;;;;;;
 ifm IFS204 Induktiver Sensor M12 kurz Sn=4mm PNP NO;IFM.IFS204;ifm electronic;IFS204;;;1;pcs;Induktiver Sensor;;;IFS204;Measurement;10-30V DC;;;;;;;;;
 ifm IGS204 Induktiver Sensor M18 Sn=8mm PNP NO;IFM.IGS204;ifm electronic;IGS204;;;1;pcs;Induktiver Sensor;;;IGS204;Measurement;10-30V DC;;;;;;;;;
 ifm PN7094 Elektronischer Drucksensor -1..10 bar Display 2x Schaltausgang IO-Link;IFM.PN7094;ifm electronic;PN7094;;;1;pcs;Drucksensor;;;PN7094;Measurement;18-30V DC;;;;;;;;;
@@ -10,6 +13,13 @@ ifm SM8000 Magnetisch-induktiver Durchflusssensor 0,2..100 l/min G1 Display IO-L
 ifm LK8122 Elektronischer Füllstandssensor kapazitiv Display IO-Link;IFM.LK8122;ifm electronic;LK8122;;;1;pcs;Füllstandssensor;;;LK8122;Measurement;18-30V DC;;;;;;;;;
 ifm O5D100 Optischer Laser-Abstandssensor bis 2m Display IO-Link;IFM.O5D100;ifm electronic;O5D100;;;1;pcs;Abstandssensor;;;O5D100;Measurement;10-30V DC;;;;;;;;;
 ifm AL1100 IO-Link Master StandardLine PROFINET 4-Port IP67;IFM.AL1100;ifm electronic;AL1100;;;1;pcs;IO-Link Master;;;AL1100;Measurement;20-30V DC;;;;;;;;;
+Janitza ASK/CTB Aufsteck-Stromwandler 100/5A Kl.1;JAN.1503272;Janitza;1503272;;;1;pcs;Stromwandler;;;CTB 100/5A;Measurement;;100A;;;;;;;;
+Janitza ASK Aufsteck-Stromwandler 100/5A Kl.1;JAN.1503208;Janitza;1503208;;;1;pcs;Stromwandler;;;ASK 100/5A;Measurement;;100A;;;;;;;;
+Janitza ASK/CTB Aufsteck-Stromwandler 250/5A Kl.1;JAN.1503275;Janitza;1503275;;;1;pcs;Stromwandler;;;CTB 250/5A;Measurement;;250A;;;;;;;;
+Janitza ASK/CTB Aufsteck-Stromwandler 400/5A Kl.1;JAN.1503277;Janitza;1503277;;;1;pcs;Stromwandler;;;CTB 400/5A;Measurement;;400A;;;;;;;;
+NZR ENZR 3010 Aufsteck-Stromwandler MessEV geeicht 100/5A 2.5VA Kl.0.5;NZR.42121537;NZR;42121537;;;1;pcs;Stromwandler;;;ENZR 3010 100/5A;Measurement;;100A;;;;;;;;
+NZR ENZR 3010 Aufsteck-Stromwandler MessEV geeicht 250/5A 5VA Kl.0.5;NZR.42121540;NZR;42121540;;;1;pcs;Stromwandler;;;ENZR 3010 250/5A;Measurement;;250A;;;;;;;;
+NZR ENZR 3010 Aufsteck-Stromwandler MessEV geeicht 400/5A 5VA Kl.0.5;NZR.42121542;NZR;42121542;;;1;pcs;Stromwandler;;;ENZR 3010 400/5A;Measurement;;400A;;;;;;;;
 Oppermann T-PT1000-I-100 Kanal-/Tauchtemperaturfühler passiv PT1000 100mm;OPP.102985;Oppermann Regelgeräte;102985;;;1;pcs;Temperaturfühler;;;T-PT1000-I-100;Measurement;;;;;;;;;;
 Oppermann TA-PT1000-I-400 Kanal-Mittelwerttemperaturfühler passiv PT1000 400mm;OPP.103060;Oppermann Regelgeräte;103060;;;1;pcs;Temperaturfühler;;;TA-PT1000-I-400;Measurement;;;;;;;;;;
 Oppermann T-PT1000-CO Anlegetemperaturfühler passiv PT1000;OPP.103017;Oppermann Regelgeräte;103017;;;1;pcs;Temperaturfühler;;;T-PT1000-CO;Measurement;;;;;;;;;;
@@ -40,3 +50,15 @@ VEGA VEGAWELL 52 Hydrostatischer Hängedruckmessumformer Pegelsonde 4-20mA Keram
 VEGA VEGABOX 03 Druckausgleichs- und Klemmengehäuse mit Belüftungsfilter für VEGAWELL;VEGA.BOX03;VEGA;BOX03;;;1;pcs;Druckausgleichsgehäuse;;;VEGABOX 03;Measurement;;;;;;;;;;
 VEGA VEGATRENN 141 Einkanaliger Ex-i Speisetrenner 4-20mA HART Weitbereichsnetzteil;VEGA.TRENN141;VEGA;TRENN141;;;1;pcs;Ex-Speisetrenner;;;VEGATRENN 141;Measurement;24-230V AC/DC;;;;;;;;;
 VEGA VEGATRENN 142 Zweikanaliger Ex-i Speisetrenner 4-20mA HART Weitbereichsnetzteil;VEGA.TRENN142;VEGA;TRENN142;;;1;pcs;Ex-Speisetrenner;;;VEGATRENN 142;Measurement;24-230V AC/DC;;;;;;;;;
+WAGO 855-305/100-201 Aufsteck-Stromwandler 100/5A 2.5VA Kl.1;WAGO.855-305/100-201;Wago;855-305/100-201;;;1;pcs;Stromwandler;;;855-305 100/5A;Measurement;;100A;;;;;;;;
+WAGO 855-305/250-501 Aufsteck-Stromwandler 250/5A 5VA Kl.1;WAGO.855-305/250-501;Wago;855-305/250-501;;;1;pcs;Stromwandler;;;855-305 250/5A;Measurement;;250A;;;;;;;;
+WAGO 855-305/400-1001 Aufsteck-Stromwandler 400/5A 10VA Kl.1;WAGO.855-305/400-1001;Wago;855-305/400-1001;;;1;pcs;Stromwandler;;;855-305 400/5A;Measurement;;400A;;;;;;;;
+WAGO 855-305/600-1001 Aufsteck-Stromwandler 600/5A 10VA Kl.1;WAGO.855-305/600-1001;Wago;855-305/600-1001;;;1;pcs;Stromwandler;;;855-305 600/5A;Measurement;;600A;;;;;;;;
+WAGO 855-301/100-201 Aufsteck-Stromwandler 100/1A 2.5VA Kl.1;WAGO.855-301/100-201;Wago;855-301/100-201;;;1;pcs;Stromwandler;;;855-301 100/1A;Measurement;;100A;;;;;;;;
+WAGO 855-301/250-501 Aufsteck-Stromwandler 250/1A 5VA Kl.1;WAGO.855-301/250-501;Wago;855-301/250-501;;;1;pcs;Stromwandler;;;855-301 250/1A;Measurement;;250A;;;;;;;;
+WAGO 855-301/400-1001 Aufsteck-Stromwandler 400/1A 10VA Kl.1;WAGO.855-301/400-1001;Wago;855-301/400-1001;;;1;pcs;Stromwandler;;;855-301 400/1A;Measurement;;400A;;;;;;;;
+WAGO 855-4001/100-001 Kabelumbau-Stromwandler teilbar 100/1A Kl.1;WAGO.855-4001/100-001;Wago;855-4001/100-001;;;1;pcs;Kabelumbauwandler;;;855-4001 100/1A;Measurement;;100A;;;;;;;;
+ZIEHL STWA1 Durchsteck-Stromwandler bis 100A mit 1m Anschlussleitung;ZHL.S225201;ZIEHL;S225201;;;1;pcs;Stromwandler;;;STWA1;Measurement;;100A;;;;;;;;
+ZIEHL STWA1H Stromwandler für Hutschienenmontage mit LED-Anzeige;ZHL.S225506;ZIEHL;S225506;;;1;pcs;Stromwandler;;;STWA1H;Measurement;;;;;;;;;;
+ZIEHL STWA1AH Elektronik-Stromwandler 0-15A AC Ausgang 0-20mA;ZHL.S225579;ZIEHL;S225579;;;1;pcs;Stromwandler;;;STWA1AH;Measurement;;15A;;;;;;;;
+ZIEHL STWA2AH Elektronik-Stromwandler Analogausgang 0-20mA;ZHL.S225580;ZIEHL;S225580;;;1;pcs;Stromwandler;;;STWA2AH;Measurement;;;;;;;;;;
