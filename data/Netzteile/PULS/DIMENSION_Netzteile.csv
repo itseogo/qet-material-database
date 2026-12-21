@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 PULS DIMENSION CS5.241 Netzteil 1-phasig 24V DC 5A 120W;PULS.CS5.241;PULS;CS5.241;;;1;stk;Netzteil;;;CS5.241;Netzteile;24V DC;5A;;;32;124;117;;;;
 PULS DIMENSION CS10.241 Netzteil 1-phasig 24V DC 10A 240W;PULS.CS10.241;PULS;CS10.241;;;1;stk;Netzteil;;;CS10.241;Netzteile;24V DC;10A;;;60;124;117;;;;
 PULS DIMENSION CP5.241 Netzteil 1-phasig 24V DC 5A 120W;PULS.CP5.241;PULS;CP5.241;;;1;stk;Netzteil;;;CP5.241;Netzteile;24V DC;5A;;;32;124;102;;;;

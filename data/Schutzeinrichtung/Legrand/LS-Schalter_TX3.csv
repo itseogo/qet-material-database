@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Leitungsschutzschalter TX3, 6A, 1p, B, 6kA;LEG.403353;Legrand;403353;;Legrand;1;stk;;;;TX3-B6/1;Schutzeinrichtung;230/400 V;6 A;;;17,7;83;76;;;;
 Leitungsschutzschalter TX3, 10A, 1p, B, 6kA;LEG.403355;Legrand;403355;;Legrand;1;stk;;;;TX3-B10/1;Schutzeinrichtung;230/400 V;10 A;;;17,7;83;76;;;;
 Leitungsschutzschalter TX3, 16A, 1p, B, 6kA;LEG.403357;Legrand;403357;;Legrand;1;stk;;;;TX3-B16/1;Schutzeinrichtung;230/400 V;16 A;;;17,7;83;76;;;;

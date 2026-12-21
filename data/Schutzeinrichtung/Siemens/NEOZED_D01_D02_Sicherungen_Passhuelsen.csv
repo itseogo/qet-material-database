@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Siemens NEOZED D01 Sicherungseinsatz gG 2A rosa 400V AC;SIE.5SE2302;Siemens;5SE2302;;;1;stk;D01-Sicherungseinsatz;;;5SE2302;Schutzeinrichtung;400V AC;2A;;;;;;;;;
 Siemens NEOZED D01 Sicherungseinsatz gG 4A braun 400V AC;SIE.5SE2304;Siemens;5SE2304;;;1;stk;D01-Sicherungseinsatz;;;5SE2304;Schutzeinrichtung;400V AC;4A;;;;;;;;;
 Siemens NEOZED D01 Sicherungseinsatz gG 6A grün 400V AC;SIE.5SE2306;Siemens;5SE2306;;;1;stk;D01-Sicherungseinsatz;;;5SE2306;Schutzeinrichtung;400V AC;6A;;;;;;;;;

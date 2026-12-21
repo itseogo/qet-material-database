@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Unterputz-Aus-/Wechselschalter-Einsatz 506 U;JUNG.506U;Jung;506 U;;Jung;1;stk;;;;506 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;
 Unterputz-Serienschalter-Einsatz 505 U;JUNG.505U;Jung;505 U;;Jung;1;stk;;;;505 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;
 Unterputz-Kreuzschalter-Einsatz 507 U;JUNG.507U;Jung;507 U;;Jung;1;stk;;;;507 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;

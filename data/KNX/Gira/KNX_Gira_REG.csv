@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Gira 212200 KNX Spannungsversorgung 320mA mit Drossel REG;GIRA.212200;Gira;212200;;;1;stk;KNX Spannungsversorgung;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;;
 Gira 213000 KNX Spannungsversorgung 640mA mit Drossel REG;GIRA.213000;Gira;213000;;;1;stk;KNX Spannungsversorgung;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;;
 Gira 216700 KNX IP-Router Secure 2TE REG;GIRA.216700;Gira;216700;;;1;stk;KNX IP-Router;;;216700;KNX;30V DC;;;;36;90;65;;;;

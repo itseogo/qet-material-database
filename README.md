@@ -7,7 +7,7 @@
 <a id="english"></a>
 ## 🇬🇧 English
 
-Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and an `EAN` column with GTIN check-digit validation).
+Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
 > **Direct download – complete database (all 2,086 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
@@ -240,7 +240,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 <a id="deutsch"></a>
 ## 🇩🇪 Deutsch
 
-Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `EAN`-Spalte mit GTIN-Prüfziffernvalidierung).
+Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
 > **Direkt-Download komplette Datenbank (alle 2.086 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*

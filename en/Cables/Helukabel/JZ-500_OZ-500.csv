@@ -1,5 +1,5 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 OZ-500 2x0,5;HELU.10001;Helukabel;10001;;;1;m;;;;;Cable;300/500V;;;;4,8;;;;2;1,2;
 OZ-500 2x0,75;HELU.10030;Helukabel;10030;;;1;m;;;;;Cable;300/500V;;;;5,4;;;;2;1,2;
 OZ-500 2x1;HELU.10060;Helukabel;10060;;;1;m;;;;;Cable;300/500V;;;;5,7;;;;2;1,2;

@@ -1,5 +1,5 @@
-﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 UNITRONIC LiYCY 2x0,25;LAPP.0034402;Lapp;0034402;;;1;m;;;;;Kabel;500V;;;;4,5;;;;2;WH,BN;
 UNITRONIC LiYCY 3x0,25;LAPP.0034403;Lapp;0034403;;;1;m;;;;;Kabel;500V;;;;4,7;;;;3;WH,BN,GN;
 UNITRONIC LiYCY 4x0,25;LAPP.0034404;Lapp;0034404;;;1;m;;;;;Kabel;500V;;;;5,0;;;;4;WH,BN,GN,YE;

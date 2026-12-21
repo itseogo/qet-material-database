@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Motorschutzschalter PKZM0-1,6, 1,0-1,6A, Schraubanschluss;ETN.072735;Eaton;072735;;Eaton;1;stk;;;;PKZM0-1,6;Schutzeinrichtung;690 V;1,6 A;;;45;93;76;;;;
 Motorschutzschalter PKZM0-2,5, 1,6-2,5A, Schraubanschluss;ETN.072736;Eaton;072736;;Eaton;1;stk;;;;PKZM0-2,5;Schutzeinrichtung;690 V;2,5 A;;;45;93;76;;;;
 Motorschutzschalter PKZM0-4, 2,5-4,0A, Schraubanschluss;ETN.072737;Eaton;072737;;Eaton;1;stk;;;;PKZM0-4;Schutzeinrichtung;690 V;4 A;;;45;93;76;;;;

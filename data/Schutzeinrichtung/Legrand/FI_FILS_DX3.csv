@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Legrand DX3-ID FI-Schutzschalter Typ A 2-polig 63A 30mA;LEG.411651;Legrand;411651;;;1;stk;FI-Schalter;;;DX3-ID 2P 63A 30mA A;Schutzeinrichtung;230V AC;63A;;;35.6;83;70;;;;
 Legrand DX3-ID FI-Schutzschalter Typ A 4-polig 25A 30mA;LEG.411759;Legrand;411759;;;1;stk;FI-Schalter;;;DX3-ID 4P 25A 30mA A;Schutzeinrichtung;400V AC;25A;;;71.2;83;70;;;;
 Legrand DX3-ID FI-Schutzschalter Typ A 4-polig 40A 30mA;LEG.411760;Legrand;411760;;;1;stk;FI-Schalter;;;DX3-ID 4P 40A 30mA A;Schutzeinrichtung;400V AC;40A;;;71.2;83;70;;;;

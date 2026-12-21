@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Siemens SIMATIC ET 200SP IM 155-6 PN ST Interfacemodul PROFINET;SIE.6ES7155-6AU01-0BN0;Siemens;6ES7155-6AU01-0BN0;;;1;stk;ET200SP Interface;;;IM 155-6 PN ST;SPS;24V DC;;;;50;117;74;;;;
 Siemens SIMATIC ET 200SP DI 8x24VDC ST Digitaleingangsmodul;SIE.6ES7131-6BF01-0BA0;Siemens;6ES7131-6BF01-0BA0;;;1;stk;ET200SP Eingangsmodul;;;DI 8x24VDC ST;SPS;24V DC;;;;15;73;58;;;;
 Siemens SIMATIC ET 200SP DI 16x24VDC ST Digitaleingangsmodul;SIE.6ES7131-6BH01-0BA0;Siemens;6ES7131-6BH01-0BA0;;;1;stk;ET200SP Eingangsmodul;;;DI 16x24VDC ST;SPS;24V DC;;;;15;73;58;;;;

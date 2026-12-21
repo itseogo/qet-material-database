@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Theben PS 640 mA T KNX Spannungsversorgung 640mA 4TE REG;THB.9070958;Theben;9070958;;;1;stk;KNX Spannungsversorgung;;;PS 640 mA T KNX;KNX;230V AC;0,64A;;;72;90;65;;;;
 Theben Sec KNX Linienkoppler Data Secure 2TE REG;THB.9080048;Theben;9080048;;;1;stk;KNX Linienkoppler;;;Sec KNX;KNX;30V DC;;;;36;90;65;;;;
 Theben RMG 8 S KNX Schaltaktor 8-fach 16A MIX2 Grundmodul REG;THB.4930220;Theben;4930220;;;1;stk;KNX Schaltaktor;;;RMG 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;

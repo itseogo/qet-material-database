@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Rittal AX Kompaktschaltschrank 300x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1033.000;Rittal;1033.000;;;1;stk;Kompaktschaltschrank;;;AX 1033.000;Mechanik;;;;;300;300;210;;;;
 Rittal AX Kompaktschaltschrank 380x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1031.000;Rittal;1031.000;;;1;stk;Kompaktschaltschrank;;;AX 1031.000;Mechanik;;;;;380;300;210;;;;
 Rittal AX Kompaktschaltschrank 300x400x210mm IP66 Stahlblech mit Montageplatte;RIT.1034.000;Rittal;1034.000;;;1;stk;Kompaktschaltschrank;;;AX 1034.000;Mechanik;;;;;300;400;210;;;;

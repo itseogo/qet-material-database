@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Stromstoßschalter SENTRON 5TT4101-0, 1S, 16A, 230V AC, 1 TE;SIE.5TT4101-0;Siemens;5TT4101-0;;Siemens;1;stk;;;;5TT4101-0;Relais;230 V;16 A;;;18;90;70;;;;
 Stromstoßschalter SENTRON 5TT4102-0, 2S, 16A, 230V AC, 1 TE;SIE.5TT4102-0;Siemens;5TT4102-0;;Siemens;1;stk;;;;5TT4102-0;Relais;230 V;16 A;;;18;90;70;;;;
 Stromstoßschalter SENTRON 5TT4101-2, 1S, 16A, 24V AC, 1 TE;SIE.5TT4101-2;Siemens;5TT4101-2;;Siemens;1;stk;;;;5TT4101-2;Relais;24 V AC;16 A;;;18;90;70;;;;

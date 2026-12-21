@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Rittal VX25 Anreih-Schaltschrank 600x2000x500mm 1-türig IP55 mit Montageplatte;RIT.8605.000;Rittal;8605.000;;;1;stk;Schaltschrank;;;VX 8605.000;Mechanik;;;;;600;2000;500;;;;
 Rittal VX25 Anreih-Schaltschrank 600x2000x600mm 1-türig IP55 mit Montageplatte;RIT.8606.000;Rittal;8606.000;;;1;stk;Schaltschrank;;;VX 8606.000;Mechanik;;;;;600;2000;600;;;;
 Rittal VX25 Anreih-Schaltschrank 800x2000x500mm 1-türig IP55 mit Montageplatte;RIT.8805.000;Rittal;8805.000;;;1;stk;Schaltschrank;;;VX 8805.000;Mechanik;;;;;800;2000;500;;;;

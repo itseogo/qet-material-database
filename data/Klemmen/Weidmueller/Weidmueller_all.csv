@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 2-Leiter-Durchgangsklemme A2C 1.5, 1,5 mm², dunkelbeige;WDM.1552790000;Weidmüller;1552790000;;Weidmüller;1;stk;;;;A2C 1.5;Klemmen;500 V;17,5 A;;;3,5;55;33,5;;;;
 2-Leiter-Durchgangsklemme A2C 1.5 BL, 1,5 mm², blau;WDM.1552820000;Weidmüller;1552820000;;Weidmüller;1;stk;;;;A2C 1.5 BL;Klemmen;500 V;17,5 A;;;3,5;55;33,5;;;;
 2-Leiter-Schutzleiterklemme A2C 1.5 PE, 1,5 mm², grün-gelb;WDM.1552680000;Weidmüller;1552680000;;Weidmüller;1;stk;;;;A2C 1.5 PE;Klemmen;;;;;3,5;55;33,5;;;;

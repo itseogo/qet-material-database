@@ -1,5 +1,5 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 ABB F202 A-40/0.03 FI-Schutzschalter Typ A 2-polig 40A 30mA;ABB.2CSF202101R1400;ABB;2CSF202101R1400;;;1;pcs;FI-Schalter;;;F202 A-40/0.03;Protection;230V AC;40A;;;35;85;69;;;;
 ABB F204 A-40/0.03 FI-Schutzschalter Typ A 4-polig 40A 30mA;ABB.2CSF204101R1400;ABB;2CSF204101R1400;;;1;pcs;FI-Schalter;;;F204 A-40/0.03;Protection;400V AC;40A;;;70;85;69;;;;
 ABB F204 A-63/0.03 FI-Schutzschalter Typ A 4-polig 63A 30mA;ABB.2CSF204101R1630;ABB;2CSF204101R1630;;;1;pcs;FI-Schalter;;;F204 A-63/0.03;Protection;400V AC;63A;;;70;85;69;;;;

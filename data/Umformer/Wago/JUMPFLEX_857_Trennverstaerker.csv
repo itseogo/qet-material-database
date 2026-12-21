@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Trennverstärker JUMPFLEX 857-400, konfigurierbar (0/4-20mA, 0-10V), 24V DC, 6mm;WAGO.857-400;Wago;857-400;;Wago;1;stk;;;;857-400;Umformer;24 V DC;;;;6;94;97,8;;;;
 Speisetrenner JUMPFLEX 857-420, 2-Draht-Transmitterspeisung, 24V DC, 6mm;WAGO.857-420;Wago;857-420;;Wago;1;stk;;;;857-420;Umformer;24 V DC;;;;6;94;97,8;;;;
 Signalverdoppler JUMPFLEX 857-423, 1 Eingang / 2 Ausgänge, 24V DC, 6mm;WAGO.857-423;Wago;857-423;;Wago;1;stk;;;;857-423;Umformer;24 V DC;;;;6;94;97,8;;;;

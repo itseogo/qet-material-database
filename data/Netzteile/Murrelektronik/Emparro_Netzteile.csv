@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Murrelektronik Emparro 5-100-240/24 Netzteil 1-phasig 24V DC 5A 120W;MURR.85440;Murrelektronik;85440;;;1;stk;Netzteil;;;Emparro 5-100-240/24;Netzteile;24V DC;5A;;;50;123;138;;;;
 Murrelektronik Emparro 10-100-240/24 Netzteil 1-phasig 24V DC 10A 240W;MURR.85441;Murrelektronik;85441;;;1;stk;Netzteil;;;Emparro 10-100-240/24;Netzteile;24V DC;10A;;;65;123;138;;;;
 Murrelektronik Emparro 20-100-240/24 Netzteil 1-phasig 24V DC 20A 480W;MURR.85442;Murrelektronik;85442;;;1;stk;Netzteil;;;Emparro 20-100-240/24;Netzteile;24V DC;20A;;;85;123;138;;;;

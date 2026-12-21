@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 STEGO HG 140 Halbleiterheizung PTC 15W 120-240V AC/DC;STG.14000.0-00;STEGO;14000.0-00;;;1;stk;Schrankheizung;;;HG 140 15W;Heizungen;230V AC;;;;;;;;;;
 STEGO HG 140 Halbleiterheizung PTC 30W 120-240V AC/DC;STG.14001.0-00;STEGO;14001.0-00;;;1;stk;Schrankheizung;;;HG 140 30W;Heizungen;230V AC;;;;;;;;;;
 STEGO HG 140 Halbleiterheizung PTC 45W 120-240V AC/DC;STG.14003.0-00;STEGO;14003.0-00;;;1;stk;Schrankheizung;;;HG 140 45W;Heizungen;230V AC;;;;;;;;;;

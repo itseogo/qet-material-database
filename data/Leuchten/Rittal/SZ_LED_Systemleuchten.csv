@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Rittal SZ 2500.100 LED-Systemleuchte 400lm 5W 100-240V AC 4000K;RIT.2500100;Rittal;2500.100;;;1;stk;Schrankleuchte;;;SZ 2500.100;Leuchten;230V AC;;;;;;;;;;
 Rittal SZ 2500.200 LED-Systemleuchte 900lm 11W 100-240V AC 4000K;RIT.2500200;Rittal;2500.200;;;1;stk;Schrankleuchte;;;SZ 2500.200;Leuchten;230V AC;;;;;;;;;;
 Rittal SZ 2500.300 LED-Systemleuchte 1200lm 13W 100-240V AC 4000K mit Bewegungsmelder;RIT.2500300;Rittal;2500.300;;;1;stk;Schrankleuchte;;;SZ 2500.300;Leuchten;230V AC;;;;;;;;;;

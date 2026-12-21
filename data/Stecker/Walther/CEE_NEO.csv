@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 CEE-Stecker 16A, 5p, 400V, 6h, IP44, Schraubanschluss;WAL.210;Walther-Werke;210;;Walther-Werke;1;stk;;;;210;Stecker;400 V;16 A;;;;;;;;;
 CEE-Stecker NEO 16A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW210506SK;Walther-Werke;FW210506SK;;Walther-Werke;1;stk;;;;FW210506SK;Stecker;400 V;16 A;;;;;;;;;
 CEE-Stecker NEO 16A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW210506CC;Walther-Werke;FW210506CC;;Walther-Werke;1;stk;;;;FW210506CC;Stecker;400 V;16 A;;;;;;;;;

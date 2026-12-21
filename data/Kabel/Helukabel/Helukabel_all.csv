@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 HELUKAT 1200-7A Cat.7A Simplex 4x2xAWG23 S/FTP;HELU.803380;Helukabel;803380;;;1;m;;;;Cat.7A Simplex;Kabel;;;;;7,5;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;
 H07RN-F 2x1;HELU.37019;Helukabel;37019;;;1;m;;;;;Kabel;450/750V;;;;7,9;;;;2;BN,BU;
 H07RN-F 2x1,5;HELU.37020;Helukabel;37020;;;1;m;;;;;Kabel;450/750V;;;;10,0;;;;2;BN,BU;

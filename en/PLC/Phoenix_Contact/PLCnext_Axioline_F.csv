@@ -1,5 +1,5 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Phoenix Contact AXC F 2152 PLCnext Control Steuerung PROFINET;PXC.2404267;Phoenix Contact;2404267;;;1;pcs;SPS CPU;;;AXC F 2152;PLC;24V DC;;;;45;126.1;75;;;;
 Phoenix Contact AXC F 3152 PLCnext Control Steuerung High-End PROFINET;PXC.1069208;Phoenix Contact;1069208;;;1;pcs;SPS CPU;;;AXC F 3152;PLC;24V DC;;;;100;126.9;75;;;;
 Phoenix Contact AXL F BK PN Axioline F Buskoppler PROFINET;PXC.2701815;Phoenix Contact;2701815;;;1;pcs;Feldbuskoppler;;;AXL F BK PN;PLC;24V DC;;;;45;126.5;74.3;;;;

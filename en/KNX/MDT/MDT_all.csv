@@ -1,5 +1,5 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 MDT STV-0640.02 KNX Busspannungsversorgung 640mA 4TE REG;MDT.STV-0640.02;MDT;STV-0640.02;;;1;pcs;KNX Spannungsversorgung;;;STV-0640.02;KNX;230V AC;0,64A;;;72;90;65;;;;
 MDT SCN-IP000.03 KNX IP Interface Secure 2TE REG;MDT.SCN-IP000.03;MDT;SCN-IP000.03;;;1;pcs;KNX IP-Schnittstelle;;;SCN-IP000.03;KNX;30V DC;;;;36;90;65;;;;
 MDT AKI-0816.03 KNX Schaltaktor 8-fach 16A 8TE REG;MDT.AKI-0816.03;MDT;AKI-0816.03;;;1;pcs;KNX Schaltaktor;;;AKI-0816.03;KNX;230V AC;16A;;;144;90;65;;;;

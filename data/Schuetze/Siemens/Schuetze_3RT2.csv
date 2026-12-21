@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2015-1AP01;Siemens;3RT2015-1AP01;;Siemens;1;stk;;;;3RT2015-1AP01;Schütze;400 V;7 A;;;45;58;73;;;;
 Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2015-1BB41;Siemens;3RT2015-1BB41;;Siemens;1;stk;;;;3RT2015-1BB41;Schütze;400 V;7 A;;;45;58;73;;;;
 Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2015-2AP01;Siemens;3RT2015-2AP01;;Siemens;1;stk;;;;3RT2015-2AP01;Schütze;400 V;7 A;;;45;70;73;;;;

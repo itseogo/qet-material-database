@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Rittal KX Kleingehäuse Klemmenkasten 150x150x120mm IP66 Stahlblech;RIT.1500.000;Rittal;1500.000;;;1;stk;Kleingehäuse;;;KX 1500.000;Mechanik;;;;;150;150;120;;;;
 Rittal KX Kleingehäuse Klemmenkasten 200x200x120mm IP66 Stahlblech;RIT.1502.000;Rittal;1502.000;;;1;stk;Kleingehäuse;;;KX 1502.000;Mechanik;;;;;200;200;120;;;;
 Rittal KX Kleingehäuse Klemmenkasten 400x200x120mm IP66 Stahlblech;RIT.1504.000;Rittal;1504.000;;;1;stk;Kleingehäuse;;;KX 1504.000;Mechanik;;;;;400;200;120;;;;

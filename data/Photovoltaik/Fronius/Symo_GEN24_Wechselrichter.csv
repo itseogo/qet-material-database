@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Fronius Symo GEN24 3.0 3-phasiger PV-Wechselrichter 3kW;FRO.4210150;Fronius;4,210,150;;;1;stk;Wechselrichter;;;Symo GEN24 3.0;Photovoltaik;400V AC;;;;;;;;;;
 Fronius Symo GEN24 4.0 3-phasiger PV-Wechselrichter 4kW;FRO.4210151;Fronius;4,210,151;;;1;stk;Wechselrichter;;;Symo GEN24 4.0;Photovoltaik;400V AC;;;;;;;;;;
 Fronius Symo GEN24 5.0 3-phasiger PV-Wechselrichter 5kW;FRO.4210152;Fronius;4,210,152;;;1;stk;Wechselrichter;;;Symo GEN24 5.0;Photovoltaik;400V AC;;;;;;;;;;

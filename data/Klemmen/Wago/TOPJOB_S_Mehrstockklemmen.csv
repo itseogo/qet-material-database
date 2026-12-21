@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Doppelstock-Durchgangsklemme L/L, 2,5 mm², grau;WAGO.2002-2201;Wago;2002-2201;;Wago;1;stk;;;;2002-2201;Klemmen;500 V;24 A;;;5,2;69,7;51,7;;;;
 Doppelstock-Durchgangsklemme N/N, 2,5 mm², blau;WAGO.2002-2204;Wago;2002-2204;;Wago;1;stk;;;;2002-2204;Klemmen;500 V;24 A;;;5,2;69,7;51,7;;;;
 Doppelstock-Schutzleiterklemme (PE), 2,5 mm², grün-gelb;WAGO.2002-2207;Wago;2002-2207;;Wago;1;stk;;;;2002-2207;Klemmen;;;;;5,2;69,7;51,7;;;;

@@ -1,5 +1,5 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Zennio ZPSU640 KNX Spannungsversorgung 640mA mit Hilfsspannung 4,5TE REG;ZEN.ZPSU640;Zennio;ZPSU640;;;1;pcs;KNX Spannungsversorgung;;;ZPSU640;KNX;230V AC;0,64A;;;67;90;79;;;;
 Zennio KIPI SC KNX IP-Interface Secure 2TE REG;ZEN.ZSYKIPISC;Zennio;ZSYKIPISC;;;1;pcs;KNX IP-Schnittstelle;;;KIPI SC;KNX;30V DC;;;;35;90;60;;;;
 Zennio MAXinBOX 8 v4 KNX Multifunktionsaktor 8-fach 16A 4,5TE REG;ZEN.ZIOMB8V4;Zennio;ZIOMB8V4;;;1;pcs;KNX Schaltaktor;;;MAXinBOX 8 v4;KNX;230V AC;16A;;;81;90;60;;;;

@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Leitungsschutzschalter PL6, 6A, 1p, B, 6kA;ETN.286518;Eaton;286518;;Eaton;1;stk;;;;PL6-B6/1;Schutzeinrichtung;230/400 V;6 A;;;18;80;70,5;;;;
 Leitungsschutzschalter PL6, 10A, 1p, B, 6kA;ETN.286519;Eaton;286519;;Eaton;1;stk;;;;PL6-B10/1;Schutzeinrichtung;230/400 V;10 A;;;18;80;70,5;;;;
 Leitungsschutzschalter PL6, 16A, 1p, B, 6kA;ETN.286521;Eaton;286521;;Eaton;1;stk;;;;PL6-B16/1;Schutzeinrichtung;230/400 V;16 A;;;18;80;70,5;;;;

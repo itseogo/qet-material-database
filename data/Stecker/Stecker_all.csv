@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 SCHUKO-Stecker Vollgummi 16A, 230V, IP44, Schraubanschluss;BALS.7306;Bals;7306;;Bals;1;stk;;;;7306;Stecker;230 V;16 A;;;;;;;;;
 SCHUKO-Kupplung Vollgummi 16A, 230V, IP44, Schraubanschluss;BALS.7307;Bals;7307;;Bals;1;stk;;;;7307;Stecker;230 V;16 A;;;;;;;;;
 CEE-Stecker 16A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.215;Bals;215;;Bals;1;stk;;;;215;Stecker;400 V;16 A;;;;;;;;;

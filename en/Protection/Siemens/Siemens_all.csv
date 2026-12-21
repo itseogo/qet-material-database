@@ -1,5 +1,5 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 25A 30mA;SIE.5SV3312-6;Siemens;5SV3312-6;;;1;pcs;FI-Schalter;;;5SV3312-6;Protection;230V AC;25A;;;36;90;70;;;;
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 40A 30mA;SIE.5SV3314-6;Siemens;5SV3314-6;;;1;pcs;FI-Schalter;;;5SV3314-6;Protection;230V AC;40A;;;36;90;70;;;;
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 25A 30mA;SIE.5SV3342-6;Siemens;5SV3342-6;;;1;pcs;FI-Schalter;;;5SV3342-6;Protection;400V AC;25A;;;72;90;70;;;;

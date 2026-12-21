@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Rittal SK 3105.310 Schaltschrankheizung PTC 10W ohne Lüfter 110-240V AC;RIT.3105310;Rittal;3105.310;;;1;stk;Schrankheizung;;;SK 3105.310;Heizungen;230V AC;;;;;;;;;;
 Rittal SK 3105.320 Schaltschrankheizung PTC 20W ohne Lüfter 110-240V AC;RIT.3105320;Rittal;3105.320;;;1;stk;Schrankheizung;;;SK 3105.320;Heizungen;230V AC;;;;;;;;;;
 Rittal SK 3105.330 Schaltschrankheizung PTC 30W ohne Lüfter 110-240V AC;RIT.3105330;Rittal;3105.330;;;1;stk;Schrankheizung;;;SK 3105.330;Heizungen;230V AC;;;;;;;;;;

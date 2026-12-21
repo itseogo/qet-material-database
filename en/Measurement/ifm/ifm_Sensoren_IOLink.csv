@@ -1,5 +1,5 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 ifm IFS204 Induktiver Sensor M12 kurz Sn=4mm PNP NO;IFM.IFS204;ifm electronic;IFS204;;;1;pcs;Induktiver Sensor;;;IFS204;Measurement;10-30V DC;;;;;;;;;;
 ifm IGS204 Induktiver Sensor M18 Sn=8mm PNP NO;IFM.IGS204;ifm electronic;IGS204;;;1;pcs;Induktiver Sensor;;;IGS204;Measurement;10-30V DC;;;;;;;;;;
 ifm PN7094 Elektronischer Drucksensor -1..10 bar Display 2x Schaltausgang IO-Link;IFM.PN7094;ifm electronic;PN7094;;;1;pcs;Drucksensor;;;PN7094;Measurement;18-30V DC;;;;;;;;;;

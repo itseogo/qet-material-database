@@ -1,5 +1,5 @@
-﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 TRONIC-CY (LiYCY) 2x0,25;HELU.20029;Helukabel;20029;;;1;m;;;;;Kabel;500V;;;;4,5;;;;2;WH,BN;
 TRONIC-CY (LiYCY) 4x0,25;HELU.20031;Helukabel;20031;;;1;m;;;;;Kabel;500V;;;;5,0;;;;4;WH,BN,GN,YE;
 TRONIC-CY (LiYCY) 6x0,25;HELU.20033;Helukabel;20033;;;1;m;;;;;Kabel;500V;;;;6,0;;;;6;WH,BN,GN,YE,GY,PK;

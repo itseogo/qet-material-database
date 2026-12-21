@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Stromstoßschalter Z-S230/S, 1S, 16A, 230V AC, 1 TE;ETN.265262;Eaton;265262;;Eaton;1;stk;;;;Z-S230/S;Relais;230 V;16 A;;;17,5;80;60;;;;
 Stromstoßschalter Z-S230/SS, 2S, 16A, 230V AC, 1 TE;ETN.265271;Eaton;265271;;Eaton;1;stk;;;;Z-S230/SS;Relais;230 V;16 A;;;17,5;80;60;;;;
 Stromstoßschalter Z-S24/S, 1S, 16A, 24V AC / 12V DC, 1 TE;ETN.265535;Eaton;265535;;Eaton;1;stk;;;;Z-S24/S;Relais;24 V AC;16 A;;;17,5;80;60;;;;

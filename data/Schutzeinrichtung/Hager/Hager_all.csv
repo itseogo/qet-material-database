@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Hager CDS240D FI-Schutzschalter Typ A 2-polig 40A 30mA QuickConnect;HAG.CDS240D;Hager;CDS240D;;;1;stk;FI-Schalter;;;CDS240D;Schutzeinrichtung;230V AC;40A;;;35;83;70;;;;
 Hager CDS440D FI-Schutzschalter Typ A 4-polig 40A 30mA QuickConnect;HAG.CDS440D;Hager;CDS440D;;;1;stk;FI-Schalter;;;CDS440D;Schutzeinrichtung;400V AC;40A;;;70;83;70;;;;
 Hager CDS463D FI-Schutzschalter Typ A 4-polig 63A 30mA QuickConnect;HAG.CDS463D;Hager;CDS463D;;;1;stk;FI-Schalter;;;CDS463D;Schutzeinrichtung;400V AC;63A;;;70;83;70;;;;

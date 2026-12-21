@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 WAGO 750-8212 Controller PFC200 G2 2x Ethernet RS-232/485;WAGO.750-8212;Wago;750-8212;;;1;stk;SPS CPU;;;750-8212;SPS;24V DC;;;;71.5;100;71.9;;;;
 WAGO 750-8210 Controller PFC200 G2 4x Ethernet;WAGO.750-8210;Wago;750-8210;;;1;stk;SPS CPU;;;750-8210;SPS;24V DC;;;;71.5;100;71.9;;;;
 WAGO 751-9301 Compact Controller 100 8DI 4DO 2AI 2AO 2PT1000 REG;WAGO.751-9301;Wago;751-9301;;;1;stk;SPS CPU;;;751-9301;SPS;24V DC;;;;108;90;55;;;;

@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Siemens ALPHA FIX 8WH2 Durchgangsklemme Federzug 2.5mm² grau;SIE.8WH2000-0AF00;Siemens;8WH2000-0AF00;;;1;stk;Durchgangsklemme;;;8WH2 2.5mm²;Klemmen;800V;24A;;;5.2;;;;;;
 Siemens ALPHA FIX 8WH2 Durchgangsklemme Federzug 2.5mm² blau;SIE.8WH2000-0AF01;Siemens;8WH2000-0AF01;;;1;stk;Neutralleiterklemme;;;8WH2 2.5mm²;Klemmen;800V;24A;;;5.2;;;;;;
 Siemens ALPHA FIX 8WH2 Schutzleiterklemme Federzug 2.5mm² grün-gelb;SIE.8WH2000-0CF07;Siemens;8WH2000-0CF07;;;1;stk;Schutzleiterklemme;;;8WH2 2.5mm² PE;Klemmen;;;;;5.2;;;;;;

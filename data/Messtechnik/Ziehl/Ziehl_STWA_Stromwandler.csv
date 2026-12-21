@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 ZIEHL STWA1 Durchsteck-Stromwandler bis 100A mit 1m Anschlussleitung;ZHL.S225201;ZIEHL;S225201;;;1;stk;Stromwandler;;;STWA1;Messtechnik;;100A;;;;;;;;;
 ZIEHL STWA1H Stromwandler für Hutschienenmontage mit LED-Anzeige;ZHL.S225506;ZIEHL;S225506;;;1;stk;Stromwandler;;;STWA1H;Messtechnik;;;;;;;;;;;
 ZIEHL STWA1AH Elektronik-Stromwandler 0-15A AC Ausgang 0-20mA;ZHL.S225579;ZIEHL;S225579;;;1;stk;Stromwandler;;;STWA1AH;Messtechnik;;15A;;;;;;;;;

@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Oppermann T-PT1000-I-100 Kanal-/Tauchtemperaturfühler passiv PT1000 100mm;OPP.102985;Oppermann Regelgeräte;102985;;;1;stk;Temperaturfühler;;;T-PT1000-I-100;Messtechnik;;;;;;;;;;;
 Oppermann TA-PT1000-I-400 Kanal-Mittelwerttemperaturfühler passiv PT1000 400mm;OPP.103060;Oppermann Regelgeräte;103060;;;1;stk;Temperaturfühler;;;TA-PT1000-I-400;Messtechnik;;;;;;;;;;;
 Oppermann T-PT1000-CO Anlegetemperaturfühler passiv PT1000;OPP.103017;Oppermann Regelgeräte;103017;;;1;stk;Temperaturfühler;;;T-PT1000-CO;Messtechnik;;;;;;;;;;;

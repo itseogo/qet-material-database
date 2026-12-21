@@ -1,5 +1,5 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Jung 20640 REG KNX Spannungsversorgung 640mA 4TE REG;JUNG.20640REG;Jung;20640 REG;;;1;pcs;KNX Spannungsversorgung;;;20640 REG;KNX;230V AC;0,64A;;;72;90;70;;;;
 Jung IPS 300 SREG KNX IP-Schnittstelle Secure 2TE REG;JUNG.IPS300SREG;Jung;IPS 300 SREG;;;1;pcs;KNX IP-Schnittstelle;;;IPS 300 SREG;KNX;30V DC;;;;36;90;70;;;;
 Jung IPR 300 SREG KNX IP-Router Secure 2TE REG;JUNG.IPR300SREG;Jung;IPR 300 SREG;;;1;pcs;KNX IP-Router;;;IPR 300 SREG;KNX;30V DC;;;;36;90;70;;;;

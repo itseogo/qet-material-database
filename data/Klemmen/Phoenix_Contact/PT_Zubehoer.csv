@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Abschlussdeckel D-PT 1,5/S (2-Leiter), 2,2 mm, grau;PXC.3208142;Phoenix Contact;3208142;;Phoenix Contact;1;stk;;;;D-PT 1,5/S;Klemmen;;;;;2,2;45;24,3;;;;
 Abschlussdeckel D-ST 2,5 (für PT 2,5, 2-Leiter), 2,2 mm, grau;PXC.3030417;Phoenix Contact;3030417;;Phoenix Contact;1;stk;;;;D-ST 2,5;Klemmen;;;;;2,2;48,6;29,1;;;;
 Abschlussdeckel D-ST 2,5-TWIN (für PT 2,5-TWIN, 3-Leiter), 2,2 mm, grau;PXC.3030488;Phoenix Contact;3030488;;Phoenix Contact;1;stk;;;;D-ST 2,5-TWIN;Klemmen;;;;;2,2;60,5;29,1;;;;

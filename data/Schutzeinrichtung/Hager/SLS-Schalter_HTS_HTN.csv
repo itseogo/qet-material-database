@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 SLS-Schalter HTS325E, 25A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS325E;Hager;HTS325E;;Hager;1;stk;;;;HTS325E;Schutzeinrichtung;400 V;25 A;;;81;154;113;;;;
 SLS-Schalter HTS335E, 35A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS335E;Hager;HTS335E;;Hager;1;stk;;;;HTS335E;Schutzeinrichtung;400 V;35 A;;;81;154;113;;;;
 SLS-Schalter HTS340E, 40A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS340E;Hager;HTS340E;;Hager;1;stk;;;;HTS340E;Schutzeinrichtung;400 V;40 A;;;81;154;113;;;;

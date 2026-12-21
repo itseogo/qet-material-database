@@ -1,5 +1,5 @@
-﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Leitungsschutzschalter PXL, 6A, 1p, B, 10kA;ETN.236027;Eaton;236027;;Eaton;1;stk;;;;PXL-B6/1;Schutzeinrichtung;230/400 V;6 A;;;18;80;70,5;;;;
 Leitungsschutzschalter PXL, 10A, 1p, B, 10kA;ETN.236029;Eaton;236029;;Eaton;1;stk;;;;PXL-B10/1;Schutzeinrichtung;230/400 V;10 A;;;18;80;70,5;;;;
 Leitungsschutzschalter PXL, 13A, 1p, B, 10kA;ETN.236031;Eaton;236031;;Eaton;1;stk;;;;PXL-B13/1;Schutzeinrichtung;230/400 V;13 A;;;18;80;70,5;;;;

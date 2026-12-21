@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 BYD Battery-Box Premium HVS Batteriemodul 2.56kWh Hochvolt LiFePO4;BYD.12911241-00;BYD;12911241-00;;;1;stk;Batteriemodul;;;HVS 2.56kWh;Photovoltaik;;;;;;;;;;;
 BYD Battery-Box Premium HVS 5.1 Hochvolt-Speichersystem 5.12kWh inkl. BCU;BYD.HVS-5.1;BYD;HVS 5.1;;;1;stk;Batteriespeicher;;;HVS 5.1;Photovoltaik;;;;;;;;;;;
 BYD Battery-Box Premium HVS 7.7 Hochvolt-Speichersystem 7.68kWh inkl. BCU;BYD.HVS-7.7;BYD;HVS 7.7;;;1;stk;Batteriespeicher;;;HVS 7.7;Photovoltaik;;;;;;;;;;;

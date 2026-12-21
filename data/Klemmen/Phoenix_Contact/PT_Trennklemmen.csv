@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 2-Leiter-Trennklemme (steckbare Trennzone) PT 2,5-TG, 2,5 mm², grau;PXC.3210185;Phoenix Contact;3210185;;Phoenix Contact;1;stk;;;;PT 2,5-TG;Klemmen;400 V;20 A;;;5,2;62;36,5;;;;
 2-Leiter-Messertrennklemme PT 2,5-MT, 2,5 mm², grau;PXC.3210156;Phoenix Contact;3210156;;Phoenix Contact;1;stk;;;;PT 2,5-MT;Klemmen;400 V;20 A;;;5,2;62;36,5;;;;
 3-Leiter-Messertrennklemme PT 2,5-TWIN-MT, 2,5 mm², grau;PXC.3210169;Phoenix Contact;3210169;;Phoenix Contact;1;stk;;;;PT 2,5-TWIN-MT;Klemmen;400 V;20 A;;;5,2;74;36,5;;;;

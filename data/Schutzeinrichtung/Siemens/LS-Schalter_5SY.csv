@@ -1,5 +1,5 @@
-﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Leitungsschutzschalter 5SY4, 6A, 1p, B, 10kA;SIE.5SY4106-6;Siemens;5SY4106-6;;Siemens;1;stk;;;;5SY4106-6;Schutzeinrichtung;230/400 V;6 A;;;18;90;76;;;;
 Leitungsschutzschalter 5SY4, 10A, 1p, B, 10kA;SIE.5SY4110-6;Siemens;5SY4110-6;;Siemens;1;stk;;;;5SY4110-6;Schutzeinrichtung;230/400 V;10 A;;;18;90;76;;;;
 Leitungsschutzschalter 5SY4, 13A, 1p, B, 10kA;SIE.5SY4113-6;Siemens;5SY4113-6;;Siemens;1;stk;;;;5SY4113-6;Schutzeinrichtung;230/400 V;13 A;;;18;90;76;;;;

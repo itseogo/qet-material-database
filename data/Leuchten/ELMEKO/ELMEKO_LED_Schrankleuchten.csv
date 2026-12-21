@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 ELMEKO LMX-360 LED-Schaltschrankleuchte 11W 1400lm 100-240V AC mit Schuko-Steckdose;ELM.72360100;ELMEKO;72 360 100;;;1;stk;Schrankleuchte;;;LMX-360;Leuchten;230V AC;;;;;;;;;;
 ELMEKO LMX-360-B LED-Schaltschrankleuchte 11W 1400lm 100-240V AC mit Schuko-Steckdose und Bewegungsmelder;ELM.7236010B;ELMEKO;72 360 10B;;;1;stk;Schrankleuchte;;;LMX-360-B;Leuchten;230V AC;;;;;;;;;;
 ELMEKO LLX-400-S LED-Schaltschrankleuchte 13W 1200lm 230V AC mit Schalter;ELM.7240X1S;ELMEKO;72 40X 1S;;;1;stk;Schrankleuchte;;;LLX-400-S;Leuchten;230V AC;;;;;;;;;;

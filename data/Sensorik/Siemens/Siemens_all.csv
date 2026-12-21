@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, schwarz;SIE.3SU1000-0AB10-0AA0;Siemens;3SU1000-0AB10-0AA0;;Siemens;1;stk;;;;3SU1000-0AB10-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;;
 Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, rot;SIE.3SU1000-0AB20-0AA0;Siemens;3SU1000-0AB20-0AA0;;Siemens;1;stk;;;;3SU1000-0AB20-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;;
 Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, grün;SIE.3SU1000-0AB40-0AA0;Siemens;3SU1000-0AB40-0AA0;;Siemens;1;stk;;;;3SU1000-0AB40-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;;

@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-2.0-or-later
 """
-Bulk-import verified EAN/GTIN numbers into data/<Category>/<Manufacturer>/<Series>.csv.
+Bulk-import verified GTIN/EAN numbers into data/<Category>/<Manufacturer>/<Series>.csv.
 
 Usage:
-    python scripts/import_eans.py path/to/ean_mapping.csv
+    python scripts/import_gtins.py path/to/gtin_mapping.csv
 
 Input CSV format (semicolon or comma separated, optional header):
-    Bestellnummer;EAN
+    Bestellnummer;GTIN
     5TE6800;4001869311982
 
 Matches against both Artikelnummer (col 2) and Bestellnummer (col 4), validates
-every EAN-8/EAN-13 check digit, and only updates matching rows. Run
+every GTIN-8/12/13/14 check digit, and only updates matching rows. Run
 `python scripts/build_lists.py` afterwards to regenerate combined DE + EN files.
 """
 
 from pathlib import Path
 import sys
 
-from build_lists import COL_EAN, DATA_DIR, EXPECTED_COLS, is_valid_ean
+from build_lists import COL_GTIN, DATA_DIR, EXPECTED_COLS, is_valid_gtin
 
 
 def load_mapping(path: Path) -> dict[str, str]:
@@ -31,18 +31,18 @@ def load_mapping(path: Path) -> dict[str, str]:
         parts = [p.strip() for p in line.split(sep)]
         if len(parts) < 2:
             continue
-        key, ean = parts[0], parts[1]
+        key, gtin = parts[0], parts[1]
         if key.lower() in ("bestellnummer", "artikelnummer", "designation", "manufacturer_reference"):
             continue
-        if not is_valid_ean(ean):
-            raise ValueError(f"{path}:{lineno}: invalid EAN/GTIN check digit for {key!r}: {ean!r}")
-        mapping[key] = ean
+        if not is_valid_gtin(gtin):
+            raise ValueError(f"{path}:{lineno}: invalid GTIN check digit for {key!r}: {gtin!r}")
+        mapping[key] = gtin
     return mapping
 
 
 def main() -> int:
     if len(sys.argv) != 2:
-        print("Usage: python scripts/import_eans.py <ean_mapping.csv>", file=sys.stderr)
+        print("Usage: python scripts/import_gtins.py <gtin_mapping.csv>", file=sys.stderr)
         return 2
 
     mapping = load_mapping(Path(sys.argv[1]))
@@ -65,9 +65,9 @@ def main() -> int:
                 raise ValueError(f"{csv_file}: expected {EXPECTED_COLS} columns, found {len(cols)}")
             art = cols[1].strip()
             ref = cols[3].strip()
-            ean = mapping.get(art) or mapping.get(ref)
-            if ean and cols[COL_EAN].strip() != ean:
-                cols[COL_EAN] = ean
+            gtin = mapping.get(art) or mapping.get(ref)
+            if gtin and cols[COL_GTIN].strip() != gtin:
+                cols[COL_GTIN] = gtin
                 changed = True
                 updated_rows += 1
             out.append(";".join(cols))

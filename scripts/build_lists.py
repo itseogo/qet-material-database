@@ -15,7 +15,7 @@ Generates (English, with English headers, categories such as 'Cable', and 'pcs')
   - en/<EnglishCategory>/<EnglishCategory>_all.csv
   - qet_material_list_en.csv
 
-Also validates column counts (24 columns, including EAN), GTIN/EAN check digits,
+Also validates column counts (24 columns, including GTIN), GTIN-8/12/13/14 check digits,
 unique article numbers, and complete German -> English category mappings.
 """
 
@@ -28,19 +28,19 @@ DATA_DIR = REPO_ROOT / "data"
 EN_DIR = REPO_ROOT / "en"
 
 HEADER_LINES_DE = [
-    "Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN",
-    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN",
+    "Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN",
+    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN",
 ]
 
 HEADER_LINES_EN = [
-    "Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN",
-    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN",
+    "Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN",
+    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN",
 ]
 
 EXPECTED_COLS = 24
 COL_UNITY = 7
 COL_CATEGORY = 12
-COL_EAN = 23
+COL_GTIN = 23
 
 DIR_TO_EN = {
     "Gebaeudeinstallation": "Building_Installation",
@@ -90,14 +90,11 @@ UNITY_TO_EN = {
 }
 
 
-def is_valid_ean(ean: str) -> bool:
-    if not ean.isdigit() or len(ean) not in (8, 13):
+def is_valid_gtin(gtin: str) -> bool:
+    if not gtin.isdigit() or len(gtin) not in (8, 12, 13, 14):
         return False
-    digits = [int(ch) for ch in ean]
-    if len(digits) == 13:
-        total = sum(d * (1 if i % 2 == 0 else 3) for i, d in enumerate(digits[:-1]))
-    else:
-        total = sum(d * (3 if i % 2 == 0 else 1) for i, d in enumerate(digits[:-1]))
+    digits = [int(ch) for ch in gtin]
+    total = sum(d * (3 if i % 2 == 0 else 1) for i, d in enumerate(reversed(digits[:-1])))
     return (10 - (total % 10)) % 10 == digits[-1]
 
 
@@ -112,9 +109,9 @@ def read_series_rows(path: Path) -> list[str]:
         cols = line.split(";")
         if len(cols) != EXPECTED_COLS:
             raise ValueError(f"{path}:{lineno}: expected {EXPECTED_COLS} columns, found {len(cols)}")
-        ean = cols[COL_EAN].strip()
-        if ean and not is_valid_ean(ean):
-            raise ValueError(f"{path}:{lineno}: invalid EAN/GTIN check digit: {ean!r}")
+        gtin = cols[COL_GTIN].strip()
+        if gtin and not is_valid_gtin(gtin):
+            raise ValueError(f"{path}:{lineno}: invalid GTIN check digit: {gtin!r}")
         rows.append(line)
     return rows
 

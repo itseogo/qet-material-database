@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 Hager univers Z Zählerschrank Leerschrank 1-feldrig 1100x300x205mm IP44 SKII;HAG.ZB31S;Hager;ZB31S;;;1;stk;Zählerschrank;;;ZB31S;Mechanik;;;;;300;1100;205;;;;
 Hager univers Z Zählerschrank Leerschrank 2-feldrig 1100x550x205mm IP44 SKII;HAG.ZB32S;Hager;ZB32S;;;1;stk;Zählerschrank;;;ZB32S;Mechanik;;;;;550;1100;205;;;;
 Hager univers Z Zählerschrank Leerschrank 3-feldrig 1100x800x205mm IP44 SKII;HAG.ZB33S;Hager;ZB33S;;;1;stk;Zählerschrank;;;ZB33S;Mechanik;;;;;800;1100;205;;;;

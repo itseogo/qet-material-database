@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 STEGO KTO 011 Klein-Thermostat Öffner (NC) 0..+60°C für Heizungen;STG.01140.0-00;STEGO;01140.0-00;;;1;stk;Thermostat;;;KTO 011;Sensorik;250V AC;10A;;;;;;;;;
 STEGO KTO 011 Klein-Thermostat Öffner (NC) -10..+50°C für Heizungen;STG.01142.0-00;STEGO;01142.0-00;;;1;stk;Thermostat;;;KTO 011;Sensorik;250V AC;10A;;;;;;;;;
 STEGO KTO 011 Klein-Thermostat Öffner (NC) +20..+80°C für Heizungen;STG.01159.0-00;STEGO;01159.0-00;;;1;stk;Thermostat;;;KTO 011;Sensorik;250V AC;10A;;;;;;;;;

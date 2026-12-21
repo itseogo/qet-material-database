@@ -1,5 +1,5 @@
-﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 2-Leiter-Durchgangsklemme, 1 mm², grau;WAGO.2000-1201;Wago;2000-1201;;Wago;1;stk;;;;2000-1201;Klemmen;800 V;13,5 A;;;3,5;48,5;39,5;;;;
 2-Leiter-Durchgangsklemme, 1 mm², blau;WAGO.2000-1204;Wago;2000-1204;;Wago;1;stk;;;;2000-1204;Klemmen;800 V;13,5 A;;;3,5;48,5;39,5;;;;
 2-Leiter-Schutzleiterklemme (PE), 1 mm², grün-gelb;WAGO.2000-1207;Wago;2000-1207;;Wago;1;stk;;;;2000-1207;Klemmen;;;;;3,5;48,5;39,5;;;;

@@ -1,5 +1,5 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
 WAGO 852-111 Industrial ECO Switch 5-Port 100BASE-TX;WAGO.852-111;Wago;852-111;;;1;stk;Ethernet-Switch;;;852-111;SPS;24V DC;;;;23.4;73.8;109.2;;;;
 WAGO 852-112 Industrial ECO Switch 8-Port 100BASE-TX;WAGO.852-112;Wago;852-112;;;1;stk;Ethernet-Switch;;;852-112;SPS;24V DC;;;;109.2;73.8;24;;;;
 WAGO 852-1102 Industrial Switch 8-Port 1000BASE-T Gigabit;WAGO.852-1102;Wago;852-1102;;;1;stk;Ethernet-Switch;;;852-1102;SPS;24V DC;;;;50;116;105;;;;
