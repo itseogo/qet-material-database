@@ -1,15 +1,15 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Phoenix Contact QUINT4-PS/1AC/24DC/2.5/SC Netzteil 1-phasig 24V DC 2,5A 60W;PXC.2904598;Phoenix Contact;2904598;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/2.5/SC;Netzteile;24V DC;2,5A;;;32;99;90;;;;
-Phoenix Contact QUINT4-PS/1AC/24DC/5 Netzteil 1-phasig 24V DC 5A 120W;PXC.2904600;Phoenix Contact;2904600;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/5;Netzteile;24V DC;5A;;;36;130;125;;;;
-Phoenix Contact QUINT4-PS/1AC/24DC/10 Netzteil 1-phasig 24V DC 10A 240W;PXC.2904601;Phoenix Contact;2904601;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/10;Netzteile;24V DC;10A;;;50;130;125;;;;
-Phoenix Contact QUINT4-PS/1AC/24DC/20 Netzteil 1-phasig 24V DC 20A 480W;PXC.2904602;Phoenix Contact;2904602;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/20;Netzteile;24V DC;20A;;;70;130;125;;;;
-Phoenix Contact QUINT4-PS/3AC/24DC/20 Netzteil 3-phasig 24V DC 20A 480W;PXC.2904622;Phoenix Contact;2904622;;;1;stk;Netzteil;;;QUINT4-PS/3AC/24DC/20;Netzteile;24V DC;20A;;;70;130;125;;;;
-Phoenix Contact QUINT4-PS/3AC/24DC/40 Netzteil 3-phasig 24V DC 40A 960W;PXC.2904623;Phoenix Contact;2904623;;;1;stk;Netzteil;;;QUINT4-PS/3AC/24DC/40;Netzteile;24V DC;40A;;;120;130;125;;;;
-Phoenix Contact TRIO-PS-2G/1AC/24DC/3/C2LPS Netzteil 1-phasig 24V DC 3A Push-in;PXC.2903147;Phoenix Contact;2903147;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/3/C2LPS;Netzteile;24V DC;3A;;;30;130;115;;;;
-Phoenix Contact TRIO-PS-2G/1AC/24DC/5 Netzteil 1-phasig 24V DC 5A 120W Push-in;PXC.2903148;Phoenix Contact;2903148;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/5;Netzteile;24V DC;5A;;;35;130;115;;;;
-Phoenix Contact TRIO-PS-2G/1AC/24DC/10 Netzteil 1-phasig 24V DC 10A 240W Push-in;PXC.2903149;Phoenix Contact;2903149;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/10;Netzteile;24V DC;10A;;;42;130;160;;;;
-Phoenix Contact TRIO-PS-2G/1AC/24DC/20 Netzteil 1-phasig 24V DC 20A 480W Push-in;PXC.2903151;Phoenix Contact;2903151;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/20;Netzteile;24V DC;20A;;;68;130;160;;;;
+Phoenix Contact QUINT4-PS/1AC/24DC/2.5/SC Netzteil 1-phasig 24V DC 2,5A 60W;PXC.2904598;Phoenix Contact;2904598;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/2.5/SC;Netzteile;24V DC;2,5A;;;32;99;90;;;;4055626156040
+Phoenix Contact QUINT4-PS/1AC/24DC/5 Netzteil 1-phasig 24V DC 5A 120W;PXC.2904600;Phoenix Contact;2904600;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/5;Netzteile;24V DC;5A;;;36;130;125;;;;4046356985321
+Phoenix Contact QUINT4-PS/1AC/24DC/10 Netzteil 1-phasig 24V DC 10A 240W;PXC.2904601;Phoenix Contact;2904601;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/10;Netzteile;24V DC;10A;;;50;130;125;;;;4046356985338
+Phoenix Contact QUINT4-PS/1AC/24DC/20 Netzteil 1-phasig 24V DC 20A 480W;PXC.2904602;Phoenix Contact;2904602;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/20;Netzteile;24V DC;20A;;;70;130;125;;;;4046356985352
+Phoenix Contact QUINT4-PS/3AC/24DC/20 Netzteil 3-phasig 24V DC 20A 480W;PXC.2904622;Phoenix Contact;2904622;;;1;stk;Netzteil;;;QUINT4-PS/3AC/24DC/20;Netzteile;24V DC;20A;;;70;130;125;;;;4046356986885
+Phoenix Contact QUINT4-PS/3AC/24DC/40 Netzteil 3-phasig 24V DC 40A 960W;PXC.2904623;Phoenix Contact;2904623;;;1;stk;Netzteil;;;QUINT4-PS/3AC/24DC/40;Netzteile;24V DC;40A;;;120;130;125;;;;4055626356105
+Phoenix Contact TRIO-PS-2G/1AC/24DC/3/C2LPS Netzteil 1-phasig 24V DC 3A Push-in;PXC.2903147;Phoenix Contact;2903147;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/3/C2LPS;Netzteile;24V DC;3A;;;30;130;115;;;;4046356959445
+Phoenix Contact TRIO-PS-2G/1AC/24DC/5 Netzteil 1-phasig 24V DC 5A 120W Push-in;PXC.2903148;Phoenix Contact;2903148;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/5;Netzteile;24V DC;5A;;;35;130;115;;;;4046356960847
+Phoenix Contact TRIO-PS-2G/1AC/24DC/10 Netzteil 1-phasig 24V DC 10A 240W Push-in;PXC.2903149;Phoenix Contact;2903149;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/10;Netzteile;24V DC;10A;;;42;130;160;;;;4046356960854
+Phoenix Contact TRIO-PS-2G/1AC/24DC/20 Netzteil 1-phasig 24V DC 20A 480W Push-in;PXC.2903151;Phoenix Contact;2903151;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/20;Netzteile;24V DC;20A;;;68;130;160;;;;4046356960939
 Phoenix Contact QUINT4-UPS/24DC/24DC/5 DC-USV mit IQ Technology 24V DC 5A;PXC.2906990;Phoenix Contact;2906990;;;1;stk;USV;;;QUINT4-UPS/24DC/24DC/5;Netzteile;24V DC;5A;;;;;;;;;4055626171227
 Phoenix Contact QUINT4-UPS/24DC/24DC/10 DC-USV mit IQ Technology 24V DC 10A;PXC.2907066;Phoenix Contact;2907066;;;1;stk;USV;;;QUINT4-UPS/24DC/24DC/10;Netzteile;24V DC;10A;;;;;;;;;4055626171203
 Phoenix Contact QUINT4-UPS/24DC/24DC/20 DC-USV mit IQ Technology 24V DC 20A;PXC.2907071;Phoenix Contact;2907071;;;1;stk;USV;;;QUINT4-UPS/24DC/24DC/20;Netzteile;24V DC;20A;;;;;;;;;4055626171272
