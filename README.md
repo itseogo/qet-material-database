@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 1,190 items):**
+> **Direct download – complete database (all 1,221 items):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
 
@@ -29,6 +29,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
    - [`data/Sensorik/Sensorik_all.csv`](data/Sensorik/Sensorik_all.csv)
    - [`data/Stecker/Stecker_all.csv`](data/Stecker/Stecker_all.csv)
    - [`data/Transformatoren/Transformatoren_all.csv`](data/Transformatoren/Transformatoren_all.csv)
+   - [`data/Umformer/Umformer_all.csv`](data/Umformer/Umformer_all.csv)
 3. **Entire manufacturer within a category:**
    - `data/<Category>/<Manufacturer>/<Manufacturer>_all.csv` (e.g. [`data/Kabel/Lapp/Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv))
 4. **Individual product series:**
@@ -58,6 +59,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data/Transformatoren/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6.3 kVA), `MDT_Drehstrom_400V` (3-phase 1.5–10 kVA) |
+
+#### `data/Umformer/` (31 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Adamczewski** | [`Adamczewski_all.csv`](data/Umformer/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
+| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Umformer/Phoenix_Contact/Phoenix_Contact_all.csv) | `MINI_Analog_Pro_Trennverstaerker` (`MINI MCR-2` isolation amps, passive isolators, RTD/TC) |
+| **PR electronics** | [`PR_electronics_all.csv`](data/Umformer/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
+| **Wago** | [`Wago_all.csv`](data/Umformer/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` isolation amps, passive isolators, RTD/TC/freq/current) |
 
 #### `data/Kabel/` (381 items)
 | Manufacturer | Combined file | Individual series |
@@ -130,7 +139,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 1.190 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 1.221 Artikel):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
 
@@ -150,6 +159,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
    - [`data/Sensorik/Sensorik_all.csv`](data/Sensorik/Sensorik_all.csv)
    - [`data/Stecker/Stecker_all.csv`](data/Stecker/Stecker_all.csv)
    - [`data/Transformatoren/Transformatoren_all.csv`](data/Transformatoren/Transformatoren_all.csv)
+   - [`data/Umformer/Umformer_all.csv`](data/Umformer/Umformer_all.csv)
 3. **Ganzer Hersteller innerhalb einer Kategorie:**
    - `data/<Kategorie>/<Hersteller>/<Hersteller>_all.csv` (z. B. [`data/Kabel/Lapp/Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv))
 4. **Einzelne Baureihe / Kabelserie:**
@@ -179,6 +189,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data/Transformatoren/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6,3 kVA), `MDT_Drehstrom_400V` (Drehstrom 1,5–10 kVA) |
+
+#### `data/Umformer/` (31 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **Adamczewski** | [`Adamczewski_all.csv`](data/Umformer/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
+| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Umformer/Phoenix_Contact/Phoenix_Contact_all.csv) | `MINI_Analog_Pro_Trennverstaerker` (`MINI MCR-2` Trennverstärker, Passivtrenner, RTD/TC) |
+| **PR electronics** | [`PR_electronics_all.csv`](data/Umformer/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
+| **Wago** | [`Wago_all.csv`](data/Umformer/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` Trennverstärker, Passivtrenner, RTD/TC/Frequenz/Strom) |
 
 #### `data/Kabel/` (381 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |

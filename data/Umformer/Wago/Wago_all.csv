@@ -1,0 +1,11 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Trennverstärker JUMPFLEX 857-400, konfigurierbar (0/4-20mA, 0-10V), 24V DC, 6mm;WAGO.857-400;Wago;857-400;;Wago;1;stk;;;;857-400;Umformer;24 V DC;;;;6;94;97,8;;;
+Speisetrenner JUMPFLEX 857-420, 2-Draht-Transmitterspeisung, 24V DC, 6mm;WAGO.857-420;Wago;857-420;;Wago;1;stk;;;;857-420;Umformer;24 V DC;;;;6;94;97,8;;;
+Signalverdoppler JUMPFLEX 857-423, 1 Eingang / 2 Ausgänge, 24V DC, 6mm;WAGO.857-423;Wago;857-423;;Wago;1;stk;;;;857-423;Umformer;24 V DC;;;;6;94;97,8;;;
+Passivtrenner 1-kanalig JUMPFLEX 857-451, 0/4-20mA, eingangsschleifengespeist, 6mm;WAGO.857-451;Wago;857-451;;Wago;1;stk;;;;857-451;Umformer;;;;;6;94;97,8;;;
+Passivtrenner 2-kanalig JUMPFLEX 857-452, 0/4-20mA, eingangsschleifengespeist, 6mm;WAGO.857-452;Wago;857-452;;Wago;1;stk;;;;857-452;Umformer;;;;;6;94;97,8;;;
+Frequenzmessumformer JUMPFLEX 857-500, NAMUR/NPN/PNP, 24V DC, 6mm;WAGO.857-500;Wago;857-500;;Wago;1;stk;;;;857-500;Umformer;24 V DC;;;;6;94;97,8;;;
+Strommessumformer JUMPFLEX 857-550, AC/DC-Strom, 24V DC, 6mm;WAGO.857-550;Wago;857-550;;Wago;1;stk;;;;857-550;Umformer;24 V DC;;;;6;94;97,8;;;
+Temperaturmessumformer RTD JUMPFLEX 857-800, Pt100/Pt1000, 24V DC, 6mm;WAGO.857-800;Wago;857-800;;Wago;1;stk;;;;857-800;Umformer;24 V DC;;;;6;94;97,8;;;
+Temperaturmessumformer Thermoelement JUMPFLEX 857-810, Typ J/K, 24V DC, 6mm;WAGO.857-810;Wago;857-810;;Wago;1;stk;;;;857-810;Umformer;24 V DC;;;;6;94;97,8;;;
