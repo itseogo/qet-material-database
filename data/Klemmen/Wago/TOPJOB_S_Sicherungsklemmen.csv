@@ -1,0 +1,6 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+2-Leiter-Sicherungsklemme für G-Sicherung 5x20 mm, 2,5 mm², grau;WAGO.2002-1611;Wago;2002-1611;;Wago;1;stk;;;;2002-1611;Klemmen;250 V;6,3 A;;;6,2;66,1;57,6;;;
+2-Leiter-Sicherungsklemme für Kfz-Mini-Flachsicherung, 2,5 mm², grau;WAGO.2002-1681;Wago;2002-1681;;Wago;1;stk;;;;2002-1681;Klemmen;400 V;10 A;;;5,2;66,1;32,9;;;
+2-Leiter-Sicherungsklemme für G-Sicherung 5x20 mm, 6 mm², grau;WAGO.2006-1611;Wago;2006-1611;;Wago;1;stk;;;;2006-1611;Klemmen;800 V;10 A;;;7,5;96,3;59;;;
+2-Leiter-Sicherungsklemme für Kfz-Flachsicherung, 6 mm², grau;WAGO.2006-1681;Wago;2006-1681;;Wago;1;stk;;;;2006-1681;Klemmen;500 V;25 A;;;7,5;96,3;32,9;;;

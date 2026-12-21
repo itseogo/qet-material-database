@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 419 items):**
+> **Direct download – complete database (all 527 items):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
 
@@ -38,10 +38,10 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Faber Kabel** | [`Faber_Kabel_all.csv`](data/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Telegärtner** | [`Telegaertner_all.csv`](data/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0.5 m – 10.0 m, pre-assembled) |
 
-#### `data/Klemmen/` (21 items)
+#### `data/Klemmen/` (129 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Wago** | [`Wago_all.csv`](data/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen`, `TOPJOB_S_Installationsetagenklemmen`, `TOPJOB_S_Trennklemmen` |
+| **Wago** | [`Wago_all.csv`](data/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grey/blue/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (end plates, jumpers, end stops) |
 
 #### `data/Schutzeinrichtung/` (17 items)
 | Manufacturer | Combined file | Individual series |
@@ -80,7 +80,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 419 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 527 Artikel):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
 
@@ -109,10 +109,10 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Faber Kabel** | [`Faber_Kabel_all.csv`](data/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (bis 300 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Telegärtner** | [`Telegaertner_all.csv`](data/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0,5 m – 10,0 m, fertig konfektioniert) |
 
-#### `data/Klemmen/` (21 Artikel)
+#### `data/Klemmen/` (129 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **Wago** | [`Wago_all.csv`](data/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen`, `TOPJOB_S_Installationsetagenklemmen`, `TOPJOB_S_Trennklemmen` |
+| **Wago** | [`Wago_all.csv`](data/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grau/blau/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (Abschlussplatten, Kammbrücker, Endklammern) |
 
 #### `data/Schutzeinrichtung/` (17 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |

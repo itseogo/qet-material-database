@@ -1,8 +1,13 @@
 ﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-NT/L/PE Installationsetagenklemme, 2,5 mm²;WAGO.2003-7641;Wago;2003-7641;;Wago;1;stk;;;;2003-7641;Klemmen;;;;;5,2;69;42,3;;;
-L/L Installationsetagenklemme, 2,5 mm²;WAGO.2003-7642;Wago;2003-7642;;Wago;1;stk;;;;2003-7642;Klemmen;;;;;5,2;69;42,3;;;
-L/L/PE Installationsetagenklemme, 2,5 mm²;WAGO.2003-7645;Wago;2003-7645;;Wago;1;stk;;;;2003-7645;Klemmen;;;;;5,2;69;42,3;;;
-NT/L/PE Installationsetagenklemme, 6 mm²;WAGO.2005-7641;Wago;2005-7641;;Wago;1;stk;;;;2005-7641;Klemmen;;;;;6,2;123,9;41,7;;;
-L/L Installationsetagenklemme, 6 mm²;WAGO.2005-7642;Wago;2005-7642;;Wago;1;stk;;;;2005-7642;Klemmen;;;;;6,2;123,9;41,7;;;
-L/L/PE Installationsetagenklemme, 6 mm²;WAGO.2005-7645;Wago;2005-7645;;Wago;1;stk;;;;2005-7645;Klemmen;;;;;6,2;123,9;41,7;;;
+NT/L/PE Installationsetagenklemme mit N-Trennschlitten, 2,5 mm², grau;WAGO.2003-7641;Wago;2003-7641;;Wago;1;stk;;;;2003-7641;Klemmen;400 V;32 A;;;5,2;96;42,3;;;
+L/L Installationsetagenklemme, 2,5 mm², grau;WAGO.2003-7642;Wago;2003-7642;;Wago;1;stk;;;;2003-7642;Klemmen;400 V;32 A;;;5,2;96;42,3;;;
+L/L/PE Installationsetagenklemme, 2,5 mm², grau;WAGO.2003-7645;Wago;2003-7645;;Wago;1;stk;;;;2003-7645;Klemmen;400 V;32 A;;;5,2;96;42,3;;;
+N/L/PE Installationsetagenklemme, 2,5 mm², grau;WAGO.2003-7646;Wago;2003-7646;;Wago;1;stk;;;;2003-7646;Klemmen;400 V;32 A;;;5,2;96;42,3;;;
+N/L Installationsetagenklemme, 2,5 mm², grau;WAGO.2003-7649;Wago;2003-7649;;Wago;1;stk;;;;2003-7649;Klemmen;400 V;32 A;;;5,2;96;42,3;;;
+N/L/PE Installationsetagenklemme (Basisklemme), 2,5 mm², grau;WAGO.2003-6640;Wago;2003-6640;;Wago;1;stk;;;;2003-6640;Klemmen;400 V;32 A;;;5,2;96;42,3;;;
+NT/L/PE Installationsetagenklemme mit N-Trennschlitten, 4/6 mm², grau;WAGO.2005-7641;Wago;2005-7641;;Wago;1;stk;;;;2005-7641;Klemmen;400 V;36 A;;;6,2;123,9;41,7;;;
+L/L Installationsetagenklemme, 4/6 mm², grau;WAGO.2005-7642;Wago;2005-7642;;Wago;1;stk;;;;2005-7642;Klemmen;400 V;36 A;;;6,2;123,9;41,7;;;
+L/L/PE Installationsetagenklemme, 4/6 mm², grau;WAGO.2005-7645;Wago;2005-7645;;Wago;1;stk;;;;2005-7645;Klemmen;400 V;36 A;;;6,2;123,9;41,7;;;
+N/L/PE Installationsetagenklemme, 4/6 mm², grau;WAGO.2005-7646;Wago;2005-7646;;Wago;1;stk;;;;2005-7646;Klemmen;400 V;36 A;;;6,2;123,9;41,7;;;
+N/L Installationsetagenklemme, 4/6 mm², grau;WAGO.2005-7649;Wago;2005-7649;;Wago;1;stk;;;;2005-7649;Klemmen;400 V;36 A;;;6,2;123,9;41,7;;;

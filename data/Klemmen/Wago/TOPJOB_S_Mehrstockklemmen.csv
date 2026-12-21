@@ -1,0 +1,8 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Doppelstock-Durchgangsklemme L/L, 2,5 mm², grau;WAGO.2002-2201;Wago;2002-2201;;Wago;1;stk;;;;2002-2201;Klemmen;500 V;24 A;;;5,2;69,7;51,7;;;
+Doppelstock-Durchgangsklemme N/N, 2,5 mm², blau;WAGO.2002-2204;Wago;2002-2204;;Wago;1;stk;;;;2002-2204;Klemmen;500 V;24 A;;;5,2;69,7;51,7;;;
+Doppelstock-Schutzleiterklemme (PE), 2,5 mm², grün-gelb;WAGO.2002-2207;Wago;2002-2207;;Wago;1;stk;;;;2002-2207;Klemmen;;;;;5,2;69,7;51,7;;;
+Doppelstock-Durchgangsklemme L/L mit Beschriftungsträger, 2,5 mm², grau;WAGO.2002-2231;Wago;2002-2231;;Wago;1;stk;;;;2002-2231;Klemmen;500 V;24 A;;;5,2;69,7;61,8;;;
+Dreistock-Durchgangsklemme L/L/L, 2,5 mm², grau;WAGO.2002-3201;Wago;2002-3201;;Wago;1;stk;;;;2002-3201;Klemmen;500 V;24 A;;;5,2;93,3;69,5;;;
+Dreistock-Schutzleiterklemme (PE), 2,5 mm², grün-gelb;WAGO.2002-3207;Wago;2002-3207;;Wago;1;stk;;;;2002-3207;Klemmen;;;;;5,2;93,3;69,5;;;
