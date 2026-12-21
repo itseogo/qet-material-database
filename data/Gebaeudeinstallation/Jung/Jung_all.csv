@@ -1,25 +1,25 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Unterputz-Aus-/Wechselschalter-Einsatz 506 U;JUNG.506U;Jung;506 U;;Jung;1;stk;;;;506 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;
-Unterputz-Serienschalter-Einsatz 505 U;JUNG.505U;Jung;505 U;;Jung;1;stk;;;;505 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;
-Unterputz-Kreuzschalter-Einsatz 507 U;JUNG.507U;Jung;507 U;;Jung;1;stk;;;;507 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;
-Unterputz-Doppelwechselschalter-Einsatz 509 U;JUNG.509U;Jung;509 U;;Jung;1;stk;;;;509 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;
-Unterputz-Taster-Einsatz (1 Schließer) 531 U;JUNG.531U;Jung;531 U;;Jung;1;stk;;;;531 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;
-Unterputz-Jalousieschalter-Einsatz 509 VU;JUNG.509VU;Jung;509 VU;;Jung;1;stk;;;;509 VU;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;
-Unterputz-Jalousietaster-Einsatz 539 VU;JUNG.539VU;Jung;539 VU;;Jung;1;stk;;;;539 VU;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;
-SCHUKO-Steckdose A-Serie, Unterputz, alpinweiß;JUNG.A1520WW;Jung;A 1520 WW;;Jung;1;stk;;;;A 1520 WW;Gebäudeinstallation;250 V;16 A;;;55;55;30;;;;
-SCHUKO-Steckdose mit Klappdeckel A-Serie, Unterputz, alpinweiß;JUNG.A1520KLWW;Jung;A 1520 KL WW;;Jung;1;stk;;;;A 1520 KL WW;Gebäudeinstallation;250 V;16 A;;;55;55;30;;;;
-Wippe 1-fach A-Serie, alpinweiß;JUNG.A590WW;Jung;A 590 WW;;Jung;1;stk;;;;A 590 WW;Gebäudeinstallation;;;;;55;55;;;;;
-Serienwippe 2-fach A-Serie, alpinweiß;JUNG.A595WW;Jung;A 595 WW;;Jung;1;stk;;;;A 595 WW;Gebäudeinstallation;;;;;55;55;;;;;
-Abdeckrahmen 1-fach A-Serie, alpinweiß;JUNG.A581WW;Jung;A 581 WW;;Jung;1;stk;;;;A 581 WW;Gebäudeinstallation;;;;;80;80;10;;;;
-Abdeckrahmen 2-fach A-Serie, alpinweiß;JUNG.A582WW;Jung;A 582 WW;;Jung;1;stk;;;;A 582 WW;Gebäudeinstallation;;;;;80;151;10;;;;
-Abdeckrahmen 3-fach A-Serie, alpinweiß;JUNG.A583WW;Jung;A 583 WW;;Jung;1;stk;;;;A 583 WW;Gebäudeinstallation;;;;;80;222;10;;;;
-Abdeckrahmen 4-fach A-Serie, alpinweiß;JUNG.A584WW;Jung;A 584 WW;;Jung;1;stk;;;;A 584 WW;Gebäudeinstallation;;;;;80;293;10;;;;
-Aufputz-Aus-/Wechselschalter WG 800, IP44, grau;JUNG.806W;Jung;806 W;;Jung;1;stk;;;;806 W;Gebäudeinstallation;250 V;10 A;;;75;75;58;;;;
-Aufputz-Serienschalter WG 800, IP44, grau;JUNG.805W;Jung;805 W;;Jung;1;stk;;;;805 W;Gebäudeinstallation;250 V;10 A;;;75;75;58;;;;
-Aufputz-Kreuzschalter WG 800, IP44, grau;JUNG.807W;Jung;807 W;;Jung;1;stk;;;;807 W;Gebäudeinstallation;250 V;10 A;;;75;75;58;;;;
-Aufputz-Taster (1 Schließer) WG 800, IP44, grau;JUNG.831W;Jung;831 W;;Jung;1;stk;;;;831 W;Gebäudeinstallation;250 V;10 A;;;75;75;58;;;;
-Aufputz-SCHUKO-Steckdose 1-fach WG 800, IP44, mit Klappdeckel, grau;JUNG.820W;Jung;820 W;;Jung;1;stk;;;;820 W;Gebäudeinstallation;250 V;16 A;;;75;75;58;;;;
-Aufputz-SCHUKO-Steckdose 2-fach senkrecht WG 800, IP44, grau;JUNG.822W;Jung;822 W;;Jung;1;stk;;;;822 W;Gebäudeinstallation;250 V;16 A;;;75;151;58;;;;
-Aufputz-SCHUKO-Steckdose 2-fach waagerecht WG 800, IP44, grau;JUNG.8220W;Jung;8220 W;;Jung;1;stk;;;;8220 W;Gebäudeinstallation;250 V;16 A;;;151;75;58;;;;
-Aufputz-Kombination Aus-/Wechselschalter + SCHUKO-Steckdose WG 800, senkrecht, IP44;JUNG.876W;Jung;876 W;;Jung;1;stk;;;;876 W;Gebäudeinstallation;250 V;16 A;;;75;151;58;;;;
+Unterputz-Aus-/Wechselschalter-Einsatz 506 U;JUNG.506U;Jung;506 U;;Jung;1;stk;;;;506 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;4011377262706
+Unterputz-Serienschalter-Einsatz 505 U;JUNG.505U;Jung;505 U;;Jung;1;stk;;;;505 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;4011377261303
+Unterputz-Kreuzschalter-Einsatz 507 U;JUNG.507U;Jung;507 U;;Jung;1;stk;;;;507 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;4011377263307
+Unterputz-Doppelwechselschalter-Einsatz 509 U;JUNG.509U;Jung;509 U;;Jung;1;stk;;;;509 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;4011377263703
+Unterputz-Taster-Einsatz (1 Schließer) 531 U;JUNG.531U;Jung;531 U;;Jung;1;stk;;;;531 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;4011377272903
+Unterputz-Jalousieschalter-Einsatz 509 VU;JUNG.509VU;Jung;509 VU;;Jung;1;stk;;;;509 VU;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;4011377264007
+Unterputz-Jalousietaster-Einsatz 539 VU;JUNG.539VU;Jung;539 VU;;Jung;1;stk;;;;539 VU;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;4011377274808
+SCHUKO-Steckdose A-Serie, Unterputz, alpinweiß;JUNG.A1520WW;Jung;A 1520 WW;;Jung;1;stk;;;;A 1520 WW;Gebäudeinstallation;250 V;16 A;;;55;55;30;;;;4011377057487
+SCHUKO-Steckdose mit Klappdeckel A-Serie, Unterputz, alpinweiß;JUNG.A1520KLWW;Jung;A 1520 KL WW;;Jung;1;stk;;;;A 1520 KL WW;Gebäudeinstallation;250 V;16 A;;;55;55;30;;;;4011377059344
+Wippe 1-fach A-Serie, alpinweiß;JUNG.A590WW;Jung;A 590 WW;;Jung;1;stk;;;;A 590 WW;Gebäudeinstallation;;;;;55;55;;;;;4011377030459
+Serienwippe 2-fach A-Serie, alpinweiß;JUNG.A595WW;Jung;A 595 WW;;Jung;1;stk;;;;A 595 WW;Gebäudeinstallation;;;;;55;55;;;;;4011377031852
+Abdeckrahmen 1-fach A-Serie, alpinweiß;JUNG.A581WW;Jung;A 581 WW;;Jung;1;stk;;;;A 581 WW;Gebäudeinstallation;;;;;80;80;10;;;;4011377042452
+Abdeckrahmen 2-fach A-Serie, alpinweiß;JUNG.A582WW;Jung;A 582 WW;;Jung;1;stk;;;;A 582 WW;Gebäudeinstallation;;;;;80;151;10;;;;4011377042650
+Abdeckrahmen 3-fach A-Serie, alpinweiß;JUNG.A583WW;Jung;A 583 WW;;Jung;1;stk;;;;A 583 WW;Gebäudeinstallation;;;;;80;222;10;;;;4011377042858
+Abdeckrahmen 4-fach A-Serie, alpinweiß;JUNG.A584WW;Jung;A 584 WW;;Jung;1;stk;;;;A 584 WW;Gebäudeinstallation;;;;;80;293;10;;;;4011377043053
+Aufputz-Aus-/Wechselschalter WG 800, IP44, grau;JUNG.806W;Jung;806 W;;Jung;1;stk;;;;806 W;Gebäudeinstallation;250 V;10 A;;;75;75;58;;;;4011377655607
+Aufputz-Serienschalter WG 800, IP44, grau;JUNG.805W;Jung;805 W;;Jung;1;stk;;;;805 W;Gebäudeinstallation;250 V;10 A;;;75;75;58;;;;4011377655706
+Aufputz-Kreuzschalter WG 800, IP44, grau;JUNG.807W;Jung;807 W;;Jung;1;stk;;;;807 W;Gebäudeinstallation;250 V;10 A;;;75;75;58;;;;4011377655805
+Aufputz-Taster (1 Schließer) WG 800, IP44, grau;JUNG.831W;Jung;831 W;;Jung;1;stk;;;;831 W;Gebäudeinstallation;250 V;10 A;;;75;75;58;;;;4011377656802
+Aufputz-SCHUKO-Steckdose 1-fach WG 800, IP44, mit Klappdeckel, grau;JUNG.820W;Jung;820 W;;Jung;1;stk;;;;820 W;Gebäudeinstallation;250 V;16 A;;;75;75;58;;;;4011377657502
+Aufputz-SCHUKO-Steckdose 2-fach senkrecht WG 800, IP44, grau;JUNG.822W;Jung;822 W;;Jung;1;stk;;;;822 W;Gebäudeinstallation;250 V;16 A;;;75;151;58;;;;4011377657908
+Aufputz-SCHUKO-Steckdose 2-fach waagerecht WG 800, IP44, grau;JUNG.8220W;Jung;8220 W;;Jung;1;stk;;;;8220 W;Gebäudeinstallation;250 V;16 A;;;151;75;58;;;;4011377658004
+Aufputz-Kombination Aus-/Wechselschalter + SCHUKO-Steckdose WG 800, senkrecht, IP44;JUNG.876W;Jung;876 W;;Jung;1;stk;;;;876 W;Gebäudeinstallation;250 V;16 A;;;75;151;58;;;;4011377657700
