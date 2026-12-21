@@ -1,28 +1,76 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-2.0-or-later
 """
-Build combined QElectroTech material list CSV files from the granular
-data/<Category>/<Manufacturer>/<Series>.csv source files.
+Build combined QElectroTech material list CSV files (German + English) from the
+single-source granular data/<Category>/<Manufacturer>/<Series>.csv files.
 
-Generates:
+Generates (German):
   - data/<Category>/<Manufacturer>/<Manufacturer>_all.csv
   - data/<Category>/<Category>_all.csv
-  - qet_material_list.csv (all categories and manufacturers combined)
+  - qet_material_list.csv
 
-Also validates column counts (23 columns) and unique article numbers.
+Generates (English, with English headers, categories such as 'Cable', and 'pcs'):
+  - en/<EnglishCategory>/<Manufacturer>/<Series>.csv
+  - en/<EnglishCategory>/<Manufacturer>/<Manufacturer>_all.csv
+  - en/<EnglishCategory>/<EnglishCategory>_all.csv
+  - qet_material_list_en.csv
+
+Also validates column counts (23 columns), unique article numbers, and
+complete German -> English category mappings.
 """
 
 from pathlib import Path
+import shutil
 import sys
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data"
+EN_DIR = REPO_ROOT / "en"
 
-HEADER_LINES = [
+HEADER_LINES_DE = [
     "Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben",
     "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors",
 ]
+
+HEADER_LINES_EN = [
+    "Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors",
+    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors",
+]
+
 EXPECTED_COLS = 23
+COL_UNITY = 7
+COL_CATEGORY = 12
+
+DIR_TO_EN = {
+    "Gebaeudeinstallation": "Building_Installation",
+    "Kabel": "Cables",
+    "Klemmen": "Terminals",
+    "Relais": "Relays",
+    "Schuetze": "Contactors",
+    "Schutzeinrichtung": "Protection",
+    "Sensorik": "Sensors_Control",
+    "Stecker": "Connectors",
+    "Transformatoren": "Transformers",
+    "Umformer": "Signal_Conditioners",
+}
+
+CATEGORY_TO_EN = {
+    "Gebäudeinstallation": "Building Installation",
+    "Kabel": "Cable",
+    "Klemmen": "Terminals",
+    "Relais": "Relays",
+    "Schütze": "Contactors",
+    "Schutzeinrichtung": "Protection",
+    "Sensorik": "Sensors & Control",
+    "Stecker": "Connectors",
+    "Transformatoren": "Transformers",
+    "Umformer": "Signal Conditioners",
+}
+
+UNITY_TO_EN = {
+    "stk": "pcs",
+    "Stk": "pcs",
+}
 
 
 def read_series_rows(path: Path) -> list[str]:
@@ -40,24 +88,61 @@ def read_series_rows(path: Path) -> list[str]:
     return rows
 
 
-def write_csv(path: Path, rows: list[str]) -> None:
-    path.write_text("\n".join(HEADER_LINES + rows) + "\n", encoding="utf-8")
+def translate_row_to_en(row: str, source_path: Path) -> str:
+    cols = row.split(";")
+    cat = cols[COL_CATEGORY]
+    if cat in CATEGORY_TO_EN:
+        cols[COL_CATEGORY] = CATEGORY_TO_EN[cat]
+    elif cat:
+        print(
+            f"WARNING: unmapped category {cat!r} in {source_path.relative_to(REPO_ROOT)}",
+            file=sys.stderr,
+        )
+    unit = cols[COL_UNITY]
+    if unit in UNITY_TO_EN:
+        cols[COL_UNITY] = UNITY_TO_EN[unit]
+    return ";".join(cols)
+
+
+def write_csv(path: Path, rows: list[str], header_lines: list[str]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(header_lines + rows) + "\n", encoding="utf-8")
 
 
 def main() -> int:
-    all_rows: list[str] = []
+    if EN_DIR.exists():
+        shutil.rmtree(EN_DIR)
+    EN_DIR.mkdir(parents=True, exist_ok=True)
+
+    all_rows_de: list[str] = []
+    all_rows_en: list[str] = []
     seen_global: dict[str, Path] = {}
 
     for cat_dir in sorted(p for p in DATA_DIR.iterdir() if p.is_dir()):
-        cat_rows: list[str] = []
+        en_cat_name = DIR_TO_EN.get(cat_dir.name)
+        if not en_cat_name:
+            print(
+                f"WARNING: unmapped category folder {cat_dir.name!r}, using original name for en/",
+                file=sys.stderr,
+            )
+            en_cat_name = cat_dir.name
+        en_cat_dir = EN_DIR / en_cat_name
+
+        cat_rows_de: list[str] = []
+        cat_rows_en: list[str] = []
+
         for mfr_dir in sorted(p for p in cat_dir.iterdir() if p.is_dir()):
             mfr_all_name = f"{mfr_dir.name}_all.csv"
-            mfr_rows: list[str] = []
+            en_mfr_dir = en_cat_dir / mfr_dir.name
+            mfr_rows_de: list[str] = []
+            mfr_rows_en: list[str] = []
+
             for csv_file in sorted(mfr_dir.glob("*.csv")):
                 if csv_file.name == mfr_all_name:
                     continue
-                rows = read_series_rows(csv_file)
-                for row in rows:
+                rows_de = read_series_rows(csv_file)
+                rows_en: list[str] = []
+                for row in rows_de:
                     art = row.split(";")[1].strip()
                     if art:
                         if art in seen_global:
@@ -68,18 +153,27 @@ def main() -> int:
                             )
                         else:
                             seen_global[art] = csv_file
-                mfr_rows.extend(rows)
+                    rows_en.append(translate_row_to_en(row, csv_file))
 
-            if mfr_rows:
-                write_csv(mfr_dir / mfr_all_name, mfr_rows)
-                cat_rows.extend(mfr_rows)
+                write_csv(en_mfr_dir / csv_file.name, rows_en, HEADER_LINES_EN)
+                mfr_rows_de.extend(rows_de)
+                mfr_rows_en.extend(rows_en)
 
-        if cat_rows:
-            write_csv(cat_dir / f"{cat_dir.name}_all.csv", cat_rows)
-            all_rows.extend(cat_rows)
+            if mfr_rows_de:
+                write_csv(mfr_dir / mfr_all_name, mfr_rows_de, HEADER_LINES_DE)
+                write_csv(en_mfr_dir / mfr_all_name, mfr_rows_en, HEADER_LINES_EN)
+                cat_rows_de.extend(mfr_rows_de)
+                cat_rows_en.extend(mfr_rows_en)
 
-    write_csv(REPO_ROOT / "qet_material_list.csv", all_rows)
-    print(f"Built combined lists successfully: {len(all_rows)} total items.")
+        if cat_rows_de:
+            write_csv(cat_dir / f"{cat_dir.name}_all.csv", cat_rows_de, HEADER_LINES_DE)
+            write_csv(en_cat_dir / f"{en_cat_name}_all.csv", cat_rows_en, HEADER_LINES_EN)
+            all_rows_de.extend(cat_rows_de)
+            all_rows_en.extend(cat_rows_en)
+
+    write_csv(REPO_ROOT / "qet_material_list.csv", all_rows_de, HEADER_LINES_DE)
+    write_csv(REPO_ROOT / "qet_material_list_en.csv", all_rows_en, HEADER_LINES_EN)
+    print(f"Built combined DE + EN lists successfully: {len(all_rows_de)} total items.")
     return 0
 
 

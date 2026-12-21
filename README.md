@@ -9,116 +9,118 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 1,231 items):**
-> 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
+> **Direct download – complete database (all 1,231 items, English categories):**
+> 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
+> *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
 
 ### Structure
 
-Every CSV file in this repository is ready to use directly in QElectroTech (either as your main materials list or via import in the Materials List manager). Download only what you need:
+Every CSV file in this repository is ready to use directly in QElectroTech (either as your main materials list or via import in the Materials List manager). All files are available with **English** (`en/` & `qet_material_list_en.csv`) and **German** (`data/` & `qet_material_list.csv`) categories and headers, automatically generated from a single source:
 
 1. **Complete database (all categories & manufacturers):**
-   - [`qet_material_list.csv`](qet_material_list.csv)
-2. **Entire category (all manufacturers in one category):**
-   - [`data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv`](data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv)
-   - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
-   - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
-   - [`data/Relais/Relais_all.csv`](data/Relais/Relais_all.csv)
-   - [`data/Schuetze/Schuetze_all.csv`](data/Schuetze/Schuetze_all.csv)
-   - [`data/Schutzeinrichtung/Schutzeinrichtung_all.csv`](data/Schutzeinrichtung/Schutzeinrichtung_all.csv)
-   - [`data/Sensorik/Sensorik_all.csv`](data/Sensorik/Sensorik_all.csv)
-   - [`data/Stecker/Stecker_all.csv`](data/Stecker/Stecker_all.csv)
-   - [`data/Transformatoren/Transformatoren_all.csv`](data/Transformatoren/Transformatoren_all.csv)
-   - [`data/Umformer/Umformer_all.csv`](data/Umformer/Umformer_all.csv)
+   - [`qet_material_list_en.csv`](qet_material_list_en.csv) *(English categories)*
+   - [`qet_material_list.csv`](qet_material_list.csv) *(German categories)*
+2. **Entire category (all manufacturers in one category — English):**
+   - [`en/Building_Installation/Building_Installation_all.csv`](en/Building_Installation/Building_Installation_all.csv)
+   - [`en/Cables/Cables_all.csv`](en/Cables/Cables_all.csv)
+   - [`en/Connectors/Connectors_all.csv`](en/Connectors/Connectors_all.csv)
+   - [`en/Contactors/Contactors_all.csv`](en/Contactors/Contactors_all.csv)
+   - [`en/Protection/Protection_all.csv`](en/Protection/Protection_all.csv)
+   - [`en/Relays/Relays_all.csv`](en/Relays/Relays_all.csv)
+   - [`en/Sensors_Control/Sensors_Control_all.csv`](en/Sensors_Control/Sensors_Control_all.csv)
+   - [`en/Signal_Conditioners/Signal_Conditioners_all.csv`](en/Signal_Conditioners/Signal_Conditioners_all.csv)
+   - [`en/Terminals/Terminals_all.csv`](en/Terminals/Terminals_all.csv)
+   - [`en/Transformers/Transformers_all.csv`](en/Transformers/Transformers_all.csv)
 3. **Entire manufacturer within a category:**
-   - `data/<Category>/<Manufacturer>/<Manufacturer>_all.csv` (e.g. [`data/Kabel/Lapp/Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv))
+   - `en/<Category>/<Manufacturer>/<Manufacturer>_all.csv` (e.g. [`en/Cables/Lapp/Lapp_all.csv`](en/Cables/Lapp/Lapp_all.csv))
 4. **Individual product series:**
-   - `data/<Category>/<Manufacturer>/<Series>.csv` (e.g. [`data/Kabel/Lapp/NYM-J.csv`](data/Kabel/Lapp/NYM-J.csv), [`data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv`](data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv), [`data/Kabel/Telegaertner/Patchkabel_RJ45.csv`](data/Kabel/Telegaertner/Patchkabel_RJ45.csv))
+   - `en/<Category>/<Manufacturer>/<Series>.csv` (e.g. [`en/Cables/Lapp/NYM-J.csv`](en/Cables/Lapp/NYM-J.csv), [`en/Cables/Lapp/OELFLEX_CLASSIC_110_CY.csv`](en/Cables/Lapp/OELFLEX_CLASSIC_110_CY.csv), [`en/Cables/Telegaertner/Patchkabel_RJ45.csv`](en/Cables/Telegaertner/Patchkabel_RJ45.csv))
 
 ### Included Categories & Manufacturers
 
-#### `data/Gebaeudeinstallation/` (23 items)
+#### `en/Building_Installation/` (23 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Jung** | [`Jung_all.csv`](data/Gebaeudeinstallation/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (surface-mount IP44 switches & sockets), `A-Serie_Unterputz` (flush-mount inserts `505 U`–`539 VU`, `A 1520 WW`, rockers & frames) |
+| **Jung** | [`Jung_all.csv`](en/Building_Installation/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (surface-mount IP44 switches & sockets), `A-Serie_Unterputz` (flush-mount inserts `505 U`–`539 VU`, `A 1520 WW`, rockers & frames) |
 
-#### `data/Sensorik/` (24 items)
+#### `en/Sensors_Control/` (24 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Siemens** | [`Siemens_all.csv`](data/Sensorik/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm plastic pushbuttons, E-STOP, selector/key switches, indicator lights 24 V/230 V, contact & LED modules, enclosures) |
+| **Siemens** | [`Siemens_all.csv`](en/Sensors_Control/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm plastic pushbuttons, E-STOP, selector/key switches, indicator lights 24 V/230 V, contact & LED modules, enclosures) |
 
-#### `data/Stecker/` (69 items)
+#### `en/Connectors/` (69 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Bals** | [`Bals_all.csv`](data/Stecker/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A screw & QUICK-CONNECT) |
-| **Mennekes** | [`Mennekes_all.csv`](data/Stecker/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra screw / SafeCONTACT) |
-| **METZ CONNECT** | [`Metz_Connect_all.csv`](data/Stecker/Metz_Connect/Metz_Connect_all.csv) | `RJ45_Stecker_REG_Buchsen` (field-terminable Cat.6A RJ45 plugs, E-DAT/C6Amodul RJ45 jacks & REG/REGplus DIN-rail sockets) |
-| **PCE** | [`PCE_all.csv`](data/Stecker/PCE/PCE_all.csv) | `SCHUKO_CEE_Shark_PowerTwist` (Taurus2 SCHUKO, SHARK 16/32 A screw & Turbo Twist `tt`, POWER TWIST 63/125 A) |
-| **Walther-Werke** | [`Walther_all.csv`](data/Stecker/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO screw `SK` & spring-loaded `CC`, 63/125 A) |
+| **Bals** | [`Bals_all.csv`](en/Connectors/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A screw & QUICK-CONNECT) |
+| **Mennekes** | [`Mennekes_all.csv`](en/Connectors/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra screw / SafeCONTACT) |
+| **METZ CONNECT** | [`Metz_Connect_all.csv`](en/Connectors/Metz_Connect/Metz_Connect_all.csv) | `RJ45_Stecker_REG_Buchsen` (field-terminable Cat.6A RJ45 plugs, E-DAT/C6Amodul RJ45 jacks & REG/REGplus DIN-rail sockets) |
+| **PCE** | [`PCE_all.csv`](en/Connectors/PCE/PCE_all.csv) | `SCHUKO_CEE_Shark_PowerTwist` (Taurus2 SCHUKO, SHARK 16/32 A screw & Turbo Twist `tt`, POWER TWIST 63/125 A) |
+| **Walther-Werke** | [`Walther_all.csv`](en/Connectors/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO screw `SK` & spring-loaded `CC`, 63/125 A) |
 
-#### `data/Transformatoren/` (27 items)
+#### `en/Transformers/` (27 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Murrelektronik** | [`Murrelektronik_all.csv`](data/Transformatoren/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6.3 kVA), `MDT_Drehstrom_400V` (3-phase 1.5–10 kVA) |
+| **Murrelektronik** | [`Murrelektronik_all.csv`](en/Transformers/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6.3 kVA), `MDT_Drehstrom_400V` (3-phase 1.5–10 kVA) |
 
-#### `data/Umformer/` (31 items)
+#### `en/Signal_Conditioners/` (31 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Adamczewski** | [`Adamczewski_all.csv`](data/Umformer/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
-| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Umformer/Phoenix_Contact/Phoenix_Contact_all.csv) | `MINI_Analog_Pro_Trennverstaerker` (`MINI MCR-2` isolation amps, passive isolators, RTD/TC) |
-| **PR electronics** | [`PR_electronics_all.csv`](data/Umformer/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
-| **Wago** | [`Wago_all.csv`](data/Umformer/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` isolation amps, passive isolators, RTD/TC/freq/current) |
+| **Adamczewski** | [`Adamczewski_all.csv`](en/Signal_Conditioners/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
+| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Signal_Conditioners/Phoenix_Contact/Phoenix_Contact_all.csv) | `MINI_Analog_Pro_Trennverstaerker` (`MINI MCR-2` isolation amps, passive isolators, RTD/TC) |
+| **PR electronics** | [`PR_electronics_all.csv`](en/Signal_Conditioners/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
+| **Wago** | [`Wago_all.csv`](en/Signal_Conditioners/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` isolation amps, passive isolators, RTD/TC/freq/current) |
 
-#### `data/Kabel/` (381 items)
+#### `en/Cables/` (381 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Lapp** | [`Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (up to 240 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
-| **Helukabel** | [`Helukabel_all.csv`](data/Kabel/Helukabel/Helukabel_all.csv) | `NYM-J`, `NYY-J`, `JZ-500_OZ-500`, `Y-CY-JZ_Y-CY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `Cat7_Verlegekabel` |
-| **Faber Kabel** | [`Faber_Kabel_all.csv`](data/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
-| **Telegärtner** | [`Telegaertner_all.csv`](data/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0.5 m – 10.0 m, pre-assembled) |
+| **Lapp** | [`Lapp_all.csv`](en/Cables/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (up to 240 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Helukabel** | [`Helukabel_all.csv`](en/Cables/Helukabel/Helukabel_all.csv) | `NYM-J`, `NYY-J`, `JZ-500_OZ-500`, `Y-CY-JZ_Y-CY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `Cat7_Verlegekabel` |
+| **Faber Kabel** | [`Faber_Kabel_all.csv`](en/Cables/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Telegärtner** | [`Telegaertner_all.csv`](en/Cables/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0.5 m – 10.0 m, pre-assembled) |
 
-#### `data/Klemmen/` (293 items)
+#### `en/Terminals/` (293 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Wago** | [`Wago_all.csv`](data/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grey/blue/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (end plates, jumpers, end stops) |
-| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Klemmen/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grey/blue/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX) |
-| **Weidmüller** | [`Weidmueller_all.csv`](data/Klemmen/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, beige/blue/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
+| **Wago** | [`Wago_all.csv`](en/Terminals/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grey/blue/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (end plates, jumpers, end stops) |
+| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Terminals/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grey/blue/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX) |
+| **Weidmüller** | [`Weidmueller_all.csv`](en/Terminals/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, beige/blue/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
 
-#### `data/Relais/` (42 items)
+#### `en/Relays/` (42 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Eaton** | [`Eaton_all.csv`](data/Relais/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (impulse relays `Z-S`, installation relays `Z-R`, staircase timer `TLE`, multifunction timers `ETR2`/`ETR4`) |
-| **Eltako** | [`Eltako_all.csv`](data/Relais/Eltako/Eltako_all.csv) | `Eltako_Reiheneinbau_Relais` (`ES12` impulse switches, `TLZ12` staircase timers, `MFZ12` multifunction timers, `ER12` relays) |
-| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Relais/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 CO & 4 CO, 24 V DC & 230 V AC, with & without manual test button) |
-| **Siemens** | [`Siemens_all.csv`](data/Relais/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4` impulse & switching relays, `7LF45` digital time switches, `3RP25` multifunction timers screw & spring-loaded) |
-| **Wago** | [`Wago_all.csv`](data/Relais/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Series 788 2 CO & Series 858 4 CO, 24 V & 230 V, with & without manual override) |
+| **Eaton** | [`Eaton_all.csv`](en/Relays/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (impulse relays `Z-S`, installation relays `Z-R`, staircase timer `TLE`, multifunction timers `ETR2`/`ETR4`) |
+| **Eltako** | [`Eltako_all.csv`](en/Relays/Eltako/Eltako_all.csv) | `Eltako_Reiheneinbau_Relais` (`ES12` impulse switches, `TLZ12` staircase timers, `MFZ12` multifunction timers, `ER12` relays) |
+| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Relays/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 CO & 4 CO, 24 V DC & 230 V AC, with & without manual test button) |
+| **Siemens** | [`Siemens_all.csv`](en/Relays/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4` impulse & switching relays, `7LF45` digital time switches, `3RP25` multifunction timers screw & spring-loaded) |
+| **Wago** | [`Wago_all.csv`](en/Relays/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Series 788 2 CO & Series 858 4 CO, 24 V & 230 V, with & without manual override) |
 
-#### `data/Schuetze/` (80 items)
+#### `en/Contactors/` (80 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Siemens** | [`Siemens_all.csv`](data/Schuetze/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC / 20–33 V AC/DC, screw & spring-loaded) |
-| **Eaton** | [`Eaton_all.csv`](data/Schuetze/Eaton/Eaton_all.csv) | `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC / RDC24, screw & Push-in / spring-loaded) |
+| **Siemens** | [`Siemens_all.csv`](en/Contactors/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC / 20–33 V AC/DC, screw & spring-loaded) |
+| **Eaton** | [`Eaton_all.csv`](en/Contactors/Eaton/Eaton_all.csv) | `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC / RDC24, screw & Push-in / spring-loaded) |
 
-#### `data/Schutzeinrichtung/` (261 items)
+#### `en/Protection/` (261 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **ABB** | [`ABB_all.csv`](data/Schutzeinrichtung/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `SLS-Schalter_S751` (S751/3-E25–E63, 40 mm busbar) |
-| **DEHN** | [`DEHN_all.csv`](data/Schutzeinrichtung/DEHN/DEHN_all.csv) | `Ueberspannungsschutz_Typ1_2_3` (DEHNshield ZP / DSH, DEHNventil M/M2, DEHNguard M, DEHNrail M, DEHNflex M) |
-| **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 screw & Push-in, PKZM4 up to 65 A), `FI-LS_PXK`, `FI-Schalter_PXF` |
-| **Hager** | [`Hager_all.csv`](data/Schutzeinrichtung/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `SLS-Schalter_HTS_HTN` (HTS 40 mm busbar & HTN DIN rail, E25–E63) |
-| **Legrand** | [`Legrand_all.csv`](data/Schutzeinrichtung/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63) |
-| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A) |
+| **ABB** | [`ABB_all.csv`](en/Protection/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `SLS-Schalter_S751` (S751/3-E25–E63, 40 mm busbar) |
+| **DEHN** | [`DEHN_all.csv`](en/Protection/DEHN/DEHN_all.csv) | `Ueberspannungsschutz_Typ1_2_3` (DEHNshield ZP / DSH, DEHNventil M/M2, DEHNguard M, DEHNrail M, DEHNflex M) |
+| **Eaton** | [`Eaton_all.csv`](en/Protection/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 screw & Push-in, PKZM4 up to 65 A), `FI-LS_PXK`, `FI-Schalter_PXF` |
+| **Hager** | [`Hager_all.csv`](en/Protection/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `SLS-Schalter_HTS_HTN` (HTS 40 mm busbar & HTN DIN rail, E25–E63) |
+| **Legrand** | [`Legrand_all.csv`](en/Protection/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63) |
+| **Siemens** | [`Siemens_all.csv`](en/Protection/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A) |
 
 ### Usage in QElectroTech
 
 1. Download the desired CSV file via GitHub (**Raw → Save link as…**).
 2. In QElectroTech, go to **Settings → General → Collections → Materials list file** and select the file (or import it into your existing materials list).
-3. To use the unified material and cable list, also enable **Use the materials list file for cable types** (category `Kabel`).
-4. For cables, the **`width` (`Breite [mm]`)** column stores the approximate outer diameter in mm (for duplex cables, `width` × `height`) for cable gland and cable entry tables.
+3. To use the unified material and cable list, also enable **Use the materials list file for cable types** (default category `Cable` for `qet_material_list_en.csv` / `en/`, or `Kabel` for German files).
+4. For cables, the **`width` (`Width [mm]`)** column stores the approximate outer diameter in mm (for duplex cables, `width` × `height`) for cable gland and cable entry tables.
 
 ### Contributing
 
-Always add or edit items in the individual series file under `data/<Category>/<Manufacturer>/<Series>.csv`, then run the build script to automatically regenerate and validate all combined files (`*_all.csv` and `qet_material_list.csv`):
+Always add or edit items in the single-source series file under `data/<Category>/<Manufacturer>/<Series>.csv`, then run the build script to automatically regenerate and validate all combined German **and** English files (`data/*_all.csv`, `en/**`, `qet_material_list.csv`, and `qet_material_list_en.csv`):
 
 ```bash
 python scripts/build_lists.py
@@ -140,8 +142,9 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 1.231 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 1.231 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
+> *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
 
 ### Aufbau
@@ -249,7 +252,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 
 ### Mitwirken
 
-Neue Artikel oder Serien bitte immer in die jeweilige Einzeldatei unter `data/<Kategorie>/<Hersteller>/<Serie>.csv` eintragen und anschließend das Build-Skript ausführen, damit alle Sammeldateien (`*_all.csv` und `qet_material_list.csv`) automatisch neu erzeugt und validiert werden:
+Neue Artikel oder Serien bitte immer in die jeweilige Einzeldatei unter `data/<Kategorie>/<Hersteller>/<Serie>.csv` eintragen und anschließend das Build-Skript ausführen, damit alle deutschen **und** englischen Sammeldateien (`data/*_all.csv`, `en/**`, `qet_material_list.csv` und `qet_material_list_en.csv`) automatisch neu erzeugt und validiert werden:
 
 ```bash
 python scripts/build_lists.py
