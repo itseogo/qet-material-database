@@ -1,47 +1,47 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Rittal AX Kompaktschaltschrank 300x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1033.000;Rittal;1033.000;;;1;stk;Kompaktschaltschrank;;;AX 1033.000;Mechanik;;;;;300;300;210;;;;
-Rittal AX Kompaktschaltschrank 380x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1031.000;Rittal;1031.000;;;1;stk;Kompaktschaltschrank;;;AX 1031.000;Mechanik;;;;;380;300;210;;;;
-Rittal AX Kompaktschaltschrank 300x400x210mm IP66 Stahlblech mit Montageplatte;RIT.1034.000;Rittal;1034.000;;;1;stk;Kompaktschaltschrank;;;AX 1034.000;Mechanik;;;;;300;400;210;;;;
-Rittal AX Kompaktschaltschrank 380x600x210mm IP66 Stahlblech mit Montageplatte;RIT.1038.000;Rittal;1038.000;;;1;stk;Kompaktschaltschrank;;;AX 1038.000;Mechanik;;;;;380;600;210;;;;
-Rittal AX Kompaktschaltschrank 400x500x210mm IP66 Stahlblech mit Montageplatte;RIT.1045.000;Rittal;1045.000;;;1;stk;Kompaktschaltschrank;;;AX 1045.000;Mechanik;;;;;400;500;210;;;;
-Rittal AX Kompaktschaltschrank 500x500x210mm IP66 Stahlblech mit Montageplatte;RIT.1050.000;Rittal;1050.000;;;1;stk;Kompaktschaltschrank;;;AX 1050.000;Mechanik;;;;;500;500;210;;;;
-Rittal AX Kompaktschaltschrank 500x500x300mm IP66 Stahlblech mit Montageplatte;RIT.1350.000;Rittal;1350.000;;;1;stk;Kompaktschaltschrank;;;AX 1350.000;Mechanik;;;;;500;500;300;;;;
-Rittal AX Kompaktschaltschrank 600x600x210mm IP66 Stahlblech mit Montageplatte;RIT.1060.000;Rittal;1060.000;;;1;stk;Kompaktschaltschrank;;;AX 1060.000;Mechanik;;;;;600;600;210;;;;
-Rittal AX Kompaktschaltschrank 600x760x210mm IP66 Stahlblech mit Montageplatte;RIT.1076.000;Rittal;1076.000;;;1;stk;Kompaktschaltschrank;;;AX 1076.000;Mechanik;;;;;600;760;210;;;;
-Rittal AX Kompaktschaltschrank 600x800x250mm IP66 Stahlblech mit Montageplatte;RIT.1058.000;Rittal;1058.000;;;1;stk;Kompaktschaltschrank;;;AX 1058.000;Mechanik;;;;;600;800;250;;;;
-Rittal AX Kompaktschaltschrank 800x1000x300mm IP66 Stahlblech mit Montageplatte;RIT.1180.000;Rittal;1180.000;;;1;stk;Kompaktschaltschrank;;;AX 1180.000;Mechanik;;;;;800;1000;300;;;;
-Rittal AX Kompaktschaltschrank 800x1200x300mm IP66 Stahlblech mit Montageplatte;RIT.1280.000;Rittal;1280.000;;;1;stk;Kompaktschaltschrank;;;AX 1280.000;Mechanik;;;;;800;1200;300;;;;
-Rittal KX Kleingehäuse Klemmenkasten 150x150x120mm IP66 Stahlblech;RIT.1500.000;Rittal;1500.000;;;1;stk;Kleingehäuse;;;KX 1500.000;Mechanik;;;;;150;150;120;;;;
-Rittal KX Kleingehäuse Klemmenkasten 200x200x120mm IP66 Stahlblech;RIT.1502.000;Rittal;1502.000;;;1;stk;Kleingehäuse;;;KX 1502.000;Mechanik;;;;;200;200;120;;;;
-Rittal KX Kleingehäuse Klemmenkasten 400x200x120mm IP66 Stahlblech;RIT.1504.000;Rittal;1504.000;;;1;stk;Kleingehäuse;;;KX 1504.000;Mechanik;;;;;400;200;120;;;;
-Rittal KX E-Box Kleingehäuse 200x300x120mm IP66 mit Tür und Montageplatte;RIT.1554.000;Rittal;1554.000;;;1;stk;Kleingehäuse;;;KX 1554.000;Mechanik;;;;;200;300;120;;;;
-Rittal KX E-Box Kleingehäuse 300x300x120mm IP66 mit Tür und Montageplatte;RIT.1555.000;Rittal;1555.000;;;1;stk;Kleingehäuse;;;KX 1555.000;Mechanik;;;;;300;300;120;;;;
-Rittal KX E-Box Kleingehäuse 300x400x120mm IP66 mit Tür und Montageplatte;RIT.1556.000;Rittal;1556.000;;;1;stk;Kleingehäuse;;;KX 1556.000;Mechanik;;;;;300;400;120;;;;
-Rittal KX Montageplatte 125x135mm verzinkt (für Gehäuse 150x150mm);RIT.1560.800;Rittal;1560.800;;;1;stk;Montageplatte;;;passend - KX 1500.000;Mechanik;;;;;125;135;2;;;;
-Rittal KX Montageplatte 175x185mm verzinkt (für Gehäuse 200x200mm);RIT.1562.800;Rittal;1562.800;;;1;stk;Montageplatte;;;passend - KX 1502.000;Mechanik;;;;;175;185;2;;;;
-Rittal KX Montageplatte 385x175mm verzinkt (für Gehäuse 400x200mm);RIT.1564.800;Rittal;1564.800;;;1;stk;Montageplatte;;;passend - KX 1504.000;Mechanik;;;;;385;175;2;;;;
-Rittal AX Montageplatte 250x275mm verzinkt (für Schrank 300x300mm);RIT.5051.368;Rittal;5051.368;;;1;stk;Montageplatte;;;passend - AX 1033.000;Mechanik;;;;;250;275;2;;;;
-Rittal AX Montageplatte 330x275mm verzinkt (für Schrank 380x300mm);RIT.5051.370;Rittal;5051.370;;;1;stk;Montageplatte;;;passend - AX 1031.000;Mechanik;;;;;330;275;2;;;;
-Rittal AX Montageplatte 250x375mm verzinkt (für Schrank 300x400mm);RIT.5051.369;Rittal;5051.369;;;1;stk;Montageplatte;;;passend - AX 1034.000;Mechanik;;;;;250;375;2;;;;
-Rittal AX Montageplatte 330x575mm verzinkt (für Schrank 380x600mm);RIT.5051.374;Rittal;5051.374;;;1;stk;Montageplatte;;;passend - AX 1038.000;Mechanik;;;;;330;575;2.5;;;;
+Rittal AX Kompaktschaltschrank 300x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1033.000;Rittal;1033.000;;;1;stk;Kompaktschaltschrank;;;AX 1033.000;Mechanik;;;;;300;300;210;;;;4028177813458
+Rittal AX Kompaktschaltschrank 380x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1031.000;Rittal;1031.000;;;1;stk;Kompaktschaltschrank;;;AX 1031.000;Mechanik;;;;;380;300;210;;;;4028177813434
+Rittal AX Kompaktschaltschrank 300x400x210mm IP66 Stahlblech mit Montageplatte;RIT.1034.000;Rittal;1034.000;;;1;stk;Kompaktschaltschrank;;;AX 1034.000;Mechanik;;;;;300;400;210;;;;4028177813441
+Rittal AX Kompaktschaltschrank 380x600x210mm IP66 Stahlblech mit Montageplatte;RIT.1038.000;Rittal;1038.000;;;1;stk;Kompaktschaltschrank;;;AX 1038.000;Mechanik;;;;;380;600;210;;;;4028177813410
+Rittal AX Kompaktschaltschrank 400x500x210mm IP66 Stahlblech mit Montageplatte;RIT.1045.000;Rittal;1045.000;;;1;stk;Kompaktschaltschrank;;;AX 1045.000;Mechanik;;;;;400;500;210;;;;4028177813403
+Rittal AX Kompaktschaltschrank 500x500x210mm IP66 Stahlblech mit Montageplatte;RIT.1050.000;Rittal;1050.000;;;1;stk;Kompaktschaltschrank;;;AX 1050.000;Mechanik;;;;;500;500;210;;;;4028177813397
+Rittal AX Kompaktschaltschrank 500x500x300mm IP66 Stahlblech mit Montageplatte;RIT.1350.000;Rittal;1350.000;;;1;stk;Kompaktschaltschrank;;;AX 1350.000;Mechanik;;;;;500;500;300;;;;4028177813281
+Rittal AX Kompaktschaltschrank 600x600x210mm IP66 Stahlblech mit Montageplatte;RIT.1060.000;Rittal;1060.000;;;1;stk;Kompaktschaltschrank;;;AX 1060.000;Mechanik;;;;;600;600;210;;;;4028177813373
+Rittal AX Kompaktschaltschrank 600x760x210mm IP66 Stahlblech mit Montageplatte;RIT.1076.000;Rittal;1076.000;;;1;stk;Kompaktschaltschrank;;;AX 1076.000;Mechanik;;;;;600;760;210;;;;4028177813366
+Rittal AX Kompaktschaltschrank 600x800x250mm IP66 Stahlblech mit Montageplatte;RIT.1058.000;Rittal;1058.000;;;1;stk;Kompaktschaltschrank;;;AX 1058.000;Mechanik;;;;;600;800;250;;;;4028177813311
+Rittal AX Kompaktschaltschrank 800x1000x300mm IP66 Stahlblech mit Montageplatte;RIT.1180.000;Rittal;1180.000;;;1;stk;Kompaktschaltschrank;;;AX 1180.000;Mechanik;;;;;800;1000;300;;;;4028177813243
+Rittal AX Kompaktschaltschrank 800x1200x300mm IP66 Stahlblech mit Montageplatte;RIT.1280.000;Rittal;1280.000;;;1;stk;Kompaktschaltschrank;;;AX 1280.000;Mechanik;;;;;800;1200;300;;;;4028177813236
+Rittal KX Kleingehäuse Klemmenkasten 150x150x120mm IP66 Stahlblech;RIT.1500.000;Rittal;1500.000;;;1;stk;Kleingehäuse;;;KX 1500.000;Mechanik;;;;;150;150;120;;;;4028177816145
+Rittal KX Kleingehäuse Klemmenkasten 200x200x120mm IP66 Stahlblech;RIT.1502.000;Rittal;1502.000;;;1;stk;Kleingehäuse;;;KX 1502.000;Mechanik;;;;;200;200;120;;;;4028177816169
+Rittal KX Kleingehäuse Klemmenkasten 400x200x120mm IP66 Stahlblech;RIT.1504.000;Rittal;1504.000;;;1;stk;Kleingehäuse;;;KX 1504.000;Mechanik;;;;;400;200;120;;;;4028177816183
+Rittal KX E-Box Kleingehäuse 200x300x120mm IP66 mit Tür und Montageplatte;RIT.1554.000;Rittal;1554.000;;;1;stk;Kleingehäuse;;;KX 1554.000;Mechanik;;;;;200;300;120;;;;4028177816565
+Rittal KX E-Box Kleingehäuse 300x300x120mm IP66 mit Tür und Montageplatte;RIT.1555.000;Rittal;1555.000;;;1;stk;Kleingehäuse;;;KX 1555.000;Mechanik;;;;;300;300;120;;;;4028177816572
+Rittal KX E-Box Kleingehäuse 300x400x120mm IP66 mit Tür und Montageplatte;RIT.1556.000;Rittal;1556.000;;;1;stk;Kleingehäuse;;;KX 1556.000;Mechanik;;;;;300;400;120;;;;4028177816589
+Rittal KX Montageplatte 125x135mm verzinkt (für Gehäuse 150x150mm);RIT.1560.800;Rittal;1560.800;;;1;stk;Montageplatte;;;passend - KX 1500.000;Mechanik;;;;;125;135;2;;;;4028177925151
+Rittal KX Montageplatte 175x185mm verzinkt (für Gehäuse 200x200mm);RIT.1562.800;Rittal;1562.800;;;1;stk;Montageplatte;;;passend - KX 1502.000;Mechanik;;;;;175;185;2;;;;4028177925335
+Rittal KX Montageplatte 385x175mm verzinkt (für Gehäuse 400x200mm);RIT.1564.800;Rittal;1564.800;;;1;stk;Montageplatte;;;passend - KX 1504.000;Mechanik;;;;;385;175;2;;;;4028177925373
+Rittal AX Montageplatte 250x275mm verzinkt (für Schrank 300x300mm);RIT.5051.368;Rittal;5051.368;;;1;stk;Montageplatte;;;passend - AX 1033.000;Mechanik;;;;;250;275;2;;;;4028177949454
+Rittal AX Montageplatte 330x275mm verzinkt (für Schrank 380x300mm);RIT.5051.370;Rittal;5051.370;;;1;stk;Montageplatte;;;passend - AX 1031.000;Mechanik;;;;;330;275;2;;;;4028177923140
+Rittal AX Montageplatte 250x375mm verzinkt (für Schrank 300x400mm);RIT.5051.369;Rittal;5051.369;;;1;stk;Montageplatte;;;passend - AX 1034.000;Mechanik;;;;;250;375;2;;;;4028177949461
+Rittal AX Montageplatte 330x575mm verzinkt (für Schrank 380x600mm);RIT.5051.374;Rittal;5051.374;;;1;stk;Montageplatte;;;passend - AX 1038.000;Mechanik;;;;;330;575;2.5;;;;4028177949515
 Rittal AX Montageplatte 350x475mm verzinkt (für Schrank 400x500mm);RIT.5051.372;Rittal;5051.372;;;1;stk;Montageplatte;;;passend - AX 1045.000;Mechanik;;;;;350;475;2;;;;
-Rittal AX Montageplatte 450x475mm verzinkt (für Schrank 500x500mm);RIT.5051.375;Rittal;5051.375;;;1;stk;Montageplatte;;;passend - AX 1050.000 / 1350.000;Mechanik;;;;;450;475;2.5;;;;
-Rittal AX Montageplatte 550x575mm verzinkt (für Schrank 600x600mm);RIT.5051.378;Rittal;5051.378;;;1;stk;Montageplatte;;;passend - AX 1060.000;Mechanik;;;;;550;575;2.5;;;;
-Rittal AX Montageplatte 550x735mm verzinkt (für Schrank 600x760mm);RIT.5051.379;Rittal;5051.379;;;1;stk;Montageplatte;;;passend - AX 1076.000;Mechanik;;;;;550;735;2.5;;;;
-Rittal AX Montageplatte 545x775mm verzinkt (für Schrank 600x800mm);RIT.5051.382;Rittal;5051.382;;;1;stk;Montageplatte;;;passend - AX 1058.000;Mechanik;;;;;545;775;2.5;;;;
-Rittal AX Montageplatte 745x975mm verzinkt (für Schrank 800x1000mm);RIT.5051.386;Rittal;5051.386;;;1;stk;Montageplatte;;;passend - AX 1180.000;Mechanik;;;;;745;975;2.5;;;;
-Rittal AX Montageplatte 745x1175mm verzinkt (für Schrank 800x1200mm);RIT.5051.387;Rittal;5051.387;;;1;stk;Montageplatte;;;passend - AX 1280.000;Mechanik;;;;;745;1175;2.5;;;;
-Rittal VX25 Montageplatte 499x1896mm verzinkt (für Schrank 600x2000mm);RIT.5051.037;Rittal;5051.037;;;1;stk;Montageplatte;;;passend - VX 8605.000 / 8606.000;Mechanik;;;;;499;1896;3;;;;
-Rittal VX25 Montageplatte 699x1896mm verzinkt (für Schrank 800x2000mm);RIT.5051.043;Rittal;5051.043;;;1;stk;Montageplatte;;;passend - VX 8805.000 / 8806.000 / 8808.000;Mechanik;;;;;699;1896;3;;;;
-Rittal VX25 Montageplatte 899x1896mm verzinkt (für Schrank 1000x2000mm);RIT.5051.024;Rittal;5051.024;;;1;stk;Montageplatte;;;passend - VX 8005.000 / 8006.000;Mechanik;;;;;899;1896;3;;;;
-Rittal VX25 Montageplatte 1099x1896mm verzinkt (für Schrank 1200x2000mm);RIT.5051.029;Rittal;5051.029;;;1;stk;Montageplatte;;;passend - VX 8206.000 / 8208.000;Mechanik;;;;;1099;1896;3;;;;
-Rittal VX25 Anreih-Schaltschrank 600x2000x500mm 1-türig IP55 mit Montageplatte;RIT.8605.000;Rittal;8605.000;;;1;stk;Schaltschrank;;;VX 8605.000;Mechanik;;;;;600;2000;500;;;;
-Rittal VX25 Anreih-Schaltschrank 600x2000x600mm 1-türig IP55 mit Montageplatte;RIT.8606.000;Rittal;8606.000;;;1;stk;Schaltschrank;;;VX 8606.000;Mechanik;;;;;600;2000;600;;;;
-Rittal VX25 Anreih-Schaltschrank 800x2000x500mm 1-türig IP55 mit Montageplatte;RIT.8805.000;Rittal;8805.000;;;1;stk;Schaltschrank;;;VX 8805.000;Mechanik;;;;;800;2000;500;;;;
-Rittal VX25 Anreih-Schaltschrank 800x2000x600mm 1-türig IP55 mit Montageplatte;RIT.8806.000;Rittal;8806.000;;;1;stk;Schaltschrank;;;VX 8806.000;Mechanik;;;;;800;2000;600;;;;
-Rittal VX25 Anreih-Schaltschrank 800x2000x800mm 1-türig IP55 mit Montageplatte;RIT.8808.000;Rittal;8808.000;;;1;stk;Schaltschrank;;;VX 8808.000;Mechanik;;;;;800;2000;800;;;;
-Rittal VX25 Anreih-Schaltschrank 1000x2000x500mm 2-türig IP55 mit Montageplatte;RIT.8005.000;Rittal;8005.000;;;1;stk;Schaltschrank;;;VX 8005.000;Mechanik;;;;;1000;2000;500;;;;
-Rittal VX25 Anreih-Schaltschrank 1000x2000x600mm 2-türig IP55 mit Montageplatte;RIT.8006.000;Rittal;8006.000;;;1;stk;Schaltschrank;;;VX 8006.000;Mechanik;;;;;1000;2000;600;;;;
-Rittal VX25 Anreih-Schaltschrank 1200x2000x600mm 2-türig IP55 mit Montageplatte;RIT.8206.000;Rittal;8206.000;;;1;stk;Schaltschrank;;;VX 8206.000;Mechanik;;;;;1200;2000;600;;;;
-Rittal VX25 Anreih-Schaltschrank 1200x2000x800mm 2-türig IP55 mit Montageplatte;RIT.8208.000;Rittal;8208.000;;;1;stk;Schaltschrank;;;VX 8208.000;Mechanik;;;;;1200;2000;800;;;;
+Rittal AX Montageplatte 450x475mm verzinkt (für Schrank 500x500mm);RIT.5051.375;Rittal;5051.375;;;1;stk;Montageplatte;;;passend - AX 1050.000 / 1350.000;Mechanik;;;;;450;475;2.5;;;;4028177949522
+Rittal AX Montageplatte 550x575mm verzinkt (für Schrank 600x600mm);RIT.5051.378;Rittal;5051.378;;;1;stk;Montageplatte;;;passend - AX 1060.000;Mechanik;;;;;550;575;2.5;;;;4028177949553
+Rittal AX Montageplatte 550x735mm verzinkt (für Schrank 600x760mm);RIT.5051.379;Rittal;5051.379;;;1;stk;Montageplatte;;;passend - AX 1076.000;Mechanik;;;;;550;735;2.5;;;;4028177949560
+Rittal AX Montageplatte 545x775mm verzinkt (für Schrank 600x800mm);RIT.5051.382;Rittal;5051.382;;;1;stk;Montageplatte;;;passend - AX 1058.000;Mechanik;;;;;545;775;2.5;;;;4028177949591
+Rittal AX Montageplatte 745x975mm verzinkt (für Schrank 800x1000mm);RIT.5051.386;Rittal;5051.386;;;1;stk;Montageplatte;;;passend - AX 1180.000;Mechanik;;;;;745;975;2.5;;;;4028177949638
+Rittal AX Montageplatte 745x1175mm verzinkt (für Schrank 800x1200mm);RIT.5051.387;Rittal;5051.387;;;1;stk;Montageplatte;;;passend - AX 1280.000;Mechanik;;;;;745;1175;2.5;;;;4028177949645
+Rittal VX25 Montageplatte 499x1896mm verzinkt (für Schrank 600x2000mm);RIT.5051.037;Rittal;5051.037;;;1;stk;Montageplatte;;;passend - VX 8605.000 / 8606.000;Mechanik;;;;;499;1896;3;;;;4028177928237
+Rittal VX25 Montageplatte 699x1896mm verzinkt (für Schrank 800x2000mm);RIT.5051.043;Rittal;5051.043;;;1;stk;Montageplatte;;;passend - VX 8805.000 / 8806.000 / 8808.000;Mechanik;;;;;699;1896;3;;;;4028177928176
+Rittal VX25 Montageplatte 899x1896mm verzinkt (für Schrank 1000x2000mm);RIT.5051.024;Rittal;5051.024;;;1;stk;Montageplatte;;;passend - VX 8005.000 / 8006.000;Mechanik;;;;;899;1896;3;;;;4028177928367
+Rittal VX25 Montageplatte 1099x1896mm verzinkt (für Schrank 1200x2000mm);RIT.5051.029;Rittal;5051.029;;;1;stk;Montageplatte;;;passend - VX 8206.000 / 8208.000;Mechanik;;;;;1099;1896;3;;;;4028177928312
+Rittal VX25 Anreih-Schaltschrank 600x2000x500mm 1-türig IP55 mit Montageplatte;RIT.8605.000;Rittal;8605.000;;;1;stk;Schaltschrank;;;VX 8605.000;Mechanik;;;;;600;2000;500;;;;4028177813724
+Rittal VX25 Anreih-Schaltschrank 600x2000x600mm 1-türig IP55 mit Montageplatte;RIT.8606.000;Rittal;8606.000;;;1;stk;Schaltschrank;;;VX 8606.000;Mechanik;;;;;600;2000;600;;;;4028177813731
+Rittal VX25 Anreih-Schaltschrank 800x2000x500mm 1-türig IP55 mit Montageplatte;RIT.8805.000;Rittal;8805.000;;;1;stk;Schaltschrank;;;VX 8805.000;Mechanik;;;;;800;2000;500;;;;4028177813830
+Rittal VX25 Anreih-Schaltschrank 800x2000x600mm 1-türig IP55 mit Montageplatte;RIT.8806.000;Rittal;8806.000;;;1;stk;Schaltschrank;;;VX 8806.000;Mechanik;;;;;800;2000;600;;;;4028177813847
+Rittal VX25 Anreih-Schaltschrank 800x2000x800mm 1-türig IP55 mit Montageplatte;RIT.8808.000;Rittal;8808.000;;;1;stk;Schaltschrank;;;VX 8808.000;Mechanik;;;;;800;2000;800;;;;4028177813854
+Rittal VX25 Anreih-Schaltschrank 1000x2000x500mm 2-türig IP55 mit Montageplatte;RIT.8005.000;Rittal;8005.000;;;1;stk;Schaltschrank;;;VX 8005.000;Mechanik;;;;;1000;2000;500;;;;4028177813540
+Rittal VX25 Anreih-Schaltschrank 1000x2000x600mm 2-türig IP55 mit Montageplatte;RIT.8006.000;Rittal;8006.000;;;1;stk;Schaltschrank;;;VX 8006.000;Mechanik;;;;;1000;2000;600;;;;4028177813557
+Rittal VX25 Anreih-Schaltschrank 1200x2000x600mm 2-türig IP55 mit Montageplatte;RIT.8206.000;Rittal;8206.000;;;1;stk;Schaltschrank;;;VX 8206.000;Mechanik;;;;;1200;2000;600;;;;4028177813601
+Rittal VX25 Anreih-Schaltschrank 1200x2000x800mm 2-türig IP55 mit Montageplatte;RIT.8208.000;Rittal;8208.000;;;1;stk;Schaltschrank;;;VX 8208.000;Mechanik;;;;;1200;2000;800;;;;4028177813595

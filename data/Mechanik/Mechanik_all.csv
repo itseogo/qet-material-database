@@ -1,104 +1,104 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-ABB Striebel & John ComfortLine A Wandschrank 1-feldrig 1100x300x215mm IP44 SKII;ABB.2CPX052030R9999;ABB;2CPX052030R9999;;;1;stk;Zählerschrank;;;A17;Mechanik;;;;;300;1100;215;;;;
-ABB Striebel & John ComfortLine A Wandschrank 2-feldrig 1100x550x215mm IP44 SKII;ABB.2CPX052031R9999;ABB;2CPX052031R9999;;;1;stk;Zählerschrank;;;A27;Mechanik;;;;;550;1100;215;;;;
-ABB Striebel & John ComfortLine A Wandschrank 3-feldrig 1100x800x215mm IP44 SKII;ABB.2CPX052032R9999;ABB;2CPX052032R9999;;;1;stk;Zählerschrank;;;A37;Mechanik;;;;;800;1100;215;;;;
-ABB Striebel & John ComfortLine A Wandschrank 4-feldrig 1100x1050x215mm IP44 SKII;ABB.2CPX052033R9999;ABB;2CPX052033R9999;;;1;stk;Zählerschrank;;;A47;Mechanik;;;;;1050;1100;215;;;;
-ABB Striebel & John ComfortLine A Wandschrank 2-feldrig 1400x550x215mm IP44 SKII;ABB.2CPX052041R9999;ABB;2CPX052041R9999;;;1;stk;Zählerschrank;;;A29;Mechanik;;;;;550;1400;215;;;;
-ABB Striebel & John ComfortLine A Wandschrank 3-feldrig 1400x800x215mm IP44 SKII;ABB.2CPX052042R9999;ABB;2CPX052042R9999;;;1;stk;Zählerschrank;;;A39;Mechanik;;;;;800;1400;215;;;;
-ABB Striebel & John ComfortLine A Wandschrank 4-feldrig 1400x1050x215mm IP44 SKII;ABB.2CPX052043R9999;ABB;2CPX052043R9999;;;1;stk;Zählerschrank;;;A49;Mechanik;;;;;1050;1400;215;;;;
-ABB Striebel & John UK600 Unterputz-Kleinverteiler 1-reihig 12PLE IP30 mit Tür;ABB.2CPX077840R9999;ABB;2CPX077840R9999;;;1;stk;Kleinverteiler UP;;;UK612E3;Mechanik;;;;;384;372;97;;;;
-ABB Striebel & John UK600 Unterputz-Kleinverteiler 2-reihig 24PLE IP30 mit Tür;ABB.2CPX077841R9999;ABB;2CPX077841R9999;;;1;stk;Kleinverteiler UP;;;UK624E3;Mechanik;;;;;384;497;97;;;;
-ABB Striebel & John UK600 Unterputz-Kleinverteiler 3-reihig 36PLE IP30 mit Tür;ABB.2CPX077842R9999;ABB;2CPX077842R9999;;;1;stk;Kleinverteiler UP;;;UK636E3;Mechanik;;;;;384;622;97;;;;
-ABB Striebel & John UK600 Unterputz-Kleinverteiler 4-reihig 48PLE IP30 mit Tür;ABB.2CPX077843R9999;ABB;2CPX077843R9999;;;1;stk;Kleinverteiler UP;;;UK648E3;Mechanik;;;;;384;747;97;;;;
-ABB Striebel & John UK600 Unterputz-Kleinverteiler 5-reihig 60PLE IP30 mit Tür;ABB.2CPX077844R9999;ABB;2CPX077844R9999;;;1;stk;Kleinverteiler UP;;;UK660E3;Mechanik;;;;;384;872;97;;;;
-ABN Amigo Unterputz-Kleinverteiler 1-reihig 12TE IP30 mit Volltür;ABN.A12UP;ABN;A12UP;;;1;stk;Kleinverteiler UP;;;A12UP;Mechanik;;;;;344;349;101;;;;
-ABN Amigo Unterputz-Kleinverteiler 2-reihig 24TE IP30 mit Volltür;ABN.A24UP;ABN;A24UP;;;1;stk;Kleinverteiler UP;;;A24UP;Mechanik;;;;;344;474;101;;;;
-ABN Amigo Unterputz-Kleinverteiler 3-reihig 36TE IP30 mit Volltür;ABN.A36UP;ABN;A36UP;;;1;stk;Kleinverteiler UP;;;A36UP;Mechanik;;;;;344;624;101;;;;
-ABN Amigo Unterputz-Kleinverteiler 4-reihig 48TE IP30 mit Volltür;ABN.A48UP;ABN;A48UP;;;1;stk;Kleinverteiler UP;;;A48UP;Mechanik;;;;;344;749;101;;;;
-ABN Amigo Aufputz-Kleinverteiler 1-reihig 12TE IP30;ABN.A12A;ABN;A12A;;;1;stk;Kleinverteiler AP;;;A12A;Mechanik;;;;;300;245;107;;;;
-ABN Amigo Aufputz-Kleinverteiler 2-reihig 24TE IP30;ABN.A24A;ABN;A24A;;;1;stk;Kleinverteiler AP;;;A24A;Mechanik;;;;;300;370;107;;;;
-ABN Amigo Aufputz-Kleinverteiler 3-reihig 36TE IP30;ABN.A36A;ABN;A36A;;;1;stk;Kleinverteiler AP;;;A36A;Mechanik;;;;;300;495;106;;;;
-ABN Amigo Aufputz-Kleinverteiler 4-reihig 48TE IP30;ABN.A48A;ABN;A48A;;;1;stk;Kleinverteiler AP;;;A48A;Mechanik;;;;;300;620;106;;;;
-ABN S-Serie Systemgehäuse Zählerschrank 2-feldrig 1100x550x210mm IP43 SKII;ABN.S27;ABN;S27;;;1;stk;Zählerschrank;;;S27;Mechanik;;;;;550;1100;210;;;;
-ABN S-Serie Systemgehäuse Zählerschrank 3-feldrig 1100x800x210mm IP43 SKII;ABN.S37;ABN;S37;;;1;stk;Zählerschrank;;;S37;Mechanik;;;;;800;1100;210;;;;
+ABB Striebel & John ComfortLine A Wandschrank 1-feldrig 1100x300x215mm IP44 SKII;ABB.2CPX052030R9999;ABB;2CPX052030R9999;;;1;stk;Zählerschrank;;;A17;Mechanik;;;;;300;1100;215;;;;4011617520306
+ABB Striebel & John ComfortLine A Wandschrank 2-feldrig 1100x550x215mm IP44 SKII;ABB.2CPX052031R9999;ABB;2CPX052031R9999;;;1;stk;Zählerschrank;;;A27;Mechanik;;;;;550;1100;215;;;;4011617520313
+ABB Striebel & John ComfortLine A Wandschrank 3-feldrig 1100x800x215mm IP44 SKII;ABB.2CPX052032R9999;ABB;2CPX052032R9999;;;1;stk;Zählerschrank;;;A37;Mechanik;;;;;800;1100;215;;;;4011617520320
+ABB Striebel & John ComfortLine A Wandschrank 4-feldrig 1100x1050x215mm IP44 SKII;ABB.2CPX052033R9999;ABB;2CPX052033R9999;;;1;stk;Zählerschrank;;;A47;Mechanik;;;;;1050;1100;215;;;;4011617520337
+ABB Striebel & John ComfortLine A Wandschrank 2-feldrig 1400x550x215mm IP44 SKII;ABB.2CPX052041R9999;ABB;2CPX052041R9999;;;1;stk;Zählerschrank;;;A29;Mechanik;;;;;550;1400;215;;;;4011617520412
+ABB Striebel & John ComfortLine A Wandschrank 3-feldrig 1400x800x215mm IP44 SKII;ABB.2CPX052042R9999;ABB;2CPX052042R9999;;;1;stk;Zählerschrank;;;A39;Mechanik;;;;;800;1400;215;;;;4011617520429
+ABB Striebel & John ComfortLine A Wandschrank 4-feldrig 1400x1050x215mm IP44 SKII;ABB.2CPX052043R9999;ABB;2CPX052043R9999;;;1;stk;Zählerschrank;;;A49;Mechanik;;;;;1050;1400;215;;;;4011617520436
+ABB Striebel & John UK600 Unterputz-Kleinverteiler 1-reihig 12PLE IP30 mit Tür;ABB.2CPX077840R9999;ABB;2CPX077840R9999;;;1;stk;Kleinverteiler UP;;;UK612E3;Mechanik;;;;;384;372;97;;;;4011617778400
+ABB Striebel & John UK600 Unterputz-Kleinverteiler 2-reihig 24PLE IP30 mit Tür;ABB.2CPX077841R9999;ABB;2CPX077841R9999;;;1;stk;Kleinverteiler UP;;;UK624E3;Mechanik;;;;;384;497;97;;;;4011617778417
+ABB Striebel & John UK600 Unterputz-Kleinverteiler 3-reihig 36PLE IP30 mit Tür;ABB.2CPX077842R9999;ABB;2CPX077842R9999;;;1;stk;Kleinverteiler UP;;;UK636E3;Mechanik;;;;;384;622;97;;;;4011617778424
+ABB Striebel & John UK600 Unterputz-Kleinverteiler 4-reihig 48PLE IP30 mit Tür;ABB.2CPX077843R9999;ABB;2CPX077843R9999;;;1;stk;Kleinverteiler UP;;;UK648E3;Mechanik;;;;;384;747;97;;;;4011617778431
+ABB Striebel & John UK600 Unterputz-Kleinverteiler 5-reihig 60PLE IP30 mit Tür;ABB.2CPX077844R9999;ABB;2CPX077844R9999;;;1;stk;Kleinverteiler UP;;;UK660E3;Mechanik;;;;;384;872;97;;;;4011617778448
+ABN Amigo Unterputz-Kleinverteiler 1-reihig 12TE IP30 mit Volltür;ABN.A12UP;ABN;A12UP;;;1;stk;Kleinverteiler UP;;;A12UP;Mechanik;;;;;344;349;101;;;;4015153205918
+ABN Amigo Unterputz-Kleinverteiler 2-reihig 24TE IP30 mit Volltür;ABN.A24UP;ABN;A24UP;;;1;stk;Kleinverteiler UP;;;A24UP;Mechanik;;;;;344;474;101;;;;4015153205949
+ABN Amigo Unterputz-Kleinverteiler 3-reihig 36TE IP30 mit Volltür;ABN.A36UP;ABN;A36UP;;;1;stk;Kleinverteiler UP;;;A36UP;Mechanik;;;;;344;624;101;;;;4015153205963
+ABN Amigo Unterputz-Kleinverteiler 4-reihig 48TE IP30 mit Volltür;ABN.A48UP;ABN;A48UP;;;1;stk;Kleinverteiler UP;;;A48UP;Mechanik;;;;;344;749;101;;;;4015153205987
+ABN Amigo Aufputz-Kleinverteiler 1-reihig 12TE IP30;ABN.A12A;ABN;A12A;;;1;stk;Kleinverteiler AP;;;A12A;Mechanik;;;;;300;245;107;;;;4015153035287
+ABN Amigo Aufputz-Kleinverteiler 2-reihig 24TE IP30;ABN.A24A;ABN;A24A;;;1;stk;Kleinverteiler AP;;;A24A;Mechanik;;;;;300;370;107;;;;4015153035294
+ABN Amigo Aufputz-Kleinverteiler 3-reihig 36TE IP30;ABN.A36A;ABN;A36A;;;1;stk;Kleinverteiler AP;;;A36A;Mechanik;;;;;300;495;106;;;;4015153035300
+ABN Amigo Aufputz-Kleinverteiler 4-reihig 48TE IP30;ABN.A48A;ABN;A48A;;;1;stk;Kleinverteiler AP;;;A48A;Mechanik;;;;;300;620;106;;;;4015153035317
+ABN S-Serie Systemgehäuse Zählerschrank 2-feldrig 1100x550x210mm IP43 SKII;ABN.S27;ABN;S27;;;1;stk;Zählerschrank;;;S27;Mechanik;;;;;550;1100;210;;;;4015153000117
+ABN S-Serie Systemgehäuse Zählerschrank 3-feldrig 1100x800x210mm IP43 SKII;ABN.S37;ABN;S37;;;1;stk;Zählerschrank;;;S37;Mechanik;;;;;800;1100;210;;;;4015153000186
 ABN S-Serie Systemgehäuse Zählerschrank 4-feldrig 1100x1050x210mm IP43 SKII;ABN.S47;ABN;S47;;;1;stk;Zählerschrank;;;S47;Mechanik;;;;;1050;1100;210;;;;
 ABN S-Serie Systemgehäuse Zählerschrank 2-feldrig 1400x550x210mm IP43 SKII;ABN.S29;ABN;S29;;;1;stk;Zählerschrank;;;S29;Mechanik;;;;;550;1400;210;;;;
 ABN S-Serie Systemgehäuse Zählerschrank 3-feldrig 1400x800x210mm IP43 SKII;ABN.S39;ABN;S39;;;1;stk;Zählerschrank;;;S39;Mechanik;;;;;800;1400;210;;;;
 ABN S-Serie Systemgehäuse Zählerschrank 4-feldrig 1400x1050x210mm IP43 SKII;ABN.S49;ABN;S49;;;1;stk;Zählerschrank;;;S49;Mechanik;;;;;1050;1400;210;;;;
-Hager univers Z Zählerschrank Leerschrank 1-feldrig 1100x300x205mm IP44 SKII;HAG.ZB31S;Hager;ZB31S;;;1;stk;Zählerschrank;;;ZB31S;Mechanik;;;;;300;1100;205;;;;
-Hager univers Z Zählerschrank Leerschrank 2-feldrig 1100x550x205mm IP44 SKII;HAG.ZB32S;Hager;ZB32S;;;1;stk;Zählerschrank;;;ZB32S;Mechanik;;;;;550;1100;205;;;;
-Hager univers Z Zählerschrank Leerschrank 3-feldrig 1100x800x205mm IP44 SKII;HAG.ZB33S;Hager;ZB33S;;;1;stk;Zählerschrank;;;ZB33S;Mechanik;;;;;800;1100;205;;;;
-Hager univers Z Zählerschrank Leerschrank 4-feldrig 1100x1050x205mm IP44 SKII;HAG.ZB34S;Hager;ZB34S;;;1;stk;Zählerschrank;;;ZB34S;Mechanik;;;;;1050;1100;205;;;;
-Hager univers Z Zählerschrank Leerschrank 5-feldrig 1100x1300x205mm IP44 SKII;HAG.ZB35S;Hager;ZB35S;;;1;stk;Zählerschrank;;;ZB35S;Mechanik;;;;;1300;1100;205;;;;
-Hager univers Z Zählerschrank Leerschrank 1-feldrig 1400x300x205mm IP44 SKII;HAG.ZB51S;Hager;ZB51S;;;1;stk;Zählerschrank;;;ZB51S;Mechanik;;;;;300;1400;205;;;;
-Hager univers Z Zählerschrank Leerschrank 2-feldrig 1400x550x205mm IP44 SKII;HAG.ZB52S;Hager;ZB52S;;;1;stk;Zählerschrank;;;ZB52S;Mechanik;;;;;550;1400;205;;;;
-Hager univers Z Zählerschrank Leerschrank 3-feldrig 1400x800x205mm IP44 SKII;HAG.ZB53S;Hager;ZB53S;;;1;stk;Zählerschrank;;;ZB53S;Mechanik;;;;;800;1400;205;;;;
-Hager univers Z Zählerschrank Leerschrank 4-feldrig 1400x1050x205mm IP44 SKII;HAG.ZB54S;Hager;ZB54S;;;1;stk;Zählerschrank;;;ZB54S;Mechanik;;;;;1050;1400;205;;;;
-Hager univers Z Zählerschrank Leerschrank 5-feldrig 1400x1300x205mm IP44 SKII;HAG.ZB55S;Hager;ZB55S;;;1;stk;Zählerschrank;;;ZB55S;Mechanik;;;;;1300;1400;205;;;;
-Hager Volta Unterputz-Kleinverteiler 1-reihig 12PLE IP30 mit Tür;HAG.VU12NC;Hager;VU12NC;;;1;stk;Kleinverteiler UP;;;VU12NC;Mechanik;;;;;348;356;94.5;;;;
-Hager Volta Unterputz-Kleinverteiler 2-reihig 24PLE IP30 mit Tür;HAG.VU24NC;Hager;VU24NC;;;1;stk;Kleinverteiler UP;;;VU24NC;Mechanik;;;;;348;505.5;94.5;;;;
-Hager Volta Unterputz-Kleinverteiler 3-reihig 36PLE IP30 mit Tür;HAG.VU36NC;Hager;VU36NC;;;1;stk;Kleinverteiler UP;;;VU36NC;Mechanik;;;;;348;630.5;94.5;;;;
-Hager Volta Unterputz-Kleinverteiler 4-reihig 48PLE IP30 mit Tür;HAG.VU48NC;Hager;VU48NC;;;1;stk;Kleinverteiler UP;;;VU48NC;Mechanik;;;;;348;755.5;94.5;;;;
-Hager Volta Unterputz-Kleinverteiler 5-reihig 60PLE IP30 mit Tür;HAG.VU60NC;Hager;VU60NC;;;1;stk;Kleinverteiler UP;;;VU60NC;Mechanik;;;;;348;880.5;94.5;;;;
-Hager Volta Aufputz-Kleinverteiler 1-reihig 12PLE IP30;HAG.VA12CN;Hager;VA12CN;;;1;stk;Kleinverteiler AP;;;VA12CN;Mechanik;;;;;305;245;96.5;;;;
-Hager Volta Aufputz-Kleinverteiler 2-reihig 24PLE IP30;HAG.VA24CN;Hager;VA24CN;;;1;stk;Kleinverteiler AP;;;VA24CN;Mechanik;;;;;305;370;96.5;;;;
-Hager Volta Aufputz-Kleinverteiler 3-reihig 36PLE IP30;HAG.VA36CN;Hager;VA36CN;;;1;stk;Kleinverteiler AP;;;VA36CN;Mechanik;;;;;305;515;96.5;;;;
-Hager Volta Aufputz-Kleinverteiler 4-reihig 48PLE IP30;HAG.VA48CN;Hager;VA48CN;;;1;stk;Kleinverteiler AP;;;VA48CN;Mechanik;;;;;305;640;96.5;;;;
-Rittal AX Kompaktschaltschrank 300x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1033.000;Rittal;1033.000;;;1;stk;Kompaktschaltschrank;;;AX 1033.000;Mechanik;;;;;300;300;210;;;;
-Rittal AX Kompaktschaltschrank 380x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1031.000;Rittal;1031.000;;;1;stk;Kompaktschaltschrank;;;AX 1031.000;Mechanik;;;;;380;300;210;;;;
-Rittal AX Kompaktschaltschrank 300x400x210mm IP66 Stahlblech mit Montageplatte;RIT.1034.000;Rittal;1034.000;;;1;stk;Kompaktschaltschrank;;;AX 1034.000;Mechanik;;;;;300;400;210;;;;
-Rittal AX Kompaktschaltschrank 380x600x210mm IP66 Stahlblech mit Montageplatte;RIT.1038.000;Rittal;1038.000;;;1;stk;Kompaktschaltschrank;;;AX 1038.000;Mechanik;;;;;380;600;210;;;;
-Rittal AX Kompaktschaltschrank 400x500x210mm IP66 Stahlblech mit Montageplatte;RIT.1045.000;Rittal;1045.000;;;1;stk;Kompaktschaltschrank;;;AX 1045.000;Mechanik;;;;;400;500;210;;;;
-Rittal AX Kompaktschaltschrank 500x500x210mm IP66 Stahlblech mit Montageplatte;RIT.1050.000;Rittal;1050.000;;;1;stk;Kompaktschaltschrank;;;AX 1050.000;Mechanik;;;;;500;500;210;;;;
-Rittal AX Kompaktschaltschrank 500x500x300mm IP66 Stahlblech mit Montageplatte;RIT.1350.000;Rittal;1350.000;;;1;stk;Kompaktschaltschrank;;;AX 1350.000;Mechanik;;;;;500;500;300;;;;
-Rittal AX Kompaktschaltschrank 600x600x210mm IP66 Stahlblech mit Montageplatte;RIT.1060.000;Rittal;1060.000;;;1;stk;Kompaktschaltschrank;;;AX 1060.000;Mechanik;;;;;600;600;210;;;;
-Rittal AX Kompaktschaltschrank 600x760x210mm IP66 Stahlblech mit Montageplatte;RIT.1076.000;Rittal;1076.000;;;1;stk;Kompaktschaltschrank;;;AX 1076.000;Mechanik;;;;;600;760;210;;;;
-Rittal AX Kompaktschaltschrank 600x800x250mm IP66 Stahlblech mit Montageplatte;RIT.1058.000;Rittal;1058.000;;;1;stk;Kompaktschaltschrank;;;AX 1058.000;Mechanik;;;;;600;800;250;;;;
-Rittal AX Kompaktschaltschrank 800x1000x300mm IP66 Stahlblech mit Montageplatte;RIT.1180.000;Rittal;1180.000;;;1;stk;Kompaktschaltschrank;;;AX 1180.000;Mechanik;;;;;800;1000;300;;;;
-Rittal AX Kompaktschaltschrank 800x1200x300mm IP66 Stahlblech mit Montageplatte;RIT.1280.000;Rittal;1280.000;;;1;stk;Kompaktschaltschrank;;;AX 1280.000;Mechanik;;;;;800;1200;300;;;;
-Rittal KX Kleingehäuse Klemmenkasten 150x150x120mm IP66 Stahlblech;RIT.1500.000;Rittal;1500.000;;;1;stk;Kleingehäuse;;;KX 1500.000;Mechanik;;;;;150;150;120;;;;
-Rittal KX Kleingehäuse Klemmenkasten 200x200x120mm IP66 Stahlblech;RIT.1502.000;Rittal;1502.000;;;1;stk;Kleingehäuse;;;KX 1502.000;Mechanik;;;;;200;200;120;;;;
-Rittal KX Kleingehäuse Klemmenkasten 400x200x120mm IP66 Stahlblech;RIT.1504.000;Rittal;1504.000;;;1;stk;Kleingehäuse;;;KX 1504.000;Mechanik;;;;;400;200;120;;;;
-Rittal KX E-Box Kleingehäuse 200x300x120mm IP66 mit Tür und Montageplatte;RIT.1554.000;Rittal;1554.000;;;1;stk;Kleingehäuse;;;KX 1554.000;Mechanik;;;;;200;300;120;;;;
-Rittal KX E-Box Kleingehäuse 300x300x120mm IP66 mit Tür und Montageplatte;RIT.1555.000;Rittal;1555.000;;;1;stk;Kleingehäuse;;;KX 1555.000;Mechanik;;;;;300;300;120;;;;
-Rittal KX E-Box Kleingehäuse 300x400x120mm IP66 mit Tür und Montageplatte;RIT.1556.000;Rittal;1556.000;;;1;stk;Kleingehäuse;;;KX 1556.000;Mechanik;;;;;300;400;120;;;;
-Rittal KX Montageplatte 125x135mm verzinkt (für Gehäuse 150x150mm);RIT.1560.800;Rittal;1560.800;;;1;stk;Montageplatte;;;passend - KX 1500.000;Mechanik;;;;;125;135;2;;;;
-Rittal KX Montageplatte 175x185mm verzinkt (für Gehäuse 200x200mm);RIT.1562.800;Rittal;1562.800;;;1;stk;Montageplatte;;;passend - KX 1502.000;Mechanik;;;;;175;185;2;;;;
-Rittal KX Montageplatte 385x175mm verzinkt (für Gehäuse 400x200mm);RIT.1564.800;Rittal;1564.800;;;1;stk;Montageplatte;;;passend - KX 1504.000;Mechanik;;;;;385;175;2;;;;
-Rittal AX Montageplatte 250x275mm verzinkt (für Schrank 300x300mm);RIT.5051.368;Rittal;5051.368;;;1;stk;Montageplatte;;;passend - AX 1033.000;Mechanik;;;;;250;275;2;;;;
-Rittal AX Montageplatte 330x275mm verzinkt (für Schrank 380x300mm);RIT.5051.370;Rittal;5051.370;;;1;stk;Montageplatte;;;passend - AX 1031.000;Mechanik;;;;;330;275;2;;;;
-Rittal AX Montageplatte 250x375mm verzinkt (für Schrank 300x400mm);RIT.5051.369;Rittal;5051.369;;;1;stk;Montageplatte;;;passend - AX 1034.000;Mechanik;;;;;250;375;2;;;;
-Rittal AX Montageplatte 330x575mm verzinkt (für Schrank 380x600mm);RIT.5051.374;Rittal;5051.374;;;1;stk;Montageplatte;;;passend - AX 1038.000;Mechanik;;;;;330;575;2.5;;;;
+Hager univers Z Zählerschrank Leerschrank 1-feldrig 1100x300x205mm IP44 SKII;HAG.ZB31S;Hager;ZB31S;;;1;stk;Zählerschrank;;;ZB31S;Mechanik;;;;;300;1100;205;;;;3250617620253
+Hager univers Z Zählerschrank Leerschrank 2-feldrig 1100x550x205mm IP44 SKII;HAG.ZB32S;Hager;ZB32S;;;1;stk;Zählerschrank;;;ZB32S;Mechanik;;;;;550;1100;205;;;;3250617620260
+Hager univers Z Zählerschrank Leerschrank 3-feldrig 1100x800x205mm IP44 SKII;HAG.ZB33S;Hager;ZB33S;;;1;stk;Zählerschrank;;;ZB33S;Mechanik;;;;;800;1100;205;;;;3250617620277
+Hager univers Z Zählerschrank Leerschrank 4-feldrig 1100x1050x205mm IP44 SKII;HAG.ZB34S;Hager;ZB34S;;;1;stk;Zählerschrank;;;ZB34S;Mechanik;;;;;1050;1100;205;;;;3250617620284
+Hager univers Z Zählerschrank Leerschrank 5-feldrig 1100x1300x205mm IP44 SKII;HAG.ZB35S;Hager;ZB35S;;;1;stk;Zählerschrank;;;ZB35S;Mechanik;;;;;1300;1100;205;;;;3250617620291
+Hager univers Z Zählerschrank Leerschrank 1-feldrig 1400x300x205mm IP44 SKII;HAG.ZB51S;Hager;ZB51S;;;1;stk;Zählerschrank;;;ZB51S;Mechanik;;;;;300;1400;205;;;;3250617620352
+Hager univers Z Zählerschrank Leerschrank 2-feldrig 1400x550x205mm IP44 SKII;HAG.ZB52S;Hager;ZB52S;;;1;stk;Zählerschrank;;;ZB52S;Mechanik;;;;;550;1400;205;;;;3250617620369
+Hager univers Z Zählerschrank Leerschrank 3-feldrig 1400x800x205mm IP44 SKII;HAG.ZB53S;Hager;ZB53S;;;1;stk;Zählerschrank;;;ZB53S;Mechanik;;;;;800;1400;205;;;;3250617620376
+Hager univers Z Zählerschrank Leerschrank 4-feldrig 1400x1050x205mm IP44 SKII;HAG.ZB54S;Hager;ZB54S;;;1;stk;Zählerschrank;;;ZB54S;Mechanik;;;;;1050;1400;205;;;;3250617620383
+Hager univers Z Zählerschrank Leerschrank 5-feldrig 1400x1300x205mm IP44 SKII;HAG.ZB55S;Hager;ZB55S;;;1;stk;Zählerschrank;;;ZB55S;Mechanik;;;;;1300;1400;205;;;;3250617620390
+Hager Volta Unterputz-Kleinverteiler 1-reihig 12PLE IP30 mit Tür;HAG.VU12NC;Hager;VU12NC;;;1;stk;Kleinverteiler UP;;;VU12NC;Mechanik;;;;;348;356;94.5;;;;3250616614239
+Hager Volta Unterputz-Kleinverteiler 2-reihig 24PLE IP30 mit Tür;HAG.VU24NC;Hager;VU24NC;;;1;stk;Kleinverteiler UP;;;VU24NC;Mechanik;;;;;348;505.5;94.5;;;;3250616614314
+Hager Volta Unterputz-Kleinverteiler 3-reihig 36PLE IP30 mit Tür;HAG.VU36NC;Hager;VU36NC;;;1;stk;Kleinverteiler UP;;;VU36NC;Mechanik;;;;;348;630.5;94.5;;;;3250616614420
+Hager Volta Unterputz-Kleinverteiler 4-reihig 48PLE IP30 mit Tür;HAG.VU48NC;Hager;VU48NC;;;1;stk;Kleinverteiler UP;;;VU48NC;Mechanik;;;;;348;755.5;94.5;;;;3250616614550
+Hager Volta Unterputz-Kleinverteiler 5-reihig 60PLE IP30 mit Tür;HAG.VU60NC;Hager;VU60NC;;;1;stk;Kleinverteiler UP;;;VU60NC;Mechanik;;;;;348;880.5;94.5;;;;3250616615700
+Hager Volta Aufputz-Kleinverteiler 1-reihig 12PLE IP30;HAG.VA12CN;Hager;VA12CN;;;1;stk;Kleinverteiler AP;;;VA12CN;Mechanik;;;;;305;245;96.5;;;;3250616411234
+Hager Volta Aufputz-Kleinverteiler 2-reihig 24PLE IP30;HAG.VA24CN;Hager;VA24CN;;;1;stk;Kleinverteiler AP;;;VA24CN;Mechanik;;;;;305;370;96.5;;;;3250616411241
+Hager Volta Aufputz-Kleinverteiler 3-reihig 36PLE IP30;HAG.VA36CN;Hager;VA36CN;;;1;stk;Kleinverteiler AP;;;VA36CN;Mechanik;;;;;305;515;96.5;;;;3250616411258
+Hager Volta Aufputz-Kleinverteiler 4-reihig 48PLE IP30;HAG.VA48CN;Hager;VA48CN;;;1;stk;Kleinverteiler AP;;;VA48CN;Mechanik;;;;;305;640;96.5;;;;3250616411265
+Rittal AX Kompaktschaltschrank 300x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1033.000;Rittal;1033.000;;;1;stk;Kompaktschaltschrank;;;AX 1033.000;Mechanik;;;;;300;300;210;;;;4028177813458
+Rittal AX Kompaktschaltschrank 380x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1031.000;Rittal;1031.000;;;1;stk;Kompaktschaltschrank;;;AX 1031.000;Mechanik;;;;;380;300;210;;;;4028177813434
+Rittal AX Kompaktschaltschrank 300x400x210mm IP66 Stahlblech mit Montageplatte;RIT.1034.000;Rittal;1034.000;;;1;stk;Kompaktschaltschrank;;;AX 1034.000;Mechanik;;;;;300;400;210;;;;4028177813441
+Rittal AX Kompaktschaltschrank 380x600x210mm IP66 Stahlblech mit Montageplatte;RIT.1038.000;Rittal;1038.000;;;1;stk;Kompaktschaltschrank;;;AX 1038.000;Mechanik;;;;;380;600;210;;;;4028177813410
+Rittal AX Kompaktschaltschrank 400x500x210mm IP66 Stahlblech mit Montageplatte;RIT.1045.000;Rittal;1045.000;;;1;stk;Kompaktschaltschrank;;;AX 1045.000;Mechanik;;;;;400;500;210;;;;4028177813403
+Rittal AX Kompaktschaltschrank 500x500x210mm IP66 Stahlblech mit Montageplatte;RIT.1050.000;Rittal;1050.000;;;1;stk;Kompaktschaltschrank;;;AX 1050.000;Mechanik;;;;;500;500;210;;;;4028177813397
+Rittal AX Kompaktschaltschrank 500x500x300mm IP66 Stahlblech mit Montageplatte;RIT.1350.000;Rittal;1350.000;;;1;stk;Kompaktschaltschrank;;;AX 1350.000;Mechanik;;;;;500;500;300;;;;4028177813281
+Rittal AX Kompaktschaltschrank 600x600x210mm IP66 Stahlblech mit Montageplatte;RIT.1060.000;Rittal;1060.000;;;1;stk;Kompaktschaltschrank;;;AX 1060.000;Mechanik;;;;;600;600;210;;;;4028177813373
+Rittal AX Kompaktschaltschrank 600x760x210mm IP66 Stahlblech mit Montageplatte;RIT.1076.000;Rittal;1076.000;;;1;stk;Kompaktschaltschrank;;;AX 1076.000;Mechanik;;;;;600;760;210;;;;4028177813366
+Rittal AX Kompaktschaltschrank 600x800x250mm IP66 Stahlblech mit Montageplatte;RIT.1058.000;Rittal;1058.000;;;1;stk;Kompaktschaltschrank;;;AX 1058.000;Mechanik;;;;;600;800;250;;;;4028177813311
+Rittal AX Kompaktschaltschrank 800x1000x300mm IP66 Stahlblech mit Montageplatte;RIT.1180.000;Rittal;1180.000;;;1;stk;Kompaktschaltschrank;;;AX 1180.000;Mechanik;;;;;800;1000;300;;;;4028177813243
+Rittal AX Kompaktschaltschrank 800x1200x300mm IP66 Stahlblech mit Montageplatte;RIT.1280.000;Rittal;1280.000;;;1;stk;Kompaktschaltschrank;;;AX 1280.000;Mechanik;;;;;800;1200;300;;;;4028177813236
+Rittal KX Kleingehäuse Klemmenkasten 150x150x120mm IP66 Stahlblech;RIT.1500.000;Rittal;1500.000;;;1;stk;Kleingehäuse;;;KX 1500.000;Mechanik;;;;;150;150;120;;;;4028177816145
+Rittal KX Kleingehäuse Klemmenkasten 200x200x120mm IP66 Stahlblech;RIT.1502.000;Rittal;1502.000;;;1;stk;Kleingehäuse;;;KX 1502.000;Mechanik;;;;;200;200;120;;;;4028177816169
+Rittal KX Kleingehäuse Klemmenkasten 400x200x120mm IP66 Stahlblech;RIT.1504.000;Rittal;1504.000;;;1;stk;Kleingehäuse;;;KX 1504.000;Mechanik;;;;;400;200;120;;;;4028177816183
+Rittal KX E-Box Kleingehäuse 200x300x120mm IP66 mit Tür und Montageplatte;RIT.1554.000;Rittal;1554.000;;;1;stk;Kleingehäuse;;;KX 1554.000;Mechanik;;;;;200;300;120;;;;4028177816565
+Rittal KX E-Box Kleingehäuse 300x300x120mm IP66 mit Tür und Montageplatte;RIT.1555.000;Rittal;1555.000;;;1;stk;Kleingehäuse;;;KX 1555.000;Mechanik;;;;;300;300;120;;;;4028177816572
+Rittal KX E-Box Kleingehäuse 300x400x120mm IP66 mit Tür und Montageplatte;RIT.1556.000;Rittal;1556.000;;;1;stk;Kleingehäuse;;;KX 1556.000;Mechanik;;;;;300;400;120;;;;4028177816589
+Rittal KX Montageplatte 125x135mm verzinkt (für Gehäuse 150x150mm);RIT.1560.800;Rittal;1560.800;;;1;stk;Montageplatte;;;passend - KX 1500.000;Mechanik;;;;;125;135;2;;;;4028177925151
+Rittal KX Montageplatte 175x185mm verzinkt (für Gehäuse 200x200mm);RIT.1562.800;Rittal;1562.800;;;1;stk;Montageplatte;;;passend - KX 1502.000;Mechanik;;;;;175;185;2;;;;4028177925335
+Rittal KX Montageplatte 385x175mm verzinkt (für Gehäuse 400x200mm);RIT.1564.800;Rittal;1564.800;;;1;stk;Montageplatte;;;passend - KX 1504.000;Mechanik;;;;;385;175;2;;;;4028177925373
+Rittal AX Montageplatte 250x275mm verzinkt (für Schrank 300x300mm);RIT.5051.368;Rittal;5051.368;;;1;stk;Montageplatte;;;passend - AX 1033.000;Mechanik;;;;;250;275;2;;;;4028177949454
+Rittal AX Montageplatte 330x275mm verzinkt (für Schrank 380x300mm);RIT.5051.370;Rittal;5051.370;;;1;stk;Montageplatte;;;passend - AX 1031.000;Mechanik;;;;;330;275;2;;;;4028177923140
+Rittal AX Montageplatte 250x375mm verzinkt (für Schrank 300x400mm);RIT.5051.369;Rittal;5051.369;;;1;stk;Montageplatte;;;passend - AX 1034.000;Mechanik;;;;;250;375;2;;;;4028177949461
+Rittal AX Montageplatte 330x575mm verzinkt (für Schrank 380x600mm);RIT.5051.374;Rittal;5051.374;;;1;stk;Montageplatte;;;passend - AX 1038.000;Mechanik;;;;;330;575;2.5;;;;4028177949515
 Rittal AX Montageplatte 350x475mm verzinkt (für Schrank 400x500mm);RIT.5051.372;Rittal;5051.372;;;1;stk;Montageplatte;;;passend - AX 1045.000;Mechanik;;;;;350;475;2;;;;
-Rittal AX Montageplatte 450x475mm verzinkt (für Schrank 500x500mm);RIT.5051.375;Rittal;5051.375;;;1;stk;Montageplatte;;;passend - AX 1050.000 / 1350.000;Mechanik;;;;;450;475;2.5;;;;
-Rittal AX Montageplatte 550x575mm verzinkt (für Schrank 600x600mm);RIT.5051.378;Rittal;5051.378;;;1;stk;Montageplatte;;;passend - AX 1060.000;Mechanik;;;;;550;575;2.5;;;;
-Rittal AX Montageplatte 550x735mm verzinkt (für Schrank 600x760mm);RIT.5051.379;Rittal;5051.379;;;1;stk;Montageplatte;;;passend - AX 1076.000;Mechanik;;;;;550;735;2.5;;;;
-Rittal AX Montageplatte 545x775mm verzinkt (für Schrank 600x800mm);RIT.5051.382;Rittal;5051.382;;;1;stk;Montageplatte;;;passend - AX 1058.000;Mechanik;;;;;545;775;2.5;;;;
-Rittal AX Montageplatte 745x975mm verzinkt (für Schrank 800x1000mm);RIT.5051.386;Rittal;5051.386;;;1;stk;Montageplatte;;;passend - AX 1180.000;Mechanik;;;;;745;975;2.5;;;;
-Rittal AX Montageplatte 745x1175mm verzinkt (für Schrank 800x1200mm);RIT.5051.387;Rittal;5051.387;;;1;stk;Montageplatte;;;passend - AX 1280.000;Mechanik;;;;;745;1175;2.5;;;;
-Rittal VX25 Montageplatte 499x1896mm verzinkt (für Schrank 600x2000mm);RIT.5051.037;Rittal;5051.037;;;1;stk;Montageplatte;;;passend - VX 8605.000 / 8606.000;Mechanik;;;;;499;1896;3;;;;
-Rittal VX25 Montageplatte 699x1896mm verzinkt (für Schrank 800x2000mm);RIT.5051.043;Rittal;5051.043;;;1;stk;Montageplatte;;;passend - VX 8805.000 / 8806.000 / 8808.000;Mechanik;;;;;699;1896;3;;;;
-Rittal VX25 Montageplatte 899x1896mm verzinkt (für Schrank 1000x2000mm);RIT.5051.024;Rittal;5051.024;;;1;stk;Montageplatte;;;passend - VX 8005.000 / 8006.000;Mechanik;;;;;899;1896;3;;;;
-Rittal VX25 Montageplatte 1099x1896mm verzinkt (für Schrank 1200x2000mm);RIT.5051.029;Rittal;5051.029;;;1;stk;Montageplatte;;;passend - VX 8206.000 / 8208.000;Mechanik;;;;;1099;1896;3;;;;
-Rittal VX25 Anreih-Schaltschrank 600x2000x500mm 1-türig IP55 mit Montageplatte;RIT.8605.000;Rittal;8605.000;;;1;stk;Schaltschrank;;;VX 8605.000;Mechanik;;;;;600;2000;500;;;;
-Rittal VX25 Anreih-Schaltschrank 600x2000x600mm 1-türig IP55 mit Montageplatte;RIT.8606.000;Rittal;8606.000;;;1;stk;Schaltschrank;;;VX 8606.000;Mechanik;;;;;600;2000;600;;;;
-Rittal VX25 Anreih-Schaltschrank 800x2000x500mm 1-türig IP55 mit Montageplatte;RIT.8805.000;Rittal;8805.000;;;1;stk;Schaltschrank;;;VX 8805.000;Mechanik;;;;;800;2000;500;;;;
-Rittal VX25 Anreih-Schaltschrank 800x2000x600mm 1-türig IP55 mit Montageplatte;RIT.8806.000;Rittal;8806.000;;;1;stk;Schaltschrank;;;VX 8806.000;Mechanik;;;;;800;2000;600;;;;
-Rittal VX25 Anreih-Schaltschrank 800x2000x800mm 1-türig IP55 mit Montageplatte;RIT.8808.000;Rittal;8808.000;;;1;stk;Schaltschrank;;;VX 8808.000;Mechanik;;;;;800;2000;800;;;;
-Rittal VX25 Anreih-Schaltschrank 1000x2000x500mm 2-türig IP55 mit Montageplatte;RIT.8005.000;Rittal;8005.000;;;1;stk;Schaltschrank;;;VX 8005.000;Mechanik;;;;;1000;2000;500;;;;
-Rittal VX25 Anreih-Schaltschrank 1000x2000x600mm 2-türig IP55 mit Montageplatte;RIT.8006.000;Rittal;8006.000;;;1;stk;Schaltschrank;;;VX 8006.000;Mechanik;;;;;1000;2000;600;;;;
-Rittal VX25 Anreih-Schaltschrank 1200x2000x600mm 2-türig IP55 mit Montageplatte;RIT.8206.000;Rittal;8206.000;;;1;stk;Schaltschrank;;;VX 8206.000;Mechanik;;;;;1200;2000;600;;;;
-Rittal VX25 Anreih-Schaltschrank 1200x2000x800mm 2-türig IP55 mit Montageplatte;RIT.8208.000;Rittal;8208.000;;;1;stk;Schaltschrank;;;VX 8208.000;Mechanik;;;;;1200;2000;800;;;;
-Siemens SIMBOX WP Aufputz-Kleinverteiler IP65 1-reihig 18 TE RAL 7035;SIE.8GB1371-3;Siemens;8GB1371-3;;;1;stk;Kleinverteiler;;;SIMBOX WP 18TE;Mechanik;;;;;410;285;140;;;;
-Siemens SIMBOX WP Aufputz-Kleinverteiler IP65 2-reihig 36 TE RAL 7035;SIE.8GB1372-3;Siemens;8GB1372-3;;;1;stk;Kleinverteiler;;;SIMBOX WP 36TE;Mechanik;;;;;410;463;140;;;;
-Siemens SIMBOX WP Aufputz-Kleinverteiler IP65 3-reihig 54 TE RAL 7035;SIE.8GB1373-3;Siemens;8GB1373-3;;;1;stk;Kleinverteiler;;;SIMBOX WP 54TE;Mechanik;;;;;410;615;140;;;;
-Siemens ALPHA 400 Wandverteiler Aufputz IP43 SK1 300x950x210mm;SIE.8GK1102-4KK12;Siemens;8GK1102-4KK12;;;1;stk;Wandverteiler;;;ALPHA 400;Mechanik;;;;;300;950;210;;;;
-Siemens ALPHA 400 Wandverteiler Aufputz IP43 SK1 550x950x210mm;SIE.8GK1102-4KK22;Siemens;8GK1102-4KK22;;;1;stk;Wandverteiler;;;ALPHA 400;Mechanik;;;;;550;950;210;;;;
-Siemens ALPHA 400 Wandverteiler Aufputz IP43 SK1 550x1250x210mm;SIE.8GK1102-6KK22;Siemens;8GK1102-6KK22;;;1;stk;Wandverteiler;;;ALPHA 400;Mechanik;;;;;550;1250;210;;;;
-Siemens ALPHA 400 Wandverteiler Aufputz IP43 SK1 800x1250x210mm;SIE.8GK1102-6KK32;Siemens;8GK1102-6KK32;;;1;stk;Wandverteiler;;;ALPHA 400;Mechanik;;;;;800;1250;210;;;;
-Siemens ALPHA 630 Standschrank IP43 SK1 300x1900x210mm;SIE.8GK1302-8KK12;Siemens;8GK1302-8KK12;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;300;1900;210;;;;
-Siemens ALPHA 630 Standschrank IP43 SK1 550x1900x210mm;SIE.8GK1302-8KK22;Siemens;8GK1302-8KK22;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;550;1900;210;;;;
-Siemens ALPHA 630 Standschrank IP43 SK1 800x1900x210mm;SIE.8GK1302-8KK32;Siemens;8GK1302-8KK32;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;800;1900;210;;;;
-Siemens ALPHA 630 Standschrank IP43 SK1 1050x1900x210mm;SIE.8GK1302-8KK42;Siemens;8GK1302-8KK42;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;1050;1900;210;;;;
-Siemens ALPHA 630 Standschrank IP43 SK1 1300x1900x210mm;SIE.8GK1302-8KK52;Siemens;8GK1302-8KK52;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;1300;1900;210;;;;
+Rittal AX Montageplatte 450x475mm verzinkt (für Schrank 500x500mm);RIT.5051.375;Rittal;5051.375;;;1;stk;Montageplatte;;;passend - AX 1050.000 / 1350.000;Mechanik;;;;;450;475;2.5;;;;4028177949522
+Rittal AX Montageplatte 550x575mm verzinkt (für Schrank 600x600mm);RIT.5051.378;Rittal;5051.378;;;1;stk;Montageplatte;;;passend - AX 1060.000;Mechanik;;;;;550;575;2.5;;;;4028177949553
+Rittal AX Montageplatte 550x735mm verzinkt (für Schrank 600x760mm);RIT.5051.379;Rittal;5051.379;;;1;stk;Montageplatte;;;passend - AX 1076.000;Mechanik;;;;;550;735;2.5;;;;4028177949560
+Rittal AX Montageplatte 545x775mm verzinkt (für Schrank 600x800mm);RIT.5051.382;Rittal;5051.382;;;1;stk;Montageplatte;;;passend - AX 1058.000;Mechanik;;;;;545;775;2.5;;;;4028177949591
+Rittal AX Montageplatte 745x975mm verzinkt (für Schrank 800x1000mm);RIT.5051.386;Rittal;5051.386;;;1;stk;Montageplatte;;;passend - AX 1180.000;Mechanik;;;;;745;975;2.5;;;;4028177949638
+Rittal AX Montageplatte 745x1175mm verzinkt (für Schrank 800x1200mm);RIT.5051.387;Rittal;5051.387;;;1;stk;Montageplatte;;;passend - AX 1280.000;Mechanik;;;;;745;1175;2.5;;;;4028177949645
+Rittal VX25 Montageplatte 499x1896mm verzinkt (für Schrank 600x2000mm);RIT.5051.037;Rittal;5051.037;;;1;stk;Montageplatte;;;passend - VX 8605.000 / 8606.000;Mechanik;;;;;499;1896;3;;;;4028177928237
+Rittal VX25 Montageplatte 699x1896mm verzinkt (für Schrank 800x2000mm);RIT.5051.043;Rittal;5051.043;;;1;stk;Montageplatte;;;passend - VX 8805.000 / 8806.000 / 8808.000;Mechanik;;;;;699;1896;3;;;;4028177928176
+Rittal VX25 Montageplatte 899x1896mm verzinkt (für Schrank 1000x2000mm);RIT.5051.024;Rittal;5051.024;;;1;stk;Montageplatte;;;passend - VX 8005.000 / 8006.000;Mechanik;;;;;899;1896;3;;;;4028177928367
+Rittal VX25 Montageplatte 1099x1896mm verzinkt (für Schrank 1200x2000mm);RIT.5051.029;Rittal;5051.029;;;1;stk;Montageplatte;;;passend - VX 8206.000 / 8208.000;Mechanik;;;;;1099;1896;3;;;;4028177928312
+Rittal VX25 Anreih-Schaltschrank 600x2000x500mm 1-türig IP55 mit Montageplatte;RIT.8605.000;Rittal;8605.000;;;1;stk;Schaltschrank;;;VX 8605.000;Mechanik;;;;;600;2000;500;;;;4028177813724
+Rittal VX25 Anreih-Schaltschrank 600x2000x600mm 1-türig IP55 mit Montageplatte;RIT.8606.000;Rittal;8606.000;;;1;stk;Schaltschrank;;;VX 8606.000;Mechanik;;;;;600;2000;600;;;;4028177813731
+Rittal VX25 Anreih-Schaltschrank 800x2000x500mm 1-türig IP55 mit Montageplatte;RIT.8805.000;Rittal;8805.000;;;1;stk;Schaltschrank;;;VX 8805.000;Mechanik;;;;;800;2000;500;;;;4028177813830
+Rittal VX25 Anreih-Schaltschrank 800x2000x600mm 1-türig IP55 mit Montageplatte;RIT.8806.000;Rittal;8806.000;;;1;stk;Schaltschrank;;;VX 8806.000;Mechanik;;;;;800;2000;600;;;;4028177813847
+Rittal VX25 Anreih-Schaltschrank 800x2000x800mm 1-türig IP55 mit Montageplatte;RIT.8808.000;Rittal;8808.000;;;1;stk;Schaltschrank;;;VX 8808.000;Mechanik;;;;;800;2000;800;;;;4028177813854
+Rittal VX25 Anreih-Schaltschrank 1000x2000x500mm 2-türig IP55 mit Montageplatte;RIT.8005.000;Rittal;8005.000;;;1;stk;Schaltschrank;;;VX 8005.000;Mechanik;;;;;1000;2000;500;;;;4028177813540
+Rittal VX25 Anreih-Schaltschrank 1000x2000x600mm 2-türig IP55 mit Montageplatte;RIT.8006.000;Rittal;8006.000;;;1;stk;Schaltschrank;;;VX 8006.000;Mechanik;;;;;1000;2000;600;;;;4028177813557
+Rittal VX25 Anreih-Schaltschrank 1200x2000x600mm 2-türig IP55 mit Montageplatte;RIT.8206.000;Rittal;8206.000;;;1;stk;Schaltschrank;;;VX 8206.000;Mechanik;;;;;1200;2000;600;;;;4028177813601
+Rittal VX25 Anreih-Schaltschrank 1200x2000x800mm 2-türig IP55 mit Montageplatte;RIT.8208.000;Rittal;8208.000;;;1;stk;Schaltschrank;;;VX 8208.000;Mechanik;;;;;1200;2000;800;;;;4028177813595
+Siemens SIMBOX WP Aufputz-Kleinverteiler IP65 1-reihig 18 TE RAL 7035;SIE.8GB1371-3;Siemens;8GB1371-3;;;1;stk;Kleinverteiler;;;SIMBOX WP 18TE;Mechanik;;;;;410;285;140;;;;4001869220871
+Siemens SIMBOX WP Aufputz-Kleinverteiler IP65 2-reihig 36 TE RAL 7035;SIE.8GB1372-3;Siemens;8GB1372-3;;;1;stk;Kleinverteiler;;;SIMBOX WP 36TE;Mechanik;;;;;410;463;140;;;;4001869220895
+Siemens SIMBOX WP Aufputz-Kleinverteiler IP65 3-reihig 54 TE RAL 7035;SIE.8GB1373-3;Siemens;8GB1373-3;;;1;stk;Kleinverteiler;;;SIMBOX WP 54TE;Mechanik;;;;;410;615;140;;;;4001869232324
+Siemens ALPHA 400 Wandverteiler Aufputz IP43 SK1 300x950x210mm;SIE.8GK1102-4KK12;Siemens;8GK1102-4KK12;;;1;stk;Wandverteiler;;;ALPHA 400;Mechanik;;;;;300;950;210;;;;4001869257914
+Siemens ALPHA 400 Wandverteiler Aufputz IP43 SK1 550x950x210mm;SIE.8GK1102-4KK22;Siemens;8GK1102-4KK22;;;1;stk;Wandverteiler;;;ALPHA 400;Mechanik;;;;;550;950;210;;;;4001869258072
+Siemens ALPHA 400 Wandverteiler Aufputz IP43 SK1 550x1250x210mm;SIE.8GK1102-6KK22;Siemens;8GK1102-6KK22;;;1;stk;Wandverteiler;;;ALPHA 400;Mechanik;;;;;550;1250;210;;;;4001869258171
+Siemens ALPHA 400 Wandverteiler Aufputz IP43 SK1 800x1250x210mm;SIE.8GK1102-6KK32;Siemens;8GK1102-6KK32;;;1;stk;Wandverteiler;;;ALPHA 400;Mechanik;;;;;800;1250;210;;;;4001869258188
+Siemens ALPHA 630 Standschrank IP43 SK1 300x1900x210mm;SIE.8GK1302-8KK12;Siemens;8GK1302-8KK12;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;300;1900;210;;;;4001869261324
+Siemens ALPHA 630 Standschrank IP43 SK1 550x1900x210mm;SIE.8GK1302-8KK22;Siemens;8GK1302-8KK22;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;550;1900;210;;;;4001869261331
+Siemens ALPHA 630 Standschrank IP43 SK1 800x1900x210mm;SIE.8GK1302-8KK32;Siemens;8GK1302-8KK32;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;800;1900;210;;;;4001869261348
+Siemens ALPHA 630 Standschrank IP43 SK1 1050x1900x210mm;SIE.8GK1302-8KK42;Siemens;8GK1302-8KK42;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;1050;1900;210;;;;4001869261355
+Siemens ALPHA 630 Standschrank IP43 SK1 1300x1900x210mm;SIE.8GK1302-8KK52;Siemens;8GK1302-8KK52;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;1300;1900;210;;;;4001869261362

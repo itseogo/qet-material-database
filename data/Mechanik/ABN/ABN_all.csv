@@ -1,15 +1,15 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-ABN Amigo Unterputz-Kleinverteiler 1-reihig 12TE IP30 mit Volltür;ABN.A12UP;ABN;A12UP;;;1;stk;Kleinverteiler UP;;;A12UP;Mechanik;;;;;344;349;101;;;;
-ABN Amigo Unterputz-Kleinverteiler 2-reihig 24TE IP30 mit Volltür;ABN.A24UP;ABN;A24UP;;;1;stk;Kleinverteiler UP;;;A24UP;Mechanik;;;;;344;474;101;;;;
-ABN Amigo Unterputz-Kleinverteiler 3-reihig 36TE IP30 mit Volltür;ABN.A36UP;ABN;A36UP;;;1;stk;Kleinverteiler UP;;;A36UP;Mechanik;;;;;344;624;101;;;;
-ABN Amigo Unterputz-Kleinverteiler 4-reihig 48TE IP30 mit Volltür;ABN.A48UP;ABN;A48UP;;;1;stk;Kleinverteiler UP;;;A48UP;Mechanik;;;;;344;749;101;;;;
-ABN Amigo Aufputz-Kleinverteiler 1-reihig 12TE IP30;ABN.A12A;ABN;A12A;;;1;stk;Kleinverteiler AP;;;A12A;Mechanik;;;;;300;245;107;;;;
-ABN Amigo Aufputz-Kleinverteiler 2-reihig 24TE IP30;ABN.A24A;ABN;A24A;;;1;stk;Kleinverteiler AP;;;A24A;Mechanik;;;;;300;370;107;;;;
-ABN Amigo Aufputz-Kleinverteiler 3-reihig 36TE IP30;ABN.A36A;ABN;A36A;;;1;stk;Kleinverteiler AP;;;A36A;Mechanik;;;;;300;495;106;;;;
-ABN Amigo Aufputz-Kleinverteiler 4-reihig 48TE IP30;ABN.A48A;ABN;A48A;;;1;stk;Kleinverteiler AP;;;A48A;Mechanik;;;;;300;620;106;;;;
-ABN S-Serie Systemgehäuse Zählerschrank 2-feldrig 1100x550x210mm IP43 SKII;ABN.S27;ABN;S27;;;1;stk;Zählerschrank;;;S27;Mechanik;;;;;550;1100;210;;;;
-ABN S-Serie Systemgehäuse Zählerschrank 3-feldrig 1100x800x210mm IP43 SKII;ABN.S37;ABN;S37;;;1;stk;Zählerschrank;;;S37;Mechanik;;;;;800;1100;210;;;;
+ABN Amigo Unterputz-Kleinverteiler 1-reihig 12TE IP30 mit Volltür;ABN.A12UP;ABN;A12UP;;;1;stk;Kleinverteiler UP;;;A12UP;Mechanik;;;;;344;349;101;;;;4015153205918
+ABN Amigo Unterputz-Kleinverteiler 2-reihig 24TE IP30 mit Volltür;ABN.A24UP;ABN;A24UP;;;1;stk;Kleinverteiler UP;;;A24UP;Mechanik;;;;;344;474;101;;;;4015153205949
+ABN Amigo Unterputz-Kleinverteiler 3-reihig 36TE IP30 mit Volltür;ABN.A36UP;ABN;A36UP;;;1;stk;Kleinverteiler UP;;;A36UP;Mechanik;;;;;344;624;101;;;;4015153205963
+ABN Amigo Unterputz-Kleinverteiler 4-reihig 48TE IP30 mit Volltür;ABN.A48UP;ABN;A48UP;;;1;stk;Kleinverteiler UP;;;A48UP;Mechanik;;;;;344;749;101;;;;4015153205987
+ABN Amigo Aufputz-Kleinverteiler 1-reihig 12TE IP30;ABN.A12A;ABN;A12A;;;1;stk;Kleinverteiler AP;;;A12A;Mechanik;;;;;300;245;107;;;;4015153035287
+ABN Amigo Aufputz-Kleinverteiler 2-reihig 24TE IP30;ABN.A24A;ABN;A24A;;;1;stk;Kleinverteiler AP;;;A24A;Mechanik;;;;;300;370;107;;;;4015153035294
+ABN Amigo Aufputz-Kleinverteiler 3-reihig 36TE IP30;ABN.A36A;ABN;A36A;;;1;stk;Kleinverteiler AP;;;A36A;Mechanik;;;;;300;495;106;;;;4015153035300
+ABN Amigo Aufputz-Kleinverteiler 4-reihig 48TE IP30;ABN.A48A;ABN;A48A;;;1;stk;Kleinverteiler AP;;;A48A;Mechanik;;;;;300;620;106;;;;4015153035317
+ABN S-Serie Systemgehäuse Zählerschrank 2-feldrig 1100x550x210mm IP43 SKII;ABN.S27;ABN;S27;;;1;stk;Zählerschrank;;;S27;Mechanik;;;;;550;1100;210;;;;4015153000117
+ABN S-Serie Systemgehäuse Zählerschrank 3-feldrig 1100x800x210mm IP43 SKII;ABN.S37;ABN;S37;;;1;stk;Zählerschrank;;;S37;Mechanik;;;;;800;1100;210;;;;4015153000186
 ABN S-Serie Systemgehäuse Zählerschrank 4-feldrig 1100x1050x210mm IP43 SKII;ABN.S47;ABN;S47;;;1;stk;Zählerschrank;;;S47;Mechanik;;;;;1050;1100;210;;;;
 ABN S-Serie Systemgehäuse Zählerschrank 2-feldrig 1400x550x210mm IP43 SKII;ABN.S29;ABN;S29;;;1;stk;Zählerschrank;;;S29;Mechanik;;;;;550;1400;210;;;;
 ABN S-Serie Systemgehäuse Zählerschrank 3-feldrig 1400x800x210mm IP43 SKII;ABN.S39;ABN;S39;;;1;stk;Zählerschrank;;;S39;Mechanik;;;;;800;1400;210;;;;
