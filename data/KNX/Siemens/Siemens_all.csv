@@ -1,0 +1,7 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Siemens GAMMA N 125/22 KNX Spannungsversorgung 640mA 4TE REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;stk;KNX Spannungsversorgung;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;
+Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2TE REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;stk;KNX IP-Schnittstelle;;;N 148/23;KNX;30V DC;;;;36;90;60;;;
+Siemens GAMMA N 512/12 KNX Schaltaktor REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;stk;KNX Schaltaktor;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;
+Siemens GAMMA N 523/02 KNX Jalousieaktor REG;SIE.5WG1523-1AB02;Siemens;5WG1523-1AB02;;;1;stk;KNX Jalousieaktor;;;N 523/02;KNX;230V AC;;;;72;90;60;;;
+Siemens GAMMA N 562/02 KNX Heizungsaktor REG;SIE.5WG1562-1AB02;Siemens;5WG1562-1AB02;;;1;stk;KNX Heizungsaktor;;;N 562/02;KNX;230V AC;;;;72;90;60;;;

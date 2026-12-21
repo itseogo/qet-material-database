@@ -1,0 +1,11 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Theben PS 640 mA T KNX Spannungsversorgung 640mA 4TE REG;THB.9070958;Theben;9070958;;;1;stk;KNX Spannungsversorgung;;;PS 640 mA T KNX;KNX;230V AC;0,64A;;;72;90;65;;;
+Theben Sec KNX Linienkoppler Data Secure 2TE REG;THB.9080048;Theben;9080048;;;1;stk;KNX Linienkoppler;;;Sec KNX;KNX;30V DC;;;;36;90;65;;;
+Theben RMG 8 S KNX Schaltaktor 8-fach 16A MIX2 Grundmodul REG;THB.4930220;Theben;4930220;;;1;stk;KNX Schaltaktor;;;RMG 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;
+Theben RMG 8 T KNX Schalt-/Jalousieaktor 8-fach MIX2 Grundmodul REG;THB.4930200;Theben;4930200;;;1;stk;KNX Schaltaktor;;;RMG 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;
+Theben RMG 4 I KNX Schaltaktor 4-fach Strommessung MIX2 Grundmodul REG;THB.4930210;Theben;4930210;;;1;stk;KNX Schaltaktor;;;RMG 4 I KNX;KNX;230V AC;16A;;;72;90;65;;;
+Theben JMG 4 T KNX Jalousieaktor 4-fach MIX2 Grundmodul REG;THB.4930250;Theben;4930250;;;1;stk;KNX Jalousieaktor;;;JMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;
+Theben DMG 2 T KNX Universal-Dimmaktor 2-fach 400W MIX2 Grundmodul REG;THB.4930270;Theben;4930270;;;1;stk;KNX Dimmaktor;;;DMG 2 T KNX;KNX;230V AC;;;;72;90;65;;;
+Theben HMG 4 T KNX Heizungsaktor 4-fach Triac MIX2 Grundmodul REG;THB.4930240;Theben;4930240;;;1;stk;KNX Heizungsaktor;;;HMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;
+Theben RM 8 T KNX Schalt-/Jalousieaktor 8-fach FIX1 REG;THB.4940200;Theben;4940200;;;1;stk;KNX Schaltaktor;;;RM 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;

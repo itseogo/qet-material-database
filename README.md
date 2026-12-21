@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 1,651 items, English categories):**
+> **Direct download – complete database (all 1,709 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -26,6 +26,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
    - [`en/Cables/Cables_all.csv`](en/Cables/Cables_all.csv)
    - [`en/Connectors/Connectors_all.csv`](en/Connectors/Connectors_all.csv)
    - [`en/Contactors/Contactors_all.csv`](en/Contactors/Contactors_all.csv)
+   - [`en/KNX/KNX_all.csv`](en/KNX/KNX_all.csv)
    - [`en/Mechanics/Mechanics_all.csv`](en/Mechanics/Mechanics_all.csv)
    - [`en/PLC/PLC_all.csv`](en/PLC/PLC_all.csv)
    - [`en/Power_Supplies/Power_Supplies_all.csv`](en/Power_Supplies/Power_Supplies_all.csv)
@@ -89,6 +90,17 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Terminals/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grey/blue/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX) |
 | **Weidmüller** | [`Weidmueller_all.csv`](en/Terminals/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, beige/blue/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
 
+#### `en/KNX/` (45 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **ABB** | [`ABB_all.csv`](en/KNX/ABB/ABB_all.csv) | `KNX_i-bus_REG` (SV/S 30.640.5.1, IPS/S 3.1.1, SA/S 8.16.2.2, JRA/S 4.230.5.1, UD/S 4.210.2.1) |
+| **Busch-Jaeger** | [`Busch-Jaeger_all.csv`](en/KNX/Busch-Jaeger/Busch-Jaeger_all.csv) | `KNX_Busch-Jaeger` (6197/13–15 universal dimmers, 6186/01 UP, 6320/38 Busch-triton) |
+| **Gira** | [`Gira_all.csv`](en/KNX/Gira/Gira_all.csv) | `KNX_Gira_REG` (212200/213000 power supplies, 216700 IP router, 502800/503800 actuators, 217400 dimmer) |
+| **Jung** | [`Jung_all.csv`](en/KNX/Jung/Jung_all.csv) | `KNX_Jung_REG` (20640 REG, IPS/IPR 300 SREG, 2308.16 REGHM, 2504 REGHE, 3904 REGHE) |
+| **MDT** | [`MDT_all.csv`](en/KNX/MDT/MDT_all.csv) | `KNX_MDT_REG_UP` (STV-0640.02, SCN-IP000.03, AKI/AKS, JAL, AKD, AKH, BE-08000.02, BE-GT2TW.02) |
+| **Siemens** | [`Siemens_all.csv`](en/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02) |
+| **Theben** | [`Theben_all.csv`](en/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec coupler, RMG 8 S/T, RMG 4 I, JMG 4 T, DMG 2 T, HMG 4 T, RM 8 T) |
+
 #### `en/Mechanics/` (90 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
@@ -117,13 +129,15 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](en/Power_Supplies/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1.25–20 A, 24 V DC) |
 | **Weidmüller** | [`Weidmueller_all.csv`](en/Power_Supplies/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
-#### `en/Relays/` (42 items)
+#### `en/Relays/` (55 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Eaton** | [`Eaton_all.csv`](en/Relays/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (impulse relays `Z-S`, installation relays `Z-R`, staircase timer `TLE`, multifunction timers `ETR2`/`ETR4`) |
 | **Eltako** | [`Eltako_all.csv`](en/Relays/Eltako/Eltako_all.csv) | `Eltako_Reiheneinbau_Relais` (`ES12` impulse switches, `TLZ12` staircase timers, `MFZ12` multifunction timers, `ER12` relays) |
+| **Finder** | [`Finder_all.csv`](en/Relays/Finder/Finder_all.csv) | `Finder_Relais_Zeitrelais` (`20.21`/`26.01` impulse relays, `14.01` staircase timer, `80.01` multifunction timer, `48.52`/`58.34` coupling relays) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Relays/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 CO & 4 CO, 24 V DC & 230 V AC, with & without manual test button) |
 | **Siemens** | [`Siemens_all.csv`](en/Relays/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4` impulse & switching relays, `7LF45` digital time switches, `3RP25` multifunction timers screw & spring-loaded) |
+| **Theben** | [`Theben_all.csv`](en/Relays/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` staircase timers, `TR 610`/`612 top3` & `SELEKTA 170 top3` digital/astro time switches) |
 | **Wago** | [`Wago_all.csv`](en/Relays/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Series 788 2 CO & Series 858 4 CO, 24 V & 230 V, with & without manual override) |
 
 #### `en/Contactors/` (100 items)
@@ -178,7 +192,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 1.651 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 1.709 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -193,6 +207,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
    - [`data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv`](data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv)
    - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
    - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
+   - [`data/KNX/KNX_all.csv`](data/KNX/KNX_all.csv)
    - [`data/Mechanik/Mechanik_all.csv`](data/Mechanik/Mechanik_all.csv)
    - [`data/Netzteile/Netzteile_all.csv`](data/Netzteile/Netzteile_all.csv)
    - [`data/Relais/Relais_all.csv`](data/Relais/Relais_all.csv)
@@ -267,6 +282,17 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Klemmen/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grau/blau/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data/Klemmen/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, dunkelbeige/blau/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
 
+#### `data/KNX/` (45 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **ABB** | [`ABB_all.csv`](data/KNX/ABB/ABB_all.csv) | `KNX_i-bus_REG` (SV/S 30.640.5.1, IPS/S 3.1.1, SA/S 8.16.2.2, JRA/S 4.230.5.1, UD/S 4.210.2.1) |
+| **Busch-Jaeger** | [`Busch-Jaeger_all.csv`](data/KNX/Busch-Jaeger/Busch-Jaeger_all.csv) | `KNX_Busch-Jaeger` (6197/13–15 Universal-Dimmer, 6186/01 UP, 6320/38 Busch-triton) |
+| **Gira** | [`Gira_all.csv`](data/KNX/Gira/Gira_all.csv) | `KNX_Gira_REG` (212200/213000 Spannungsversorgungen, 216700 IP-Router, 502800/503800 Aktoren, 217400 Dimmer) |
+| **Jung** | [`Jung_all.csv`](data/KNX/Jung/Jung_all.csv) | `KNX_Jung_REG` (20640 REG, IPS/IPR 300 SREG, 2308.16 REGHM, 2504 REGHE, 3904 REGHE) |
+| **MDT** | [`MDT_all.csv`](data/KNX/MDT/MDT_all.csv) | `KNX_MDT_REG_UP` (STV-0640.02, SCN-IP000.03, AKI/AKS, JAL, AKD, AKH, BE-08000.02, BE-GT2TW.02) |
+| **Siemens** | [`Siemens_all.csv`](data/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02) |
+| **Theben** | [`Theben_all.csv`](data/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec Koppler, RMG 8 S/T, RMG 4 I, JMG 4 T, DMG 2 T, HMG 4 T, RM 8 T) |
+
 #### `data/Mechanik/` (90 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
@@ -285,13 +311,15 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Wago** | [`Wago_all.csv`](data/Netzteile/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1,25–20 A, 24 V DC) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data/Netzteile/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
-#### `data/Relais/` (42 Artikel)
+#### `data/Relais/` (55 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Eaton** | [`Eaton_all.csv`](data/Relais/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (Stromstoßschalter `Z-S`, Installationsrelais `Z-R`, Treppenlicht `TLE`, Multifunktions-Zeitrelais `ETR2`/`ETR4`) |
 | **Eltako** | [`Eltako_all.csv`](data/Relais/Eltako/Eltako_all.csv) | `Eltako_Reiheneinbau_Relais` (`ES12` Stromstoßschalter, `TLZ12` Treppenlicht, `MFZ12` Multifunktions-Zeitrelais, `ER12` Schaltrelais) |
+| **Finder** | [`Finder_all.csv`](data/Relais/Finder/Finder_all.csv) | `Finder_Relais_Zeitrelais` (`20.21`/`26.01` Stromstoßschalter, `14.01` Treppenlicht, `80.01` Multifunktions-Zeitrelais, `48.52`/`58.34` Koppelrelais) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Relais/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 Wechsler & 4 Wechsler, 24 V DC & 230 V AC, mit & ohne Handbedienung/Prüftaste) |
 | **Siemens** | [`Siemens_all.csv`](data/Relais/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4` Stromstoß-/Schaltrelais, `7LF45` Schaltuhren, `3RP25` Multifunktions-Zeitrelais Schraub & Federzug) |
+| **Theben** | [`Theben_all.csv`](data/Relais/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` Treppenlicht, `TR 610`/`612 top3` & `SELEKTA 170 top3` Digital-/Astro-Zeitschaltuhren) |
 | **Wago** | [`Wago_all.csv`](data/Relais/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Serie 788 2 Wechsler & Serie 858 4 Wechsler, 24 V & 230 V, mit & ohne Handbedienung) |
 
 #### `data/Schuetze/` (100 Artikel)

@@ -1,0 +1,10 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Finder 20.21.8.230.0000 Stromstoßschalter REG 1S 16A 230V AC 1TE;FND.20.21.8.230.0000;Finder;20.21.8.230.0000;;;1;stk;Stromstoßschalter;;;20.21.8.230.0000;Relais;230V AC;16A;;;17.5;84;60;;;
+Finder 26.01.8.230.0000 Stromstoßschalter UP 1S 10A 230V AC;FND.26.01.8.230.0000;Finder;26.01.8.230.0000;;;1;stk;Stromstoßschalter;;;26.01.8.230.0000;Relais;230V AC;10A;;;46.6;46.6;26;;;
+Finder 14.01.8.230.0000 Treppenlichtautomat elektronisch 16A 230V AC 1TE REG;FND.14.01.8.230.0000;Finder;14.01.8.230.0000;;;1;stk;Treppenlichtautomat;;;14.01.8.230.0000;Relais;230V AC;16A;;;17.5;88.8;60.8;;;
+Finder 80.01.0.240.0000 Multifunktions-Zeitrelais 1W 16A 12-240V AC/DC 1TE REG;FND.80.01.0.240.0000;Finder;80.01.0.240.0000;;;1;stk;Zeitrelais;;;80.01.0.240.0000;Relais;12-240V AC/DC;16A;;;17.5;84;60.8;;;
+Finder 48.52.7.024.0050 Koppelrelais 2W 8A 24V DC Hutschiene;FND.48.52.7.024.0050;Finder;48.52.7.024.0050;;;1;stk;Koppelrelais;;;48.52.7.024.0050;Relais;24V DC;8A;;;15.8;78.6;75.3;;;
+Finder 48.52.8.230.0060 Koppelrelais 2W 8A 230V AC Hutschiene;FND.48.52.8.230.0060;Finder;48.52.8.230.0060;;;1;stk;Koppelrelais;;;48.52.8.230.0060;Relais;230V AC;8A;;;15.8;78.6;75.3;;;
+Finder 58.34.9.024.0050 Koppelrelais 4W 7A 24V DC Hutschiene;FND.58.34.9.024.0050;Finder;58.34.9.024.0050;;;1;stk;Koppelrelais;;;58.34.9.024.0050;Relais;24V DC;7A;;;27;78.4;86.9;;;
+Finder 58.34.8.230.0060 Koppelrelais 4W 7A 230V AC Hutschiene;FND.58.34.8.230.0060;Finder;58.34.8.230.0060;;;1;stk;Koppelrelais;;;58.34.8.230.0060;Relais;230V AC;7A;;;27;78.4;86.9;;;
