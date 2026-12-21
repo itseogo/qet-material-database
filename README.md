@@ -1,18 +1,92 @@
 # QElectroTech Material & Cable Database
 
-Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
-
-*Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, VDE core colors, and cable outer diameters in `Breite [mm]`).*
-
-> **Direkt-Download komplette Datenbank (alle 419 Artikel):**
-> 👉 [qet_material_list.csv herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
-> Oder gesamtes Repository als ZIP: **Code → Download ZIP**
+[🇬🇧 English](#english) | [🇩🇪 Deutsch](#deutsch)
 
 ---
 
-## Aufbau / Structure
+<a id="english"></a>
+## 🇬🇧 English
 
-Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder als eigene Materialliste oder über den Import im Materiallisten-Manager). Du kannst genau die Granularität herunterladen, die du brauchst:
+Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
+
+> **Direct download – complete database (all 419 items):**
+> 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
+> Or download the entire repository as a ZIP archive: **Code → Download ZIP**
+
+### Structure
+
+Every CSV file in this repository is ready to use directly in QElectroTech (either as your main materials list or via import in the Materials List manager). Download only what you need:
+
+1. **Complete database (all categories & manufacturers):**
+   - [`qet_material_list.csv`](qet_material_list.csv)
+2. **Entire category (all manufacturers in one category):**
+   - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
+   - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
+   - [`data/Schutzeinrichtung/Schutzeinrichtung_all.csv`](data/Schutzeinrichtung/Schutzeinrichtung_all.csv)
+3. **Entire manufacturer within a category:**
+   - `data/<Category>/<Manufacturer>/<Manufacturer>_all.csv` (e.g. [`data/Kabel/Lapp/Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv))
+4. **Individual product series:**
+   - `data/<Category>/<Manufacturer>/<Series>.csv` (e.g. [`data/Kabel/Lapp/NYM-J.csv`](data/Kabel/Lapp/NYM-J.csv), [`data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv`](data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv), [`data/Kabel/Telegaertner/Patchkabel_RJ45.csv`](data/Kabel/Telegaertner/Patchkabel_RJ45.csv))
+
+### Included Categories & Manufacturers
+
+#### `data/Kabel/` (381 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Lapp** | [`Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (up to 240 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Helukabel** | [`Helukabel_all.csv`](data/Kabel/Helukabel/Helukabel_all.csv) | `NYM-J`, `NYY-J`, `JZ-500_OZ-500`, `Y-CY-JZ_Y-CY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `Cat7_Verlegekabel` |
+| **Faber Kabel** | [`Faber_Kabel_all.csv`](data/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Telegärtner** | [`Telegaertner_all.csv`](data/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0.5 m – 10.0 m, pre-assembled) |
+
+#### `data/Klemmen/` (21 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Wago** | [`Wago_all.csv`](data/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen`, `TOPJOB_S_Installationsetagenklemmen`, `TOPJOB_S_Trennklemmen` |
+
+#### `data/Schutzeinrichtung/` (17 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL`, `FI-LS_PXK`, `FI-Schalter_PXF` |
+| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` |
+
+### Usage in QElectroTech
+
+1. Download the desired CSV file via GitHub (**Raw → Save link as…**).
+2. In QElectroTech, go to **Settings → General → Collections → Materials list file** and select the file (or import it into your existing materials list).
+3. To use the unified material and cable list, also enable **Use the materials list file for cable types** (category `Kabel`).
+4. For cables, the **`width` (`Breite [mm]`)** column stores the approximate outer diameter in mm (for duplex cables, `width` × `height`) for cable gland and cable entry tables.
+
+### Contributing
+
+Always add or edit items in the individual series file under `data/<Category>/<Manufacturer>/<Series>.csv`, then run the build script to automatically regenerate and validate all combined files (`*_all.csv` and `qet_material_list.csv`):
+
+```bash
+python scripts/build_lists.py
+```
+
+Please only contribute factual, publicly available technical data — **no** product photos, **no** manufacturer logos, **no** PDF datasheets, **no** copied marketing descriptions, and **no** distributor/purchase prices.
+
+### License & Disclaimer
+
+- **Data (`*.csv`):** Licensed under **CC0 1.0 Universal** (see [`LICENSE`](LICENSE)) — fully compatible with QElectroTech (`GPL-2.0-or-later`).
+- **Build script (`scripts/build_lists.py`):** `GPL-2.0-or-later`.
+- **Trademarks:** This is an independent open-source community project and is not affiliated with any of the listed manufacturers. All brand, company, and product names are the property of their respective owners and are used solely to identify real-world components.
+- **No warranty:** All technical specifications (article numbers, cross-sections, core colors, dimensions, outer diameters) are provided **without warranty**. For binding electrical design, safety, and ordering, always refer to the official manufacturer datasheets.
+
+---
+
+<a id="deutsch"></a>
+## 🇩🇪 Deutsch
+
+Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
+
+> **Direkt-Download komplette Datenbank (alle 419 Artikel):**
+> 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
+> Oder gesamtes Repository als ZIP: **Code → Download ZIP**
+
+### Aufbau
+
+Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder als eigene Materialliste oder über den Import im Materiallisten-Manager). Du kannst genau das herunterladen, was du brauchst:
 
 1. **Komplette Datenbank (alle Kategorien & Hersteller):**
    - [`qet_material_list.csv`](qet_material_list.csv)
@@ -25,11 +99,9 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 4. **Einzelne Baureihe / Kabelserie:**
    - `data/<Kategorie>/<Hersteller>/<Serie>.csv` (z. B. [`data/Kabel/Lapp/NYM-J.csv`](data/Kabel/Lapp/NYM-J.csv), [`data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv`](data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv), [`data/Kabel/Telegaertner/Patchkabel_RJ45.csv`](data/Kabel/Telegaertner/Patchkabel_RJ45.csv))
 
----
+### Enthaltene Kategorien & Hersteller
 
-## Enthaltene Kategorien & Hersteller / Included Categories
-
-### `data/Kabel/` (381 Artikel)
+#### `data/Kabel/` (381 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Lapp** | [`Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (bis 240 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
@@ -37,29 +109,25 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Faber Kabel** | [`Faber_Kabel_all.csv`](data/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (bis 300 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Telegärtner** | [`Telegaertner_all.csv`](data/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0,5 m – 10,0 m, fertig konfektioniert) |
 
-### `data/Klemmen/` (21 Artikel)
+#### `data/Klemmen/` (21 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Wago** | [`Wago_all.csv`](data/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen`, `TOPJOB_S_Installationsetagenklemmen`, `TOPJOB_S_Trennklemmen` |
 
-### `data/Schutzeinrichtung/` (17 Artikel)
+#### `data/Schutzeinrichtung/` (17 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL`, `FI-LS_PXK`, `FI-Schalter_PXF` |
 | **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` |
 
----
+### Verwendung in QElectroTech
 
-## Verwendung in QElectroTech / Usage in QElectroTech
-
-1. Gewünschte CSV-Datei über GitHub (**Raw → Speichern unter…**) herunterladen.
+1. Gewünschte CSV-Datei über GitHub (**Raw → Ziel speichern unter…**) herunterladen.
 2. In QElectroTech unter **Einstellungen → Allgemein → Sammlungen → Datei der Materialliste** auswählen (oder in eine bestehende Materialliste importieren).
-3. Für gemeinsame Material- und Kabelliste zusätzlich die Option **Materialliste für Kabeltypen verwenden** (Kategorie `Kabel`) aktivieren.
+3. Für die gemeinsame Material- und Kabelliste zusätzlich die Option **Materialliste für Kabeltypen verwenden** (Kategorie `Kabel`) aktivieren.
 4. Bei Kabeln enthält das Feld **`Breite [mm]`** den ca.-Außendurchmesser in mm (bei Duplex-Kabeln `Breite [mm]` × `Höhe [mm]`) für Kabeleinführungs- und Verschraubungstabellen.
 
----
-
-## Mitwirken / Contributing
+### Mitwirken
 
 Neue Artikel oder Serien bitte immer in die jeweilige Einzeldatei unter `data/<Kategorie>/<Hersteller>/<Serie>.csv` eintragen und anschließend das Build-Skript ausführen, damit alle Sammeldateien (`*_all.csv` und `qet_material_list.csv`) automatisch neu erzeugt und validiert werden:
 
@@ -69,10 +137,9 @@ python scripts/build_lists.py
 
 Bitte nur sachliche, öffentlich zugängliche technische Daten eintragen – **keine** Produktbilder, **keine** Herstellerlogos, **keine** PDF-Datenblätter, **keine** kopierten Werbetexte und **keine** Einkaufspreise.
 
----
+### Lizenz & Rechtlicher Hinweis
 
-## Lizenz & Rechtlicher Hinweis / License & Disclaimer
-
-- **Lizenz:** Die Datensätze in diesem Repository stehen unter **CC0 1.0 Universal** (siehe [`LICENSE`](LICENSE)).
+- **Daten (`*.csv`):** Lizenziert unter **CC0 1.0 Universal** (siehe [`LICENSE`](LICENSE)) – voll kompatibel mit QElectroTech (`GPL-2.0-or-later`).
+- **Build-Skript (`scripts/build_lists.py`):** `GPL-2.0-or-later`.
 - **Markenhinweis:** Dies ist ein unabhängiges Open-Source-Community-Projekt und steht in keiner Verbindung zu den genannten Herstellern. Alle genannten Marken-, Firmen- und Produktnamen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Identifikation realer Bauteile.
 - **Haftungsausschluss:** Alle Angaben (Artikelnummern, Querschnitte, Aderfarben, Abmessungen, Außendurchmesser) erfolgen nach bestem Wissen, jedoch **ohne Gewähr**. Für verbindliche Elektroplanung, Auslegung, Sicherheit und Bestellung sind ausschließlich die jeweils aktuellen offiziellen Herstellerdatenblätter maßgeblich.
