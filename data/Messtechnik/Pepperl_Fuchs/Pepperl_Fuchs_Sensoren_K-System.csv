@@ -1,0 +1,10 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Pepperl+Fuchs NBB2-12GM50-E2-V1 Induktiver Sensor M12 bündig Sn=2mm PNP NO;PF.NBB2-12GM50-E2-V1;Pepperl+Fuchs;NBB2-12GM50-E2-V1;;;1;stk;Induktiver Sensor;;;NBB2-12GM50-E2-V1;Messtechnik;10-30V DC;;;;;;;;;
+Pepperl+Fuchs NBB4-12GM50-E2-V1 Induktiver Sensor M12 bündig Sn=4mm PNP NO;PF.NBB4-12GM50-E2-V1;Pepperl+Fuchs;NBB4-12GM50-E2-V1;;;1;stk;Induktiver Sensor;;;NBB4-12GM50-E2-V1;Messtechnik;10-30V DC;;;;;;;;;
+Pepperl+Fuchs NBB5-18GM50-E2-V1 Induktiver Sensor M18 bündig Sn=5mm PNP NO;PF.NBB5-18GM50-E2-V1;Pepperl+Fuchs;NBB5-18GM50-E2-V1;;;1;stk;Induktiver Sensor;;;NBB5-18GM50-E2-V1;Messtechnik;10-30V DC;;;;;;;;;
+Pepperl+Fuchs NBB8-18GM50-E2-V1 Induktiver Sensor M18 bündig Sn=8mm PNP NO;PF.NBB8-18GM50-E2-V1;Pepperl+Fuchs;NBB8-18GM50-E2-V1;;;1;stk;Induktiver Sensor;;;NBB8-18GM50-E2-V1;Messtechnik;10-30V DC;;;;;;;;;
+Pepperl+Fuchs NBN8-18GM50-E2-V1 Induktiver Sensor M18 nicht bündig Sn=8mm PNP NO;PF.NBN8-18GM50-E2-V1;Pepperl+Fuchs;NBN8-18GM50-E2-V1;;;1;stk;Induktiver Sensor;;;NBN8-18GM50-E2-V1;Messtechnik;10-30V DC;;;;;;;;;
+Pepperl+Fuchs UC500-30GM-IUR2-V15 Ultraschallsensor M30 30-500mm 4-20mA/0-10V;PF.104092;Pepperl+Fuchs;104092;;;1;stk;Ultraschallsensor;;;UC500-30GM-IUR2-V15;Messtechnik;10-30V DC;;;;;;;;;
+Pepperl+Fuchs KFD2-SR2-Ex1.W Trennschaltverstärker Ex i 1-kanalig Relais 24V DC;PF.132958;Pepperl+Fuchs;132958;;;1;stk;Ex-Trennbarriere;;;KFD2-SR2-Ex1.W;Messtechnik;24V DC;;;;20;115;115;;;
+Pepperl+Fuchs KFD2-STC5-Ex1 SMART-Transmitterspeisegerät Ex i 4-20mA HART SIL2;PF.70124109;Pepperl+Fuchs;70124109;;;1;stk;Ex-Trennbarriere;;;KFD2-STC5-Ex1;Messtechnik;24V DC;;;;20;115;115;;;

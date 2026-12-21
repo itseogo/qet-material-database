@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 1,790 items, English categories):**
+> **Direct download – complete database (all 1,826 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -27,6 +27,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
    - [`en/Connectors/Connectors_all.csv`](en/Connectors/Connectors_all.csv)
    - [`en/Contactors/Contactors_all.csv`](en/Contactors/Contactors_all.csv)
    - [`en/KNX/KNX_all.csv`](en/KNX/KNX_all.csv)
+   - [`en/Measurement/Measurement_all.csv`](en/Measurement/Measurement_all.csv)
    - [`en/Mechanics/Mechanics_all.csv`](en/Mechanics/Mechanics_all.csv)
    - [`en/PLC/PLC_all.csv`](en/PLC/PLC_all.csv)
    - [`en/Power_Supplies/Power_Supplies_all.csv`](en/Power_Supplies/Power_Supplies_all.csv)
@@ -101,6 +102,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Siemens** | [`Siemens_all.csv`](en/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02) |
 | **Theben** | [`Theben_all.csv`](en/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec coupler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Zennio** | [`Zennio_all.csv`](en/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
+
+#### `en/Measurement/` (36 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **ifm electronic** | [`ifm_all.csv`](en/Measurement/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |
+| **Oppermann Regelgeräte** | [`Oppermann_all.csv`](en/Measurement/Oppermann/Oppermann_all.csv) | `Oppermann_HLK_Sensoren_KRM` (PT1000 duct/strap-on/outdoor sensors & KRM-X duct smoke detectors) |
+| **Pepperl+Fuchs** | [`Pepperl_Fuchs_all.csv`](en/Measurement/Pepperl_Fuchs/Pepperl_Fuchs_all.csv) | `Pepperl_Fuchs_Sensoren_K-System` (NBB/NBN inductive, UC500 ultrasonic, KFD2 Ex i barriers) |
+| **VEGA** | [`VEGA_all.csv`](en/Measurement/VEGA/VEGA_all.csv) | `VEGA_Fuellstand_Druck` (VEGAPULS C 11–23, VEGABAR 28/38, VEGAPOINT 21, VEGASWING 51, VEGAMET 841) |
 
 #### `en/Mechanics/` (90 items)
 | Manufacturer | Combined file | Individual series |
@@ -193,7 +202,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 1.790 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 1.826 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -210,6 +219,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
    - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
    - [`data/KNX/KNX_all.csv`](data/KNX/KNX_all.csv)
    - [`data/Mechanik/Mechanik_all.csv`](data/Mechanik/Mechanik_all.csv)
+   - [`data/Messtechnik/Messtechnik_all.csv`](data/Messtechnik/Messtechnik_all.csv)
    - [`data/Netzteile/Netzteile_all.csv`](data/Netzteile/Netzteile_all.csv)
    - [`data/Relais/Relais_all.csv`](data/Relais/Relais_all.csv)
    - [`data/Schuetze/Schuetze_all.csv`](data/Schuetze/Schuetze_all.csv)
@@ -302,6 +312,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **ABN** | [`ABN_all.csv`](data/Mechanik/ABN/ABN_all.csv) | `Amigo_Kleinverteiler` (A12UP–A48UP UP & A12A–A48A AP 12–48 TE), `S-Serie_Zaehlerschraenke` (S27–S47 1100 mm & S29–S49 1400 mm IP43) |
 | **Hager** | [`Hager_all.csv`](data/Mechanik/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC UP & VA12CN–VA48CN AP), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
 | **Rittal** | [`Rittal_all.csv`](data/Mechanik/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (Klemmenkästen & E-Boxen IP66), `AX_Kompaktschaltschraenke` (Kompaktschaltschränke 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (Anreih-Schaltschränke 600–1200×2000 mm IP55), `Montageplatten` (Montageplatten für KX/AX/VX25) |
+
+#### `data/Messtechnik/` (36 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **ifm electronic** | [`ifm_all.csv`](data/Messtechnik/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |
+| **Oppermann Regelgeräte** | [`Oppermann_all.csv`](data/Messtechnik/Oppermann/Oppermann_all.csv) | `Oppermann_HLK_Sensoren_KRM` (PT1000 Kanal-/Anlege-/Außenfühler & KRM-X Kanalrauchmelder) |
+| **Pepperl+Fuchs** | [`Pepperl_Fuchs_all.csv`](data/Messtechnik/Pepperl_Fuchs/Pepperl_Fuchs_all.csv) | `Pepperl_Fuchs_Sensoren_K-System` (NBB/NBN Induktiv, UC500 Ultraschall, KFD2 Ex-i-Trennbarrieren) |
+| **VEGA** | [`VEGA_all.csv`](data/Messtechnik/VEGA/VEGA_all.csv) | `VEGA_Fuellstand_Druck` (VEGAPULS C 11–23, VEGABAR 28/38, VEGAPOINT 21, VEGASWING 51, VEGAMET 841) |
 
 #### `data/Netzteile/` (53 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |

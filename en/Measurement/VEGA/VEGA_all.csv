@@ -1,0 +1,11 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+VEGA VEGAPULS C 11 80GHz Radarsensor Füllstand bis 10m 4-20mA IP66/IP68;VEGA.PSC11;VEGA;PSC11;;;1;pcs;Füllstandssensor;;;VEGAPULS C 11;Measurement;24V DC;;;;;;;;;
+VEGA VEGAPULS C 21 80GHz Radarsensor Füllstand bis 20m 4-20mA IP66/IP68;VEGA.PSC21;VEGA;PSC21;;;1;pcs;Füllstandssensor;;;VEGAPULS C 21;Measurement;24V DC;;;;;;;;;
+VEGA VEGAPULS C 22 80GHz Radarsensor Füllstand bis 20m 4-20mA HART;VEGA.PSC22;VEGA;PSC22;;;1;pcs;Füllstandssensor;;;VEGAPULS C 22;Measurement;24V DC;;;;;;;;;
+VEGA VEGAPULS C 23 80GHz Radarsensor Füllstand bis 30m 4-20mA HART;VEGA.PSC23;VEGA;PSC23;;;1;pcs;Füllstandssensor;;;VEGAPULS C 23;Measurement;24V DC;;;;;;;;;
+VEGA VEGABAR 28 Druckmessumformer Keramik/Metall 4-20mA Bluetooth;VEGA.PBR28;VEGA;PBR28;;;1;pcs;Drucksensor;;;VEGABAR 28;Measurement;24V DC;;;;;;;;;
+VEGA VEGABAR 38 Druckmessumformer mit Display 360°-Statusanzeige IO-Link;VEGA.PBR38;VEGA;PBR38;;;1;pcs;Drucksensor;;;VEGABAR 38;Measurement;24V DC;;;;;;;;;
+VEGA VEGAPOINT 21 Kapazitiver Grenzstandschalter IO-Link Hygiene;VEGA.PNT21;VEGA;PNT21;;;1;pcs;Grenzstandschalter;;;VEGAPOINT 21;Measurement;24V DC;;;;;;;;;
+VEGA VEGASWING 51 Vibrationsgrenzschalter für Flüssigkeiten;VEGA.PSW51;VEGA;PSW51;;;1;pcs;Grenzstandschalter;;;VEGASWING 51;Measurement;24V DC;;;;;;;;;
+VEGA VEGAMET 841 Auswert- und Anzeigegerät 4-20mA HART Feldgehäuse;VEGA.MET841;VEGA;MET841;;;1;pcs;Auswertgerät;;;VEGAMET 841;Measurement;230V AC;;;;;;;;;
