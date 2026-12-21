@@ -1,12 +1,12 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-ABB F202 A-40/0.03 FI-Schutzschalter Typ A 2-polig 40A 30mA;ABB.2CSF202101R1400;ABB;2CSF202101R1400;;;1;stk;FI-Schalter;;;F202 A-40/0.03;Schutzeinrichtung;230V AC;40A;;;35;85;69;;;;
-ABB F204 A-40/0.03 FI-Schutzschalter Typ A 4-polig 40A 30mA;ABB.2CSF204101R1400;ABB;2CSF204101R1400;;;1;stk;FI-Schalter;;;F204 A-40/0.03;Schutzeinrichtung;400V AC;40A;;;70;85;69;;;;
-ABB F204 A-63/0.03 FI-Schutzschalter Typ A 4-polig 63A 30mA;ABB.2CSF204101R1630;ABB;2CSF204101R1630;;;1;stk;FI-Schalter;;;F204 A-63/0.03;Schutzeinrichtung;400V AC;63A;;;70;85;69;;;;
-ABB F204 A-40/0.3 FI-Schutzschalter Typ A 4-polig 40A 300mA;ABB.2CSF204101R3400;ABB;2CSF204101R3400;;;1;stk;FI-Schalter;;;F204 A-40/0.3;Schutzeinrichtung;400V AC;40A;;;70;85;69;;;;
-ABB F204 A-63/0.3 FI-Schutzschalter Typ A 4-polig 63A 300mA;ABB.2CSF204101R3630;ABB;2CSF204101R3630;;;1;stk;FI-Schalter;;;F204 A-63/0.3;Schutzeinrichtung;400V AC;63A;;;70;85;69;;;;
-ABB F204 A S-40/0.3 FI-Schutzschalter Typ A selektiv 4-polig 40A 300mA;ABB.2CSF204201R3400;ABB;2CSF204201R3400;;;1;stk;FI-Schalter;;;F204 A S-40/0.3;Schutzeinrichtung;400V AC;40A;;;70;85;69;;;;
-ABB F204 A S-63/0.3 FI-Schutzschalter Typ A selektiv 4-polig 63A 300mA;ABB.2CSF204201R3630;ABB;2CSF204201R3630;;;1;stk;FI-Schalter;;;F204 A S-63/0.3;Schutzeinrichtung;400V AC;63A;;;70;85;69;;;;
-ABB DS201 A-B10/0.03 FI/LS-Schalter Typ A 1P+N B10 30mA 6kA 2TE;ABB.2CSR255180R1105;ABB;2CSR255180R1105;;;1;stk;FI/LS-Schalter;;;DS201 A-B10/0.03;Schutzeinrichtung;230V AC;10A;;;35;85;69;;;;
-ABB DS201 A-B16/0.03 FI/LS-Schalter Typ A 1P+N B16 30mA 6kA 2TE;ABB.2CSR255180R1165;ABB;2CSR255180R1165;;;1;stk;FI/LS-Schalter;;;DS201 A-B16/0.03;Schutzeinrichtung;230V AC;16A;;;35;85;69;;;;
-ABB DS201 A-C16/0.03 FI/LS-Schalter Typ A 1P+N C16 30mA 6kA 2TE;ABB.2CSR255180R1164;ABB;2CSR255180R1164;;;1;stk;FI/LS-Schalter;;;DS201 A-C16/0.03;Schutzeinrichtung;230V AC;16A;;;35;85;69;;;;
+ABB F202 A-40/0.03 FI-Schutzschalter Typ A 2-polig 40A 30mA;ABB.2CSF202101R1400;ABB;2CSF202101R1400;;;1;stk;FI-Schalter;;;F202 A-40/0.03;Schutzeinrichtung;230V AC;40A;;;35;85;69;;;;8012542782605
+ABB F204 A-40/0.03 FI-Schutzschalter Typ A 4-polig 40A 30mA;ABB.2CSF204101R1400;ABB;2CSF204101R1400;;;1;stk;FI-Schalter;;;F204 A-40/0.03;Schutzeinrichtung;400V AC;40A;;;70;85;69;;;;8012542783503
+ABB F204 A-63/0.03 FI-Schutzschalter Typ A 4-polig 63A 30mA;ABB.2CSF204101R1630;ABB;2CSF204101R1630;;;1;stk;FI-Schalter;;;F204 A-63/0.03;Schutzeinrichtung;400V AC;63A;;;70;85;69;;;;8012542783602
+ABB F204 A-40/0.3 FI-Schutzschalter Typ A 4-polig 40A 300mA;ABB.2CSF204101R3400;ABB;2CSF204101R3400;;;1;stk;FI-Schalter;;;F204 A-40/0.3;Schutzeinrichtung;400V AC;40A;;;70;85;69;;;;8012542783800
+ABB F204 A-63/0.3 FI-Schutzschalter Typ A 4-polig 63A 300mA;ABB.2CSF204101R3630;ABB;2CSF204101R3630;;;1;stk;FI-Schalter;;;F204 A-63/0.3;Schutzeinrichtung;400V AC;63A;;;70;85;69;;;;8012542783909
+ABB F204 A S-40/0.3 FI-Schutzschalter Typ A selektiv 4-polig 40A 300mA;ABB.2CSF204201R3400;ABB;2CSF204201R3400;;;1;stk;FI-Schalter;;;F204 A S-40/0.3;Schutzeinrichtung;400V AC;40A;;;70;85;69;;;;8012542784708
+ABB F204 A S-63/0.3 FI-Schutzschalter Typ A selektiv 4-polig 63A 300mA;ABB.2CSF204201R3630;ABB;2CSF204201R3630;;;1;stk;FI-Schalter;;;F204 A S-63/0.3;Schutzeinrichtung;400V AC;63A;;;70;85;69;;;;8012542784807
+ABB DS201 A-B10/0.03 FI/LS-Schalter Typ A 1P+N B10 30mA 6kA 2TE;ABB.2CSR255180R1105;ABB;2CSR255180R1105;;;1;stk;FI/LS-Schalter;;;DS201 A-B10/0.03;Schutzeinrichtung;230V AC;10A;;;35;85;69;;;;8012542066118
+ABB DS201 A-B16/0.03 FI/LS-Schalter Typ A 1P+N B16 30mA 6kA 2TE;ABB.2CSR255180R1165;ABB;2CSR255180R1165;;;1;stk;FI/LS-Schalter;;;DS201 A-B16/0.03;Schutzeinrichtung;230V AC;16A;;;35;85;69;;;;8012542058519
+ABB DS201 A-C16/0.03 FI/LS-Schalter Typ A 1P+N C16 30mA 6kA 2TE;ABB.2CSR255180R1164;ABB;2CSR255180R1164;;;1;stk;FI/LS-Schalter;;;DS201 A-C16/0.03;Schutzeinrichtung;230V AC;16A;;;35;85;69;;;;8012542739319

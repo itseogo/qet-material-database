@@ -1,71 +1,71 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Hager CDS240D FI-Schutzschalter Typ A 2-polig 40A 30mA QuickConnect;HAG.CDS240D;Hager;CDS240D;;;1;pcs;FI-Schalter;;;CDS240D;Protection;230V AC;40A;;;35;83;70;;;;
-Hager CDS440D FI-Schutzschalter Typ A 4-polig 40A 30mA QuickConnect;HAG.CDS440D;Hager;CDS440D;;;1;pcs;FI-Schalter;;;CDS440D;Protection;400V AC;40A;;;70;83;70;;;;
-Hager CDS463D FI-Schutzschalter Typ A 4-polig 63A 30mA QuickConnect;HAG.CDS463D;Hager;CDS463D;;;1;pcs;FI-Schalter;;;CDS463D;Protection;400V AC;63A;;;70;83;70;;;;
-Hager CDA440D FI-Schutzschalter Typ A 4-polig 40A 30mA Schraubklemme;HAG.CDA440D;Hager;CDA440D;;;1;pcs;FI-Schalter;;;CDA440D;Protection;400V AC;40A;;;70;83;70;;;;
-Hager CDA463D FI-Schutzschalter Typ A 4-polig 63A 30mA Schraubklemme;HAG.CDA463D;Hager;CDA463D;;;1;pcs;FI-Schalter;;;CDA463D;Protection;400V AC;63A;;;70;83;70;;;;
-Hager CFA440D FI-Schutzschalter Typ A 4-polig 40A 300mA;HAG.CFA440D;Hager;CFA440D;;;1;pcs;FI-Schalter;;;CFA440D;Protection;400V AC;40A;;;70;83;70;;;;
-Hager CFA463D FI-Schutzschalter Typ A 4-polig 63A 300mA;HAG.CFA463D;Hager;CFA463D;;;1;pcs;FI-Schalter;;;CFA463D;Protection;400V AC;63A;;;70;83;70;;;;
-Hager ADS910D FI/LS-Schalter Typ A 1P+N B10 30mA 6kA QuickConnect;HAG.ADS910D;Hager;ADS910D;;;1;pcs;FI/LS-Schalter;;;ADS910D;Protection;230V AC;10A;;;35;94;68;;;;
-Hager ADS916D FI/LS-Schalter Typ A 1P+N B16 30mA 6kA QuickConnect;HAG.ADS916D;Hager;ADS916D;;;1;pcs;FI/LS-Schalter;;;ADS916D;Protection;230V AC;16A;;;35;94;68;;;;
-Hager ADS966D FI/LS-Schalter Typ A 1P+N C16 30mA 6kA QuickConnect;HAG.ADS966D;Hager;ADS966D;;;1;pcs;FI/LS-Schalter;;;ADS966D;Protection;230V AC;16A;;;35;94;68;;;;
-Hager ADA916D FI/LS-Schalter Typ A 1P+N B16 30mA 6kA;HAG.ADA916D;Hager;ADA916D;;;1;pcs;FI/LS-Schalter;;;ADA916D;Protection;230V AC;16A;;;35;94;68;;;;
-Hager ADA966D FI/LS-Schalter Typ A 1P+N C16 30mA 6kA;HAG.ADA966D;Hager;ADA966D;;;1;pcs;FI/LS-Schalter;;;ADA966D;Protection;230V AC;16A;;;35;94;68;;;;
-Hager SH363N Hauptschalter Kompaktschalter REG 3-polig 63A 2,5TE;HAG.SH363N;Hager;SH363N;;;1;pcs;Hauptschalter REG;;;SH363N;Protection;400V AC;63A;;;43.75;77;65;;;;
-Hager SBN332 Lasttrennschalter Ausschalter REG 3-polig 32A 2TE;HAG.SBN332;Hager;SBN332;;;1;pcs;Hauptschalter REG;;;SBN332;Protection;400V AC;32A;;;35;83;68;;;;
-Hager SBN363 Lasttrennschalter Ausschalter REG 3-polig 63A 3TE;HAG.SBN363;Hager;SBN363;;;1;pcs;Hauptschalter REG;;;SBN363;Protection;400V AC;63A;;;52.5;83;68;;;;
-Hager SBN380 Lasttrennschalter Ausschalter REG 3-polig 80A 3TE;HAG.SBN380;Hager;SBN380;;;1;pcs;Hauptschalter REG;;;SBN380;Protection;400V AC;80A;;;52.5;83;68;;;;
-Hager SBN390 Lasttrennschalter Ausschalter REG 3-polig 100A 3TE;HAG.SBN390;Hager;SBN390;;;1;pcs;Hauptschalter REG;;;SBN390;Protection;400V AC;100A;;;52.5;83;68;;;;
-Hager SBN399 Lasttrennschalter Ausschalter REG 3-polig 125A 3TE;HAG.SBN399;Hager;SBN399;;;1;pcs;Hauptschalter REG;;;SBN399;Protection;400V AC;125A;;;52.5;83;68;;;;
-Hager SBN463 Lasttrennschalter Ausschalter REG 4-polig 63A 4TE;HAG.SBN463;Hager;SBN463;;;1;pcs;Hauptschalter REG;;;SBN463;Protection;400V AC;63A;;;70;83;69;;;;
-Hager SBN499 Lasttrennschalter Ausschalter REG 4-polig 125A 4TE;HAG.SBN499;Hager;SBN499;;;1;pcs;Hauptschalter REG;;;SBN499;Protection;400V AC;125A;;;70;83;69;;;;
-Hager h3 x160 Kompaktleistungsschalter 3-polig 100A 18kA;HAG.HDA100Z;Hager;HDA100Z;;;1;pcs;Leistungsschalter;;;HDA100Z;Protection;400V AC;100A;;;75;130;68;;;;
-Hager h3 x160 Kompaktleistungsschalter 3-polig 160A 18kA;HAG.HDA160Z;Hager;HDA160Z;;;1;pcs;Leistungsschalter;;;HDA160Z;Protection;400V AC;160A;;;75;130;68;;;;
+Hager CDS240D FI-Schutzschalter Typ A 2-polig 40A 30mA QuickConnect;HAG.CDS240D;Hager;CDS240D;;;1;pcs;FI-Schalter;;;CDS240D;Protection;230V AC;40A;;;35;83;70;;;;3250611610830
+Hager CDS440D FI-Schutzschalter Typ A 4-polig 40A 30mA QuickConnect;HAG.CDS440D;Hager;CDS440D;;;1;pcs;FI-Schalter;;;CDS440D;Protection;400V AC;40A;;;70;83;70;;;;3250611610861
+Hager CDS463D FI-Schutzschalter Typ A 4-polig 63A 30mA QuickConnect;HAG.CDS463D;Hager;CDS463D;;;1;pcs;FI-Schalter;;;CDS463D;Protection;400V AC;63A;;;70;83;70;;;;3250611610878
+Hager CDA440D FI-Schutzschalter Typ A 4-polig 40A 30mA Schraubklemme;HAG.CDA440D;Hager;CDA440D;;;1;pcs;FI-Schalter;;;CDA440D;Protection;400V AC;40A;;;70;83;70;;;;3250611610076
+Hager CDA463D FI-Schutzschalter Typ A 4-polig 63A 30mA Schraubklemme;HAG.CDA463D;Hager;CDA463D;;;1;pcs;FI-Schalter;;;CDA463D;Protection;400V AC;63A;;;70;83;70;;;;3250611610083
+Hager CFA440D FI-Schutzschalter Typ A 4-polig 40A 300mA;HAG.CFA440D;Hager;CFA440D;;;1;pcs;FI-Schalter;;;CFA440D;Protection;400V AC;40A;;;70;83;70;;;;3250611610199
+Hager CFA463D FI-Schutzschalter Typ A 4-polig 63A 300mA;HAG.CFA463D;Hager;CFA463D;;;1;pcs;FI-Schalter;;;CFA463D;Protection;400V AC;63A;;;70;83;70;;;;3250611610205
+Hager ADS910D FI/LS-Schalter Typ A 1P+N B10 30mA 6kA QuickConnect;HAG.ADS910D;Hager;ADS910D;;;1;pcs;FI/LS-Schalter;;;ADS910D;Protection;230V AC;10A;;;35;94;68;;;;3250611068129
+Hager ADS916D FI/LS-Schalter Typ A 1P+N B16 30mA 6kA QuickConnect;HAG.ADS916D;Hager;ADS916D;;;1;pcs;FI/LS-Schalter;;;ADS916D;Protection;230V AC;16A;;;35;94;68;;;;3250611068143
+Hager ADS966D FI/LS-Schalter Typ A 1P+N C16 30mA 6kA QuickConnect;HAG.ADS966D;Hager;ADS966D;;;1;pcs;FI/LS-Schalter;;;ADS966D;Protection;230V AC;16A;;;35;94;68;;;;3250611068228
+Hager ADA916D FI/LS-Schalter Typ A 1P+N B16 30mA 6kA;HAG.ADA916D;Hager;ADA916D;;;1;pcs;FI/LS-Schalter;;;ADA916D;Protection;230V AC;16A;;;35;94;68;;;;3250611010647
+Hager ADA966D FI/LS-Schalter Typ A 1P+N C16 30mA 6kA;HAG.ADA966D;Hager;ADA966D;;;1;pcs;FI/LS-Schalter;;;ADA966D;Protection;230V AC;16A;;;35;94;68;;;;3250611010739
+Hager SH363N Hauptschalter Kompaktschalter REG 3-polig 63A 2,5TE;HAG.SH363N;Hager;SH363N;;;1;pcs;Hauptschalter REG;;;SH363N;Protection;400V AC;63A;;;43.75;77;65;;;;3250615589989
+Hager SBN332 Lasttrennschalter Ausschalter REG 3-polig 32A 2TE;HAG.SBN332;Hager;SBN332;;;1;pcs;Hauptschalter REG;;;SBN332;Protection;400V AC;32A;;;35;83;68;;;;3250615510143
+Hager SBN363 Lasttrennschalter Ausschalter REG 3-polig 63A 3TE;HAG.SBN363;Hager;SBN363;;;1;pcs;Hauptschalter REG;;;SBN363;Protection;400V AC;63A;;;52.5;83;68;;;;3250615510228
+Hager SBN380 Lasttrennschalter Ausschalter REG 3-polig 80A 3TE;HAG.SBN380;Hager;SBN380;;;1;pcs;Hauptschalter REG;;;SBN380;Protection;400V AC;80A;;;52.5;83;68;;;;3250615510266
+Hager SBN390 Lasttrennschalter Ausschalter REG 3-polig 100A 3TE;HAG.SBN390;Hager;SBN390;;;1;pcs;Hauptschalter REG;;;SBN390;Protection;400V AC;100A;;;52.5;83;68;;;;3250615510303
+Hager SBN399 Lasttrennschalter Ausschalter REG 3-polig 125A 3TE;HAG.SBN399;Hager;SBN399;;;1;pcs;Hauptschalter REG;;;SBN399;Protection;400V AC;125A;;;52.5;83;68;;;;3250615510341
+Hager SBN463 Lasttrennschalter Ausschalter REG 4-polig 63A 4TE;HAG.SBN463;Hager;SBN463;;;1;pcs;Hauptschalter REG;;;SBN463;Protection;400V AC;63A;;;70;83;69;;;;3250615510235
+Hager SBN499 Lasttrennschalter Ausschalter REG 4-polig 125A 4TE;HAG.SBN499;Hager;SBN499;;;1;pcs;Hauptschalter REG;;;SBN499;Protection;400V AC;125A;;;70;83;69;;;;3250615510037
+Hager h3 x160 Kompaktleistungsschalter 3-polig 100A 18kA;HAG.HDA100Z;Hager;HDA100Z;;;1;pcs;Leistungsschalter;;;HDA100Z;Protection;400V AC;100A;;;75;130;68;;;;3250613136123
+Hager h3 x160 Kompaktleistungsschalter 3-polig 160A 18kA;HAG.HDA160Z;Hager;HDA160Z;;;1;pcs;Leistungsschalter;;;HDA160Z;Protection;400V AC;160A;;;75;130;68;;;;3250613136147
 Hager h3 x250 Kompaktleistungsschalter 3-polig 250A 40kA;HAG.HNA250H;Hager;HNA250H;;;1;pcs;Leistungsschalter;;;HNA250H;Protection;400V AC;250A;;;105;165;68;;;;
-Leitungsschutzschalter MBS106, 6A, 1p, B, 6kA, QuickConnect;HAG.MBS106;Hager;MBS106;;Hager;1;pcs;;;;MBS106;Protection;230/400 V;6 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MBS110, 10A, 1p, B, 6kA, QuickConnect;HAG.MBS110;Hager;MBS110;;Hager;1;pcs;;;;MBS110;Protection;230/400 V;10 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MBS113, 13A, 1p, B, 6kA, QuickConnect;HAG.MBS113;Hager;MBS113;;Hager;1;pcs;;;;MBS113;Protection;230/400 V;13 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MBS116, 16A, 1p, B, 6kA, QuickConnect;HAG.MBS116;Hager;MBS116;;Hager;1;pcs;;;;MBS116;Protection;230/400 V;16 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MBS120, 20A, 1p, B, 6kA, QuickConnect;HAG.MBS120;Hager;MBS120;;Hager;1;pcs;;;;MBS120;Protection;230/400 V;20 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MBS125, 25A, 1p, B, 6kA, QuickConnect;HAG.MBS125;Hager;MBS125;;Hager;1;pcs;;;;MBS125;Protection;230/400 V;25 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MBS132, 32A, 1p, B, 6kA, QuickConnect;HAG.MBS132;Hager;MBS132;;Hager;1;pcs;;;;MBS132;Protection;230/400 V;32 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MCS106, 6A, 1p, C, 6kA, QuickConnect;HAG.MCS106;Hager;MCS106;;Hager;1;pcs;;;;MCS106;Protection;230/400 V;6 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MCS110, 10A, 1p, C, 6kA, QuickConnect;HAG.MCS110;Hager;MCS110;;Hager;1;pcs;;;;MCS110;Protection;230/400 V;10 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MCS116, 16A, 1p, C, 6kA, QuickConnect;HAG.MCS116;Hager;MCS116;;Hager;1;pcs;;;;MCS116;Protection;230/400 V;16 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MCS120, 20A, 1p, C, 6kA, QuickConnect;HAG.MCS120;Hager;MCS120;;Hager;1;pcs;;;;MCS120;Protection;230/400 V;20 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MCS125, 25A, 1p, C, 6kA, QuickConnect;HAG.MCS125;Hager;MCS125;;Hager;1;pcs;;;;MCS125;Protection;230/400 V;25 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MCS132, 32A, 1p, C, 6kA, QuickConnect;HAG.MCS132;Hager;MCS132;;Hager;1;pcs;;;;MCS132;Protection;230/400 V;32 A;;;17,5;83;70;;;;
-Leitungsschutzschalter MBS316, 16A, 3p, B, 6kA, QuickConnect;HAG.MBS316;Hager;MBS316;;Hager;1;pcs;;;;MBS316;Protection;400 V;16 A;;;52,5;83;70;;;;
-Leitungsschutzschalter MBS320, 20A, 3p, B, 6kA, QuickConnect;HAG.MBS320;Hager;MBS320;;Hager;1;pcs;;;;MBS320;Protection;400 V;20 A;;;52,5;83;70;;;;
-Leitungsschutzschalter MBS325, 25A, 3p, B, 6kA, QuickConnect;HAG.MBS325;Hager;MBS325;;Hager;1;pcs;;;;MBS325;Protection;400 V;25 A;;;52,5;83;70;;;;
-Leitungsschutzschalter MBS332, 32A, 3p, B, 6kA, QuickConnect;HAG.MBS332;Hager;MBS332;;Hager;1;pcs;;;;MBS332;Protection;400 V;32 A;;;52,5;83;70;;;;
-Leitungsschutzschalter MCS310, 10A, 3p, C, 6kA, QuickConnect;HAG.MCS310;Hager;MCS310;;Hager;1;pcs;;;;MCS310;Protection;400 V;10 A;;;52,5;83;70;;;;
-Leitungsschutzschalter MCS316, 16A, 3p, C, 6kA, QuickConnect;HAG.MCS316;Hager;MCS316;;Hager;1;pcs;;;;MCS316;Protection;400 V;16 A;;;52,5;83;70;;;;
-Leitungsschutzschalter MCS320, 20A, 3p, C, 6kA, QuickConnect;HAG.MCS320;Hager;MCS320;;Hager;1;pcs;;;;MCS320;Protection;400 V;20 A;;;52,5;83;70;;;;
-Leitungsschutzschalter MCS325, 25A, 3p, C, 6kA, QuickConnect;HAG.MCS325;Hager;MCS325;;Hager;1;pcs;;;;MCS325;Protection;400 V;25 A;;;52,5;83;70;;;;
-Leitungsschutzschalter MCS332, 32A, 3p, C, 6kA, QuickConnect;HAG.MCS332;Hager;MCS332;;Hager;1;pcs;;;;MCS332;Protection;400 V;32 A;;;52,5;83;70;;;;
-Leitungsschutzschalter MCS340, 40A, 3p, C, 6kA, QuickConnect;HAG.MCS340;Hager;MCS340;;Hager;1;pcs;;;;MCS340;Protection;400 V;40 A;;;52,5;83;70;;;;
-Leitungsschutzschalter MCS350, 50A, 3p, C, 6kA, QuickConnect;HAG.MCS350;Hager;MCS350;;Hager;1;pcs;;;;MCS350;Protection;400 V;50 A;;;52,5;83;70;;;;
-Leitungsschutzschalter MCS363, 63A, 3p, C, 6kA, QuickConnect;HAG.MCS363;Hager;MCS363;;Hager;1;pcs;;;;MCS363;Protection;400 V;63 A;;;52,5;83;70;;;;
-Hager LT0050 NH-Sicherungslasttrennschalter NH000 3-polig 100A Hutschiene;HAG.LT0050;Hager;LT0050;;;1;pcs;NH-Lasttrennschalter;;;LT0050;Protection;690V AC;100A;;;89;150;85;;;;
-Hager LT050 NH-Sicherungslasttrennschalter NH00 3-polig 160A Hutschiene/Montageplatte;HAG.LT050;Hager;LT050;;;1;pcs;NH-Lasttrennschalter;;;LT050;Protection;690V AC;160A;;;106;194;92;;;;
-Hager LT058 NH-Sicherungslasttrennschalter NH00 3-polig 160A 60mm Sammelschiene;HAG.LT058;Hager;LT058;;;1;pcs;NH-Lasttrennschalter;;;LT058;Protection;690V AC;160A;;;106;194;110;;;;
-Hager LT150 NH-Sicherungslasttrennschalter NH1 3-polig 250A Montageplatte M10;HAG.LT150;Hager;LT150;;;1;pcs;NH-Lasttrennschalter;;;LT150;Protection;690V AC;250A;;;184;298;120;;;;
-Hager LT153 NH-Sicherungslasttrennschalter NH1 3-polig 250A 60mm Sammelschiene;HAG.LT153;Hager;LT153;;;1;pcs;NH-Lasttrennschalter;;;LT153;Protection;690V AC;250A;;;184;298;135;;;;
-Hager LT250 NH-Sicherungslasttrennschalter NH2 3-polig 400A Montageplatte M10;HAG.LT250;Hager;LT250;;;1;pcs;NH-Lasttrennschalter;;;LT250;Protection;690V AC;400A;;;210;298;130;;;;
-Hager LT253 NH-Sicherungslasttrennschalter NH2 3-polig 400A 60mm Sammelschiene;HAG.LT253;Hager;LT253;;;1;pcs;NH-Lasttrennschalter;;;LT253;Protection;690V AC;400A;;;210;298;145;;;;
-Hager LT350 NH-Sicherungslasttrennschalter NH3 3-polig 630A Montageplatte M10;HAG.LT350;Hager;LT350;;;1;pcs;NH-Lasttrennschalter;;;LT350;Protection;690V AC;630A;;;250;298;140;;;;
-Hager L71M D02 Sicherungslasttrennschalter REG 1-polig 63A Hutschiene;HAG.L71M;Hager;L71M;;;1;pcs;D02-Lasttrennschalter;;;L71M;Protection;230V AC;63A;;;27;88;70;;;;
-Hager L73M D02 Sicherungslasttrennschalter REG 3-polig 63A Hutschiene;HAG.L73M;Hager;L73M;;;1;pcs;D02-Lasttrennschalter;;;L73M;Protection;400V AC;63A;;;81;88;70;;;;
-Hager LD043 D02 Neozed Sicherungssockel REG 1-polig 63A Hutschiene;HAG.LD043;Hager;LD043;;;1;pcs;D02-Sicherungssockel;;;LD043;Protection;230V AC;63A;;;27;80;65;;;;
-Hager LD046 D02 Neozed Sicherungssockel REG 3-polig 63A Hutschiene;HAG.LD046;Hager;LD046;;;1;pcs;D02-Sicherungssockel;;;LD046;Protection;400V AC;63A;;;81;80;65;;;;
-Hager LE1863 Neozed D02 Sicherungseinsatz gG 63A 400V AC;HAG.LE1863;Hager;LE1863;;;1;pcs;D02-Sicherungseinsatz;;;LE1863;Protection;400V AC;63A;;;;;;;;;
-SLS-Schalter HTS325E, 25A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS325E;Hager;HTS325E;;Hager;1;pcs;;;;HTS325E;Protection;400 V;25 A;;;81;154;113;;;;
-SLS-Schalter HTS335E, 35A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS335E;Hager;HTS335E;;Hager;1;pcs;;;;HTS335E;Protection;400 V;35 A;;;81;154;113;;;;
-SLS-Schalter HTS340E, 40A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS340E;Hager;HTS340E;;Hager;1;pcs;;;;HTS340E;Protection;400 V;40 A;;;81;154;113;;;;
-SLS-Schalter HTS350E, 50A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS350E;Hager;HTS350E;;Hager;1;pcs;;;;HTS350E;Protection;400 V;50 A;;;81;154;113;;;;
-SLS-Schalter HTS363E, 63A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS363E;Hager;HTS363E;;Hager;1;pcs;;;;HTS363E;Protection;400 V;63 A;;;81;154;113;;;;
-SLS-Schalter HTN335E, 35A, 3p, E, 25kA, Hutschiene;HAG.HTN335E;Hager;HTN335E;;Hager;1;pcs;;;;HTN335E;Protection;400 V;35 A;;;81;110;92;;;;
-SLS-Schalter HTN350E, 50A, 3p, E, 25kA, Hutschiene;HAG.HTN350E;Hager;HTN350E;;Hager;1;pcs;;;;HTN350E;Protection;400 V;50 A;;;81;110;92;;;;
-SLS-Schalter HTN363E, 63A, 3p, E, 25kA, Hutschiene;HAG.HTN363E;Hager;HTN363E;;Hager;1;pcs;;;;HTN363E;Protection;400 V;63 A;;;81;110;92;;;;
+Leitungsschutzschalter MBS106, 6A, 1p, B, 6kA, QuickConnect;HAG.MBS106;Hager;MBS106;;Hager;1;pcs;;;;MBS106;Protection;230/400 V;6 A;;;17,5;83;70;;;;3250614314704
+Leitungsschutzschalter MBS110, 10A, 1p, B, 6kA, QuickConnect;HAG.MBS110;Hager;MBS110;;Hager;1;pcs;;;;MBS110;Protection;230/400 V;10 A;;;17,5;83;70;;;;3250614314711
+Leitungsschutzschalter MBS113, 13A, 1p, B, 6kA, QuickConnect;HAG.MBS113;Hager;MBS113;;Hager;1;pcs;;;;MBS113;Protection;230/400 V;13 A;;;17,5;83;70;;;;3250614314728
+Leitungsschutzschalter MBS116, 16A, 1p, B, 6kA, QuickConnect;HAG.MBS116;Hager;MBS116;;Hager;1;pcs;;;;MBS116;Protection;230/400 V;16 A;;;17,5;83;70;;;;3250614314735
+Leitungsschutzschalter MBS120, 20A, 1p, B, 6kA, QuickConnect;HAG.MBS120;Hager;MBS120;;Hager;1;pcs;;;;MBS120;Protection;230/400 V;20 A;;;17,5;83;70;;;;3250614314742
+Leitungsschutzschalter MBS125, 25A, 1p, B, 6kA, QuickConnect;HAG.MBS125;Hager;MBS125;;Hager;1;pcs;;;;MBS125;Protection;230/400 V;25 A;;;17,5;83;70;;;;3250614314759
+Leitungsschutzschalter MBS132, 32A, 1p, B, 6kA, QuickConnect;HAG.MBS132;Hager;MBS132;;Hager;1;pcs;;;;MBS132;Protection;230/400 V;32 A;;;17,5;83;70;;;;3250614314766
+Leitungsschutzschalter MCS106, 6A, 1p, C, 6kA, QuickConnect;HAG.MCS106;Hager;MCS106;;Hager;1;pcs;;;;MCS106;Protection;230/400 V;6 A;;;17,5;83;70;;;;3250614315152
+Leitungsschutzschalter MCS110, 10A, 1p, C, 6kA, QuickConnect;HAG.MCS110;Hager;MCS110;;Hager;1;pcs;;;;MCS110;Protection;230/400 V;10 A;;;17,5;83;70;;;;3250614315169
+Leitungsschutzschalter MCS116, 16A, 1p, C, 6kA, QuickConnect;HAG.MCS116;Hager;MCS116;;Hager;1;pcs;;;;MCS116;Protection;230/400 V;16 A;;;17,5;83;70;;;;3250614315183
+Leitungsschutzschalter MCS120, 20A, 1p, C, 6kA, QuickConnect;HAG.MCS120;Hager;MCS120;;Hager;1;pcs;;;;MCS120;Protection;230/400 V;20 A;;;17,5;83;70;;;;3250614315190
+Leitungsschutzschalter MCS125, 25A, 1p, C, 6kA, QuickConnect;HAG.MCS125;Hager;MCS125;;Hager;1;pcs;;;;MCS125;Protection;230/400 V;25 A;;;17,5;83;70;;;;3250614315206
+Leitungsschutzschalter MCS132, 32A, 1p, C, 6kA, QuickConnect;HAG.MCS132;Hager;MCS132;;Hager;1;pcs;;;;MCS132;Protection;230/400 V;32 A;;;17,5;83;70;;;;3250614315213
+Leitungsschutzschalter MBS316, 16A, 3p, B, 6kA, QuickConnect;HAG.MBS316;Hager;MBS316;;Hager;1;pcs;;;;MBS316;Protection;400 V;16 A;;;52,5;83;70;;;;3250614314889
+Leitungsschutzschalter MBS320, 20A, 3p, B, 6kA, QuickConnect;HAG.MBS320;Hager;MBS320;;Hager;1;pcs;;;;MBS320;Protection;400 V;20 A;;;52,5;83;70;;;;3250614314896
+Leitungsschutzschalter MBS325, 25A, 3p, B, 6kA, QuickConnect;HAG.MBS325;Hager;MBS325;;Hager;1;pcs;;;;MBS325;Protection;400 V;25 A;;;52,5;83;70;;;;3250614314902
+Leitungsschutzschalter MBS332, 32A, 3p, B, 6kA, QuickConnect;HAG.MBS332;Hager;MBS332;;Hager;1;pcs;;;;MBS332;Protection;400 V;32 A;;;52,5;83;70;;;;3250614314919
+Leitungsschutzschalter MCS310, 10A, 3p, C, 6kA, QuickConnect;HAG.MCS310;Hager;MCS310;;Hager;1;pcs;;;;MCS310;Protection;400 V;10 A;;;52,5;83;70;;;;3250614315312
+Leitungsschutzschalter MCS316, 16A, 3p, C, 6kA, QuickConnect;HAG.MCS316;Hager;MCS316;;Hager;1;pcs;;;;MCS316;Protection;400 V;16 A;;;52,5;83;70;;;;3250614315336
+Leitungsschutzschalter MCS320, 20A, 3p, C, 6kA, QuickConnect;HAG.MCS320;Hager;MCS320;;Hager;1;pcs;;;;MCS320;Protection;400 V;20 A;;;52,5;83;70;;;;3250614315343
+Leitungsschutzschalter MCS325, 25A, 3p, C, 6kA, QuickConnect;HAG.MCS325;Hager;MCS325;;Hager;1;pcs;;;;MCS325;Protection;400 V;25 A;;;52,5;83;70;;;;3250614315350
+Leitungsschutzschalter MCS332, 32A, 3p, C, 6kA, QuickConnect;HAG.MCS332;Hager;MCS332;;Hager;1;pcs;;;;MCS332;Protection;400 V;32 A;;;52,5;83;70;;;;3250614315367
+Leitungsschutzschalter MCS340, 40A, 3p, C, 6kA, QuickConnect;HAG.MCS340;Hager;MCS340;;Hager;1;pcs;;;;MCS340;Protection;400 V;40 A;;;52,5;83;70;;;;3250614315374
+Leitungsschutzschalter MCS350, 50A, 3p, C, 6kA, QuickConnect;HAG.MCS350;Hager;MCS350;;Hager;1;pcs;;;;MCS350;Protection;400 V;50 A;;;52,5;83;70;;;;3250614315381
+Leitungsschutzschalter MCS363, 63A, 3p, C, 6kA, QuickConnect;HAG.MCS363;Hager;MCS363;;Hager;1;pcs;;;;MCS363;Protection;400 V;63 A;;;52,5;83;70;;;;3250614315398
+Hager LT0050 NH-Sicherungslasttrennschalter NH000 3-polig 100A Hutschiene;HAG.LT0050;Hager;LT0050;;;1;pcs;NH-Lasttrennschalter;;;LT0050;Protection;690V AC;100A;;;89;150;85;;;;3250614200595
+Hager LT050 NH-Sicherungslasttrennschalter NH00 3-polig 160A Hutschiene/Montageplatte;HAG.LT050;Hager;LT050;;;1;pcs;NH-Lasttrennschalter;;;LT050;Protection;690V AC;160A;;;106;194;92;;;;3250614200502
+Hager LT058 NH-Sicherungslasttrennschalter NH00 3-polig 160A 60mm Sammelschiene;HAG.LT058;Hager;LT058;;;1;pcs;NH-Lasttrennschalter;;;LT058;Protection;690V AC;160A;;;106;194;110;;;;3250614200588
+Hager LT150 NH-Sicherungslasttrennschalter NH1 3-polig 250A Montageplatte M10;HAG.LT150;Hager;LT150;;;1;pcs;NH-Lasttrennschalter;;;LT150;Protection;690V AC;250A;;;184;298;120;;;;3250614201509
+Hager LT153 NH-Sicherungslasttrennschalter NH1 3-polig 250A 60mm Sammelschiene;HAG.LT153;Hager;LT153;;;1;pcs;NH-Lasttrennschalter;;;LT153;Protection;690V AC;250A;;;184;298;135;;;;3250614201530
+Hager LT250 NH-Sicherungslasttrennschalter NH2 3-polig 400A Montageplatte M10;HAG.LT250;Hager;LT250;;;1;pcs;NH-Lasttrennschalter;;;LT250;Protection;690V AC;400A;;;210;298;130;;;;3250614202506
+Hager LT253 NH-Sicherungslasttrennschalter NH2 3-polig 400A 60mm Sammelschiene;HAG.LT253;Hager;LT253;;;1;pcs;NH-Lasttrennschalter;;;LT253;Protection;690V AC;400A;;;210;298;145;;;;3250614202537
+Hager LT350 NH-Sicherungslasttrennschalter NH3 3-polig 630A Montageplatte M10;HAG.LT350;Hager;LT350;;;1;pcs;NH-Lasttrennschalter;;;LT350;Protection;690V AC;630A;;;250;298;140;;;;3250614203503
+Hager L71M D02 Sicherungslasttrennschalter REG 1-polig 63A Hutschiene;HAG.L71M;Hager;L71M;;;1;pcs;D02-Lasttrennschalter;;;L71M;Protection;230V AC;63A;;;27;88;70;;;;3250610740569
+Hager L73M D02 Sicherungslasttrennschalter REG 3-polig 63A Hutschiene;HAG.L73M;Hager;L73M;;;1;pcs;D02-Lasttrennschalter;;;L73M;Protection;400V AC;63A;;;81;88;70;;;;3250610740583
+Hager LD043 D02 Neozed Sicherungssockel REG 1-polig 63A Hutschiene;HAG.LD043;Hager;LD043;;;1;pcs;D02-Sicherungssockel;;;LD043;Protection;230V AC;63A;;;27;80;65;;;;3250614040030
+Hager LD046 D02 Neozed Sicherungssockel REG 3-polig 63A Hutschiene;HAG.LD046;Hager;LD046;;;1;pcs;D02-Sicherungssockel;;;LD046;Protection;400V AC;63A;;;81;80;65;;;;3250614040047
+Hager LE1863 Neozed D02 Sicherungseinsatz gG 63A 400V AC;HAG.LE1863;Hager;LE1863;;;1;pcs;D02-Sicherungseinsatz;;;LE1863;Protection;400V AC;63A;;;;;;;;;3250614124099
+SLS-Schalter HTS325E, 25A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS325E;Hager;HTS325E;;Hager;1;pcs;;;;HTS325E;Protection;400 V;25 A;;;81;154;113;;;;3250613303112
+SLS-Schalter HTS335E, 35A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS335E;Hager;HTS335E;;Hager;1;pcs;;;;HTS335E;Protection;400 V;35 A;;;81;154;113;;;;3250613303136
+SLS-Schalter HTS340E, 40A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS340E;Hager;HTS340E;;Hager;1;pcs;;;;HTS340E;Protection;400 V;40 A;;;81;154;113;;;;3250613303143
+SLS-Schalter HTS350E, 50A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS350E;Hager;HTS350E;;Hager;1;pcs;;;;HTS350E;Protection;400 V;50 A;;;81;154;113;;;;3250613303150
+SLS-Schalter HTS363E, 63A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS363E;Hager;HTS363E;;Hager;1;pcs;;;;HTS363E;Protection;400 V;63 A;;;81;154;113;;;;3250613303167
+SLS-Schalter HTN335E, 35A, 3p, E, 25kA, Hutschiene;HAG.HTN335E;Hager;HTN335E;;Hager;1;pcs;;;;HTN335E;Protection;400 V;35 A;;;81;110;92;;;;3250613303334
+SLS-Schalter HTN350E, 50A, 3p, E, 25kA, Hutschiene;HAG.HTN350E;Hager;HTN350E;;Hager;1;pcs;;;;HTN350E;Protection;400 V;50 A;;;81;110;92;;;;3250613303358
+SLS-Schalter HTN363E, 63A, 3p, E, 25kA, Hutschiene;HAG.HTN363E;Hager;HTN363E;;Hager;1;pcs;;;;HTN363E;Protection;400 V;63 A;;;81;110;92;;;;3250613303365

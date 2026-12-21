@@ -1,102 +1,102 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-ABB ESB20-20N-06 Installationsschütz REG brummfrei 20A 2S Spule 230V AC/DC 1TE;ABB.1SBE121111R0620;ABB;1SBE121111R0620;;;1;stk;Installationsschütz;;;ESB20-20N-06;Schütze;230V AC/DC;20A;;;18;85;65;;;;
-ABB ESB25-40N-06 Installationsschütz REG brummfrei 25A 4S Spule 230V AC/DC 2TE;ABB.1SAE231111R0640;ABB;1SAE231111R0640;;;1;stk;Installationsschütz;;;ESB25-40N-06;Schütze;230V AC/DC;25A;;;36;85;65;;;;
-ABB ESB25-40N-01 Installationsschütz REG brummfrei 25A 4S Spule 24V AC/DC 2TE;ABB.1SAE231111R0140;ABB;1SAE231111R0140;;;1;stk;Installationsschütz;;;ESB25-40N-01;Schütze;24V AC/DC;25A;;;36;85;65;;;;
-ABB ESB40-40N-06 Installationsschütz REG brummfrei 40A 4S Spule 230V AC/DC 3TE;ABB.1SAE341111R0640;ABB;1SAE341111R0640;;;1;stk;Installationsschütz;;;ESB40-40N-06;Schütze;230V AC/DC;40A;;;54;85;65;;;;
-ABB ESB63-40N-06 Installationsschütz REG brummfrei 63A 4S Spule 230V AC/DC 3TE;ABB.1SAE661111R0640;ABB;1SAE661111R0640;;;1;stk;Installationsschütz;;;ESB63-40N-06;Schütze;230V AC/DC;63A;;;54;85;65;;;;
-Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 230V AC, 1S, Schraub;ETN.276550;Eaton;276550;;Eaton;1;stk;;;;DILM7-10(230V50HZ,240V60HZ);Schütze;400 V;7 A;;;45;68;75;;;;
-Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 24V DC, 1S, Schraub;ETN.276565;Eaton;276565;;Eaton;1;stk;;;;DILM7-10(24VDC);Schütze;400 V;7 A;;;45;68;75;;;;
-Leistungsschütz DILM7-10-PI, 3 kW / 7A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199219;Eaton;199219;;Eaton;1;stk;;;;DILM7-10-PI(230V50HZ);Schütze;400 V;7 A;;;45;68;75;;;;
-Leistungsschütz DILM7-10-PI, 3 kW / 7A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199223;Eaton;199223;;Eaton;1;stk;;;;DILM7-10-PI(24VDC);Schütze;400 V;7 A;;;45;68;75;;;;
-Leistungsschütz DILM9-10, 4 kW / 9A (AC-3), 230V AC, 1S, Schraub;ETN.276690;Eaton;276690;;Eaton;1;stk;;;;DILM9-10(230V50HZ,240V60HZ);Schütze;400 V;9 A;;;45;68;75;;;;
-Leistungsschütz DILM9-10, 4 kW / 9A (AC-3), 24V DC, 1S, Schraub;ETN.276705;Eaton;276705;;Eaton;1;stk;;;;DILM9-10(24VDC);Schütze;400 V;9 A;;;45;68;75;;;;
-Leistungsschütz DILM9-10-PI, 4 kW / 9A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199229;Eaton;199229;;Eaton;1;stk;;;;DILM9-10-PI(230V50HZ);Schütze;400 V;9 A;;;45;68;75;;;;
-Leistungsschütz DILM9-10-PI, 4 kW / 9A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199233;Eaton;199233;;Eaton;1;stk;;;;DILM9-10-PI(24VDC);Schütze;400 V;9 A;;;45;68;75;;;;
-Leistungsschütz DILM12-10, 5,5 kW / 12A (AC-3), 230V AC, 1S, Schraub;ETN.276830;Eaton;276830;;Eaton;1;stk;;;;DILM12-10(230V50HZ,240V60HZ);Schütze;400 V;12 A;;;45;68;75;;;;
-Leistungsschütz DILM12-10, 5,5 kW / 12A (AC-3), 24V DC, 1S, Schraub;ETN.276845;Eaton;276845;;Eaton;1;stk;;;;DILM12-10(24VDC);Schütze;400 V;12 A;;;45;68;75;;;;
-Leistungsschütz DILM12-10-PI, 5,5 kW / 12A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199239;Eaton;199239;;Eaton;1;stk;;;;DILM12-10-PI(230V50HZ);Schütze;400 V;12 A;;;45;68;75;;;;
-Leistungsschütz DILM12-10-PI, 5,5 kW / 12A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199243;Eaton;199243;;Eaton;1;stk;;;;DILM12-10-PI(24VDC);Schütze;400 V;12 A;;;45;68;75;;;;
-Leistungsschütz DILM15-10, 7,5 kW / 15,5A (AC-3), 230V AC, 1S, Schraub;ETN.290058;Eaton;290058;;Eaton;1;stk;;;;DILM15-10(230V50HZ,240V60HZ);Schütze;400 V;15,5 A;;;45;68;75;;;;
-Leistungsschütz DILM15-10, 7,5 kW / 15,5A (AC-3), 24V DC, 1S, Schraub;ETN.290073;Eaton;290073;;Eaton;1;stk;;;;DILM15-10(24VDC);Schütze;400 V;15,5 A;;;45;68;75;;;;
-Leistungsschütz DILM15-10-PI, 7,5 kW / 15,5A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199249;Eaton;199249;;Eaton;1;stk;;;;DILM15-10-PI(230V50HZ);Schütze;400 V;15,5 A;;;45;68;75;;;;
-Leistungsschütz DILM15-10-PI, 7,5 kW / 15,5A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199253;Eaton;199253;;Eaton;1;stk;;;;DILM15-10-PI(24VDC);Schütze;400 V;15,5 A;;;45;68;75;;;;
-Leistungsschütz DILM17-10, 7,5 kW / 18A (AC-3), 230V AC, 1S, Schraub;ETN.277004;Eaton;277004;;Eaton;1;stk;;;;DILM17-10(230V50HZ,240V60HZ);Schütze;400 V;18 A;;;45;85;97;;;;
-Leistungsschütz DILM17-10, 7,5 kW / 18A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277018;Eaton;277018;;Eaton;1;stk;;;;DILM17-10(RDC24);Schütze;400 V;18 A;;;45;85;97;;;;
-Leistungsschütz DILMC17-10, 7,5 kW / 18A (AC-3), 230V AC, 1S, Federzug;ETN.277581;Eaton;277581;;Eaton;1;stk;;;;DILMC17-10(230V50HZ,240V60HZ);Schütze;400 V;18 A;;;45;85;97;;;;
-Leistungsschütz DILMC17-10, 7,5 kW / 18A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277595;Eaton;277595;;Eaton;1;stk;;;;DILMC17-10(RDC24);Schütze;400 V;18 A;;;45;85;97;;;;
-Leistungsschütz DILM25-10, 11 kW / 25A (AC-3), 230V AC, 1S, Schraub;ETN.277132;Eaton;277132;;Eaton;1;stk;;;;DILM25-10(230V50HZ,240V60HZ);Schütze;400 V;25 A;;;45;85;97;;;;
-Leistungsschütz DILM25-10, 11 kW / 25A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277146;Eaton;277146;;Eaton;1;stk;;;;DILM25-10(RDC24);Schütze;400 V;25 A;;;45;85;97;;;;
-Leistungsschütz DILMC25-10, 11 kW / 25A (AC-3), 230V AC, 1S, Federzug;ETN.277641;Eaton;277641;;Eaton;1;stk;;;;DILMC25-10(230V50HZ,240V60HZ);Schütze;400 V;25 A;;;45;85;97;;;;
-Leistungsschütz DILMC25-10, 11 kW / 25A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277655;Eaton;277655;;Eaton;1;stk;;;;DILMC25-10(RDC24);Schütze;400 V;25 A;;;45;85;97;;;;
-Leistungsschütz DILM32-10, 15 kW / 32A (AC-3), 230V AC, 1S, Schraub;ETN.277260;Eaton;277260;;Eaton;1;stk;;;;DILM32-10(230V50HZ,240V60HZ);Schütze;400 V;32 A;;;45;85;97;;;;
-Leistungsschütz DILM32-10, 15 kW / 32A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277274;Eaton;277274;;Eaton;1;stk;;;;DILM32-10(RDC24);Schütze;400 V;32 A;;;45;85;97;;;;
-Leistungsschütz DILMC32-10, 15 kW / 32A (AC-3), 230V AC, 1S, Federzug;ETN.277701;Eaton;277701;;Eaton;1;stk;;;;DILMC32-10(230V50HZ,240V60HZ);Schütze;400 V;32 A;;;45;85;97;;;;
-Leistungsschütz DILMC32-10, 15 kW / 32A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277715;Eaton;277715;;Eaton;1;stk;;;;DILMC32-10(RDC24);Schütze;400 V;32 A;;;45;85;97;;;;
-Leistungsschütz DILM38-10, 18,5 kW / 38A (AC-3), 230V AC, 1S, Schraub;ETN.112428;Eaton;112428;;Eaton;1;stk;;;;DILM38-10(230V50HZ,240V60HZ);Schütze;400 V;38 A;;;45;85;97;;;;
-Leistungsschütz DILM38-10, 18,5 kW / 38A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.112442;Eaton;112442;;Eaton;1;stk;;;;DILM38-10(RDC24);Schütze;400 V;38 A;;;45;85;97;;;;
-Leistungsschütz DILM40, 18,5 kW / 40A (AC-3), 230V AC, Schraub;ETN.277766;Eaton;277766;;Eaton;1;stk;;;;DILM40(230V50HZ,240V60HZ);Schütze;400 V;40 A;;;55;115;132;;;;
-Leistungsschütz DILM40, 18,5 kW / 40A (AC-3), 24V DC (RDC24), Schraub;ETN.277780;Eaton;277780;;Eaton;1;stk;;;;DILM40(RDC24);Schütze;400 V;40 A;;;55;115;132;;;;
-Leistungsschütz DILM50, 22 kW / 50A (AC-3), 230V AC, Schraub;ETN.277830;Eaton;277830;;Eaton;1;stk;;;;DILM50(230V50HZ,240V60HZ);Schütze;400 V;50 A;;;55;115;132;;;;
-Leistungsschütz DILM50, 22 kW / 50A (AC-3), 24V DC (RDC24), Schraub;ETN.277844;Eaton;277844;;Eaton;1;stk;;;;DILM50(RDC24);Schütze;400 V;50 A;;;55;115;132;;;;
-Leistungsschütz DILM65, 30 kW / 65A (AC-3), 230V AC, Schraub;ETN.277894;Eaton;277894;;Eaton;1;stk;;;;DILM65(230V50HZ,240V60HZ);Schütze;400 V;65 A;;;55;115;132;;;;
-Leistungsschütz DILM65, 30 kW / 65A (AC-3), 24V DC (RDC24), Schraub;ETN.277908;Eaton;277908;;Eaton;1;stk;;;;DILM65(RDC24);Schütze;400 V;65 A;;;55;115;132;;;;
-Legrand CX3 Installationsschütz REG brummfrei 25A 2S 230V AC mit Handschalter;LEG.412501;Legrand;412501;;;1;stk;Installationsschütz;;;CX3 412501;Schütze;230V AC;25A;;;17.8;83;66;;;;
-Legrand CX3 Installationsschütz REG 25A 2S 230V AC ohne Handschalter;LEG.412523;Legrand;412523;;;1;stk;Installationsschütz;;;CX3 412523;Schütze;230V AC;25A;;;17.8;83;66;;;;
-Legrand CX3 Installationsschütz REG 25A 2S 230V AC mit Handschalter;LEG.412544;Legrand;412544;;;1;stk;Installationsschütz;;;CX3 412544;Schütze;230V AC;25A;;;17.8;83;66;;;;
-Legrand CX3 Installationsschütz REG 25A 4S 230V AC mit Handschalter;LEG.412551;Legrand;412551;;;1;stk;Installationsschütz;;;CX3 412551;Schütze;230V AC;25A;;;35.6;83;66;;;;
-Legrand CX3 Installationsschütz REG brummfrei 25A 2S 230V AC mit Handschalter;LEG.412558;Legrand;412558;;;1;stk;Installationsschütz;;;CX3 412558;Schütze;230V AC;25A;;;17.8;83;66;;;;
-Schneider Electric Acti9 iCT Installationsschütz REG 25A 2S 230V AC 1TE;SE.A9C20732;Schneider Electric;A9C20732;;;1;stk;Installationsschütz;;;A9C20732;Schütze;230V AC;25A;;;18;81;60;;;;
+ABB ESB20-20N-06 Installationsschütz REG brummfrei 20A 2S Spule 230V AC/DC 1TE;ABB.1SBE121111R0620;ABB;1SBE121111R0620;;;1;stk;Installationsschütz;;;ESB20-20N-06;Schütze;230V AC/DC;20A;;;18;85;65;;;;3471523007505
+ABB ESB25-40N-06 Installationsschütz REG brummfrei 25A 4S Spule 230V AC/DC 2TE;ABB.1SAE231111R0640;ABB;1SAE231111R0640;;;1;stk;Installationsschütz;;;ESB25-40N-06;Schütze;230V AC/DC;25A;;;36;85;65;;;;4013614517952
+ABB ESB25-40N-01 Installationsschütz REG brummfrei 25A 4S Spule 24V AC/DC 2TE;ABB.1SAE231111R0140;ABB;1SAE231111R0140;;;1;stk;Installationsschütz;;;ESB25-40N-01;Schütze;24V AC/DC;25A;;;36;85;65;;;;4013614517679
+ABB ESB40-40N-06 Installationsschütz REG brummfrei 40A 4S Spule 230V AC/DC 3TE;ABB.1SAE341111R0640;ABB;1SAE341111R0640;;;1;stk;Installationsschütz;;;ESB40-40N-06;Schütze;230V AC/DC;40A;;;54;85;65;;;;4013614518515
+ABB ESB63-40N-06 Installationsschütz REG brummfrei 63A 4S Spule 230V AC/DC 3TE;ABB.1SAE661111R0640;ABB;1SAE661111R0640;;;1;stk;Installationsschütz;;;ESB63-40N-06;Schütze;230V AC/DC;63A;;;54;85;65;;;;4013614533228
+Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 230V AC, 1S, Schraub;ETN.276550;Eaton;276550;;Eaton;1;stk;;;;DILM7-10(230V50HZ,240V60HZ);Schütze;400 V;7 A;;;45;68;75;;;;4015082765507
+Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 24V DC, 1S, Schraub;ETN.276565;Eaton;276565;;Eaton;1;stk;;;;DILM7-10(24VDC);Schütze;400 V;7 A;;;45;68;75;;;;4015082765651
+Leistungsschütz DILM7-10-PI, 3 kW / 7A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199219;Eaton;199219;;Eaton;1;stk;;;;DILM7-10-PI(230V50HZ);Schütze;400 V;7 A;;;45;68;75;;;;4015081973033
+Leistungsschütz DILM7-10-PI, 3 kW / 7A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199223;Eaton;199223;;Eaton;1;stk;;;;DILM7-10-PI(24VDC);Schütze;400 V;7 A;;;45;68;75;;;;4015081973071
+Leistungsschütz DILM9-10, 4 kW / 9A (AC-3), 230V AC, 1S, Schraub;ETN.276690;Eaton;276690;;Eaton;1;stk;;;;DILM9-10(230V50HZ,240V60HZ);Schütze;400 V;9 A;;;45;68;75;;;;4015082766900
+Leistungsschütz DILM9-10, 4 kW / 9A (AC-3), 24V DC, 1S, Schraub;ETN.276705;Eaton;276705;;Eaton;1;stk;;;;DILM9-10(24VDC);Schütze;400 V;9 A;;;45;68;75;;;;4015082767051
+Leistungsschütz DILM9-10-PI, 4 kW / 9A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199229;Eaton;199229;;Eaton;1;stk;;;;DILM9-10-PI(230V50HZ);Schütze;400 V;9 A;;;45;68;75;;;;4015081973132
+Leistungsschütz DILM9-10-PI, 4 kW / 9A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199233;Eaton;199233;;Eaton;1;stk;;;;DILM9-10-PI(24VDC);Schütze;400 V;9 A;;;45;68;75;;;;4015081973170
+Leistungsschütz DILM12-10, 5,5 kW / 12A (AC-3), 230V AC, 1S, Schraub;ETN.276830;Eaton;276830;;Eaton;1;stk;;;;DILM12-10(230V50HZ,240V60HZ);Schütze;400 V;12 A;;;45;68;75;;;;4015082768300
+Leistungsschütz DILM12-10, 5,5 kW / 12A (AC-3), 24V DC, 1S, Schraub;ETN.276845;Eaton;276845;;Eaton;1;stk;;;;DILM12-10(24VDC);Schütze;400 V;12 A;;;45;68;75;;;;4015082768454
+Leistungsschütz DILM12-10-PI, 5,5 kW / 12A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199239;Eaton;199239;;Eaton;1;stk;;;;DILM12-10-PI(230V50HZ);Schütze;400 V;12 A;;;45;68;75;;;;4015081973231
+Leistungsschütz DILM12-10-PI, 5,5 kW / 12A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199243;Eaton;199243;;Eaton;1;stk;;;;DILM12-10-PI(24VDC);Schütze;400 V;12 A;;;45;68;75;;;;4015081973279
+Leistungsschütz DILM15-10, 7,5 kW / 15,5A (AC-3), 230V AC, 1S, Schraub;ETN.290058;Eaton;290058;;Eaton;1;stk;;;;DILM15-10(230V50HZ,240V60HZ);Schütze;400 V;15,5 A;;;45;68;75;;;;4015082900588
+Leistungsschütz DILM15-10, 7,5 kW / 15,5A (AC-3), 24V DC, 1S, Schraub;ETN.290073;Eaton;290073;;Eaton;1;stk;;;;DILM15-10(24VDC);Schütze;400 V;15,5 A;;;45;68;75;;;;4015082900731
+Leistungsschütz DILM15-10-PI, 7,5 kW / 15,5A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199249;Eaton;199249;;Eaton;1;stk;;;;DILM15-10-PI(230V50HZ);Schütze;400 V;15,5 A;;;45;68;75;;;;4015081973330
+Leistungsschütz DILM15-10-PI, 7,5 kW / 15,5A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199253;Eaton;199253;;Eaton;1;stk;;;;DILM15-10-PI(24VDC);Schütze;400 V;15,5 A;;;45;68;75;;;;4015081973378
+Leistungsschütz DILM17-10, 7,5 kW / 18A (AC-3), 230V AC, 1S, Schraub;ETN.277004;Eaton;277004;;Eaton;1;stk;;;;DILM17-10(230V50HZ,240V60HZ);Schütze;400 V;18 A;;;45;85;97;;;;4015082770044
+Leistungsschütz DILM17-10, 7,5 kW / 18A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277018;Eaton;277018;;Eaton;1;stk;;;;DILM17-10(RDC24);Schütze;400 V;18 A;;;45;85;97;;;;4015082770181
+Leistungsschütz DILMC17-10, 7,5 kW / 18A (AC-3), 230V AC, 1S, Federzug;ETN.277581;Eaton;277581;;Eaton;1;stk;;;;DILMC17-10(230V50HZ,240V60HZ);Schütze;400 V;18 A;;;45;85;97;;;;4015082775810
+Leistungsschütz DILMC17-10, 7,5 kW / 18A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277595;Eaton;277595;;Eaton;1;stk;;;;DILMC17-10(RDC24);Schütze;400 V;18 A;;;45;85;97;;;;4015082775957
+Leistungsschütz DILM25-10, 11 kW / 25A (AC-3), 230V AC, 1S, Schraub;ETN.277132;Eaton;277132;;Eaton;1;stk;;;;DILM25-10(230V50HZ,240V60HZ);Schütze;400 V;25 A;;;45;85;97;;;;4015082771324
+Leistungsschütz DILM25-10, 11 kW / 25A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277146;Eaton;277146;;Eaton;1;stk;;;;DILM25-10(RDC24);Schütze;400 V;25 A;;;45;85;97;;;;4015082771461
+Leistungsschütz DILMC25-10, 11 kW / 25A (AC-3), 230V AC, 1S, Federzug;ETN.277641;Eaton;277641;;Eaton;1;stk;;;;DILMC25-10(230V50HZ,240V60HZ);Schütze;400 V;25 A;;;45;85;97;;;;4015082776411
+Leistungsschütz DILMC25-10, 11 kW / 25A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277655;Eaton;277655;;Eaton;1;stk;;;;DILMC25-10(RDC24);Schütze;400 V;25 A;;;45;85;97;;;;4015082776558
+Leistungsschütz DILM32-10, 15 kW / 32A (AC-3), 230V AC, 1S, Schraub;ETN.277260;Eaton;277260;;Eaton;1;stk;;;;DILM32-10(230V50HZ,240V60HZ);Schütze;400 V;32 A;;;45;85;97;;;;4015082772604
+Leistungsschütz DILM32-10, 15 kW / 32A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277274;Eaton;277274;;Eaton;1;stk;;;;DILM32-10(RDC24);Schütze;400 V;32 A;;;45;85;97;;;;4015082772741
+Leistungsschütz DILMC32-10, 15 kW / 32A (AC-3), 230V AC, 1S, Federzug;ETN.277701;Eaton;277701;;Eaton;1;stk;;;;DILMC32-10(230V50HZ,240V60HZ);Schütze;400 V;32 A;;;45;85;97;;;;4015082777012
+Leistungsschütz DILMC32-10, 15 kW / 32A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277715;Eaton;277715;;Eaton;1;stk;;;;DILMC32-10(RDC24);Schütze;400 V;32 A;;;45;85;97;;;;4015082777159
+Leistungsschütz DILM38-10, 18,5 kW / 38A (AC-3), 230V AC, 1S, Schraub;ETN.112428;Eaton;112428;;Eaton;1;stk;;;;DILM38-10(230V50HZ,240V60HZ);Schütze;400 V;38 A;;;45;85;97;;;;4015081119868
+Leistungsschütz DILM38-10, 18,5 kW / 38A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.112442;Eaton;112442;;Eaton;1;stk;;;;DILM38-10(RDC24);Schütze;400 V;38 A;;;45;85;97;;;;4015081119981
+Leistungsschütz DILM40, 18,5 kW / 40A (AC-3), 230V AC, Schraub;ETN.277766;Eaton;277766;;Eaton;1;stk;;;;DILM40(230V50HZ,240V60HZ);Schütze;400 V;40 A;;;55;115;132;;;;4015082777661
+Leistungsschütz DILM40, 18,5 kW / 40A (AC-3), 24V DC (RDC24), Schraub;ETN.277780;Eaton;277780;;Eaton;1;stk;;;;DILM40(RDC24);Schütze;400 V;40 A;;;55;115;132;;;;4015082777807
+Leistungsschütz DILM50, 22 kW / 50A (AC-3), 230V AC, Schraub;ETN.277830;Eaton;277830;;Eaton;1;stk;;;;DILM50(230V50HZ,240V60HZ);Schütze;400 V;50 A;;;55;115;132;;;;4015082778309
+Leistungsschütz DILM50, 22 kW / 50A (AC-3), 24V DC (RDC24), Schraub;ETN.277844;Eaton;277844;;Eaton;1;stk;;;;DILM50(RDC24);Schütze;400 V;50 A;;;55;115;132;;;;4015082778446
+Leistungsschütz DILM65, 30 kW / 65A (AC-3), 230V AC, Schraub;ETN.277894;Eaton;277894;;Eaton;1;stk;;;;DILM65(230V50HZ,240V60HZ);Schütze;400 V;65 A;;;55;115;132;;;;4015082778941
+Leistungsschütz DILM65, 30 kW / 65A (AC-3), 24V DC (RDC24), Schraub;ETN.277908;Eaton;277908;;Eaton;1;stk;;;;DILM65(RDC24);Schütze;400 V;65 A;;;55;115;132;;;;4015082779085
+Legrand CX3 Installationsschütz REG brummfrei 25A 2S 230V AC mit Handschalter;LEG.412501;Legrand;412501;;;1;stk;Installationsschütz;;;CX3 412501;Schütze;230V AC;25A;;;17.8;83;66;;;;3245064125017
+Legrand CX3 Installationsschütz REG 25A 2S 230V AC ohne Handschalter;LEG.412523;Legrand;412523;;;1;stk;Installationsschütz;;;CX3 412523;Schütze;230V AC;25A;;;17.8;83;66;;;;3245064125239
+Legrand CX3 Installationsschütz REG 25A 2S 230V AC mit Handschalter;LEG.412544;Legrand;412544;;;1;stk;Installationsschütz;;;CX3 412544;Schütze;230V AC;25A;;;17.8;83;66;;;;3245064125444
+Legrand CX3 Installationsschütz REG 25A 4S 230V AC mit Handschalter;LEG.412551;Legrand;412551;;;1;stk;Installationsschütz;;;CX3 412551;Schütze;230V AC;25A;;;35.6;83;66;;;;3245064125512
+Legrand CX3 Installationsschütz REG brummfrei 25A 2S 230V AC mit Handschalter;LEG.412558;Legrand;412558;;;1;stk;Installationsschütz;;;CX3 412558;Schütze;230V AC;25A;;;17.8;83;66;;;;3245064125581
+Schneider Electric Acti9 iCT Installationsschütz REG 25A 2S 230V AC 1TE;SE.A9C20732;Schneider Electric;A9C20732;;;1;stk;Installationsschütz;;;A9C20732;Schütze;230V AC;25A;;;18;81;60;;;;3606480088575
 Schneider Electric Acti9 iCT Installationsschütz REG 25A 4S 230V AC 2TE;SE.A9C20734;Schneider Electric;A9C20734;;;1;stk;Installationsschütz;;;A9C20734;Schütze;230V AC;25A;;;36;81;60;;;;
-Schneider Electric Acti9 iCT Installationsschütz REG 25A 4S 230V AC 2TE;SE.A9C20834;Schneider Electric;A9C20834;;;1;stk;Installationsschütz;;;A9C20834;Schütze;230V AC;25A;;;36;81;60;;;;
-Schneider Electric Acti9 iCT Installationsschütz REG 40A 4S 230V AC 3TE;SE.A9C20844;Schneider Electric;A9C20844;;;1;stk;Installationsschütz;;;A9C20844;Schütze;230V AC;40A;;;54;85;60;;;;
-Schneider Electric Acti9 iCT Installationsschütz REG 63A 4S 230V AC 3TE;SE.A9C20864;Schneider Electric;A9C20864;;;1;stk;Installationsschütz;;;A9C20864;Schütze;230V AC;63A;;;54;85;60;;;;
-Siemens SENTRON 5TT5 Installationsschütz REG 20A 2S Spule 230V AC 1TE;SIE.5TT5000-0;Siemens;5TT5000-0;;;1;stk;Installationsschütz;;;5TT5000-0;Schütze;230V AC;20A;;;18;90;71;;;;
-Siemens SENTRON 5TT5 Installationsschütz REG 20A 2S Spule 24V AC/DC 1TE;SIE.5TT5000-2;Siemens;5TT5000-2;;;1;stk;Installationsschütz;;;5TT5000-2;Schütze;24V AC/DC;20A;;;18;90;71;;;;
-Siemens SENTRON 5TT5 Installationsschütz REG 25A 4S Spule 230V AC 2TE;SIE.5TT5030-0;Siemens;5TT5030-0;;;1;stk;Installationsschütz;;;5TT5030-0;Schütze;230V AC;25A;;;36;90;71;;;;
-Siemens SENTRON 5TT5 Installationsschütz REG 40A 4S Spule 230V AC 3TE;SIE.5TT5040-0;Siemens;5TT5040-0;;;1;stk;Installationsschütz;;;5TT5040-0;Schütze;230V AC;40A;;;54;90;71;;;;
-Siemens SENTRON 5TT5 Installationsschütz REG 63A 4S Spule 230V AC 3TE;SIE.5TT5050-0;Siemens;5TT5050-0;;;1;stk;Installationsschütz;;;5TT5050-0;Schütze;230V AC;63A;;;54;90;71;;;;
-Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2015-1AP01;Siemens;3RT2015-1AP01;;Siemens;1;stk;;;;3RT2015-1AP01;Schütze;400 V;7 A;;;45;58;73;;;;
-Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2015-1BB41;Siemens;3RT2015-1BB41;;Siemens;1;stk;;;;3RT2015-1BB41;Schütze;400 V;7 A;;;45;58;73;;;;
-Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2015-2AP01;Siemens;3RT2015-2AP01;;Siemens;1;stk;;;;3RT2015-2AP01;Schütze;400 V;7 A;;;45;70;73;;;;
-Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2015-2BB41;Siemens;3RT2015-2BB41;;Siemens;1;stk;;;;3RT2015-2BB41;Schütze;400 V;7 A;;;45;70;73;;;;
-Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2016-1AP01;Siemens;3RT2016-1AP01;;Siemens;1;stk;;;;3RT2016-1AP01;Schütze;400 V;9 A;;;45;58;73;;;;
-Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2016-1BB41;Siemens;3RT2016-1BB41;;Siemens;1;stk;;;;3RT2016-1BB41;Schütze;400 V;9 A;;;45;58;73;;;;
-Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2016-2AP01;Siemens;3RT2016-2AP01;;Siemens;1;stk;;;;3RT2016-2AP01;Schütze;400 V;9 A;;;45;70;73;;;;
-Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2016-2BB41;Siemens;3RT2016-2BB41;;Siemens;1;stk;;;;3RT2016-2BB41;Schütze;400 V;9 A;;;45;70;73;;;;
-Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2017-1AP01;Siemens;3RT2017-1AP01;;Siemens;1;stk;;;;3RT2017-1AP01;Schütze;400 V;12 A;;;45;58;73;;;;
-Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2017-1BB41;Siemens;3RT2017-1BB41;;Siemens;1;stk;;;;3RT2017-1BB41;Schütze;400 V;12 A;;;45;58;73;;;;
-Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2017-2AP01;Siemens;3RT2017-2AP01;;Siemens;1;stk;;;;3RT2017-2AP01;Schütze;400 V;12 A;;;45;70;73;;;;
-Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2017-2BB41;Siemens;3RT2017-2BB41;;Siemens;1;stk;;;;3RT2017-2BB41;Schütze;400 V;12 A;;;45;70;73;;;;
-Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2018-1AP01;Siemens;3RT2018-1AP01;;Siemens;1;stk;;;;3RT2018-1AP01;Schütze;400 V;16 A;;;45;58;73;;;;
-Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2018-1BB41;Siemens;3RT2018-1BB41;;Siemens;1;stk;;;;3RT2018-1BB41;Schütze;400 V;16 A;;;45;58;73;;;;
-Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2018-2AP01;Siemens;3RT2018-2AP01;;Siemens;1;stk;;;;3RT2018-2AP01;Schütze;400 V;16 A;;;45;70;73;;;;
-Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2018-2BB41;Siemens;3RT2018-2BB41;;Siemens;1;stk;;;;3RT2018-2BB41;Schütze;400 V;16 A;;;45;70;73;;;;
-Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2025-1AP00;Siemens;3RT2025-1AP00;;Siemens;1;stk;;;;3RT2025-1AP00;Schütze;400 V;17 A;;;45;85;97;;;;
-Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2025-1BB40;Siemens;3RT2025-1BB40;;Siemens;1;stk;;;;3RT2025-1BB40;Schütze;400 V;17 A;;;45;85;107;;;;
-Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2025-2AP00;Siemens;3RT2025-2AP00;;Siemens;1;stk;;;;3RT2025-2AP00;Schütze;400 V;17 A;;;45;102;97;;;;
-Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2025-2BB40;Siemens;3RT2025-2BB40;;Siemens;1;stk;;;;3RT2025-2BB40;Schütze;400 V;17 A;;;45;102;107;;;;
-Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2026-1AP00;Siemens;3RT2026-1AP00;;Siemens;1;stk;;;;3RT2026-1AP00;Schütze;400 V;25 A;;;45;85;97;;;;
-Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2026-1BB40;Siemens;3RT2026-1BB40;;Siemens;1;stk;;;;3RT2026-1BB40;Schütze;400 V;25 A;;;45;85;107;;;;
-Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2026-2AP00;Siemens;3RT2026-2AP00;;Siemens;1;stk;;;;3RT2026-2AP00;Schütze;400 V;25 A;;;45;102;97;;;;
-Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2026-2BB40;Siemens;3RT2026-2BB40;;Siemens;1;stk;;;;3RT2026-2BB40;Schütze;400 V;25 A;;;45;102;107;;;;
-Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2027-1AP00;Siemens;3RT2027-1AP00;;Siemens;1;stk;;;;3RT2027-1AP00;Schütze;400 V;32 A;;;45;85;97;;;;
-Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2027-1BB40;Siemens;3RT2027-1BB40;;Siemens;1;stk;;;;3RT2027-1BB40;Schütze;400 V;32 A;;;45;85;107;;;;
-Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2027-2AP00;Siemens;3RT2027-2AP00;;Siemens;1;stk;;;;3RT2027-2AP00;Schütze;400 V;32 A;;;45;102;97;;;;
-Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2027-2BB40;Siemens;3RT2027-2BB40;;Siemens;1;stk;;;;3RT2027-2BB40;Schütze;400 V;32 A;;;45;102;107;;;;
-Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2028-1AP00;Siemens;3RT2028-1AP00;;Siemens;1;stk;;;;3RT2028-1AP00;Schütze;400 V;38 A;;;45;85;97;;;;
-Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2028-1BB40;Siemens;3RT2028-1BB40;;Siemens;1;stk;;;;3RT2028-1BB40;Schütze;400 V;38 A;;;45;85;107;;;;
-Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2028-2AP00;Siemens;3RT2028-2AP00;;Siemens;1;stk;;;;3RT2028-2AP00;Schütze;400 V;38 A;;;45;102;97;;;;
-Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2028-2BB40;Siemens;3RT2028-2BB40;;Siemens;1;stk;;;;3RT2028-2BB40;Schütze;400 V;38 A;;;45;102;107;;;;
-Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2035-1AP00;Siemens;3RT2035-1AP00;;Siemens;1;stk;;;;3RT2035-1AP00;Schütze;400 V;41 A;;;55;114;130;;;;
-Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 20-33V AC/DC, 1S+1Ö, Schraub;SIE.3RT2035-1NB30;Siemens;3RT2035-1NB30;;Siemens;1;stk;;;;3RT2035-1NB30;Schütze;400 V;41 A;;;55;114;130;;;;
-Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 230V AC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2035-3AP00;Siemens;3RT2035-3AP00;;Siemens;1;stk;;;;3RT2035-3AP00;Schütze;400 V;41 A;;;55;114;130;;;;
-Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 20-33V AC/DC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2035-3NB30;Siemens;3RT2035-3NB30;;Siemens;1;stk;;;;3RT2035-3NB30;Schütze;400 V;41 A;;;55;114;130;;;;
-Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2036-1AP00;Siemens;3RT2036-1AP00;;Siemens;1;stk;;;;3RT2036-1AP00;Schütze;400 V;51 A;;;55;114;130;;;;
-Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 20-33V AC/DC, 1S+1Ö, Schraub;SIE.3RT2036-1NB30;Siemens;3RT2036-1NB30;;Siemens;1;stk;;;;3RT2036-1NB30;Schütze;400 V;51 A;;;55;114;130;;;;
-Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 230V AC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2036-3AP00;Siemens;3RT2036-3AP00;;Siemens;1;stk;;;;3RT2036-3AP00;Schütze;400 V;51 A;;;55;114;130;;;;
-Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 20-33V AC/DC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2036-3NB30;Siemens;3RT2036-3NB30;;Siemens;1;stk;;;;3RT2036-3NB30;Schütze;400 V;51 A;;;55;114;130;;;;
-Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2037-1AP00;Siemens;3RT2037-1AP00;;Siemens;1;stk;;;;3RT2037-1AP00;Schütze;400 V;65 A;;;55;114;130;;;;
-Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 20-33V AC/DC, 1S+1Ö, Schraub;SIE.3RT2037-1NB30;Siemens;3RT2037-1NB30;;Siemens;1;stk;;;;3RT2037-1NB30;Schütze;400 V;65 A;;;55;114;130;;;;
-Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 230V AC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2037-3AP00;Siemens;3RT2037-3AP00;;Siemens;1;stk;;;;3RT2037-3AP00;Schütze;400 V;65 A;;;55;114;130;;;;
-Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 20-33V AC/DC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2037-3NB30;Siemens;3RT2037-3NB30;;Siemens;1;stk;;;;3RT2037-3NB30;Schütze;400 V;65 A;;;55;114;130;;;;
+Schneider Electric Acti9 iCT Installationsschütz REG 25A 4S 230V AC 2TE;SE.A9C20834;Schneider Electric;A9C20834;;;1;stk;Installationsschütz;;;A9C20834;Schütze;230V AC;25A;;;36;81;60;;;;3606480088599
+Schneider Electric Acti9 iCT Installationsschütz REG 40A 4S 230V AC 3TE;SE.A9C20844;Schneider Electric;A9C20844;;;1;stk;Installationsschütz;;;A9C20844;Schütze;230V AC;40A;;;54;85;60;;;;3606480088629
+Schneider Electric Acti9 iCT Installationsschütz REG 63A 4S 230V AC 3TE;SE.A9C20864;Schneider Electric;A9C20864;;;1;stk;Installationsschütz;;;A9C20864;Schütze;230V AC;63A;;;54;85;60;;;;3606480375156
+Siemens SENTRON 5TT5 Installationsschütz REG 20A 2S Spule 230V AC 1TE;SIE.5TT5000-0;Siemens;5TT5000-0;;;1;stk;Installationsschütz;;;5TT5000-0;Schütze;230V AC;20A;;;18;90;71;;;;4001869434957
+Siemens SENTRON 5TT5 Installationsschütz REG 20A 2S Spule 24V AC/DC 1TE;SIE.5TT5000-2;Siemens;5TT5000-2;;;1;stk;Installationsschütz;;;5TT5000-2;Schütze;24V AC/DC;20A;;;18;90;71;;;;4001869434964
+Siemens SENTRON 5TT5 Installationsschütz REG 25A 4S Spule 230V AC 2TE;SIE.5TT5030-0;Siemens;5TT5030-0;;;1;stk;Installationsschütz;;;5TT5030-0;Schütze;230V AC;25A;;;36;90;71;;;;4001869435053
+Siemens SENTRON 5TT5 Installationsschütz REG 40A 4S Spule 230V AC 3TE;SIE.5TT5040-0;Siemens;5TT5040-0;;;1;stk;Installationsschütz;;;5TT5040-0;Schütze;230V AC;40A;;;54;90;71;;;;4001869435183
+Siemens SENTRON 5TT5 Installationsschütz REG 63A 4S Spule 230V AC 3TE;SIE.5TT5050-0;Siemens;5TT5050-0;;;1;stk;Installationsschütz;;;5TT5050-0;Schütze;230V AC;63A;;;54;90;71;;;;4001869435268
+Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2015-1AP01;Siemens;3RT2015-1AP01;;Siemens;1;stk;;;;3RT2015-1AP01;Schütze;400 V;7 A;;;45;58;73;;;;4011209780767
+Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2015-1BB41;Siemens;3RT2015-1BB41;;Siemens;1;stk;;;;3RT2015-1BB41;Schütze;400 V;7 A;;;45;58;73;;;;4011209780774
+Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2015-2AP01;Siemens;3RT2015-2AP01;;Siemens;1;stk;;;;3RT2015-2AP01;Schütze;400 V;7 A;;;45;70;73;;;;4011209785212
+Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2015-2BB41;Siemens;3RT2015-2BB41;;Siemens;1;stk;;;;3RT2015-2BB41;Schütze;400 V;7 A;;;45;70;73;;;;4011209785243
+Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2016-1AP01;Siemens;3RT2016-1AP01;;Siemens;1;stk;;;;3RT2016-1AP01;Schütze;400 V;9 A;;;45;58;73;;;;4011209783904
+Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2016-1BB41;Siemens;3RT2016-1BB41;;Siemens;1;stk;;;;3RT2016-1BB41;Schütze;400 V;9 A;;;45;58;73;;;;4011209783942
+Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2016-2AP01;Siemens;3RT2016-2AP01;;Siemens;1;stk;;;;3RT2016-2AP01;Schütze;400 V;9 A;;;45;70;73;;;;4011209785335
+Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2016-2BB41;Siemens;3RT2016-2BB41;;Siemens;1;stk;;;;3RT2016-2BB41;Schütze;400 V;9 A;;;45;70;73;;;;4011209785366
+Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2017-1AP01;Siemens;3RT2017-1AP01;;Siemens;1;stk;;;;3RT2017-1AP01;Schütze;400 V;12 A;;;45;58;73;;;;4011209783980
+Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2017-1BB41;Siemens;3RT2017-1BB41;;Siemens;1;stk;;;;3RT2017-1BB41;Schütze;400 V;12 A;;;45;58;73;;;;4011209784024
+Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2017-2AP01;Siemens;3RT2017-2AP01;;Siemens;1;stk;;;;3RT2017-2AP01;Schütze;400 V;12 A;;;45;70;73;;;;4011209785441
+Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2017-2BB41;Siemens;3RT2017-2BB41;;Siemens;1;stk;;;;3RT2017-2BB41;Schütze;400 V;12 A;;;45;70;73;;;;4011209785489
+Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2018-1AP01;Siemens;3RT2018-1AP01;;Siemens;1;stk;;;;3RT2018-1AP01;Schütze;400 V;16 A;;;45;58;73;;;;4011209784079
+Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2018-1BB41;Siemens;3RT2018-1BB41;;Siemens;1;stk;;;;3RT2018-1BB41;Schütze;400 V;16 A;;;45;58;73;;;;4011209784093
+Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2018-2AP01;Siemens;3RT2018-2AP01;;Siemens;1;stk;;;;3RT2018-2AP01;Schütze;400 V;16 A;;;45;70;73;;;;4011209785557
+Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2018-2BB41;Siemens;3RT2018-2BB41;;Siemens;1;stk;;;;3RT2018-2BB41;Schütze;400 V;16 A;;;45;70;73;;;;4011209785588
+Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2025-1AP00;Siemens;3RT2025-1AP00;;Siemens;1;stk;;;;3RT2025-1AP00;Schütze;400 V;17 A;;;45;85;97;;;;4011209832268
+Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2025-1BB40;Siemens;3RT2025-1BB40;;Siemens;1;stk;;;;3RT2025-1BB40;Schütze;400 V;17 A;;;45;85;107;;;;4011209832459
+Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2025-2AP00;Siemens;3RT2025-2AP00;;Siemens;1;stk;;;;3RT2025-2AP00;Schütze;400 V;17 A;;;45;102;97;;;;4011209832480
+Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2025-2BB40;Siemens;3RT2025-2BB40;;Siemens;1;stk;;;;3RT2025-2BB40;Schütze;400 V;17 A;;;45;102;107;;;;4011209832558
+Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2026-1AP00;Siemens;3RT2026-1AP00;;Siemens;1;stk;;;;3RT2026-1AP00;Schütze;400 V;25 A;;;45;85;97;;;;4011209790148
+Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2026-1BB40;Siemens;3RT2026-1BB40;;Siemens;1;stk;;;;3RT2026-1BB40;Schütze;400 V;25 A;;;45;85;107;;;;4011209790131
+Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2026-2AP00;Siemens;3RT2026-2AP00;;Siemens;1;stk;;;;3RT2026-2AP00;Schütze;400 V;25 A;;;45;102;97;;;;4011209790162
+Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2026-2BB40;Siemens;3RT2026-2BB40;;Siemens;1;stk;;;;3RT2026-2BB40;Schütze;400 V;25 A;;;45;102;107;;;;4011209790186
+Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2027-1AP00;Siemens;3RT2027-1AP00;;Siemens;1;stk;;;;3RT2027-1AP00;Schütze;400 V;32 A;;;45;85;97;;;;4011209789647
+Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2027-1BB40;Siemens;3RT2027-1BB40;;Siemens;1;stk;;;;3RT2027-1BB40;Schütze;400 V;32 A;;;45;85;107;;;;4011209790087
+Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2027-2AP00;Siemens;3RT2027-2AP00;;Siemens;1;stk;;;;3RT2027-2AP00;Schütze;400 V;32 A;;;45;102;97;;;;4011209790209
+Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2027-2BB40;Siemens;3RT2027-2BB40;;Siemens;1;stk;;;;3RT2027-2BB40;Schütze;400 V;32 A;;;45;102;107;;;;4011209790223
+Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2028-1AP00;Siemens;3RT2028-1AP00;;Siemens;1;stk;;;;3RT2028-1AP00;Schütze;400 V;38 A;;;45;85;97;;;;4011209833630
+Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2028-1BB40;Siemens;3RT2028-1BB40;;Siemens;1;stk;;;;3RT2028-1BB40;Schütze;400 V;38 A;;;45;85;107;;;;4011209833821
+Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2028-2AP00;Siemens;3RT2028-2AP00;;Siemens;1;stk;;;;3RT2028-2AP00;Schütze;400 V;38 A;;;45;102;97;;;;4011209833852
+Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2028-2BB40;Siemens;3RT2028-2BB40;;Siemens;1;stk;;;;3RT2028-2BB40;Schütze;400 V;38 A;;;45;102;107;;;;4011209833920
+Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2035-1AP00;Siemens;3RT2035-1AP00;;Siemens;1;stk;;;;3RT2035-1AP00;Schütze;400 V;41 A;;;55;114;130;;;;4011209939226
+Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 20-33V AC/DC, 1S+1Ö, Schraub;SIE.3RT2035-1NB30;Siemens;3RT2035-1NB30;;Siemens;1;stk;;;;3RT2035-1NB30;Schütze;400 V;41 A;;;55;114;130;;;;4011209939400
+Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 230V AC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2035-3AP00;Siemens;3RT2035-3AP00;;Siemens;1;stk;;;;3RT2035-3AP00;Schütze;400 V;41 A;;;55;114;130;;;;4011209941403
+Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 20-33V AC/DC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2035-3NB30;Siemens;3RT2035-3NB30;;Siemens;1;stk;;;;3RT2035-3NB30;Schütze;400 V;41 A;;;55;114;130;;;;4011209941434
+Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2036-1AP00;Siemens;3RT2036-1AP00;;Siemens;1;stk;;;;3RT2036-1AP00;Schütze;400 V;51 A;;;55;114;130;;;;4011209939820
+Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 20-33V AC/DC, 1S+1Ö, Schraub;SIE.3RT2036-1NB30;Siemens;3RT2036-1NB30;;Siemens;1;stk;;;;3RT2036-1NB30;Schütze;400 V;51 A;;;55;114;130;;;;4011209939905
+Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 230V AC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2036-3AP00;Siemens;3RT2036-3AP00;;Siemens;1;stk;;;;3RT2036-3AP00;Schütze;400 V;51 A;;;55;114;130;;;;4011209941540
+Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 20-33V AC/DC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2036-3NB30;Siemens;3RT2036-3NB30;;Siemens;1;stk;;;;3RT2036-3NB30;Schütze;400 V;51 A;;;55;114;130;;;;4011209941588
+Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2037-1AP00;Siemens;3RT2037-1AP00;;Siemens;1;stk;;;;3RT2037-1AP00;Schütze;400 V;65 A;;;55;114;130;;;;4011209940536
+Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 20-33V AC/DC, 1S+1Ö, Schraub;SIE.3RT2037-1NB30;Siemens;3RT2037-1NB30;;Siemens;1;stk;;;;3RT2037-1NB30;Schütze;400 V;65 A;;;55;114;130;;;;4011209940604
+Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 230V AC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2037-3AP00;Siemens;3RT2037-3AP00;;Siemens;1;stk;;;;3RT2037-3AP00;Schütze;400 V;65 A;;;55;114;130;;;;4011209941687
+Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 20-33V AC/DC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2037-3NB30;Siemens;3RT2037-3NB30;;Siemens;1;stk;;;;3RT2037-3NB30;Schütze;400 V;65 A;;;55;114;130;;;;4011209941717

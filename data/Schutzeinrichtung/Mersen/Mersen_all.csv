@@ -1,39 +1,39 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Mersen Linocur D02 Sicherungslasttrennschalter REG 1-polig 63A Hutschiene;MER.05861.063000;Mersen;05861.063000;;;1;stk;D02-Lasttrennschalter;;;Linocur 1P 63A;Schutzeinrichtung;230V AC;63A;;;26.6;88;70;;;;
-Mersen Linocur D02 Sicherungslasttrennschalter REG 3-polig 63A Hutschiene;MER.05863.063000;Mersen;05863.063000;;;1;stk;D02-Lasttrennschalter;;;Linocur 3P 63A;Schutzeinrichtung;400V AC;63A;;;79.8;88;70;;;;
+Mersen Linocur D02 Sicherungslasttrennschalter REG 1-polig 63A Hutschiene;MER.05861.063000;Mersen;05861.063000;;;1;stk;D02-Lasttrennschalter;;;Linocur 1P 63A;Schutzeinrichtung;230V AC;63A;;;26.6;88;70;;;;3605340496000
+Mersen Linocur D02 Sicherungslasttrennschalter REG 3-polig 63A Hutschiene;MER.05863.063000;Mersen;05863.063000;;;1;stk;D02-Lasttrennschalter;;;Linocur 3P 63A;Schutzeinrichtung;400V AC;63A;;;79.8;88;70;;;;3605340496024
 Mersen NEOZED D01 Sicherungseinsatz gG 16A grau 400V AC;MER.01701.016000;Mersen;01701.016000;;;1;stk;D01-Sicherungseinsatz;;;NEOZED D01 16A gG;Schutzeinrichtung;400V AC;16A;;;;;;;;;
-Mersen NEOZED D02 Sicherungseinsatz gG 20A blau 400V AC;MER.01701.020000;Mersen;01701.020000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 20A gG;Schutzeinrichtung;400V AC;20A;;;;;;;;;
-Mersen NEOZED D02 Sicherungseinsatz gG 25A gelb 400V AC;MER.01701.025000;Mersen;01701.025000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 25A gG;Schutzeinrichtung;400V AC;25A;;;;;;;;;
-Mersen NEOZED D02 Sicherungseinsatz gG 35A schwarz 400V AC;MER.01701.035000;Mersen;01701.035000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 35A gG;Schutzeinrichtung;400V AC;35A;;;;;;;;;
-Mersen NEOZED D02 Sicherungseinsatz gG 50A weiß 400V AC;MER.01701.050000;Mersen;01701.050000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 50A gG;Schutzeinrichtung;400V AC;50A;;;;;;;;;
-Mersen NEOZED D02 Sicherungseinsatz gG 63A kupfer 400V AC;MER.01701.063000;Mersen;01701.063000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 63A gG;Schutzeinrichtung;400V AC;63A;;;;;;;;;
+Mersen NEOZED D02 Sicherungseinsatz gG 20A blau 400V AC;MER.01701.020000;Mersen;01701.020000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 20A gG;Schutzeinrichtung;400V AC;20A;;;;;;;;;4086500009671
+Mersen NEOZED D02 Sicherungseinsatz gG 25A gelb 400V AC;MER.01701.025000;Mersen;01701.025000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 25A gG;Schutzeinrichtung;400V AC;25A;;;;;;;;;4086500009787
+Mersen NEOZED D02 Sicherungseinsatz gG 35A schwarz 400V AC;MER.01701.035000;Mersen;01701.035000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 35A gG;Schutzeinrichtung;400V AC;35A;;;;;;;;;4086500009893
+Mersen NEOZED D02 Sicherungseinsatz gG 50A weiß 400V AC;MER.01701.050000;Mersen;01701.050000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 50A gG;Schutzeinrichtung;400V AC;50A;;;;;;;;;4086500010004
+Mersen NEOZED D02 Sicherungseinsatz gG 63A kupfer 400V AC;MER.01701.063000;Mersen;01701.063000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 63A gG;Schutzeinrichtung;400V AC;63A;;;;;;;;;4086500010134
 Mersen NEOZED D01 Sicherungseinsatz gG 2A rosa 400V AC;MER.01701.002000;Mersen;01701.002000;;;1;stk;D01-Sicherungseinsatz;;;NEOZED D01 2A gG;Schutzeinrichtung;400V AC;2A;;;;;;;;;
 Mersen NEOZED D01 Sicherungseinsatz gG 4A braun 400V AC;MER.01701.004000;Mersen;01701.004000;;;1;stk;D01-Sicherungseinsatz;;;NEOZED D01 4A gG;Schutzeinrichtung;400V AC;4A;;;;;;;;;
 Mersen NEOZED D01 Sicherungseinsatz gG 6A grün 400V AC;MER.01701.006000;Mersen;01701.006000;;;1;stk;D01-Sicherungseinsatz;;;NEOZED D01 6A gG;Schutzeinrichtung;400V AC;6A;;;;;;;;;
 Mersen NEOZED D01 Sicherungseinsatz gG 10A rot 400V AC;MER.01701.010000;Mersen;01701.010000;;;1;stk;D01-Sicherungseinsatz;;;NEOZED D01 10A gG;Schutzeinrichtung;400V AC;10A;;;;;;;;;
-Mersen NEOZED D01 Passhülse E14 2A rosa;MER.01705.002000;Mersen;01705.002000;;;1;stk;D01-Passhülse;;;Passhülse D01 2A;Schutzeinrichtung;400V AC;2A;;;;;;;;;
-Mersen NEOZED D01 Passhülse E14 4A braun;MER.01705.004000;Mersen;01705.004000;;;1;stk;D01-Passhülse;;;Passhülse D01 4A;Schutzeinrichtung;400V AC;4A;;;;;;;;;
-Mersen NEOZED D01 Passhülse E14 6A grün;MER.01705.006000;Mersen;01705.006000;;;1;stk;D01-Passhülse;;;Passhülse D01 6A;Schutzeinrichtung;400V AC;6A;;;;;;;;;
-Mersen NEOZED D01 Passhülse E14 10A rot;MER.01705.010000;Mersen;01705.010000;;;1;stk;D01-Passhülse;;;Passhülse D01 10A;Schutzeinrichtung;400V AC;10A;;;;;;;;;
-Mersen NEOZED D02 Passhülse E18 2A rosa (für D01 in D02);MER.01706.002000;Mersen;01706.002000;;;1;stk;D02-Passhülse;;;Passhülse D02 2A;Schutzeinrichtung;400V AC;2A;;;;;;;;;
-Mersen NEOZED D02 Passhülse E18 4A braun (für D01 in D02);MER.01706.004000;Mersen;01706.004000;;;1;stk;D02-Passhülse;;;Passhülse D02 4A;Schutzeinrichtung;400V AC;4A;;;;;;;;;
-Mersen NEOZED D02 Passhülse E18 6A grün (für D01 in D02);MER.01706.006000;Mersen;01706.006000;;;1;stk;D02-Passhülse;;;Passhülse D02 6A;Schutzeinrichtung;400V AC;6A;;;;;;;;;
-Mersen NEOZED D02 Passhülse E18 10A rot (für D01 in D02);MER.01706.010000;Mersen;01706.010000;;;1;stk;D02-Passhülse;;;Passhülse D02 10A;Schutzeinrichtung;400V AC;10A;;;;;;;;;
-Mersen NEOZED D02 Passhülse E18 16A grau (für D01 in D02);MER.01706.016000;Mersen;01706.016000;;;1;stk;D02-Passhülse;;;Passhülse D02 16A;Schutzeinrichtung;400V AC;16A;;;;;;;;;
-Mersen NH000GG50V16 NH-Sicherungseinsatz NH000 gG 16A 500V AC;MER.NH000GG50V16;Mersen;NH000GG50V16;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V16;Schutzeinrichtung;500V AC;16A;;;;;;;;;
-Mersen NH000GG50V25 NH-Sicherungseinsatz NH000 gG 25A 500V AC;MER.NH000GG50V25;Mersen;NH000GG50V25;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V25;Schutzeinrichtung;500V AC;25A;;;;;;;;;
-Mersen NH000GG50V35 NH-Sicherungseinsatz NH000 gG 35A 500V AC;MER.NH000GG50V35;Mersen;NH000GG50V35;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V35;Schutzeinrichtung;500V AC;35A;;;;;;;;;
-Mersen NH000GG50V50 NH-Sicherungseinsatz NH000 gG 50A 500V AC;MER.NH000GG50V50;Mersen;NH000GG50V50;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V50;Schutzeinrichtung;500V AC;50A;;;;;;;;;
-Mersen NH000GG50V63 NH-Sicherungseinsatz NH000 gG 63A 500V AC;MER.NH000GG50V63;Mersen;NH000GG50V63;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V63;Schutzeinrichtung;500V AC;63A;;;;;;;;;
-Mersen NH000GG50V80 NH-Sicherungseinsatz NH000 gG 80A 500V AC;MER.NH000GG50V80;Mersen;NH000GG50V80;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V80;Schutzeinrichtung;500V AC;80A;;;;;;;;;
-Mersen NH000GG50V100 NH-Sicherungseinsatz NH000 gG 100A 500V AC;MER.NH000GG50V100;Mersen;NH000GG50V100;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V100;Schutzeinrichtung;500V AC;100A;;;;;;;;;
-Mersen NH00GG50V125 NH-Sicherungseinsatz NH00 gG 125A 500V AC;MER.NH00GG50V125;Mersen;NH00GG50V125;;;1;stk;NH-Sicherungseinsatz;;;NH00GG50V125;Schutzeinrichtung;500V AC;125A;;;;;;;;;
-Mersen NH00GG50V160 NH-Sicherungseinsatz NH00 gG 160A 500V AC;MER.NH00GG50V160;Mersen;NH00GG50V160;;;1;stk;NH-Sicherungseinsatz;;;NH00GG50V160;Schutzeinrichtung;500V AC;160A;;;;;;;;;
-Mersen NH1GG50V160 NH-Sicherungseinsatz NH1 gG 160A 500V AC;MER.NH1GG50V160;Mersen;NH1GG50V160;;;1;stk;NH-Sicherungseinsatz;;;NH1GG50V160;Schutzeinrichtung;500V AC;160A;;;;;;;;;
-Mersen NH1GG50V200 NH-Sicherungseinsatz NH1 gG 200A 500V AC;MER.NH1GG50V200;Mersen;NH1GG50V200;;;1;stk;NH-Sicherungseinsatz;;;NH1GG50V200;Schutzeinrichtung;500V AC;200A;;;;;;;;;
-Mersen NH1GG50V250 NH-Sicherungseinsatz NH1 gG 250A 500V AC;MER.NH1GG50V250;Mersen;NH1GG50V250;;;1;stk;NH-Sicherungseinsatz;;;NH1GG50V250;Schutzeinrichtung;500V AC;250A;;;;;;;;;
-Mersen NH2GG50V315 NH-Sicherungseinsatz NH2 gG 315A 500V AC;MER.NH2GG50V315;Mersen;NH2GG50V315;;;1;stk;NH-Sicherungseinsatz;;;NH2GG50V315;Schutzeinrichtung;500V AC;315A;;;;;;;;;
-Mersen NH2GG50V400 NH-Sicherungseinsatz NH2 gG 400A 500V AC;MER.NH2GG50V400;Mersen;NH2GG50V400;;;1;stk;NH-Sicherungseinsatz;;;NH2GG50V400;Schutzeinrichtung;500V AC;400A;;;;;;;;;
-Mersen NH3GG50V500 NH-Sicherungseinsatz NH3 gG 500A 500V AC;MER.NH3GG50V500;Mersen;NH3GG50V500;;;1;stk;NH-Sicherungseinsatz;;;NH3GG50V500;Schutzeinrichtung;500V AC;500A;;;;;;;;;
-Mersen NH3GG50V630 NH-Sicherungseinsatz NH3 gG 630A 500V AC;MER.NH3GG50V630;Mersen;NH3GG50V630;;;1;stk;NH-Sicherungseinsatz;;;NH3GG50V630;Schutzeinrichtung;500V AC;630A;;;;;;;;;
+Mersen NEOZED D01 Passhülse E14 2A rosa;MER.01705.002000;Mersen;01705.002000;;;1;stk;D01-Passhülse;;;Passhülse D01 2A;Schutzeinrichtung;400V AC;2A;;;;;;;;;4086500010448
+Mersen NEOZED D01 Passhülse E14 4A braun;MER.01705.004000;Mersen;01705.004000;;;1;stk;D01-Passhülse;;;Passhülse D01 4A;Schutzeinrichtung;400V AC;4A;;;;;;;;;4086500010493
+Mersen NEOZED D01 Passhülse E14 6A grün;MER.01705.006000;Mersen;01705.006000;;;1;stk;D01-Passhülse;;;Passhülse D01 6A;Schutzeinrichtung;400V AC;6A;;;;;;;;;4086500010547
+Mersen NEOZED D01 Passhülse E14 10A rot;MER.01705.010000;Mersen;01705.010000;;;1;stk;D01-Passhülse;;;Passhülse D01 10A;Schutzeinrichtung;400V AC;10A;;;;;;;;;4086500010592
+Mersen NEOZED D02 Passhülse E18 2A rosa (für D01 in D02);MER.01706.002000;Mersen;01706.002000;;;1;stk;D02-Passhülse;;;Passhülse D02 2A;Schutzeinrichtung;400V AC;2A;;;;;;;;;4086500010646
+Mersen NEOZED D02 Passhülse E18 4A braun (für D01 in D02);MER.01706.004000;Mersen;01706.004000;;;1;stk;D02-Passhülse;;;Passhülse D02 4A;Schutzeinrichtung;400V AC;4A;;;;;;;;;4086500010707
+Mersen NEOZED D02 Passhülse E18 6A grün (für D01 in D02);MER.01706.006000;Mersen;01706.006000;;;1;stk;D02-Passhülse;;;Passhülse D02 6A;Schutzeinrichtung;400V AC;6A;;;;;;;;;4086500010769
+Mersen NEOZED D02 Passhülse E18 10A rot (für D01 in D02);MER.01706.010000;Mersen;01706.010000;;;1;stk;D02-Passhülse;;;Passhülse D02 10A;Schutzeinrichtung;400V AC;10A;;;;;;;;;4086500010820
+Mersen NEOZED D02 Passhülse E18 16A grau (für D01 in D02);MER.01706.016000;Mersen;01706.016000;;;1;stk;D02-Passhülse;;;Passhülse D02 16A;Schutzeinrichtung;400V AC;16A;;;;;;;;;4086500010882
+Mersen NH000GG50V16 NH-Sicherungseinsatz NH000 gG 16A 500V AC;MER.NH000GG50V16;Mersen;NH000GG50V16;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V16;Schutzeinrichtung;500V AC;16A;;;;;;;;;4086500083046
+Mersen NH000GG50V25 NH-Sicherungseinsatz NH000 gG 25A 500V AC;MER.NH000GG50V25;Mersen;NH000GG50V25;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V25;Schutzeinrichtung;500V AC;25A;;;;;;;;;4086500083060
+Mersen NH000GG50V35 NH-Sicherungseinsatz NH000 gG 35A 500V AC;MER.NH000GG50V35;Mersen;NH000GG50V35;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V35;Schutzeinrichtung;500V AC;35A;;;;;;;;;4086500083084
+Mersen NH000GG50V50 NH-Sicherungseinsatz NH000 gG 50A 500V AC;MER.NH000GG50V50;Mersen;NH000GG50V50;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V50;Schutzeinrichtung;500V AC;50A;;;;;;;;;4086500083107
+Mersen NH000GG50V63 NH-Sicherungseinsatz NH000 gG 63A 500V AC;MER.NH000GG50V63;Mersen;NH000GG50V63;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V63;Schutzeinrichtung;500V AC;63A;;;;;;;;;4086500083114
+Mersen NH000GG50V80 NH-Sicherungseinsatz NH000 gG 80A 500V AC;MER.NH000GG50V80;Mersen;NH000GG50V80;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V80;Schutzeinrichtung;500V AC;80A;;;;;;;;;4086500083121
+Mersen NH000GG50V100 NH-Sicherungseinsatz NH000 gG 100A 500V AC;MER.NH000GG50V100;Mersen;NH000GG50V100;;;1;stk;NH-Sicherungseinsatz;;;NH000GG50V100;Schutzeinrichtung;500V AC;100A;;;;;;;;;4086500083138
+Mersen NH00GG50V125 NH-Sicherungseinsatz NH00 gG 125A 500V AC;MER.NH00GG50V125;Mersen;NH00GG50V125;;;1;stk;NH-Sicherungseinsatz;;;NH00GG50V125;Schutzeinrichtung;500V AC;125A;;;;;;;;;8430399001159
+Mersen NH00GG50V160 NH-Sicherungseinsatz NH00 gG 160A 500V AC;MER.NH00GG50V160;Mersen;NH00GG50V160;;;1;stk;NH-Sicherungseinsatz;;;NH00GG50V160;Schutzeinrichtung;500V AC;160A;;;;;;;;;8430399001166
+Mersen NH1GG50V160 NH-Sicherungseinsatz NH1 gG 160A 500V AC;MER.NH1GG50V160;Mersen;NH1GG50V160;;;1;stk;NH-Sicherungseinsatz;;;NH1GG50V160;Schutzeinrichtung;500V AC;160A;;;;;;;;;8430399001784
+Mersen NH1GG50V200 NH-Sicherungseinsatz NH1 gG 200A 500V AC;MER.NH1GG50V200;Mersen;NH1GG50V200;;;1;stk;NH-Sicherungseinsatz;;;NH1GG50V200;Schutzeinrichtung;500V AC;200A;;;;;;;;;8430399001791
+Mersen NH1GG50V250 NH-Sicherungseinsatz NH1 gG 250A 500V AC;MER.NH1GG50V250;Mersen;NH1GG50V250;;;1;stk;NH-Sicherungseinsatz;;;NH1GG50V250;Schutzeinrichtung;500V AC;250A;;;;;;;;;8430399001814
+Mersen NH2GG50V315 NH-Sicherungseinsatz NH2 gG 315A 500V AC;MER.NH2GG50V315;Mersen;NH2GG50V315;;;1;stk;NH-Sicherungseinsatz;;;NH2GG50V315;Schutzeinrichtung;500V AC;315A;;;;;;;;;8430399002088
+Mersen NH2GG50V400 NH-Sicherungseinsatz NH2 gG 400A 500V AC;MER.NH2GG50V400;Mersen;NH2GG50V400;;;1;stk;NH-Sicherungseinsatz;;;NH2GG50V400;Schutzeinrichtung;500V AC;400A;;;;;;;;;8430399002101
+Mersen NH3GG50V500 NH-Sicherungseinsatz NH3 gG 500A 500V AC;MER.NH3GG50V500;Mersen;NH3GG50V500;;;1;stk;NH-Sicherungseinsatz;;;NH3GG50V500;Schutzeinrichtung;500V AC;500A;;;;;;;;;8430399002309
+Mersen NH3GG50V630 NH-Sicherungseinsatz NH3 gG 630A 500V AC;MER.NH3GG50V630;Mersen;NH3GG50V630;;;1;stk;NH-Sicherungseinsatz;;;NH3GG50V630;Schutzeinrichtung;500V AC;630A;;;;;;;;;8430399002316

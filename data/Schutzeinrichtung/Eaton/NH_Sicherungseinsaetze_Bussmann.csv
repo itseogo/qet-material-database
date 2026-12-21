@@ -1,18 +1,18 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Eaton Bussmann 16NHG000B NH-Sicherungseinsatz NH000 gG 16A 500V AC;ETN.16NHG000B;Eaton;16NHG000B;;;1;stk;NH-Sicherungseinsatz;;;16NHG000B;Schutzeinrichtung;500V AC;16A;;;;;;;;;
-Eaton Bussmann 25NHG000B NH-Sicherungseinsatz NH000 gG 25A 500V AC;ETN.25NHG000B;Eaton;25NHG000B;;;1;stk;NH-Sicherungseinsatz;;;25NHG000B;Schutzeinrichtung;500V AC;25A;;;;;;;;;
-Eaton Bussmann 35NHG000B NH-Sicherungseinsatz NH000 gG 35A 500V AC;ETN.35NHG000B;Eaton;35NHG000B;;;1;stk;NH-Sicherungseinsatz;;;35NHG000B;Schutzeinrichtung;500V AC;35A;;;;;;;;;
-Eaton Bussmann 50NHG000B NH-Sicherungseinsatz NH000 gG 50A 500V AC;ETN.50NHG000B;Eaton;50NHG000B;;;1;stk;NH-Sicherungseinsatz;;;50NHG000B;Schutzeinrichtung;500V AC;50A;;;;;;;;;
-Eaton Bussmann 63NHG000B NH-Sicherungseinsatz NH000 gG 63A 500V AC;ETN.63NHG000B;Eaton;63NHG000B;;;1;stk;NH-Sicherungseinsatz;;;63NHG000B;Schutzeinrichtung;500V AC;63A;;;;;;;;;
-Eaton Bussmann 80NHG000B NH-Sicherungseinsatz NH000 gG 80A 500V AC;ETN.80NHG000B;Eaton;80NHG000B;;;1;stk;NH-Sicherungseinsatz;;;80NHG000B;Schutzeinrichtung;500V AC;80A;;;;;;;;;
-Eaton Bussmann 100NHG000B NH-Sicherungseinsatz NH000 gG 100A 500V AC;ETN.100NHG000B;Eaton;100NHG000B;;;1;stk;NH-Sicherungseinsatz;;;100NHG000B;Schutzeinrichtung;500V AC;100A;;;;;;;;;
-Eaton Bussmann 125NHG00B NH-Sicherungseinsatz NH00 gG 125A 500V AC;ETN.125NHG00B;Eaton;125NHG00B;;;1;stk;NH-Sicherungseinsatz;;;125NHG00B;Schutzeinrichtung;500V AC;125A;;;;;;;;;
-Eaton Bussmann 160NHG00B NH-Sicherungseinsatz NH00 gG 160A 500V AC;ETN.160NHG00B;Eaton;160NHG00B;;;1;stk;NH-Sicherungseinsatz;;;160NHG00B;Schutzeinrichtung;500V AC;160A;;;;;;;;;
-Eaton Bussmann 160NHG1B NH-Sicherungseinsatz NH1 gG 160A 500V AC;ETN.160NHG1B;Eaton;160NHG1B;;;1;stk;NH-Sicherungseinsatz;;;160NHG1B;Schutzeinrichtung;500V AC;160A;;;;;;;;;
-Eaton Bussmann 200NHG1B NH-Sicherungseinsatz NH1 gG 200A 500V AC;ETN.200NHG1B;Eaton;200NHG1B;;;1;stk;NH-Sicherungseinsatz;;;200NHG1B;Schutzeinrichtung;500V AC;200A;;;;;;;;;
-Eaton Bussmann 250NHG1B NH-Sicherungseinsatz NH1 gG 250A 500V AC;ETN.250NHG1B;Eaton;250NHG1B;;;1;stk;NH-Sicherungseinsatz;;;250NHG1B;Schutzeinrichtung;500V AC;250A;;;;;;;;;
-Eaton Bussmann 315NHG2B NH-Sicherungseinsatz NH2 gG 315A 500V AC;ETN.315NHG2B;Eaton;315NHG2B;;;1;stk;NH-Sicherungseinsatz;;;315NHG2B;Schutzeinrichtung;500V AC;315A;;;;;;;;;
-Eaton Bussmann 400NHG2B NH-Sicherungseinsatz NH2 gG 400A 500V AC;ETN.400NHG2B;Eaton;400NHG2B;;;1;stk;NH-Sicherungseinsatz;;;400NHG2B;Schutzeinrichtung;500V AC;400A;;;;;;;;;
-Eaton Bussmann 500NHG3B NH-Sicherungseinsatz NH3 gG 500A 500V AC;ETN.500NHG3B;Eaton;500NHG3B;;;1;stk;NH-Sicherungseinsatz;;;500NHG3B;Schutzeinrichtung;500V AC;500A;;;;;;;;;
-Eaton Bussmann 630NHG3B NH-Sicherungseinsatz NH3 gG 630A 500V AC;ETN.630NHG3B;Eaton;630NHG3B;;;1;stk;NH-Sicherungseinsatz;;;630NHG3B;Schutzeinrichtung;500V AC;630A;;;;;;;;;
+Eaton Bussmann 16NHG000B NH-Sicherungseinsatz NH000 gG 16A 500V AC;ETN.16NHG000B;Eaton;16NHG000B;;;1;stk;NH-Sicherungseinsatz;;;16NHG000B;Schutzeinrichtung;500V AC;16A;;;;;;;;;5027590437691
+Eaton Bussmann 25NHG000B NH-Sicherungseinsatz NH000 gG 25A 500V AC;ETN.25NHG000B;Eaton;25NHG000B;;;1;stk;NH-Sicherungseinsatz;;;25NHG000B;Schutzeinrichtung;500V AC;25A;;;;;;;;;5027590470933
+Eaton Bussmann 35NHG000B NH-Sicherungseinsatz NH000 gG 35A 500V AC;ETN.35NHG000B;Eaton;35NHG000B;;;1;stk;NH-Sicherungseinsatz;;;35NHG000B;Schutzeinrichtung;500V AC;35A;;;;;;;;;5027590477819
+Eaton Bussmann 50NHG000B NH-Sicherungseinsatz NH000 gG 50A 500V AC;ETN.50NHG000B;Eaton;50NHG000B;;;1;stk;NH-Sicherungseinsatz;;;50NHG000B;Schutzeinrichtung;500V AC;50A;;;;;;;;;5027590483148
+Eaton Bussmann 63NHG000B NH-Sicherungseinsatz NH000 gG 63A 500V AC;ETN.63NHG000B;Eaton;63NHG000B;;;1;stk;NH-Sicherungseinsatz;;;63NHG000B;Schutzeinrichtung;500V AC;63A;;;;;;;;;5027590485326
+Eaton Bussmann 80NHG000B NH-Sicherungseinsatz NH000 gG 80A 500V AC;ETN.80NHG000B;Eaton;80NHG000B;;;1;stk;NH-Sicherungseinsatz;;;80NHG000B;Schutzeinrichtung;500V AC;80A;;;;;;;;;5027590490726
+Eaton Bussmann 100NHG000B NH-Sicherungseinsatz NH000 gG 100A 500V AC;ETN.100NHG000B;Eaton;100NHG000B;;;1;stk;NH-Sicherungseinsatz;;;100NHG000B;Schutzeinrichtung;500V AC;100A;;;;;;;;;5027590187268
+Eaton Bussmann 125NHG00B NH-Sicherungseinsatz NH00 gG 125A 500V AC;ETN.125NHG00B;Eaton;125NHG00B;;;1;stk;NH-Sicherungseinsatz;;;125NHG00B;Schutzeinrichtung;500V AC;125A;;;;;;;;;5027590429894
+Eaton Bussmann 160NHG00B NH-Sicherungseinsatz NH00 gG 160A 500V AC;ETN.160NHG00B;Eaton;160NHG00B;;;1;stk;NH-Sicherungseinsatz;;;160NHG00B;Schutzeinrichtung;500V AC;160A;;;;;;;;;5027590437189
+Eaton Bussmann 160NHG1B NH-Sicherungseinsatz NH1 gG 160A 500V AC;ETN.160NHG1B;Eaton;160NHG1B;;;1;stk;NH-Sicherungseinsatz;;;160NHG1B;Schutzeinrichtung;500V AC;160A;;;;;;;;;5027590437370
+Eaton Bussmann 200NHG1B NH-Sicherungseinsatz NH1 gG 200A 500V AC;ETN.200NHG1B;Eaton;200NHG1B;;;1;stk;NH-Sicherungseinsatz;;;200NHG1B;Schutzeinrichtung;500V AC;200A;;;;;;;;;5027590467209
+Eaton Bussmann 250NHG1B NH-Sicherungseinsatz NH1 gG 250A 500V AC;ETN.250NHG1B;Eaton;250NHG1B;;;1;stk;NH-Sicherungseinsatz;;;250NHG1B;Schutzeinrichtung;500V AC;250A;;;;;;;;;5027590420570
+Eaton Bussmann 315NHG2B NH-Sicherungseinsatz NH2 gG 315A 500V AC;ETN.315NHG2B;Eaton;315NHG2B;;;1;stk;NH-Sicherungseinsatz;;;315NHG2B;Schutzeinrichtung;500V AC;315A;;;;;;;;;5027590420587
+Eaton Bussmann 400NHG2B NH-Sicherungseinsatz NH2 gG 400A 500V AC;ETN.400NHG2B;Eaton;400NHG2B;;;1;stk;NH-Sicherungseinsatz;;;400NHG2B;Schutzeinrichtung;500V AC;400A;;;;;;;;;5027590479776
+Eaton Bussmann 500NHG3B NH-Sicherungseinsatz NH3 gG 500A 500V AC;ETN.500NHG3B;Eaton;500NHG3B;;;1;stk;NH-Sicherungseinsatz;;;500NHG3B;Schutzeinrichtung;500V AC;500A;;;;;;;;;5027590482745
+Eaton Bussmann 630NHG3B NH-Sicherungseinsatz NH3 gG 630A 500V AC;ETN.630NHG3B;Eaton;630NHG3B;;;1;stk;NH-Sicherungseinsatz;;;630NHG3B;Schutzeinrichtung;500V AC;630A;;;;;;;;;5027590484879

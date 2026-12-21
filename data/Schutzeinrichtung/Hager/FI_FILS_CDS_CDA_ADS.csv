@@ -1,14 +1,14 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Hager CDS240D FI-Schutzschalter Typ A 2-polig 40A 30mA QuickConnect;HAG.CDS240D;Hager;CDS240D;;;1;stk;FI-Schalter;;;CDS240D;Schutzeinrichtung;230V AC;40A;;;35;83;70;;;;
-Hager CDS440D FI-Schutzschalter Typ A 4-polig 40A 30mA QuickConnect;HAG.CDS440D;Hager;CDS440D;;;1;stk;FI-Schalter;;;CDS440D;Schutzeinrichtung;400V AC;40A;;;70;83;70;;;;
-Hager CDS463D FI-Schutzschalter Typ A 4-polig 63A 30mA QuickConnect;HAG.CDS463D;Hager;CDS463D;;;1;stk;FI-Schalter;;;CDS463D;Schutzeinrichtung;400V AC;63A;;;70;83;70;;;;
-Hager CDA440D FI-Schutzschalter Typ A 4-polig 40A 30mA Schraubklemme;HAG.CDA440D;Hager;CDA440D;;;1;stk;FI-Schalter;;;CDA440D;Schutzeinrichtung;400V AC;40A;;;70;83;70;;;;
-Hager CDA463D FI-Schutzschalter Typ A 4-polig 63A 30mA Schraubklemme;HAG.CDA463D;Hager;CDA463D;;;1;stk;FI-Schalter;;;CDA463D;Schutzeinrichtung;400V AC;63A;;;70;83;70;;;;
-Hager CFA440D FI-Schutzschalter Typ A 4-polig 40A 300mA;HAG.CFA440D;Hager;CFA440D;;;1;stk;FI-Schalter;;;CFA440D;Schutzeinrichtung;400V AC;40A;;;70;83;70;;;;
-Hager CFA463D FI-Schutzschalter Typ A 4-polig 63A 300mA;HAG.CFA463D;Hager;CFA463D;;;1;stk;FI-Schalter;;;CFA463D;Schutzeinrichtung;400V AC;63A;;;70;83;70;;;;
-Hager ADS910D FI/LS-Schalter Typ A 1P+N B10 30mA 6kA QuickConnect;HAG.ADS910D;Hager;ADS910D;;;1;stk;FI/LS-Schalter;;;ADS910D;Schutzeinrichtung;230V AC;10A;;;35;94;68;;;;
-Hager ADS916D FI/LS-Schalter Typ A 1P+N B16 30mA 6kA QuickConnect;HAG.ADS916D;Hager;ADS916D;;;1;stk;FI/LS-Schalter;;;ADS916D;Schutzeinrichtung;230V AC;16A;;;35;94;68;;;;
-Hager ADS966D FI/LS-Schalter Typ A 1P+N C16 30mA 6kA QuickConnect;HAG.ADS966D;Hager;ADS966D;;;1;stk;FI/LS-Schalter;;;ADS966D;Schutzeinrichtung;230V AC;16A;;;35;94;68;;;;
-Hager ADA916D FI/LS-Schalter Typ A 1P+N B16 30mA 6kA;HAG.ADA916D;Hager;ADA916D;;;1;stk;FI/LS-Schalter;;;ADA916D;Schutzeinrichtung;230V AC;16A;;;35;94;68;;;;
-Hager ADA966D FI/LS-Schalter Typ A 1P+N C16 30mA 6kA;HAG.ADA966D;Hager;ADA966D;;;1;stk;FI/LS-Schalter;;;ADA966D;Schutzeinrichtung;230V AC;16A;;;35;94;68;;;;
+Hager CDS240D FI-Schutzschalter Typ A 2-polig 40A 30mA QuickConnect;HAG.CDS240D;Hager;CDS240D;;;1;stk;FI-Schalter;;;CDS240D;Schutzeinrichtung;230V AC;40A;;;35;83;70;;;;3250611610830
+Hager CDS440D FI-Schutzschalter Typ A 4-polig 40A 30mA QuickConnect;HAG.CDS440D;Hager;CDS440D;;;1;stk;FI-Schalter;;;CDS440D;Schutzeinrichtung;400V AC;40A;;;70;83;70;;;;3250611610861
+Hager CDS463D FI-Schutzschalter Typ A 4-polig 63A 30mA QuickConnect;HAG.CDS463D;Hager;CDS463D;;;1;stk;FI-Schalter;;;CDS463D;Schutzeinrichtung;400V AC;63A;;;70;83;70;;;;3250611610878
+Hager CDA440D FI-Schutzschalter Typ A 4-polig 40A 30mA Schraubklemme;HAG.CDA440D;Hager;CDA440D;;;1;stk;FI-Schalter;;;CDA440D;Schutzeinrichtung;400V AC;40A;;;70;83;70;;;;3250611610076
+Hager CDA463D FI-Schutzschalter Typ A 4-polig 63A 30mA Schraubklemme;HAG.CDA463D;Hager;CDA463D;;;1;stk;FI-Schalter;;;CDA463D;Schutzeinrichtung;400V AC;63A;;;70;83;70;;;;3250611610083
+Hager CFA440D FI-Schutzschalter Typ A 4-polig 40A 300mA;HAG.CFA440D;Hager;CFA440D;;;1;stk;FI-Schalter;;;CFA440D;Schutzeinrichtung;400V AC;40A;;;70;83;70;;;;3250611610199
+Hager CFA463D FI-Schutzschalter Typ A 4-polig 63A 300mA;HAG.CFA463D;Hager;CFA463D;;;1;stk;FI-Schalter;;;CFA463D;Schutzeinrichtung;400V AC;63A;;;70;83;70;;;;3250611610205
+Hager ADS910D FI/LS-Schalter Typ A 1P+N B10 30mA 6kA QuickConnect;HAG.ADS910D;Hager;ADS910D;;;1;stk;FI/LS-Schalter;;;ADS910D;Schutzeinrichtung;230V AC;10A;;;35;94;68;;;;3250611068129
+Hager ADS916D FI/LS-Schalter Typ A 1P+N B16 30mA 6kA QuickConnect;HAG.ADS916D;Hager;ADS916D;;;1;stk;FI/LS-Schalter;;;ADS916D;Schutzeinrichtung;230V AC;16A;;;35;94;68;;;;3250611068143
+Hager ADS966D FI/LS-Schalter Typ A 1P+N C16 30mA 6kA QuickConnect;HAG.ADS966D;Hager;ADS966D;;;1;stk;FI/LS-Schalter;;;ADS966D;Schutzeinrichtung;230V AC;16A;;;35;94;68;;;;3250611068228
+Hager ADA916D FI/LS-Schalter Typ A 1P+N B16 30mA 6kA;HAG.ADA916D;Hager;ADA916D;;;1;stk;FI/LS-Schalter;;;ADA916D;Schutzeinrichtung;230V AC;16A;;;35;94;68;;;;3250611010647
+Hager ADA966D FI/LS-Schalter Typ A 1P+N C16 30mA 6kA;HAG.ADA966D;Hager;ADA966D;;;1;stk;FI/LS-Schalter;;;ADA966D;Schutzeinrichtung;230V AC;16A;;;35;94;68;;;;3250611010739

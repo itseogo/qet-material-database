@@ -1,13 +1,13 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 25A 30mA;SIE.5SV3312-6;Siemens;5SV3312-6;;;1;pcs;FI-Schalter;;;5SV3312-6;Protection;230V AC;25A;;;36;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 40A 30mA;SIE.5SV3314-6;Siemens;5SV3314-6;;;1;pcs;FI-Schalter;;;5SV3314-6;Protection;230V AC;40A;;;36;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 25A 30mA;SIE.5SV3342-6;Siemens;5SV3342-6;;;1;pcs;FI-Schalter;;;5SV3342-6;Protection;400V AC;25A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 40A 30mA;SIE.5SV3344-6;Siemens;5SV3344-6;;;1;pcs;FI-Schalter;;;5SV3344-6;Protection;400V AC;40A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 63A 30mA;SIE.5SV3346-6;Siemens;5SV3346-6;;;1;pcs;FI-Schalter;;;5SV3346-6;Protection;400V AC;63A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 40A 300mA;SIE.5SV3644-6;Siemens;5SV3644-6;;;1;pcs;FI-Schalter;;;5SV3644-6;Protection;400V AC;40A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 63A 300mA;SIE.5SV3646-6;Siemens;5SV3646-6;;;1;pcs;FI-Schalter;;;5SV3646-6;Protection;400V AC;63A;;;72;90;70;;;;
-Siemens SENTRON 5SU1 FI/LS-Schalter Typ A 1P+N B10 30mA 6kA 2TE;SIE.5SU1356-6KK10;Siemens;5SU1356-6KK10;;;1;pcs;FI/LS-Schalter;;;5SU1356-6KK10;Protection;230V AC;10A;;;36;90;70;;;;
-Siemens SENTRON 5SU1 FI/LS-Schalter Typ A 1P+N B16 30mA 6kA 2TE;SIE.5SU1356-6KK16;Siemens;5SU1356-6KK16;;;1;pcs;FI/LS-Schalter;;;5SU1356-6KK16;Protection;230V AC;16A;;;36;90;70;;;;
-Siemens SENTRON 5SU1 FI/LS-Schalter Typ A 1P+N C16 30mA 6kA 2TE;SIE.5SU1356-7KK16;Siemens;5SU1356-7KK16;;;1;pcs;FI/LS-Schalter;;;5SU1356-7KK16;Protection;230V AC;16A;;;36;90;70;;;;
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ A 1P+N B16 30mA 6kA 1TE;SIE.5SV1316-6KK16;Siemens;5SV1316-6KK16;;;1;pcs;FI/LS-Schalter;;;5SV1316-6KK16;Protection;230V AC;16A;;;18;90;70;;;;
+Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 25A 30mA;SIE.5SV3312-6;Siemens;5SV3312-6;;;1;pcs;FI-Schalter;;;5SV3312-6;Protection;230V AC;25A;;;36;90;70;;;;4001869429632
+Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 40A 30mA;SIE.5SV3314-6;Siemens;5SV3314-6;;;1;pcs;FI-Schalter;;;5SV3314-6;Protection;230V AC;40A;;;36;90;70;;;;4001869429649
+Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 25A 30mA;SIE.5SV3342-6;Siemens;5SV3342-6;;;1;pcs;FI-Schalter;;;5SV3342-6;Protection;400V AC;25A;;;72;90;70;;;;4001869427768
+Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 40A 30mA;SIE.5SV3344-6;Siemens;5SV3344-6;;;1;pcs;FI-Schalter;;;5SV3344-6;Protection;400V AC;40A;;;72;90;70;;;;4001869427775
+Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 63A 30mA;SIE.5SV3346-6;Siemens;5SV3346-6;;;1;pcs;FI-Schalter;;;5SV3346-6;Protection;400V AC;63A;;;72;90;70;;;;4001869427782
+Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 40A 300mA;SIE.5SV3644-6;Siemens;5SV3644-6;;;1;pcs;FI-Schalter;;;5SV3644-6;Protection;400V AC;40A;;;72;90;70;;;;4001869427850
+Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 63A 300mA;SIE.5SV3646-6;Siemens;5SV3646-6;;;1;pcs;FI-Schalter;;;5SV3646-6;Protection;400V AC;63A;;;72;90;70;;;;4001869427867
+Siemens SENTRON 5SU1 FI/LS-Schalter Typ A 1P+N B10 30mA 6kA 2TE;SIE.5SU1356-6KK10;Siemens;5SU1356-6KK10;;;1;pcs;FI/LS-Schalter;;;5SU1356-6KK10;Protection;230V AC;10A;;;36;90;70;;;;4001869306704
+Siemens SENTRON 5SU1 FI/LS-Schalter Typ A 1P+N B16 30mA 6kA 2TE;SIE.5SU1356-6KK16;Siemens;5SU1356-6KK16;;;1;pcs;FI/LS-Schalter;;;5SU1356-6KK16;Protection;230V AC;16A;;;36;90;70;;;;4001869306728
+Siemens SENTRON 5SU1 FI/LS-Schalter Typ A 1P+N C16 30mA 6kA 2TE;SIE.5SU1356-7KK16;Siemens;5SU1356-7KK16;;;1;pcs;FI/LS-Schalter;;;5SU1356-7KK16;Protection;230V AC;16A;;;36;90;70;;;;4001869306827
+Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ A 1P+N B16 30mA 6kA 1TE;SIE.5SV1316-6KK16;Siemens;5SV1316-6KK16;;;1;pcs;FI/LS-Schalter;;;5SV1316-6KK16;Protection;230V AC;16A;;;18;90;70;;;;4001869557779

@@ -1,23 +1,23 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Motorschutzschalter PKZM0-1,6, 1,0-1,6A, Schraubanschluss;ETN.072735;Eaton;072735;;Eaton;1;stk;;;;PKZM0-1,6;Schutzeinrichtung;690 V;1,6 A;;;45;93;76;;;;
-Motorschutzschalter PKZM0-2,5, 1,6-2,5A, Schraubanschluss;ETN.072736;Eaton;072736;;Eaton;1;stk;;;;PKZM0-2,5;Schutzeinrichtung;690 V;2,5 A;;;45;93;76;;;;
-Motorschutzschalter PKZM0-4, 2,5-4,0A, Schraubanschluss;ETN.072737;Eaton;072737;;Eaton;1;stk;;;;PKZM0-4;Schutzeinrichtung;690 V;4 A;;;45;93;76;;;;
-Motorschutzschalter PKZM0-6,3, 4,0-6,3A, Schraubanschluss;ETN.072738;Eaton;072738;;Eaton;1;stk;;;;PKZM0-6,3;Schutzeinrichtung;690 V;6,3 A;;;45;93;76;;;;
-Motorschutzschalter PKZM0-10, 6,3-10A, Schraubanschluss;ETN.072739;Eaton;072739;;Eaton;1;stk;;;;PKZM0-10;Schutzeinrichtung;690 V;10 A;;;45;93;76;;;;
-Motorschutzschalter PKZM0-12, 8,0-12A, Schraubanschluss;ETN.278486;Eaton;278486;;Eaton;1;stk;;;;PKZM0-12;Schutzeinrichtung;690 V;12 A;;;45;93;76;;;;
-Motorschutzschalter PKZM0-16, 10-16A, Schraubanschluss;ETN.046938;Eaton;046938;;Eaton;1;stk;;;;PKZM0-16;Schutzeinrichtung;690 V;16 A;;;45;93;76;;;;
-Motorschutzschalter PKZM0-20, 16-20A, Schraubanschluss;ETN.046988;Eaton;046988;;Eaton;1;stk;;;;PKZM0-20;Schutzeinrichtung;690 V;20 A;;;45;93;76;;;;
-Motorschutzschalter PKZM0-25, 20-25A, Schraubanschluss;ETN.046989;Eaton;046989;;Eaton;1;stk;;;;PKZM0-25;Schutzeinrichtung;690 V;25 A;;;45;93;76;;;;
-Motorschutzschalter PKZM0-32, 25-32A, Schraubanschluss;ETN.278489;Eaton;278489;;Eaton;1;stk;;;;PKZM0-32;Schutzeinrichtung;690 V;32 A;;;45;93;76;;;;
-Motorschutzschalter PKZM0-1,6-PI, 1,0-1,6A, Push-in (Federzug);ETN.199153;Eaton;199153;;Eaton;1;stk;;;;PKZM0-1,6-PI;Schutzeinrichtung;690 V;1,6 A;;;45;108;76;;;;
-Motorschutzschalter PKZM0-4-PI, 2,5-4,0A, Push-in (Federzug);ETN.199155;Eaton;199155;;Eaton;1;stk;;;;PKZM0-4-PI;Schutzeinrichtung;690 V;4 A;;;45;108;76;;;;
-Motorschutzschalter PKZM0-6,3-PI, 4,0-6,3A, Push-in (Federzug);ETN.199156;Eaton;199156;;Eaton;1;stk;;;;PKZM0-6,3-PI;Schutzeinrichtung;690 V;6,3 A;;;45;108;76;;;;
-Motorschutzschalter PKZM0-10-PI, 6,3-10A, Push-in (Federzug);ETN.199157;Eaton;199157;;Eaton;1;stk;;;;PKZM0-10-PI;Schutzeinrichtung;690 V;10 A;;;45;108;76;;;;
-Motorschutzschalter PKZM0-16-PI, 10-16A, Push-in (Federzug);ETN.199159;Eaton;199159;;Eaton;1;stk;;;;PKZM0-16-PI;Schutzeinrichtung;690 V;16 A;;;45;108;76;;;;
-Motorschutzschalter PKZM0-20-PI, 16-20A, Push-in (Federzug);ETN.199160;Eaton;199160;;Eaton;1;stk;;;;PKZM0-20-PI;Schutzeinrichtung;690 V;20 A;;;45;108;76;;;;
-Motorschutzschalter PKZM0-25-PI, 20-25A, Push-in (Federzug);ETN.199161;Eaton;199161;;Eaton;1;stk;;;;PKZM0-25-PI;Schutzeinrichtung;690 V;25 A;;;45;108;76;;;;
-Motorschutzschalter PKZM0-32-PI, 25-32A, Push-in (Federzug);ETN.199162;Eaton;199162;;Eaton;1;stk;;;;PKZM0-32-PI;Schutzeinrichtung;690 V;32 A;;;45;108;76;;;;
-Motorschutzschalter PKZM4-40, 32-40A, Schraubanschluss;ETN.222354;Eaton;222354;;Eaton;1;stk;;;;PKZM4-40;Schutzeinrichtung;690 V;40 A;;;55;140;160;;;;
-Motorschutzschalter PKZM4-50, 40-50A, Schraubanschluss;ETN.222355;Eaton;222355;;Eaton;1;stk;;;;PKZM4-50;Schutzeinrichtung;690 V;50 A;;;55;140;160;;;;
-Motorschutzschalter PKZM4-63, 55-65A, Schraubanschluss;ETN.222413;Eaton;222413;;Eaton;1;stk;;;;PKZM4-63;Schutzeinrichtung;690 V;65 A;;;55;140;160;;;;
+Motorschutzschalter PKZM0-1,6, 1,0-1,6A, Schraubanschluss;ETN.072735;Eaton;072735;;Eaton;1;stk;;;;PKZM0-1,6;Schutzeinrichtung;690 V;1,6 A;;;45;93;76;;;;4015080727354
+Motorschutzschalter PKZM0-2,5, 1,6-2,5A, Schraubanschluss;ETN.072736;Eaton;072736;;Eaton;1;stk;;;;PKZM0-2,5;Schutzeinrichtung;690 V;2,5 A;;;45;93;76;;;;4015080727361
+Motorschutzschalter PKZM0-4, 2,5-4,0A, Schraubanschluss;ETN.072737;Eaton;072737;;Eaton;1;stk;;;;PKZM0-4;Schutzeinrichtung;690 V;4 A;;;45;93;76;;;;4015080727378
+Motorschutzschalter PKZM0-6,3, 4,0-6,3A, Schraubanschluss;ETN.072738;Eaton;072738;;Eaton;1;stk;;;;PKZM0-6,3;Schutzeinrichtung;690 V;6,3 A;;;45;93;76;;;;4015080727385
+Motorschutzschalter PKZM0-10, 6,3-10A, Schraubanschluss;ETN.072739;Eaton;072739;;Eaton;1;stk;;;;PKZM0-10;Schutzeinrichtung;690 V;10 A;;;45;93;76;;;;4015080727392
+Motorschutzschalter PKZM0-12, 8,0-12A, Schraubanschluss;ETN.278486;Eaton;278486;;Eaton;1;stk;;;;PKZM0-12;Schutzeinrichtung;690 V;12 A;;;45;93;76;;;;4015082784867
+Motorschutzschalter PKZM0-16, 10-16A, Schraubanschluss;ETN.046938;Eaton;046938;;Eaton;1;stk;;;;PKZM0-16;Schutzeinrichtung;690 V;16 A;;;45;93;76;;;;4015080469384
+Motorschutzschalter PKZM0-20, 16-20A, Schraubanschluss;ETN.046988;Eaton;046988;;Eaton;1;stk;;;;PKZM0-20;Schutzeinrichtung;690 V;20 A;;;45;93;76;;;;4015080469889
+Motorschutzschalter PKZM0-25, 20-25A, Schraubanschluss;ETN.046989;Eaton;046989;;Eaton;1;stk;;;;PKZM0-25;Schutzeinrichtung;690 V;25 A;;;45;93;76;;;;4015080469896
+Motorschutzschalter PKZM0-32, 25-32A, Schraubanschluss;ETN.278489;Eaton;278489;;Eaton;1;stk;;;;PKZM0-32;Schutzeinrichtung;690 V;32 A;;;45;93;76;;;;4015082784898
+Motorschutzschalter PKZM0-1,6-PI, 1,0-1,6A, Push-in (Federzug);ETN.199153;Eaton;199153;;Eaton;1;stk;;;;PKZM0-1,6-PI;Schutzeinrichtung;690 V;1,6 A;;;45;108;76;;;;4015081972371
+Motorschutzschalter PKZM0-4-PI, 2,5-4,0A, Push-in (Federzug);ETN.199155;Eaton;199155;;Eaton;1;stk;;;;PKZM0-4-PI;Schutzeinrichtung;690 V;4 A;;;45;108;76;;;;4015081972395
+Motorschutzschalter PKZM0-6,3-PI, 4,0-6,3A, Push-in (Federzug);ETN.199156;Eaton;199156;;Eaton;1;stk;;;;PKZM0-6,3-PI;Schutzeinrichtung;690 V;6,3 A;;;45;108;76;;;;4015081972401
+Motorschutzschalter PKZM0-10-PI, 6,3-10A, Push-in (Federzug);ETN.199157;Eaton;199157;;Eaton;1;stk;;;;PKZM0-10-PI;Schutzeinrichtung;690 V;10 A;;;45;108;76;;;;4015081972418
+Motorschutzschalter PKZM0-16-PI, 10-16A, Push-in (Federzug);ETN.199159;Eaton;199159;;Eaton;1;stk;;;;PKZM0-16-PI;Schutzeinrichtung;690 V;16 A;;;45;108;76;;;;4015081972432
+Motorschutzschalter PKZM0-20-PI, 16-20A, Push-in (Federzug);ETN.199160;Eaton;199160;;Eaton;1;stk;;;;PKZM0-20-PI;Schutzeinrichtung;690 V;20 A;;;45;108;76;;;;4015081972449
+Motorschutzschalter PKZM0-25-PI, 20-25A, Push-in (Federzug);ETN.199161;Eaton;199161;;Eaton;1;stk;;;;PKZM0-25-PI;Schutzeinrichtung;690 V;25 A;;;45;108;76;;;;4015081972456
+Motorschutzschalter PKZM0-32-PI, 25-32A, Push-in (Federzug);ETN.199162;Eaton;199162;;Eaton;1;stk;;;;PKZM0-32-PI;Schutzeinrichtung;690 V;32 A;;;45;108;76;;;;4015081972463
+Motorschutzschalter PKZM4-40, 32-40A, Schraubanschluss;ETN.222354;Eaton;222354;;Eaton;1;stk;;;;PKZM4-40;Schutzeinrichtung;690 V;40 A;;;55;140;160;;;;4015082223540
+Motorschutzschalter PKZM4-50, 40-50A, Schraubanschluss;ETN.222355;Eaton;222355;;Eaton;1;stk;;;;PKZM4-50;Schutzeinrichtung;690 V;50 A;;;55;140;160;;;;4015082223557
+Motorschutzschalter PKZM4-63, 55-65A, Schraubanschluss;ETN.222413;Eaton;222413;;Eaton;1;stk;;;;PKZM4-63;Schutzeinrichtung;690 V;65 A;;;55;140;160;;;;4015082224134

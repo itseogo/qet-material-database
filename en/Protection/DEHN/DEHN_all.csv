@@ -1,24 +1,24 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Kombi-Ableiter Typ 1+2+3 DEHNshield ZP B2 TNS 255 (40mm Sammelschiene, TN-S);DEHN.909340;DEHN;909340;;DEHN;1;pcs;;;;DSH ZP B2 TNS 255;Protection;230/400 V;;;;72;226;111;;;;
-Kombi-Ableiter Typ 1+2+3 DEHNshield ZP B2 TT 255 (40mm Sammelschiene, TT/TN-S);DEHN.909331;DEHN;909331;;DEHN;1;pcs;;;;DSH ZP B2 TT 255;Protection;230/400 V;;;;72;226;111;;;;
-Kombi-Ableiter Typ 1+2+3 DEHNshield ZP B2 TNC 255 (40mm Sammelschiene, TN-C);DEHN.909330;DEHN;909330;;DEHN;1;pcs;;;;DSH ZP B2 TNC 255;Protection;230/400 V;;;;72;226;111;;;;
-Kombi-Ableiter Typ 1+2 DEHNshield DSH TNS 255 (Hutschiene, TN-S, 4 TE);DEHN.941400;DEHN;941400;;DEHN;1;pcs;;;;DSH TNS 255;Protection;230/400 V;;;;72;90;65;;;;
-Kombi-Ableiter Typ 1+2 DEHNshield DSH TT 255 (Hutschiene, TT/TN-S, 4 TE);DEHN.941310;DEHN;941310;;DEHN;1;pcs;;;;DSH TT 255;Protection;230/400 V;;;;72;90;65;;;;
-Kombi-Ableiter Typ 1+2 DEHNshield DSH TNC 255 (Hutschiene, TN-C, 3 TE);DEHN.941300;DEHN;941300;;DEHN;1;pcs;;;;DSH TNC 255;Protection;230/400 V;;;;54;90;65;;;;
-Kombi-Ableiter Typ 1+2+3 DEHNventil DV M TNS 255 (Hutschiene, TN-S);DEHN.951400;DEHN;951400;;DEHN;1;pcs;;;;DV M TNS 255;Protection;230/400 V;;;;144;90;73;;;;
-Kombi-Ableiter Typ 1+2+3 DEHNventil DV M TNS 255 FM (mit Fernmeldekontakt);DEHN.951405;DEHN;951405;;DEHN;1;pcs;;;;DV M TNS 255 FM;Protection;230/400 V;;;;144;90;73;;;;
-Kombi-Ableiter Typ 1+2+3 DEHNventil DV M TT 255 FM (TT/TN-S, mit FM);DEHN.951315;DEHN;951315;;DEHN;1;pcs;;;;DV M TT 255 FM;Protection;230/400 V;;;;144;90;73;;;;
-Kombi-Ableiter Typ 1+2+3 DEHNventil M2 DV M2 TNS 255 FM (4 TE, mit FM);DEHN.954405;DEHN;954405;;DEHN;1;pcs;;;;DV M2 TNS 255 FM;Protection;230/400 V;;;;72;90;73;;;;
-Kombi-Ableiter Typ 1+2+3 DEHNventil M2 DV M2 TT 255 FM (4 TE, mit FM);DEHN.956315;DEHN;956315;;DEHN;1;pcs;;;;DV M2 TT 255 FM;Protection;230/400 V;;;;72;90;73;;;;
-Überspannungsableiter Typ 2 DEHNguard DG M TNS 275 (TN-S, 4 TE);DEHN.952400;DEHN;952400;;DEHN;1;pcs;;;;DG M TNS 275;Protection;230/400 V;;;;72;90;65;;;;
-Überspannungsableiter Typ 2 DEHNguard DG M TT 275 (TT/TN-S, 4 TE);DEHN.952310;DEHN;952310;;DEHN;1;pcs;;;;DG M TT 275;Protection;230/400 V;;;;72;90;65;;;;
-Überspannungsableiter Typ 2 DEHNguard DG M TNC 275 (TN-C, 3 TE);DEHN.952300;DEHN;952300;;DEHN;1;pcs;;;;DG M TNC 275;Protection;230/400 V;;;;54;90;65;;;;
-Überspannungsableiter Typ 2 DEHNguard DG M TNS 275 FM (TN-S, mit FM, 4 TE);DEHN.952405;DEHN;952405;;DEHN;1;pcs;;;;DG M TNS 275 FM;Protection;230/400 V;;;;72;90;65;;;;
-Überspannungsableiter Typ 2 DEHNguard DG M TT 275 FM (TT/TN-S, mit FM, 4 TE);DEHN.952315;DEHN;952315;;DEHN;1;pcs;;;;DG M TT 275 FM;Protection;230/400 V;;;;72;90;65;;;;
-Überspannungsableiter Typ 2 DEHNguard DG M TN 275 FM (1-phasig TN, mit FM, 2 TE);DEHN.952205;DEHN;952205;;DEHN;1;pcs;;;;DG M TN 275 FM;Protection;230 V;;;;36;90;65;;;;
-Überspannungsableiter Typ 3 DEHNrail DR M 2P 255 (230V AC, 1 TE);DEHN.953200;DEHN;953200;;DEHN;1;pcs;;;;DR M 2P 255;Protection;230 V;25 A;;;18;90;65;;;;
-Überspannungsableiter Typ 3 DEHNrail DR M 2P 255 FM (230V AC, mit FM, 1 TE);DEHN.953205;DEHN;953205;;DEHN;1;pcs;;;;DR M 2P 255 FM;Protection;230 V;25 A;;;18;90;65;;;;
-Überspannungsableiter Typ 3 DEHNrail DR M 2P 30 (24V AC/DC, 1 TE);DEHN.953201;DEHN;953201;;DEHN;1;pcs;;;;DR M 2P 30;Protection;24 V;25 A;;;18;90;65;;;;
-Überspannungsableiter Typ 3 DEHNrail DR M 2P 30 FM (24V AC/DC, mit FM, 1 TE);DEHN.953206;DEHN;953206;;DEHN;1;pcs;;;;DR M 2P 30 FM;Protection;24 V;25 A;;;18;90;65;;;;
-Überspannungsableiter Typ 3 DEHNflex DFL M 255 (Unterputz/Kanal, 230V AC);DEHN.924396;DEHN;924396;;DEHN;1;pcs;;;;DFL M 255;Protection;230 V;16 A;;;30;49;11;;;;
+Kombi-Ableiter Typ 1+2+3 DEHNshield ZP B2 TNS 255 (40mm Sammelschiene, TN-S);DEHN.909340;DEHN;909340;;DEHN;1;pcs;;;;DSH ZP B2 TNS 255;Protection;230/400 V;;;;72;226;111;;;;4013364424876
+Kombi-Ableiter Typ 1+2+3 DEHNshield ZP B2 TT 255 (40mm Sammelschiene, TT/TN-S);DEHN.909331;DEHN;909331;;DEHN;1;pcs;;;;DSH ZP B2 TT 255;Protection;230/400 V;;;;72;226;111;;;;4013364422728
+Kombi-Ableiter Typ 1+2+3 DEHNshield ZP B2 TNC 255 (40mm Sammelschiene, TN-C);DEHN.909330;DEHN;909330;;DEHN;1;pcs;;;;DSH ZP B2 TNC 255;Protection;230/400 V;;;;72;226;111;;;;4013364424852
+Kombi-Ableiter Typ 1+2 DEHNshield DSH TNS 255 (Hutschiene, TN-S, 4 TE);DEHN.941400;DEHN;941400;;DEHN;1;pcs;;;;DSH TNS 255;Protection;230/400 V;;;;72;90;65;;;;4013364133563
+Kombi-Ableiter Typ 1+2 DEHNshield DSH TT 255 (Hutschiene, TT/TN-S, 4 TE);DEHN.941310;DEHN;941310;;DEHN;1;pcs;;;;DSH TT 255;Protection;230/400 V;;;;72;90;65;;;;4013364131798
+Kombi-Ableiter Typ 1+2 DEHNshield DSH TNC 255 (Hutschiene, TN-C, 3 TE);DEHN.941300;DEHN;941300;;DEHN;1;pcs;;;;DSH TNC 255;Protection;230/400 V;;;;54;90;65;;;;4013364133556
+Kombi-Ableiter Typ 1+2+3 DEHNventil DV M TNS 255 (Hutschiene, TN-S);DEHN.951400;DEHN;951400;;DEHN;1;pcs;;;;DV M TNS 255;Protection;230/400 V;;;;144;90;73;;;;4013364108158
+Kombi-Ableiter Typ 1+2+3 DEHNventil DV M TNS 255 FM (mit Fernmeldekontakt);DEHN.951405;DEHN;951405;;DEHN;1;pcs;;;;DV M TNS 255 FM;Protection;230/400 V;;;;144;90;73;;;;4013364108165
+Kombi-Ableiter Typ 1+2+3 DEHNventil DV M TT 255 FM (TT/TN-S, mit FM);DEHN.951315;DEHN;951315;;DEHN;1;pcs;;;;DV M TT 255 FM;Protection;230/400 V;;;;144;90;73;;;;4013364108189
+Kombi-Ableiter Typ 1+2+3 DEHNventil M2 DV M2 TNS 255 FM (4 TE, mit FM);DEHN.954405;DEHN;954405;;DEHN;1;pcs;;;;DV M2 TNS 255 FM;Protection;230/400 V;;;;72;90;73;;;;4013364400894
+Kombi-Ableiter Typ 1+2+3 DEHNventil M2 DV M2 TT 255 FM (4 TE, mit FM);DEHN.956315;DEHN;956315;;DEHN;1;pcs;;;;DV M2 TT 255 FM;Protection;230/400 V;;;;72;90;73;;;;4013364528963
+Überspannungsableiter Typ 2 DEHNguard DG M TNS 275 (TN-S, 4 TE);DEHN.952400;DEHN;952400;;DEHN;1;pcs;;;;DG M TNS 275;Protection;230/400 V;;;;72;90;65;;;;4013364108455
+Überspannungsableiter Typ 2 DEHNguard DG M TT 275 (TT/TN-S, 4 TE);DEHN.952310;DEHN;952310;;DEHN;1;pcs;;;;DG M TT 275;Protection;230/400 V;;;;72;90;65;;;;4013364108479
+Überspannungsableiter Typ 2 DEHNguard DG M TNC 275 (TN-C, 3 TE);DEHN.952300;DEHN;952300;;DEHN;1;pcs;;;;DG M TNC 275;Protection;230/400 V;;;;54;90;65;;;;4013364108431
+Überspannungsableiter Typ 2 DEHNguard DG M TNS 275 FM (TN-S, mit FM, 4 TE);DEHN.952405;DEHN;952405;;DEHN;1;pcs;;;;DG M TNS 275 FM;Protection;230/400 V;;;;72;90;65;;;;4013364108462
+Überspannungsableiter Typ 2 DEHNguard DG M TT 275 FM (TT/TN-S, mit FM, 4 TE);DEHN.952315;DEHN;952315;;DEHN;1;pcs;;;;DG M TT 275 FM;Protection;230/400 V;;;;72;90;65;;;;4013364108486
+Überspannungsableiter Typ 2 DEHNguard DG M TN 275 FM (1-phasig TN, mit FM, 2 TE);DEHN.952205;DEHN;952205;;DEHN;1;pcs;;;;DG M TN 275 FM;Protection;230 V;;;;36;90;65;;;;4013364108400
+Überspannungsableiter Typ 3 DEHNrail DR M 2P 255 (230V AC, 1 TE);DEHN.953200;DEHN;953200;;DEHN;1;pcs;;;;DR M 2P 255;Protection;230 V;25 A;;;18;90;65;;;;4013364108301
+Überspannungsableiter Typ 3 DEHNrail DR M 2P 255 FM (230V AC, mit FM, 1 TE);DEHN.953205;DEHN;953205;;DEHN;1;pcs;;;;DR M 2P 255 FM;Protection;230 V;25 A;;;18;90;65;;;;4013364108318
+Überspannungsableiter Typ 3 DEHNrail DR M 2P 30 (24V AC/DC, 1 TE);DEHN.953201;DEHN;953201;;DEHN;1;pcs;;;;DR M 2P 30;Protection;24 V;25 A;;;18;90;65;;;;4013364109674
+Überspannungsableiter Typ 3 DEHNrail DR M 2P 30 FM (24V AC/DC, mit FM, 1 TE);DEHN.953206;DEHN;953206;;DEHN;1;pcs;;;;DR M 2P 30 FM;Protection;24 V;25 A;;;18;90;65;;;;4013364109711
+Überspannungsableiter Typ 3 DEHNflex DFL M 255 (Unterputz/Kanal, 230V AC);DEHN.924396;DEHN;924396;;DEHN;1;pcs;;;;DFL M 255;Protection;230 V;16 A;;;30;49;11;;;;4013364091016
