@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 1,739 items, English categories):**
+> **Direct download – complete database (all 1,790 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -150,17 +150,17 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Contactors/Schneider_Electric/Schneider_Electric_all.csv) | `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2 NO / 4 NO REG) |
 | **Siemens** | [`Siemens_all.csv`](en/Contactors/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC, screw & spring-loaded), `Installationsschuetze_5TT5` (5TT5 20–63 A REG 230 V & 24 V) |
 
-#### `en/Protection/` (430 items)
+#### `en/Protection/` (481 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](en/Protection/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Type A 30/300 mA & DS201 RCBO), `SLS-Schalter_S751` (S751/3 40 mm busbar & S751/3DR DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
 | **DEHN** | [`DEHN_all.csv`](en/Protection/DEHN/DEHN_all.csv) | `Ueberspannungsschutz_Typ1_2_3` (DEHNshield ZP / DSH, DEHNventil M/M2, DEHNguard M, DEHNrail M, DEHNflex M) |
-| **Eaton** | [`Eaton_all.csv`](en/Protection/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 screw & Push-in, PKZM4 up to 65 A), `FI-LS_PXK`, `FI-Schalter_PXF`, `D02_Neozed_Lasttrennschalter_Sicherungen` (Z-SLS/CEK & Z-D02/SE fuse links) |
+| **Eaton** | [`Eaton_all.csv`](en/Protection/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 screw & Push-in, PKZM4 up to 65 A), `FI-LS_PXK`, `FI-Schalter_PXF`, `D02_Neozed_Lasttrennschalter_Sicherungen` (Z-SLS/CEK, D01/D02 fuse links & gauge pieces), `NH_Sicherungseinsaetze_Bussmann` (NH000–NH3 gG 16–630 A) |
 | **Hager** | [`Hager_all.csv`](en/Protection/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `FI_FILS_CDS_CDA_ADS` (CDS/CDA/CFA Type A 30/300 mA & ADS/ADA RCBO), `SLS-Schalter_HTS_HTN` (HTS 40 mm busbar & HTN DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SBN_h3` (SH363N/SBN REG 32–125 A & h3 100–250 A), `NH_D02_Lasttrennschalter` (LT NH000–NH3, L71M/L73M & LD043/LD046 D02) |
 | **Legrand** | [`Legrand_all.csv`](en/Protection/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63), `FI_FILS_DX3` (DX3-ID Type A RCCB & DX3 RCBO) |
-| **Mersen** | [`Mersen_all.csv`](en/Protection/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1P/3P 63 A D02 fuse disconnectors & NEOZED D01/D02 gG 16–63 A fuse links) |
+| **Mersen** | [`Mersen_all.csv`](en/Protection/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1P/3P 63 A D02 fuse disconnectors, NEOZED D01/D02 gG 2–63 A & gauge pieces), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
 | **Rittal** | [`Rittal_all.csv`](en/Protection/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 for 60 mm busbar) |
-| **Siemens** | [`Siemens_all.csv`](en/Protection/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Type A 30/300 mA & 5SU1/5SV1 RCBO), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1 100–250 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 panel & 60 mm busbar), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 gauge pieces) |
+| **Siemens** | [`Siemens_all.csv`](en/Protection/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Type A 30/300 mA & 5SU1/5SV1 RCBO), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1 100–250 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 panel & 60 mm busbar), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 gauge pieces) |
 
 ### Usage in QElectroTech
 
@@ -193,7 +193,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 1.739 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 1.790 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -333,17 +333,17 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Schuetze/Schneider_Electric/Schneider_Electric_all.csv) | `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2S / 4S REG) |
 | **Siemens** | [`Siemens_all.csv`](data/Schuetze/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC, Schraub & Federzug), `Installationsschuetze_5TT5` (5TT5 20–63 A REG 230 V & 24 V) |
 
-#### `data/Schutzeinrichtung/` (430 Artikel)
+#### `data/Schutzeinrichtung/` (481 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data/Schutzeinrichtung/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Typ A 30/300 mA & DS201 FI/LS), `SLS-Schalter_S751` (S751/3 40 mm Sammelschiene & S751/3DR Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
 | **DEHN** | [`DEHN_all.csv`](data/Schutzeinrichtung/DEHN/DEHN_all.csv) | `Ueberspannungsschutz_Typ1_2_3` (DEHNshield ZP / DSH, DEHNventil M/M2, DEHNguard M, DEHNrail M, DEHNflex M) |
-| **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 Schraub & Push-in, PKZM4 bis 65 A), `FI-LS_PXK`, `FI-Schalter_PXF`, `D02_Neozed_Lasttrennschalter_Sicherungen` (Z-SLS/CEK & Z-D02/SE Einsätze) |
+| **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 Schraub & Push-in, PKZM4 bis 65 A), `FI-LS_PXK`, `FI-Schalter_PXF`, `D02_Neozed_Lasttrennschalter_Sicherungen` (Z-SLS/CEK, D01/D02 Einsätze & Passhülsen), `NH_Sicherungseinsaetze_Bussmann` (NH000–NH3 gG 16–630 A) |
 | **Hager** | [`Hager_all.csv`](data/Schutzeinrichtung/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `FI_FILS_CDS_CDA_ADS` (CDS/CDA/CFA Typ A 30/300 mA & ADS/ADA FI/LS), `SLS-Schalter_HTS_HTN` (HTS 40 mm Sammelschiene & HTN Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SBN_h3` (SH363N/SBN REG 32–125 A & h3 100–250 A), `NH_D02_Lasttrennschalter` (LT NH000–NH3, L71M/L73M & LD043/LD046 D02) |
 | **Legrand** | [`Legrand_all.csv`](data/Schutzeinrichtung/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63), `FI_FILS_DX3` (DX3-ID Typ A FI & DX3 FI/LS) |
-| **Mersen** | [`Mersen_all.csv`](data/Schutzeinrichtung/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1p/3p 63 A D02 Lasttrennschalter & NEOZED D01/D02 gG 16–63 A Einsätze) |
+| **Mersen** | [`Mersen_all.csv`](data/Schutzeinrichtung/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1p/3p 63 A D02 Lasttrennschalter, NEOZED D01/D02 gG 2–63 A & Passhülsen), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
 | **Rittal** | [`Rittal_all.csv`](data/Schutzeinrichtung/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 für 60 mm Sammelschiene) |
-| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Typ A 30/300 mA & 5SU1/5SV1 FI/LS), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1 100–250 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 Montageplatte & 60 mm Sammelschiene), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 Passhülsen) |
+| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Typ A 30/300 mA & 5SU1/5SV1 FI/LS), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1 100–250 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 Montageplatte & 60 mm Sammelschiene), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 Passhülsen) |
 
 ### Verwendung in QElectroTech
 
