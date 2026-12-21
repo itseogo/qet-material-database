@@ -1,0 +1,15 @@
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+2-Leiter-Durchgangsklemme, 2,5 mm²;WAGO.2002-1201;Wago;2002-1201;;Wago;1;stk;;;;2002-1201;Klemmen;;;;;5,2;48,5;39,5;;;
+2-Leiter-Durchgangsklemme, 4 mm²;WAGO.2004-1201;Wago;2004-1201;;Wago;1;stk;;;;2004-1201;Klemmen;;;;;6,2;52,3;39,5;;;
+2-Leiter-Durchgangsklemme, 6 mm²;WAGO.2006-1201;Wago;2006-1201;;Wago;1;stk;;;;2006-1201;Klemmen;;;;;7,5;57,4;39,5;;;
+2-Leiter-Durchgangsklemme, 10 mm²;WAGO.2010-1201;Wago;2010-1201;;Wago;1;stk;;;;2010-1201;Klemmen;;;;;10;67,8;43,5;;;
+2-Leiter-Durchgangsklemme, 16 mm²;WAGO.2016-1201;Wago;2016-1201;;Wago;1;stk;;;;2016-1201;Klemmen;;;;;12;69,8;43,5;;;
+3-Leiter-Durchgangsklemme, 2,5 mm²;WAGO.2002-1301;Wago;2002-1301;;Wago;1;stk;;;;2002-1301;Klemmen;;;;;5,2;59,2;39,5;;;
+3-Leiter-Durchgangsklemme, 4 mm²;WAGO.2004-1301;Wago;2004-1301;;Wago;1;stk;;;;2004-1301;Klemmen;;;;;6,2;65,5;39,5;;;
+3-Leiter-Durchgangsklemme, 6 mm²;WAGO.2006-1301;Wago;2006-1301;;Wago;1;stk;;;;2006-1301;Klemmen;;;;;7,5;73,3;39,5;;;
+3-Leiter-Durchgangsklemme, 10 mm²;WAGO.2010-1301;Wago;2010-1301;;Wago;1;stk;;;;2010-1301;Klemmen;;;;;10;89;43,5;;;
+3-Leiter-Durchgangsklemme, 16 mm²;WAGO.2016-1301;Wago;2016-1301;;Wago;1;stk;;;;2016-1301;Klemmen;;;;;12;91,8;43,5;;;
+4-Leiter-Durchgangsklemme, 2,5 mm²;WAGO.2002-1401;Wago;2002-1401;;Wago;1;stk;;;;2002-1401;Klemmen;;;;;5,2;69,9;39,5;;;
+4-Leiter-Durchgangsklemme, 4 mm²;WAGO.2004-1401;Wago;2004-1401;;Wago;1;stk;;;;2004-1401;Klemmen;;;;;6,2;78,7;39,5;;;
+4-Leiter-Durchgangsklemme, 6 mm²;WAGO.2006-1401;Wago;2006-1401;;Wago;1;stk;;;;2006-1401;Klemmen;;;;;7,5;89,3;39,5;;;

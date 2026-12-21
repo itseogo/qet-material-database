@@ -1,0 +1,13 @@
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+NYY-J 3x1,5;HELU.32023;Helukabel;32023;;;1;m;;;;;Kabel;0,6/1kV;;;;11,5;;;;3;BN,BU,GNYE
+NYY-J 3x2,5;HELU.32024;Helukabel;32024;;;1;m;;;;;Kabel;0,6/1kV;;;;12,5;;;;3;BN,BU,GNYE
+NYY-J 5x1,5;HELU.32059;Helukabel;32059;;;1;m;;;;;Kabel;0,6/1kV;;;;13,5;;;;5;BN,BK,GY,BU,GNYE
+NYY-J 5x2,5;HELU.32060;Helukabel;32060;;;1;m;;;;;Kabel;0,6/1kV;;;;14,8;;;;5;BN,BK,GY,BU,GNYE
+NYY-J 5x4;HELU.32061;Helukabel;32061;;;1;m;;;;;Kabel;0,6/1kV;;;;16,0;;;;5;BN,BK,GY,BU,GNYE
+NYY-J 5x6;HELU.32062;Helukabel;32062;;;1;m;;;;;Kabel;0,6/1kV;;;;18,2;;;;5;BN,BK,GY,BU,GNYE
+NYY-J 5x10;HELU.32063;Helukabel;32063;;;1;m;;;;;Kabel;0,6/1kV;;;;20,5;;;;5;BN,BK,GY,BU,GNYE
+NYY-J 5x16;HELU.32064;Helukabel;32064;;;1;m;;;;;Kabel;0,6/1kV;;;;23,5;;;;5;BN,BK,GY,BU,GNYE
+NYY-J 5x25;HELU.32065;Helukabel;32065;;;1;m;;;;;Kabel;0,6/1kV;;;;28,0;;;;5;BN,BK,GY,BU,GNYE
+NYY-J 7x1,5;HELU.32066;Helukabel;32066;;;1;m;;;;;Kabel;0,6/1kV;;;;15,0;;;;7;1,2,3,4,5,6,GNYE
+NYY-J 12x1,5;HELU.32068;Helukabel;32068;;;1;m;;;;;Kabel;0,6/1kV;;;;19,0;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE

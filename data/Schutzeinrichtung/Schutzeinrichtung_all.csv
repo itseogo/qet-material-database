@@ -1,0 +1,19 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+FI/LS 16A, 1p+N, 30mA, B;ETN.236948;Eaton;236948;;Eaton;1;stk;;;;PXK-B16/1N/003-A;Schutzeinrichtung;;;;;36;80;70,5;;;
+FI-Schalter, 40A, 4p, 30mA, Typ A;ETN.236776;Eaton;236776;;Eaton;1;stk;;;;PXF-40/4/003-A;Schutzeinrichtung;;;;;72;80;70,5;;;
+FI-Schalter, 63A, 4p, 30mA, Typ A;ETN.236780;Eaton;236780;;Eaton;1;stk;;;;PXF-63/4/003-A;Schutzeinrichtung;;63A;;;72;80;70,5;;;
+Leitungsschutzschalter, 16A, 3p, C;ETN.236426;Eaton;236426;;Eaton;1;stk;;;;PXL-C16/3;Schutzeinrichtung;;;;;54;80;70,5;;;
+Leitungsschutzschalter, 16A, 1p, C;ETN.236059;Eaton;236059;;Eaton;1;stk;;;;PXL-C16/1;Schutzeinrichtung;;;;;18;80;70,5;;;
+Leitungsschutzschalter, 16A, 3p, B;ETN.236388;Eaton;236388;;Eaton;1;stk;;;;PXL-B16/3;Schutzeinrichtung;;;;;54;80;70,5;;;
+Leitungsschutzschalter, 10A, 3p, C;ETN.236422;Eaton;236422;;Eaton;1;stk;;;;PXL-C10/3;Schutzeinrichtung;;;;;54;80;70,5;;;
+Leitungsschutzschalter, 6A, 3p, C;ETN.236420;Eaton;236420;;Eaton;1;stk;;;;PXL-C6/3;Schutzeinrichtung;;;;;54;80;70,5;;;
+Leitungsschutzschalter, 16A, 1p, B;ETN.236033;Eaton;236033;;Eaton;1;stk;;;;PXL-B16/1;Schutzeinrichtung;;;;;18;80;70,5;;;
+Leitungsschutzschalter, 10A, 1p, B;ETN.236029;Eaton;236029;;Eaton;1;stk;;;;PXL-B10/1;Schutzeinrichtung;;;;;18;80;70,5;;;
+Leitungsschutzschalter, 20A, 3p, B;ETN.236393;Eaton;236393;;Eaton;1;stk;;;;PXL-B20/3;Schutzeinrichtung;;;;;54;80;70,5;;;
+Leitungsschutzschalter, 20A, 1p, B;ETN.236034;Eaton;236034;;Eaton;1;stk;;;;PXL-B20/1;Schutzeinrichtung;;;;;18;80;70,5;;;
+Leitungsschutzschalter, 20A, 1p, C;ETN.236060;Eaton;236060;;Eaton;1;stk;;;;PXL-C20/1;Schutzeinrichtung;;;;;18;80;70,5;;;
+Leitungsschutzschalter, 25A, 3p, C;ETN.23642;Eaton;23642;;Eaton;1;stk;;;;PXL-C25/3;Schutzeinrichtung;;;;;54;80;70,5;;;
+Leitungsschutzschalter, 20A, 3p, C;ETN.236427;Eaton;236427;;Eaton;1;stk;;;;PXL-C20/3;Schutzeinrichtung;;;;;54;80;70,5;;;
+Leitungsschutzschalter, 32A, 3p, C;ETN.236429;Eaton;236429;;Eaton;1;stk;;;;PXL-C32/3;Schutzeinrichtung;;;;;54;80;70,5;;;
+Sicherung B16A;SIE.5SY41166;Siemens;5SY41166;;Siemens;1;1;;;;;Schutzeinrichtung;;;;;18;90;80;;;

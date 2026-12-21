@@ -1,0 +1,26 @@
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+H07RN-F 2x1;HELU.37019;Helukabel;37019;;;1;m;;;;;Kabel;450/750V;;;;7,9;;;;2;BN,BU
+H07RN-F 2x1,5;HELU.37020;Helukabel;37020;;;1;m;;;;;Kabel;450/750V;;;;10,0;;;;2;BN,BU
+H07RN-F 2x2,5;HELU.37021;Helukabel;37021;;;1;m;;;;;Kabel;450/750V;;;;11,8;;;;2;BN,BU
+H07RN-F 3G1,5;HELU.37028;Helukabel;37028;;;1;m;;;;;Kabel;450/750V;;;;11,0;;;;3;BN,BU,GNYE
+H07RN-F 3G2,5;HELU.37029;Helukabel;37029;;;1;m;;;;;Kabel;450/750V;;;;13,0;;;;3;BN,BU,GNYE
+H07RN-F 5G1,5;HELU.37061;Helukabel;37061;;;1;m;;;;;Kabel;450/750V;;;;13,0;;;;5;BN,BK,GY,BU,GNYE
+H07RN-F 5G2,5;HELU.37062;Helukabel;37062;;;1;m;;;;;Kabel;450/750V;;;;15,2;;;;5;BN,BK,GY,BU,GNYE
+H07RN-F 5G4;HELU.37063;Helukabel;37063;;;1;m;;;;;Kabel;450/750V;;;;18,0;;;;5;BN,BK,GY,BU,GNYE
+H07RN-F 5G6;HELU.37064;Helukabel;37064;;;1;m;;;;;Kabel;450/750V;;;;20,0;;;;5;BN,BK,GY,BU,GNYE
+H07RN-F 5G10;HELU.37065;Helukabel;37065;;;1;m;;;;;Kabel;450/750V;;;;22,3;;;;5;BN,BK,GY,BU,GNYE
+H07RN-F 5G16;HELU.37066;Helukabel;37066;;;1;m;;;;;Kabel;450/750V;;;;26,9;;;;5;BN,BK,GY,BU,GNYE
+H07RN-F 5G25;HELU.37067;Helukabel;37067;;;1;m;;;;;Kabel;450/750V;;;;32,5;;;;5;BN,BK,GY,BU,GNYE
+H07RN-F 7G2,5;HELU.37079;Helukabel;37079;;;1;m;;;;;Kabel;450/750V;;;;17,0;;;;7;1,2,3,4,5,6,GNYE
+H07RN-F 1x35;HELU.37008;Helukabel;37008;;;1;m;;;;;Kabel;450/750V;;;;14,6;;;;1;BK
+H07RN-F 1x50;HELU.37009;Helukabel;37009;;;1;m;;;;;Kabel;450/750V;;;;16,8;;;;1;BK
+H07RN-F 1x70;HELU.37010;Helukabel;37010;;;1;m;;;;;Kabel;450/750V;;;;18,9;;;;1;BK
+H07RN-F 1x95;HELU.37011;Helukabel;37011;;;1;m;;;;;Kabel;450/750V;;;;21,1;;;;1;BK
+H07RN-F 1x120;HELU.37012;Helukabel;37012;;;1;m;;;;;Kabel;450/750V;;;;23,1;;;;1;BK
+H07RN-F 1x150;HELU.37013;Helukabel;37013;;;1;m;;;;;Kabel;450/750V;;;;25,6;;;;1;BK
+H07RN-F 1x185;HELU.37014;Helukabel;37014;;;1;m;;;;;Kabel;450/750V;;;;27,9;;;;1;BK
+H07RN-F 1x240;HELU.37015;Helukabel;37015;;;1;m;;;;;Kabel;450/750V;;;;31,0;;;;1;BK
+H07RN-F 1x300;HELU.37016;Helukabel;37016;;;1;m;;;;;Kabel;450/750V;;;;34,5;;;;1;BK
+H07RN-F 4G35;HELU.37052;Helukabel;37052;;;1;m;;;;;Kabel;450/750V;;;;35,0;;;;4;BN,BK,GY,GNYE
+H07RN-F 4G50;HELU.37053;Helukabel;37053;;;1;m;;;;;Kabel;450/750V;;;;40,5;;;;4;BN,BK,GY,GNYE
