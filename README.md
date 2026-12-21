@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,086 items, English categories):**
+> **Direct download – complete database (all 2,100 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -92,10 +92,10 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Faber Kabel** | [`Faber_Kabel_all.csv`](en/Cables/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Telegärtner** | [`Telegaertner_all.csv`](en/Cables/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0.5 m – 10.0 m, pre-assembled) |
 
-#### `en/Terminals/` (338 items)
+#### `en/Terminals/` (352 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Wago** | [`Wago_all.csv`](en/Terminals/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grey/blue/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (end plates, jumpers, end stops) |
+| **Wago** | [`Wago_all.csv`](en/Terminals/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grey/blue/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (end plates, jumpers, end stops), `COMPACT_221_2273_Verbindungsklemmen` (221 lever splicing connectors 4/6 mm² & inline, 2273 push-wire connectors & mounting carriers) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Terminals/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grey/blue/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX) |
 | **Siemens** | [`Siemens_all.csv`](en/Terminals/Siemens/Siemens_all.csv) | `ALPHA_FIX_8WH1_Schraubklemmen` (screw 2.5–16 mm², grey/blue/PE), `ALPHA_FIX_8WH2_Federzugklemmen` (spring-loaded 2.5–16 mm²), `ALPHA_FIX_8WH6_PushIn_Klemmen` (Push-in iPo 2.5–16 mm²) |
 | **Weidmüller** | [`Weidmueller_all.csv`](en/Terminals/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, beige/blue/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
@@ -242,7 +242,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.086 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.100 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -334,10 +334,10 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Faber Kabel** | [`Faber_Kabel_all.csv`](data/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (bis 300 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Telegärtner** | [`Telegaertner_all.csv`](data/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0,5 m – 10,0 m, fertig konfektioniert) |
 
-#### `data/Klemmen/` (338 Artikel)
+#### `data/Klemmen/` (352 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **Wago** | [`Wago_all.csv`](data/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grau/blau/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (Abschlussplatten, Kammbrücker, Endklammern) |
+| **Wago** | [`Wago_all.csv`](data/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grau/blau/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (Abschlussplatten, Kammbrücker, Endklammern), `COMPACT_221_2273_Verbindungsklemmen` (221 Hebelklemmen 4/6 mm² & Durchgangsverbinder, 2273 Dosenklemmen & Befestigungsadapter) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Klemmen/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grau/blau/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX) |
 | **Siemens** | [`Siemens_all.csv`](data/Klemmen/Siemens/Siemens_all.csv) | `ALPHA_FIX_8WH1_Schraubklemmen` (Schraub 2,5–16 mm², grau/blau/PE), `ALPHA_FIX_8WH2_Federzugklemmen` (Federzug 2,5–16 mm²), `ALPHA_FIX_8WH6_PushIn_Klemmen` (Push-in iPo 2,5–16 mm²) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data/Klemmen/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, dunkelbeige/blau/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
