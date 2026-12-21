@@ -1,17 +1,17 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Phoenix Contact FL SWITCH 1005N Unmanaged Industrial Switch 5x RJ45;PXC.1085039;Phoenix Contact;1085039;;;1;stk;Ethernet-Switch;;;FL SWITCH 1005N;SPS;24V DC;;;;22.5;117;84;;;;
-Phoenix Contact FL SWITCH 1008N Unmanaged Industrial Switch 8x RJ45;PXC.1085256;Phoenix Contact;1085256;;;1;stk;Ethernet-Switch;;;FL SWITCH 1008N;SPS;24V DC;;;;22.5;140.4;92.4;;;;
-Phoenix Contact FL SWITCH 1016N Unmanaged Industrial Switch 16x RJ45;PXC.1085255;Phoenix Contact;1085255;;;1;stk;Ethernet-Switch;;;FL SWITCH 1016N;SPS;24V DC;;;;40;140.4;92.4;;;;
-Phoenix Contact FL SWITCH 2005 Managed Industrial Switch 5x RJ45 PROFINET;PXC.2702323;Phoenix Contact;2702323;;;1;stk;Ethernet-Switch;;;FL SWITCH 2005;SPS;24V DC;;;;45;130;119;;;;
-Phoenix Contact FL SWITCH 2008 Managed Industrial Switch 8x RJ45 PROFINET;PXC.2702324;Phoenix Contact;2702324;;;1;stk;Ethernet-Switch;;;FL SWITCH 2008;SPS;24V DC;;;;45;130;119;;;;
-Phoenix Contact AXC F 2152 PLCnext Control Steuerung PROFINET;PXC.2404267;Phoenix Contact;2404267;;;1;stk;SPS CPU;;;AXC F 2152;SPS;24V DC;;;;45;126.1;75;;;;
-Phoenix Contact AXC F 3152 PLCnext Control Steuerung High-End PROFINET;PXC.1069208;Phoenix Contact;1069208;;;1;stk;SPS CPU;;;AXC F 3152;SPS;24V DC;;;;100;126.9;75;;;;
-Phoenix Contact AXL F BK PN Axioline F Buskoppler PROFINET;PXC.2701815;Phoenix Contact;2701815;;;1;stk;Feldbuskoppler;;;AXL F BK PN;SPS;24V DC;;;;45;126.5;74.3;;;;
-Phoenix Contact AXL F DI16/1 1H Axioline F Digitaleingangsmodul 16x 24V DC;PXC.2688310;Phoenix Contact;2688310;;;1;stk;SPS Eingangsmodul;;;AXL F DI16/1 1H;SPS;24V DC;;;;35;126.1;54;;;;
-Phoenix Contact AXL F DI16/4 2F Axioline F Digitaleingangsmodul 16x 24V DC 4-Leiter;PXC.2688022;Phoenix Contact;2688022;;;1;stk;SPS Eingangsmodul;;;AXL F DI16/4 2F;SPS;24V DC;;;;53.6;129.9;54;;;;
-Phoenix Contact AXL F DO16/1 1H Axioline F Digitalausgangsmodul 16x 24V DC;PXC.2688349;Phoenix Contact;2688349;;;1;stk;SPS Ausgangsmodul;;;AXL F DO16/1 1H;SPS;24V DC;;;;35;126.1;54;;;;
-Phoenix Contact AXL F DO16/3 2F Axioline F Digitalausgangsmodul 16x 24V DC 3-Leiter;PXC.2688048;Phoenix Contact;2688048;;;1;stk;SPS Ausgangsmodul;;;AXL F DO16/3 2F;SPS;24V DC;;;;53.6;129.9;54;;;;
-Phoenix Contact AXL F AI8 1F Axioline F Analogeingangsmodul 8x U/I;PXC.2688064;Phoenix Contact;2688064;;;1;stk;SPS Analogmodul;;;AXL F AI8 1F;SPS;24V DC;;;;53.6;126.1;54;;;;
-Phoenix Contact AXL F AO8 1F Axioline F Analogausgangsmodul 8x U/I;PXC.2688080;Phoenix Contact;2688080;;;1;stk;SPS Analogmodul;;;AXL F AO8 1F;SPS;24V DC;;;;53.6;126.1;54;;;;
-Phoenix Contact AXL F RTD4 1H Axioline F Temperaturmodul 4x RTD;PXC.2688556;Phoenix Contact;2688556;;;1;stk;SPS Temperaturmodul;;;AXL F RTD4 1H;SPS;24V DC;;;;35;126.1;54;;;;
+Phoenix Contact FL SWITCH 1005N Unmanaged Industrial Switch 5x RJ45;PXC.1085039;Phoenix Contact;1085039;;;1;stk;Ethernet-Switch;;;FL SWITCH 1005N;SPS;24V DC;;;;22.5;117;84;;;;4055626834320
+Phoenix Contact FL SWITCH 1008N Unmanaged Industrial Switch 8x RJ45;PXC.1085256;Phoenix Contact;1085256;;;1;stk;Ethernet-Switch;;;FL SWITCH 1008N;SPS;24V DC;;;;22.5;140.4;92.4;;;;4055626833590
+Phoenix Contact FL SWITCH 1016N Unmanaged Industrial Switch 16x RJ45;PXC.1085255;Phoenix Contact;1085255;;;1;stk;Ethernet-Switch;;;FL SWITCH 1016N;SPS;24V DC;;;;40;140.4;92.4;;;;4055626835037
+Phoenix Contact FL SWITCH 2005 Managed Industrial Switch 5x RJ45 PROFINET;PXC.2702323;Phoenix Contact;2702323;;;1;stk;Ethernet-Switch;;;FL SWITCH 2005;SPS;24V DC;;;;45;130;119;;;;4055626128344
+Phoenix Contact FL SWITCH 2008 Managed Industrial Switch 8x RJ45 PROFINET;PXC.2702324;Phoenix Contact;2702324;;;1;stk;Ethernet-Switch;;;FL SWITCH 2008;SPS;24V DC;;;;45;130;119;;;;4055626128917
+Phoenix Contact AXC F 2152 PLCnext Control Steuerung PROFINET;PXC.2404267;Phoenix Contact;2404267;;;1;stk;SPS CPU;;;AXC F 2152;SPS;24V DC;;;;45;126.1;75;;;;4055626356280
+Phoenix Contact AXC F 3152 PLCnext Control Steuerung High-End PROFINET;PXC.1069208;Phoenix Contact;1069208;;;1;stk;SPS CPU;;;AXC F 3152;SPS;24V DC;;;;100;126.9;75;;;;4055626741192
+Phoenix Contact AXL F BK PN Axioline F Buskoppler PROFINET;PXC.2701815;Phoenix Contact;2701815;;;1;stk;Feldbuskoppler;;;AXL F BK PN;SPS;24V DC;;;;45;126.5;74.3;;;;4046356845601
+Phoenix Contact AXL F DI16/1 1H Axioline F Digitaleingangsmodul 16x 24V DC;PXC.2688310;Phoenix Contact;2688310;;;1;stk;SPS Eingangsmodul;;;AXL F DI16/1 1H;SPS;24V DC;;;;35;126.1;54;;;;4046356606455
+Phoenix Contact AXL F DI16/4 2F Axioline F Digitaleingangsmodul 16x 24V DC 4-Leiter;PXC.2688022;Phoenix Contact;2688022;;;1;stk;SPS Eingangsmodul;;;AXL F DI16/4 2F;SPS;24V DC;;;;53.6;129.9;54;;;;4046356501606
+Phoenix Contact AXL F DO16/1 1H Axioline F Digitalausgangsmodul 16x 24V DC;PXC.2688349;Phoenix Contact;2688349;;;1;stk;SPS Ausgangsmodul;;;AXL F DO16/1 1H;SPS;24V DC;;;;35;126.1;54;;;;4046356606530
+Phoenix Contact AXL F DO16/3 2F Axioline F Digitalausgangsmodul 16x 24V DC 3-Leiter;PXC.2688048;Phoenix Contact;2688048;;;1;stk;SPS Ausgangsmodul;;;AXL F DO16/3 2F;SPS;24V DC;;;;53.6;129.9;54;;;;4046356501583
+Phoenix Contact AXL F AI8 1F Axioline F Analogeingangsmodul 8x U/I;PXC.2688064;Phoenix Contact;2688064;;;1;stk;SPS Analogmodul;;;AXL F AI8 1F;SPS;24V DC;;;;53.6;126.1;54;;;;4046356501460
+Phoenix Contact AXL F AO8 1F Axioline F Analogausgangsmodul 8x U/I;PXC.2688080;Phoenix Contact;2688080;;;1;stk;SPS Analogmodul;;;AXL F AO8 1F;SPS;24V DC;;;;53.6;126.1;54;;;;4046356501446
+Phoenix Contact AXL F RTD4 1H Axioline F Temperaturmodul 4x RTD;PXC.2688556;Phoenix Contact;2688556;;;1;stk;SPS Temperaturmodul;;;AXL F RTD4 1H;SPS;24V DC;;;;35;126.1;54;;;;4046356744201
