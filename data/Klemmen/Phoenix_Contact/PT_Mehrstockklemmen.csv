@@ -1,0 +1,7 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Doppelstock-Durchgangsklemme PTTB 2,5, 2,5 mm², grau;PHX.3210567;Phoenix Contact;3210567;;Phoenix Contact;1;stk;;;;PTTB 2,5;Klemmen;500 V;22 A;;;5,2;68;47,5;;;
+Doppelstock-Durchgangsklemme PTTB 2,5 BU, 2,5 mm², blau;PHX.3210570;Phoenix Contact;3210570;;Phoenix Contact;1;stk;;;;PTTB 2,5 BU;Klemmen;500 V;22 A;;;5,2;68;47,5;;;
+Doppelstock-Schutzleiterklemme PTTB 2,5-PE, 2,5 mm², grün-gelb;PHX.3210596;Phoenix Contact;3210596;;Phoenix Contact;1;stk;;;;PTTB 2,5-PE;Klemmen;;;;;5,2;68;47,5;;;
+Dreistock-Durchgangsklemme PT 2,5-3L, 2,5 mm², grau;PHX.3210499;Phoenix Contact;3210499;;Phoenix Contact;1;stk;;;;PT 2,5-3L;Klemmen;500 V;20 A;;;5,2;102;58;;;
+Dreistock-Schutzleiterklemme PT 2,5-3PE, 2,5 mm², grün-gelb;PHX.3210525;Phoenix Contact;3210525;;Phoenix Contact;1;stk;;;;PT 2,5-3PE;Klemmen;;;;;5,2;102;58;;;

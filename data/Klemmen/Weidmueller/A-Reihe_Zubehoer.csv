@@ -1,0 +1,25 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Abschlussplatte AEP 2C 1.5 (für A2C 1.5), 2,1 mm, dunkelbeige;WDM.1552600000;Weidmüller;1552600000;;Weidmüller;1;stk;;;;AEP 2C 1.5;Klemmen;;;;;2,1;53,5;26,3;;;
+Abschlussplatte AEP 2C 2.5 (für A2C 2.5), 2,1 mm, dunkelbeige;WDM.1514400000;Weidmüller;1514400000;;Weidmüller;1;stk;;;;AEP 2C 2.5;Klemmen;;;;;2,1;53,5;29,1;;;
+Abschlussplatte AEP 3C 2.5 (für A3C 2.5), 2,1 mm, dunkelbeige;WDM.1521510000;Weidmüller;1521510000;;Weidmüller;1;stk;;;;AEP 3C 2.5;Klemmen;;;;;2,1;65;29,1;;;
+Abschlussplatte AEP 4C 2.5 (für A4C 2.5), 2,1 mm, dunkelbeige;WDM.1521530000;Weidmüller;1521530000;;Weidmüller;1;stk;;;;AEP 4C 2.5;Klemmen;;;;;2,1;76;29,1;;;
+Abschlussplatte AEP 2C 4 (für A2C 4), 2,1 mm, dunkelbeige;WDM.2051680000;Weidmüller;2051680000;;Weidmüller;1;stk;;;;AEP 2C 4;Klemmen;;;;;2,1;58,5;32,3;;;
+Abschlussplatte AEP 2C 6 (für A2C 6), 2,1 mm, dunkelbeige;WDM.1991970000;Weidmüller;1991970000;;Weidmüller;1;stk;;;;AEP 2C 6;Klemmen;;;;;2,1;65;38,3;;;
+Abschlussplatte AEP 2C 10/16 (für A2C 10 / A2C 16), 2,1 mm, dunkelbeige;WDM.2490380000;Weidmüller;2490380000;;Weidmüller;1;stk;;;;AEP 2C 10/16;Klemmen;;;;;2,1;78,5;43,5;;;
+Abschlussplatte AEP 2T 2.5 (für Doppelstockklemmen A2T 2.5), 2,1 mm, dunkelbeige;WDM.1547690000;Weidmüller;1547690000;;Weidmüller;1;stk;;;;AEP 2T 2.5;Klemmen;;;;;2,1;88,5;43,5;;;
+Abschlussplatte AEP ITB 2.5 BB (für AITB 2.5 BB), 2,1 mm, dunkelbeige;WDM.2668960000;Weidmüller;2668960000;;Weidmüller;1;stk;;;;AEP ITB 2.5 BB;Klemmen;;;;;2,1;101,5;43;;;
+Querverbinder 2-polig ZQV 1.5N/2 (Raster 3,5 mm), orange;WDM.1985410000;Weidmüller;1985410000;;Weidmüller;1;stk;;;;ZQV 1.5N/2;Klemmen;500 V;17,5 A;;;;;;;;
+Querverbinder 2-polig ZQV 2.5N/2 (Raster 5,1 mm), orange;WDM.1527540000;Weidmüller;1527540000;;Weidmüller;1;stk;;;;ZQV 2.5N/2;Klemmen;800 V;24 A;;;;;;;;
+Querverbinder 3-polig ZQV 2.5N/3 (Raster 5,1 mm), orange;WDM.1527570000;Weidmüller;1527570000;;Weidmüller;1;stk;;;;ZQV 2.5N/3;Klemmen;800 V;24 A;;;;;;;;
+Querverbinder 4-polig ZQV 2.5N/4 (Raster 5,1 mm), orange;WDM.1527590000;Weidmüller;1527590000;;Weidmüller;1;stk;;;;ZQV 2.5N/4;Klemmen;800 V;24 A;;;;;;;;
+Querverbinder 5-polig ZQV 2.5N/5 (Raster 5,1 mm), orange;WDM.1527620000;Weidmüller;1527620000;;Weidmüller;1;stk;;;;ZQV 2.5N/5;Klemmen;800 V;24 A;;;;;;;;
+Querverbinder 10-polig ZQV 2.5N/10 (Raster 5,1 mm), orange;WDM.1527690000;Weidmüller;1527690000;;Weidmüller;1;stk;;;;ZQV 2.5N/10;Klemmen;800 V;24 A;;;;;;;;
+Querverbinder 2-polig ZQV 4N/2 (Raster 6,1 mm), orange;WDM.1527930000;Weidmüller;1527930000;;Weidmüller;1;stk;;;;ZQV 4N/2;Klemmen;800 V;32 A;;;;;;;;
+Querverbinder 3-polig ZQV 4N/3 (Raster 6,1 mm), orange;WDM.1527940000;Weidmüller;1527940000;;Weidmüller;1;stk;;;;ZQV 4N/3;Klemmen;800 V;32 A;;;;;;;;
+Querverbinder 5-polig ZQV 4N/5 (Raster 6,1 mm), orange;WDM.1527980000;Weidmüller;1527980000;;Weidmüller;1;stk;;;;ZQV 4N/5;Klemmen;800 V;32 A;;;;;;;;
+Querverbinder 10-polig ZQV 4N/10 (Raster 6,1 mm), orange;WDM.1528090000;Weidmüller;1528090000;;Weidmüller;1;stk;;;;ZQV 4N/10;Klemmen;800 V;32 A;;;;;;;;
+Querverbinder 2-polig ZQV 6N/2 (Raster 8,1 mm), orange;WDM.1985740000;Weidmüller;1985740000;;Weidmüller;1;stk;;;;ZQV 6N/2;Klemmen;800 V;41 A;;;;;;;;
+Querverbinder 2-polig ZQV 10N/2 (Raster 10 mm), orange;WDM.2497250000;Weidmüller;2497250000;;Weidmüller;1;stk;;;;ZQV 10N/2;Klemmen;1000 V;57 A;;;;;;;;
+Querverbinder 2-polig ZQV 16N/2 (Raster 12 mm), orange;WDM.2497290000;Weidmüller;2497290000;;Weidmüller;1;stk;;;;ZQV 16N/2;Klemmen;1000 V;76 A;;;;;;;;
+Endwinkel ZEW 35 für Tragschiene TS 35, 6 mm breit, dunkelbeige;WDM.9540000000;Weidmüller;9540000000;;Weidmüller;1;stk;;;;ZEW 35;Klemmen;;;;;6;55;41;;;
