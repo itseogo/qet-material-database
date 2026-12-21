@@ -1,0 +1,16 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+CEE-Stecker 16A, 5p, 400V, 6h, IP44, Schraubanschluss;WAL.210;Walther-Werke;210;;Walther-Werke;1;stk;;;;210;Stecker;400 V;16 A;;;;;;;;
+CEE-Stecker NEO 16A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW210506SK;Walther-Werke;FW210506SK;;Walther-Werke;1;stk;;;;FW210506SK;Stecker;400 V;16 A;;;;;;;;
+CEE-Stecker NEO 16A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW210506CC;Walther-Werke;FW210506CC;;Walther-Werke;1;stk;;;;FW210506CC;Stecker;400 V;16 A;;;;;;;;
+CEE-Kupplung NEO 16A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW310506SK;Walther-Werke;FW310506SK;;Walther-Werke;1;stk;;;;FW310506SK;Stecker;400 V;16 A;;;;;;;;
+CEE-Kupplung NEO 16A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW310506CC;Walther-Werke;FW310506CC;;Walther-Werke;1;stk;;;;FW310506CC;Stecker;400 V;16 A;;;;;;;;
+CEE-Wandsteckdose NEO 16A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW110506SK;Walther-Werke;FW110506SK;;Walther-Werke;1;stk;;;;FW110506SK;Stecker;400 V;16 A;;;;;;;;
+CEE-Stecker 32A, 5p, 400V, 6h, IP44, Schraubanschluss;WAL.230;Walther-Werke;230;;Walther-Werke;1;stk;;;;230;Stecker;400 V;32 A;;;;;;;;
+CEE-Stecker NEO 32A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW230506SK;Walther-Werke;FW230506SK;;Walther-Werke;1;stk;;;;FW230506SK;Stecker;400 V;32 A;;;;;;;;
+CEE-Stecker NEO 32A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW230506CC;Walther-Werke;FW230506CC;;Walther-Werke;1;stk;;;;FW230506CC;Stecker;400 V;32 A;;;;;;;;
+CEE-Kupplung NEO 32A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW330506SK;Walther-Werke;FW330506SK;;Walther-Werke;1;stk;;;;FW330506SK;Stecker;400 V;32 A;;;;;;;;
+CEE-Kupplung NEO 32A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW330506CC;Walther-Werke;FW330506CC;;Walther-Werke;1;stk;;;;FW330506CC;Stecker;400 V;32 A;;;;;;;;
+CEE-Wandsteckdose NEO 32A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW130506SK;Walther-Werke;FW130506SK;;Walther-Werke;1;stk;;;;FW130506SK;Stecker;400 V;32 A;;;;;;;;
+CEE-Stecker 63A, 5p, 400V, 6h, IP44/67, Schraubanschluss;WAL.260;Walther-Werke;260;;Walther-Werke;1;stk;;;;260;Stecker;400 V;63 A;;;;;;;;
+CEE-Stecker 125A, 5p, 400V, 6h, IP67, Schraubanschluss;WAL.290;Walther-Werke;290;;Walther-Werke;1;stk;;;;290;Stecker;400 V;125 A;;;;;;;;

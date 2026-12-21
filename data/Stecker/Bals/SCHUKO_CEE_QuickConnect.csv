@@ -1,0 +1,13 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+SCHUKO-Stecker Vollgummi 16A, 230V, IP44, Schraubanschluss;BALS.7306;Bals;7306;;Bals;1;stk;;;;7306;Stecker;230 V;16 A;;;;;;;;
+SCHUKO-Kupplung Vollgummi 16A, 230V, IP44, Schraubanschluss;BALS.7307;Bals;7307;;Bals;1;stk;;;;7307;Stecker;230 V;16 A;;;;;;;;
+CEE-Stecker 16A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.215;Bals;215;;Bals;1;stk;;;;215;Stecker;400 V;16 A;;;;;;;;
+CEE-Kupplung 16A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.315;Bals;315;;Bals;1;stk;;;;315;Stecker;400 V;16 A;;;;;;;;
+CEE-Stecker QUICK-CONNECT 16A, 5p, 400V, 6h, IP44, schraublos (Federzug);BALS.21049;Bals;21049;;Bals;1;stk;;;;21049;Stecker;400 V;16 A;;;;;;;;
+CEE-Stecker 32A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.201;Bals;201;;Bals;1;stk;;;;201;Stecker;400 V;32 A;;;;;;;;
+CEE-Kupplung 32A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.301;Bals;301;;Bals;1;stk;;;;301;Stecker;400 V;32 A;;;;;;;;
+CEE-Stecker TE 63A, 5p, 400V, 6h, IP67, Schraubanschluss;BALS.2189;Bals;2189;;Bals;1;stk;;;;2189;Stecker;400 V;63 A;;;;;;;;
+CEE-Kupplung TE 63A, 5p, 400V, 6h, IP67, Schraubanschluss;BALS.3124;Bals;3124;;Bals;1;stk;;;;3124;Stecker;400 V;63 A;;;;;;;;
+CEE-Stecker 125A, 5p, 400V, 6h, IP67/69, Schraubanschluss;BALS.2199;Bals;2199;;Bals;1;stk;;;;2199;Stecker;400 V;125 A;;;;;;;;
+CEE-Kupplung 125A, 5p, 400V, 6h, IP67/69, Schraubanschluss;BALS.3199;Bals;3199;;Bals;1;stk;;;;3199;Stecker;400 V;125 A;;;;;;;;

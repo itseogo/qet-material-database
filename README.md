@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 1,089 items):**
+> **Direct download – complete database (all 1,148 items):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
 
@@ -26,6 +26,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
    - [`data/Schuetze/Schuetze_all.csv`](data/Schuetze/Schuetze_all.csv)
    - [`data/Schutzeinrichtung/Schutzeinrichtung_all.csv`](data/Schutzeinrichtung/Schutzeinrichtung_all.csv)
    - [`data/Sensorik/Sensorik_all.csv`](data/Sensorik/Sensorik_all.csv)
+   - [`data/Stecker/Stecker_all.csv`](data/Stecker/Stecker_all.csv)
    - [`data/Transformatoren/Transformatoren_all.csv`](data/Transformatoren/Transformatoren_all.csv)
 3. **Entire manufacturer within a category:**
    - `data/<Category>/<Manufacturer>/<Manufacturer>_all.csv` (e.g. [`data/Kabel/Lapp/Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv))
@@ -43,6 +44,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Siemens** | [`Siemens_all.csv`](data/Sensorik/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm plastic pushbuttons, E-STOP, selector/key switches, indicator lights 24 V/230 V, contact & LED modules, enclosures) |
+
+#### `data/Stecker/` (59 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Bals** | [`Bals_all.csv`](data/Stecker/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A screw & QUICK-CONNECT) |
+| **Mennekes** | [`Mennekes_all.csv`](data/Stecker/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra screw / SafeCONTACT) |
+| **PCE** | [`PCE_all.csv`](data/Stecker/PCE/PCE_all.csv) | `SCHUKO_CEE_Shark_PowerTwist` (Taurus2 SCHUKO, SHARK 16/32 A screw & Turbo Twist `tt`, POWER TWIST 63/125 A) |
+| **Walther-Werke** | [`Walther_all.csv`](data/Stecker/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO screw `SK` & spring-loaded `CC`, 63/125 A) |
 
 #### `data/Transformatoren/` (27 items)
 | Manufacturer | Combined file | Individual series |
@@ -111,7 +120,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 1.089 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 1.148 Artikel):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
 
@@ -128,6 +137,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
    - [`data/Schuetze/Schuetze_all.csv`](data/Schuetze/Schuetze_all.csv)
    - [`data/Schutzeinrichtung/Schutzeinrichtung_all.csv`](data/Schutzeinrichtung/Schutzeinrichtung_all.csv)
    - [`data/Sensorik/Sensorik_all.csv`](data/Sensorik/Sensorik_all.csv)
+   - [`data/Stecker/Stecker_all.csv`](data/Stecker/Stecker_all.csv)
    - [`data/Transformatoren/Transformatoren_all.csv`](data/Transformatoren/Transformatoren_all.csv)
 3. **Ganzer Hersteller innerhalb einer Kategorie:**
    - `data/<Kategorie>/<Hersteller>/<Hersteller>_all.csv` (z. B. [`data/Kabel/Lapp/Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv))
@@ -145,6 +155,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Siemens** | [`Siemens_all.csv`](data/Sensorik/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm Kunststoff Drucktaster, NOT-HALT, Wahl-/Schlüsselschalter, Leuchtmelder 24 V/230 V, Kontakt-/LED-Module, Gehäuse) |
+
+#### `data/Stecker/` (59 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **Bals** | [`Bals_all.csv`](data/Stecker/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A Schraub & QUICK-CONNECT) |
+| **Mennekes** | [`Mennekes_all.csv`](data/Stecker/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra Schraub / SafeCONTACT) |
+| **PCE** | [`PCE_all.csv`](data/Stecker/PCE/PCE_all.csv) | `SCHUKO_CEE_Shark_PowerTwist` (Taurus2 SCHUKO, SHARK 16/32 A Schraub & Turbo Twist `tt`, POWER TWIST 63/125 A) |
+| **Walther-Werke** | [`Walther_all.csv`](data/Stecker/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO Schraub `SK` & Federzug `CC`, 63/125 A) |
 
 #### `data/Transformatoren/` (27 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
