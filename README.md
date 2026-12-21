@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 1,015 items):**
+> **Direct download – complete database (all 1,062 items):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
 
@@ -20,16 +20,28 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 1. **Complete database (all categories & manufacturers):**
    - [`qet_material_list.csv`](qet_material_list.csv)
 2. **Entire category (all manufacturers in one category):**
+   - [`data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv`](data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv)
    - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
    - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
    - [`data/Schuetze/Schuetze_all.csv`](data/Schuetze/Schuetze_all.csv)
    - [`data/Schutzeinrichtung/Schutzeinrichtung_all.csv`](data/Schutzeinrichtung/Schutzeinrichtung_all.csv)
+   - [`data/Sensorik/Sensorik_all.csv`](data/Sensorik/Sensorik_all.csv)
 3. **Entire manufacturer within a category:**
    - `data/<Category>/<Manufacturer>/<Manufacturer>_all.csv` (e.g. [`data/Kabel/Lapp/Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv))
 4. **Individual product series:**
    - `data/<Category>/<Manufacturer>/<Series>.csv` (e.g. [`data/Kabel/Lapp/NYM-J.csv`](data/Kabel/Lapp/NYM-J.csv), [`data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv`](data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv), [`data/Kabel/Telegaertner/Patchkabel_RJ45.csv`](data/Kabel/Telegaertner/Patchkabel_RJ45.csv))
 
 ### Included Categories & Manufacturers
+
+#### `data/Gebaeudeinstallation/` (23 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Jung** | [`Jung_all.csv`](data/Gebaeudeinstallation/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (surface-mount IP44 switches & sockets), `A-Serie_Unterputz` (flush-mount inserts `505 U`–`539 VU`, `A 1520 WW`, rockers & frames) |
+
+#### `data/Sensorik/` (24 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Siemens** | [`Siemens_all.csv`](data/Sensorik/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm plastic pushbuttons, E-STOP, selector/key switches, indicator lights 24 V/230 V, contact & LED modules, enclosures) |
 
 #### `data/Kabel/` (381 items)
 | Manufacturer | Combined file | Individual series |
@@ -93,7 +105,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 1.015 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 1.062 Artikel):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
 
@@ -104,16 +116,28 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 1. **Komplette Datenbank (alle Kategorien & Hersteller):**
    - [`qet_material_list.csv`](qet_material_list.csv)
 2. **Ganze Kategorie (alle Hersteller einer Kategorie):**
+   - [`data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv`](data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv)
    - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
    - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
    - [`data/Schuetze/Schuetze_all.csv`](data/Schuetze/Schuetze_all.csv)
    - [`data/Schutzeinrichtung/Schutzeinrichtung_all.csv`](data/Schutzeinrichtung/Schutzeinrichtung_all.csv)
+   - [`data/Sensorik/Sensorik_all.csv`](data/Sensorik/Sensorik_all.csv)
 3. **Ganzer Hersteller innerhalb einer Kategorie:**
    - `data/<Kategorie>/<Hersteller>/<Hersteller>_all.csv` (z. B. [`data/Kabel/Lapp/Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv))
 4. **Einzelne Baureihe / Kabelserie:**
    - `data/<Kategorie>/<Hersteller>/<Serie>.csv` (z. B. [`data/Kabel/Lapp/NYM-J.csv`](data/Kabel/Lapp/NYM-J.csv), [`data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv`](data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv), [`data/Kabel/Telegaertner/Patchkabel_RJ45.csv`](data/Kabel/Telegaertner/Patchkabel_RJ45.csv))
 
 ### Enthaltene Kategorien & Hersteller
+
+#### `data/Gebaeudeinstallation/` (23 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **Jung** | [`Jung_all.csv`](data/Gebaeudeinstallation/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (Aufputz-Feuchtraum IP44 Schalter & Steckdosen), `A-Serie_Unterputz` (UP-Einsätze `505 U`–`539 VU`, `A 1520 WW`, Wippen & Rahmen alpinweiß) |
+
+#### `data/Sensorik/` (24 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **Siemens** | [`Siemens_all.csv`](data/Sensorik/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm Kunststoff Drucktaster, NOT-HALT, Wahl-/Schlüsselschalter, Leuchtmelder 24 V/230 V, Kontakt-/LED-Module, Gehäuse) |
 
 #### `data/Kabel/` (381 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
