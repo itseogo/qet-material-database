@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 905 items):**
+> **Direct download – complete database (all 1,015 items):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
 
@@ -52,10 +52,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Siemens** | [`Siemens_all.csv`](data/Schuetze/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC / 20–33 V AC/DC, screw & spring-loaded) |
 | **Eaton** | [`Eaton_all.csv`](data/Schuetze/Eaton/Eaton_all.csv) | `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC / RDC24, screw & Push-in / spring-loaded) |
 
-#### `data/Schutzeinrichtung/` (151 items)
+#### `data/Schutzeinrichtung/` (261 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
+| **ABB** | [`ABB_all.csv`](data/Schutzeinrichtung/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `SLS-Schalter_S751` (S751/3-E25–E63, 40 mm busbar) |
+| **DEHN** | [`DEHN_all.csv`](data/Schutzeinrichtung/DEHN/DEHN_all.csv) | `Ueberspannungsschutz_Typ1_2_3` (DEHNshield ZP / DSH, DEHNventil M/M2, DEHNguard M, DEHNrail M, DEHNflex M) |
 | **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 screw & Push-in, PKZM4 up to 65 A), `FI-LS_PXK`, `FI-Schalter_PXF` |
+| **Hager** | [`Hager_all.csv`](data/Schutzeinrichtung/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `SLS-Schalter_HTS_HTN` (HTS 40 mm busbar & HTN DIN rail, E25–E63) |
+| **Legrand** | [`Legrand_all.csv`](data/Schutzeinrichtung/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63) |
 | **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A) |
 
 ### Usage in QElectroTech
@@ -89,7 +93,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 905 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 1.015 Artikel):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
 
@@ -132,10 +136,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Siemens** | [`Siemens_all.csv`](data/Schuetze/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC / 20–33 V AC/DC, Schraub & Federzug) |
 | **Eaton** | [`Eaton_all.csv`](data/Schuetze/Eaton/Eaton_all.csv) | `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC / RDC24, Schraub & Push-in / Federzug) |
 
-#### `data/Schutzeinrichtung/` (151 Artikel)
+#### `data/Schutzeinrichtung/` (261 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
+| **ABB** | [`ABB_all.csv`](data/Schutzeinrichtung/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `SLS-Schalter_S751` (S751/3-E25–E63, 40 mm Sammelschiene) |
+| **DEHN** | [`DEHN_all.csv`](data/Schutzeinrichtung/DEHN/DEHN_all.csv) | `Ueberspannungsschutz_Typ1_2_3` (DEHNshield ZP / DSH, DEHNventil M/M2, DEHNguard M, DEHNrail M, DEHNflex M) |
 | **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 Schraub & Push-in, PKZM4 bis 65 A), `FI-LS_PXK`, `FI-Schalter_PXF` |
+| **Hager** | [`Hager_all.csv`](data/Schutzeinrichtung/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `SLS-Schalter_HTS_HTN` (HTS 40 mm Sammelschiene & HTN Hutschiene, E25–E63) |
+| **Legrand** | [`Legrand_all.csv`](data/Schutzeinrichtung/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63) |
 | **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A) |
 
 ### Verwendung in QElectroTech

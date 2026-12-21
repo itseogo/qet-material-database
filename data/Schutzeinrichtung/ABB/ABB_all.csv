@@ -1,0 +1,32 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Leitungsschutzschalter S201-B6, 6A, 1p, B, 6kA;ABB.2CDS251001R0065;ABB;2CDS251001R0065;;ABB;1;stk;;;;S201-B6;Schutzeinrichtung;230/400 V;6 A;;;17,5;88;69;;;
+Leitungsschutzschalter S201-B10, 10A, 1p, B, 6kA;ABB.2CDS251001R0105;ABB;2CDS251001R0105;;ABB;1;stk;;;;S201-B10;Schutzeinrichtung;230/400 V;10 A;;;17,5;88;69;;;
+Leitungsschutzschalter S201-B16, 16A, 1p, B, 6kA;ABB.2CDS251001R0165;ABB;2CDS251001R0165;;ABB;1;stk;;;;S201-B16;Schutzeinrichtung;230/400 V;16 A;;;17,5;88;69;;;
+Leitungsschutzschalter S201-B20, 20A, 1p, B, 6kA;ABB.2CDS251001R0205;ABB;2CDS251001R0205;;ABB;1;stk;;;;S201-B20;Schutzeinrichtung;230/400 V;20 A;;;17,5;88;69;;;
+Leitungsschutzschalter S201-B25, 25A, 1p, B, 6kA;ABB.2CDS251001R0255;ABB;2CDS251001R0255;;ABB;1;stk;;;;S201-B25;Schutzeinrichtung;230/400 V;25 A;;;17,5;88;69;;;
+Leitungsschutzschalter S201-B32, 32A, 1p, B, 6kA;ABB.2CDS251001R0325;ABB;2CDS251001R0325;;ABB;1;stk;;;;S201-B32;Schutzeinrichtung;230/400 V;32 A;;;17,5;88;69;;;
+Leitungsschutzschalter S201-C6, 6A, 1p, C, 6kA;ABB.2CDS251001R0064;ABB;2CDS251001R0064;;ABB;1;stk;;;;S201-C6;Schutzeinrichtung;230/400 V;6 A;;;17,5;88;69;;;
+Leitungsschutzschalter S201-C10, 10A, 1p, C, 6kA;ABB.2CDS251001R0104;ABB;2CDS251001R0104;;ABB;1;stk;;;;S201-C10;Schutzeinrichtung;230/400 V;10 A;;;17,5;88;69;;;
+Leitungsschutzschalter S201-C16, 16A, 1p, C, 6kA;ABB.2CDS251001R0164;ABB;2CDS251001R0164;;ABB;1;stk;;;;S201-C16;Schutzeinrichtung;230/400 V;16 A;;;17,5;88;69;;;
+Leitungsschutzschalter S201-C20, 20A, 1p, C, 6kA;ABB.2CDS251001R0204;ABB;2CDS251001R0204;;ABB;1;stk;;;;S201-C20;Schutzeinrichtung;230/400 V;20 A;;;17,5;88;69;;;
+Leitungsschutzschalter S201-C25, 25A, 1p, C, 6kA;ABB.2CDS251001R0254;ABB;2CDS251001R0254;;ABB;1;stk;;;;S201-C25;Schutzeinrichtung;230/400 V;25 A;;;17,5;88;69;;;
+Leitungsschutzschalter S201-C32, 32A, 1p, C, 6kA;ABB.2CDS251001R0324;ABB;2CDS251001R0324;;ABB;1;stk;;;;S201-C32;Schutzeinrichtung;230/400 V;32 A;;;17,5;88;69;;;
+Leitungsschutzschalter S203-B16, 16A, 3p, B, 6kA;ABB.2CDS253001R0165;ABB;2CDS253001R0165;;ABB;1;stk;;;;S203-B16;Schutzeinrichtung;400 V;16 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-B20, 20A, 3p, B, 6kA;ABB.2CDS253001R0205;ABB;2CDS253001R0205;;ABB;1;stk;;;;S203-B20;Schutzeinrichtung;400 V;20 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-B25, 25A, 3p, B, 6kA;ABB.2CDS253001R0255;ABB;2CDS253001R0255;;ABB;1;stk;;;;S203-B25;Schutzeinrichtung;400 V;25 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-B32, 32A, 3p, B, 6kA;ABB.2CDS253001R0325;ABB;2CDS253001R0325;;ABB;1;stk;;;;S203-B32;Schutzeinrichtung;400 V;32 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-C6, 6A, 3p, C, 6kA;ABB.2CDS253001R0064;ABB;2CDS253001R0064;;ABB;1;stk;;;;S203-C6;Schutzeinrichtung;400 V;6 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-C10, 10A, 3p, C, 6kA;ABB.2CDS253001R0104;ABB;2CDS253001R0104;;ABB;1;stk;;;;S203-C10;Schutzeinrichtung;400 V;10 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-C16, 16A, 3p, C, 6kA;ABB.2CDS253001R0164;ABB;2CDS253001R0164;;ABB;1;stk;;;;S203-C16;Schutzeinrichtung;400 V;16 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-C20, 20A, 3p, C, 6kA;ABB.2CDS253001R0204;ABB;2CDS253001R0204;;ABB;1;stk;;;;S203-C20;Schutzeinrichtung;400 V;20 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-C25, 25A, 3p, C, 6kA;ABB.2CDS253001R0254;ABB;2CDS253001R0254;;ABB;1;stk;;;;S203-C25;Schutzeinrichtung;400 V;25 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-C32, 32A, 3p, C, 6kA;ABB.2CDS253001R0324;ABB;2CDS253001R0324;;ABB;1;stk;;;;S203-C32;Schutzeinrichtung;400 V;32 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-C40, 40A, 3p, C, 6kA;ABB.2CDS253001R0404;ABB;2CDS253001R0404;;ABB;1;stk;;;;S203-C40;Schutzeinrichtung;400 V;40 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-C50, 50A, 3p, C, 6kA;ABB.2CDS253001R0504;ABB;2CDS253001R0504;;ABB;1;stk;;;;S203-C50;Schutzeinrichtung;400 V;50 A;;;52,5;88;69;;;
+Leitungsschutzschalter S203-C63, 63A, 3p, C, 6kA;ABB.2CDS253001R0634;ABB;2CDS253001R0634;;ABB;1;stk;;;;S203-C63;Schutzeinrichtung;400 V;63 A;;;52,5;88;69;;;
+SLS-Schalter S751/3-E25, 25A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4252;ABB;2CDS781001R4252;;ABB;1;stk;;;;S751/3-E25;Schutzeinrichtung;400 V;25 A;;;81;130;92;;;
+SLS-Schalter S751/3-E35, 35A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4352;ABB;2CDS781001R4352;;ABB;1;stk;;;;S751/3-E35;Schutzeinrichtung;400 V;35 A;;;81;130;92;;;
+SLS-Schalter S751/3-E40, 40A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4402;ABB;2CDS781001R4402;;ABB;1;stk;;;;S751/3-E40;Schutzeinrichtung;400 V;40 A;;;81;130;92;;;
+SLS-Schalter S751/3-E50, 50A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4502;ABB;2CDS781001R4502;;ABB;1;stk;;;;S751/3-E50;Schutzeinrichtung;400 V;50 A;;;81;130;92;;;
+SLS-Schalter S751/3-E63, 63A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4632;ABB;2CDS781001R4632;;ABB;1;stk;;;;S751/3-E63;Schutzeinrichtung;400 V;63 A;;;81;130;92;;;
