@@ -1,5 +1,14 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Eaton Z-SLS/CEK16/3 D02 Sicherungslasttrennschalter REG 3-polig 16A Hutschiene;ETN.248243;Eaton;248243;;;1;pcs;D02-Lasttrennschalter;;;Z-SLS/CEK16/3;Protection;400V AC;16A;;;81;85;70;;;
+Eaton Z-SLS/CEK25/3 D02 Sicherungslasttrennschalter REG 3-polig 25A Hutschiene;ETN.248244;Eaton;248244;;;1;pcs;D02-Lasttrennschalter;;;Z-SLS/CEK25/3;Protection;400V AC;25A;;;81;85;70;;;
+Eaton Z-SLS/CEK63/3 D02 Sicherungslasttrennschalter REG 3-polig 63A Hutschiene;ETN.263160;Eaton;263160;;;1;pcs;D02-Lasttrennschalter;;;Z-SLS/CEK63/3;Protection;400V AC;63A;;;81;85;70;;;
+Eaton Z-SLS/CEK25/1 D02 Sicherungslasttrennschalter REG 1-polig 25A Hutschiene;ETN.263136;Eaton;263136;;;1;pcs;D02-Lasttrennschalter;;;Z-SLS/CEK25/1;Protection;230V AC;25A;;;27;85;70;;;
+Eaton Z-SLS/CB/1 D02 Sicherungslasttrennschalter REG 1-polig 63A Hutschiene;ETN.248247;Eaton;248247;;;1;pcs;D02-Lasttrennschalter;;;Z-SLS/CB/1;Protection;230V AC;63A;;;27;85;70;;;
+Eaton Z-D02/SE-35 Neozed D02 Sicherungseinsatz gG 35A schwarz;ETN.288943;Eaton;288943;;;1;pcs;D02-Sicherungseinsatz;;;Z-D02/SE-35;Protection;400V AC;35A;;;;;;;;
+Eaton Z-D02/SE-40 Neozed D02 Sicherungseinsatz gG 40A schwarz;ETN.288944;Eaton;288944;;;1;pcs;D02-Sicherungseinsatz;;;Z-D02/SE-40;Protection;400V AC;40A;;;;;;;;
+Eaton Z-D02/SE-50 Neozed D02 Sicherungseinsatz gG 50A weiß;ETN.288945;Eaton;288945;;;1;pcs;D02-Sicherungseinsatz;;;Z-D02/SE-50;Protection;400V AC;50A;;;;;;;;
+Eaton Z-D02/SE-63 Neozed D02 Sicherungseinsatz gG 63A kupfer;ETN.288946;Eaton;288946;;;1;pcs;D02-Sicherungseinsatz;;;Z-D02/SE-63;Protection;400V AC;63A;;;;;;;;
 FI/LS 16A, 1p+N, 30mA, B;ETN.236948;Eaton;236948;;Eaton;1;pcs;;;;PXK-B16/1N/003-A;Protection;;;;;36;80;70,5;;;
 FI-Schalter, 40A, 4p, 30mA, Typ A;ETN.236776;Eaton;236776;;Eaton;1;pcs;;;;PXF-40/4/003-A;Protection;;;;;72;80;70,5;;;
 FI-Schalter, 63A, 4p, 30mA, Typ A;ETN.236780;Eaton;236780;;Eaton;1;pcs;;;;PXF-63/4/003-A;Protection;;63A;;;72;80;70,5;;;

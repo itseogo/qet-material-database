@@ -1,0 +1,10 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Mersen Linocur D02 Sicherungslasttrennschalter REG 1-polig 63A Hutschiene;MER.05861.063000;Mersen;05861.063000;;;1;stk;D02-Lasttrennschalter;;;Linocur 1P 63A;Schutzeinrichtung;230V AC;63A;;;26.6;88;70;;;
+Mersen Linocur D02 Sicherungslasttrennschalter REG 3-polig 63A Hutschiene;MER.05863.063000;Mersen;05863.063000;;;1;stk;D02-Lasttrennschalter;;;Linocur 3P 63A;Schutzeinrichtung;400V AC;63A;;;79.8;88;70;;;
+Mersen NEOZED D01 Sicherungseinsatz gG 16A grau 400V AC;MER.01701.016000;Mersen;01701.016000;;;1;stk;D01-Sicherungseinsatz;;;NEOZED D01 16A gG;Schutzeinrichtung;400V AC;16A;;;;;;;;
+Mersen NEOZED D02 Sicherungseinsatz gG 20A blau 400V AC;MER.01701.020000;Mersen;01701.020000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 20A gG;Schutzeinrichtung;400V AC;20A;;;;;;;;
+Mersen NEOZED D02 Sicherungseinsatz gG 25A gelb 400V AC;MER.01701.025000;Mersen;01701.025000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 25A gG;Schutzeinrichtung;400V AC;25A;;;;;;;;
+Mersen NEOZED D02 Sicherungseinsatz gG 35A schwarz 400V AC;MER.01701.035000;Mersen;01701.035000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 35A gG;Schutzeinrichtung;400V AC;35A;;;;;;;;
+Mersen NEOZED D02 Sicherungseinsatz gG 50A weiß 400V AC;MER.01701.050000;Mersen;01701.050000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 50A gG;Schutzeinrichtung;400V AC;50A;;;;;;;;
+Mersen NEOZED D02 Sicherungseinsatz gG 63A kupfer 400V AC;MER.01701.063000;Mersen;01701.063000;;;1;stk;D02-Sicherungseinsatz;;;NEOZED D02 63A gG;Schutzeinrichtung;400V AC;63A;;;;;;;;
