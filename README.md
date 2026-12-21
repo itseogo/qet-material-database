@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 1,504 items, English categories):**
+> **Direct download – complete database (all 1,563 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -115,13 +115,16 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Siemens** | [`Siemens_all.csv`](en/Relays/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4` impulse & switching relays, `7LF45` digital time switches, `3RP25` multifunction timers screw & spring-loaded) |
 | **Wago** | [`Wago_all.csv`](en/Relays/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Series 788 2 CO & Series 858 4 CO, 24 V & 230 V, with & without manual override) |
 
-#### `en/Contactors/` (80 items)
+#### `en/Contactors/` (100 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Siemens** | [`Siemens_all.csv`](en/Contactors/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC / 20–33 V AC/DC, screw & spring-loaded) |
+| **ABB** | [`ABB_all.csv`](en/Contactors/ABB/ABB_all.csv) | `Installationsschuetze_ESB` (ESB20–ESB63 hum-free REG 230 V & 24 V) |
 | **Eaton** | [`Eaton_all.csv`](en/Contactors/Eaton/Eaton_all.csv) | `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC / RDC24, screw & Push-in / spring-loaded) |
+| **Legrand** | [`Legrand_all.csv`](en/Contactors/Legrand/Legrand_all.csv) | `Installationsschuetze_CX3` (CX³ 25 A 2 NO / 4 NO REG with & without manual override) |
+| **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Contactors/Schneider_Electric/Schneider_Electric_all.csv) | `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2 NO / 4 NO REG) |
+| **Siemens** | [`Siemens_all.csv`](en/Contactors/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC, screw & spring-loaded), `Installationsschuetze_5TT5` (5TT5 20–63 A REG 230 V & 24 V) |
 
-#### `en/Protection/` (391 items)
+#### `en/Protection/` (430 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](en/Protection/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Type A 30/300 mA & DS201 RCBO), `SLS-Schalter_S751` (S751/3 40 mm busbar & S751/3DR DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
@@ -131,7 +134,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Legrand** | [`Legrand_all.csv`](en/Protection/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63), `FI_FILS_DX3` (DX3-ID Type A RCCB & DX3 RCBO) |
 | **Mersen** | [`Mersen_all.csv`](en/Protection/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1P/3P 63 A D02 fuse disconnectors & NEOZED D01/D02 gG 16–63 A fuse links) |
 | **Rittal** | [`Rittal_all.csv`](en/Protection/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 for 60 mm busbar) |
-| **Siemens** | [`Siemens_all.csv`](en/Protection/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Type A 30/300 mA & 5SU1/5SV1 RCBO), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1 100–250 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 panel & 60 mm busbar) |
+| **Siemens** | [`Siemens_all.csv`](en/Protection/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Type A 30/300 mA & 5SU1/5SV1 RCBO), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1 100–250 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 panel & 60 mm busbar), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 gauge pieces) |
 
 ### Usage in QElectroTech
 
@@ -164,7 +167,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 1.504 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 1.563 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -269,13 +272,16 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Siemens** | [`Siemens_all.csv`](data/Relais/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4` Stromstoß-/Schaltrelais, `7LF45` Schaltuhren, `3RP25` Multifunktions-Zeitrelais Schraub & Federzug) |
 | **Wago** | [`Wago_all.csv`](data/Relais/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Serie 788 2 Wechsler & Serie 858 4 Wechsler, 24 V & 230 V, mit & ohne Handbedienung) |
 
-#### `data/Schuetze/` (80 Artikel)
+#### `data/Schuetze/` (100 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **Siemens** | [`Siemens_all.csv`](data/Schuetze/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC / 20–33 V AC/DC, Schraub & Federzug) |
+| **ABB** | [`ABB_all.csv`](data/Schuetze/ABB/ABB_all.csv) | `Installationsschuetze_ESB` (ESB20–ESB63 brummfrei REG 230 V & 24 V) |
 | **Eaton** | [`Eaton_all.csv`](data/Schuetze/Eaton/Eaton_all.csv) | `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC / RDC24, Schraub & Push-in / Federzug) |
+| **Legrand** | [`Legrand_all.csv`](data/Schuetze/Legrand/Legrand_all.csv) | `Installationsschuetze_CX3` (CX³ 25 A 2S / 4S REG mit & ohne Handschalter) |
+| **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Schuetze/Schneider_Electric/Schneider_Electric_all.csv) | `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2S / 4S REG) |
+| **Siemens** | [`Siemens_all.csv`](data/Schuetze/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC, Schraub & Federzug), `Installationsschuetze_5TT5` (5TT5 20–63 A REG 230 V & 24 V) |
 
-#### `data/Schutzeinrichtung/` (391 Artikel)
+#### `data/Schutzeinrichtung/` (430 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data/Schutzeinrichtung/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Typ A 30/300 mA & DS201 FI/LS), `SLS-Schalter_S751` (S751/3 40 mm Sammelschiene & S751/3DR Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
@@ -285,7 +291,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Legrand** | [`Legrand_all.csv`](data/Schutzeinrichtung/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63), `FI_FILS_DX3` (DX3-ID Typ A FI & DX3 FI/LS) |
 | **Mersen** | [`Mersen_all.csv`](data/Schutzeinrichtung/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1p/3p 63 A D02 Lasttrennschalter & NEOZED D01/D02 gG 16–63 A Einsätze) |
 | **Rittal** | [`Rittal_all.csv`](data/Schutzeinrichtung/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 für 60 mm Sammelschiene) |
-| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Typ A 30/300 mA & 5SU1/5SV1 FI/LS), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1 100–250 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 Montageplatte & 60 mm Sammelschiene) |
+| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Typ A 30/300 mA & 5SU1/5SV1 FI/LS), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1 100–250 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 Montageplatte & 60 mm Sammelschiene), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 Passhülsen) |
 
 ### Verwendung in QElectroTech
 

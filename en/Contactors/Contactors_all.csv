@@ -1,5 +1,10 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+ABB ESB20-20N-06 Installationsschütz REG brummfrei 20A 2S Spule 230V AC/DC 1TE;ABB.1SBE121111R0620;ABB;1SBE121111R0620;;;1;pcs;Installationsschütz;;;ESB20-20N-06;Contactors;230V AC/DC;20A;;;18;85;65;;;
+ABB ESB25-40N-06 Installationsschütz REG brummfrei 25A 4S Spule 230V AC/DC 2TE;ABB.1SAE231111R0640;ABB;1SAE231111R0640;;;1;pcs;Installationsschütz;;;ESB25-40N-06;Contactors;230V AC/DC;25A;;;36;85;65;;;
+ABB ESB25-40N-01 Installationsschütz REG brummfrei 25A 4S Spule 24V AC/DC 2TE;ABB.1SAE231111R0140;ABB;1SAE231111R0140;;;1;pcs;Installationsschütz;;;ESB25-40N-01;Contactors;24V AC/DC;25A;;;36;85;65;;;
+ABB ESB40-40N-06 Installationsschütz REG brummfrei 40A 4S Spule 230V AC/DC 3TE;ABB.1SAE341111R0640;ABB;1SAE341111R0640;;;1;pcs;Installationsschütz;;;ESB40-40N-06;Contactors;230V AC/DC;40A;;;54;85;65;;;
+ABB ESB63-40N-06 Installationsschütz REG brummfrei 63A 4S Spule 230V AC/DC 3TE;ABB.1SAE661111R0640;ABB;1SAE661111R0640;;;1;pcs;Installationsschütz;;;ESB63-40N-06;Contactors;230V AC/DC;63A;;;54;85;65;;;
 Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 230V AC, 1S, Schraub;ETN.276550;Eaton;276550;;Eaton;1;pcs;;;;DILM7-10(230V50HZ,240V60HZ);Contactors;400 V;7 A;;;45;68;75;;;
 Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 24V DC, 1S, Schraub;ETN.276565;Eaton;276565;;Eaton;1;pcs;;;;DILM7-10(24VDC);Contactors;400 V;7 A;;;45;68;75;;;
 Leistungsschütz DILM7-10-PI, 3 kW / 7A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199219;Eaton;199219;;Eaton;1;pcs;;;;DILM7-10-PI(230V50HZ);Contactors;400 V;7 A;;;45;68;75;;;
@@ -36,6 +41,21 @@ Leistungsschütz DILM50, 22 kW / 50A (AC-3), 230V AC, Schraub;ETN.277830;Eaton;2
 Leistungsschütz DILM50, 22 kW / 50A (AC-3), 24V DC (RDC24), Schraub;ETN.277844;Eaton;277844;;Eaton;1;pcs;;;;DILM50(RDC24);Contactors;400 V;50 A;;;55;115;132;;;
 Leistungsschütz DILM65, 30 kW / 65A (AC-3), 230V AC, Schraub;ETN.277894;Eaton;277894;;Eaton;1;pcs;;;;DILM65(230V50HZ,240V60HZ);Contactors;400 V;65 A;;;55;115;132;;;
 Leistungsschütz DILM65, 30 kW / 65A (AC-3), 24V DC (RDC24), Schraub;ETN.277908;Eaton;277908;;Eaton;1;pcs;;;;DILM65(RDC24);Contactors;400 V;65 A;;;55;115;132;;;
+Legrand CX3 Installationsschütz REG brummfrei 25A 2S 230V AC mit Handschalter;LEG.412501;Legrand;412501;;;1;pcs;Installationsschütz;;;CX3 412501;Contactors;230V AC;25A;;;17.8;83;66;;;
+Legrand CX3 Installationsschütz REG 25A 2S 230V AC ohne Handschalter;LEG.412523;Legrand;412523;;;1;pcs;Installationsschütz;;;CX3 412523;Contactors;230V AC;25A;;;17.8;83;66;;;
+Legrand CX3 Installationsschütz REG 25A 2S 230V AC mit Handschalter;LEG.412544;Legrand;412544;;;1;pcs;Installationsschütz;;;CX3 412544;Contactors;230V AC;25A;;;17.8;83;66;;;
+Legrand CX3 Installationsschütz REG 25A 4S 230V AC mit Handschalter;LEG.412551;Legrand;412551;;;1;pcs;Installationsschütz;;;CX3 412551;Contactors;230V AC;25A;;;35.6;83;66;;;
+Legrand CX3 Installationsschütz REG brummfrei 25A 2S 230V AC mit Handschalter;LEG.412558;Legrand;412558;;;1;pcs;Installationsschütz;;;CX3 412558;Contactors;230V AC;25A;;;17.8;83;66;;;
+Schneider Electric Acti9 iCT Installationsschütz REG 25A 2S 230V AC 1TE;SE.A9C20732;Schneider Electric;A9C20732;;;1;pcs;Installationsschütz;;;A9C20732;Contactors;230V AC;25A;;;18;81;60;;;
+Schneider Electric Acti9 iCT Installationsschütz REG 25A 4S 230V AC 2TE;SE.A9C20734;Schneider Electric;A9C20734;;;1;pcs;Installationsschütz;;;A9C20734;Contactors;230V AC;25A;;;36;81;60;;;
+Schneider Electric Acti9 iCT Installationsschütz REG 25A 4S 230V AC 2TE;SE.A9C20834;Schneider Electric;A9C20834;;;1;pcs;Installationsschütz;;;A9C20834;Contactors;230V AC;25A;;;36;81;60;;;
+Schneider Electric Acti9 iCT Installationsschütz REG 40A 4S 230V AC 3TE;SE.A9C20844;Schneider Electric;A9C20844;;;1;pcs;Installationsschütz;;;A9C20844;Contactors;230V AC;40A;;;54;85;60;;;
+Schneider Electric Acti9 iCT Installationsschütz REG 63A 4S 230V AC 3TE;SE.A9C20864;Schneider Electric;A9C20864;;;1;pcs;Installationsschütz;;;A9C20864;Contactors;230V AC;63A;;;54;85;60;;;
+Siemens SENTRON 5TT5 Installationsschütz REG 20A 2S Spule 230V AC 1TE;SIE.5TT5000-0;Siemens;5TT5000-0;;;1;pcs;Installationsschütz;;;5TT5000-0;Contactors;230V AC;20A;;;18;90;71;;;
+Siemens SENTRON 5TT5 Installationsschütz REG 20A 2S Spule 24V AC/DC 1TE;SIE.5TT5000-2;Siemens;5TT5000-2;;;1;pcs;Installationsschütz;;;5TT5000-2;Contactors;24V AC/DC;20A;;;18;90;71;;;
+Siemens SENTRON 5TT5 Installationsschütz REG 25A 4S Spule 230V AC 2TE;SIE.5TT5030-0;Siemens;5TT5030-0;;;1;pcs;Installationsschütz;;;5TT5030-0;Contactors;230V AC;25A;;;36;90;71;;;
+Siemens SENTRON 5TT5 Installationsschütz REG 40A 4S Spule 230V AC 3TE;SIE.5TT5040-0;Siemens;5TT5040-0;;;1;pcs;Installationsschütz;;;5TT5040-0;Contactors;230V AC;40A;;;54;90;71;;;
+Siemens SENTRON 5TT5 Installationsschütz REG 63A 4S Spule 230V AC 3TE;SIE.5TT5050-0;Siemens;5TT5050-0;;;1;pcs;Installationsschütz;;;5TT5050-0;Contactors;230V AC;63A;;;54;90;71;;;
 Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2015-1AP01;Siemens;3RT2015-1AP01;;Siemens;1;pcs;;;;3RT2015-1AP01;Contactors;400 V;7 A;;;45;58;73;;;
 Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2015-1BB41;Siemens;3RT2015-1BB41;;Siemens;1;pcs;;;;3RT2015-1BB41;Contactors;400 V;7 A;;;45;58;73;;;
 Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2015-2AP01;Siemens;3RT2015-2AP01;;Siemens;1;pcs;;;;3RT2015-2AP01;Contactors;400 V;7 A;;;45;70;73;;;
