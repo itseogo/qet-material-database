@@ -1,5 +1,15 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Siemens SENTRON 5TL1 Lasttrennschalter Hauptschalter REG 3-polig 32A 440V AC;SIE.5TL1332-0;Siemens;5TL1332-0;;;1;stk;Hauptschalter REG;;;5TL1332-0;Schutzeinrichtung;440V AC;32A;;;54;90;70;;;
+Siemens SENTRON 5TL1 Lasttrennschalter Hauptschalter REG 3-polig 63A 440V AC;SIE.5TL1363-0;Siemens;5TL1363-0;;;1;stk;Hauptschalter REG;;;5TL1363-0;Schutzeinrichtung;440V AC;63A;;;54;90;70;;;
+Siemens SENTRON 5TL1 Lasttrennschalter Hauptschalter REG 3-polig 80A 440V AC;SIE.5TL1380-0;Siemens;5TL1380-0;;;1;stk;Hauptschalter REG;;;5TL1380-0;Schutzeinrichtung;440V AC;80A;;;54;90;70;;;
+Siemens SENTRON 5TL1 Lasttrennschalter Hauptschalter REG 3-polig 100A 440V AC;SIE.5TL1391-0;Siemens;5TL1391-0;;;1;stk;Hauptschalter REG;;;5TL1391-0;Schutzeinrichtung;440V AC;100A;;;54;90;70;;;
+Siemens SENTRON 5TL1 Lasttrennschalter Hauptschalter REG 3-polig 125A 440V AC;SIE.5TL1392-0;Siemens;5TL1392-0;;;1;stk;Hauptschalter REG;;;5TL1392-0;Schutzeinrichtung;440V AC;125A;;;54;90;70;;;
+Siemens SENTRON 5TL1 Lasttrennschalter Hauptschalter REG 4-polig 63A 440V AC;SIE.5TL1463-0;Siemens;5TL1463-0;;;1;stk;Hauptschalter REG;;;5TL1463-0;Schutzeinrichtung;440V AC;63A;;;72;90;70;;;
+Siemens SENTRON 5TL1 Lasttrennschalter Hauptschalter REG 4-polig 125A 440V AC;SIE.5TL1492-0;Siemens;5TL1492-0;;;1;stk;Hauptschalter REG;;;5TL1492-0;Schutzeinrichtung;440V AC;125A;;;72;90;70;;;
+Siemens SENTRON 3VA1 Kompaktleistungsschalter 3-polig 100A 36kA TM210;SIE.3VA1110-4ED32-0AA0;Siemens;3VA1110-4ED32-0AA0;;;1;stk;Leistungsschalter;;;3VA1110-4ED32-0AA0;Schutzeinrichtung;415V AC;100A;;;76.2;130;70;;;
+Siemens SENTRON 3VA1 Kompaktleistungsschalter 3-polig 160A 36kA TM210;SIE.3VA1116-4ED32-0AA0;Siemens;3VA1116-4ED32-0AA0;;;1;stk;Leistungsschalter;;;3VA1116-4ED32-0AA0;Schutzeinrichtung;415V AC;160A;;;76.2;130;70;;;
+Siemens SENTRON 3VA1 Kompaktleistungsschalter 3-polig 250A 36kA TM240;SIE.3VA1225-4ED32-0AA0;Siemens;3VA1225-4ED32-0AA0;;;1;stk;Leistungsschalter;;;3VA1225-4ED32-0AA0;Schutzeinrichtung;415V AC;250A;;;105;158;70;;;
 Leitungsschutzschalter 5SL6, 6A, 1p, B, 6kA;SIE.5SL6106-6;Siemens;5SL6106-6;;Siemens;1;stk;;;;5SL6106-6;Schutzeinrichtung;230/400 V;6 A;;;18;90;76;;;
 Leitungsschutzschalter 5SL6, 10A, 1p, B, 6kA;SIE.5SL6110-6;Siemens;5SL6110-6;;Siemens;1;stk;;;;5SL6110-6;Schutzeinrichtung;230/400 V;10 A;;;18;90;76;;;
 Leitungsschutzschalter 5SL6, 13A, 1p, B, 6kA;SIE.5SL6113-6;Siemens;5SL6113-6;;Siemens;1;stk;;;;5SL6113-6;Schutzeinrichtung;230/400 V;13 A;;;18;90;76;;;
@@ -93,3 +103,11 @@ Motorschutzschalter 3RV2 S2, 32-40A, Schraubanschluss;SIE.3RV2031-4UA10;Siemens;
 Motorschutzschalter 3RV2 S2, 35-45A, Schraubanschluss;SIE.3RV2031-4VA10;Siemens;3RV2031-4VA10;;Siemens;1;stk;;;;3RV2031-4VA10;Schutzeinrichtung;690 V;45 A;;;55;140;149;;;
 Motorschutzschalter 3RV2 S2, 45-50A, Schraubanschluss;SIE.3RV2031-4WA10;Siemens;3RV2031-4WA10;;Siemens;1;stk;;;;3RV2031-4WA10;Schutzeinrichtung;690 V;50 A;;;55;140;149;;;
 Motorschutzschalter 3RV2 S2, 54-65A, Schraubanschluss;SIE.3RV2031-4JA10;Siemens;3RV2031-4JA10;;Siemens;1;stk;;;;3RV2031-4JA10;Schutzeinrichtung;690 V;65 A;;;55;140;149;;;
+Siemens SENTRON 5SP3 SLS-Schalter SHU E25 1-polig 25A 25kA 40mm Sammelschiene;SIE.5SP3725-2;Siemens;5SP3725-2;;;1;stk;SLS-Schalter;;;5SP3725-2;Schutzeinrichtung;230/400V AC;25A;;;27;151.3;89.5;;;
+Siemens SENTRON 5SP3 SLS-Schalter SHU E35 1-polig 35A 25kA 40mm Sammelschiene;SIE.5SP3735-2;Siemens;5SP3735-2;;;1;stk;SLS-Schalter;;;5SP3735-2;Schutzeinrichtung;230/400V AC;35A;;;27;151.3;89.5;;;
+Siemens SENTRON 5SP3 SLS-Schalter SHU E50 1-polig 50A 25kA 40mm Sammelschiene;SIE.5SP3750-2;Siemens;5SP3750-2;;;1;stk;SLS-Schalter;;;5SP3750-2;Schutzeinrichtung;230/400V AC;50A;;;27;151.3;89.5;;;
+Siemens SENTRON 5SP3 SLS-Schalter SHU E63 1-polig 63A 25kA 40mm Sammelschiene;SIE.5SP3763-2;Siemens;5SP3763-2;;;1;stk;SLS-Schalter;;;5SP3763-2;Schutzeinrichtung;230/400V AC;63A;;;27;151.3;89.5;;;
+Siemens SENTRON 5SP3 SLS-Schalter SHU E25 3-polig 25A 25kA 40mm Sammelschiene;SIE.5SP3825-2;Siemens;5SP3825-2;;;1;stk;SLS-Schalter;;;5SP3825-2;Schutzeinrichtung;400V AC;25A;;;81;151.3;89.5;;;
+Siemens SENTRON 5SP3 SLS-Schalter SHU E35 3-polig 35A 25kA 40mm Sammelschiene;SIE.5SP3835-2;Siemens;5SP3835-2;;;1;stk;SLS-Schalter;;;5SP3835-2;Schutzeinrichtung;400V AC;35A;;;81;151.3;89.5;;;
+Siemens SENTRON 5SP3 SLS-Schalter SHU E50 3-polig 50A 25kA 40mm Sammelschiene;SIE.5SP3850-2;Siemens;5SP3850-2;;;1;stk;SLS-Schalter;;;5SP3850-2;Schutzeinrichtung;400V AC;50A;;;81;151.3;89.5;;;
+Siemens SENTRON 5SP3 SLS-Schalter SHU E63 3-polig 63A 25kA 40mm Sammelschiene;SIE.5SP3863-2;Siemens;5SP3863-2;;;1;stk;SLS-Schalter;;;5SP3863-2;Schutzeinrichtung;400V AC;63A;;;81;151.3;89.5;;;

@@ -1,5 +1,14 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+ABB SD203/32 Lasttrennschalter Hauptschalter REG 3-polig 32A 440V AC;ABB.2CDD283101R0032;ABB;2CDD283101R0032;;;1;pcs;Hauptschalter REG;;;SD203/32;Protection;440V AC;32A;;;52.5;88;69;;;
+ABB SD203/63 Lasttrennschalter Hauptschalter REG 3-polig 63A 440V AC;ABB.2CDD283101R0063;ABB;2CDD283101R0063;;;1;pcs;Hauptschalter REG;;;SD203/63;Protection;440V AC;63A;;;52.5;88;69;;;
+ABB SD204/63 Lasttrennschalter Hauptschalter REG 4-polig 63A 440V AC;ABB.2CDD284101R0063;ABB;2CDD284101R0063;;;1;pcs;Hauptschalter REG;;;SD204/63;Protection;440V AC;63A;;;70;88;69;;;
+ABB E203/80r Lasttrennschalter Hauptschalter REG 3-polig 80A 400V AC roter Griff;ABB.2CDE283001R0080;ABB;2CDE283001R0080;;;1;pcs;Hauptschalter REG;;;E203/80r;Protection;400V AC;80A;;;52.5;85;69;;;
+ABB E203/100r Lasttrennschalter Hauptschalter REG 3-polig 100A 400V AC roter Griff;ABB.2CDE283001R0100;ABB;2CDE283001R0100;;;1;pcs;Hauptschalter REG;;;E203/100r;Protection;400V AC;100A;;;52.5;85;69;;;
+ABB E203/125r Lasttrennschalter Hauptschalter REG 3-polig 125A 400V AC roter Griff;ABB.2CDE283001R0125;ABB;2CDE283001R0125;;;1;pcs;Hauptschalter REG;;;E203/125r;Protection;400V AC;125A;;;52.5;85;69;;;
+ABB SACE Tmax XT1B 160 TMD 100-1000 Kompaktleistungsschalter 3-polig 100A 18kA;ABB.1SDA066807R1;ABB;1SDA066807R1;;;1;pcs;Leistungsschalter;;;XT1B 160 TMD 100;Protection;415V AC;100A;;;76.2;130;70;;;
+ABB SACE Tmax XT1B 160 TMD 160-1600 Kompaktleistungsschalter 3-polig 160A 18kA;ABB.1SDA066809R1;ABB;1SDA066809R1;;;1;pcs;Leistungsschalter;;;XT1B 160 TMD 160;Protection;415V AC;160A;;;76.2;130;70;;;
+ABB SACE Tmax XT3N 250 TMD 250-2500 Kompaktleistungsschalter 3-polig 250A 36kA;ABB.1SDA068059R1;ABB;1SDA068059R1;;;1;pcs;Leistungsschalter;;;XT3N 250 TMD 250;Protection;415V AC;250A;;;105;150;70;;;
 Leitungsschutzschalter S201-B6, 6A, 1p, B, 6kA;ABB.2CDS251001R0065;ABB;2CDS251001R0065;;ABB;1;pcs;;;;S201-B6;Protection;230/400 V;6 A;;;17,5;88;69;;;
 Leitungsschutzschalter S201-B10, 10A, 1p, B, 6kA;ABB.2CDS251001R0105;ABB;2CDS251001R0105;;ABB;1;pcs;;;;S201-B10;Protection;230/400 V;10 A;;;17,5;88;69;;;
 Leitungsschutzschalter S201-B16, 16A, 1p, B, 6kA;ABB.2CDS251001R0165;ABB;2CDS251001R0165;;ABB;1;pcs;;;;S201-B16;Protection;230/400 V;16 A;;;17,5;88;69;;;
@@ -30,3 +39,7 @@ SLS-Schalter S751/3-E35, 35A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R435
 SLS-Schalter S751/3-E40, 40A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4402;ABB;2CDS781001R4402;;ABB;1;pcs;;;;S751/3-E40;Protection;400 V;40 A;;;81;130;92;;;
 SLS-Schalter S751/3-E50, 50A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4502;ABB;2CDS781001R4502;;ABB;1;pcs;;;;S751/3-E50;Protection;400 V;50 A;;;81;130;92;;;
 SLS-Schalter S751/3-E63, 63A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4632;ABB;2CDS781001R4632;;ABB;1;pcs;;;;S751/3-E63;Protection;400 V;63 A;;;81;130;92;;;
+SLS-Schalter S751/3DR-E25, 25A, 3p, E, 25kA, Hutschiene;ABB.2CDH781001R2252;ABB;2CDH781001R2252;;ABB;1;pcs;SLS-Schalter;;;S751/3DR-E25;Protection;400 V;25 A;;;81;130;92;;;
+SLS-Schalter S751/3DR-E35, 35A, 3p, E, 25kA, Hutschiene;ABB.2CDH781001R2352;ABB;2CDH781001R2352;;ABB;1;pcs;SLS-Schalter;;;S751/3DR-E35;Protection;400 V;35 A;;;81;130;92;;;
+SLS-Schalter S751/3DR-E50, 50A, 3p, E, 25kA, Hutschiene;ABB.2CDH781001R2502;ABB;2CDH781001R2502;;ABB;1;pcs;SLS-Schalter;;;S751/3DR-E50;Protection;400 V;50 A;;;81;130;92;;;
+SLS-Schalter S751/3DR-E63, 63A, 3p, E, 25kA, Hutschiene;ABB.2CDH781001R2632;ABB;2CDH781001R2632;;ABB;1;pcs;SLS-Schalter;;;S751/3DR-E63;Protection;400 V;63 A;;;81;130;92;;;
