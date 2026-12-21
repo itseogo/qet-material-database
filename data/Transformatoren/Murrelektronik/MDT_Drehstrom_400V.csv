@@ -1,0 +1,6 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Dreiphasen-Trenntransformator MDT 1500, 1,5 kVA, 3x400V AC -> 3x400V AC;MURR.866092;Murrelektronik;866092;;Murrelektronik;1;stk;;;;MDT 1500-3x400/3x400;Transformatoren;3x400 V / 3x400 V;2,2 A;;;;;;;;
+Dreiphasen-Trenntransformator MDT 2000, 2,0 kVA, 3x400V AC -> 3x400V AC;MURR.866086;Murrelektronik;866086;;Murrelektronik;1;stk;;;;MDT 2000-3x400/3x400;Transformatoren;3x400 V / 3x400 V;2,9 A;;;;;;;;
+Dreiphasen-Trenntransformator MDT 4000, 4,0 kVA, 3x400V AC -> 3x200-230V AC;MURR.866833;Murrelektronik;866833;;Murrelektronik;1;stk;;;;MDT 4000-3x400/3x230;Transformatoren;3x400 V / 3x230 V;10,0 A;;;;;;;;
+Dreiphasen-Trenntransformator MDT 10000, 10,0 kVA, 3x400V AC -> 3x400V AC;MURR.866871;Murrelektronik;866871;;Murrelektronik;1;stk;;;;MDT 10000-3x400/3x400;Transformatoren;3x400 V / 3x400 V;14,4 A;;;;;;;;
