@@ -1,0 +1,7 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Siemens SIMATIC S7-1200 CPU 1212C DC/DC/DC 8DI 6DQ 2AI PROFINET;SIE.6ES7212-1AE40-0XB0;Siemens;6ES7212-1AE40-0XB0;;;1;pcs;SPS CPU;;;CPU 1212C DC/DC/DC;PLC;24V DC;;;;90;100;75;;;
+Siemens SIMATIC S7-1200 CPU 1214C DC/DC/DC 14DI 10DQ 2AI PROFINET;SIE.6ES7214-1AG40-0XB0;Siemens;6ES7214-1AG40-0XB0;;;1;pcs;SPS CPU;;;CPU 1214C DC/DC/DC;PLC;24V DC;;;;110;100;75;;;
+Siemens SIMATIC S7-1200 CPU 1215C DC/DC/DC 14DI 10DQ 2AI 2AQ 2xPN;SIE.6ES7215-1AG40-0XB0;Siemens;6ES7215-1AG40-0XB0;;;1;pcs;SPS CPU;;;CPU 1215C DC/DC/DC;PLC;24V DC;;;;130;100;75;;;
+Siemens SIMATIC S7-1200 SM 1223 Digital E/A-Modul 16DI 16DQ 24V DC;SIE.6ES7223-1BL32-0XB0;Siemens;6ES7223-1BL32-0XB0;;;1;pcs;SPS E/A-Modul;;;SM 1223 DI16/DQ16;PLC;24V DC;;;;70;100;75;;;
+Siemens SIMATIC S7-1200 SM 1231 Analogeingangsmodul 4AI U/I 13Bit;SIE.6ES7231-4HD32-0XB0;Siemens;6ES7231-4HD32-0XB0;;;1;pcs;SPS Analogmodul;;;SM 1231 AI4;PLC;24V DC;;;;45;100;75;;;

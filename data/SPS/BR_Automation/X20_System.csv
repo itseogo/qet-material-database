@@ -1,0 +1,14 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+B&R X20CP1584 X20 CPU Intel Atom Ethernet POWERLINK X2X;BR.X20CP1584;B&R;X20CP1584;;;1;stk;SPS CPU;;;X20CP1584;SPS;24V DC;;;;150;99;85;;;
+B&R X20CP1586 X20 CPU Intel Atom High-End Ethernet POWERLINK X2X;BR.X20CP1586;B&R;X20CP1586;;;1;stk;SPS CPU;;;X20CP1586;SPS;24V DC;;;;150;99;85;;;
+B&R X20CP0484 X20 Compact-S CPU ARM Ethernet POWERLINK X2X;BR.X20CP0484;B&R;X20CP0484;;;1;stk;SPS CPU;;;X20CP0484;SPS;24V DC;;;;37.5;99;75;;;
+B&R X20BC0083 X20 Bus Controller POWERLINK;BR.X20BC0083;B&R;X20BC0083;;;1;stk;Buscontroller;;;X20BC0083;SPS;24V DC;;;;37.5;99;75;;;
+B&R X20PS9400 X20 Einspeisemodul 24V DC für Bus und I/O;BR.X20PS9400;B&R;X20PS9400;;;1;stk;SPS-Einspeisung;;;X20PS9400;SPS;24V DC;;;;37.5;99;73.5;;;
+B&R X20DI9371 X20 Digitaleingangsmodul 12x 24V DC;BR.X20DI9371;B&R;X20DI9371;;;1;stk;SPS Eingangsmodul;;;X20DI9371;SPS;24V DC;;;;12.5;99;75;;;
+B&R X20DO9322 X20 Digitalausgangsmodul 12x 24V DC 0,5A;BR.X20DO9322;B&R;X20DO9322;;;1;stk;SPS Ausgangsmodul;;;X20DO9322;SPS;24V DC;;;;12.5;99;75;;;
+B&R X20AI4622 X20 Analogeingangsmodul 4x ±10V / 0-20mA 12Bit;BR.X20AI4622;B&R;X20AI4622;;;1;stk;SPS Analogmodul;;;X20AI4622;SPS;24V DC;;;;12.5;99;75;;;
+B&R X20AO4622 X20 Analogausgangsmodul 4x ±10V / 0-20mA 12Bit;BR.X20AO4622;B&R;X20AO4622;;;1;stk;SPS Analogmodul;;;X20AO4622;SPS;24V DC;;;;12.5;99;75;;;
+B&R X20AT4222 X20 Temperatureingangsmodul 4x PT100/PT1000;BR.X20AT4222;B&R;X20AT4222;;;1;stk;SPS Temperaturmodul;;;X20AT4222;SPS;24V DC;;;;12.5;99;75;;;
+B&R X20BM11 X20 Busmodul 24V DC kodiert (Standard-Sockel);BR.X20BM11;B&R;X20BM11;;;1;stk;X20 Busmodul;;;X20BM11;SPS;24V DC;;;;12.5;99;72;;;
+B&R X20TB12 X20 Klemmenblock 12-polig steckbar Push-in;BR.X20TB12;B&R;X20TB12;;;1;stk;X20 Klemmenblock;;;X20TB12;SPS;24V DC;;;;12.5;99;30;;;

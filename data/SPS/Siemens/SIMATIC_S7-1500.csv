@@ -1,0 +1,10 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Siemens SIMATIC S7-1500 CPU 1511-1 PN 150KB/1MB PROFINET IRT 2-Port;SIE.6ES7511-1AK02-0AB0;Siemens;6ES7511-1AK02-0AB0;;;1;stk;SPS CPU;;;CPU 1511-1 PN;SPS;24V DC;;;;35;147;129;;;
+Siemens SIMATIC S7-1500 CPU 1513-1 PN 300KB/1,5MB PROFINET IRT 2-Port;SIE.6ES7513-1AL02-0AB0;Siemens;6ES7513-1AL02-0AB0;;;1;stk;SPS CPU;;;CPU 1513-1 PN;SPS;24V DC;;;;35;147;129;;;
+Siemens SIMATIC S7-1500 CPU 1515-2 PN 500KB/3MB 2x PROFINET;SIE.6ES7515-2AM02-0AB0;Siemens;6ES7515-2AM02-0AB0;;;1;stk;SPS CPU;;;CPU 1515-2 PN;SPS;24V DC;;;;70;147;129;;;
+Siemens SIMATIC S7-1500 DI 16x24VDC HF Digitaleingabemodul;SIE.6ES7521-1BH00-0AB0;Siemens;6ES7521-1BH00-0AB0;;;1;stk;SPS Eingangsmodul;;;DI 16x24VDC HF;SPS;24V DC;;;;35;147;129;;;
+Siemens SIMATIC S7-1500 DI 32x24VDC HF Digitaleingabemodul;SIE.6ES7521-1BL00-0AB0;Siemens;6ES7521-1BL00-0AB0;;;1;stk;SPS Eingangsmodul;;;DI 32x24VDC HF;SPS;24V DC;;;;35;147;129;;;
+Siemens SIMATIC S7-1500 DQ 16x24VDC/0,5A HF Digitalausgabemodul;SIE.6ES7522-1BH01-0AB0;Siemens;6ES7522-1BH01-0AB0;;;1;stk;SPS Ausgangsmodul;;;DQ 16x24VDC/0.5A HF;SPS;24V DC;;;;35;147;129;;;
+Siemens SIMATIC S7-1500 DQ 32x24VDC/0,5A HF Digitalausgabemodul;SIE.6ES7522-1BL01-0AB0;Siemens;6ES7522-1BL01-0AB0;;;1;stk;SPS Ausgangsmodul;;;DQ 32x24VDC/0.5A HF;SPS;24V DC;;;;35;147;129;;;
+Siemens SIMATIC S7-1500 AI 8xU/I/RTD/TC ST Analogeingabemodul;SIE.6ES7531-7KF00-0AB0;Siemens;6ES7531-7KF00-0AB0;;;1;stk;SPS Analogmodul;;;AI 8xU/I/RTD/TC ST;SPS;24V DC;;;;35;147;129;;;
