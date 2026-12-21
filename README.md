@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 1,902 items, English categories):**
+> **Direct download – complete database (all 1,997 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -46,10 +46,11 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 
 ### Included Categories & Manufacturers
 
-#### `en/Building_Installation/` (23 items)
+#### `en/Building_Installation/` (32 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Jung** | [`Jung_all.csv`](en/Building_Installation/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (surface-mount IP44 switches & sockets), `A-Serie_Unterputz` (flush-mount inserts `505 U`–`539 VU`, `A 1520 WW`, rockers & frames) |
+| **Siemens** | [`Siemens_all.csv`](en/Building_Installation/Siemens/Siemens_all.csv) | `DELTA_SENTRON_Steckdosen` (SENTRON `5TE6800/01/03` DIN-rail REG sockets, DELTA i-system `5UB1` flush sockets & DELTA fläche `5UB4711` IP44) |
 
 #### `en/Sensors_Control/` (40 items)
 | Manufacturer | Combined file | Individual series |
@@ -68,10 +69,11 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **PCE** | [`PCE_all.csv`](en/Connectors/PCE/PCE_all.csv) | `SCHUKO_CEE_Shark_PowerTwist` (Taurus2 SCHUKO, SHARK 16/32 A screw & Turbo Twist `tt`, POWER TWIST 63/125 A) |
 | **Walther-Werke** | [`Walther_all.csv`](en/Connectors/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO screw `SK` & spring-loaded `CC`, 63/125 A) |
 
-#### `en/Transformers/` (27 items)
+#### `en/Transformers/` (37 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](en/Transformers/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6.3 kVA), `MDT_Drehstrom_400V` (3-phase 1.5–10 kVA) |
+| **Siemens** | [`Siemens_all.csv`](en/Transformers/Siemens/Siemens_all.csv) | `SITAS_4AM_Transformatoren` (SITAS 4AM control/isolation/safety transformers 100–1000 VA, 400 V/230 V & 230/400 V → 24 V) |
 
 #### `en/Signal_Conditioners/` (31 items)
 | Manufacturer | Combined file | Individual series |
@@ -89,11 +91,12 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Faber Kabel** | [`Faber_Kabel_all.csv`](en/Cables/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Telegärtner** | [`Telegaertner_all.csv`](en/Cables/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0.5 m – 10.0 m, pre-assembled) |
 
-#### `en/Terminals/` (293 items)
+#### `en/Terminals/` (338 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Wago** | [`Wago_all.csv`](en/Terminals/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grey/blue/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (end plates, jumpers, end stops) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Terminals/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grey/blue/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX) |
+| **Siemens** | [`Siemens_all.csv`](en/Terminals/Siemens/Siemens_all.csv) | `ALPHA_FIX_8WH1_Schraubklemmen` (screw 2.5–16 mm², grey/blue/PE), `ALPHA_FIX_8WH2_Federzugklemmen` (spring-loaded 2.5–16 mm²), `ALPHA_FIX_8WH6_PushIn_Klemmen` (Push-in iPo 2.5–16 mm²) |
 | **Weidmüller** | [`Weidmueller_all.csv`](en/Terminals/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, beige/blue/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
 
 #### `en/KNX/` (66 items)
@@ -131,13 +134,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Pepperl+Fuchs** | [`Pepperl_Fuchs_all.csv`](en/Measurement/Pepperl_Fuchs/Pepperl_Fuchs_all.csv) | `Pepperl_Fuchs_Sensoren_K-System` (NBB/NBN inductive, UC500 ultrasonic, KFD2 Ex i barriers) |
 | **VEGA** | [`VEGA_all.csv`](en/Measurement/VEGA/VEGA_all.csv) | `VEGA_Fuellstand_Druck` (VEGAPULS C 11–23, VEGABAR 28/38, VEGAPOINT 21, VEGASWING 51, VEGAMET 841, VEGAWELL 52, VEGABOX 03, VEGATRENN 141/142) |
 
-#### `en/Mechanics/` (90 items)
+#### `en/Mechanics/` (102 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](en/Mechanics/ABB/ABB_all.csv) | `UK600_Kleinverteiler` (Striebel & John UK612E3–UK660E3 flush-mount 12–60 mod.), `ComfortLine_A_Zaehlerschraenke` (A17–A47 1100 mm & A29–A49 1400 mm IP44) |
 | **ABN** | [`ABN_all.csv`](en/Mechanics/ABN/ABN_all.csv) | `Amigo_Kleinverteiler` (A12UP–A48UP flush-mount & A12A–A48A surface-mount 12–48 mod.), `S-Serie_Zaehlerschraenke` (S27–S47 1100 mm & S29–S49 1400 mm IP43) |
 | **Hager** | [`Hager_all.csv`](en/Mechanics/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC flush-mount & VA12CN–VA48CN surface-mount), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
 | **Rittal** | [`Rittal_all.csv`](en/Mechanics/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (terminal boxes & E-Boxes IP66), `AX_Kompaktschaltschraenke` (compact enclosures 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (baying enclosures 600–1200×2000 mm IP55), `Montageplatten` (mounting plates for KX/AX/VX25) |
+| **Siemens** | [`Siemens_all.csv`](en/Mechanics/Siemens/Siemens_all.csv) | `ALPHA_SIMBOX_Schaltschraenke` (SIMBOX WP IP65 18–54 mod., ALPHA 400 wall cabinets & ALPHA 630 floor-standing cabinets) |
 
 #### `en/PLC/` (88 items)
 | Manufacturer | Combined file | Individual series |
@@ -179,7 +183,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Contactors/Schneider_Electric/Schneider_Electric_all.csv) | `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2 NO / 4 NO REG) |
 | **Siemens** | [`Siemens_all.csv`](en/Contactors/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC, screw & spring-loaded), `Installationsschuetze_5TT5` (5TT5 20–63 A REG 230 V & 24 V) |
 
-#### `en/Protection/` (481 items)
+#### `en/Protection/` (500 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](en/Protection/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Type A 30/300 mA & DS201 RCBO), `SLS-Schalter_S751` (S751/3 40 mm busbar & S751/3DR DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
@@ -189,7 +193,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Legrand** | [`Legrand_all.csv`](en/Protection/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63), `FI_FILS_DX3` (DX3-ID Type A RCCB & DX3 RCBO) |
 | **Mersen** | [`Mersen_all.csv`](en/Protection/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1P/3P 63 A D02 fuse disconnectors, NEOZED D01/D02 gG 2–63 A & gauge pieces), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
 | **Rittal** | [`Rittal_all.csv`](en/Protection/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 for 60 mm busbar) |
-| **Siemens** | [`Siemens_all.csv`](en/Protection/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Type A 30/300 mA & 5SU1/5SV1 RCBO), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1 100–250 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 panel & 60 mm busbar), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 gauge pieces) |
+| **Siemens** | [`Siemens_all.csv`](en/Protection/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Type A 30/300 mA & 5SU1/5SV1 RCBO), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1/3VA2 MCCB 100–630 A), `Netz_Not_Umschalter_3KC` (3KC0 manual 63–400 A 3p/4p & 3KC6 automatic transfer switches 63–160 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 panel & 60 mm busbar), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 gauge pieces) |
 
 ### Usage in QElectroTech
 
@@ -222,7 +226,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 1.902 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 1.997 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -258,10 +262,11 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 
 ### Enthaltene Kategorien & Hersteller
 
-#### `data/Gebaeudeinstallation/` (23 Artikel)
+#### `data/Gebaeudeinstallation/` (32 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Jung** | [`Jung_all.csv`](data/Gebaeudeinstallation/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (Aufputz-Feuchtraum IP44 Schalter & Steckdosen), `A-Serie_Unterputz` (UP-Einsätze `505 U`–`539 VU`, `A 1520 WW`, Wippen & Rahmen alpinweiß) |
+| **Siemens** | [`Siemens_all.csv`](data/Gebaeudeinstallation/Siemens/Siemens_all.csv) | `DELTA_SENTRON_Steckdosen` (SENTRON `5TE6800/01/03` Hutschienen-Steckdosen REG, DELTA i-system `5UB1` UP & DELTA fläche `5UB4711` IP44) |
 
 #### `data/Sensorik/` (40 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
@@ -290,10 +295,11 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **PCE** | [`PCE_all.csv`](data/Stecker/PCE/PCE_all.csv) | `SCHUKO_CEE_Shark_PowerTwist` (Taurus2 SCHUKO, SHARK 16/32 A Schraub & Turbo Twist `tt`, POWER TWIST 63/125 A) |
 | **Walther-Werke** | [`Walther_all.csv`](data/Stecker/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO Schraub `SK` & Federzug `CC`, 63/125 A) |
 
-#### `data/Transformatoren/` (27 Artikel)
+#### `data/Transformatoren/` (37 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data/Transformatoren/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6,3 kVA), `MDT_Drehstrom_400V` (Drehstrom 1,5–10 kVA) |
+| **Siemens** | [`Siemens_all.csv`](data/Transformatoren/Siemens/Siemens_all.csv) | `SITAS_4AM_Transformatoren` (SITAS 4AM Steuer-/Trenn-/Sicherheitstransformatoren 100–1000 VA, 400 V/230 V & 230/400 V → 24 V) |
 
 #### `data/Umformer/` (31 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
@@ -311,11 +317,12 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Faber Kabel** | [`Faber_Kabel_all.csv`](data/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (bis 300 mm²), `LiYCY`, `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Telegärtner** | [`Telegaertner_all.csv`](data/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0,5 m – 10,0 m, fertig konfektioniert) |
 
-#### `data/Klemmen/` (293 Artikel)
+#### `data/Klemmen/` (338 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Wago** | [`Wago_all.csv`](data/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grau/blau/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (Abschlussplatten, Kammbrücker, Endklammern) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Klemmen/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grau/blau/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX) |
+| **Siemens** | [`Siemens_all.csv`](data/Klemmen/Siemens/Siemens_all.csv) | `ALPHA_FIX_8WH1_Schraubklemmen` (Schraub 2,5–16 mm², grau/blau/PE), `ALPHA_FIX_8WH2_Federzugklemmen` (Federzug 2,5–16 mm²), `ALPHA_FIX_8WH6_PushIn_Klemmen` (Push-in iPo 2,5–16 mm²) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data/Klemmen/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, dunkelbeige/blau/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
 
 #### `data/KNX/` (66 Artikel)
@@ -345,13 +352,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **R. STAHL** | [`R_Stahl_all.csv`](data/Leuchten/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 ATEX Zone 1/21 LED-Langfeldleuchten & EXLUX 6009 Notleuchten) |
 | **Rittal** | [`Rittal_all.csv`](data/Leuchten/Rittal/Rittal_all.csv) | `SZ_LED_Systemleuchten` (SZ 2500.100–310 LED-Systemleuchten 400–1200 lm) |
 
-#### `data/Mechanik/` (90 Artikel)
+#### `data/Mechanik/` (102 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data/Mechanik/ABB/ABB_all.csv) | `UK600_Kleinverteiler` (Striebel & John UK612E3–UK660E3 UP 12–60 PLE), `ComfortLine_A_Zaehlerschraenke` (A17–A47 1100 mm & A29–A49 1400 mm IP44) |
 | **ABN** | [`ABN_all.csv`](data/Mechanik/ABN/ABN_all.csv) | `Amigo_Kleinverteiler` (A12UP–A48UP UP & A12A–A48A AP 12–48 TE), `S-Serie_Zaehlerschraenke` (S27–S47 1100 mm & S29–S49 1400 mm IP43) |
 | **Hager** | [`Hager_all.csv`](data/Mechanik/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC UP & VA12CN–VA48CN AP), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
 | **Rittal** | [`Rittal_all.csv`](data/Mechanik/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (Klemmenkästen & E-Boxen IP66), `AX_Kompaktschaltschraenke` (Kompaktschaltschränke 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (Anreih-Schaltschränke 600–1200×2000 mm IP55), `Montageplatten` (Montageplatten für KX/AX/VX25) |
+| **Siemens** | [`Siemens_all.csv`](data/Mechanik/Siemens/Siemens_all.csv) | `ALPHA_SIMBOX_Schaltschraenke` (SIMBOX WP IP65 18–54 TE, ALPHA 400 Wandverteiler & ALPHA 630 Standschränke) |
 
 #### `data/Messtechnik/` (40 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
@@ -391,7 +399,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Schuetze/Schneider_Electric/Schneider_Electric_all.csv) | `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2S / 4S REG) |
 | **Siemens** | [`Siemens_all.csv`](data/Schuetze/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC, Schraub & Federzug), `Installationsschuetze_5TT5` (5TT5 20–63 A REG 230 V & 24 V) |
 
-#### `data/Schutzeinrichtung/` (481 Artikel)
+#### `data/Schutzeinrichtung/` (500 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data/Schutzeinrichtung/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Typ A 30/300 mA & DS201 FI/LS), `SLS-Schalter_S751` (S751/3 40 mm Sammelschiene & S751/3DR Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
@@ -401,7 +409,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Legrand** | [`Legrand_all.csv`](data/Schutzeinrichtung/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63), `FI_FILS_DX3` (DX3-ID Typ A FI & DX3 FI/LS) |
 | **Mersen** | [`Mersen_all.csv`](data/Schutzeinrichtung/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1p/3p 63 A D02 Lasttrennschalter, NEOZED D01/D02 gG 2–63 A & Passhülsen), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
 | **Rittal** | [`Rittal_all.csv`](data/Schutzeinrichtung/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 für 60 mm Sammelschiene) |
-| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Typ A 30/300 mA & 5SU1/5SV1 FI/LS), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1 100–250 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 Montageplatte & 60 mm Sammelschiene), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 Passhülsen) |
+| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Typ A 30/300 mA & 5SU1/5SV1 FI/LS), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1/3VA2 Kompaktleistungsschalter 100–630 A), `Netz_Not_Umschalter_3KC` (3KC0 manuell 63–400 A 3p/4p & 3KC6 automatische Netzumschalter 63–160 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 Montageplatte & 60 mm Sammelschiene), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 Passhülsen) |
 
 ### Verwendung in QElectroTech
 
