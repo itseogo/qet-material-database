@@ -742,6 +742,12 @@ Theben JMG 4 T KNX Jalousieaktor 4-fach MIX2 Grundmodul REG;THB.4930250;Theben;4
 Theben DMG 2 T KNX Universal-Dimmaktor 2-fach 400W MIX2 Grundmodul REG;THB.4930270;Theben;4930270;;;1;pcs;KNX Dimmaktor;;;DMG 2 T KNX;KNX;230V AC;;;;72;90;65;;;
 Theben HMG 4 T KNX Heizungsaktor 4-fach Triac MIX2 Grundmodul REG;THB.4930240;Theben;4930240;;;1;pcs;KNX Heizungsaktor;;;HMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;
 Theben RM 8 T KNX Schalt-/Jalousieaktor 8-fach FIX1 REG;THB.4940200;Theben;4940200;;;1;pcs;KNX Schaltaktor;;;RM 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;
+Theben RME 8 S KNX Schaltaktor-Erweiterungsmodul 8-fach MIX2 REG;THB.4930225;Theben;4930225;;;1;pcs;KNX Schaltaktor;;;RME 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;
+Theben JME 4 T KNX Jalousieaktor-Erweiterungsmodul 4-fach MIX2 REG;THB.4930255;Theben;4930255;;;1;pcs;KNX Jalousieaktor;;;JME 4 T KNX;KNX;230V AC;;;;72;90;65;;;
+Theben thePrema P360 KNX UP Präsenzmelder quadratisch weiß;THB.2079000;Theben;2079000;;;1;pcs;KNX Präsenzmelder;;;thePrema P360 KNX;KNX;30V DC;;;;110;110;47;;;
+Theben theRonda P360 KNX UP Präsenzmelder rund weiß;THB.2089000;Theben;2089000;;;1;pcs;KNX Präsenzmelder;;;theRonda P360 KNX;KNX;30V DC;;;;110;110;47;;;
+Theben TA 4.1 KNX Tasterschnittstelle Binäreingang 4-fach UP;THB.4969274;Theben;4969274;;;1;pcs;KNX Binäreingang;;;TA 4.1 KNX;KNX;30V DC;;;;44;44;16;;;
+Theben Meteodata 140 S 24V KNX Wetterstation Kombisensor;THB.1409201;Theben;1409201;;;1;pcs;KNX Wetterstation;;;Meteodata 140 S KNX;KNX;24V DC;;;;130;68;104;;;
 ABB Striebel & John ComfortLine A Wandschrank 1-feldrig 1100x300x215mm IP44 SKII;ABB.2CPX052030R9999;ABB;2CPX052030R9999;;;1;pcs;Zählerschrank;;;A17;Mechanics;;;;;300;1100;215;;;
 ABB Striebel & John ComfortLine A Wandschrank 2-feldrig 1100x550x215mm IP44 SKII;ABB.2CPX052031R9999;ABB;2CPX052031R9999;;;1;pcs;Zählerschrank;;;A27;Mechanics;;;;;550;1100;215;;;
 ABB Striebel & John ComfortLine A Wandschrank 3-feldrig 1100x800x215mm IP44 SKII;ABB.2CPX052032R9999;ABB;2CPX052032R9999;;;1;pcs;Zählerschrank;;;A37;Mechanics;;;;;800;1100;215;;;
@@ -912,6 +918,15 @@ Finder 48.52.7.024.0050 Koppelrelais 2W 8A 24V DC Hutschiene;FND.48.52.7.024.005
 Finder 48.52.8.230.0060 Koppelrelais 2W 8A 230V AC Hutschiene;FND.48.52.8.230.0060;Finder;48.52.8.230.0060;;;1;pcs;Koppelrelais;;;48.52.8.230.0060;Relays;230V AC;8A;;;15.8;78.6;75.3;;;
 Finder 58.34.9.024.0050 Koppelrelais 4W 7A 24V DC Hutschiene;FND.58.34.9.024.0050;Finder;58.34.9.024.0050;;;1;pcs;Koppelrelais;;;58.34.9.024.0050;Relays;24V DC;7A;;;27;78.4;86.9;;;
 Finder 58.34.8.230.0060 Koppelrelais 4W 7A 230V AC Hutschiene;FND.58.34.8.230.0060;Finder;58.34.8.230.0060;;;1;pcs;Koppelrelais;;;58.34.8.230.0060;Relays;230V AC;7A;;;27;78.4;86.9;;;
+Finder 22.21.8.230.4000 Installationsrelais 1S 20A 230V AC 1TE REG;FND.22.21.8.230.4000;Finder;22.21.8.230.4000;;;1;pcs;Installationsrelais;;;22.21.8.230.4000;Relays;230V AC;20A;;;17.5;84;60.8;;;
+Finder 22.22.8.230.4000 Installationsrelais 2S 20A 230V AC 1TE REG;FND.22.22.8.230.4000;Finder;22.22.8.230.4000;;;1;pcs;Installationsrelais;;;22.22.8.230.4000;Relays;230V AC;20A;;;17.5;84;60.8;;;
+Finder 22.32.0.230.4340 Installationsschütz brummfrei 2S 25A 230V AC/DC 1TE REG;FND.22.32.0.230.4340;Finder;22.32.0.230.4340;;;1;pcs;Installationsrelais;;;22.32.0.230.4340;Relays;230V AC/DC;25A;;;17.5;84;60.8;;;
+Finder 38.51.7.024.0050 Koppelrelais schmal 6,2mm 1W 6A 24V DC Hutschiene;FND.38.51.7.024.0050;Finder;38.51.7.024.0050;;;1;pcs;Koppelrelais;;;38.51.7.024.0050;Relays;24V DC;6A;;;6.2;87.9;75.6;;;
+Finder 38.51.8.240.0060 Koppelrelais schmal 6,2mm 1W 6A 230-240V AC Hutschiene;FND.38.51.8.240.0060;Finder;38.51.8.240.0060;;;1;pcs;Koppelrelais;;;38.51.8.240.0060;Relays;230V AC;6A;;;6.2;87.9;75.6;;;
+Finder 40.52.9.024.0000 Miniatur-Leistungsrelais Steckrelais 2W 8A 24V DC;FND.40.52.9.024.0000;Finder;40.52.9.024.0000;;;1;pcs;Steckrelais;;;40.52.9.024.0000;Relays;24V DC;8A;;;12.4;25;29;;;
+Finder 40.61.9.024.0000 Miniatur-Leistungsrelais Steckrelais 1W 16A 24V DC;FND.40.61.9.024.0000;Finder;40.61.9.024.0000;;;1;pcs;Steckrelais;;;40.61.9.024.0000;Relays;24V DC;16A;;;12.4;25;29;;;
+Finder 55.34.9.024.0040 Industrie-Steckrelais 4W 7A 24V DC mit Prüftaste;FND.55.34.9.024.0040;Finder;55.34.9.024.0040;;;1;pcs;Industrierelais;;;55.34.9.024.0040;Relays;24V DC;7A;;;20.7;37.2;27.7;;;
+Finder 55.34.8.230.0040 Industrie-Steckrelais 4W 7A 230V AC mit Prüftaste;FND.55.34.8.230.0040;Finder;55.34.8.230.0040;;;1;pcs;Industrierelais;;;55.34.8.230.0040;Relays;230V AC;7A;;;20.7;37.2;27.7;;;
 Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, ohne Handbedienung;PXC.2903334;Phoenix Contact;2903334;;Phoenix Contact;1;pcs;;;;RIF-1-RPT-LDP-24DC/2X21;Relays;24 V DC;8 A;;;16;93;75;;;
 Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, ohne Handbedienung;PXC.2903331;Phoenix Contact;2903331;;Phoenix Contact;1;pcs;;;;RIF-1-RPT-LV-230AC/2X21;Relays;230 V AC;8 A;;;16;93;75;;;
 Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903315;Phoenix Contact;2903315;;Phoenix Contact;1;pcs;;;;RIF-2-RPT-LDP-24DC/2X21;Relays;24 V DC;10 A;;;31;96;75;;;
