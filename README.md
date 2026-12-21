@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 691 items):**
+> **Direct download – complete database (all 905 items):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
 
@@ -22,6 +22,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 2. **Entire category (all manufacturers in one category):**
    - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
    - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
+   - [`data/Schuetze/Schuetze_all.csv`](data/Schuetze/Schuetze_all.csv)
    - [`data/Schutzeinrichtung/Schutzeinrichtung_all.csv`](data/Schutzeinrichtung/Schutzeinrichtung_all.csv)
 3. **Entire manufacturer within a category:**
    - `data/<Category>/<Manufacturer>/<Manufacturer>_all.csv` (e.g. [`data/Kabel/Lapp/Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv))
@@ -45,11 +46,17 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Klemmen/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grey/blue/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data/Klemmen/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, beige/blue/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
 
-#### `data/Schutzeinrichtung/` (17 items)
+#### `data/Schuetze/` (80 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL`, `FI-LS_PXK`, `FI-Schalter_PXF` |
-| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` |
+| **Siemens** | [`Siemens_all.csv`](data/Schuetze/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC / 20–33 V AC/DC, screw & spring-loaded) |
+| **Eaton** | [`Eaton_all.csv`](data/Schuetze/Eaton/Eaton_all.csv) | `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC / RDC24, screw & Push-in / spring-loaded) |
+
+#### `data/Schutzeinrichtung/` (151 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 screw & Push-in, PKZM4 up to 65 A), `FI-LS_PXK`, `FI-Schalter_PXF` |
+| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A) |
 
 ### Usage in QElectroTech
 
@@ -82,7 +89,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 691 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 905 Artikel):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
 
@@ -95,6 +102,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 2. **Ganze Kategorie (alle Hersteller einer Kategorie):**
    - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
    - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
+   - [`data/Schuetze/Schuetze_all.csv`](data/Schuetze/Schuetze_all.csv)
    - [`data/Schutzeinrichtung/Schutzeinrichtung_all.csv`](data/Schutzeinrichtung/Schutzeinrichtung_all.csv)
 3. **Ganzer Hersteller innerhalb einer Kategorie:**
    - `data/<Kategorie>/<Hersteller>/<Hersteller>_all.csv` (z. B. [`data/Kabel/Lapp/Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv))
@@ -118,11 +126,17 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Klemmen/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grau/blau/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data/Klemmen/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, dunkelbeige/blau/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
 
-#### `data/Schutzeinrichtung/` (17 Artikel)
+#### `data/Schuetze/` (80 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL`, `FI-LS_PXK`, `FI-Schalter_PXF` |
-| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` |
+| **Siemens** | [`Siemens_all.csv`](data/Schuetze/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC / 20–33 V AC/DC, Schraub & Federzug) |
+| **Eaton** | [`Eaton_all.csv`](data/Schuetze/Eaton/Eaton_all.csv) | `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC / RDC24, Schraub & Push-in / Federzug) |
+
+#### `data/Schutzeinrichtung/` (151 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 Schraub & Push-in, PKZM4 bis 65 A), `FI-LS_PXK`, `FI-Schalter_PXF` |
+| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A) |
 
 ### Verwendung in QElectroTech
 
