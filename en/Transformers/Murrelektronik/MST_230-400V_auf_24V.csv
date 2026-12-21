@@ -1,12 +1,12 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Sicherheitstransformator MST 0063, 63 VA, 230/400V AC -> 24V AC;MURR.86321;Murrelektronik;86321;;Murrelektronik;1;pcs;;;;MST 0063-230-400/24;Transformers;230/400 V / 24 V;2,6 A;;;;;;;;
-Sicherheitstransformator MST 0100, 100 VA, 230/400V AC -> 24V AC;MURR.86322;Murrelektronik;86322;;Murrelektronik;1;pcs;;;;MST 0100-230-400/24;Transformers;230/400 V / 24 V;4,2 A;;;;;;;;
-Sicherheitstransformator MST 0160, 160 VA, 230/400V AC -> 24V AC;MURR.86323;Murrelektronik;86323;;Murrelektronik;1;pcs;;;;MST 0160-230-400/24;Transformers;230/400 V / 24 V;6,7 A;;;;;;;;
-Sicherheitstransformator MST 0200, 200 VA, 230/400V AC -> 24V AC;MURR.86324;Murrelektronik;86324;;Murrelektronik;1;pcs;;;;MST 0200-230-400/24;Transformers;230/400 V / 24 V;8,3 A;;;;;;;;
-Sicherheitstransformator MST 0250, 250 VA, 230/400V AC -> 24V AC;MURR.86325;Murrelektronik;86325;;Murrelektronik;1;pcs;;;;MST 0250-230-400/24;Transformers;230/400 V / 24 V;10,4 A;;;;;;;;
-Sicherheitstransformator MST 0320, 320 VA, 230/400V AC -> 24V AC;MURR.86326;Murrelektronik;86326;;Murrelektronik;1;pcs;;;;MST 0320-230-400/24;Transformers;230/400 V / 24 V;13,3 A;;;;;;;;
-Sicherheitstransformator MST 0400, 400 VA, 230/400V AC -> 24V AC;MURR.86327;Murrelektronik;86327;;Murrelektronik;1;pcs;;;;MST 0400-230-400/24;Transformers;230/400 V / 24 V;16,7 A;;;;;;;;
-Sicherheitstransformator MST 0500, 500 VA, 230/400V AC -> 24V AC;MURR.86328;Murrelektronik;86328;;Murrelektronik;1;pcs;;;;MST 0500-230-400/24;Transformers;230/400 V / 24 V;20,8 A;;;;;;;;
-Sicherheitstransformator MST 0630, 630 VA, 230/400V AC -> 24V AC;MURR.86329;Murrelektronik;86329;;Murrelektronik;1;pcs;;;;MST 0630-230-400/24;Transformers;230/400 V / 24 V;26,3 A;;;;;;;;
-Sicherheitstransformator MST 1000, 1,0 kVA, 230/400V AC -> 24V AC;MURR.86331;Murrelektronik;86331;;Murrelektronik;1;pcs;;;;MST 1000-230-400/24;Transformers;230/400 V / 24 V;41,7 A;;;;;;;;
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Sicherheitstransformator MST 0063, 63 VA, 230/400V AC -> 24V AC;MURR.86321;Murrelektronik;86321;;Murrelektronik;1;pcs;;;;MST 0063-230-400/24;Transformers;230/400 V / 24 V;2,6 A;;;;;;;;;
+Sicherheitstransformator MST 0100, 100 VA, 230/400V AC -> 24V AC;MURR.86322;Murrelektronik;86322;;Murrelektronik;1;pcs;;;;MST 0100-230-400/24;Transformers;230/400 V / 24 V;4,2 A;;;;;;;;;
+Sicherheitstransformator MST 0160, 160 VA, 230/400V AC -> 24V AC;MURR.86323;Murrelektronik;86323;;Murrelektronik;1;pcs;;;;MST 0160-230-400/24;Transformers;230/400 V / 24 V;6,7 A;;;;;;;;;
+Sicherheitstransformator MST 0200, 200 VA, 230/400V AC -> 24V AC;MURR.86324;Murrelektronik;86324;;Murrelektronik;1;pcs;;;;MST 0200-230-400/24;Transformers;230/400 V / 24 V;8,3 A;;;;;;;;;
+Sicherheitstransformator MST 0250, 250 VA, 230/400V AC -> 24V AC;MURR.86325;Murrelektronik;86325;;Murrelektronik;1;pcs;;;;MST 0250-230-400/24;Transformers;230/400 V / 24 V;10,4 A;;;;;;;;;
+Sicherheitstransformator MST 0320, 320 VA, 230/400V AC -> 24V AC;MURR.86326;Murrelektronik;86326;;Murrelektronik;1;pcs;;;;MST 0320-230-400/24;Transformers;230/400 V / 24 V;13,3 A;;;;;;;;;
+Sicherheitstransformator MST 0400, 400 VA, 230/400V AC -> 24V AC;MURR.86327;Murrelektronik;86327;;Murrelektronik;1;pcs;;;;MST 0400-230-400/24;Transformers;230/400 V / 24 V;16,7 A;;;;;;;;;
+Sicherheitstransformator MST 0500, 500 VA, 230/400V AC -> 24V AC;MURR.86328;Murrelektronik;86328;;Murrelektronik;1;pcs;;;;MST 0500-230-400/24;Transformers;230/400 V / 24 V;20,8 A;;;;;;;;;
+Sicherheitstransformator MST 0630, 630 VA, 230/400V AC -> 24V AC;MURR.86329;Murrelektronik;86329;;Murrelektronik;1;pcs;;;;MST 0630-230-400/24;Transformers;230/400 V / 24 V;26,3 A;;;;;;;;;
+Sicherheitstransformator MST 1000, 1,0 kVA, 230/400V AC -> 24V AC;MURR.86331;Murrelektronik;86331;;Murrelektronik;1;pcs;;;;MST 1000-230-400/24;Transformers;230/400 V / 24 V;41,7 A;;;;;;;;;

@@ -1,14 +1,14 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-LiYCY 2x0,25;FABER.030280;Faber Kabel;030280;;;1;m;;;;;Cable;500V;;;;4,5;;;;2;WH,BN
-LiYCY 4x0,25;FABER.030282;Faber Kabel;030282;;;1;m;;;;;Cable;500V;;;;5,0;;;;4;WH,BN,GN,YE
-LiYCY 2x0,5;FABER.030325;Faber Kabel;030325;;;1;m;;;;;Cable;500V;;;;5,6;;;;2;WH,BN
-LiYCY 3x0,5;FABER.030326;Faber Kabel;030326;;;1;m;;;;;Cable;500V;;;;5,9;;;;3;WH,BN,GN
-LiYCY 4x0,5;FABER.030327;Faber Kabel;030327;;;1;m;;;;;Cable;500V;;;;6,3;;;;4;WH,BN,GN,YE
-LiYCY 5x0,5;FABER.030328;Faber Kabel;030328;;;1;m;;;;;Cable;500V;;;;7,0;;;;5;WH,BN,GN,YE,GY
-LiYCY 6x0,5;FABER.030564;Faber Kabel;030564;;;1;m;;;;;Cable;500V;;;;7,3;;;;6;WH,BN,GN,YE,GY,PK
-LiYCY 7x0,5;FABER.030330;Faber Kabel;030330;;;1;m;;;;;Cable;500V;;;;7,6;;;;7;WH,BN,GN,YE,GY,PK,BU
-LiYCY 12x0,5;FABER.030333;Faber Kabel;030333;;;1;m;;;;;Cable;500V;;;;9,6;;;;12;WH,BN,GN,YE,GY,PK,BU,RD,BK,VT,GYPK,RDBU
-LiYCY 2x0,75;FABER.030697;Faber Kabel;030697;;;1;m;;;;;Cable;500V;;;;6,0;;;;2;WH,BN
-LiYCY 3x0,75;FABER.030512;Faber Kabel;030512;;;1;m;;;;;Cable;500V;;;;6,4;;;;3;WH,BN,GN
-LiYCY 4x0,75;FABER.030513;Faber Kabel;030513;;;1;m;;;;;Cable;500V;;;;7,0;;;;4;WH,BN,GN,YE
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+LiYCY 2x0,25;FABER.030280;Faber Kabel;030280;;;1;m;;;;;Cable;500V;;;;4,5;;;;2;WH,BN;
+LiYCY 4x0,25;FABER.030282;Faber Kabel;030282;;;1;m;;;;;Cable;500V;;;;5,0;;;;4;WH,BN,GN,YE;
+LiYCY 2x0,5;FABER.030325;Faber Kabel;030325;;;1;m;;;;;Cable;500V;;;;5,6;;;;2;WH,BN;
+LiYCY 3x0,5;FABER.030326;Faber Kabel;030326;;;1;m;;;;;Cable;500V;;;;5,9;;;;3;WH,BN,GN;
+LiYCY 4x0,5;FABER.030327;Faber Kabel;030327;;;1;m;;;;;Cable;500V;;;;6,3;;;;4;WH,BN,GN,YE;
+LiYCY 5x0,5;FABER.030328;Faber Kabel;030328;;;1;m;;;;;Cable;500V;;;;7,0;;;;5;WH,BN,GN,YE,GY;
+LiYCY 6x0,5;FABER.030564;Faber Kabel;030564;;;1;m;;;;;Cable;500V;;;;7,3;;;;6;WH,BN,GN,YE,GY,PK;
+LiYCY 7x0,5;FABER.030330;Faber Kabel;030330;;;1;m;;;;;Cable;500V;;;;7,6;;;;7;WH,BN,GN,YE,GY,PK,BU;
+LiYCY 12x0,5;FABER.030333;Faber Kabel;030333;;;1;m;;;;;Cable;500V;;;;9,6;;;;12;WH,BN,GN,YE,GY,PK,BU,RD,BK,VT,GYPK,RDBU;
+LiYCY 2x0,75;FABER.030697;Faber Kabel;030697;;;1;m;;;;;Cable;500V;;;;6,0;;;;2;WH,BN;
+LiYCY 3x0,75;FABER.030512;Faber Kabel;030512;;;1;m;;;;;Cable;500V;;;;6,4;;;;3;WH,BN,GN;
+LiYCY 4x0,75;FABER.030513;Faber Kabel;030513;;;1;m;;;;;Cable;500V;;;;7,0;;;;4;WH,BN,GN,YE;

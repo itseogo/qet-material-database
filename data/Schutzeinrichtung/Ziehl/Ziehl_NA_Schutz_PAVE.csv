@@ -1,6 +1,6 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-ZIEHL UFR1001E Netz- und Anlagenschutz NA-Schutz VDE-AR-N 4105/4110 24-270V AC/DC;ZHL.S222296;ZIEHL;S222296;;;1;stk;NA-Schutz;;;UFR1001E;Schutzeinrichtung;230V AC;;;;;;;;;
-ZIEHL EFR4001IP Energieflussrelais PAV,E-Überwachung & Einspeiseregler mit Webserver;ZHL.S225762;ZIEHL;S225762;;;1;stk;PAV,E-Regler;;;EFR4001IP;Schutzeinrichtung;230V AC;;;;;;;;;
-ZIEHL EFR4002IP Energieflussrelais PAV,E-Überwachung EnFluRi-Sensor & Einspeiseregler;ZHL.S227260;ZIEHL;S227260;;;1;stk;PAV,E-Regler;;;EFR4002IP;Schutzeinrichtung;230V AC;;;;;;;;;
-ZIEHL ER6 Einbaurahmen Schalttafeleinbau für V6-Gehäuse (UFR1001E);ZHL.T224386;ZIEHL;T224386;;;1;stk;Einbaurahmen;;;ER6;Schutzeinrichtung;;;;;;;;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+ZIEHL UFR1001E Netz- und Anlagenschutz NA-Schutz VDE-AR-N 4105/4110 24-270V AC/DC;ZHL.S222296;ZIEHL;S222296;;;1;stk;NA-Schutz;;;UFR1001E;Schutzeinrichtung;230V AC;;;;;;;;;;
+ZIEHL EFR4001IP Energieflussrelais PAV,E-Überwachung & Einspeiseregler mit Webserver;ZHL.S225762;ZIEHL;S225762;;;1;stk;PAV,E-Regler;;;EFR4001IP;Schutzeinrichtung;230V AC;;;;;;;;;;
+ZIEHL EFR4002IP Energieflussrelais PAV,E-Überwachung EnFluRi-Sensor & Einspeiseregler;ZHL.S227260;ZIEHL;S227260;;;1;stk;PAV,E-Regler;;;EFR4002IP;Schutzeinrichtung;230V AC;;;;;;;;;;
+ZIEHL ER6 Einbaurahmen Schalttafeleinbau für V6-Gehäuse (UFR1001E);ZHL.T224386;ZIEHL;T224386;;;1;stk;Einbaurahmen;;;ER6;Schutzeinrichtung;;;;;;;;;;;

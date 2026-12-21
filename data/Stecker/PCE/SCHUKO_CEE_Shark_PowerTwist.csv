@@ -1,20 +1,20 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-SCHUKO-Gummistecker Taurus2 16A, 250V, IP54, schwarz, Schraubanschluss;PCE.0511-s;PCE;0511-s;;PCE;1;stk;;;;Taurus2 0511-s;Stecker;230 V;16 A;;;;;;;;
-SCHUKO-Gummikupplung Taurus2 16A, 250V, IP54, mit Klappdeckel, schwarz, Schraubanschluss;PCE.2511-s;PCE;2511-s;;PCE;1;stk;;;;Taurus2 2511-s;Stecker;230 V;16 A;;;;;;;;
-CEE-Stecker SHARK 16A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.015-6;PCE;015-6;;PCE;1;stk;;;;015-6;Stecker;400 V;16 A;;;;;;;;
-CEE-Stecker SHARK TT 16A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.015-6tt;PCE;015-6tt;;PCE;1;stk;;;;015-6tt;Stecker;400 V;16 A;;;;;;;;
-CEE-Kupplung SHARK 16A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.215-6;PCE;215-6;;PCE;1;stk;;;;215-6;Stecker;400 V;16 A;;;;;;;;
-CEE-Kupplung SHARK TT 16A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.215-6tt;PCE;215-6tt;;PCE;1;stk;;;;215-6tt;Stecker;400 V;16 A;;;;;;;;
-CEE-Wandsteckdose 16A, 5p, 400V, 6h, IP44, Schraubanschluss;PCE.115-6;PCE;115-6;;PCE;1;stk;;;;115-6;Stecker;400 V;16 A;;;;;;;;
-CEE-Stecker SHARK 32A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.025-6;PCE;025-6;;PCE;1;stk;;;;025-6;Stecker;400 V;32 A;;;;;;;;
-CEE-Stecker SHARK TT 32A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.025-6tt;PCE;025-6tt;;PCE;1;stk;;;;025-6tt;Stecker;400 V;32 A;;;;;;;;
-CEE-Kupplung SHARK 32A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.225-6;PCE;225-6;;PCE;1;stk;;;;225-6;Stecker;400 V;32 A;;;;;;;;
-CEE-Kupplung SHARK TT 32A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.225-6tt;PCE;225-6tt;;PCE;1;stk;;;;225-6tt;Stecker;400 V;32 A;;;;;;;;
-CEE-Wandsteckdose 32A, 5p, 400V, 6h, IP44, Schraubanschluss;PCE.125-6;PCE;125-6;;PCE;1;stk;;;;125-6;Stecker;400 V;32 A;;;;;;;;
-CEE-Stecker POWER TWIST 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.035-6;PCE;035-6;;PCE;1;stk;;;;035-6;Stecker;400 V;63 A;;;;;;;;
-CEE-Kupplung POWER TWIST 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.235-6;PCE;235-6;;PCE;1;stk;;;;235-6;Stecker;400 V;63 A;;;;;;;;
-CEE-Wandsteckdose 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.135-6;PCE;135-6;;PCE;1;stk;;;;135-6;Stecker;400 V;63 A;;;;;;;;
-CEE-Stecker POWER TWIST 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.045-6;PCE;045-6;;PCE;1;stk;;;;045-6;Stecker;400 V;125 A;;;;;;;;
-CEE-Kupplung POWER TWIST 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.245-6;PCE;245-6;;PCE;1;stk;;;;245-6;Stecker;400 V;125 A;;;;;;;;
-CEE-Wandsteckdose 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.145-6;PCE;145-6;;PCE;1;stk;;;;145-6;Stecker;400 V;125 A;;;;;;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+SCHUKO-Gummistecker Taurus2 16A, 250V, IP54, schwarz, Schraubanschluss;PCE.0511-s;PCE;0511-s;;PCE;1;stk;;;;Taurus2 0511-s;Stecker;230 V;16 A;;;;;;;;;
+SCHUKO-Gummikupplung Taurus2 16A, 250V, IP54, mit Klappdeckel, schwarz, Schraubanschluss;PCE.2511-s;PCE;2511-s;;PCE;1;stk;;;;Taurus2 2511-s;Stecker;230 V;16 A;;;;;;;;;
+CEE-Stecker SHARK 16A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.015-6;PCE;015-6;;PCE;1;stk;;;;015-6;Stecker;400 V;16 A;;;;;;;;;
+CEE-Stecker SHARK TT 16A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.015-6tt;PCE;015-6tt;;PCE;1;stk;;;;015-6tt;Stecker;400 V;16 A;;;;;;;;;
+CEE-Kupplung SHARK 16A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.215-6;PCE;215-6;;PCE;1;stk;;;;215-6;Stecker;400 V;16 A;;;;;;;;;
+CEE-Kupplung SHARK TT 16A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.215-6tt;PCE;215-6tt;;PCE;1;stk;;;;215-6tt;Stecker;400 V;16 A;;;;;;;;;
+CEE-Wandsteckdose 16A, 5p, 400V, 6h, IP44, Schraubanschluss;PCE.115-6;PCE;115-6;;PCE;1;stk;;;;115-6;Stecker;400 V;16 A;;;;;;;;;
+CEE-Stecker SHARK 32A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.025-6;PCE;025-6;;PCE;1;stk;;;;025-6;Stecker;400 V;32 A;;;;;;;;;
+CEE-Stecker SHARK TT 32A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.025-6tt;PCE;025-6tt;;PCE;1;stk;;;;025-6tt;Stecker;400 V;32 A;;;;;;;;;
+CEE-Kupplung SHARK 32A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.225-6;PCE;225-6;;PCE;1;stk;;;;225-6;Stecker;400 V;32 A;;;;;;;;;
+CEE-Kupplung SHARK TT 32A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.225-6tt;PCE;225-6tt;;PCE;1;stk;;;;225-6tt;Stecker;400 V;32 A;;;;;;;;;
+CEE-Wandsteckdose 32A, 5p, 400V, 6h, IP44, Schraubanschluss;PCE.125-6;PCE;125-6;;PCE;1;stk;;;;125-6;Stecker;400 V;32 A;;;;;;;;;
+CEE-Stecker POWER TWIST 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.035-6;PCE;035-6;;PCE;1;stk;;;;035-6;Stecker;400 V;63 A;;;;;;;;;
+CEE-Kupplung POWER TWIST 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.235-6;PCE;235-6;;PCE;1;stk;;;;235-6;Stecker;400 V;63 A;;;;;;;;;
+CEE-Wandsteckdose 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.135-6;PCE;135-6;;PCE;1;stk;;;;135-6;Stecker;400 V;63 A;;;;;;;;;
+CEE-Stecker POWER TWIST 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.045-6;PCE;045-6;;PCE;1;stk;;;;045-6;Stecker;400 V;125 A;;;;;;;;;
+CEE-Kupplung POWER TWIST 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.245-6;PCE;245-6;;PCE;1;stk;;;;245-6;Stecker;400 V;125 A;;;;;;;;;
+CEE-Wandsteckdose 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.145-6;PCE;145-6;;PCE;1;stk;;;;145-6;Stecker;400 V;125 A;;;;;;;;;

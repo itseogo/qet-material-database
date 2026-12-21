@@ -1,11 +1,11 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-PULS DIMENSION CS5.241 Netzteil 1-phasig 24V DC 5A 120W;PULS.CS5.241;PULS;CS5.241;;;1;pcs;Netzteil;;;CS5.241;Power Supplies;24V DC;5A;;;32;124;117;;;
-PULS DIMENSION CS10.241 Netzteil 1-phasig 24V DC 10A 240W;PULS.CS10.241;PULS;CS10.241;;;1;pcs;Netzteil;;;CS10.241;Power Supplies;24V DC;10A;;;60;124;117;;;
-PULS DIMENSION CP5.241 Netzteil 1-phasig 24V DC 5A 120W;PULS.CP5.241;PULS;CP5.241;;;1;pcs;Netzteil;;;CP5.241;Power Supplies;24V DC;5A;;;32;124;102;;;
-PULS DIMENSION CP10.241 Netzteil 1-phasig 24V DC 10A 240W;PULS.CP10.241;PULS;CP10.241;;;1;pcs;Netzteil;;;CP10.241;Power Supplies;24V DC;10A;;;39;124;117;;;
-PULS DIMENSION CP20.241 Netzteil 1-phasig 24V DC 20A 480W;PULS.CP20.241;PULS;CP20.241;;;1;pcs;Netzteil;;;CP20.241;Power Supplies;24V DC;20A;;;48;124;127;;;
-PULS DIMENSION QS10.241 Netzteil 1-phasig 24V DC 10A 240W;PULS.QS10.241;PULS;QS10.241;;;1;pcs;Netzteil;;;QS10.241;Power Supplies;24V DC;10A;;;60;124;117;;;
-PULS DIMENSION QS20.241 Netzteil 1-phasig 24V DC 20A 480W;PULS.QS20.241;PULS;QS20.241;;;1;pcs;Netzteil;;;QS20.241;Power Supplies;24V DC;20A;;;82;124;127;;;
-PULS DIMENSION QT20.241 Netzteil 3-phasig 24V DC 20A 480W;PULS.QT20.241;PULS;QT20.241;;;1;pcs;Netzteil;;;QT20.241;Power Supplies;24V DC;20A;;;65;124;127;;;
-PULS DIMENSION QT40.241 Netzteil 3-phasig 24V DC 40A 960W;PULS.QT40.241;PULS;QT40.241;;;1;pcs;Netzteil;;;QT40.241;Power Supplies;24V DC;40A;;;110;124;127;;;
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+PULS DIMENSION CS5.241 Netzteil 1-phasig 24V DC 5A 120W;PULS.CS5.241;PULS;CS5.241;;;1;pcs;Netzteil;;;CS5.241;Power Supplies;24V DC;5A;;;32;124;117;;;;
+PULS DIMENSION CS10.241 Netzteil 1-phasig 24V DC 10A 240W;PULS.CS10.241;PULS;CS10.241;;;1;pcs;Netzteil;;;CS10.241;Power Supplies;24V DC;10A;;;60;124;117;;;;
+PULS DIMENSION CP5.241 Netzteil 1-phasig 24V DC 5A 120W;PULS.CP5.241;PULS;CP5.241;;;1;pcs;Netzteil;;;CP5.241;Power Supplies;24V DC;5A;;;32;124;102;;;;
+PULS DIMENSION CP10.241 Netzteil 1-phasig 24V DC 10A 240W;PULS.CP10.241;PULS;CP10.241;;;1;pcs;Netzteil;;;CP10.241;Power Supplies;24V DC;10A;;;39;124;117;;;;
+PULS DIMENSION CP20.241 Netzteil 1-phasig 24V DC 20A 480W;PULS.CP20.241;PULS;CP20.241;;;1;pcs;Netzteil;;;CP20.241;Power Supplies;24V DC;20A;;;48;124;127;;;;
+PULS DIMENSION QS10.241 Netzteil 1-phasig 24V DC 10A 240W;PULS.QS10.241;PULS;QS10.241;;;1;pcs;Netzteil;;;QS10.241;Power Supplies;24V DC;10A;;;60;124;117;;;;
+PULS DIMENSION QS20.241 Netzteil 1-phasig 24V DC 20A 480W;PULS.QS20.241;PULS;QS20.241;;;1;pcs;Netzteil;;;QS20.241;Power Supplies;24V DC;20A;;;82;124;127;;;;
+PULS DIMENSION QT20.241 Netzteil 3-phasig 24V DC 20A 480W;PULS.QT20.241;PULS;QT20.241;;;1;pcs;Netzteil;;;QT20.241;Power Supplies;24V DC;20A;;;65;124;127;;;;
+PULS DIMENSION QT40.241 Netzteil 3-phasig 24V DC 40A 960W;PULS.QT40.241;PULS;QT40.241;;;1;pcs;Netzteil;;;QT40.241;Power Supplies;24V DC;40A;;;110;124;127;;;;

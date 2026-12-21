@@ -1,15 +1,15 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-UNITRONIC LiYCY 2x0,25;LAPP.0034402;Lapp;0034402;;;1;m;;;;;Cable;500V;;;;4,5;;;;2;WH,BN
-UNITRONIC LiYCY 3x0,25;LAPP.0034403;Lapp;0034403;;;1;m;;;;;Cable;500V;;;;4,7;;;;3;WH,BN,GN
-UNITRONIC LiYCY 4x0,25;LAPP.0034404;Lapp;0034404;;;1;m;;;;;Cable;500V;;;;5,0;;;;4;WH,BN,GN,YE
-UNITRONIC LiYCY 6x0,25;LAPP.0034406;Lapp;0034406;;;1;m;;;;;Cable;500V;;;;6,0;;;;6;WH,BN,GN,YE,GY,PK
-UNITRONIC LiYCY 8x0,25;LAPP.0034408;Lapp;0034408;;;1;m;;;;;Cable;500V;;;;7,1;;;;8;WH,BN,GN,YE,GY,PK,BU,RD
-UNITRONIC LiYCY 2x0,5;LAPP.0034602;Lapp;0034602;;;1;m;;;;;Cable;500V;;;;5,6;;;;2;WH,BN
-UNITRONIC LiYCY 3x0,5;LAPP.0034603;Lapp;0034603;;;1;m;;;;;Cable;500V;;;;5,9;;;;3;WH,BN,GN
-UNITRONIC LiYCY 4x0,5;LAPP.0034604;Lapp;0034604;;;1;m;;;;;Cable;500V;;;;6,3;;;;4;WH,BN,GN,YE
-UNITRONIC LiYCY 5x0,5;LAPP.0034605;Lapp;0034605;;;1;m;;;;;Cable;500V;;;;7,0;;;;5;WH,BN,GN,YE,GY
-UNITRONIC LiYCY 7x0,5;LAPP.0034607;Lapp;0034607;;;1;m;;;;;Cable;500V;;;;7,6;;;;7;WH,BN,GN,YE,GY,PK,BU
-UNITRONIC LiYCY 12x0,5;LAPP.0034612;Lapp;0034612;;;1;m;;;;;Cable;500V;;;;9,6;;;;12;WH,BN,GN,YE,GY,PK,BU,RD,BK,VT,GYPK,RDBU
-UNITRONIC LiYCY 2x0,75;LAPP.0034702;Lapp;0034702;;;1;m;;;;;Cable;500V;;;;6,0;;;;2;WH,BN
-UNITRONIC LiYCY 4x0,75;LAPP.0034704;Lapp;0034704;;;1;m;;;;;Cable;500V;;;;7,0;;;;4;WH,BN,GN,YE
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+UNITRONIC LiYCY 2x0,25;LAPP.0034402;Lapp;0034402;;;1;m;;;;;Cable;500V;;;;4,5;;;;2;WH,BN;
+UNITRONIC LiYCY 3x0,25;LAPP.0034403;Lapp;0034403;;;1;m;;;;;Cable;500V;;;;4,7;;;;3;WH,BN,GN;
+UNITRONIC LiYCY 4x0,25;LAPP.0034404;Lapp;0034404;;;1;m;;;;;Cable;500V;;;;5,0;;;;4;WH,BN,GN,YE;
+UNITRONIC LiYCY 6x0,25;LAPP.0034406;Lapp;0034406;;;1;m;;;;;Cable;500V;;;;6,0;;;;6;WH,BN,GN,YE,GY,PK;
+UNITRONIC LiYCY 8x0,25;LAPP.0034408;Lapp;0034408;;;1;m;;;;;Cable;500V;;;;7,1;;;;8;WH,BN,GN,YE,GY,PK,BU,RD;
+UNITRONIC LiYCY 2x0,5;LAPP.0034602;Lapp;0034602;;;1;m;;;;;Cable;500V;;;;5,6;;;;2;WH,BN;
+UNITRONIC LiYCY 3x0,5;LAPP.0034603;Lapp;0034603;;;1;m;;;;;Cable;500V;;;;5,9;;;;3;WH,BN,GN;
+UNITRONIC LiYCY 4x0,5;LAPP.0034604;Lapp;0034604;;;1;m;;;;;Cable;500V;;;;6,3;;;;4;WH,BN,GN,YE;
+UNITRONIC LiYCY 5x0,5;LAPP.0034605;Lapp;0034605;;;1;m;;;;;Cable;500V;;;;7,0;;;;5;WH,BN,GN,YE,GY;
+UNITRONIC LiYCY 7x0,5;LAPP.0034607;Lapp;0034607;;;1;m;;;;;Cable;500V;;;;7,6;;;;7;WH,BN,GN,YE,GY,PK,BU;
+UNITRONIC LiYCY 12x0,5;LAPP.0034612;Lapp;0034612;;;1;m;;;;;Cable;500V;;;;9,6;;;;12;WH,BN,GN,YE,GY,PK,BU,RD,BK,VT,GYPK,RDBU;
+UNITRONIC LiYCY 2x0,75;LAPP.0034702;Lapp;0034702;;;1;m;;;;;Cable;500V;;;;6,0;;;;2;WH,BN;
+UNITRONIC LiYCY 4x0,75;LAPP.0034704;Lapp;0034704;;;1;m;;;;;Cable;500V;;;;7,0;;;;4;WH,BN,GN,YE;

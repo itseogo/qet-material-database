@@ -15,8 +15,8 @@ Generates (English, with English headers, categories such as 'Cable', and 'pcs')
   - en/<EnglishCategory>/<EnglishCategory>_all.csv
   - qet_material_list_en.csv
 
-Also validates column counts (23 columns), unique article numbers, and
-complete German -> English category mappings.
+Also validates column counts (24 columns, including EAN), GTIN/EAN check digits,
+unique article numbers, and complete German -> English category mappings.
 """
 
 from pathlib import Path
@@ -28,18 +28,19 @@ DATA_DIR = REPO_ROOT / "data"
 EN_DIR = REPO_ROOT / "en"
 
 HEADER_LINES_DE = [
-    "Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben",
-    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors",
+    "Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN",
+    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN",
 ]
 
 HEADER_LINES_EN = [
-    "Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors",
-    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors",
+    "Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN",
+    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN",
 ]
 
-EXPECTED_COLS = 23
+EXPECTED_COLS = 24
 COL_UNITY = 7
 COL_CATEGORY = 12
+COL_EAN = 23
 
 DIR_TO_EN = {
     "Gebaeudeinstallation": "Building_Installation",
@@ -89,6 +90,17 @@ UNITY_TO_EN = {
 }
 
 
+def is_valid_ean(ean: str) -> bool:
+    if not ean.isdigit() or len(ean) not in (8, 13):
+        return False
+    digits = [int(ch) for ch in ean]
+    if len(digits) == 13:
+        total = sum(d * (1 if i % 2 == 0 else 3) for i, d in enumerate(digits[:-1]))
+    else:
+        total = sum(d * (3 if i % 2 == 0 else 1) for i, d in enumerate(digits[:-1]))
+    return (10 - (total % 10)) % 10 == digits[-1]
+
+
 def read_series_rows(path: Path) -> list[str]:
     lines = path.read_text(encoding="utf-8").splitlines()
     if len(lines) < 2:
@@ -100,6 +112,9 @@ def read_series_rows(path: Path) -> list[str]:
         cols = line.split(";")
         if len(cols) != EXPECTED_COLS:
             raise ValueError(f"{path}:{lineno}: expected {EXPECTED_COLS} columns, found {len(cols)}")
+        ean = cols[COL_EAN].strip()
+        if ean and not is_valid_ean(ean):
+            raise ValueError(f"{path}:{lineno}: invalid EAN/GTIN check digit: {ean!r}")
         rows.append(line)
     return rows
 

@@ -1,8 +1,8 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Doppelstock-Durchgangsklemme L/L, 2,5 mm², grau;WAGO.2002-2201;Wago;2002-2201;;Wago;1;pcs;;;;2002-2201;Terminals;500 V;24 A;;;5,2;69,7;51,7;;;
-Doppelstock-Durchgangsklemme N/N, 2,5 mm², blau;WAGO.2002-2204;Wago;2002-2204;;Wago;1;pcs;;;;2002-2204;Terminals;500 V;24 A;;;5,2;69,7;51,7;;;
-Doppelstock-Schutzleiterklemme (PE), 2,5 mm², grün-gelb;WAGO.2002-2207;Wago;2002-2207;;Wago;1;pcs;;;;2002-2207;Terminals;;;;;5,2;69,7;51,7;;;
-Doppelstock-Durchgangsklemme L/L mit Beschriftungsträger, 2,5 mm², grau;WAGO.2002-2231;Wago;2002-2231;;Wago;1;pcs;;;;2002-2231;Terminals;500 V;24 A;;;5,2;69,7;61,8;;;
-Dreistock-Durchgangsklemme L/L/L, 2,5 mm², grau;WAGO.2002-3201;Wago;2002-3201;;Wago;1;pcs;;;;2002-3201;Terminals;500 V;24 A;;;5,2;93,3;69,5;;;
-Dreistock-Schutzleiterklemme (PE), 2,5 mm², grün-gelb;WAGO.2002-3207;Wago;2002-3207;;Wago;1;pcs;;;;2002-3207;Terminals;;;;;5,2;93,3;69,5;;;
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Doppelstock-Durchgangsklemme L/L, 2,5 mm², grau;WAGO.2002-2201;Wago;2002-2201;;Wago;1;pcs;;;;2002-2201;Terminals;500 V;24 A;;;5,2;69,7;51,7;;;;
+Doppelstock-Durchgangsklemme N/N, 2,5 mm², blau;WAGO.2002-2204;Wago;2002-2204;;Wago;1;pcs;;;;2002-2204;Terminals;500 V;24 A;;;5,2;69,7;51,7;;;;
+Doppelstock-Schutzleiterklemme (PE), 2,5 mm², grün-gelb;WAGO.2002-2207;Wago;2002-2207;;Wago;1;pcs;;;;2002-2207;Terminals;;;;;5,2;69,7;51,7;;;;
+Doppelstock-Durchgangsklemme L/L mit Beschriftungsträger, 2,5 mm², grau;WAGO.2002-2231;Wago;2002-2231;;Wago;1;pcs;;;;2002-2231;Terminals;500 V;24 A;;;5,2;69,7;61,8;;;;
+Dreistock-Durchgangsklemme L/L/L, 2,5 mm², grau;WAGO.2002-3201;Wago;2002-3201;;Wago;1;pcs;;;;2002-3201;Terminals;500 V;24 A;;;5,2;93,3;69,5;;;;
+Dreistock-Schutzleiterklemme (PE), 2,5 mm², grün-gelb;WAGO.2002-3207;Wago;2002-3207;;Wago;1;pcs;;;;2002-3207;Terminals;;;;;5,2;93,3;69,5;;;;

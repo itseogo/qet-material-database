@@ -1,19 +1,19 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-WAGO 852-111 Industrial ECO Switch 5-Port 100BASE-TX;WAGO.852-111;Wago;852-111;;;1;stk;Ethernet-Switch;;;852-111;SPS;24V DC;;;;23.4;73.8;109.2;;;
-WAGO 852-112 Industrial ECO Switch 8-Port 100BASE-TX;WAGO.852-112;Wago;852-112;;;1;stk;Ethernet-Switch;;;852-112;SPS;24V DC;;;;109.2;73.8;24;;;
-WAGO 852-1102 Industrial Switch 8-Port 1000BASE-T Gigabit;WAGO.852-1102;Wago;852-1102;;;1;stk;Ethernet-Switch;;;852-1102;SPS;24V DC;;;;50;116;105;;;
-WAGO 852-1305 Industrial Managed Switch 8x Gigabit RJ45 + 4x SFP;WAGO.852-1305;Wago;852-1305;;;1;stk;Ethernet-Switch;;;852-1305;SPS;24V DC;;;;50;162;120;;;
-WAGO 750-8212 Controller PFC200 G2 2x Ethernet RS-232/485;WAGO.750-8212;Wago;750-8212;;;1;stk;SPS CPU;;;750-8212;SPS;24V DC;;;;71.5;100;71.9;;;
-WAGO 750-8210 Controller PFC200 G2 4x Ethernet;WAGO.750-8210;Wago;750-8210;;;1;stk;SPS CPU;;;750-8210;SPS;24V DC;;;;71.5;100;71.9;;;
-WAGO 751-9301 Compact Controller 100 8DI 4DO 2AI 2AO 2PT1000 REG;WAGO.751-9301;Wago;751-9301;;;1;stk;SPS CPU;;;751-9301;SPS;24V DC;;;;108;90;55;;;
-WAGO 750-375 Feldbuskoppler PROFINET IO Advanced G3;WAGO.750-375;Wago;750-375;;;1;stk;Feldbuskoppler;;;750-375;SPS;24V DC;;;;62;100;65;;;
-WAGO 750-430 8-Kanal Digitaleingangsklemme 24V DC 3ms;WAGO.750-430;Wago;750-430;;;1;stk;SPS Eingangsmodul;;;750-430;SPS;24V DC;;;;12;100;67.8;;;
-WAGO 750-1405 16-Kanal Digitaleingangsklemme 24V DC 3ms;WAGO.750-1405;Wago;750-1405;;;1;stk;SPS Eingangsmodul;;;750-1405;SPS;24V DC;;;;12;100;69;;;
-WAGO 750-530 8-Kanal Digitalausgangsklemme 24V DC 0,5A;WAGO.750-530;Wago;750-530;;;1;stk;SPS Ausgangsmodul;;;750-530;SPS;24V DC;;;;12;100;67.8;;;
-WAGO 750-1504 16-Kanal Digitalausgangsklemme 24V DC 0,5A;WAGO.750-1504;Wago;750-1504;;;1;stk;SPS Ausgangsmodul;;;750-1504;SPS;24V DC;;;;12;100;69;;;
-WAGO 750-455 4-Kanal Analogeingangsklemme 4-20mA;WAGO.750-455;Wago;750-455;;;1;stk;SPS Analogmodul;;;750-455;SPS;24V DC;;;;12;100;69.8;;;
-WAGO 750-555 4-Kanal Analogausgangsklemme 4-20mA;WAGO.750-555;Wago;750-555;;;1;stk;SPS Analogmodul;;;750-555;SPS;24V DC;;;;12;100;69.8;;;
-WAGO 750-461 2-Kanal Analogeingangsklemme RTD Pt100;WAGO.750-461;Wago;750-461;;;1;stk;SPS Temperaturmodul;;;750-461;SPS;24V DC;;;;12;100;69.8;;;
-WAGO 750-602 Potenzialeinspeiseklemme 24V DC;WAGO.750-602;Wago;750-602;;;1;stk;SPS-Einspeisung;;;750-602;SPS;24V DC;;;;12;100;69.8;;;
-WAGO 750-600 Endklemme Bus-Endmodul;WAGO.750-600;Wago;750-600;;;1;stk;SPS-Zubehör;;;750-600;SPS;24V DC;;;;12;100;69.8;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+WAGO 852-111 Industrial ECO Switch 5-Port 100BASE-TX;WAGO.852-111;Wago;852-111;;;1;stk;Ethernet-Switch;;;852-111;SPS;24V DC;;;;23.4;73.8;109.2;;;;
+WAGO 852-112 Industrial ECO Switch 8-Port 100BASE-TX;WAGO.852-112;Wago;852-112;;;1;stk;Ethernet-Switch;;;852-112;SPS;24V DC;;;;109.2;73.8;24;;;;
+WAGO 852-1102 Industrial Switch 8-Port 1000BASE-T Gigabit;WAGO.852-1102;Wago;852-1102;;;1;stk;Ethernet-Switch;;;852-1102;SPS;24V DC;;;;50;116;105;;;;
+WAGO 852-1305 Industrial Managed Switch 8x Gigabit RJ45 + 4x SFP;WAGO.852-1305;Wago;852-1305;;;1;stk;Ethernet-Switch;;;852-1305;SPS;24V DC;;;;50;162;120;;;;
+WAGO 750-8212 Controller PFC200 G2 2x Ethernet RS-232/485;WAGO.750-8212;Wago;750-8212;;;1;stk;SPS CPU;;;750-8212;SPS;24V DC;;;;71.5;100;71.9;;;;
+WAGO 750-8210 Controller PFC200 G2 4x Ethernet;WAGO.750-8210;Wago;750-8210;;;1;stk;SPS CPU;;;750-8210;SPS;24V DC;;;;71.5;100;71.9;;;;
+WAGO 751-9301 Compact Controller 100 8DI 4DO 2AI 2AO 2PT1000 REG;WAGO.751-9301;Wago;751-9301;;;1;stk;SPS CPU;;;751-9301;SPS;24V DC;;;;108;90;55;;;;
+WAGO 750-375 Feldbuskoppler PROFINET IO Advanced G3;WAGO.750-375;Wago;750-375;;;1;stk;Feldbuskoppler;;;750-375;SPS;24V DC;;;;62;100;65;;;;
+WAGO 750-430 8-Kanal Digitaleingangsklemme 24V DC 3ms;WAGO.750-430;Wago;750-430;;;1;stk;SPS Eingangsmodul;;;750-430;SPS;24V DC;;;;12;100;67.8;;;;
+WAGO 750-1405 16-Kanal Digitaleingangsklemme 24V DC 3ms;WAGO.750-1405;Wago;750-1405;;;1;stk;SPS Eingangsmodul;;;750-1405;SPS;24V DC;;;;12;100;69;;;;
+WAGO 750-530 8-Kanal Digitalausgangsklemme 24V DC 0,5A;WAGO.750-530;Wago;750-530;;;1;stk;SPS Ausgangsmodul;;;750-530;SPS;24V DC;;;;12;100;67.8;;;;
+WAGO 750-1504 16-Kanal Digitalausgangsklemme 24V DC 0,5A;WAGO.750-1504;Wago;750-1504;;;1;stk;SPS Ausgangsmodul;;;750-1504;SPS;24V DC;;;;12;100;69;;;;
+WAGO 750-455 4-Kanal Analogeingangsklemme 4-20mA;WAGO.750-455;Wago;750-455;;;1;stk;SPS Analogmodul;;;750-455;SPS;24V DC;;;;12;100;69.8;;;;
+WAGO 750-555 4-Kanal Analogausgangsklemme 4-20mA;WAGO.750-555;Wago;750-555;;;1;stk;SPS Analogmodul;;;750-555;SPS;24V DC;;;;12;100;69.8;;;;
+WAGO 750-461 2-Kanal Analogeingangsklemme RTD Pt100;WAGO.750-461;Wago;750-461;;;1;stk;SPS Temperaturmodul;;;750-461;SPS;24V DC;;;;12;100;69.8;;;;
+WAGO 750-602 Potenzialeinspeiseklemme 24V DC;WAGO.750-602;Wago;750-602;;;1;stk;SPS-Einspeisung;;;750-602;SPS;24V DC;;;;12;100;69.8;;;;
+WAGO 750-600 Endklemme Bus-Endmodul;WAGO.750-600;Wago;750-600;;;1;stk;SPS-Zubehör;;;750-600;SPS;24V DC;;;;12;100;69.8;;;;

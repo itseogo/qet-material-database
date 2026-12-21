@@ -1,10 +1,10 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Isolierter Trennverstärker / Repeater PR 3103, 0/4-20mA / 0-10V, 24V DC, 6mm;PRE.3103;PR electronics;3103;;PR electronics;1;pcs;;;;PR 3103;Signal Conditioners;24 V DC;;;;6,1;113;115;;;
-Isolierter Messumformer PR 3104, analoge Normsignale, 24V DC, 6mm;PRE.3104;PR electronics;3104;;PR electronics;1;pcs;;;;PR 3104;Signal Conditioners;24 V DC;;;;6,1;113;115;;;
-Isolierter Speisetrenner / Signalverdoppler PR 3109, 1 Ein- / 2 Ausgänge, 24V DC, 6mm;PRE.3109;PR electronics;3109;;PR electronics;1;pcs;;;;PR 3109;Signal Conditioners;24 V DC;;;;6,1;113;115;;;
-Universal-Messumformer PR 3114, RTD/TC/Ohm/mA/V, 24V DC, 6mm;PRE.3114;PR electronics;3114;;PR electronics;1;pcs;;;;PR 3114;Signal Conditioners;24 V DC;;;;6,1;113;115;;;
-Universal-Trennverstärker uni-/bipolar PR 4104, 21,6-253V AC / 19,2-300V DC;PRE.4104;PR electronics;4104;;PR electronics;1;pcs;;;;PR 4104;Signal Conditioners;21,6-253 V AC/DC;;;;23,5;109;104;;;
-Universal-Messumformer PR 4114, RTD/TC/Ohm/mA/V, 21,6-253V AC / 19,2-300V DC;PRE.4114;PR electronics;4114;;PR electronics;1;pcs;;;;PR 4114;Signal Conditioners;21,6-253 V AC/DC;;;;23,5;109;104;;;
-Universal-Messumformer mit Relaisausgang PR 4116, 21,6-253V AC / 19,2-300V DC;PRE.4116;PR electronics;4116;;PR electronics;1;pcs;;;;PR 4116;Signal Conditioners;21,6-253 V AC/DC;;;;23,5;109;104;;;
-Universal-Grenzwertschalter PR 4131, 2 Relaisausgänge, 21,6-253V AC / 19,2-300V DC;PRE.4131;PR electronics;4131;;PR electronics;1;pcs;;;;PR 4131;Signal Conditioners;21,6-253 V AC/DC;;;;23,5;109;104;;;
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Isolierter Trennverstärker / Repeater PR 3103, 0/4-20mA / 0-10V, 24V DC, 6mm;PRE.3103;PR electronics;3103;;PR electronics;1;pcs;;;;PR 3103;Signal Conditioners;24 V DC;;;;6,1;113;115;;;;
+Isolierter Messumformer PR 3104, analoge Normsignale, 24V DC, 6mm;PRE.3104;PR electronics;3104;;PR electronics;1;pcs;;;;PR 3104;Signal Conditioners;24 V DC;;;;6,1;113;115;;;;
+Isolierter Speisetrenner / Signalverdoppler PR 3109, 1 Ein- / 2 Ausgänge, 24V DC, 6mm;PRE.3109;PR electronics;3109;;PR electronics;1;pcs;;;;PR 3109;Signal Conditioners;24 V DC;;;;6,1;113;115;;;;
+Universal-Messumformer PR 3114, RTD/TC/Ohm/mA/V, 24V DC, 6mm;PRE.3114;PR electronics;3114;;PR electronics;1;pcs;;;;PR 3114;Signal Conditioners;24 V DC;;;;6,1;113;115;;;;
+Universal-Trennverstärker uni-/bipolar PR 4104, 21,6-253V AC / 19,2-300V DC;PRE.4104;PR electronics;4104;;PR electronics;1;pcs;;;;PR 4104;Signal Conditioners;21,6-253 V AC/DC;;;;23,5;109;104;;;;
+Universal-Messumformer PR 4114, RTD/TC/Ohm/mA/V, 21,6-253V AC / 19,2-300V DC;PRE.4114;PR electronics;4114;;PR electronics;1;pcs;;;;PR 4114;Signal Conditioners;21,6-253 V AC/DC;;;;23,5;109;104;;;;
+Universal-Messumformer mit Relaisausgang PR 4116, 21,6-253V AC / 19,2-300V DC;PRE.4116;PR electronics;4116;;PR electronics;1;pcs;;;;PR 4116;Signal Conditioners;21,6-253 V AC/DC;;;;23,5;109;104;;;;
+Universal-Grenzwertschalter PR 4131, 2 Relaisausgänge, 21,6-253V AC / 19,2-300V DC;PRE.4131;PR electronics;4131;;PR electronics;1;pcs;;;;PR 4131;Signal Conditioners;21,6-253 V AC/DC;;;;23,5;109;104;;;;

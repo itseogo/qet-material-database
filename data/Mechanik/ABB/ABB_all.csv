@@ -1,14 +1,14 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-ABB Striebel & John ComfortLine A Wandschrank 1-feldrig 1100x300x215mm IP44 SKII;ABB.2CPX052030R9999;ABB;2CPX052030R9999;;;1;stk;Zählerschrank;;;A17;Mechanik;;;;;300;1100;215;;;
-ABB Striebel & John ComfortLine A Wandschrank 2-feldrig 1100x550x215mm IP44 SKII;ABB.2CPX052031R9999;ABB;2CPX052031R9999;;;1;stk;Zählerschrank;;;A27;Mechanik;;;;;550;1100;215;;;
-ABB Striebel & John ComfortLine A Wandschrank 3-feldrig 1100x800x215mm IP44 SKII;ABB.2CPX052032R9999;ABB;2CPX052032R9999;;;1;stk;Zählerschrank;;;A37;Mechanik;;;;;800;1100;215;;;
-ABB Striebel & John ComfortLine A Wandschrank 4-feldrig 1100x1050x215mm IP44 SKII;ABB.2CPX052033R9999;ABB;2CPX052033R9999;;;1;stk;Zählerschrank;;;A47;Mechanik;;;;;1050;1100;215;;;
-ABB Striebel & John ComfortLine A Wandschrank 2-feldrig 1400x550x215mm IP44 SKII;ABB.2CPX052041R9999;ABB;2CPX052041R9999;;;1;stk;Zählerschrank;;;A29;Mechanik;;;;;550;1400;215;;;
-ABB Striebel & John ComfortLine A Wandschrank 3-feldrig 1400x800x215mm IP44 SKII;ABB.2CPX052042R9999;ABB;2CPX052042R9999;;;1;stk;Zählerschrank;;;A39;Mechanik;;;;;800;1400;215;;;
-ABB Striebel & John ComfortLine A Wandschrank 4-feldrig 1400x1050x215mm IP44 SKII;ABB.2CPX052043R9999;ABB;2CPX052043R9999;;;1;stk;Zählerschrank;;;A49;Mechanik;;;;;1050;1400;215;;;
-ABB Striebel & John UK600 Unterputz-Kleinverteiler 1-reihig 12PLE IP30 mit Tür;ABB.2CPX077840R9999;ABB;2CPX077840R9999;;;1;stk;Kleinverteiler UP;;;UK612E3;Mechanik;;;;;384;372;97;;;
-ABB Striebel & John UK600 Unterputz-Kleinverteiler 2-reihig 24PLE IP30 mit Tür;ABB.2CPX077841R9999;ABB;2CPX077841R9999;;;1;stk;Kleinverteiler UP;;;UK624E3;Mechanik;;;;;384;497;97;;;
-ABB Striebel & John UK600 Unterputz-Kleinverteiler 3-reihig 36PLE IP30 mit Tür;ABB.2CPX077842R9999;ABB;2CPX077842R9999;;;1;stk;Kleinverteiler UP;;;UK636E3;Mechanik;;;;;384;622;97;;;
-ABB Striebel & John UK600 Unterputz-Kleinverteiler 4-reihig 48PLE IP30 mit Tür;ABB.2CPX077843R9999;ABB;2CPX077843R9999;;;1;stk;Kleinverteiler UP;;;UK648E3;Mechanik;;;;;384;747;97;;;
-ABB Striebel & John UK600 Unterputz-Kleinverteiler 5-reihig 60PLE IP30 mit Tür;ABB.2CPX077844R9999;ABB;2CPX077844R9999;;;1;stk;Kleinverteiler UP;;;UK660E3;Mechanik;;;;;384;872;97;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+ABB Striebel & John ComfortLine A Wandschrank 1-feldrig 1100x300x215mm IP44 SKII;ABB.2CPX052030R9999;ABB;2CPX052030R9999;;;1;stk;Zählerschrank;;;A17;Mechanik;;;;;300;1100;215;;;;
+ABB Striebel & John ComfortLine A Wandschrank 2-feldrig 1100x550x215mm IP44 SKII;ABB.2CPX052031R9999;ABB;2CPX052031R9999;;;1;stk;Zählerschrank;;;A27;Mechanik;;;;;550;1100;215;;;;
+ABB Striebel & John ComfortLine A Wandschrank 3-feldrig 1100x800x215mm IP44 SKII;ABB.2CPX052032R9999;ABB;2CPX052032R9999;;;1;stk;Zählerschrank;;;A37;Mechanik;;;;;800;1100;215;;;;
+ABB Striebel & John ComfortLine A Wandschrank 4-feldrig 1100x1050x215mm IP44 SKII;ABB.2CPX052033R9999;ABB;2CPX052033R9999;;;1;stk;Zählerschrank;;;A47;Mechanik;;;;;1050;1100;215;;;;
+ABB Striebel & John ComfortLine A Wandschrank 2-feldrig 1400x550x215mm IP44 SKII;ABB.2CPX052041R9999;ABB;2CPX052041R9999;;;1;stk;Zählerschrank;;;A29;Mechanik;;;;;550;1400;215;;;;
+ABB Striebel & John ComfortLine A Wandschrank 3-feldrig 1400x800x215mm IP44 SKII;ABB.2CPX052042R9999;ABB;2CPX052042R9999;;;1;stk;Zählerschrank;;;A39;Mechanik;;;;;800;1400;215;;;;
+ABB Striebel & John ComfortLine A Wandschrank 4-feldrig 1400x1050x215mm IP44 SKII;ABB.2CPX052043R9999;ABB;2CPX052043R9999;;;1;stk;Zählerschrank;;;A49;Mechanik;;;;;1050;1400;215;;;;
+ABB Striebel & John UK600 Unterputz-Kleinverteiler 1-reihig 12PLE IP30 mit Tür;ABB.2CPX077840R9999;ABB;2CPX077840R9999;;;1;stk;Kleinverteiler UP;;;UK612E3;Mechanik;;;;;384;372;97;;;;
+ABB Striebel & John UK600 Unterputz-Kleinverteiler 2-reihig 24PLE IP30 mit Tür;ABB.2CPX077841R9999;ABB;2CPX077841R9999;;;1;stk;Kleinverteiler UP;;;UK624E3;Mechanik;;;;;384;497;97;;;;
+ABB Striebel & John UK600 Unterputz-Kleinverteiler 3-reihig 36PLE IP30 mit Tür;ABB.2CPX077842R9999;ABB;2CPX077842R9999;;;1;stk;Kleinverteiler UP;;;UK636E3;Mechanik;;;;;384;622;97;;;;
+ABB Striebel & John UK600 Unterputz-Kleinverteiler 4-reihig 48PLE IP30 mit Tür;ABB.2CPX077843R9999;ABB;2CPX077843R9999;;;1;stk;Kleinverteiler UP;;;UK648E3;Mechanik;;;;;384;747;97;;;;
+ABB Striebel & John UK600 Unterputz-Kleinverteiler 5-reihig 60PLE IP30 mit Tür;ABB.2CPX077844R9999;ABB;2CPX077844R9999;;;1;stk;Kleinverteiler UP;;;UK660E3;Mechanik;;;;;384;872;97;;;;

@@ -1,12 +1,12 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Huawei SUN2000-6KTL-M1 3-phasiger Hybrid-Wechselrichter 6kW;HUA.SUN2000-6KTL-M1;Huawei;SUN2000-6KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-6KTL-M1;Photovoltaik;400V AC;;;;;;;;;
-Huawei SUN2000-8KTL-M1 3-phasiger Hybrid-Wechselrichter 8kW;HUA.SUN2000-8KTL-M1;Huawei;SUN2000-8KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-8KTL-M1;Photovoltaik;400V AC;;;;;;;;;
-Huawei SUN2000-10KTL-M1 3-phasiger Hybrid-Wechselrichter 10kW;HUA.SUN2000-10KTL-M1;Huawei;SUN2000-10KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-10KTL-M1;Photovoltaik;400V AC;;;;;;;;;
-Huawei SUN2000-15K-MB0 3-phasiger Hybrid-Wechselrichter 15kW;HUA.SUN2000-15K-MB0;Huawei;SUN2000-15K-MB0;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-15K-MB0;Photovoltaik;400V AC;;;;;;;;;
-Huawei SUN2000-20K-MB0 3-phasiger Hybrid-Wechselrichter 20kW;HUA.SUN2000-20K-MB0;Huawei;SUN2000-20K-MB0;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-20K-MB0;Photovoltaik;400V AC;;;;;;;;;
-Huawei SUN2000-30KTL-M3 3-phasiger Gewerbe-Wechselrichter 30kW;HUA.SUN2000-30KTL-M3;Huawei;SUN2000-30KTL-M3;;;1;stk;Wechselrichter;;;SUN2000-30KTL-M3;Photovoltaik;400V AC;;;;;;;;;
-Huawei LUNA2000-5KW-C0 Leistungsmodul (BMS) für LUNA2000-S0 Speicher;HUA.LUNA2000-5KW-C0;Huawei;LUNA2000-5KW-C0;;;1;stk;Batteriesteuerung;;;LUNA2000-5KW-C0;Photovoltaik;;;;;;;;;;
-Huawei LUNA2000-5-E0 Batteriemodul 5kWh Hochvolt LiFePO4 (S0);HUA.LUNA2000-5-E0;Huawei;LUNA2000-5-E0;;;1;stk;Batteriespeicher;;;LUNA2000-5-E0;Photovoltaik;;;;;;;;;;
-Huawei LUNA2000-10KW-C1 Leistungsmodul (BMS) für LUNA2000-S1 Speicher;HUA.LUNA2000-10KW-C1;Huawei;LUNA2000-10KW-C1;;;1;stk;Batteriesteuerung;;;LUNA2000-10KW-C1;Photovoltaik;;;;;;;;;;
-Huawei LUNA2000-7-E1 Batteriemodul 6.9kWh Hochvolt LiFePO4 (S1);HUA.LUNA2000-7-E1;Huawei;LUNA2000-7-E1;;;1;stk;Batteriespeicher;;;LUNA2000-7-E1;Photovoltaik;;;;;;;;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Huawei SUN2000-6KTL-M1 3-phasiger Hybrid-Wechselrichter 6kW;HUA.SUN2000-6KTL-M1;Huawei;SUN2000-6KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-6KTL-M1;Photovoltaik;400V AC;;;;;;;;;;
+Huawei SUN2000-8KTL-M1 3-phasiger Hybrid-Wechselrichter 8kW;HUA.SUN2000-8KTL-M1;Huawei;SUN2000-8KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-8KTL-M1;Photovoltaik;400V AC;;;;;;;;;;
+Huawei SUN2000-10KTL-M1 3-phasiger Hybrid-Wechselrichter 10kW;HUA.SUN2000-10KTL-M1;Huawei;SUN2000-10KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-10KTL-M1;Photovoltaik;400V AC;;;;;;;;;;
+Huawei SUN2000-15K-MB0 3-phasiger Hybrid-Wechselrichter 15kW;HUA.SUN2000-15K-MB0;Huawei;SUN2000-15K-MB0;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-15K-MB0;Photovoltaik;400V AC;;;;;;;;;;
+Huawei SUN2000-20K-MB0 3-phasiger Hybrid-Wechselrichter 20kW;HUA.SUN2000-20K-MB0;Huawei;SUN2000-20K-MB0;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-20K-MB0;Photovoltaik;400V AC;;;;;;;;;;
+Huawei SUN2000-30KTL-M3 3-phasiger Gewerbe-Wechselrichter 30kW;HUA.SUN2000-30KTL-M3;Huawei;SUN2000-30KTL-M3;;;1;stk;Wechselrichter;;;SUN2000-30KTL-M3;Photovoltaik;400V AC;;;;;;;;;;
+Huawei LUNA2000-5KW-C0 Leistungsmodul (BMS) für LUNA2000-S0 Speicher;HUA.LUNA2000-5KW-C0;Huawei;LUNA2000-5KW-C0;;;1;stk;Batteriesteuerung;;;LUNA2000-5KW-C0;Photovoltaik;;;;;;;;;;;
+Huawei LUNA2000-5-E0 Batteriemodul 5kWh Hochvolt LiFePO4 (S0);HUA.LUNA2000-5-E0;Huawei;LUNA2000-5-E0;;;1;stk;Batteriespeicher;;;LUNA2000-5-E0;Photovoltaik;;;;;;;;;;;
+Huawei LUNA2000-10KW-C1 Leistungsmodul (BMS) für LUNA2000-S1 Speicher;HUA.LUNA2000-10KW-C1;Huawei;LUNA2000-10KW-C1;;;1;stk;Batteriesteuerung;;;LUNA2000-10KW-C1;Photovoltaik;;;;;;;;;;;
+Huawei LUNA2000-7-E1 Batteriemodul 6.9kWh Hochvolt LiFePO4 (S1);HUA.LUNA2000-7-E1;Huawei;LUNA2000-7-E1;;;1;stk;Batteriespeicher;;;LUNA2000-7-E1;Photovoltaik;;;;;;;;;;;

@@ -1,13 +1,13 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Hager SH363N Hauptschalter Kompaktschalter REG 3-polig 63A 2,5TE;HAG.SH363N;Hager;SH363N;;;1;stk;Hauptschalter REG;;;SH363N;Schutzeinrichtung;400V AC;63A;;;43.75;77;65;;;
-Hager SBN332 Lasttrennschalter Ausschalter REG 3-polig 32A 2TE;HAG.SBN332;Hager;SBN332;;;1;stk;Hauptschalter REG;;;SBN332;Schutzeinrichtung;400V AC;32A;;;35;83;68;;;
-Hager SBN363 Lasttrennschalter Ausschalter REG 3-polig 63A 3TE;HAG.SBN363;Hager;SBN363;;;1;stk;Hauptschalter REG;;;SBN363;Schutzeinrichtung;400V AC;63A;;;52.5;83;68;;;
-Hager SBN380 Lasttrennschalter Ausschalter REG 3-polig 80A 3TE;HAG.SBN380;Hager;SBN380;;;1;stk;Hauptschalter REG;;;SBN380;Schutzeinrichtung;400V AC;80A;;;52.5;83;68;;;
-Hager SBN390 Lasttrennschalter Ausschalter REG 3-polig 100A 3TE;HAG.SBN390;Hager;SBN390;;;1;stk;Hauptschalter REG;;;SBN390;Schutzeinrichtung;400V AC;100A;;;52.5;83;68;;;
-Hager SBN399 Lasttrennschalter Ausschalter REG 3-polig 125A 3TE;HAG.SBN399;Hager;SBN399;;;1;stk;Hauptschalter REG;;;SBN399;Schutzeinrichtung;400V AC;125A;;;52.5;83;68;;;
-Hager SBN463 Lasttrennschalter Ausschalter REG 4-polig 63A 4TE;HAG.SBN463;Hager;SBN463;;;1;stk;Hauptschalter REG;;;SBN463;Schutzeinrichtung;400V AC;63A;;;70;83;69;;;
-Hager SBN499 Lasttrennschalter Ausschalter REG 4-polig 125A 4TE;HAG.SBN499;Hager;SBN499;;;1;stk;Hauptschalter REG;;;SBN499;Schutzeinrichtung;400V AC;125A;;;70;83;69;;;
-Hager h3 x160 Kompaktleistungsschalter 3-polig 100A 18kA;HAG.HDA100Z;Hager;HDA100Z;;;1;stk;Leistungsschalter;;;HDA100Z;Schutzeinrichtung;400V AC;100A;;;75;130;68;;;
-Hager h3 x160 Kompaktleistungsschalter 3-polig 160A 18kA;HAG.HDA160Z;Hager;HDA160Z;;;1;stk;Leistungsschalter;;;HDA160Z;Schutzeinrichtung;400V AC;160A;;;75;130;68;;;
-Hager h3 x250 Kompaktleistungsschalter 3-polig 250A 40kA;HAG.HNA250H;Hager;HNA250H;;;1;stk;Leistungsschalter;;;HNA250H;Schutzeinrichtung;400V AC;250A;;;105;165;68;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Hager SH363N Hauptschalter Kompaktschalter REG 3-polig 63A 2,5TE;HAG.SH363N;Hager;SH363N;;;1;stk;Hauptschalter REG;;;SH363N;Schutzeinrichtung;400V AC;63A;;;43.75;77;65;;;;
+Hager SBN332 Lasttrennschalter Ausschalter REG 3-polig 32A 2TE;HAG.SBN332;Hager;SBN332;;;1;stk;Hauptschalter REG;;;SBN332;Schutzeinrichtung;400V AC;32A;;;35;83;68;;;;
+Hager SBN363 Lasttrennschalter Ausschalter REG 3-polig 63A 3TE;HAG.SBN363;Hager;SBN363;;;1;stk;Hauptschalter REG;;;SBN363;Schutzeinrichtung;400V AC;63A;;;52.5;83;68;;;;
+Hager SBN380 Lasttrennschalter Ausschalter REG 3-polig 80A 3TE;HAG.SBN380;Hager;SBN380;;;1;stk;Hauptschalter REG;;;SBN380;Schutzeinrichtung;400V AC;80A;;;52.5;83;68;;;;
+Hager SBN390 Lasttrennschalter Ausschalter REG 3-polig 100A 3TE;HAG.SBN390;Hager;SBN390;;;1;stk;Hauptschalter REG;;;SBN390;Schutzeinrichtung;400V AC;100A;;;52.5;83;68;;;;
+Hager SBN399 Lasttrennschalter Ausschalter REG 3-polig 125A 3TE;HAG.SBN399;Hager;SBN399;;;1;stk;Hauptschalter REG;;;SBN399;Schutzeinrichtung;400V AC;125A;;;52.5;83;68;;;;
+Hager SBN463 Lasttrennschalter Ausschalter REG 4-polig 63A 4TE;HAG.SBN463;Hager;SBN463;;;1;stk;Hauptschalter REG;;;SBN463;Schutzeinrichtung;400V AC;63A;;;70;83;69;;;;
+Hager SBN499 Lasttrennschalter Ausschalter REG 4-polig 125A 4TE;HAG.SBN499;Hager;SBN499;;;1;stk;Hauptschalter REG;;;SBN499;Schutzeinrichtung;400V AC;125A;;;70;83;69;;;;
+Hager h3 x160 Kompaktleistungsschalter 3-polig 100A 18kA;HAG.HDA100Z;Hager;HDA100Z;;;1;stk;Leistungsschalter;;;HDA100Z;Schutzeinrichtung;400V AC;100A;;;75;130;68;;;;
+Hager h3 x160 Kompaktleistungsschalter 3-polig 160A 18kA;HAG.HDA160Z;Hager;HDA160Z;;;1;stk;Leistungsschalter;;;HDA160Z;Schutzeinrichtung;400V AC;160A;;;75;130;68;;;;
+Hager h3 x250 Kompaktleistungsschalter 3-polig 250A 40kA;HAG.HNA250H;Hager;HNA250H;;;1;stk;Leistungsschalter;;;HNA250H;Schutzeinrichtung;400V AC;250A;;;105;165;68;;;;

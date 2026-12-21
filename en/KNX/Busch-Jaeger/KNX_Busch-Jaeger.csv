@@ -1,7 +1,7 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Busch-Jaeger 6197/13-101 KNX Universal-Dimmaktor 4-fach 4x315W REG;BJ.2CKA006197A0033;Busch-Jaeger;2CKA006197A0033;;;1;pcs;KNX Dimmaktor;;;6197/13-101;KNX;230V AC;;;;144;90;64;;;
-Busch-Jaeger 6197/14 KNX Universal-Dimmaktor 6-fach 6x315W REG;BJ.6197/14;Busch-Jaeger;6197/14;;;1;pcs;KNX Dimmaktor;;;6197/14;KNX;230V AC;;;;216;90;64;;;
-Busch-Jaeger 6197/15 KNX Universal-Dimmaktor 4-fach 4x600W REG;BJ.6197/15;Busch-Jaeger;6197/15;;;1;pcs;KNX Dimmaktor;;;6197/15;KNX;230V AC;;;;216;90;64;;;
-Busch-Jaeger 6186/01 UP KNX Netzteil und Busankoppler für ComfortPanel;BJ.2CKA006186A0022;Busch-Jaeger;2CKA006186A0022;;;1;pcs;KNX Systemgerät;;;6186/01 UP;KNX;230V AC;;;;71;71;40;;;
-Busch-Jaeger 6320/38 Busch-triton KNX Bedienelement 3/6-fach mit IR UP;BJ.6320/38;Busch-Jaeger;6320/38;;;1;pcs;KNX Tastsensor;;;6320/38;KNX;30V DC;;;;90;155;25;;;
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Busch-Jaeger 6197/13-101 KNX Universal-Dimmaktor 4-fach 4x315W REG;BJ.2CKA006197A0033;Busch-Jaeger;2CKA006197A0033;;;1;pcs;KNX Dimmaktor;;;6197/13-101;KNX;230V AC;;;;144;90;64;;;;
+Busch-Jaeger 6197/14 KNX Universal-Dimmaktor 6-fach 6x315W REG;BJ.6197/14;Busch-Jaeger;6197/14;;;1;pcs;KNX Dimmaktor;;;6197/14;KNX;230V AC;;;;216;90;64;;;;
+Busch-Jaeger 6197/15 KNX Universal-Dimmaktor 4-fach 4x600W REG;BJ.6197/15;Busch-Jaeger;6197/15;;;1;pcs;KNX Dimmaktor;;;6197/15;KNX;230V AC;;;;216;90;64;;;;
+Busch-Jaeger 6186/01 UP KNX Netzteil und Busankoppler für ComfortPanel;BJ.2CKA006186A0022;Busch-Jaeger;2CKA006186A0022;;;1;pcs;KNX Systemgerät;;;6186/01 UP;KNX;230V AC;;;;71;71;40;;;;
+Busch-Jaeger 6320/38 Busch-triton KNX Bedienelement 3/6-fach mit IR UP;BJ.6320/38;Busch-Jaeger;6320/38;;;1;pcs;KNX Tastsensor;;;6320/38;KNX;30V DC;;;;90;155;25;;;;

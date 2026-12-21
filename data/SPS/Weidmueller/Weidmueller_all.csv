@@ -1,13 +1,13 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Weidmüller UC20-WL2000-AC u-control 2000 Web Controller;WDM.1334950000;Weidmüller;1334950000;;;1;stk;SPS CPU;;;UC20-WL2000-AC;SPS;24V DC;;;;52;120;76;;;
-Weidmüller UR20-FBC-PN-IRT-V2 u-remote Feldbuskoppler PROFINET IRT;WDM.2566380000;Weidmüller;2566380000;;;1;stk;Feldbuskoppler;;;UR20-FBC-PN-IRT-V2;SPS;24V DC;;;;52;120;76;;;
-Weidmüller UR20-8DI-P-2W u-remote Digitaleingangsmodul 8x 24V DC;WDM.1315180000;Weidmüller;1315180000;;;1;stk;SPS Eingangsmodul;;;UR20-8DI-P-2W;SPS;24V DC;;;;11.5;120;76;;;
-Weidmüller UR20-16DI-P u-remote Digitaleingangsmodul 16x 24V DC;WDM.1315200000;Weidmüller;1315200000;;;1;stk;SPS Eingangsmodul;;;UR20-16DI-P;SPS;24V DC;;;;11.5;120;76;;;
-Weidmüller UR20-4DO-P u-remote Digitalausgangsmodul 4x 24V DC;WDM.1315220000;Weidmüller;1315220000;;;1;stk;SPS Ausgangsmodul;;;UR20-4DO-P;SPS;24V DC;;;;11.5;120;76;;;
-Weidmüller UR20-8DO-P u-remote Digitalausgangsmodul 8x 24V DC;WDM.1315240000;Weidmüller;1315240000;;;1;stk;SPS Ausgangsmodul;;;UR20-8DO-P;SPS;24V DC;;;;11.5;120;76;;;
-Weidmüller UR20-16DO-P u-remote Digitalausgangsmodul 16x 24V DC;WDM.1315250000;Weidmüller;1315250000;;;1;stk;SPS Ausgangsmodul;;;UR20-16DO-P;SPS;24V DC;;;;11.5;120;76;;;
-Weidmüller UR20-4AI-UI-16 u-remote Analogeingangsmodul 4x U/I 16Bit;WDM.1315620000;Weidmüller;1315620000;;;1;stk;SPS Analogmodul;;;UR20-4AI-UI-16;SPS;24V DC;;;;11.5;120;76;;;
-Weidmüller UR20-4AO-UI-16 u-remote Analogausgangsmodul 4x U/I 16Bit;WDM.1315680000;Weidmüller;1315680000;;;1;stk;SPS Analogmodul;;;UR20-4AO-UI-16;SPS;24V DC;;;;11.5;120;76;;;
-Weidmüller UR20-4AI-RTD-DIAG u-remote Temperatureingangsmodul 4x RTD;WDM.1315700000;Weidmüller;1315700000;;;1;stk;SPS Temperaturmodul;;;UR20-4AI-RTD-DIAG;SPS;24V DC;;;;11.5;120;76;;;
-Weidmüller UR20-PF-I u-remote Einspeisemodul Eingangsstrompfad 24V DC;WDM.1334710000;Weidmüller;1334710000;;;1;stk;SPS-Einspeisung;;;UR20-PF-I;SPS;24V DC;;;;11.5;120;76;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Weidmüller UC20-WL2000-AC u-control 2000 Web Controller;WDM.1334950000;Weidmüller;1334950000;;;1;stk;SPS CPU;;;UC20-WL2000-AC;SPS;24V DC;;;;52;120;76;;;;
+Weidmüller UR20-FBC-PN-IRT-V2 u-remote Feldbuskoppler PROFINET IRT;WDM.2566380000;Weidmüller;2566380000;;;1;stk;Feldbuskoppler;;;UR20-FBC-PN-IRT-V2;SPS;24V DC;;;;52;120;76;;;;
+Weidmüller UR20-8DI-P-2W u-remote Digitaleingangsmodul 8x 24V DC;WDM.1315180000;Weidmüller;1315180000;;;1;stk;SPS Eingangsmodul;;;UR20-8DI-P-2W;SPS;24V DC;;;;11.5;120;76;;;;
+Weidmüller UR20-16DI-P u-remote Digitaleingangsmodul 16x 24V DC;WDM.1315200000;Weidmüller;1315200000;;;1;stk;SPS Eingangsmodul;;;UR20-16DI-P;SPS;24V DC;;;;11.5;120;76;;;;
+Weidmüller UR20-4DO-P u-remote Digitalausgangsmodul 4x 24V DC;WDM.1315220000;Weidmüller;1315220000;;;1;stk;SPS Ausgangsmodul;;;UR20-4DO-P;SPS;24V DC;;;;11.5;120;76;;;;
+Weidmüller UR20-8DO-P u-remote Digitalausgangsmodul 8x 24V DC;WDM.1315240000;Weidmüller;1315240000;;;1;stk;SPS Ausgangsmodul;;;UR20-8DO-P;SPS;24V DC;;;;11.5;120;76;;;;
+Weidmüller UR20-16DO-P u-remote Digitalausgangsmodul 16x 24V DC;WDM.1315250000;Weidmüller;1315250000;;;1;stk;SPS Ausgangsmodul;;;UR20-16DO-P;SPS;24V DC;;;;11.5;120;76;;;;
+Weidmüller UR20-4AI-UI-16 u-remote Analogeingangsmodul 4x U/I 16Bit;WDM.1315620000;Weidmüller;1315620000;;;1;stk;SPS Analogmodul;;;UR20-4AI-UI-16;SPS;24V DC;;;;11.5;120;76;;;;
+Weidmüller UR20-4AO-UI-16 u-remote Analogausgangsmodul 4x U/I 16Bit;WDM.1315680000;Weidmüller;1315680000;;;1;stk;SPS Analogmodul;;;UR20-4AO-UI-16;SPS;24V DC;;;;11.5;120;76;;;;
+Weidmüller UR20-4AI-RTD-DIAG u-remote Temperatureingangsmodul 4x RTD;WDM.1315700000;Weidmüller;1315700000;;;1;stk;SPS Temperaturmodul;;;UR20-4AI-RTD-DIAG;SPS;24V DC;;;;11.5;120;76;;;;
+Weidmüller UR20-PF-I u-remote Einspeisemodul Eingangsstrompfad 24V DC;WDM.1334710000;Weidmüller;1334710000;;;1;stk;SPS-Einspeisung;;;UR20-PF-I;SPS;24V DC;;;;11.5;120;76;;;;

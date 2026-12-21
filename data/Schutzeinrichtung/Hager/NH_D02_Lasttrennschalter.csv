@@ -1,15 +1,15 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Hager LT0050 NH-Sicherungslasttrennschalter NH000 3-polig 100A Hutschiene;HAG.LT0050;Hager;LT0050;;;1;stk;NH-Lasttrennschalter;;;LT0050;Schutzeinrichtung;690V AC;100A;;;89;150;85;;;
-Hager LT050 NH-Sicherungslasttrennschalter NH00 3-polig 160A Hutschiene/Montageplatte;HAG.LT050;Hager;LT050;;;1;stk;NH-Lasttrennschalter;;;LT050;Schutzeinrichtung;690V AC;160A;;;106;194;92;;;
-Hager LT058 NH-Sicherungslasttrennschalter NH00 3-polig 160A 60mm Sammelschiene;HAG.LT058;Hager;LT058;;;1;stk;NH-Lasttrennschalter;;;LT058;Schutzeinrichtung;690V AC;160A;;;106;194;110;;;
-Hager LT150 NH-Sicherungslasttrennschalter NH1 3-polig 250A Montageplatte M10;HAG.LT150;Hager;LT150;;;1;stk;NH-Lasttrennschalter;;;LT150;Schutzeinrichtung;690V AC;250A;;;184;298;120;;;
-Hager LT153 NH-Sicherungslasttrennschalter NH1 3-polig 250A 60mm Sammelschiene;HAG.LT153;Hager;LT153;;;1;stk;NH-Lasttrennschalter;;;LT153;Schutzeinrichtung;690V AC;250A;;;184;298;135;;;
-Hager LT250 NH-Sicherungslasttrennschalter NH2 3-polig 400A Montageplatte M10;HAG.LT250;Hager;LT250;;;1;stk;NH-Lasttrennschalter;;;LT250;Schutzeinrichtung;690V AC;400A;;;210;298;130;;;
-Hager LT253 NH-Sicherungslasttrennschalter NH2 3-polig 400A 60mm Sammelschiene;HAG.LT253;Hager;LT253;;;1;stk;NH-Lasttrennschalter;;;LT253;Schutzeinrichtung;690V AC;400A;;;210;298;145;;;
-Hager LT350 NH-Sicherungslasttrennschalter NH3 3-polig 630A Montageplatte M10;HAG.LT350;Hager;LT350;;;1;stk;NH-Lasttrennschalter;;;LT350;Schutzeinrichtung;690V AC;630A;;;250;298;140;;;
-Hager L71M D02 Sicherungslasttrennschalter REG 1-polig 63A Hutschiene;HAG.L71M;Hager;L71M;;;1;stk;D02-Lasttrennschalter;;;L71M;Schutzeinrichtung;230V AC;63A;;;27;88;70;;;
-Hager L73M D02 Sicherungslasttrennschalter REG 3-polig 63A Hutschiene;HAG.L73M;Hager;L73M;;;1;stk;D02-Lasttrennschalter;;;L73M;Schutzeinrichtung;400V AC;63A;;;81;88;70;;;
-Hager LD043 D02 Neozed Sicherungssockel REG 1-polig 63A Hutschiene;HAG.LD043;Hager;LD043;;;1;stk;D02-Sicherungssockel;;;LD043;Schutzeinrichtung;230V AC;63A;;;27;80;65;;;
-Hager LD046 D02 Neozed Sicherungssockel REG 3-polig 63A Hutschiene;HAG.LD046;Hager;LD046;;;1;stk;D02-Sicherungssockel;;;LD046;Schutzeinrichtung;400V AC;63A;;;81;80;65;;;
-Hager LE1863 Neozed D02 Sicherungseinsatz gG 63A 400V AC;HAG.LE1863;Hager;LE1863;;;1;stk;D02-Sicherungseinsatz;;;LE1863;Schutzeinrichtung;400V AC;63A;;;;;;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Hager LT0050 NH-Sicherungslasttrennschalter NH000 3-polig 100A Hutschiene;HAG.LT0050;Hager;LT0050;;;1;stk;NH-Lasttrennschalter;;;LT0050;Schutzeinrichtung;690V AC;100A;;;89;150;85;;;;
+Hager LT050 NH-Sicherungslasttrennschalter NH00 3-polig 160A Hutschiene/Montageplatte;HAG.LT050;Hager;LT050;;;1;stk;NH-Lasttrennschalter;;;LT050;Schutzeinrichtung;690V AC;160A;;;106;194;92;;;;
+Hager LT058 NH-Sicherungslasttrennschalter NH00 3-polig 160A 60mm Sammelschiene;HAG.LT058;Hager;LT058;;;1;stk;NH-Lasttrennschalter;;;LT058;Schutzeinrichtung;690V AC;160A;;;106;194;110;;;;
+Hager LT150 NH-Sicherungslasttrennschalter NH1 3-polig 250A Montageplatte M10;HAG.LT150;Hager;LT150;;;1;stk;NH-Lasttrennschalter;;;LT150;Schutzeinrichtung;690V AC;250A;;;184;298;120;;;;
+Hager LT153 NH-Sicherungslasttrennschalter NH1 3-polig 250A 60mm Sammelschiene;HAG.LT153;Hager;LT153;;;1;stk;NH-Lasttrennschalter;;;LT153;Schutzeinrichtung;690V AC;250A;;;184;298;135;;;;
+Hager LT250 NH-Sicherungslasttrennschalter NH2 3-polig 400A Montageplatte M10;HAG.LT250;Hager;LT250;;;1;stk;NH-Lasttrennschalter;;;LT250;Schutzeinrichtung;690V AC;400A;;;210;298;130;;;;
+Hager LT253 NH-Sicherungslasttrennschalter NH2 3-polig 400A 60mm Sammelschiene;HAG.LT253;Hager;LT253;;;1;stk;NH-Lasttrennschalter;;;LT253;Schutzeinrichtung;690V AC;400A;;;210;298;145;;;;
+Hager LT350 NH-Sicherungslasttrennschalter NH3 3-polig 630A Montageplatte M10;HAG.LT350;Hager;LT350;;;1;stk;NH-Lasttrennschalter;;;LT350;Schutzeinrichtung;690V AC;630A;;;250;298;140;;;;
+Hager L71M D02 Sicherungslasttrennschalter REG 1-polig 63A Hutschiene;HAG.L71M;Hager;L71M;;;1;stk;D02-Lasttrennschalter;;;L71M;Schutzeinrichtung;230V AC;63A;;;27;88;70;;;;
+Hager L73M D02 Sicherungslasttrennschalter REG 3-polig 63A Hutschiene;HAG.L73M;Hager;L73M;;;1;stk;D02-Lasttrennschalter;;;L73M;Schutzeinrichtung;400V AC;63A;;;81;88;70;;;;
+Hager LD043 D02 Neozed Sicherungssockel REG 1-polig 63A Hutschiene;HAG.LD043;Hager;LD043;;;1;stk;D02-Sicherungssockel;;;LD043;Schutzeinrichtung;230V AC;63A;;;27;80;65;;;;
+Hager LD046 D02 Neozed Sicherungssockel REG 3-polig 63A Hutschiene;HAG.LD046;Hager;LD046;;;1;stk;D02-Sicherungssockel;;;LD046;Schutzeinrichtung;400V AC;63A;;;81;80;65;;;;
+Hager LE1863 Neozed D02 Sicherungseinsatz gG 63A 400V AC;HAG.LE1863;Hager;LE1863;;;1;stk;D02-Sicherungseinsatz;;;LE1863;Schutzeinrichtung;400V AC;63A;;;;;;;;;

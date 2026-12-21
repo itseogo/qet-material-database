@@ -1,15 +1,15 @@
-﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-NYY-J 3x1,5;LAPP.15500013;Lapp;15500013;;;1;m;;;;;Kabel;0,6/1kV;;;;11,5;;;;3;BN,BU,GNYE
-NYY-J 3x2,5;LAPP.15500103;Lapp;15500103;;;1;m;;;;;Kabel;0,6/1kV;;;;12,5;;;;3;BN,BU,GNYE
-NYY-J 3x4;LAPP.15500583;Lapp;15500583;;;1;m;;;;;Kabel;0,6/1kV;;;;13,8;;;;3;BN,BU,GNYE
-NYY-J 3x6;LAPP.15500593;Lapp;15500593;;;1;m;;;;;Kabel;0,6/1kV;;;;15,5;;;;3;BN,BU,GNYE
-NYY-J 5x1,5;LAPP.15500033;Lapp;15500033;;;1;m;;;;;Kabel;0,6/1kV;;;;13,5;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x2,5;LAPP.15500123;Lapp;15500123;;;1;m;;;;;Kabel;0,6/1kV;;;;14,8;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x4;LAPP.15500263;Lapp;15500263;;;1;m;;;;;Kabel;0,6/1kV;;;;16,0;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x6;LAPP.15500273;Lapp;15500273;;;1;m;;;;;Kabel;0,6/1kV;;;;18,2;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x10;LAPP.15500823;Lapp;15500823;;;1;m;;;;;Kabel;0,6/1kV;;;;20,5;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x16;LAPP.15500833;Lapp;15500833;;;1;m;;;;;Kabel;0,6/1kV;;;;23,5;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x25;LAPP.15500283;Lapp;15500283;;;1;m;;;;;Kabel;0,6/1kV;;;;28,0;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 7x1,5;LAPP.1550004;Lapp;1550004;;;1;m;;;;;Kabel;0,6/1kV;;;;15,0;;;;7;1,2,3,4,5,6,GNYE
-NYY-J 12x1,5;LAPP.1550006;Lapp;1550006;;;1;m;;;;;Kabel;0,6/1kV;;;;19,0;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+NYY-J 3x1,5;LAPP.15500013;Lapp;15500013;;;1;m;;;;;Kabel;0,6/1kV;;;;11,5;;;;3;BN,BU,GNYE;
+NYY-J 3x2,5;LAPP.15500103;Lapp;15500103;;;1;m;;;;;Kabel;0,6/1kV;;;;12,5;;;;3;BN,BU,GNYE;
+NYY-J 3x4;LAPP.15500583;Lapp;15500583;;;1;m;;;;;Kabel;0,6/1kV;;;;13,8;;;;3;BN,BU,GNYE;
+NYY-J 3x6;LAPP.15500593;Lapp;15500593;;;1;m;;;;;Kabel;0,6/1kV;;;;15,5;;;;3;BN,BU,GNYE;
+NYY-J 5x1,5;LAPP.15500033;Lapp;15500033;;;1;m;;;;;Kabel;0,6/1kV;;;;13,5;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x2,5;LAPP.15500123;Lapp;15500123;;;1;m;;;;;Kabel;0,6/1kV;;;;14,8;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x4;LAPP.15500263;Lapp;15500263;;;1;m;;;;;Kabel;0,6/1kV;;;;16,0;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x6;LAPP.15500273;Lapp;15500273;;;1;m;;;;;Kabel;0,6/1kV;;;;18,2;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x10;LAPP.15500823;Lapp;15500823;;;1;m;;;;;Kabel;0,6/1kV;;;;20,5;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x16;LAPP.15500833;Lapp;15500833;;;1;m;;;;;Kabel;0,6/1kV;;;;23,5;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x25;LAPP.15500283;Lapp;15500283;;;1;m;;;;;Kabel;0,6/1kV;;;;28,0;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 7x1,5;LAPP.1550004;Lapp;1550004;;;1;m;;;;;Kabel;0,6/1kV;;;;15,0;;;;7;1,2,3,4,5,6,GNYE;
+NYY-J 12x1,5;LAPP.1550006;Lapp;1550006;;;1;m;;;;;Kabel;0,6/1kV;;;;19,0;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;

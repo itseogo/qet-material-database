@@ -1,9 +1,9 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-PE/L/NT Installationsetagenklemme mit N-Trennschlitten PTI 2,5-PE/L/NT, 2,5 mm², grau;PXC.3213946;Phoenix Contact;3213946;;Phoenix Contact;1;stk;;;;PTI 2,5-PE/L/NT;Klemmen;400 V;24 A;;;5,2;101;50,5;;;
-PE/L/L Installationsetagenklemme PTI 2,5-PE/L/L, 2,5 mm², grau;PXC.3213949;Phoenix Contact;3213949;;Phoenix Contact;1;stk;;;;PTI 2,5-PE/L/L;Klemmen;400 V;24 A;;;5,2;101;50,5;;;
-PE/L/N Installationsetagenklemme PTI 2,5-PE/L/N, 2,5 mm², grau;PXC.3213950;Phoenix Contact;3213950;;Phoenix Contact;1;stk;;;;PTI 2,5-PE/L/N;Klemmen;400 V;24 A;;;5,2;101;50,5;;;
-L/L Installationsetagenklemme PTI 2,5-L/L, 2,5 mm², grau;PXC.3213953;Phoenix Contact;3213953;;Phoenix Contact;1;stk;;;;PTI 2,5-L/L;Klemmen;400 V;24 A;;;5,2;101;50,5;;;
-L/N Installationsetagenklemme PTI 2,5-L/N, 2,5 mm², grau;PXC.3213954;Phoenix Contact;3213954;;Phoenix Contact;1;stk;;;;PTI 2,5-L/N;Klemmen;400 V;24 A;;;5,2;101;50,5;;;
-PE/L/NT Installationsetagenklemme mit N-Trennschlitten PTI 4-PE/L/NT, 4 mm², grau;PXC.3214047;Phoenix Contact;3214047;;Phoenix Contact;1;stk;;;;PTI 4-PE/L/NT;Klemmen;400 V;32 A;;;6,2;114;50,5;;;
-PE/L/N Installationsetagenklemme PTI 4-PE/L/N, 4 mm², grau;PXC.3214049;Phoenix Contact;3214049;;Phoenix Contact;1;stk;;;;PTI 4-PE/L/N;Klemmen;400 V;32 A;;;6,2;114;50,5;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+PE/L/NT Installationsetagenklemme mit N-Trennschlitten PTI 2,5-PE/L/NT, 2,5 mm², grau;PXC.3213946;Phoenix Contact;3213946;;Phoenix Contact;1;stk;;;;PTI 2,5-PE/L/NT;Klemmen;400 V;24 A;;;5,2;101;50,5;;;;
+PE/L/L Installationsetagenklemme PTI 2,5-PE/L/L, 2,5 mm², grau;PXC.3213949;Phoenix Contact;3213949;;Phoenix Contact;1;stk;;;;PTI 2,5-PE/L/L;Klemmen;400 V;24 A;;;5,2;101;50,5;;;;
+PE/L/N Installationsetagenklemme PTI 2,5-PE/L/N, 2,5 mm², grau;PXC.3213950;Phoenix Contact;3213950;;Phoenix Contact;1;stk;;;;PTI 2,5-PE/L/N;Klemmen;400 V;24 A;;;5,2;101;50,5;;;;
+L/L Installationsetagenklemme PTI 2,5-L/L, 2,5 mm², grau;PXC.3213953;Phoenix Contact;3213953;;Phoenix Contact;1;stk;;;;PTI 2,5-L/L;Klemmen;400 V;24 A;;;5,2;101;50,5;;;;
+L/N Installationsetagenklemme PTI 2,5-L/N, 2,5 mm², grau;PXC.3213954;Phoenix Contact;3213954;;Phoenix Contact;1;stk;;;;PTI 2,5-L/N;Klemmen;400 V;24 A;;;5,2;101;50,5;;;;
+PE/L/NT Installationsetagenklemme mit N-Trennschlitten PTI 4-PE/L/NT, 4 mm², grau;PXC.3214047;Phoenix Contact;3214047;;Phoenix Contact;1;stk;;;;PTI 4-PE/L/NT;Klemmen;400 V;32 A;;;6,2;114;50,5;;;;
+PE/L/N Installationsetagenklemme PTI 4-PE/L/N, 4 mm², grau;PXC.3214049;Phoenix Contact;3214049;;Phoenix Contact;1;stk;;;;PTI 4-PE/L/N;Klemmen;400 V;32 A;;;6,2;114;50,5;;;;

@@ -1,12 +1,12 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-WAGO Pro 2 Netzteil 1-phasig 24V DC 5A 120W;WAGO.2787-2144;Wago;2787-2144;;;1;pcs;Netzteil;;;2787-2144;Power Supplies;24V DC;5A;;;35;130;130;;;
-WAGO Pro 2 Netzteil 1-phasig 24V DC 10A 240W;WAGO.2787-2146;Wago;2787-2146;;;1;pcs;Netzteil;;;2787-2146;Power Supplies;24V DC;10A;;;50;130;130;;;
-WAGO Pro 2 Netzteil 1-phasig 24V DC 20A 480W;WAGO.2787-2147;Wago;2787-2147;;;1;pcs;Netzteil;;;2787-2147;Power Supplies;24V DC;20A;;;70;130;130;;;
-WAGO Pro 2 Netzteil 3-phasig 24V DC 10A 240W;WAGO.2787-2346;Wago;2787-2346;;;1;pcs;Netzteil;;;2787-2346;Power Supplies;24V DC;10A;;;50;130;130;;;
-WAGO Pro 2 Netzteil 3-phasig 24V DC 20A 480W;WAGO.2787-2347;Wago;2787-2347;;;1;pcs;Netzteil;;;2787-2347;Power Supplies;24V DC;20A;;;70;130;130;;;
-WAGO Pro 2 Netzteil 3-phasig 24V DC 40A 960W;WAGO.2787-2348;Wago;2787-2348;;;1;pcs;Netzteil;;;2787-2348;Power Supplies;24V DC;40A;;;120;130;130;;;
-WAGO Eco 2 Netzteil 1-phasig 24V DC 1,25A 30W;WAGO.2687-2142;Wago;2687-2142;;;1;pcs;Netzteil;;;2687-2142;Power Supplies;24V DC;1,25A;;;25;100;90;;;
-WAGO Eco 2 Netzteil 1-phasig 24V DC 5A 120W;WAGO.2687-2144;Wago;2687-2144;;;1;pcs;Netzteil;;;2687-2144;Power Supplies;24V DC;5A;;;38;130;130;;;
-WAGO Eco 2 Netzteil 1-phasig 24V DC 10A 240W;WAGO.2687-2146;Wago;2687-2146;;;1;pcs;Netzteil;;;2687-2146;Power Supplies;24V DC;10A;;;50;130;130;;;
-WAGO Eco 2 Netzteil 1-phasig 24V DC 20A 480W;WAGO.2687-2147;Wago;2687-2147;;;1;pcs;Netzteil;;;2687-2147;Power Supplies;24V DC;20A;;;70;130;130;;;
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+WAGO Pro 2 Netzteil 1-phasig 24V DC 5A 120W;WAGO.2787-2144;Wago;2787-2144;;;1;pcs;Netzteil;;;2787-2144;Power Supplies;24V DC;5A;;;35;130;130;;;;
+WAGO Pro 2 Netzteil 1-phasig 24V DC 10A 240W;WAGO.2787-2146;Wago;2787-2146;;;1;pcs;Netzteil;;;2787-2146;Power Supplies;24V DC;10A;;;50;130;130;;;;
+WAGO Pro 2 Netzteil 1-phasig 24V DC 20A 480W;WAGO.2787-2147;Wago;2787-2147;;;1;pcs;Netzteil;;;2787-2147;Power Supplies;24V DC;20A;;;70;130;130;;;;
+WAGO Pro 2 Netzteil 3-phasig 24V DC 10A 240W;WAGO.2787-2346;Wago;2787-2346;;;1;pcs;Netzteil;;;2787-2346;Power Supplies;24V DC;10A;;;50;130;130;;;;
+WAGO Pro 2 Netzteil 3-phasig 24V DC 20A 480W;WAGO.2787-2347;Wago;2787-2347;;;1;pcs;Netzteil;;;2787-2347;Power Supplies;24V DC;20A;;;70;130;130;;;;
+WAGO Pro 2 Netzteil 3-phasig 24V DC 40A 960W;WAGO.2787-2348;Wago;2787-2348;;;1;pcs;Netzteil;;;2787-2348;Power Supplies;24V DC;40A;;;120;130;130;;;;
+WAGO Eco 2 Netzteil 1-phasig 24V DC 1,25A 30W;WAGO.2687-2142;Wago;2687-2142;;;1;pcs;Netzteil;;;2687-2142;Power Supplies;24V DC;1,25A;;;25;100;90;;;;
+WAGO Eco 2 Netzteil 1-phasig 24V DC 5A 120W;WAGO.2687-2144;Wago;2687-2144;;;1;pcs;Netzteil;;;2687-2144;Power Supplies;24V DC;5A;;;38;130;130;;;;
+WAGO Eco 2 Netzteil 1-phasig 24V DC 10A 240W;WAGO.2687-2146;Wago;2687-2146;;;1;pcs;Netzteil;;;2687-2146;Power Supplies;24V DC;10A;;;50;130;130;;;;
+WAGO Eco 2 Netzteil 1-phasig 24V DC 20A 480W;WAGO.2687-2147;Wago;2687-2147;;;1;pcs;Netzteil;;;2687-2147;Power Supplies;24V DC;20A;;;70;130;130;;;;

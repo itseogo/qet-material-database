@@ -1,9 +1,9 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Legrand DX3-ID FI-Schutzschalter Typ A 2-polig 63A 30mA;LEG.411651;Legrand;411651;;;1;pcs;FI-Schalter;;;DX3-ID 2P 63A 30mA A;Protection;230V AC;63A;;;35.6;83;70;;;
-Legrand DX3-ID FI-Schutzschalter Typ A 4-polig 25A 30mA;LEG.411759;Legrand;411759;;;1;pcs;FI-Schalter;;;DX3-ID 4P 25A 30mA A;Protection;400V AC;25A;;;71.2;83;70;;;
-Legrand DX3-ID FI-Schutzschalter Typ A 4-polig 40A 30mA;LEG.411760;Legrand;411760;;;1;pcs;FI-Schalter;;;DX3-ID 4P 40A 30mA A;Protection;400V AC;40A;;;71.2;83;70;;;
-Legrand DX3-ID FI-Schutzschalter Typ A 4-polig 63A 30mA;LEG.411761;Legrand;411761;;;1;pcs;FI-Schalter;;;DX3-ID 4P 63A 30mA A;Protection;400V AC;63A;;;71.2;83;70;;;
-Legrand DX3 FI/LS-Schalter Typ A 1P+N C16 30mA 6kA;LEG.411002;Legrand;411002;;;1;pcs;FI/LS-Schalter;;;DX3 1P+N C16 30mA A;Protection;230V AC;16A;;;35.6;83;70;;;
-Legrand DX3 FI/LS-Schalter Typ A 1P+N C25 30mA 6kA;LEG.411052;Legrand;411052;;;1;pcs;FI/LS-Schalter;;;DX3 1P+N C25 30mA A;Protection;230V AC;25A;;;35.6;83;70;;;
-Legrand DX3 FI/LS-Schalter Typ A 1P+N C40 30mA 6kA;LEG.411065;Legrand;411065;;;1;pcs;FI/LS-Schalter;;;DX3 1P+N C40 30mA A;Protection;230V AC;40A;;;35.6;83;70;;;
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Legrand DX3-ID FI-Schutzschalter Typ A 2-polig 63A 30mA;LEG.411651;Legrand;411651;;;1;pcs;FI-Schalter;;;DX3-ID 2P 63A 30mA A;Protection;230V AC;63A;;;35.6;83;70;;;;
+Legrand DX3-ID FI-Schutzschalter Typ A 4-polig 25A 30mA;LEG.411759;Legrand;411759;;;1;pcs;FI-Schalter;;;DX3-ID 4P 25A 30mA A;Protection;400V AC;25A;;;71.2;83;70;;;;
+Legrand DX3-ID FI-Schutzschalter Typ A 4-polig 40A 30mA;LEG.411760;Legrand;411760;;;1;pcs;FI-Schalter;;;DX3-ID 4P 40A 30mA A;Protection;400V AC;40A;;;71.2;83;70;;;;
+Legrand DX3-ID FI-Schutzschalter Typ A 4-polig 63A 30mA;LEG.411761;Legrand;411761;;;1;pcs;FI-Schalter;;;DX3-ID 4P 63A 30mA A;Protection;400V AC;63A;;;71.2;83;70;;;;
+Legrand DX3 FI/LS-Schalter Typ A 1P+N C16 30mA 6kA;LEG.411002;Legrand;411002;;;1;pcs;FI/LS-Schalter;;;DX3 1P+N C16 30mA A;Protection;230V AC;16A;;;35.6;83;70;;;;
+Legrand DX3 FI/LS-Schalter Typ A 1P+N C25 30mA 6kA;LEG.411052;Legrand;411052;;;1;pcs;FI/LS-Schalter;;;DX3 1P+N C25 30mA A;Protection;230V AC;25A;;;35.6;83;70;;;;
+Legrand DX3 FI/LS-Schalter Typ A 1P+N C40 30mA 6kA;LEG.411065;Legrand;411065;;;1;pcs;FI/LS-Schalter;;;DX3 1P+N C40 30mA A;Protection;230V AC;40A;;;35.6;83;70;;;;

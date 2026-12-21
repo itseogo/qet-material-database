@@ -1,11 +1,11 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-BYD Battery-Box Premium HVS Batteriemodul 2.56kWh Hochvolt LiFePO4;BYD.12911241-00;BYD;12911241-00;;;1;pcs;Batteriemodul;;;HVS 2.56kWh;Photovoltaics;;;;;;;;;;
-BYD Battery-Box Premium HVS 5.1 Hochvolt-Speichersystem 5.12kWh inkl. BCU;BYD.HVS-5.1;BYD;HVS 5.1;;;1;pcs;Batteriespeicher;;;HVS 5.1;Photovoltaics;;;;;;;;;;
-BYD Battery-Box Premium HVS 7.7 Hochvolt-Speichersystem 7.68kWh inkl. BCU;BYD.HVS-7.7;BYD;HVS 7.7;;;1;pcs;Batteriespeicher;;;HVS 7.7;Photovoltaics;;;;;;;;;;
-BYD Battery-Box Premium HVS 10.2 Hochvolt-Speichersystem 10.24kWh inkl. BCU;BYD.HVS-10.2;BYD;HVS 10.2;;;1;pcs;Batteriespeicher;;;HVS 10.2;Photovoltaics;;;;;;;;;;
-BYD Battery-Box Premium HVS 12.8 Hochvolt-Speichersystem 12.80kWh inkl. BCU;BYD.HVS-12.8;BYD;HVS 12.8;;;1;pcs;Batteriespeicher;;;HVS 12.8;Photovoltaics;;;;;;;;;;
-BYD Battery-Box Premium HVM Batteriemodul 2.76kWh Hochvolt LiFePO4;BYD.14039384-00;BYD;14039384-00;;;1;pcs;Batteriemodul;;;HVM 2.76kWh;Photovoltaics;;;;;;;;;;
-BYD Battery-Box Premium HVM 11.0 Hochvolt-Speichersystem 11.04kWh inkl. BCU;BYD.HVM-11.0;BYD;HVM 11.0;;;1;pcs;Batteriespeicher;;;HVM 11.0;Photovoltaics;;;;;;;;;;
-BYD Battery-Box Premium HVM 16.6 Hochvolt-Speichersystem 16.56kWh inkl. BCU;BYD.HVM-16.6;BYD;HVM 16.6;;;1;pcs;Batteriespeicher;;;HVM 16.6;Photovoltaics;;;;;;;;;;
-BYD Battery-Box Premium HVM 22.1 Hochvolt-Speichersystem 22.08kWh inkl. BCU;BYD.HVM-22.1;BYD;HVM 22.1;;;1;pcs;Batteriespeicher;;;HVM 22.1;Photovoltaics;;;;;;;;;;
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+BYD Battery-Box Premium HVS Batteriemodul 2.56kWh Hochvolt LiFePO4;BYD.12911241-00;BYD;12911241-00;;;1;pcs;Batteriemodul;;;HVS 2.56kWh;Photovoltaics;;;;;;;;;;;
+BYD Battery-Box Premium HVS 5.1 Hochvolt-Speichersystem 5.12kWh inkl. BCU;BYD.HVS-5.1;BYD;HVS 5.1;;;1;pcs;Batteriespeicher;;;HVS 5.1;Photovoltaics;;;;;;;;;;;
+BYD Battery-Box Premium HVS 7.7 Hochvolt-Speichersystem 7.68kWh inkl. BCU;BYD.HVS-7.7;BYD;HVS 7.7;;;1;pcs;Batteriespeicher;;;HVS 7.7;Photovoltaics;;;;;;;;;;;
+BYD Battery-Box Premium HVS 10.2 Hochvolt-Speichersystem 10.24kWh inkl. BCU;BYD.HVS-10.2;BYD;HVS 10.2;;;1;pcs;Batteriespeicher;;;HVS 10.2;Photovoltaics;;;;;;;;;;;
+BYD Battery-Box Premium HVS 12.8 Hochvolt-Speichersystem 12.80kWh inkl. BCU;BYD.HVS-12.8;BYD;HVS 12.8;;;1;pcs;Batteriespeicher;;;HVS 12.8;Photovoltaics;;;;;;;;;;;
+BYD Battery-Box Premium HVM Batteriemodul 2.76kWh Hochvolt LiFePO4;BYD.14039384-00;BYD;14039384-00;;;1;pcs;Batteriemodul;;;HVM 2.76kWh;Photovoltaics;;;;;;;;;;;
+BYD Battery-Box Premium HVM 11.0 Hochvolt-Speichersystem 11.04kWh inkl. BCU;BYD.HVM-11.0;BYD;HVM 11.0;;;1;pcs;Batteriespeicher;;;HVM 11.0;Photovoltaics;;;;;;;;;;;
+BYD Battery-Box Premium HVM 16.6 Hochvolt-Speichersystem 16.56kWh inkl. BCU;BYD.HVM-16.6;BYD;HVM 16.6;;;1;pcs;Batteriespeicher;;;HVM 16.6;Photovoltaics;;;;;;;;;;;
+BYD Battery-Box Premium HVM 22.1 Hochvolt-Speichersystem 22.08kWh inkl. BCU;BYD.HVM-22.1;BYD;HVM 22.1;;;1;pcs;Batteriespeicher;;;HVM 22.1;Photovoltaics;;;;;;;;;;;

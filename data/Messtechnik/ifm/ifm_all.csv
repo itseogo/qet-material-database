@@ -1,12 +1,12 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-ifm IFS204 Induktiver Sensor M12 kurz Sn=4mm PNP NO;IFM.IFS204;ifm electronic;IFS204;;;1;stk;Induktiver Sensor;;;IFS204;Messtechnik;10-30V DC;;;;;;;;;
-ifm IGS204 Induktiver Sensor M18 Sn=8mm PNP NO;IFM.IGS204;ifm electronic;IGS204;;;1;stk;Induktiver Sensor;;;IGS204;Messtechnik;10-30V DC;;;;;;;;;
-ifm PN7094 Elektronischer Drucksensor -1..10 bar Display 2x Schaltausgang IO-Link;IFM.PN7094;ifm electronic;PN7094;;;1;stk;Drucksensor;;;PN7094;Messtechnik;18-30V DC;;;;;;;;;
-ifm PN2094 Elektronischer Drucksensor -1..10 bar Display Analog + IO-Link;IFM.PN2094;ifm electronic;PN2094;;;1;stk;Drucksensor;;;PN2094;Messtechnik;18-30V DC;;;;;;;;;
-ifm TN2511 Elektronischer Temperatursensor -50..150°C Pt1000 Display IO-Link;IFM.TN2511;ifm electronic;TN2511;;;1;stk;Temperatursensor;;;TN2511;Messtechnik;18-32V DC;;;;;;;;;
-ifm SM6000 Magnetisch-induktiver Durchflusssensor 0,1..25 l/min Display IO-Link;IFM.SM6000;ifm electronic;SM6000;;;1;stk;Durchflusssensor;;;SM6000;Messtechnik;18-30V DC;;;;;;;;;
-ifm SM8000 Magnetisch-induktiver Durchflusssensor 0,2..100 l/min G1 Display IO-Link;IFM.SM8000;ifm electronic;SM8000;;;1;stk;Durchflusssensor;;;SM8000;Messtechnik;18-30V DC;;;;;;;;;
-ifm LK8122 Elektronischer Füllstandssensor kapazitiv Display IO-Link;IFM.LK8122;ifm electronic;LK8122;;;1;stk;Füllstandssensor;;;LK8122;Messtechnik;18-30V DC;;;;;;;;;
-ifm O5D100 Optischer Laser-Abstandssensor bis 2m Display IO-Link;IFM.O5D100;ifm electronic;O5D100;;;1;stk;Abstandssensor;;;O5D100;Messtechnik;10-30V DC;;;;;;;;;
-ifm AL1100 IO-Link Master StandardLine PROFINET 4-Port IP67;IFM.AL1100;ifm electronic;AL1100;;;1;stk;IO-Link Master;;;AL1100;Messtechnik;20-30V DC;;;;;;;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+ifm IFS204 Induktiver Sensor M12 kurz Sn=4mm PNP NO;IFM.IFS204;ifm electronic;IFS204;;;1;stk;Induktiver Sensor;;;IFS204;Messtechnik;10-30V DC;;;;;;;;;;
+ifm IGS204 Induktiver Sensor M18 Sn=8mm PNP NO;IFM.IGS204;ifm electronic;IGS204;;;1;stk;Induktiver Sensor;;;IGS204;Messtechnik;10-30V DC;;;;;;;;;;
+ifm PN7094 Elektronischer Drucksensor -1..10 bar Display 2x Schaltausgang IO-Link;IFM.PN7094;ifm electronic;PN7094;;;1;stk;Drucksensor;;;PN7094;Messtechnik;18-30V DC;;;;;;;;;;
+ifm PN2094 Elektronischer Drucksensor -1..10 bar Display Analog + IO-Link;IFM.PN2094;ifm electronic;PN2094;;;1;stk;Drucksensor;;;PN2094;Messtechnik;18-30V DC;;;;;;;;;;
+ifm TN2511 Elektronischer Temperatursensor -50..150°C Pt1000 Display IO-Link;IFM.TN2511;ifm electronic;TN2511;;;1;stk;Temperatursensor;;;TN2511;Messtechnik;18-32V DC;;;;;;;;;;
+ifm SM6000 Magnetisch-induktiver Durchflusssensor 0,1..25 l/min Display IO-Link;IFM.SM6000;ifm electronic;SM6000;;;1;stk;Durchflusssensor;;;SM6000;Messtechnik;18-30V DC;;;;;;;;;;
+ifm SM8000 Magnetisch-induktiver Durchflusssensor 0,2..100 l/min G1 Display IO-Link;IFM.SM8000;ifm electronic;SM8000;;;1;stk;Durchflusssensor;;;SM8000;Messtechnik;18-30V DC;;;;;;;;;;
+ifm LK8122 Elektronischer Füllstandssensor kapazitiv Display IO-Link;IFM.LK8122;ifm electronic;LK8122;;;1;stk;Füllstandssensor;;;LK8122;Messtechnik;18-30V DC;;;;;;;;;;
+ifm O5D100 Optischer Laser-Abstandssensor bis 2m Display IO-Link;IFM.O5D100;ifm electronic;O5D100;;;1;stk;Abstandssensor;;;O5D100;Messtechnik;10-30V DC;;;;;;;;;;
+ifm AL1100 IO-Link Master StandardLine PROFINET 4-Port IP67;IFM.AL1100;ifm electronic;AL1100;;;1;stk;IO-Link Master;;;AL1100;Messtechnik;20-30V DC;;;;;;;;;;

@@ -1,6 +1,6 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Siemens LOGO! 8 12/24RCE Logikmodul Display 8DI 4DO Relais Ethernet;SIE.6ED1052-1MD08-0BA2;Siemens;6ED1052-1MD08-0BA2;;;1;stk;Kleinsteuerung;;;LOGO! 12/24RCE;SPS;12/24V DC;;;;71.5;90;60;;;
-Siemens LOGO! 8 230RCE Logikmodul Display 8DI 4DO Relais Ethernet;SIE.6ED1052-1FB08-0BA2;Siemens;6ED1052-1FB08-0BA2;;;1;stk;Kleinsteuerung;;;LOGO! 230RCE;SPS;230V AC;;;;71.5;90;60;;;
-Siemens LOGO! DM8 12/24R Erweiterungsmodul 4DI 4DO Relais;SIE.6ED1055-1MB00-0BA2;Siemens;6ED1055-1MB00-0BA2;;;1;stk;SPS-Erweiterung;;;LOGO! DM8 12/24R;SPS;12/24V DC;;;;35.5;90;58;;;
-Siemens LOGO! AM2 Analogeingangsmodul 2AI 0-10V/0-20mA;SIE.6ED1055-1MA00-0BA2;Siemens;6ED1055-1MA00-0BA2;;;1;stk;SPS-Erweiterung;;;LOGO! AM2;SPS;12/24V DC;;;;35.5;90;58;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Siemens LOGO! 8 12/24RCE Logikmodul Display 8DI 4DO Relais Ethernet;SIE.6ED1052-1MD08-0BA2;Siemens;6ED1052-1MD08-0BA2;;;1;stk;Kleinsteuerung;;;LOGO! 12/24RCE;SPS;12/24V DC;;;;71.5;90;60;;;;
+Siemens LOGO! 8 230RCE Logikmodul Display 8DI 4DO Relais Ethernet;SIE.6ED1052-1FB08-0BA2;Siemens;6ED1052-1FB08-0BA2;;;1;stk;Kleinsteuerung;;;LOGO! 230RCE;SPS;230V AC;;;;71.5;90;60;;;;
+Siemens LOGO! DM8 12/24R Erweiterungsmodul 4DI 4DO Relais;SIE.6ED1055-1MB00-0BA2;Siemens;6ED1055-1MB00-0BA2;;;1;stk;SPS-Erweiterung;;;LOGO! DM8 12/24R;SPS;12/24V DC;;;;35.5;90;58;;;;
+Siemens LOGO! AM2 Analogeingangsmodul 2AI 0-10V/0-20mA;SIE.6ED1055-1MA00-0BA2;Siemens;6ED1055-1MA00-0BA2;;;1;stk;SPS-Erweiterung;;;LOGO! AM2;SPS;12/24V DC;;;;35.5;90;58;;;;

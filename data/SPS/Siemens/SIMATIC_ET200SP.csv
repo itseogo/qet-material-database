@@ -1,10 +1,10 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Siemens SIMATIC ET 200SP IM 155-6 PN ST Interfacemodul PROFINET;SIE.6ES7155-6AU01-0BN0;Siemens;6ES7155-6AU01-0BN0;;;1;stk;ET200SP Interface;;;IM 155-6 PN ST;SPS;24V DC;;;;50;117;74;;;
-Siemens SIMATIC ET 200SP DI 8x24VDC ST Digitaleingangsmodul;SIE.6ES7131-6BF01-0BA0;Siemens;6ES7131-6BF01-0BA0;;;1;stk;ET200SP Eingangsmodul;;;DI 8x24VDC ST;SPS;24V DC;;;;15;73;58;;;
-Siemens SIMATIC ET 200SP DI 16x24VDC ST Digitaleingangsmodul;SIE.6ES7131-6BH01-0BA0;Siemens;6ES7131-6BH01-0BA0;;;1;stk;ET200SP Eingangsmodul;;;DI 16x24VDC ST;SPS;24V DC;;;;15;73;58;;;
-Siemens SIMATIC ET 200SP DQ 8x24VDC/0,5A ST Digitalausgangsmodul;SIE.6ES7132-6BF01-0BA0;Siemens;6ES7132-6BF01-0BA0;;;1;stk;ET200SP Ausgangsmodul;;;DQ 8x24VDC/0.5A ST;SPS;24V DC;;;;15;73;58;;;
-Siemens SIMATIC ET 200SP DQ 16x24VDC/0,5A ST Digitalausgangsmodul;SIE.6ES7132-6BH01-0BA0;Siemens;6ES7132-6BH01-0BA0;;;1;stk;ET200SP Ausgangsmodul;;;DQ 16x24VDC/0.5A ST;SPS;24V DC;;;;15;73;58;;;
-Siemens SIMATIC ET 200SP AI 4xI 2-/4-wire ST Analogeingangsmodul;SIE.6ES7134-6GD01-0BA1;Siemens;6ES7134-6GD01-0BA1;;;1;stk;ET200SP Analogmodul;;;AI 4xI ST;SPS;24V DC;;;;15;73;58;;;
-Siemens SIMATIC ET 200SP BaseUnit BU15-P16+A0+2D Typ A0 hell (neue Potenzialgruppe);SIE.6ES7193-6BP00-0DA0;Siemens;6ES7193-6BP00-0DA0;;;1;stk;ET200SP BaseUnit;;;BU15-P16+A0+2D;SPS;24V DC;;;;15;117;35;;;
-Siemens SIMATIC ET 200SP BaseUnit BU15-P16+A0+2B Typ A0 dunkel (weitergeführt);SIE.6ES7193-6BP00-0BA0;Siemens;6ES7193-6BP00-0BA0;;;1;stk;ET200SP BaseUnit;;;BU15-P16+A0+2B;SPS;24V DC;;;;15;117;35;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Siemens SIMATIC ET 200SP IM 155-6 PN ST Interfacemodul PROFINET;SIE.6ES7155-6AU01-0BN0;Siemens;6ES7155-6AU01-0BN0;;;1;stk;ET200SP Interface;;;IM 155-6 PN ST;SPS;24V DC;;;;50;117;74;;;;
+Siemens SIMATIC ET 200SP DI 8x24VDC ST Digitaleingangsmodul;SIE.6ES7131-6BF01-0BA0;Siemens;6ES7131-6BF01-0BA0;;;1;stk;ET200SP Eingangsmodul;;;DI 8x24VDC ST;SPS;24V DC;;;;15;73;58;;;;
+Siemens SIMATIC ET 200SP DI 16x24VDC ST Digitaleingangsmodul;SIE.6ES7131-6BH01-0BA0;Siemens;6ES7131-6BH01-0BA0;;;1;stk;ET200SP Eingangsmodul;;;DI 16x24VDC ST;SPS;24V DC;;;;15;73;58;;;;
+Siemens SIMATIC ET 200SP DQ 8x24VDC/0,5A ST Digitalausgangsmodul;SIE.6ES7132-6BF01-0BA0;Siemens;6ES7132-6BF01-0BA0;;;1;stk;ET200SP Ausgangsmodul;;;DQ 8x24VDC/0.5A ST;SPS;24V DC;;;;15;73;58;;;;
+Siemens SIMATIC ET 200SP DQ 16x24VDC/0,5A ST Digitalausgangsmodul;SIE.6ES7132-6BH01-0BA0;Siemens;6ES7132-6BH01-0BA0;;;1;stk;ET200SP Ausgangsmodul;;;DQ 16x24VDC/0.5A ST;SPS;24V DC;;;;15;73;58;;;;
+Siemens SIMATIC ET 200SP AI 4xI 2-/4-wire ST Analogeingangsmodul;SIE.6ES7134-6GD01-0BA1;Siemens;6ES7134-6GD01-0BA1;;;1;stk;ET200SP Analogmodul;;;AI 4xI ST;SPS;24V DC;;;;15;73;58;;;;
+Siemens SIMATIC ET 200SP BaseUnit BU15-P16+A0+2D Typ A0 hell (neue Potenzialgruppe);SIE.6ES7193-6BP00-0DA0;Siemens;6ES7193-6BP00-0DA0;;;1;stk;ET200SP BaseUnit;;;BU15-P16+A0+2D;SPS;24V DC;;;;15;117;35;;;;
+Siemens SIMATIC ET 200SP BaseUnit BU15-P16+A0+2B Typ A0 dunkel (weitergeführt);SIE.6ES7193-6BP00-0BA0;Siemens;6ES7193-6BP00-0BA0;;;1;stk;ET200SP BaseUnit;;;BU15-P16+A0+2B;SPS;24V DC;;;;15;117;35;;;;

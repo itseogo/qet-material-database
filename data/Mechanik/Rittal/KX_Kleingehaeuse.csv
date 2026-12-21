@@ -1,8 +1,8 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Rittal KX Kleingehäuse Klemmenkasten 150x150x120mm IP66 Stahlblech;RIT.1500.000;Rittal;1500.000;;;1;stk;Kleingehäuse;;;KX 1500.000;Mechanik;;;;;150;150;120;;;
-Rittal KX Kleingehäuse Klemmenkasten 200x200x120mm IP66 Stahlblech;RIT.1502.000;Rittal;1502.000;;;1;stk;Kleingehäuse;;;KX 1502.000;Mechanik;;;;;200;200;120;;;
-Rittal KX Kleingehäuse Klemmenkasten 400x200x120mm IP66 Stahlblech;RIT.1504.000;Rittal;1504.000;;;1;stk;Kleingehäuse;;;KX 1504.000;Mechanik;;;;;400;200;120;;;
-Rittal KX E-Box Kleingehäuse 200x300x120mm IP66 mit Tür und Montageplatte;RIT.1554.000;Rittal;1554.000;;;1;stk;Kleingehäuse;;;KX 1554.000;Mechanik;;;;;200;300;120;;;
-Rittal KX E-Box Kleingehäuse 300x300x120mm IP66 mit Tür und Montageplatte;RIT.1555.000;Rittal;1555.000;;;1;stk;Kleingehäuse;;;KX 1555.000;Mechanik;;;;;300;300;120;;;
-Rittal KX E-Box Kleingehäuse 300x400x120mm IP66 mit Tür und Montageplatte;RIT.1556.000;Rittal;1556.000;;;1;stk;Kleingehäuse;;;KX 1556.000;Mechanik;;;;;300;400;120;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Rittal KX Kleingehäuse Klemmenkasten 150x150x120mm IP66 Stahlblech;RIT.1500.000;Rittal;1500.000;;;1;stk;Kleingehäuse;;;KX 1500.000;Mechanik;;;;;150;150;120;;;;
+Rittal KX Kleingehäuse Klemmenkasten 200x200x120mm IP66 Stahlblech;RIT.1502.000;Rittal;1502.000;;;1;stk;Kleingehäuse;;;KX 1502.000;Mechanik;;;;;200;200;120;;;;
+Rittal KX Kleingehäuse Klemmenkasten 400x200x120mm IP66 Stahlblech;RIT.1504.000;Rittal;1504.000;;;1;stk;Kleingehäuse;;;KX 1504.000;Mechanik;;;;;400;200;120;;;;
+Rittal KX E-Box Kleingehäuse 200x300x120mm IP66 mit Tür und Montageplatte;RIT.1554.000;Rittal;1554.000;;;1;stk;Kleingehäuse;;;KX 1554.000;Mechanik;;;;;200;300;120;;;;
+Rittal KX E-Box Kleingehäuse 300x300x120mm IP66 mit Tür und Montageplatte;RIT.1555.000;Rittal;1555.000;;;1;stk;Kleingehäuse;;;KX 1555.000;Mechanik;;;;;300;300;120;;;;
+Rittal KX E-Box Kleingehäuse 300x400x120mm IP66 mit Tür und Montageplatte;RIT.1556.000;Rittal;1556.000;;;1;stk;Kleingehäuse;;;KX 1556.000;Mechanik;;;;;300;400;120;;;;

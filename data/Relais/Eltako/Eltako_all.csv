@@ -1,12 +1,12 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Stromstoßschalter ES12-100-230V, 1S, 16A, 230V AC, 1 TE;ELT.21100000;Eltako;21100000;;Eltako;1;stk;;;;ES12-100-230V;Relais;230 V;16 A;;;18;90;58;;;
-Stromstoßschalter ES12-200-UC, 2S, 16A, 8-230V UC, 1 TE;ELT.21200002;Eltako;21200002;;Eltako;1;stk;;;;ES12-200-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;
-Stromstoßschalter ES12DX-UC, 1S, 16A, 8-230V UC, DX-Technik, 1 TE;ELT.21100002;Eltako;21100002;;Eltako;1;stk;;;;ES12DX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;
-Treppenlicht-Zeitschalter TLZ12-8E-230V+UC, 1S, 16A, 1 TE;ELT.23100830;Eltako;23100830;;Eltako;1;stk;;;;TLZ12-8E-230V+UC;Relais;230 V / 8-230 V UC;16 A;;;18;90;58;;;
-Treppenlicht-Zeitschalter TLZ12D-plus, digital, 1S, 16A, 230V+UC, 1 TE;ELT.23100800;Eltako;23100800;;Eltako;1;stk;;;;TLZ12D-plus;Relais;230 V / 8-230 V UC;16 A;;;18;90;58;;;
-Multifunktions-Zeitrelais MFZ12DDX-UC, digital, 1W, 16A, 8-230V UC, 1 TE;ELT.23001004;Eltako;23001004;;Eltako;1;stk;;;;MFZ12DDX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;
-Multifunktions-Zeitrelais MFZ12-230V, 1W, 16A, 230V AC, 1 TE;ELT.23100530;Eltako;23100530;;Eltako;1;stk;;;;MFZ12-230V;Relais;230 V;16 A;;;18;90;58;;;
-Schaltrelais ER12-110-UC, 1S+1Ö, 16A, 8-230V UC, 1 TE;ELT.22110002;Eltako;22110002;;Eltako;1;stk;;;;ER12-110-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;
-Schaltrelais ER12-200-UC, 2S, 16A, 8-230V UC, 1 TE;ELT.22200002;Eltako;22200002;;Eltako;1;stk;;;;ER12-200-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;
-Schaltrelais ER12DX-UC, 1W, 16A, 8-230V UC, DX-Technik, 1 TE;ELT.22100002;Eltako;22100002;;Eltako;1;stk;;;;ER12DX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Stromstoßschalter ES12-100-230V, 1S, 16A, 230V AC, 1 TE;ELT.21100000;Eltako;21100000;;Eltako;1;stk;;;;ES12-100-230V;Relais;230 V;16 A;;;18;90;58;;;;
+Stromstoßschalter ES12-200-UC, 2S, 16A, 8-230V UC, 1 TE;ELT.21200002;Eltako;21200002;;Eltako;1;stk;;;;ES12-200-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;
+Stromstoßschalter ES12DX-UC, 1S, 16A, 8-230V UC, DX-Technik, 1 TE;ELT.21100002;Eltako;21100002;;Eltako;1;stk;;;;ES12DX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;
+Treppenlicht-Zeitschalter TLZ12-8E-230V+UC, 1S, 16A, 1 TE;ELT.23100830;Eltako;23100830;;Eltako;1;stk;;;;TLZ12-8E-230V+UC;Relais;230 V / 8-230 V UC;16 A;;;18;90;58;;;;
+Treppenlicht-Zeitschalter TLZ12D-plus, digital, 1S, 16A, 230V+UC, 1 TE;ELT.23100800;Eltako;23100800;;Eltako;1;stk;;;;TLZ12D-plus;Relais;230 V / 8-230 V UC;16 A;;;18;90;58;;;;
+Multifunktions-Zeitrelais MFZ12DDX-UC, digital, 1W, 16A, 8-230V UC, 1 TE;ELT.23001004;Eltako;23001004;;Eltako;1;stk;;;;MFZ12DDX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;
+Multifunktions-Zeitrelais MFZ12-230V, 1W, 16A, 230V AC, 1 TE;ELT.23100530;Eltako;23100530;;Eltako;1;stk;;;;MFZ12-230V;Relais;230 V;16 A;;;18;90;58;;;;
+Schaltrelais ER12-110-UC, 1S+1Ö, 16A, 8-230V UC, 1 TE;ELT.22110002;Eltako;22110002;;Eltako;1;stk;;;;ER12-110-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;
+Schaltrelais ER12-200-UC, 2S, 16A, 8-230V UC, 1 TE;ELT.22200002;Eltako;22200002;;Eltako;1;stk;;;;ER12-200-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;
+Schaltrelais ER12DX-UC, 1W, 16A, 8-230V UC, DX-Technik, 1 TE;ELT.22100002;Eltako;22100002;;Eltako;1;stk;;;;ER12DX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;

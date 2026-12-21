@@ -1,6 +1,6 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Janitza ASK/CTB Aufsteck-Stromwandler 100/5A Kl.1;JAN.1503272;Janitza;1503272;;;1;stk;Stromwandler;;;CTB 100/5A;Messtechnik;;100A;;;;;;;;
-Janitza ASK Aufsteck-Stromwandler 100/5A Kl.1;JAN.1503208;Janitza;1503208;;;1;stk;Stromwandler;;;ASK 100/5A;Messtechnik;;100A;;;;;;;;
-Janitza ASK/CTB Aufsteck-Stromwandler 250/5A Kl.1;JAN.1503275;Janitza;1503275;;;1;stk;Stromwandler;;;CTB 250/5A;Messtechnik;;250A;;;;;;;;
-Janitza ASK/CTB Aufsteck-Stromwandler 400/5A Kl.1;JAN.1503277;Janitza;1503277;;;1;stk;Stromwandler;;;CTB 400/5A;Messtechnik;;400A;;;;;;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Janitza ASK/CTB Aufsteck-Stromwandler 100/5A Kl.1;JAN.1503272;Janitza;1503272;;;1;stk;Stromwandler;;;CTB 100/5A;Messtechnik;;100A;;;;;;;;;
+Janitza ASK Aufsteck-Stromwandler 100/5A Kl.1;JAN.1503208;Janitza;1503208;;;1;stk;Stromwandler;;;ASK 100/5A;Messtechnik;;100A;;;;;;;;;
+Janitza ASK/CTB Aufsteck-Stromwandler 250/5A Kl.1;JAN.1503275;Janitza;1503275;;;1;stk;Stromwandler;;;CTB 250/5A;Messtechnik;;250A;;;;;;;;;
+Janitza ASK/CTB Aufsteck-Stromwandler 400/5A Kl.1;JAN.1503277;Janitza;1503277;;;1;stk;Stromwandler;;;CTB 400/5A;Messtechnik;;400A;;;;;;;;;

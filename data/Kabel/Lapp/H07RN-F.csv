@@ -1,23 +1,23 @@
-﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-H07RN-F 3G1,5;LAPP.1600103;Lapp;1600103;;;1;m;;;;;Kabel;450/750V;;;;11,0;;;;3;BN,BU,GNYE
-H07RN-F 3G2,5;LAPP.1600118;Lapp;1600118;;;1;m;;;;;Kabel;450/750V;;;;13,0;;;;3;BN,BU,GNYE
-H07RN-F 5G1,5;LAPP.16001043;Lapp;16001043;;;1;m;;;;;Kabel;450/750V;;;;13,0;;;;5;BN,BK,GY,BU,GNYE
-H07RN-F 5G2,5;LAPP.16001293;Lapp;16001293;;;1;m;;;;;Kabel;450/750V;;;;15,2;;;;5;BN,BK,GY,BU,GNYE
-H07RN-F 5G4;LAPP.16001303;Lapp;16001303;;;1;m;;;;;Kabel;450/750V;;;;18,0;;;;5;BN,BK,GY,BU,GNYE
-H07RN-F 5G6;LAPP.16001313;Lapp;16001313;;;1;m;;;;;Kabel;450/750V;;;;20,0;;;;5;BN,BK,GY,BU,GNYE
-H07RN-F 5G10;LAPP.16001093;Lapp;16001093;;;1;m;;;;;Kabel;450/750V;;;;22,3;;;;5;BN,BK,GY,BU,GNYE
-H07RN-F 5G16;LAPP.16001113;Lapp;16001113;;;1;m;;;;;Kabel;450/750V;;;;26,9;;;;5;BN,BK,GY,BU,GNYE
-H07RN-F 5G25;LAPP.16001133;Lapp;16001133;;;1;m;;;;;Kabel;450/750V;;;;32,5;;;;5;BN,BK,GY,BU,GNYE
-H07RN-F 7G1,5;LAPP.1600151;Lapp;1600151;;;1;m;;;;;Kabel;450/750V;;;;14,5;;;;7;1,2,3,4,5,6,GNYE
-H07RN-F 12G1,5;LAPP.1600148;Lapp;1600148;;;1;m;;;;;Kabel;450/750V;;;;18,3;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE
-H07RN-F 1x35;LAPP.1600193;Lapp;1600193;;;1;m;;;;;Kabel;450/750V;;;;14,6;;;;1;BK
-H07RN-F 1x50;LAPP.1600197;Lapp;1600197;;;1;m;;;;;Kabel;450/750V;;;;16,8;;;;1;BK
-H07RN-F 1x70;LAPP.1600189;Lapp;1600189;;;1;m;;;;;Kabel;450/750V;;;;18,9;;;;1;BK
-H07RN-F 1x95;LAPP.1600190;Lapp;1600190;;;1;m;;;;;Kabel;450/750V;;;;21,1;;;;1;BK
-H07RN-F 1x120;LAPP.1600198;Lapp;1600198;;;1;m;;;;;Kabel;450/750V;;;;23,1;;;;1;BK
-H07RN-F 1x150;LAPP.1600191;Lapp;1600191;;;1;m;;;;;Kabel;450/750V;;;;25,6;;;;1;BK
-H07RN-F 1x185;LAPP.1600175;Lapp;1600175;;;1;m;;;;;Kabel;450/750V;;;;27,9;;;;1;BK
-H07RN-F 1x240;LAPP.1600177;Lapp;1600177;;;1;m;;;;;Kabel;450/750V;;;;31,0;;;;1;BK
-H07RN-F 4G120;LAPP.16001323;Lapp;16001323;;;1;m;;;;;Kabel;450/750V;;;;53,6;;;;4;BN,BK,GY,GNYE
-H07RN-F 5G35;LAPP.16001363;Lapp;16001363;;;1;m;;;;;Kabel;450/750V;;;;39,5;;;;5;BN,BK,GY,BU,GNYE
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+H07RN-F 3G1,5;LAPP.1600103;Lapp;1600103;;;1;m;;;;;Kabel;450/750V;;;;11,0;;;;3;BN,BU,GNYE;
+H07RN-F 3G2,5;LAPP.1600118;Lapp;1600118;;;1;m;;;;;Kabel;450/750V;;;;13,0;;;;3;BN,BU,GNYE;
+H07RN-F 5G1,5;LAPP.16001043;Lapp;16001043;;;1;m;;;;;Kabel;450/750V;;;;13,0;;;;5;BN,BK,GY,BU,GNYE;
+H07RN-F 5G2,5;LAPP.16001293;Lapp;16001293;;;1;m;;;;;Kabel;450/750V;;;;15,2;;;;5;BN,BK,GY,BU,GNYE;
+H07RN-F 5G4;LAPP.16001303;Lapp;16001303;;;1;m;;;;;Kabel;450/750V;;;;18,0;;;;5;BN,BK,GY,BU,GNYE;
+H07RN-F 5G6;LAPP.16001313;Lapp;16001313;;;1;m;;;;;Kabel;450/750V;;;;20,0;;;;5;BN,BK,GY,BU,GNYE;
+H07RN-F 5G10;LAPP.16001093;Lapp;16001093;;;1;m;;;;;Kabel;450/750V;;;;22,3;;;;5;BN,BK,GY,BU,GNYE;
+H07RN-F 5G16;LAPP.16001113;Lapp;16001113;;;1;m;;;;;Kabel;450/750V;;;;26,9;;;;5;BN,BK,GY,BU,GNYE;
+H07RN-F 5G25;LAPP.16001133;Lapp;16001133;;;1;m;;;;;Kabel;450/750V;;;;32,5;;;;5;BN,BK,GY,BU,GNYE;
+H07RN-F 7G1,5;LAPP.1600151;Lapp;1600151;;;1;m;;;;;Kabel;450/750V;;;;14,5;;;;7;1,2,3,4,5,6,GNYE;
+H07RN-F 12G1,5;LAPP.1600148;Lapp;1600148;;;1;m;;;;;Kabel;450/750V;;;;18,3;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;
+H07RN-F 1x35;LAPP.1600193;Lapp;1600193;;;1;m;;;;;Kabel;450/750V;;;;14,6;;;;1;BK;
+H07RN-F 1x50;LAPP.1600197;Lapp;1600197;;;1;m;;;;;Kabel;450/750V;;;;16,8;;;;1;BK;
+H07RN-F 1x70;LAPP.1600189;Lapp;1600189;;;1;m;;;;;Kabel;450/750V;;;;18,9;;;;1;BK;
+H07RN-F 1x95;LAPP.1600190;Lapp;1600190;;;1;m;;;;;Kabel;450/750V;;;;21,1;;;;1;BK;
+H07RN-F 1x120;LAPP.1600198;Lapp;1600198;;;1;m;;;;;Kabel;450/750V;;;;23,1;;;;1;BK;
+H07RN-F 1x150;LAPP.1600191;Lapp;1600191;;;1;m;;;;;Kabel;450/750V;;;;25,6;;;;1;BK;
+H07RN-F 1x185;LAPP.1600175;Lapp;1600175;;;1;m;;;;;Kabel;450/750V;;;;27,9;;;;1;BK;
+H07RN-F 1x240;LAPP.1600177;Lapp;1600177;;;1;m;;;;;Kabel;450/750V;;;;31,0;;;;1;BK;
+H07RN-F 4G120;LAPP.16001323;Lapp;16001323;;;1;m;;;;;Kabel;450/750V;;;;53,6;;;;4;BN,BK,GY,GNYE;
+H07RN-F 5G35;LAPP.16001363;Lapp;16001363;;;1;m;;;;;Kabel;450/750V;;;;39,5;;;;5;BN,BK,GY,BU,GNYE;

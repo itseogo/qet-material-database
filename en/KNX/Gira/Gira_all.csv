@@ -1,8 +1,8 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Gira 212200 KNX Spannungsversorgung 320mA mit Drossel REG;GIRA.212200;Gira;212200;;;1;pcs;KNX Spannungsversorgung;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;
-Gira 213000 KNX Spannungsversorgung 640mA mit Drossel REG;GIRA.213000;Gira;213000;;;1;pcs;KNX Spannungsversorgung;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;
-Gira 216700 KNX IP-Router Secure 2TE REG;GIRA.216700;Gira;216700;;;1;pcs;KNX IP-Router;;;216700;KNX;30V DC;;;;36;90;65;;;
-Gira 502800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Standard 16A REG;GIRA.502800;Gira;502800;;;1;pcs;KNX Schaltaktor;;;502800;KNX;230V AC;16A;;;144;90;65;;;
-Gira 503800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Komfort 16A REG;GIRA.503800;Gira;503800;;;1;pcs;KNX Schaltaktor;;;503800;KNX;230V AC;16A;;;144;90;65;;;
-Gira 217400 KNX Universal-Dimmaktor 4-fach 4x250W REG;GIRA.217400;Gira;217400;;;1;pcs;KNX Dimmaktor;;;217400;KNX;230V AC;;;;144;90;65;;;
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Gira 212200 KNX Spannungsversorgung 320mA mit Drossel REG;GIRA.212200;Gira;212200;;;1;pcs;KNX Spannungsversorgung;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;;
+Gira 213000 KNX Spannungsversorgung 640mA mit Drossel REG;GIRA.213000;Gira;213000;;;1;pcs;KNX Spannungsversorgung;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;;
+Gira 216700 KNX IP-Router Secure 2TE REG;GIRA.216700;Gira;216700;;;1;pcs;KNX IP-Router;;;216700;KNX;30V DC;;;;36;90;65;;;;
+Gira 502800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Standard 16A REG;GIRA.502800;Gira;502800;;;1;pcs;KNX Schaltaktor;;;502800;KNX;230V AC;16A;;;144;90;65;;;;
+Gira 503800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Komfort 16A REG;GIRA.503800;Gira;503800;;;1;pcs;KNX Schaltaktor;;;503800;KNX;230V AC;16A;;;144;90;65;;;;
+Gira 217400 KNX Universal-Dimmaktor 4-fach 4x250W REG;GIRA.217400;Gira;217400;;;1;pcs;KNX Dimmaktor;;;217400;KNX;230V AC;;;;144;90;65;;;;

@@ -1,8 +1,8 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-Vario-Trennverstärker AD-TV 33 GL, Weitbereichsnetzteil, Hutschiene;ADM.AD-TV33GL;Adamczewski;AD-TV 33 GL;;Adamczewski;1;stk;;;;AD-TV 33 GL;Umformer;20-253 V AC/DC;;;;;;;;;
-Trennverstärker AD-TV 300 GS, Normsignale (mA/V), Schraubklemmen;ADM.AD-TV300GS;Adamczewski;AD-TV 300 GS;;Adamczewski;1;stk;;;;AD-TV 300 GS;Umformer;20-253 V AC/DC;;;;;;;;;
-Speisetrennverstärker AD-STV 300 GS, 2-Draht-Transmitterspeisung;ADM.AD-STV300GS;Adamczewski;AD-STV 300 GS;;Adamczewski;1;stk;;;;AD-STV 300 GS;Umformer;20-253 V AC/DC;;;;;;;;;
-Trennverstärker bipolar/schnell AD-TV 810 GS, Schraubklemmen;ADM.AD-TV810GS;Adamczewski;AD-TV 810 GS;;Adamczewski;1;stk;;;;AD-TV 810 GS;Umformer;20-253 V AC/DC;;;;;;;;;
-Messwertumformer AD-MV 110 GS, Potentiometer/Widerstand;ADM.AD-MV110GS;Adamczewski;AD-MV 110 GS;;Adamczewski;1;stk;;;;AD-MV 110 GS;Umformer;20-253 V AC/DC;;;;;;;;;
-Temperatur-Messwertumformer AD-MV 500 GL, Pt100/Thermoelement;ADM.AD-MV500GL;Adamczewski;AD-MV 500 GL;;Adamczewski;1;stk;;;;AD-MV 500 GL;Umformer;20-253 V AC/DC;;;;;;;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+Vario-Trennverstärker AD-TV 33 GL, Weitbereichsnetzteil, Hutschiene;ADM.AD-TV33GL;Adamczewski;AD-TV 33 GL;;Adamczewski;1;stk;;;;AD-TV 33 GL;Umformer;20-253 V AC/DC;;;;;;;;;;
+Trennverstärker AD-TV 300 GS, Normsignale (mA/V), Schraubklemmen;ADM.AD-TV300GS;Adamczewski;AD-TV 300 GS;;Adamczewski;1;stk;;;;AD-TV 300 GS;Umformer;20-253 V AC/DC;;;;;;;;;;
+Speisetrennverstärker AD-STV 300 GS, 2-Draht-Transmitterspeisung;ADM.AD-STV300GS;Adamczewski;AD-STV 300 GS;;Adamczewski;1;stk;;;;AD-STV 300 GS;Umformer;20-253 V AC/DC;;;;;;;;;;
+Trennverstärker bipolar/schnell AD-TV 810 GS, Schraubklemmen;ADM.AD-TV810GS;Adamczewski;AD-TV 810 GS;;Adamczewski;1;stk;;;;AD-TV 810 GS;Umformer;20-253 V AC/DC;;;;;;;;;;
+Messwertumformer AD-MV 110 GS, Potentiometer/Widerstand;ADM.AD-MV110GS;Adamczewski;AD-MV 110 GS;;Adamczewski;1;stk;;;;AD-MV 110 GS;Umformer;20-253 V AC/DC;;;;;;;;;;
+Temperatur-Messwertumformer AD-MV 500 GL, Pt100/Thermoelement;ADM.AD-MV500GL;Adamczewski;AD-MV 500 GL;;Adamczewski;1;stk;;;;AD-MV 500 GL;Umformer;20-253 V AC/DC;;;;;;;;;;

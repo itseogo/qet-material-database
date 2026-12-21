@@ -1,13 +1,13 @@
-﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
-NYY-J 3x1,5;FABER.010003;Faber Kabel;010003;;;1;m;;;;;Kabel;0,6/1kV;;;;11,5;;;;3;BN,BU,GNYE
-NYY-J 3x2,5;FABER.010012;Faber Kabel;010012;;;1;m;;;;;Kabel;0,6/1kV;;;;12,5;;;;3;BN,BU,GNYE
-NYY-J 3x4;FABER.010020;Faber Kabel;010020;;;1;m;;;;;Kabel;0,6/1kV;;;;13,8;;;;3;BN,BU,GNYE
-NYY-J 3x6;FABER.010023;Faber Kabel;010023;;;1;m;;;;;Kabel;0,6/1kV;;;;15,5;;;;3;BN,BU,GNYE
-NYY-J 5x1,5;FABER.010043;Faber Kabel;010043;;;1;m;;;;;Kabel;0,6/1kV;;;;13,5;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x2,5;FABER.010046;Faber Kabel;010046;;;1;m;;;;;Kabel;0,6/1kV;;;;14,8;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x4;FABER.010049;Faber Kabel;010049;;;1;m;;;;;Kabel;0,6/1kV;;;;16,0;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x6;FABER.010050;Faber Kabel;010050;;;1;m;;;;;Kabel;0,6/1kV;;;;18,2;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x10;FABER.010044;Faber Kabel;010044;;;1;m;;;;;Kabel;0,6/1kV;;;;20,5;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x16;FABER.010045;Faber Kabel;010045;;;1;m;;;;;Kabel;0,6/1kV;;;;23,5;;;;5;BN,BK,GY,BU,GNYE
-NYY-J 5x25;FABER.010047;Faber Kabel;010047;;;1;m;;;;;Kabel;0,6/1kV;;;;28,0;;;;5;BN,BK,GY,BU,GNYE
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;EAN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;EAN
+NYY-J 3x1,5;FABER.010003;Faber Kabel;010003;;;1;m;;;;;Kabel;0,6/1kV;;;;11,5;;;;3;BN,BU,GNYE;
+NYY-J 3x2,5;FABER.010012;Faber Kabel;010012;;;1;m;;;;;Kabel;0,6/1kV;;;;12,5;;;;3;BN,BU,GNYE;
+NYY-J 3x4;FABER.010020;Faber Kabel;010020;;;1;m;;;;;Kabel;0,6/1kV;;;;13,8;;;;3;BN,BU,GNYE;
+NYY-J 3x6;FABER.010023;Faber Kabel;010023;;;1;m;;;;;Kabel;0,6/1kV;;;;15,5;;;;3;BN,BU,GNYE;
+NYY-J 5x1,5;FABER.010043;Faber Kabel;010043;;;1;m;;;;;Kabel;0,6/1kV;;;;13,5;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x2,5;FABER.010046;Faber Kabel;010046;;;1;m;;;;;Kabel;0,6/1kV;;;;14,8;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x4;FABER.010049;Faber Kabel;010049;;;1;m;;;;;Kabel;0,6/1kV;;;;16,0;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x6;FABER.010050;Faber Kabel;010050;;;1;m;;;;;Kabel;0,6/1kV;;;;18,2;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x10;FABER.010044;Faber Kabel;010044;;;1;m;;;;;Kabel;0,6/1kV;;;;20,5;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x16;FABER.010045;Faber Kabel;010045;;;1;m;;;;;Kabel;0,6/1kV;;;;23,5;;;;5;BN,BK,GY,BU,GNYE;
+NYY-J 5x25;FABER.010047;Faber Kabel;010047;;;1;m;;;;;Kabel;0,6/1kV;;;;28,0;;;;5;BN,BK,GY,BU,GNYE;
