@@ -1,5 +1,12 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Fuhrmeister FR-SET-ANC Schaltschrank-Thermostat Öffner (NC) -10..+80°C für Heizungen;FHM.13.SETX.XANC.1100;Fuhrmeister;13.SETX.XANC.1100;;;1;stk;Thermostat;;;FR-SET-ANC;Sensorik;250V AC;10A;;;;;;;;
+Fuhrmeister FR-SET-ANO Schaltschrank-Thermostat Schließer (NO) -10..+80°C für Lüfter;FHM.13.SETX.XANO.1100;Fuhrmeister;13.SETX.XANO.1100;;;1;stk;Thermostat;;;FR-SET-ANO;Sensorik;250V AC;10A;;;;;;;;
+Fuhrmeister FR-SET-0CH Schaltschrank-Thermostat Wechsler (CO) 0..+60°C;FHM.13.SETX.X0CH.1100;Fuhrmeister;13.SETX.X0CH.1100;;;1;stk;Thermostat;;;FR-SET-0CH;Sensorik;250V AC;10A;;;;;;;;
+Fuhrmeister FR-SET-AACO Schaltschrank-Doppelthermostat NC+NO -10..+80°C Heizen/Kühlen;FHM.13.SETX.AACO.1100;Fuhrmeister;13.SETX.AACO.1100;;;1;stk;Doppelthermostat;;;FR-SET-AACO;Sensorik;250V AC;10A;;;;;;;;
+Rittal SK 3110.000 Schaltschrank-Innentemperaturregler Thermostat Wechsler +5..+55°C;RIT.3110000;Rittal;3110.000;;;1;stk;Thermostat;;;SK 3110.000;Sensorik;230V AC;10A;;;;;;;;
+Rittal SK 3118.000 Schaltschrank-Hygrostat 50-100% rF Wechsler;RIT.3118000;Rittal;3118.000;;;1;stk;Hygrostat;;;SK 3118.000;Sensorik;230V AC;10A;;;;;;;;
+Rittal SK 3114.200 Digitale Schaltschrank-Temperaturanzeige und -regler +5..+55°C mit NTC-Fühler;RIT.3114200;Rittal;3114.200;;;1;stk;Thermostat;;;SK 3114.200;Sensorik;230V AC;;;;;;;;;
 Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, schwarz;SIE.3SU1000-0AB10-0AA0;Siemens;3SU1000-0AB10-0AA0;;Siemens;1;stk;;;;3SU1000-0AB10-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;
 Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, rot;SIE.3SU1000-0AB20-0AA0;Siemens;3SU1000-0AB20-0AA0;;Siemens;1;stk;;;;3SU1000-0AB20-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;
 Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, grün;SIE.3SU1000-0AB40-0AA0;Siemens;3SU1000-0AB40-0AA0;;Siemens;1;stk;;;;3SU1000-0AB40-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;
@@ -24,3 +31,12 @@ Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED grün, 230V AC, Schraub;S
 Leergehäuse SIRIUS ACT 22mm, Kunststoff, 1 Befehlsstelle, grau;SIE.3SU1801-0AA00-0AB1;Siemens;3SU1801-0AA00-0AB1;;Siemens;1;stk;;;;3SU1801-0AA00-0AB1;Sensorik;;;;;85;85;64;;;
 Leergehäuse SIRIUS ACT 22mm, Kunststoff, 2 Befehlsstellen, grau;SIE.3SU1802-0AA00-0AB1;Siemens;3SU1802-0AA00-0AB1;;Siemens;1;stk;;;;3SU1802-0AA00-0AB1;Sensorik;;;;;85;114;64;;;
 Leergehäuse SIRIUS ACT 22mm, Kunststoff, 3 Befehlsstellen, grau;SIE.3SU1803-0AA00-0AB1;Siemens;3SU1803-0AA00-0AB1;;Siemens;1;stk;;;;3SU1803-0AA00-0AB1;Sensorik;;;;;85;154;64;;;
+STEGO KTO 011 Klein-Thermostat Öffner (NC) 0..+60°C für Heizungen;STG.01140.0-00;STEGO;01140.0-00;;;1;stk;Thermostat;;;KTO 011;Sensorik;250V AC;10A;;;;;;;;
+STEGO KTO 011 Klein-Thermostat Öffner (NC) -10..+50°C für Heizungen;STG.01142.0-00;STEGO;01142.0-00;;;1;stk;Thermostat;;;KTO 011;Sensorik;250V AC;10A;;;;;;;;
+STEGO KTO 011 Klein-Thermostat Öffner (NC) +20..+80°C für Heizungen;STG.01159.0-00;STEGO;01159.0-00;;;1;stk;Thermostat;;;KTO 011;Sensorik;250V AC;10A;;;;;;;;
+STEGO KTS 011 Klein-Thermostat Schließer (NO) 0..+60°C für Lüfter;STG.01141.0-00;STEGO;01141.0-00;;;1;stk;Thermostat;;;KTS 011;Sensorik;250V AC;10A;;;;;;;;
+STEGO KTS 011 Klein-Thermostat Schließer (NO) -10..+50°C für Lüfter;STG.01143.0-00;STEGO;01143.0-00;;;1;stk;Thermostat;;;KTS 011;Sensorik;250V AC;10A;;;;;;;;
+STEGO KTS 011 Klein-Thermostat Schließer (NO) +20..+80°C für Lüfter;STG.01158.0-00;STEGO;01158.0-00;;;1;stk;Thermostat;;;KTS 011;Sensorik;250V AC;10A;;;;;;;;
+STEGO ZR 011 Zwillings-Thermostat Öffner+Schließer (NC+NO) je 0..+60°C Heizen/Kühlen;STG.01172.0-00;STEGO;01172.0-00;;;1;stk;Doppelthermostat;;;ZR 011;Sensorik;250V AC;10A;;;;;;;;
+STEGO ZR 011 Zwillings-Thermostat NC -10..+50°C / NO +20..+80°C Heizen/Kühlen;STG.01170.0-00;STEGO;01170.0-00;;;1;stk;Doppelthermostat;;;ZR 011;Sensorik;250V AC;10A;;;;;;;;
+STEGO ETF 012 Elektronischer Hygrotherm 0..+60°C 50-90% rF mit externem Fühler;STG.01231.0-00;STEGO;01231.0-00;;;1;stk;Hygrotherm;;;ETF 012;Sensorik;100-240V AC;8A;;;;;;;;

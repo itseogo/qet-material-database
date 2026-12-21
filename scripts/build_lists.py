@@ -43,9 +43,11 @@ COL_CATEGORY = 12
 
 DIR_TO_EN = {
     "Gebaeudeinstallation": "Building_Installation",
+    "Heizungen": "Heaters",
     "Kabel": "Cables",
     "Klemmen": "Terminals",
     "KNX": "KNX",
+    "Leuchten": "Lighting",
     "Mechanik": "Mechanics",
     "Messtechnik": "Measurement",
     "Netzteile": "Power_Supplies",
@@ -61,9 +63,11 @@ DIR_TO_EN = {
 
 CATEGORY_TO_EN = {
     "Gebäudeinstallation": "Building Installation",
+    "Heizungen": "Heaters",
     "Kabel": "Cable",
     "Klemmen": "Terminals",
     "KNX": "KNX",
+    "Leuchten": "Lighting",
     "Mechanik": "Mechanics",
     "Messtechnik": "Measurement",
     "Netzteile": "Power Supplies",

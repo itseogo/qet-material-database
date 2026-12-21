@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 1,826 items, English categories):**
+> **Direct download – complete database (all 1,898 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -26,7 +26,9 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
    - [`en/Cables/Cables_all.csv`](en/Cables/Cables_all.csv)
    - [`en/Connectors/Connectors_all.csv`](en/Connectors/Connectors_all.csv)
    - [`en/Contactors/Contactors_all.csv`](en/Contactors/Contactors_all.csv)
+   - [`en/Heaters/Heaters_all.csv`](en/Heaters/Heaters_all.csv)
    - [`en/KNX/KNX_all.csv`](en/KNX/KNX_all.csv)
+   - [`en/Lighting/Lighting_all.csv`](en/Lighting/Lighting_all.csv)
    - [`en/Measurement/Measurement_all.csv`](en/Measurement/Measurement_all.csv)
    - [`en/Mechanics/Mechanics_all.csv`](en/Mechanics/Mechanics_all.csv)
    - [`en/PLC/PLC_all.csv`](en/PLC/PLC_all.csv)
@@ -49,10 +51,13 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | :--- | :--- | :--- |
 | **Jung** | [`Jung_all.csv`](en/Building_Installation/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (surface-mount IP44 switches & sockets), `A-Serie_Unterputz` (flush-mount inserts `505 U`–`539 VU`, `A 1520 WW`, rockers & frames) |
 
-#### `en/Sensors_Control/` (24 items)
+#### `en/Sensors_Control/` (40 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
+| **Fuhrmeister** | [`Fuhrmeister_all.csv`](en/Sensors_Control/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET NC/NO/CO & twin thermostats for enclosures) |
+| **Rittal** | [`Rittal_all.csv`](en/Sensors_Control/Rittal/Rittal_all.csv) | `SK_Thermostate_Hygrostate` (SK 3110.000 thermostat, SK 3118.000 hygrostat, SK 3114.200 digital temperature controller) |
 | **Siemens** | [`Siemens_all.csv`](en/Sensors_Control/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm plastic pushbuttons, E-STOP, selector/key switches, indicator lights 24 V/230 V, contact & LED modules, enclosures) |
+| **STEGO** | [`STEGO_all.csv`](en/Sensors_Control/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 NC, KTS 011 NO, ZR 011 twin thermostat, ETF 012 electronic hygrotherm) |
 
 #### `en/Connectors/` (69 items)
 | Manufacturer | Combined file | Individual series |
@@ -102,6 +107,21 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Siemens** | [`Siemens_all.csv`](en/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02) |
 | **Theben** | [`Theben_all.csv`](en/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec coupler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Zennio** | [`Zennio_all.csv`](en/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
+
+#### `en/Heaters/` (31 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Fuhrmeister** | [`Fuhrmeister_all.csv`](en/Heaters/Fuhrmeister/Fuhrmeister_all.csv) | `FH_Schaltschrankheizungen` (FH-AM0 15–100 W, FH-AT0 touch-safe 25/50 W, FH-AL0 fan heaters 150/300 W) |
+| **Rittal** | [`Rittal_all.csv`](en/Heaters/Rittal/Rittal_all.csv) | `SK_Schaltschrankheizungen` (SK 3105.310–370 10–150 W without fan & SK 3105.380–400 250–800 W with fan) |
+| **STEGO** | [`STEGO_all.csv`](en/Heaters/STEGO/STEGO_all.csv) | `STEGO_Schaltschrankheizungen` (HG 140 15–150 W, CS 060 / CSF 060 touch-safe 50–150 W, HGL 046 250 W & CR 027 550 W fan heaters) |
+
+#### `en/Lighting/` (25 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **ELMEKO** | [`ELMEKO_all.csv`](en/Lighting/ELMEKO/ELMEKO_all.csv) | `ELMEKO_LED_Schrankleuchten` (LMX-360, LLX-400/800, LEX-350 LED enclosure lights) |
+| **icotek** | [`icotek_all.csv`](en/Lighting/icotek/icotek_all.csv) | `ALLIOLiGHT_Schrankleuchten` (ALLIO 24 V/230 V & ALU-LINE LED enclosure lights) |
+| **R. STAHL** | [`R_Stahl_all.csv`](en/Lighting/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 Zone 1/21 LED linear luminaires & EXLUX 6009 emergency luminaires) |
+| **Rittal** | [`Rittal_all.csv`](en/Lighting/Rittal/Rittal_all.csv) | `SZ_LED_Systemleuchten` (SZ 2500.100–310 LED system lights 400–1200 lm) |
 
 #### `en/Measurement/` (36 items)
 | Manufacturer | Combined file | Individual series |
@@ -202,7 +222,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 1.826 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 1.898 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -215,9 +235,11 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
    - [`qet_material_list.csv`](qet_material_list.csv)
 2. **Ganze Kategorie (alle Hersteller einer Kategorie):**
    - [`data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv`](data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv)
+   - [`data/Heizungen/Heizungen_all.csv`](data/Heizungen/Heizungen_all.csv)
    - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
    - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
    - [`data/KNX/KNX_all.csv`](data/KNX/KNX_all.csv)
+   - [`data/Leuchten/Leuchten_all.csv`](data/Leuchten/Leuchten_all.csv)
    - [`data/Mechanik/Mechanik_all.csv`](data/Mechanik/Mechanik_all.csv)
    - [`data/Messtechnik/Messtechnik_all.csv`](data/Messtechnik/Messtechnik_all.csv)
    - [`data/Netzteile/Netzteile_all.csv`](data/Netzteile/Netzteile_all.csv)
@@ -241,10 +263,13 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | :--- | :--- | :--- |
 | **Jung** | [`Jung_all.csv`](data/Gebaeudeinstallation/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (Aufputz-Feuchtraum IP44 Schalter & Steckdosen), `A-Serie_Unterputz` (UP-Einsätze `505 U`–`539 VU`, `A 1520 WW`, Wippen & Rahmen alpinweiß) |
 
-#### `data/Sensorik/` (24 Artikel)
+#### `data/Sensorik/` (40 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
+| **Fuhrmeister** | [`Fuhrmeister_all.csv`](data/Sensorik/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET Öffner/Schließer/Wechsler & Doppelthermostat für Schaltschränke) |
+| **Rittal** | [`Rittal_all.csv`](data/Sensorik/Rittal/Rittal_all.csv) | `SK_Thermostate_Hygrostate` (SK 3110.000 Thermostat, SK 3118.000 Hygrostat, SK 3114.200 Digital-Temperaturregler) |
 | **Siemens** | [`Siemens_all.csv`](data/Sensorik/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm Kunststoff Drucktaster, NOT-HALT, Wahl-/Schlüsselschalter, Leuchtmelder 24 V/230 V, Kontakt-/LED-Module, Gehäuse) |
+| **STEGO** | [`STEGO_all.csv`](data/Sensorik/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 Öffner, KTS 011 Schließer, ZR 011 Zwillings-Thermostat, ETF 012 elektronischer Hygrotherm) |
 
 #### `data/SPS/` (88 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
@@ -304,6 +329,21 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Siemens** | [`Siemens_all.csv`](data/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02) |
 | **Theben** | [`Theben_all.csv`](data/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec Koppler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Zennio** | [`Zennio_all.csv`](data/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
+
+#### `data/Heizungen/` (31 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **Fuhrmeister** | [`Fuhrmeister_all.csv`](data/Heizungen/Fuhrmeister/Fuhrmeister_all.csv) | `FH_Schaltschrankheizungen` (FH-AM0 15–100 W, FH-AT0 mit Berührungsschutz 25/50 W, FH-AL0 Heizgebläse 150/300 W) |
+| **Rittal** | [`Rittal_all.csv`](data/Heizungen/Rittal/Rittal_all.csv) | `SK_Schaltschrankheizungen` (SK 3105.310–370 10–150 W ohne Lüfter & SK 3105.380–400 250–800 W mit Lüfter) |
+| **STEGO** | [`STEGO_all.csv`](data/Heizungen/STEGO/STEGO_all.csv) | `STEGO_Schaltschrankheizungen` (HG 140 15–150 W, CS 060 / CSF 060 berührsicher 50–150 W, HGL 046 250 W & CR 027 550 W Heizgebläse) |
+
+#### `data/Leuchten/` (25 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **ELMEKO** | [`ELMEKO_all.csv`](data/Leuchten/ELMEKO/ELMEKO_all.csv) | `ELMEKO_LED_Schrankleuchten` (LMX-360, LLX-400/800, LEX-350 LED-Schaltschrankleuchten) |
+| **icotek** | [`icotek_all.csv`](data/Leuchten/icotek/icotek_all.csv) | `ALLIOLiGHT_Schrankleuchten` (ALLIO 24 V/230 V & ALU-LINE LED-Schaltschrankleuchten) |
+| **R. STAHL** | [`R_Stahl_all.csv`](data/Leuchten/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 ATEX Zone 1/21 LED-Langfeldleuchten & EXLUX 6009 Notleuchten) |
+| **Rittal** | [`Rittal_all.csv`](data/Leuchten/Rittal/Rittal_all.csv) | `SZ_LED_Systemleuchten` (SZ 2500.100–310 LED-Systemleuchten 400–1200 lm) |
 
 #### `data/Mechanik/` (90 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
