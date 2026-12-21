@@ -1,0 +1,9 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors
+Siemens SITOP PSU6200 Netzteil 1-phasig 24V DC 1,3A;SIE.6EP3331-7SB00-0AX0;Siemens;6EP3331-7SB00-0AX0;;;1;stk;Netzteil;;;SITOP PSU6200 24V/1,3A;Netzteile;24V DC;1,3A;;;25;100;88;;;
+Siemens SITOP PSU6200 Netzteil 1-phasig 24V DC 2,5A;SIE.6EP3332-7SB00-0AX0;Siemens;6EP3332-7SB00-0AX0;;;1;stk;Netzteil;;;SITOP PSU6200 24V/2,5A;Netzteile;24V DC;2,5A;;;25;100;88;;;
+Siemens SITOP PSU6200 Netzteil 1-phasig 24V DC 5A;SIE.6EP3333-7SB00-0AX0;Siemens;6EP3333-7SB00-0AX0;;;1;stk;Netzteil;;;SITOP PSU6200 24V/5A;Netzteile;24V DC;5A;;;40;100;88;;;
+Siemens SITOP PSU6200 Netzteil 1-phasig 24V DC 10A;SIE.6EP3334-7SB00-0AX0;Siemens;6EP3334-7SB00-0AX0;;;1;stk;Netzteil;;;SITOP PSU6200 24V/10A;Netzteile;24V DC;10A;;;45;135;125;;;
+Siemens SITOP PSU6200 Netzteil 1-phasig 24V DC 20A;SIE.6EP3336-7SB00-0AX0;Siemens;6EP3336-7SB00-0AX0;;;1;stk;Netzteil;;;SITOP PSU6200 24V/20A;Netzteile;24V DC;20A;;;70;135;155;;;
+Siemens SITOP PSU6200 Netzteil 3-phasig 24V DC 20A;SIE.6EP3436-7SB00-0AX0;Siemens;6EP3436-7SB00-0AX0;;;1;stk;Netzteil;;;SITOP PSU6200 3AC 24V/20A;Netzteile;24V DC;20A;;;70;135;155;;;
+Siemens SITOP PSU6200 Netzteil 3-phasig 24V DC 40A;SIE.6EP3437-7SB00-0AX0;Siemens;6EP3437-7SB00-0AX0;;;1;stk;Netzteil;;;SITOP PSU6200 3AC 24V/40A;Netzteile;24V DC;40A;;;95;135;155;;;

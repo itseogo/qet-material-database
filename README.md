@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, and cable outer diameters in `Breite [mm]` / `width`).
 
-> **Direct download – complete database (all 1,303 items, English categories):**
+> **Direct download – complete database (all 1,356 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -27,6 +27,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
    - [`en/Connectors/Connectors_all.csv`](en/Connectors/Connectors_all.csv)
    - [`en/Contactors/Contactors_all.csv`](en/Contactors/Contactors_all.csv)
    - [`en/Mechanics/Mechanics_all.csv`](en/Mechanics/Mechanics_all.csv)
+   - [`en/Power_Supplies/Power_Supplies_all.csv`](en/Power_Supplies/Power_Supplies_all.csv)
    - [`en/Protection/Protection_all.csv`](en/Protection/Protection_all.csv)
    - [`en/Relays/Relays_all.csv`](en/Relays/Relays_all.csv)
    - [`en/Sensors_Control/Sensors_Control_all.csv`](en/Sensors_Control/Sensors_Control_all.csv)
@@ -95,6 +96,16 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Hager** | [`Hager_all.csv`](en/Mechanics/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC flush-mount & VA12CN–VA48CN surface-mount), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
 | **Rittal** | [`Rittal_all.csv`](en/Mechanics/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (terminal boxes & E-Boxes IP66), `AX_Kompaktschaltschraenke` (compact enclosures 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (baying enclosures 600–1200×2000 mm IP55) |
 
+#### `en/Power_Supplies/` (53 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Murrelektronik** | [`Murrelektronik_all.csv`](en/Power_Supplies/Murrelektronik/Murrelektronik_all.csv) | `Emparro_Netzteile` (Emparro 1AC 5–20 A & 3AC 10–40 A, 24 V DC) |
+| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Power_Supplies/Phoenix_Contact/Phoenix_Contact_all.csv) | `QUINT4_TRIO_Netzteile` (QUINT4-PS 1AC/3AC 2.5–40 A & TRIO-PS-2G 3–20 A, 24 V DC) |
+| **PULS** | [`PULS_all.csv`](en/Power_Supplies/PULS/PULS_all.csv) | `DIMENSION_Netzteile` (CS5/CS10, CP5/CP10/CP20, QS10/QS20, QT20/QT40, 24 V DC) |
+| **Siemens** | [`Siemens_all.csv`](en/Power_Supplies/Siemens/Siemens_all.csv) | `SITOP_PSU6200_Netzteile` (SITOP PSU6200 1AC 1.3–20 A & 3AC 20–40 A, 24 V DC) |
+| **Wago** | [`Wago_all.csv`](en/Power_Supplies/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1.25–20 A, 24 V DC) |
+| **Weidmüller** | [`Weidmueller_all.csv`](en/Power_Supplies/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
+
 #### `en/Relays/` (42 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
@@ -151,7 +162,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben und Außendurchmesser in `Breite [mm]`).
 
-> **Direkt-Download komplette Datenbank (alle 1.303 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 1.356 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -167,6 +178,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
    - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
    - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
    - [`data/Mechanik/Mechanik_all.csv`](data/Mechanik/Mechanik_all.csv)
+   - [`data/Netzteile/Netzteile_all.csv`](data/Netzteile/Netzteile_all.csv)
    - [`data/Relais/Relais_all.csv`](data/Relais/Relais_all.csv)
    - [`data/Schuetze/Schuetze_all.csv`](data/Schuetze/Schuetze_all.csv)
    - [`data/Schutzeinrichtung/Schutzeinrichtung_all.csv`](data/Schutzeinrichtung/Schutzeinrichtung_all.csv)
@@ -235,6 +247,16 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **ABN** | [`ABN_all.csv`](data/Mechanik/ABN/ABN_all.csv) | `Amigo_Kleinverteiler` (A12UP–A48UP UP & A12A–A48A AP 12–48 TE), `S-Serie_Zaehlerschraenke` (S27–S47 1100 mm & S29–S49 1400 mm IP43) |
 | **Hager** | [`Hager_all.csv`](data/Mechanik/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC UP & VA12CN–VA48CN AP), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
 | **Rittal** | [`Rittal_all.csv`](data/Mechanik/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (Klemmenkästen & E-Boxen IP66), `AX_Kompaktschaltschraenke` (Kompaktschaltschränke 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (Anreih-Schaltschränke 600–1200×2000 mm IP55) |
+
+#### `data/Netzteile/` (53 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **Murrelektronik** | [`Murrelektronik_all.csv`](data/Netzteile/Murrelektronik/Murrelektronik_all.csv) | `Emparro_Netzteile` (Emparro 1-phasig 5–20 A & 3-phasig 10–40 A, 24 V DC) |
+| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Netzteile/Phoenix_Contact/Phoenix_Contact_all.csv) | `QUINT4_TRIO_Netzteile` (QUINT4-PS 1AC/3AC 2,5–40 A & TRIO-PS-2G 3–20 A, 24 V DC) |
+| **PULS** | [`PULS_all.csv`](data/Netzteile/PULS/PULS_all.csv) | `DIMENSION_Netzteile` (CS5/CS10, CP5/CP10/CP20, QS10/QS20, QT20/QT40, 24 V DC) |
+| **Siemens** | [`Siemens_all.csv`](data/Netzteile/Siemens/Siemens_all.csv) | `SITOP_PSU6200_Netzteile` (SITOP PSU6200 1-phasig 1,3–20 A & 3-phasig 20–40 A, 24 V DC) |
+| **Wago** | [`Wago_all.csv`](data/Netzteile/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1,25–20 A, 24 V DC) |
+| **Weidmüller** | [`Weidmueller_all.csv`](data/Netzteile/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
 #### `data/Relais/` (42 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
