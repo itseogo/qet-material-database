@@ -1,7 +1,7 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-ABB SV/S 30.640.5.1 KNX Spannungsversorgung 640mA Diagnose 4TE REG;ABB.2CDG110146R0011;ABB;2CDG110146R0011;;;1;stk;KNX Spannungsversorgung;;;SV/S 30.640.5.1;KNX;230V AC;0,64A;;;72;90;64.5;;;;
-ABB IPS/S 3.1.1 KNX IP-Schnittstelle 2TE REG;ABB.2CDG110177R0011;ABB;2CDG110177R0011;;;1;stk;KNX IP-Schnittstelle;;;IPS/S 3.1.1;KNX;30V DC;;;;36;90;64.5;;;;
-ABB SA/S 8.16.2.2 KNX Schaltaktor 8-fach 16A REG;ABB.2CDG110263R0011;ABB;2CDG110263R0011;;;1;stk;KNX Schaltaktor;;;SA/S 8.16.2.2;KNX;230V AC;16A;;;144;90;64.5;;;;
-ABB JRA/S 4.230.5.1 KNX Jalousieaktor 4-fach 230V AC REG;ABB.2CDG110125R0011;ABB;2CDG110125R0011;;;1;stk;KNX Jalousieaktor;;;JRA/S 4.230.5.1;KNX;230V AC;;;;72;90;64.5;;;;
-ABB UD/S 4.210.2.1 KNX Universal-Dimmaktor 4-fach 4x210W REG;ABB.2CKA006197A0047;ABB;2CKA006197A0047;;;1;stk;KNX Dimmaktor;;;UD/S 4.210.2.1;KNX;230V AC;;;;144;90;64.5;;;;
+ABB SV/S 30.640.5.1 KNX Spannungsversorgung 640mA Diagnose 4TE REG;ABB.2CDG110146R0011;ABB;2CDG110146R0011;;;1;stk;KNX Spannungsversorgung;;;SV/S 30.640.5.1;KNX;230V AC;0,64A;;;72;90;64.5;;;;4016779866699
+ABB IPS/S 3.1.1 KNX IP-Schnittstelle 2TE REG;ABB.2CDG110177R0011;ABB;2CDG110177R0011;;;1;stk;KNX IP-Schnittstelle;;;IPS/S 3.1.1;KNX;30V DC;;;;36;90;64.5;;;;4016779906517
+ABB SA/S 8.16.2.2 KNX Schaltaktor 8-fach 16A REG;ABB.2CDG110263R0011;ABB;2CDG110263R0011;;;1;stk;KNX Schaltaktor;;;SA/S 8.16.2.2;KNX;230V AC;16A;;;144;90;64.5;;;;4016779066679
+ABB JRA/S 4.230.5.1 KNX Jalousieaktor 4-fach 230V AC REG;ABB.2CDG110125R0011;ABB;2CDG110125R0011;;;1;stk;KNX Jalousieaktor;;;JRA/S 4.230.5.1;KNX;230V AC;;;;72;90;64.5;;;;4016779698443
+ABB UD/S 4.210.2.1 KNX Universal-Dimmaktor 4-fach 4x210W REG;ABB.2CKA006197A0047;ABB;2CKA006197A0047;;;1;stk;KNX Dimmaktor;;;UD/S 4.210.2.1;KNX;230V AC;;;;144;90;64.5;;;;4011395251867

@@ -1,11 +1,11 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-MDT STV-0640.02 KNX Busspannungsversorgung 640mA 4TE REG;MDT.STV-0640.02;MDT;STV-0640.02;;;1;stk;KNX Spannungsversorgung;;;STV-0640.02;KNX;230V AC;0,64A;;;72;90;65;;;;
-MDT SCN-IP000.03 KNX IP Interface Secure 2TE REG;MDT.SCN-IP000.03;MDT;SCN-IP000.03;;;1;stk;KNX IP-Schnittstelle;;;SCN-IP000.03;KNX;30V DC;;;;36;90;65;;;;
+MDT STV-0640.02 KNX Busspannungsversorgung 640mA 4TE REG;MDT.STV-0640.02;MDT;STV-0640.02;;;1;stk;KNX Spannungsversorgung;;;STV-0640.02;KNX;230V AC;0,64A;;;72;90;65;;;;4251916100070
+MDT SCN-IP000.03 KNX IP Interface Secure 2TE REG;MDT.SCN-IP000.03;MDT;SCN-IP000.03;;;1;stk;KNX IP-Schnittstelle;;;SCN-IP000.03;KNX;30V DC;;;;36;90;65;;;;4251916100100
 MDT AKI-0816.03 KNX Schaltaktor 8-fach 16A 8TE REG;MDT.AKI-0816.03;MDT;AKI-0816.03;;;1;stk;KNX Schaltaktor;;;AKI-0816.03;KNX;230V AC;16A;;;144;90;65;;;;
-MDT AKS-1216.03 KNX Schaltaktor 12-fach 16A 8TE REG;MDT.AKS-1216.03;MDT;AKS-1216.03;;;1;stk;KNX Schaltaktor;;;AKS-1216.03;KNX;230V AC;16A;;;144;90;65;;;;
-MDT JAL-0810.02 KNX Jalousieaktor 8-fach 230V AC 8TE REG;MDT.JAL-0810.02;MDT;JAL-0810.02;;;1;stk;KNX Jalousieaktor;;;JAL-0810.02;KNX;230V AC;10A;;;144;90;65;;;;
-MDT AKD-0401.02 KNX Universal-Dimmaktor 4-fach 6TE REG;MDT.AKD-0401.02;MDT;AKD-0401.02;;;1;stk;KNX Dimmaktor;;;AKD-0401.02;KNX;230V AC;;;;108;90;65;;;;
-MDT AKH-0800.03 KNX Heizungsaktor 8-fach 4TE REG;MDT.AKH-0800.03;MDT;AKH-0800.03;;;1;stk;KNX Heizungsaktor;;;AKH-0800.03;KNX;230V AC;;;;72;90;65;;;;
-MDT BE-08000.02 KNX Binäreingang 8-fach potentialfrei 4TE REG;MDT.BE-08000.02;MDT;BE-08000.02;;;1;stk;KNX Binäreingang;;;BE-08000.02;KNX;30V DC;;;;72;90;65;;;;
-MDT BE-GT2TW.02 KNX Glastaster II Smart weiß mit Temperatursensor UP;MDT.BE-GT2TW.02;MDT;BE-GT2TW.02;;;1;stk;KNX Tastsensor;;;BE-GT2TW.02;KNX;30V DC;;;;92;92;28;;;;
+MDT AKS-1216.03 KNX Schaltaktor 12-fach 16A 8TE REG;MDT.AKS-1216.03;MDT;AKS-1216.03;;;1;stk;KNX Schaltaktor;;;AKS-1216.03;KNX;230V AC;16A;;;144;90;65;;;;4251916130350
+MDT JAL-0810.02 KNX Jalousieaktor 8-fach 230V AC 8TE REG;MDT.JAL-0810.02;MDT;JAL-0810.02;;;1;stk;KNX Jalousieaktor;;;JAL-0810.02;KNX;230V AC;10A;;;144;90;65;;;;4251916130633
+MDT AKD-0401.02 KNX Universal-Dimmaktor 4-fach 6TE REG;MDT.AKD-0401.02;MDT;AKD-0401.02;;;1;stk;KNX Dimmaktor;;;AKD-0401.02;KNX;230V AC;;;;108;90;65;;;;4251916130053
+MDT AKH-0800.03 KNX Heizungsaktor 8-fach 4TE REG;MDT.AKH-0800.03;MDT;AKH-0800.03;;;1;stk;KNX Heizungsaktor;;;AKH-0800.03;KNX;230V AC;;;;72;90;65;;;;4251916130152
+MDT BE-08000.02 KNX Binäreingang 8-fach potentialfrei 4TE REG;MDT.BE-08000.02;MDT;BE-08000.02;;;1;stk;KNX Binäreingang;;;BE-08000.02;KNX;30V DC;;;;72;90;65;;;;4251916110079
+MDT BE-GT2TW.02 KNX Glastaster II Smart weiß mit Temperatursensor UP;MDT.BE-GT2TW.02;MDT;BE-GT2TW.02;;;1;stk;KNX Tastsensor;;;BE-GT2TW.02;KNX;30V DC;;;;92;92;28;;;;4251916112240

@@ -796,72 +796,72 @@ L/L Installationsetagenklemme AITB 2.5 BB L-L, 2,5 mm², dunkelbeige;WDM.2668900
 N/L Installationsetagenklemme AITB 2.5 BB N-L, 2,5 mm², dunkelbeige;WDM.2668910000;Weidmüller;2668910000;;Weidmüller;1;stk;;;;AITB 2.5 BB N-L;Klemmen;400 V;24 A;;;5,1;103;50,1;;;;
 N/L/PE Installationsetagenklemme (ohne Sammelschiene) AITB 2.5 N-L-PE, 2,5 mm², dunkelbeige;WDM.2669020000;Weidmüller;2669020000;;Weidmüller;1;stk;;;;AITB 2.5 N-L-PE;Klemmen;400 V;24 A;;;5,1;98;50,1;;;;
 L/L Installationsetagenklemme (ohne Sammelschiene) AITB 2.5 L-L, 2,5 mm², dunkelbeige;WDM.2669000000;Weidmüller;2669000000;;Weidmüller;1;stk;;;;AITB 2.5 L-L;Klemmen;400 V;24 A;;;5,1;98;50,1;;;;
-ABB SV/S 30.640.5.1 KNX Spannungsversorgung 640mA Diagnose 4TE REG;ABB.2CDG110146R0011;ABB;2CDG110146R0011;;;1;stk;KNX Spannungsversorgung;;;SV/S 30.640.5.1;KNX;230V AC;0,64A;;;72;90;64.5;;;;
-ABB IPS/S 3.1.1 KNX IP-Schnittstelle 2TE REG;ABB.2CDG110177R0011;ABB;2CDG110177R0011;;;1;stk;KNX IP-Schnittstelle;;;IPS/S 3.1.1;KNX;30V DC;;;;36;90;64.5;;;;
-ABB SA/S 8.16.2.2 KNX Schaltaktor 8-fach 16A REG;ABB.2CDG110263R0011;ABB;2CDG110263R0011;;;1;stk;KNX Schaltaktor;;;SA/S 8.16.2.2;KNX;230V AC;16A;;;144;90;64.5;;;;
-ABB JRA/S 4.230.5.1 KNX Jalousieaktor 4-fach 230V AC REG;ABB.2CDG110125R0011;ABB;2CDG110125R0011;;;1;stk;KNX Jalousieaktor;;;JRA/S 4.230.5.1;KNX;230V AC;;;;72;90;64.5;;;;
-ABB UD/S 4.210.2.1 KNX Universal-Dimmaktor 4-fach 4x210W REG;ABB.2CKA006197A0047;ABB;2CKA006197A0047;;;1;stk;KNX Dimmaktor;;;UD/S 4.210.2.1;KNX;230V AC;;;;144;90;64.5;;;;
-Busch-Jaeger 6197/13-101 KNX Universal-Dimmaktor 4-fach 4x315W REG;BJ.2CKA006197A0033;Busch-Jaeger;2CKA006197A0033;;;1;stk;KNX Dimmaktor;;;6197/13-101;KNX;230V AC;;;;144;90;64;;;;
+ABB SV/S 30.640.5.1 KNX Spannungsversorgung 640mA Diagnose 4TE REG;ABB.2CDG110146R0011;ABB;2CDG110146R0011;;;1;stk;KNX Spannungsversorgung;;;SV/S 30.640.5.1;KNX;230V AC;0,64A;;;72;90;64.5;;;;4016779866699
+ABB IPS/S 3.1.1 KNX IP-Schnittstelle 2TE REG;ABB.2CDG110177R0011;ABB;2CDG110177R0011;;;1;stk;KNX IP-Schnittstelle;;;IPS/S 3.1.1;KNX;30V DC;;;;36;90;64.5;;;;4016779906517
+ABB SA/S 8.16.2.2 KNX Schaltaktor 8-fach 16A REG;ABB.2CDG110263R0011;ABB;2CDG110263R0011;;;1;stk;KNX Schaltaktor;;;SA/S 8.16.2.2;KNX;230V AC;16A;;;144;90;64.5;;;;4016779066679
+ABB JRA/S 4.230.5.1 KNX Jalousieaktor 4-fach 230V AC REG;ABB.2CDG110125R0011;ABB;2CDG110125R0011;;;1;stk;KNX Jalousieaktor;;;JRA/S 4.230.5.1;KNX;230V AC;;;;72;90;64.5;;;;4016779698443
+ABB UD/S 4.210.2.1 KNX Universal-Dimmaktor 4-fach 4x210W REG;ABB.2CKA006197A0047;ABB;2CKA006197A0047;;;1;stk;KNX Dimmaktor;;;UD/S 4.210.2.1;KNX;230V AC;;;;144;90;64.5;;;;4011395251867
+Busch-Jaeger 6197/13-101 KNX Universal-Dimmaktor 4-fach 4x315W REG;BJ.2CKA006197A0033;Busch-Jaeger;2CKA006197A0033;;;1;stk;KNX Dimmaktor;;;6197/13-101;KNX;230V AC;;;;144;90;64;;;;4011395163634
 Busch-Jaeger 6197/14 KNX Universal-Dimmaktor 6-fach 6x315W REG;BJ.6197/14;Busch-Jaeger;6197/14;;;1;stk;KNX Dimmaktor;;;6197/14;KNX;230V AC;;;;216;90;64;;;;
 Busch-Jaeger 6197/15 KNX Universal-Dimmaktor 4-fach 4x600W REG;BJ.6197/15;Busch-Jaeger;6197/15;;;1;stk;KNX Dimmaktor;;;6197/15;KNX;230V AC;;;;216;90;64;;;;
-Busch-Jaeger 6186/01 UP KNX Netzteil und Busankoppler für ComfortPanel;BJ.2CKA006186A0022;Busch-Jaeger;2CKA006186A0022;;;1;stk;KNX Systemgerät;;;6186/01 UP;KNX;230V AC;;;;71;71;40;;;;
+Busch-Jaeger 6186/01 UP KNX Netzteil und Busankoppler für ComfortPanel;BJ.2CKA006186A0022;Busch-Jaeger;2CKA006186A0022;;;1;stk;KNX Systemgerät;;;6186/01 UP;KNX;230V AC;;;;71;71;40;;;;4011395158852
 Busch-Jaeger 6320/38 Busch-triton KNX Bedienelement 3/6-fach mit IR UP;BJ.6320/38;Busch-Jaeger;6320/38;;;1;stk;KNX Tastsensor;;;6320/38;KNX;30V DC;;;;90;155;25;;;;
-Gira 212200 KNX Spannungsversorgung 320mA mit Drossel REG;GIRA.212200;Gira;212200;;;1;stk;KNX Spannungsversorgung;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;;
-Gira 213000 KNX Spannungsversorgung 640mA mit Drossel REG;GIRA.213000;Gira;213000;;;1;stk;KNX Spannungsversorgung;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;;
-Gira 216700 KNX IP-Router Secure 2TE REG;GIRA.216700;Gira;216700;;;1;stk;KNX IP-Router;;;216700;KNX;30V DC;;;;36;90;65;;;;
-Gira 502800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Standard 16A REG;GIRA.502800;Gira;502800;;;1;stk;KNX Schaltaktor;;;502800;KNX;230V AC;16A;;;144;90;65;;;;
-Gira 503800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Komfort 16A REG;GIRA.503800;Gira;503800;;;1;stk;KNX Schaltaktor;;;503800;KNX;230V AC;16A;;;144;90;65;;;;
-Gira 217400 KNX Universal-Dimmaktor 4-fach 4x250W REG;GIRA.217400;Gira;217400;;;1;stk;KNX Dimmaktor;;;217400;KNX;230V AC;;;;144;90;65;;;;
-Jung 20640 REG KNX Spannungsversorgung 640mA 4TE REG;JUNG.20640REG;Jung;20640 REG;;;1;stk;KNX Spannungsversorgung;;;20640 REG;KNX;230V AC;0,64A;;;72;90;70;;;;
-Jung IPS 300 SREG KNX IP-Schnittstelle Secure 2TE REG;JUNG.IPS300SREG;Jung;IPS 300 SREG;;;1;stk;KNX IP-Schnittstelle;;;IPS 300 SREG;KNX;30V DC;;;;36;90;70;;;;
-Jung IPR 300 SREG KNX IP-Router Secure 2TE REG;JUNG.IPR300SREG;Jung;IPR 300 SREG;;;1;stk;KNX IP-Router;;;IPR 300 SREG;KNX;30V DC;;;;36;90;70;;;;
-Jung 2308.16 REGHM KNX Schaltaktor 8-fach 16A Handbedienung REG;JUNG.2308.16REGHM;Jung;2308.16 REGHM;;;1;stk;KNX Schaltaktor;;;2308.16 REGHM;KNX;230V AC;16A;;;144;90;70;;;;
-Jung 2504 REGHE KNX Jalousieaktor 4-fach 230V AC 4TE REG;JUNG.2504REGHE;Jung;2504 REGHE;;;1;stk;KNX Jalousieaktor;;;2504 REGHE;KNX;230V AC;;;;72;90;70;;;;
-Jung 3904 REGHE KNX LED-Universal-Dimmaktor 4-fach REG;JUNG.3904REGHE;Jung;3904 REGHE;;;1;stk;KNX Dimmaktor;;;3904 REGHE;KNX;230V AC;;;;72;90;70;;;;
-MDT STV-0640.02 KNX Busspannungsversorgung 640mA 4TE REG;MDT.STV-0640.02;MDT;STV-0640.02;;;1;stk;KNX Spannungsversorgung;;;STV-0640.02;KNX;230V AC;0,64A;;;72;90;65;;;;
-MDT SCN-IP000.03 KNX IP Interface Secure 2TE REG;MDT.SCN-IP000.03;MDT;SCN-IP000.03;;;1;stk;KNX IP-Schnittstelle;;;SCN-IP000.03;KNX;30V DC;;;;36;90;65;;;;
+Gira 212200 KNX Spannungsversorgung 320mA mit Drossel REG;GIRA.212200;Gira;212200;;;1;stk;KNX Spannungsversorgung;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;;4010337023227
+Gira 213000 KNX Spannungsversorgung 640mA mit Drossel REG;GIRA.213000;Gira;213000;;;1;stk;KNX Spannungsversorgung;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;;4010337023234
+Gira 216700 KNX IP-Router Secure 2TE REG;GIRA.216700;Gira;216700;;;1;stk;KNX IP-Router;;;216700;KNX;30V DC;;;;36;90;65;;;;4010337084440
+Gira 502800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Standard 16A REG;GIRA.502800;Gira;502800;;;1;stk;KNX Schaltaktor;;;502800;KNX;230V AC;16A;;;144;90;65;;;;4010337061076
+Gira 503800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Komfort 16A REG;GIRA.503800;Gira;503800;;;1;stk;KNX Schaltaktor;;;503800;KNX;230V AC;16A;;;144;90;65;;;;4010337060994
+Gira 217400 KNX Universal-Dimmaktor 4-fach 4x250W REG;GIRA.217400;Gira;217400;;;1;stk;KNX Dimmaktor;;;217400;KNX;230V AC;;;;144;90;65;;;;4010337082224
+Jung 20640 REG KNX Spannungsversorgung 640mA 4TE REG;JUNG.20640REG;Jung;20640 REG;;;1;stk;KNX Spannungsversorgung;;;20640 REG;KNX;230V AC;0,64A;;;72;90;70;;;;4011377159044
+Jung IPS 300 SREG KNX IP-Schnittstelle Secure 2TE REG;JUNG.IPS300SREG;Jung;IPS 300 SREG;;;1;stk;KNX IP-Schnittstelle;;;IPS 300 SREG;KNX;30V DC;;;;36;90;70;;;;4011377173378
+Jung IPR 300 SREG KNX IP-Router Secure 2TE REG;JUNG.IPR300SREG;Jung;IPR 300 SREG;;;1;stk;KNX IP-Router;;;IPR 300 SREG;KNX;30V DC;;;;36;90;70;;;;4011377173385
+Jung 2308.16 REGHM KNX Schaltaktor 8-fach 16A Handbedienung REG;JUNG.2308.16REGHM;Jung;2308.16 REGHM;;;1;stk;KNX Schaltaktor;;;2308.16 REGHM;KNX;230V AC;16A;;;144;90;70;;;;4011377020924
+Jung 2504 REGHE KNX Jalousieaktor 4-fach 230V AC 4TE REG;JUNG.2504REGHE;Jung;2504 REGHE;;;1;stk;KNX Jalousieaktor;;;2504 REGHE;KNX;230V AC;;;;72;90;70;;;;4011377020955
+Jung 3904 REGHE KNX LED-Universal-Dimmaktor 4-fach REG;JUNG.3904REGHE;Jung;3904 REGHE;;;1;stk;KNX Dimmaktor;;;3904 REGHE;KNX;230V AC;;;;72;90;70;;;;4011377117020
+MDT STV-0640.02 KNX Busspannungsversorgung 640mA 4TE REG;MDT.STV-0640.02;MDT;STV-0640.02;;;1;stk;KNX Spannungsversorgung;;;STV-0640.02;KNX;230V AC;0,64A;;;72;90;65;;;;4251916100070
+MDT SCN-IP000.03 KNX IP Interface Secure 2TE REG;MDT.SCN-IP000.03;MDT;SCN-IP000.03;;;1;stk;KNX IP-Schnittstelle;;;SCN-IP000.03;KNX;30V DC;;;;36;90;65;;;;4251916100100
 MDT AKI-0816.03 KNX Schaltaktor 8-fach 16A 8TE REG;MDT.AKI-0816.03;MDT;AKI-0816.03;;;1;stk;KNX Schaltaktor;;;AKI-0816.03;KNX;230V AC;16A;;;144;90;65;;;;
-MDT AKS-1216.03 KNX Schaltaktor 12-fach 16A 8TE REG;MDT.AKS-1216.03;MDT;AKS-1216.03;;;1;stk;KNX Schaltaktor;;;AKS-1216.03;KNX;230V AC;16A;;;144;90;65;;;;
-MDT JAL-0810.02 KNX Jalousieaktor 8-fach 230V AC 8TE REG;MDT.JAL-0810.02;MDT;JAL-0810.02;;;1;stk;KNX Jalousieaktor;;;JAL-0810.02;KNX;230V AC;10A;;;144;90;65;;;;
-MDT AKD-0401.02 KNX Universal-Dimmaktor 4-fach 6TE REG;MDT.AKD-0401.02;MDT;AKD-0401.02;;;1;stk;KNX Dimmaktor;;;AKD-0401.02;KNX;230V AC;;;;108;90;65;;;;
-MDT AKH-0800.03 KNX Heizungsaktor 8-fach 4TE REG;MDT.AKH-0800.03;MDT;AKH-0800.03;;;1;stk;KNX Heizungsaktor;;;AKH-0800.03;KNX;230V AC;;;;72;90;65;;;;
-MDT BE-08000.02 KNX Binäreingang 8-fach potentialfrei 4TE REG;MDT.BE-08000.02;MDT;BE-08000.02;;;1;stk;KNX Binäreingang;;;BE-08000.02;KNX;30V DC;;;;72;90;65;;;;
-MDT BE-GT2TW.02 KNX Glastaster II Smart weiß mit Temperatursensor UP;MDT.BE-GT2TW.02;MDT;BE-GT2TW.02;;;1;stk;KNX Tastsensor;;;BE-GT2TW.02;KNX;30V DC;;;;92;92;28;;;;
-Siemens GAMMA N 125/22 KNX Spannungsversorgung 640mA 4TE REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;stk;KNX Spannungsversorgung;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;
-Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2TE REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;stk;KNX IP-Schnittstelle;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;
+MDT AKS-1216.03 KNX Schaltaktor 12-fach 16A 8TE REG;MDT.AKS-1216.03;MDT;AKS-1216.03;;;1;stk;KNX Schaltaktor;;;AKS-1216.03;KNX;230V AC;16A;;;144;90;65;;;;4251916130350
+MDT JAL-0810.02 KNX Jalousieaktor 8-fach 230V AC 8TE REG;MDT.JAL-0810.02;MDT;JAL-0810.02;;;1;stk;KNX Jalousieaktor;;;JAL-0810.02;KNX;230V AC;10A;;;144;90;65;;;;4251916130633
+MDT AKD-0401.02 KNX Universal-Dimmaktor 4-fach 6TE REG;MDT.AKD-0401.02;MDT;AKD-0401.02;;;1;stk;KNX Dimmaktor;;;AKD-0401.02;KNX;230V AC;;;;108;90;65;;;;4251916130053
+MDT AKH-0800.03 KNX Heizungsaktor 8-fach 4TE REG;MDT.AKH-0800.03;MDT;AKH-0800.03;;;1;stk;KNX Heizungsaktor;;;AKH-0800.03;KNX;230V AC;;;;72;90;65;;;;4251916130152
+MDT BE-08000.02 KNX Binäreingang 8-fach potentialfrei 4TE REG;MDT.BE-08000.02;MDT;BE-08000.02;;;1;stk;KNX Binäreingang;;;BE-08000.02;KNX;30V DC;;;;72;90;65;;;;4251916110079
+MDT BE-GT2TW.02 KNX Glastaster II Smart weiß mit Temperatursensor UP;MDT.BE-GT2TW.02;MDT;BE-GT2TW.02;;;1;stk;KNX Tastsensor;;;BE-GT2TW.02;KNX;30V DC;;;;92;92;28;;;;4251916112240
+Siemens GAMMA N 125/22 KNX Spannungsversorgung 640mA 4TE REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;stk;KNX Spannungsversorgung;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;4001869435527
+Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2TE REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;stk;KNX IP-Schnittstelle;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;4047625006235
 Siemens GAMMA N 512/12 KNX Schaltaktor REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;stk;KNX Schaltaktor;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;;
-Siemens GAMMA N 523/02 KNX Jalousieaktor REG;SIE.5WG1523-1AB02;Siemens;5WG1523-1AB02;;;1;stk;KNX Jalousieaktor;;;N 523/02;KNX;230V AC;;;;72;90;60;;;;
+Siemens GAMMA N 523/02 KNX Jalousieaktor REG;SIE.5WG1523-1AB02;Siemens;5WG1523-1AB02;;;1;stk;KNX Jalousieaktor;;;N 523/02;KNX;230V AC;;;;72;90;60;;;;4001869304632
 Siemens GAMMA N 562/02 KNX Heizungsaktor REG;SIE.5WG1562-1AB02;Siemens;5WG1562-1AB02;;;1;stk;KNX Heizungsaktor;;;N 562/02;KNX;230V AC;;;;72;90;60;;;;
-Theben PS 640 mA T KNX Spannungsversorgung 640mA 4TE REG;THB.9070958;Theben;9070958;;;1;stk;KNX Spannungsversorgung;;;PS 640 mA T KNX;KNX;230V AC;0,64A;;;72;90;65;;;;
-Theben Sec KNX Linienkoppler Data Secure 2TE REG;THB.9080048;Theben;9080048;;;1;stk;KNX Linienkoppler;;;Sec KNX;KNX;30V DC;;;;36;90;65;;;;
-Theben RMG 8 S KNX Schaltaktor 8-fach 16A MIX2 Grundmodul REG;THB.4930220;Theben;4930220;;;1;stk;KNX Schaltaktor;;;RMG 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;
-Theben RMG 8 T KNX Schalt-/Jalousieaktor 8-fach MIX2 Grundmodul REG;THB.4930200;Theben;4930200;;;1;stk;KNX Schaltaktor;;;RMG 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;;
-Theben RMG 4 I KNX Schaltaktor 4-fach Strommessung MIX2 Grundmodul REG;THB.4930210;Theben;4930210;;;1;stk;KNX Schaltaktor;;;RMG 4 I KNX;KNX;230V AC;16A;;;72;90;65;;;;
-Theben JMG 4 T KNX Jalousieaktor 4-fach MIX2 Grundmodul REG;THB.4930250;Theben;4930250;;;1;stk;KNX Jalousieaktor;;;JMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;;
-Theben DMG 2 T KNX Universal-Dimmaktor 2-fach 400W MIX2 Grundmodul REG;THB.4930270;Theben;4930270;;;1;stk;KNX Dimmaktor;;;DMG 2 T KNX;KNX;230V AC;;;;72;90;65;;;;
-Theben HMG 4 T KNX Heizungsaktor 4-fach Triac MIX2 Grundmodul REG;THB.4930240;Theben;4930240;;;1;stk;KNX Heizungsaktor;;;HMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;;
-Theben RM 8 T KNX Schalt-/Jalousieaktor 8-fach FIX1 REG;THB.4940200;Theben;4940200;;;1;stk;KNX Schaltaktor;;;RM 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;;
-Theben RME 8 S KNX Schaltaktor-Erweiterungsmodul 8-fach MIX2 REG;THB.4930225;Theben;4930225;;;1;stk;KNX Schaltaktor;;;RME 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;
-Theben JME 4 T KNX Jalousieaktor-Erweiterungsmodul 4-fach MIX2 REG;THB.4930255;Theben;4930255;;;1;stk;KNX Jalousieaktor;;;JME 4 T KNX;KNX;230V AC;;;;72;90;65;;;;
-Theben thePrema P360 KNX UP Präsenzmelder quadratisch weiß;THB.2079000;Theben;2079000;;;1;stk;KNX Präsenzmelder;;;thePrema P360 KNX;KNX;30V DC;;;;110;110;47;;;;
-Theben theRonda P360 KNX UP Präsenzmelder rund weiß;THB.2089000;Theben;2089000;;;1;stk;KNX Präsenzmelder;;;theRonda P360 KNX;KNX;30V DC;;;;110;110;47;;;;
-Theben TA 4.1 KNX Tasterschnittstelle Binäreingang 4-fach UP;THB.4969274;Theben;4969274;;;1;stk;KNX Binäreingang;;;TA 4.1 KNX;KNX;30V DC;;;;44;44;16;;;;
-Theben Meteodata 140 S 24V KNX Wetterstation Kombisensor;THB.1409201;Theben;1409201;;;1;stk;KNX Wetterstation;;;Meteodata 140 S KNX;KNX;24V DC;;;;130;68;104;;;;
-Zennio ZPSU640 KNX Spannungsversorgung 640mA mit Hilfsspannung 4,5TE REG;ZEN.ZPSU640;Zennio;ZPSU640;;;1;stk;KNX Spannungsversorgung;;;ZPSU640;KNX;230V AC;0,64A;;;67;90;79;;;;
-Zennio KIPI SC KNX IP-Interface Secure 2TE REG;ZEN.ZSYKIPISC;Zennio;ZSYKIPISC;;;1;stk;KNX IP-Schnittstelle;;;KIPI SC;KNX;30V DC;;;;35;90;60;;;;
-Zennio MAXinBOX 8 v4 KNX Multifunktionsaktor 8-fach 16A 4,5TE REG;ZEN.ZIOMB8V4;Zennio;ZIOMB8V4;;;1;stk;KNX Schaltaktor;;;MAXinBOX 8 v4;KNX;230V AC;16A;;;81;90;60;;;;
-Zennio MAXinBOX 16 v4 KNX Multifunktionsaktor 16-fach 16A 8TE REG;ZEN.ZIOMB16V4;Zennio;ZIOMB16V4;;;1;stk;KNX Schaltaktor;;;MAXinBOX 16 v4;KNX;230V AC;16A;;;144;90;60;;;;
-Zennio MAXinBOX 24 v2 KNX Multifunktionsaktor 24-fach 16A 12TE REG;ZEN.ZIOMB24V2;Zennio;ZIOMB24V2;;;1;stk;KNX Schaltaktor;;;MAXinBOX 24 v2;KNX;230V AC;16A;;;216;90;60;;;;
-Zennio DIMinBOX DX2 KNX Universal-Dimmaktor 2-fach RLC/LED 4TE REG;ZEN.ZDI-DBDX2;Zennio;ZDI-DBDX2;;;1;stk;KNX Dimmaktor;;;DIMinBOX DX2;KNX;230V AC;;;;72;90;60;;;;
-Zennio DIMinBOX DX4 KNX Universal-Dimmaktor 4-fach RLC/LED 8TE REG;ZEN.ZDIDBDX4;Zennio;ZDIDBDX4;;;1;stk;KNX Dimmaktor;;;DIMinBOX DX4;KNX;230V AC;;;;144;90;60;;;;
-Zennio DIMinBOX 1-10V X4 KNX Dimmaktor 4-fach 1-10V 4TE REG;ZEN.ZDI110X4;Zennio;ZDI110X4;;;1;stk;KNX Dimmaktor;;;DIMinBOX 1-10V X4;KNX;230V AC;;;;72;90;60;;;;
-Zennio HeatingBOX 230V 2X v2 KNX Heizungsaktor 2-fach 2TE REG;ZEN.ZCL2H230V2;Zennio;ZCL2H230V2;;;1;stk;KNX Heizungsaktor;;;HeatingBOX 230V 2X v2;KNX;230V AC;;;;35;90;60;;;;
-Zennio HeatingBOX 230V 6X v2 KNX Heizungsaktor 6-fach 4TE REG;ZEN.ZCL6H230V2;Zennio;ZCL6H230V2;;;1;stk;KNX Heizungsaktor;;;HeatingBOX 230V 6X v2;KNX;230V AC;;;;72;90;60;;;;
-Zennio HeatingBOX 230V 8X v2 KNX Heizungsaktor 8-fach 4,5TE REG;ZEN.ZCL8H230V2;Zennio;ZCL8H230V2;;;1;stk;KNX Heizungsaktor;;;HeatingBOX 230V 8X v2;KNX;230V AC;;;;81;90;60;;;;
-Zennio RailQUAD 8 v2 KNX Eingangsmodul 8-fach Analog/Digital 2TE REG;ZEN.ZIORQ8V2;Zennio;ZIORQ8V2;;;1;stk;KNX Binäreingang;;;RailQUAD 8 v2;KNX;30V DC;;;;35;90;60;;;;
+Theben PS 640 mA T KNX Spannungsversorgung 640mA 4TE REG;THB.9070958;Theben;9070958;;;1;stk;KNX Spannungsversorgung;;;PS 640 mA T KNX;KNX;230V AC;0,64A;;;72;90;65;;;;4003468902295
+Theben Sec KNX Linienkoppler Data Secure 2TE REG;THB.9080048;Theben;9080048;;;1;stk;KNX Linienkoppler;;;Sec KNX;KNX;30V DC;;;;36;90;65;;;;4003468906255
+Theben RMG 8 S KNX Schaltaktor 8-fach 16A MIX2 Grundmodul REG;THB.4930220;Theben;4930220;;;1;stk;KNX Schaltaktor;;;RMG 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493069
+Theben RMG 8 T KNX Schalt-/Jalousieaktor 8-fach MIX2 Grundmodul REG;THB.4930200;Theben;4930200;;;1;stk;KNX Schaltaktor;;;RMG 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468490815
+Theben RMG 4 I KNX Schaltaktor 4-fach Strommessung MIX2 Grundmodul REG;THB.4930210;Theben;4930210;;;1;stk;KNX Schaltaktor;;;RMG 4 I KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493083
+Theben JMG 4 T KNX Jalousieaktor 4-fach MIX2 Grundmodul REG;THB.4930250;Theben;4930250;;;1;stk;KNX Jalousieaktor;;;JMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490051
+Theben DMG 2 T KNX Universal-Dimmaktor 2-fach 400W MIX2 Grundmodul REG;THB.4930270;Theben;4930270;;;1;stk;KNX Dimmaktor;;;DMG 2 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490006
+Theben HMG 4 T KNX Heizungsaktor 4-fach Triac MIX2 Grundmodul REG;THB.4930240;Theben;4930240;;;1;stk;KNX Heizungsaktor;;;HMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490129
+Theben RM 8 T KNX Schalt-/Jalousieaktor 8-fach FIX1 REG;THB.4940200;Theben;4940200;;;1;stk;KNX Schaltaktor;;;RM 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468490839
+Theben RME 8 S KNX Schaltaktor-Erweiterungsmodul 8-fach MIX2 REG;THB.4930225;Theben;4930225;;;1;stk;KNX Schaltaktor;;;RME 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493076
+Theben JME 4 T KNX Jalousieaktor-Erweiterungsmodul 4-fach MIX2 REG;THB.4930255;Theben;4930255;;;1;stk;KNX Jalousieaktor;;;JME 4 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490075
+Theben thePrema P360 KNX UP Präsenzmelder quadratisch weiß;THB.2079000;Theben;2079000;;;1;stk;KNX Präsenzmelder;;;thePrema P360 KNX;KNX;30V DC;;;;110;110;47;;;;7612748004450
+Theben theRonda P360 KNX UP Präsenzmelder rund weiß;THB.2089000;Theben;2089000;;;1;stk;KNX Präsenzmelder;;;theRonda P360 KNX;KNX;30V DC;;;;110;110;47;;;;7612748005433
+Theben TA 4.1 KNX Tasterschnittstelle Binäreingang 4-fach UP;THB.4969274;Theben;4969274;;;1;stk;KNX Binäreingang;;;TA 4.1 KNX;KNX;30V DC;;;;44;44;16;;;;4003468492109
+Theben Meteodata 140 S 24V KNX Wetterstation Kombisensor;THB.1409201;Theben;1409201;;;1;stk;KNX Wetterstation;;;Meteodata 140 S KNX;KNX;24V DC;;;;130;68;104;;;;4003468140031
+Zennio ZPSU640 KNX Spannungsversorgung 640mA mit Hilfsspannung 4,5TE REG;ZEN.ZPSU640;Zennio;ZPSU640;;;1;stk;KNX Spannungsversorgung;;;ZPSU640;KNX;230V AC;0,64A;;;67;90;79;;;;8411080793874
+Zennio KIPI SC KNX IP-Interface Secure 2TE REG;ZEN.ZSYKIPISC;Zennio;ZSYKIPISC;;;1;stk;KNX IP-Schnittstelle;;;KIPI SC;KNX;30V DC;;;;35;90;60;;;;8411080793881
+Zennio MAXinBOX 8 v4 KNX Multifunktionsaktor 8-fach 16A 4,5TE REG;ZEN.ZIOMB8V4;Zennio;ZIOMB8V4;;;1;stk;KNX Schaltaktor;;;MAXinBOX 8 v4;KNX;230V AC;16A;;;81;90;60;;;;8411080789167
+Zennio MAXinBOX 16 v4 KNX Multifunktionsaktor 16-fach 16A 8TE REG;ZEN.ZIOMB16V4;Zennio;ZIOMB16V4;;;1;stk;KNX Schaltaktor;;;MAXinBOX 16 v4;KNX;230V AC;16A;;;144;90;60;;;;8411080789174
+Zennio MAXinBOX 24 v2 KNX Multifunktionsaktor 24-fach 16A 12TE REG;ZEN.ZIOMB24V2;Zennio;ZIOMB24V2;;;1;stk;KNX Schaltaktor;;;MAXinBOX 24 v2;KNX;230V AC;16A;;;216;90;60;;;;8411080789105
+Zennio DIMinBOX DX2 KNX Universal-Dimmaktor 2-fach RLC/LED 4TE REG;ZEN.ZDI-DBDX2;Zennio;ZDI-DBDX2;;;1;stk;KNX Dimmaktor;;;DIMinBOX DX2;KNX;230V AC;;;;72;90;60;;;;8411080790767
+Zennio DIMinBOX DX4 KNX Universal-Dimmaktor 4-fach RLC/LED 8TE REG;ZEN.ZDIDBDX4;Zennio;ZDIDBDX4;;;1;stk;KNX Dimmaktor;;;DIMinBOX DX4;KNX;230V AC;;;;144;90;60;;;;8411080790750
+Zennio DIMinBOX 1-10V X4 KNX Dimmaktor 4-fach 1-10V 4TE REG;ZEN.ZDI110X4;Zennio;ZDI110X4;;;1;stk;KNX Dimmaktor;;;DIMinBOX 1-10V X4;KNX;230V AC;;;;72;90;60;;;;8435740189098
+Zennio HeatingBOX 230V 2X v2 KNX Heizungsaktor 2-fach 2TE REG;ZEN.ZCL2H230V2;Zennio;ZCL2H230V2;;;1;stk;KNX Heizungsaktor;;;HeatingBOX 230V 2X v2;KNX;230V AC;;;;35;90;60;;;;8411080790132
+Zennio HeatingBOX 230V 6X v2 KNX Heizungsaktor 6-fach 4TE REG;ZEN.ZCL6H230V2;Zennio;ZCL6H230V2;;;1;stk;KNX Heizungsaktor;;;HeatingBOX 230V 6X v2;KNX;230V AC;;;;72;90;60;;;;8411080790149
+Zennio HeatingBOX 230V 8X v2 KNX Heizungsaktor 8-fach 4,5TE REG;ZEN.ZCL8H230V2;Zennio;ZCL8H230V2;;;1;stk;KNX Heizungsaktor;;;HeatingBOX 230V 8X v2;KNX;230V AC;;;;81;90;60;;;;8411080790064
+Zennio RailQUAD 8 v2 KNX Eingangsmodul 8-fach Analog/Digital 2TE REG;ZEN.ZIORQ8V2;Zennio;ZIORQ8V2;;;1;stk;KNX Binäreingang;;;RailQUAD 8 v2;KNX;30V DC;;;;35;90;60;;;;8435740190797
 Zennio Z41 Pro KNX Touchpanel 4,1 Zoll weiß mit IP UP;ZEN.ZVI-Z41PRO-W;Zennio;ZVI-Z41PRO-W;;;1;stk;KNX Touchpanel;;;Z41 Pro weiß;KNX;30V DC;;;;82;126;31;;;;
-Zennio Z35 v3 KNX Touchpanel 3,5 Zoll weiß UP;ZEN.ZVIZ35V3W;Zennio;ZVIZ35V3W;;;1;stk;KNX Touchpanel;;;Z35 v3 weiß;KNX;30V DC;;;;88;88;28;;;;
-Zennio Z50 KNX Touchpanel 5 Zoll weiß UP;ZEN.ZVIZ50W;Zennio;ZVIZ50W;;;1;stk;KNX Touchpanel;;;Z50 weiß;KNX;30V DC;;;;131;88;28;;;;
+Zennio Z35 v3 KNX Touchpanel 3,5 Zoll weiß UP;ZEN.ZVIZ35V3W;Zennio;ZVIZ35V3W;;;1;stk;KNX Touchpanel;;;Z35 v3 weiß;KNX;30V DC;;;;88;88;28;;;;8411080802644
+Zennio Z50 KNX Touchpanel 5 Zoll weiß UP;ZEN.ZVIZ50W;Zennio;ZVIZ50W;;;1;stk;KNX Touchpanel;;;Z50 weiß;KNX;30V DC;;;;131;88;28;;;;8411080802576
 ELMEKO LMX-360 LED-Schaltschrankleuchte 11W 1400lm 100-240V AC mit Schuko-Steckdose;ELM.72360100;ELMEKO;72 360 100;;;1;stk;Schrankleuchte;;;LMX-360;Leuchten;230V AC;;;;;;;;;;
 ELMEKO LMX-360-B LED-Schaltschrankleuchte 11W 1400lm 100-240V AC mit Schuko-Steckdose und Bewegungsmelder;ELM.7236010B;ELMEKO;72 360 10B;;;1;stk;Schrankleuchte;;;LMX-360-B;Leuchten;230V AC;;;;;;;;;;
 ELMEKO LLX-400-S LED-Schaltschrankleuchte 13W 1200lm 230V AC mit Schalter;ELM.7240X1S;ELMEKO;72 40X 1S;;;1;stk;Schrankleuchte;;;LLX-400-S;Leuchten;230V AC;;;;;;;;;;
@@ -1167,70 +1167,70 @@ SMA Sunny Tripower X 20 3-phasiger String-Wechselrichter 20kW;SMA.STP20-50;SMA;S
 SMA Sunny Tripower X 25 3-phasiger String-Wechselrichter 25kW;SMA.STP25-50;SMA;STP 25-50;;;1;stk;Wechselrichter;;;STP 25-50;Photovoltaik;400V AC;;;;;;;;;;
 SMA Home Storage Batteriemodul 3.28kWh Hochvolt LiFePO4;SMA.HS-BM-3.28-10;SMA;HS-BM-3.28-10;;;1;stk;Batteriespeicher;;;HS-BM-3.28-10;Photovoltaik;;;;;;;;;;;
 SMA Home Storage Basis- und Steuereinheit;SMA.HS-BU-10;SMA;HS-BU-10;;;1;stk;Batteriesteuerung;;;HS-BU-10;Photovoltaik;;;;;;;;;;;
-Stromstoßschalter Z-S230/S, 1S, 16A, 230V AC, 1 TE;ETN.265262;Eaton;265262;;Eaton;1;stk;;;;Z-S230/S;Relais;230 V;16 A;;;17,5;80;60;;;;
-Stromstoßschalter Z-S230/SS, 2S, 16A, 230V AC, 1 TE;ETN.265271;Eaton;265271;;Eaton;1;stk;;;;Z-S230/SS;Relais;230 V;16 A;;;17,5;80;60;;;;
-Stromstoßschalter Z-S24/S, 1S, 16A, 24V AC / 12V DC, 1 TE;ETN.265535;Eaton;265535;;Eaton;1;stk;;;;Z-S24/S;Relais;24 V AC;16 A;;;17,5;80;60;;;;
-Treppenlicht-Zeitschalter TLE, elektronisch, 1S, 16A, 230V AC, 1 TE;ETN.101064;Eaton;101064;;Eaton;1;stk;;;;TLE;Relais;230 V;16 A;;;17,5;80;60;;;;
-Multifunktions-Zeitrelais ETR4-69-A, 1W, 0,05s-100h, 24-240V AC/DC;ETN.031891;Eaton;031891;;Eaton;1;stk;;;;ETR4-69-A;Relais;24-240 V AC/DC;6 A;;;22,5;83;103;;;;
-Multifunktions-Zeitrelais ETR2-69, 1W, 0,05s-100h, 24-240V AC / 24-48V DC, 1 TE;ETN.262689;Eaton;262689;;Eaton;1;stk;;;;ETR2-69;Relais;24-240 V AC;6 A;;;17,5;70;63;;;;
-Installationsrelais Z-R230/S, 1S, 20A, 230V AC, 1 TE;ETN.265149;Eaton;265149;;Eaton;1;stk;;;;Z-R230/S;Relais;230 V;20 A;;;17,5;80;60;;;;
-Installationsrelais Z-R230/SS, 2S, 20A, 230V AC, 1 TE;ETN.265168;Eaton;265168;;Eaton;1;stk;;;;Z-R230/SS;Relais;230 V;20 A;;;17,5;80;60;;;;
-Installationsrelais Z-R24/S, 1S, 20A, 24V AC, 1 TE;ETN.265160;Eaton;265160;;Eaton;1;stk;;;;Z-R24/S;Relais;24 V AC;20 A;;;17,5;80;60;;;;
-Stromstoßschalter ES12-100-230V, 1S, 16A, 230V AC, 1 TE;ELT.21100000;Eltako;21100000;;Eltako;1;stk;;;;ES12-100-230V;Relais;230 V;16 A;;;18;90;58;;;;
-Stromstoßschalter ES12-200-UC, 2S, 16A, 8-230V UC, 1 TE;ELT.21200002;Eltako;21200002;;Eltako;1;stk;;;;ES12-200-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;
-Stromstoßschalter ES12DX-UC, 1S, 16A, 8-230V UC, DX-Technik, 1 TE;ELT.21100002;Eltako;21100002;;Eltako;1;stk;;;;ES12DX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;
-Treppenlicht-Zeitschalter TLZ12-8E-230V+UC, 1S, 16A, 1 TE;ELT.23100830;Eltako;23100830;;Eltako;1;stk;;;;TLZ12-8E-230V+UC;Relais;230 V / 8-230 V UC;16 A;;;18;90;58;;;;
-Treppenlicht-Zeitschalter TLZ12D-plus, digital, 1S, 16A, 230V+UC, 1 TE;ELT.23100800;Eltako;23100800;;Eltako;1;stk;;;;TLZ12D-plus;Relais;230 V / 8-230 V UC;16 A;;;18;90;58;;;;
-Multifunktions-Zeitrelais MFZ12DDX-UC, digital, 1W, 16A, 8-230V UC, 1 TE;ELT.23001004;Eltako;23001004;;Eltako;1;stk;;;;MFZ12DDX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;
-Multifunktions-Zeitrelais MFZ12-230V, 1W, 16A, 230V AC, 1 TE;ELT.23100530;Eltako;23100530;;Eltako;1;stk;;;;MFZ12-230V;Relais;230 V;16 A;;;18;90;58;;;;
-Schaltrelais ER12-110-UC, 1S+1Ö, 16A, 8-230V UC, 1 TE;ELT.22110002;Eltako;22110002;;Eltako;1;stk;;;;ER12-110-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;
-Schaltrelais ER12-200-UC, 2S, 16A, 8-230V UC, 1 TE;ELT.22200002;Eltako;22200002;;Eltako;1;stk;;;;ER12-200-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;
-Schaltrelais ER12DX-UC, 1W, 16A, 8-230V UC, DX-Technik, 1 TE;ELT.22100002;Eltako;22100002;;Eltako;1;stk;;;;ER12DX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;
-Finder 20.21.8.230.0000 Stromstoßschalter REG 1S 16A 230V AC 1TE;FND.20.21.8.230.0000;Finder;20.21.8.230.0000;;;1;stk;Stromstoßschalter;;;20.21.8.230.0000;Relais;230V AC;16A;;;17.5;84;60;;;;
-Finder 26.01.8.230.0000 Stromstoßschalter UP 1S 10A 230V AC;FND.26.01.8.230.0000;Finder;26.01.8.230.0000;;;1;stk;Stromstoßschalter;;;26.01.8.230.0000;Relais;230V AC;10A;;;46.6;46.6;26;;;;
-Finder 14.01.8.230.0000 Treppenlichtautomat elektronisch 16A 230V AC 1TE REG;FND.14.01.8.230.0000;Finder;14.01.8.230.0000;;;1;stk;Treppenlichtautomat;;;14.01.8.230.0000;Relais;230V AC;16A;;;17.5;88.8;60.8;;;;
-Finder 80.01.0.240.0000 Multifunktions-Zeitrelais 1W 16A 12-240V AC/DC 1TE REG;FND.80.01.0.240.0000;Finder;80.01.0.240.0000;;;1;stk;Zeitrelais;;;80.01.0.240.0000;Relais;12-240V AC/DC;16A;;;17.5;84;60.8;;;;
-Finder 48.52.7.024.0050 Koppelrelais 2W 8A 24V DC Hutschiene;FND.48.52.7.024.0050;Finder;48.52.7.024.0050;;;1;stk;Koppelrelais;;;48.52.7.024.0050;Relais;24V DC;8A;;;15.8;78.6;75.3;;;;
-Finder 48.52.8.230.0060 Koppelrelais 2W 8A 230V AC Hutschiene;FND.48.52.8.230.0060;Finder;48.52.8.230.0060;;;1;stk;Koppelrelais;;;48.52.8.230.0060;Relais;230V AC;8A;;;15.8;78.6;75.3;;;;
-Finder 58.34.9.024.0050 Koppelrelais 4W 7A 24V DC Hutschiene;FND.58.34.9.024.0050;Finder;58.34.9.024.0050;;;1;stk;Koppelrelais;;;58.34.9.024.0050;Relais;24V DC;7A;;;27;78.4;86.9;;;;
-Finder 58.34.8.230.0060 Koppelrelais 4W 7A 230V AC Hutschiene;FND.58.34.8.230.0060;Finder;58.34.8.230.0060;;;1;stk;Koppelrelais;;;58.34.8.230.0060;Relais;230V AC;7A;;;27;78.4;86.9;;;;
-Finder 22.21.8.230.4000 Installationsrelais 1S 20A 230V AC 1TE REG;FND.22.21.8.230.4000;Finder;22.21.8.230.4000;;;1;stk;Installationsrelais;;;22.21.8.230.4000;Relais;230V AC;20A;;;17.5;84;60.8;;;;
-Finder 22.22.8.230.4000 Installationsrelais 2S 20A 230V AC 1TE REG;FND.22.22.8.230.4000;Finder;22.22.8.230.4000;;;1;stk;Installationsrelais;;;22.22.8.230.4000;Relais;230V AC;20A;;;17.5;84;60.8;;;;
-Finder 22.32.0.230.4340 Installationsschütz brummfrei 2S 25A 230V AC/DC 1TE REG;FND.22.32.0.230.4340;Finder;22.32.0.230.4340;;;1;stk;Installationsrelais;;;22.32.0.230.4340;Relais;230V AC/DC;25A;;;17.5;84;60.8;;;;
-Finder 38.51.7.024.0050 Koppelrelais schmal 6,2mm 1W 6A 24V DC Hutschiene;FND.38.51.7.024.0050;Finder;38.51.7.024.0050;;;1;stk;Koppelrelais;;;38.51.7.024.0050;Relais;24V DC;6A;;;6.2;87.9;75.6;;;;
-Finder 38.51.8.240.0060 Koppelrelais schmal 6,2mm 1W 6A 230-240V AC Hutschiene;FND.38.51.8.240.0060;Finder;38.51.8.240.0060;;;1;stk;Koppelrelais;;;38.51.8.240.0060;Relais;230V AC;6A;;;6.2;87.9;75.6;;;;
-Finder 40.52.9.024.0000 Miniatur-Leistungsrelais Steckrelais 2W 8A 24V DC;FND.40.52.9.024.0000;Finder;40.52.9.024.0000;;;1;stk;Steckrelais;;;40.52.9.024.0000;Relais;24V DC;8A;;;12.4;25;29;;;;
-Finder 40.61.9.024.0000 Miniatur-Leistungsrelais Steckrelais 1W 16A 24V DC;FND.40.61.9.024.0000;Finder;40.61.9.024.0000;;;1;stk;Steckrelais;;;40.61.9.024.0000;Relais;24V DC;16A;;;12.4;25;29;;;;
-Finder 55.34.9.024.0040 Industrie-Steckrelais 4W 7A 24V DC mit Prüftaste;FND.55.34.9.024.0040;Finder;55.34.9.024.0040;;;1;stk;Industrierelais;;;55.34.9.024.0040;Relais;24V DC;7A;;;20.7;37.2;27.7;;;;
-Finder 55.34.8.230.0040 Industrie-Steckrelais 4W 7A 230V AC mit Prüftaste;FND.55.34.8.230.0040;Finder;55.34.8.230.0040;;;1;stk;Industrierelais;;;55.34.8.230.0040;Relais;230V AC;7A;;;20.7;37.2;27.7;;;;
-Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, ohne Handbedienung;PXC.2903334;Phoenix Contact;2903334;;Phoenix Contact;1;stk;;;;RIF-1-RPT-LDP-24DC/2X21;Relais;24 V DC;8 A;;;16;93;75;;;;
-Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, ohne Handbedienung;PXC.2903331;Phoenix Contact;2903331;;Phoenix Contact;1;stk;;;;RIF-1-RPT-LV-230AC/2X21;Relais;230 V AC;8 A;;;16;93;75;;;;
-Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903315;Phoenix Contact;2903315;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LDP-24DC/2X21;Relais;24 V DC;10 A;;;31;96;75;;;;
-Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903310;Phoenix Contact;2903310;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/2X21;Relais;230 V AC;10 A;;;31;96;75;;;;
-Koppelrelais RIFLINE 4 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903308;Phoenix Contact;2903308;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LDP-24DC/4X21;Relais;24 V DC;6 A;;;31;96;75;;;;
-Koppelrelais RIFLINE 4 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903304;Phoenix Contact;2903304;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/4X21;Relais;230 V AC;6 A;;;31;96;75;;;;
-Stromstoßschalter SENTRON 5TT4101-0, 1S, 16A, 230V AC, 1 TE;SIE.5TT4101-0;Siemens;5TT4101-0;;Siemens;1;stk;;;;5TT4101-0;Relais;230 V;16 A;;;18;90;70;;;;
-Stromstoßschalter SENTRON 5TT4102-0, 2S, 16A, 230V AC, 1 TE;SIE.5TT4102-0;Siemens;5TT4102-0;;Siemens;1;stk;;;;5TT4102-0;Relais;230 V;16 A;;;18;90;70;;;;
-Stromstoßschalter SENTRON 5TT4101-2, 1S, 16A, 24V AC, 1 TE;SIE.5TT4101-2;Siemens;5TT4101-2;;Siemens;1;stk;;;;5TT4101-2;Relais;24 V AC;16 A;;;18;90;70;;;;
-Schaltrelais SENTRON 5TT4201-0, 1S, 16A, 230V AC, 1 TE;SIE.5TT4201-0;Siemens;5TT4201-0;;Siemens;1;stk;;;;5TT4201-0;Relais;230 V;16 A;;;18;90;70;;;;
-Schaltrelais SENTRON 5TT4202-0, 2S, 16A, 230V AC, 1 TE;SIE.5TT4202-0;Siemens;5TT4202-0;;Siemens;1;stk;;;;5TT4202-0;Relais;230 V;16 A;;;18;90;70;;;;
-Zeitschaltuhr digital SENTRON 7LF4511-0, 1-Kanal, TOP, 230V AC, 2 TE;SIE.7LF4511-0;Siemens;7LF4511-0;;Siemens;1;stk;;;;7LF4511-0;Relais;230 V;16 A;;;36;83;64;;;;
-Zeitschaltuhr digital SENTRON 7LF4521-0, 1-Kanal, Profi, 230V AC, 2 TE;SIE.7LF4521-0;Siemens;7LF4521-0;;Siemens;1;stk;;;;7LF4521-0;Relais;230 V;16 A;;;36;83;64;;;;
-Multifunktions-Zeitrelais SIRIUS 3RP2505-1AW30, 1W, 12-240V AC/DC, Schraub;SIE.3RP2505-1AW30;Siemens;3RP2505-1AW30;;Siemens;1;stk;;;;3RP2505-1AW30;Relais;12-240 V AC/DC;3 A;;;17,5;100;90;;;;
-Multifunktions-Zeitrelais SIRIUS 3RP2505-1BW30, 2W, 12-240V AC/DC, Schraub;SIE.3RP2505-1BW30;Siemens;3RP2505-1BW30;;Siemens;1;stk;;;;3RP2505-1BW30;Relais;12-240 V AC/DC;3 A;;;22,5;100;90;;;;
-Multifunktions-Zeitrelais SIRIUS 3RP2505-2AW30, 1W, 12-240V AC/DC, Federzug;SIE.3RP2505-2AW30;Siemens;3RP2505-2AW30;;Siemens;1;stk;;;;3RP2505-2AW30;Relais;12-240 V AC/DC;3 A;;;17,5;100;90;;;;
-Multifunktions-Zeitrelais SIRIUS 3RP2505-2BW30, 2W, 12-240V AC/DC, Federzug;SIE.3RP2505-2BW30;Siemens;3RP2505-2BW30;;Siemens;1;stk;;;;3RP2505-2BW30;Relais;12-240 V AC/DC;3 A;;;22,5;100;90;;;;
-Theben ELPA 8 Treppenlicht-Zeitschalter elektromechanisch 1TE REG;THB.0080002;Theben;0080002;;;1;stk;Treppenlichtautomat;;;ELPA 8;Relais;230V AC;16A;;;17.5;85.5;65.5;;;;
-Theben ELPA 6 Treppenlicht-Zeitschalter Multifunktion 1TE REG;THB.0060002;Theben;0060002;;;1;stk;Treppenlichtautomat;;;ELPA 6;Relais;230V AC;16A;;;17.5;85.5;65.5;;;;
-Theben TR 610 top3 Digitale Zeitschaltuhr 1-Kanal Wochenprogramm 2TE REG;THB.6100130;Theben;6100130;;;1;stk;Zeitschaltuhr;;;TR 610 top3;Relais;230V AC;16A;;;35;90;65.5;;;;
-Theben TR 612 top3 Digitale Zeitschaltuhr 2-Kanal Wochenprogramm 2TE REG;THB.6120130;Theben;6120130;;;1;stk;Zeitschaltuhr;;;TR 612 top3;Relais;230V AC;16A;;;35;90;65.5;;;;
-Theben SELEKTA 170 top3 Digitale Astro-Zeitschaltuhr 1-Kanal 2TE REG;THB.1700130;Theben;1700130;;;1;stk;Astro-Zeitschaltuhr;;;SELEKTA 170 top3;Relais;230V AC;16A;;;35;90;65.5;;;;
-Koppelrelais Serie 788, 2 Wechsler, 24V DC, Push-in, ohne Handbedienung;WAGO.788-312;Wago;788-312;;Wago;1;stk;;;;788-312;Relais;24 V DC;8 A;;;15;86;54;;;;
-Koppelrelais Serie 788, 2 Wechsler, 230V AC, Push-in, ohne Handbedienung;WAGO.788-516;Wago;788-516;;Wago;1;stk;;;;788-516;Relais;230 V AC;8 A;;;15;86;54;;;;
-Koppelrelais Serie 788, 2 Wechsler, 24V AC, Push-in, mit Handbedienung;WAGO.788-546;Wago;788-546;;Wago;1;stk;;;;788-546;Relais;24 V AC;8 A;;;15;86;54;;;;
-Koppelrelais Serie 788, 2 Wechsler, 230V AC, Push-in, mit Handbedienung;WAGO.788-549;Wago;788-549;;Wago;1;stk;;;;788-549;Relais;230 V AC;8 A;;;15;86;54;;;;
-Koppelrelais Serie 858, 4 Wechsler, 24V DC, Push-in, mit Handbedienung;WAGO.858-304;Wago;858-304;;Wago;1;stk;;;;858-304;Relais;24 V DC;5 A;;;31;97;73;;;;
-Koppelrelais Serie 858, 4 Wechsler, 230V AC, Push-in, mit Handbedienung;WAGO.858-508;Wago;858-508;;Wago;1;stk;;;;858-508;Relais;230 V AC;5 A;;;31;97;73;;;;
+Stromstoßschalter Z-S230/S, 1S, 16A, 230V AC, 1 TE;ETN.265262;Eaton;265262;;Eaton;1;stk;;;;Z-S230/S;Relais;230 V;16 A;;;17,5;80;60;;;;4015082652623
+Stromstoßschalter Z-S230/SS, 2S, 16A, 230V AC, 1 TE;ETN.265271;Eaton;265271;;Eaton;1;stk;;;;Z-S230/SS;Relais;230 V;16 A;;;17,5;80;60;;;;4015082652715
+Stromstoßschalter Z-S24/S, 1S, 16A, 24V AC / 12V DC, 1 TE;ETN.265535;Eaton;265535;;Eaton;1;stk;;;;Z-S24/S;Relais;24 V AC;16 A;;;17,5;80;60;;;;4015082655358
+Treppenlicht-Zeitschalter TLE, elektronisch, 1S, 16A, 230V AC, 1 TE;ETN.101064;Eaton;101064;;Eaton;1;stk;;;;TLE;Relais;230 V;16 A;;;17,5;80;60;;;;4015081011698
+Multifunktions-Zeitrelais ETR4-69-A, 1W, 0,05s-100h, 24-240V AC/DC;ETN.031891;Eaton;031891;;Eaton;1;stk;;;;ETR4-69-A;Relais;24-240 V AC/DC;6 A;;;22,5;83;103;;;;4015080318910
+Multifunktions-Zeitrelais ETR2-69, 1W, 0,05s-100h, 24-240V AC / 24-48V DC, 1 TE;ETN.262689;Eaton;262689;;Eaton;1;stk;;;;ETR2-69;Relais;24-240 V AC;6 A;;;17,5;70;63;;;;4015082626891
+Installationsrelais Z-R230/S, 1S, 20A, 230V AC, 1 TE;ETN.265149;Eaton;265149;;Eaton;1;stk;;;;Z-R230/S;Relais;230 V;20 A;;;17,5;80;60;;;;4015082651497
+Installationsrelais Z-R230/SS, 2S, 20A, 230V AC, 1 TE;ETN.265168;Eaton;265168;;Eaton;1;stk;;;;Z-R230/SS;Relais;230 V;20 A;;;17,5;80;60;;;;4015082651688
+Installationsrelais Z-R24/S, 1S, 20A, 24V AC, 1 TE;ETN.265160;Eaton;265160;;Eaton;1;stk;;;;Z-R24/S;Relais;24 V AC;20 A;;;17,5;80;60;;;;4015082651602
+Stromstoßschalter ES12-100-230V, 1S, 16A, 230V AC, 1 TE;ELT.21100000;Eltako;21100000;;Eltako;1;stk;;;;ES12-100-230V;Relais;230 V;16 A;;;18;90;58;;;;4010312110096
+Stromstoßschalter ES12-200-UC, 2S, 16A, 8-230V UC, 1 TE;ELT.21200002;Eltako;21200002;;Eltako;1;stk;;;;ES12-200-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;4010312108048
+Stromstoßschalter ES12DX-UC, 1S, 16A, 8-230V UC, DX-Technik, 1 TE;ELT.21100002;Eltako;21100002;;Eltako;1;stk;;;;ES12DX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;4010312107959
+Treppenlicht-Zeitschalter TLZ12-8E-230V+UC, 1S, 16A, 1 TE;ELT.23100830;Eltako;23100830;;Eltako;1;stk;;;;TLZ12-8E-230V+UC;Relais;230 V / 8-230 V UC;16 A;;;18;90;58;;;;4010312400807
+Treppenlicht-Zeitschalter TLZ12D-plus, digital, 1S, 16A, 230V+UC, 1 TE;ELT.23100800;Eltako;23100800;;Eltako;1;stk;;;;TLZ12D-plus;Relais;230 V / 8-230 V UC;16 A;;;18;90;58;;;;4010312401712
+Multifunktions-Zeitrelais MFZ12DDX-UC, digital, 1W, 16A, 8-230V UC, 1 TE;ELT.23001004;Eltako;23001004;;Eltako;1;stk;;;;MFZ12DDX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;4010312603079
+Multifunktions-Zeitrelais MFZ12-230V, 1W, 16A, 230V AC, 1 TE;ELT.23100530;Eltako;23100530;;Eltako;1;stk;;;;MFZ12-230V;Relais;230 V;16 A;;;18;90;58;;;;4010312603147
+Schaltrelais ER12-110-UC, 1S+1Ö, 16A, 8-230V UC, 1 TE;ELT.22110002;Eltako;22110002;;Eltako;1;stk;;;;ER12-110-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;4010312205440
+Schaltrelais ER12-200-UC, 2S, 16A, 8-230V UC, 1 TE;ELT.22200002;Eltako;22200002;;Eltako;1;stk;;;;ER12-200-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;4010312205433
+Schaltrelais ER12DX-UC, 1W, 16A, 8-230V UC, DX-Technik, 1 TE;ELT.22100002;Eltako;22100002;;Eltako;1;stk;;;;ER12DX-UC;Relais;8-230 V UC;16 A;;;18;90;58;;;;4010312205402
+Finder 20.21.8.230.0000 Stromstoßschalter REG 1S 16A 230V AC 1TE;FND.20.21.8.230.0000;Finder;20.21.8.230.0000;;;1;stk;Stromstoßschalter;;;20.21.8.230.0000;Relais;230V AC;16A;;;17.5;84;60;;;;8012823236797
+Finder 26.01.8.230.0000 Stromstoßschalter UP 1S 10A 230V AC;FND.26.01.8.230.0000;Finder;26.01.8.230.0000;;;1;stk;Stromstoßschalter;;;26.01.8.230.0000;Relais;230V AC;10A;;;46.6;46.6;26;;;;8012823238074
+Finder 14.01.8.230.0000 Treppenlichtautomat elektronisch 16A 230V AC 1TE REG;FND.14.01.8.230.0000;Finder;14.01.8.230.0000;;;1;stk;Treppenlichtautomat;;;14.01.8.230.0000;Relais;230V AC;16A;;;17.5;88.8;60.8;;;;8012823236742
+Finder 80.01.0.240.0000 Multifunktions-Zeitrelais 1W 16A 12-240V AC/DC 1TE REG;FND.80.01.0.240.0000;Finder;80.01.0.240.0000;;;1;stk;Zeitrelais;;;80.01.0.240.0000;Relais;12-240V AC/DC;16A;;;17.5;84;60.8;;;;8012823274393
+Finder 48.52.7.024.0050 Koppelrelais 2W 8A 24V DC Hutschiene;FND.48.52.7.024.0050;Finder;48.52.7.024.0050;;;1;stk;Koppelrelais;;;48.52.7.024.0050;Relais;24V DC;8A;;;15.8;78.6;75.3;;;;8012823120324
+Finder 48.52.8.230.0060 Koppelrelais 2W 8A 230V AC Hutschiene;FND.48.52.8.230.0060;Finder;48.52.8.230.0060;;;1;stk;Koppelrelais;;;48.52.8.230.0060;Relais;230V AC;8A;;;15.8;78.6;75.3;;;;8012823120355
+Finder 58.34.9.024.0050 Koppelrelais 4W 7A 24V DC Hutschiene;FND.58.34.9.024.0050;Finder;58.34.9.024.0050;;;1;stk;Koppelrelais;;;58.34.9.024.0050;Relais;24V DC;7A;;;27;78.4;86.9;;;;8012823118437
+Finder 58.34.8.230.0060 Koppelrelais 4W 7A 230V AC Hutschiene;FND.58.34.8.230.0060;Finder;58.34.8.230.0060;;;1;stk;Koppelrelais;;;58.34.8.230.0060;Relais;230V AC;7A;;;27;78.4;86.9;;;;8012823118413
+Finder 22.21.8.230.4000 Installationsrelais 1S 20A 230V AC 1TE REG;FND.22.21.8.230.4000;Finder;22.21.8.230.4000;;;1;stk;Installationsrelais;;;22.21.8.230.4000;Relais;230V AC;20A;;;17.5;84;60.8;;;;8012823111087
+Finder 22.22.8.230.4000 Installationsrelais 2S 20A 230V AC 1TE REG;FND.22.22.8.230.4000;Finder;22.22.8.230.4000;;;1;stk;Installationsrelais;;;22.22.8.230.4000;Relais;230V AC;20A;;;17.5;84;60.8;;;;8012823111094
+Finder 22.32.0.230.4340 Installationsschütz brummfrei 2S 25A 230V AC/DC 1TE REG;FND.22.32.0.230.4340;Finder;22.32.0.230.4340;;;1;stk;Installationsrelais;;;22.32.0.230.4340;Relais;230V AC/DC;25A;;;17.5;84;60.8;;;;8012823354576
+Finder 38.51.7.024.0050 Koppelrelais schmal 6,2mm 1W 6A 24V DC Hutschiene;FND.38.51.7.024.0050;Finder;38.51.7.024.0050;;;1;stk;Koppelrelais;;;38.51.7.024.0050;Relais;24V DC;6A;;;6.2;87.9;75.6;;;;8012823122991
+Finder 38.51.8.240.0060 Koppelrelais schmal 6,2mm 1W 6A 230-240V AC Hutschiene;FND.38.51.8.240.0060;Finder;38.51.8.240.0060;;;1;stk;Koppelrelais;;;38.51.8.240.0060;Relais;230V AC;6A;;;6.2;87.9;75.6;;;;8012823321332
+Finder 40.52.9.024.0000 Miniatur-Leistungsrelais Steckrelais 2W 8A 24V DC;FND.40.52.9.024.0000;Finder;40.52.9.024.0000;;;1;stk;Steckrelais;;;40.52.9.024.0000;Relais;24V DC;8A;;;12.4;25;29;;;;8012823240435
+Finder 40.61.9.024.0000 Miniatur-Leistungsrelais Steckrelais 1W 16A 24V DC;FND.40.61.9.024.0000;Finder;40.61.9.024.0000;;;1;stk;Steckrelais;;;40.61.9.024.0000;Relais;24V DC;16A;;;12.4;25;29;;;;8012823244419
+Finder 55.34.9.024.0040 Industrie-Steckrelais 4W 7A 24V DC mit Prüftaste;FND.55.34.9.024.0040;Finder;55.34.9.024.0040;;;1;stk;Industrierelais;;;55.34.9.024.0040;Relais;24V DC;7A;;;20.7;37.2;27.7;;;;8012823076645
+Finder 55.34.8.230.0040 Industrie-Steckrelais 4W 7A 230V AC mit Prüftaste;FND.55.34.8.230.0040;Finder;55.34.8.230.0040;;;1;stk;Industrierelais;;;55.34.8.230.0040;Relais;230V AC;7A;;;20.7;37.2;27.7;;;;8012823077024
+Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, ohne Handbedienung;PXC.2903334;Phoenix Contact;2903334;;Phoenix Contact;1;stk;;;;RIF-1-RPT-LDP-24DC/2X21;Relais;24 V DC;8 A;;;16;93;75;;;;4046356732277
+Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, ohne Handbedienung;PXC.2903331;Phoenix Contact;2903331;;Phoenix Contact;1;stk;;;;RIF-1-RPT-LV-230AC/2X21;Relais;230 V AC;8 A;;;16;93;75;;;;4046356732307
+Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903315;Phoenix Contact;2903315;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LDP-24DC/2X21;Relais;24 V DC;10 A;;;31;96;75;;;;4046356732178
+Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903310;Phoenix Contact;2903310;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/2X21;Relais;230 V AC;10 A;;;31;96;75;;;;4046356732529
+Koppelrelais RIFLINE 4 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903308;Phoenix Contact;2903308;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LDP-24DC/4X21;Relais;24 V DC;6 A;;;31;96;75;;;;4046356732161
+Koppelrelais RIFLINE 4 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903304;Phoenix Contact;2903304;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/4X21;Relais;230 V AC;6 A;;;31;96;75;;;;4046356732536
+Stromstoßschalter SENTRON 5TT4101-0, 1S, 16A, 230V AC, 1 TE;SIE.5TT4101-0;Siemens;5TT4101-0;;Siemens;1;stk;;;;5TT4101-0;Relais;230 V;16 A;;;18;90;70;;;;4001869312408
+Stromstoßschalter SENTRON 5TT4102-0, 2S, 16A, 230V AC, 1 TE;SIE.5TT4102-0;Siemens;5TT4102-0;;Siemens;1;stk;;;;5TT4102-0;Relais;230 V;16 A;;;18;90;70;;;;4001869312453
+Stromstoßschalter SENTRON 5TT4101-2, 1S, 16A, 24V AC, 1 TE;SIE.5TT4101-2;Siemens;5TT4101-2;;Siemens;1;stk;;;;5TT4101-2;Relais;24 V AC;16 A;;;18;90;70;;;;4001869312385
+Schaltrelais SENTRON 5TT4201-0, 1S, 16A, 230V AC, 1 TE;SIE.5TT4201-0;Siemens;5TT4201-0;;Siemens;1;stk;;;;5TT4201-0;Relais;230 V;16 A;;;18;90;70;;;;4001869312705
+Schaltrelais SENTRON 5TT4202-0, 2S, 16A, 230V AC, 1 TE;SIE.5TT4202-0;Siemens;5TT4202-0;;Siemens;1;stk;;;;5TT4202-0;Relais;230 V;16 A;;;18;90;70;;;;4001869312750
+Zeitschaltuhr digital SENTRON 7LF4511-0, 1-Kanal, TOP, 230V AC, 2 TE;SIE.7LF4511-0;Siemens;7LF4511-0;;Siemens;1;stk;;;;7LF4511-0;Relais;230 V;16 A;;;36;83;64;;;;4001869473512
+Zeitschaltuhr digital SENTRON 7LF4521-0, 1-Kanal, Profi, 230V AC, 2 TE;SIE.7LF4521-0;Siemens;7LF4521-0;;Siemens;1;stk;;;;7LF4521-0;Relais;230 V;16 A;;;36;83;64;;;;4001869473536
+Multifunktions-Zeitrelais SIRIUS 3RP2505-1AW30, 1W, 12-240V AC/DC, Schraub;SIE.3RP2505-1AW30;Siemens;3RP2505-1AW30;;Siemens;1;stk;;;;3RP2505-1AW30;Relais;12-240 V AC/DC;3 A;;;17,5;100;90;;;;4011209943476
+Multifunktions-Zeitrelais SIRIUS 3RP2505-1BW30, 2W, 12-240V AC/DC, Schraub;SIE.3RP2505-1BW30;Siemens;3RP2505-1BW30;;Siemens;1;stk;;;;3RP2505-1BW30;Relais;12-240 V AC/DC;3 A;;;22,5;100;90;;;;4011209943513
+Multifunktions-Zeitrelais SIRIUS 3RP2505-2AW30, 1W, 12-240V AC/DC, Federzug;SIE.3RP2505-2AW30;Siemens;3RP2505-2AW30;;Siemens;1;stk;;;;3RP2505-2AW30;Relais;12-240 V AC/DC;3 A;;;17,5;100;90;;;;4011209943483
+Multifunktions-Zeitrelais SIRIUS 3RP2505-2BW30, 2W, 12-240V AC/DC, Federzug;SIE.3RP2505-2BW30;Siemens;3RP2505-2BW30;;Siemens;1;stk;;;;3RP2505-2BW30;Relais;12-240 V AC/DC;3 A;;;22,5;100;90;;;;4011209943520
+Theben ELPA 8 Treppenlicht-Zeitschalter elektromechanisch 1TE REG;THB.0080002;Theben;0080002;;;1;stk;Treppenlichtautomat;;;ELPA 8;Relais;230V AC;16A;;;17.5;85.5;65.5;;;;4003468010068
+Theben ELPA 6 Treppenlicht-Zeitschalter Multifunktion 1TE REG;THB.0060002;Theben;0060002;;;1;stk;Treppenlichtautomat;;;ELPA 6;Relais;230V AC;16A;;;17.5;85.5;65.5;;;;4003468010525
+Theben TR 610 top3 Digitale Zeitschaltuhr 1-Kanal Wochenprogramm 2TE REG;THB.6100130;Theben;6100130;;;1;stk;Zeitschaltuhr;;;TR 610 top3;Relais;230V AC;16A;;;35;90;65.5;;;;4003468610299
+Theben TR 612 top3 Digitale Zeitschaltuhr 2-Kanal Wochenprogramm 2TE REG;THB.6120130;Theben;6120130;;;1;stk;Zeitschaltuhr;;;TR 612 top3;Relais;230V AC;16A;;;35;90;65.5;;;;4003468610305
+Theben SELEKTA 170 top3 Digitale Astro-Zeitschaltuhr 1-Kanal 2TE REG;THB.1700130;Theben;1700130;;;1;stk;Astro-Zeitschaltuhr;;;SELEKTA 170 top3;Relais;230V AC;16A;;;35;90;65.5;;;;4003468170120
+Koppelrelais Serie 788, 2 Wechsler, 24V DC, Push-in, ohne Handbedienung;WAGO.788-312;Wago;788-312;;Wago;1;stk;;;;788-312;Relais;24 V DC;8 A;;;15;86;54;;;;4055143184137
+Koppelrelais Serie 788, 2 Wechsler, 230V AC, Push-in, ohne Handbedienung;WAGO.788-516;Wago;788-516;;Wago;1;stk;;;;788-516;Relais;230 V AC;8 A;;;15;86;54;;;;4055143192378
+Koppelrelais Serie 788, 2 Wechsler, 24V AC, Push-in, mit Handbedienung;WAGO.788-546;Wago;788-546;;Wago;1;stk;;;;788-546;Relais;24 V AC;8 A;;;15;86;54;;;;4050821226826
+Koppelrelais Serie 788, 2 Wechsler, 230V AC, Push-in, mit Handbedienung;WAGO.788-549;Wago;788-549;;Wago;1;stk;;;;788-549;Relais;230 V AC;8 A;;;15;86;54;;;;4050821226802
+Koppelrelais Serie 858, 4 Wechsler, 24V DC, Push-in, mit Handbedienung;WAGO.858-304;Wago;858-304;;Wago;1;stk;;;;858-304;Relais;24 V DC;5 A;;;31;97;73;;;;4055143567770
+Koppelrelais Serie 858, 4 Wechsler, 230V AC, Push-in, mit Handbedienung;WAGO.858-508;Wago;858-508;;Wago;1;stk;;;;858-508;Relais;230 V AC;5 A;;;31;97;73;;;;4055143568340
 ABB ESB20-20N-06 Installationsschütz REG brummfrei 20A 2S Spule 230V AC/DC 1TE;ABB.1SBE121111R0620;ABB;1SBE121111R0620;;;1;stk;Installationsschütz;;;ESB20-20N-06;Schütze;230V AC/DC;20A;;;18;85;65;;;;3471523007505
 ABB ESB25-40N-06 Installationsschütz REG brummfrei 25A 4S Spule 230V AC/DC 2TE;ABB.1SAE231111R0640;ABB;1SAE231111R0640;;;1;stk;Installationsschütz;;;ESB25-40N-06;Schütze;230V AC/DC;25A;;;36;85;65;;;;4013614517952
 ABB ESB25-40N-01 Installationsschütz REG brummfrei 25A 4S Spule 24V AC/DC 2TE;ABB.1SAE231111R0140;ABB;1SAE231111R0140;;;1;stk;Installationsschütz;;;ESB25-40N-01;Schütze;24V AC/DC;25A;;;36;85;65;;;;4013614517679
@@ -1963,140 +1963,140 @@ Weidmüller UR20-4AI-UI-16 u-remote Analogeingangsmodul 4x U/I 16Bit;WDM.1315620
 Weidmüller UR20-4AO-UI-16 u-remote Analogausgangsmodul 4x U/I 16Bit;WDM.1315680000;Weidmüller;1315680000;;;1;stk;SPS Analogmodul;;;UR20-4AO-UI-16;SPS;24V DC;;;;11.5;120;76;;;;4050118118803
 Weidmüller UR20-4AI-RTD-DIAG u-remote Temperatureingangsmodul 4x RTD;WDM.1315700000;Weidmüller;1315700000;;;1;stk;SPS Temperaturmodul;;;UR20-4AI-RTD-DIAG;SPS;24V DC;;;;11.5;120;76;;;;4050118118872
 Weidmüller UR20-PF-I u-remote Einspeisemodul Eingangsstrompfad 24V DC;WDM.1334710000;Weidmüller;1334710000;;;1;stk;SPS-Einspeisung;;;UR20-PF-I;SPS;24V DC;;;;11.5;120;76;;;;4050118138023
-SCHUKO-Stecker Vollgummi 16A, 230V, IP44, Schraubanschluss;BALS.7306;Bals;7306;;Bals;1;stk;;;;7306;Stecker;230 V;16 A;;;;;;;;;
+SCHUKO-Stecker Vollgummi 16A, 230V, IP44, Schraubanschluss;BALS.7306;Bals;7306;;Bals;1;stk;;;;7306;Stecker;230 V;16 A;;;;;;;;;4024941073066
 SCHUKO-Kupplung Vollgummi 16A, 230V, IP44, Schraubanschluss;BALS.7307;Bals;7307;;Bals;1;stk;;;;7307;Stecker;230 V;16 A;;;;;;;;;
-CEE-Stecker 16A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.215;Bals;215;;Bals;1;stk;;;;215;Stecker;400 V;16 A;;;;;;;;;
-CEE-Kupplung 16A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.315;Bals;315;;Bals;1;stk;;;;315;Stecker;400 V;16 A;;;;;;;;;
+CEE-Stecker 16A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.215;Bals;215;;Bals;1;stk;;;;215;Stecker;400 V;16 A;;;;;;;;;4024941345910
+CEE-Kupplung 16A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.315;Bals;315;;Bals;1;stk;;;;315;Stecker;400 V;16 A;;;;;;;;;4024941347211
 CEE-Stecker QUICK-CONNECT 16A, 5p, 400V, 6h, IP44, schraublos (Federzug);BALS.21049;Bals;21049;;Bals;1;stk;;;;21049;Stecker;400 V;16 A;;;;;;;;;
-CEE-Stecker 32A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.201;Bals;201;;Bals;1;stk;;;;201;Stecker;400 V;32 A;;;;;;;;;
-CEE-Kupplung 32A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.301;Bals;301;;Bals;1;stk;;;;301;Stecker;400 V;32 A;;;;;;;;;
-CEE-Stecker TE 63A, 5p, 400V, 6h, IP67, Schraubanschluss;BALS.2189;Bals;2189;;Bals;1;stk;;;;2189;Stecker;400 V;63 A;;;;;;;;;
-CEE-Kupplung TE 63A, 5p, 400V, 6h, IP67, Schraubanschluss;BALS.3124;Bals;3124;;Bals;1;stk;;;;3124;Stecker;400 V;63 A;;;;;;;;;
-CEE-Stecker 125A, 5p, 400V, 6h, IP67/69, Schraubanschluss;BALS.2199;Bals;2199;;Bals;1;stk;;;;2199;Stecker;400 V;125 A;;;;;;;;;
-CEE-Kupplung 125A, 5p, 400V, 6h, IP67/69, Schraubanschluss;BALS.3199;Bals;3199;;Bals;1;stk;;;;3199;Stecker;400 V;125 A;;;;;;;;;
-SCHUKO-Stecker 16A, 230V, IP44, Schraubanschluss;MEN.10841;Mennekes;10841;;Mennekes;1;stk;;;;10841;Stecker;230 V;16 A;;;;;;;;;
-SCHUKO-Kupplung 16A, 230V, IP44, orange, Schraubanschluss;MEN.10842;Mennekes;10842;;Mennekes;1;stk;;;;10842;Stecker;230 V;16 A;;;;;;;;;
-SCHUKO-Kupplung 16A, 230V, IP44, blau, Schraubanschluss;MEN.10843;Mennekes;10843;;Mennekes;1;stk;;;;10843;Stecker;230 V;16 A;;;;;;;;;
-SCHUKO-Kupplung 16A, 230V, IP44, rot, Schraubanschluss;MEN.10844;Mennekes;10844;;Mennekes;1;stk;;;;10844;Stecker;230 V;16 A;;;;;;;;;
+CEE-Stecker 32A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.201;Bals;201;;Bals;1;stk;;;;201;Stecker;400 V;32 A;;;;;;;;;4024941346016
+CEE-Kupplung 32A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.301;Bals;301;;Bals;1;stk;;;;301;Stecker;400 V;32 A;;;;;;;;;4024941347334
+CEE-Stecker TE 63A, 5p, 400V, 6h, IP67, Schraubanschluss;BALS.2189;Bals;2189;;Bals;1;stk;;;;2189;Stecker;400 V;63 A;;;;;;;;;4024941021890
+CEE-Kupplung TE 63A, 5p, 400V, 6h, IP67, Schraubanschluss;BALS.3124;Bals;3124;;Bals;1;stk;;;;3124;Stecker;400 V;63 A;;;;;;;;;4024941031240
+CEE-Stecker 125A, 5p, 400V, 6h, IP67/69, Schraubanschluss;BALS.2199;Bals;2199;;Bals;1;stk;;;;2199;Stecker;400 V;125 A;;;;;;;;;4024941021999
+CEE-Kupplung 125A, 5p, 400V, 6h, IP67/69, Schraubanschluss;BALS.3199;Bals;3199;;Bals;1;stk;;;;3199;Stecker;400 V;125 A;;;;;;;;;4024941031998
+SCHUKO-Stecker 16A, 230V, IP44, Schraubanschluss;MEN.10841;Mennekes;10841;;Mennekes;1;stk;;;;10841;Stecker;230 V;16 A;;;;;;;;;4015394165781
+SCHUKO-Kupplung 16A, 230V, IP44, orange, Schraubanschluss;MEN.10842;Mennekes;10842;;Mennekes;1;stk;;;;10842;Stecker;230 V;16 A;;;;;;;;;4015394035602
+SCHUKO-Kupplung 16A, 230V, IP44, blau, Schraubanschluss;MEN.10843;Mennekes;10843;;Mennekes;1;stk;;;;10843;Stecker;230 V;16 A;;;;;;;;;4015394035626
+SCHUKO-Kupplung 16A, 230V, IP44, rot, Schraubanschluss;MEN.10844;Mennekes;10844;;Mennekes;1;stk;;;;10844;Stecker;230 V;16 A;;;;;;;;;4015394142980
 CEE-Stecker AM-TOP 16A, 5p, 400V, 6h, IP44, Schraubanschluss;MEN.13;Mennekes;13;;Mennekes;1;stk;;;;AM-TOP 13;Stecker;400 V;16 A;;;;;;;;;
-CEE-Stecker PowerTOP Xtra 16A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.13510;Mennekes;13510;;Mennekes;1;stk;;;;PowerTOP Xtra 13510;Stecker;400 V;16 A;;;;;;;;;
-CEE-Kupplung PowerTOP Xtra 16A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.14510;Mennekes;14510;;Mennekes;1;stk;;;;PowerTOP Xtra 14510;Stecker;400 V;16 A;;;;;;;;;
-CEE-Stecker PowerTOP Xtra S 16A, 5p, 400V, 6h, IP54, schraublos (SafeCONTACT);MEN.13522;Mennekes;13522;;Mennekes;1;stk;;;;PowerTOP Xtra S 13522;Stecker;400 V;16 A;;;;;;;;;
-CEE-Kupplung PowerTOP Xtra S 16A, 5p, 400V, 6h, IP54, schraublos (SafeCONTACT);MEN.14522;Mennekes;14522;;Mennekes;1;stk;;;;PowerTOP Xtra S 14522;Stecker;400 V;16 A;;;;;;;;;
+CEE-Stecker PowerTOP Xtra 16A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.13510;Mennekes;13510;;Mennekes;1;stk;;;;PowerTOP Xtra 13510;Stecker;400 V;16 A;;;;;;;;;4015394289319
+CEE-Kupplung PowerTOP Xtra 16A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.14510;Mennekes;14510;;Mennekes;1;stk;;;;PowerTOP Xtra 14510;Stecker;400 V;16 A;;;;;;;;;4015394289357
+CEE-Stecker PowerTOP Xtra S 16A, 5p, 400V, 6h, IP54, schraublos (SafeCONTACT);MEN.13522;Mennekes;13522;;Mennekes;1;stk;;;;PowerTOP Xtra S 13522;Stecker;400 V;16 A;;;;;;;;;4015394289197
+CEE-Kupplung PowerTOP Xtra S 16A, 5p, 400V, 6h, IP54, schraublos (SafeCONTACT);MEN.14522;Mennekes;14522;;Mennekes;1;stk;;;;PowerTOP Xtra S 14522;Stecker;400 V;16 A;;;;;;;;;4015394289333
 CEE-Stecker AM-TOP 32A, 5p, 400V, 6h, IP44, Schraubanschluss;MEN.14;Mennekes;14;;Mennekes;1;stk;;;;AM-TOP 14;Stecker;400 V;32 A;;;;;;;;;
-CEE-Stecker PowerTOP Xtra 32A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.13520;Mennekes;13520;;Mennekes;1;stk;;;;PowerTOP Xtra 13520;Stecker;400 V;32 A;;;;;;;;;
-CEE-Kupplung PowerTOP Xtra 32A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.14520;Mennekes;14520;;Mennekes;1;stk;;;;PowerTOP Xtra 14520;Stecker;400 V;32 A;;;;;;;;;
-CEE-Stecker PowerTOP Xtra R 63A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.13211;Mennekes;13211;;Mennekes;1;stk;;;;PowerTOP Xtra R 13211;Stecker;400 V;63 A;;;;;;;;;
-CEE-Kupplung PowerTOP Xtra R 63A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.14211;Mennekes;14211;;Mennekes;1;stk;;;;PowerTOP Xtra R 14211;Stecker;400 V;63 A;;;;;;;;;
-CEE-Stecker PowerTOP Xtra 125A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.13225;Mennekes;13225;;Mennekes;1;stk;;;;PowerTOP Xtra 13225;Stecker;400 V;125 A;;;;;;;;;
-CEE-Kupplung PowerTOP Xtra 125A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.14225;Mennekes;14225;;Mennekes;1;stk;;;;PowerTOP Xtra 14225;Stecker;400 V;125 A;;;;;;;;;
-RJ45-Stecker feldkonfektionierbar E-DAT Industry Cat.6A, AWG 22-26, PROFINET, schwarz;METZ.1401405012-I;METZ CONNECT;1401405012-I;;METZ CONNECT;1;stk;;;;1401405012-I;Stecker;;;;;14;14;52;;;;
+CEE-Stecker PowerTOP Xtra 32A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.13520;Mennekes;13520;;Mennekes;1;stk;;;;PowerTOP Xtra 13520;Stecker;400 V;32 A;;;;;;;;;4015394289326
+CEE-Kupplung PowerTOP Xtra 32A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.14520;Mennekes;14520;;Mennekes;1;stk;;;;PowerTOP Xtra 14520;Stecker;400 V;32 A;;;;;;;;;4015394289364
+CEE-Stecker PowerTOP Xtra R 63A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.13211;Mennekes;13211;;Mennekes;1;stk;;;;PowerTOP Xtra R 13211;Stecker;400 V;63 A;;;;;;;;;4015394238812
+CEE-Kupplung PowerTOP Xtra R 63A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.14211;Mennekes;14211;;Mennekes;1;stk;;;;PowerTOP Xtra R 14211;Stecker;400 V;63 A;;;;;;;;;4015394238416
+CEE-Stecker PowerTOP Xtra 125A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.13225;Mennekes;13225;;Mennekes;1;stk;;;;PowerTOP Xtra 13225;Stecker;400 V;125 A;;;;;;;;;4015394240808
+CEE-Kupplung PowerTOP Xtra 125A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.14225;Mennekes;14225;;Mennekes;1;stk;;;;PowerTOP Xtra 14225;Stecker;400 V;125 A;;;;;;;;;4015394240815
+RJ45-Stecker feldkonfektionierbar E-DAT Industry Cat.6A, AWG 22-26, PROFINET, schwarz;METZ.1401405012-I;METZ CONNECT;1401405012-I;;METZ CONNECT;1;stk;;;;1401405012-I;Stecker;;;;;14;14;52;;;;4250184113881
 RJ45-Stecker feldkonfektionierbar E-DAT Industry Cat.6A, kompakt mit Knickschutz, AWG 24-27;METZ.1401505012-I;METZ CONNECT;1401505012-I;;METZ CONNECT;1;stk;;;;1401505012-I;Stecker;;;;;14;14;49;;;;
-RJ45-Steckereinsatz feldkonfektionierbar E-DAT Industry Cat.6A (für IP67-Gehäuse);METZ.1401400810-I;METZ CONNECT;1401400810-I;;METZ CONNECT;1;stk;;;;1401400810-I;Stecker;;;;;14;14;44;;;;
-RJ45-Hutschienenbuchse E-DAT modul REG 1 Port, Cat.6A, IP20, 1 TE, lichtgrau;METZ.1309426003-E;METZ CONNECT;1309426003-E;;METZ CONNECT;1;stk;;;;E-DAT modul REG;Stecker;;;;;18;60;60;;;;
-Hutschienengehäuse E-DAT modul REG, 1 Port, IP20, 1 TE, unbestückt, lichtgrau;METZ.1309426103-E;METZ CONNECT;1309426103-E;;METZ CONNECT;1;stk;;;;E-DAT modul REG leer;Stecker;;;;;18;60;60;;;;
-Hutschienengehäuse Modul REGplus, 1 Port, IP20, 1 TE, unbestückt, lichtgrau;METZ.1309427103-E;METZ CONNECT;1309427103-E;;METZ CONNECT;1;stk;;;;Modul REGplus;Stecker;;;;;18;60;60;;;;
-RJ45-Buchse E-DAT modul 8(8) 180°, Cat.6A, geschirmt, Zinkdruckguss;METZ.130910-I;METZ CONNECT;130910-I;;METZ CONNECT;1;stk;;;;E-DAT modul 130910-I;Stecker;;;;;15;21;35;;;;
-RJ45-Buchse C6Amodul 180°, Cat.6A, Modul-Bauform, 10Gbit/PoE++;METZ.130B11-E;METZ CONNECT;130B11-E;;METZ CONNECT;1;stk;;;;C6Amodul 180°;Stecker;;;;;15;21;35;;;;
-RJ45-Buchse C6Amodul K 180°, Cat.6A, Keystone-Bauform, 10Gbit/PoE++;METZ.130B21-E;METZ CONNECT;130B21-E;;METZ CONNECT;1;stk;;;;C6Amodul K 180°;Stecker;;;;;15;21;35;;;;
-RJ45-Kupplung E-DAT modul 8(8) 180°, Cat.6A, Buchse-Buchse, Modul & Keystone;METZ.1309A0-I;METZ CONNECT;1309A0-I;;METZ CONNECT;1;stk;;;;E-DAT Kupplung 1309A0-I;Stecker;;;;;15;21;36;;;;
-SCHUKO-Gummistecker Taurus2 16A, 250V, IP54, schwarz, Schraubanschluss;PCE.0511-s;PCE;0511-s;;PCE;1;stk;;;;Taurus2 0511-s;Stecker;230 V;16 A;;;;;;;;;
+RJ45-Steckereinsatz feldkonfektionierbar E-DAT Industry Cat.6A (für IP67-Gehäuse);METZ.1401400810-I;METZ CONNECT;1401400810-I;;METZ CONNECT;1;stk;;;;1401400810-I;Stecker;;;;;14;14;44;;;;4250184114116
+RJ45-Hutschienenbuchse E-DAT modul REG 1 Port, Cat.6A, IP20, 1 TE, lichtgrau;METZ.1309426003-E;METZ CONNECT;1309426003-E;;METZ CONNECT;1;stk;;;;E-DAT modul REG;Stecker;;;;;18;60;60;;;;4250184106586
+Hutschienengehäuse E-DAT modul REG, 1 Port, IP20, 1 TE, unbestückt, lichtgrau;METZ.1309426103-E;METZ CONNECT;1309426103-E;;METZ CONNECT;1;stk;;;;E-DAT modul REG leer;Stecker;;;;;18;60;60;;;;4250184106593
+Hutschienengehäuse Modul REGplus, 1 Port, IP20, 1 TE, unbestückt, lichtgrau;METZ.1309427103-E;METZ CONNECT;1309427103-E;;METZ CONNECT;1;stk;;;;Modul REGplus;Stecker;;;;;18;60;60;;;;4250184136538
+RJ45-Buchse E-DAT modul 8(8) 180°, Cat.6A, geschirmt, Zinkdruckguss;METZ.130910-I;METZ CONNECT;130910-I;;METZ CONNECT;1;stk;;;;E-DAT modul 130910-I;Stecker;;;;;15;21;35;;;;4250184105473
+RJ45-Buchse C6Amodul 180°, Cat.6A, Modul-Bauform, 10Gbit/PoE++;METZ.130B11-E;METZ CONNECT;130B11-E;;METZ CONNECT;1;stk;;;;C6Amodul 180°;Stecker;;;;;15;21;35;;;;4250184132646
+RJ45-Buchse C6Amodul K 180°, Cat.6A, Keystone-Bauform, 10Gbit/PoE++;METZ.130B21-E;METZ CONNECT;130B21-E;;METZ CONNECT;1;stk;;;;C6Amodul K 180°;Stecker;;;;;15;21;35;;;;4250184133483
+RJ45-Kupplung E-DAT modul 8(8) 180°, Cat.6A, Buchse-Buchse, Modul & Keystone;METZ.1309A0-I;METZ CONNECT;1309A0-I;;METZ CONNECT;1;stk;;;;E-DAT Kupplung 1309A0-I;Stecker;;;;;15;21;36;;;;4250184106616
+SCHUKO-Gummistecker Taurus2 16A, 250V, IP54, schwarz, Schraubanschluss;PCE.0511-s;PCE;0511-s;;PCE;1;stk;;;;Taurus2 0511-s;Stecker;230 V;16 A;;;;;;;;;9003399982651
 SCHUKO-Gummikupplung Taurus2 16A, 250V, IP54, mit Klappdeckel, schwarz, Schraubanschluss;PCE.2511-s;PCE;2511-s;;PCE;1;stk;;;;Taurus2 2511-s;Stecker;230 V;16 A;;;;;;;;;
-CEE-Stecker SHARK 16A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.015-6;PCE;015-6;;PCE;1;stk;;;;015-6;Stecker;400 V;16 A;;;;;;;;;
-CEE-Stecker SHARK TT 16A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.015-6tt;PCE;015-6tt;;PCE;1;stk;;;;015-6tt;Stecker;400 V;16 A;;;;;;;;;
-CEE-Kupplung SHARK 16A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.215-6;PCE;215-6;;PCE;1;stk;;;;215-6;Stecker;400 V;16 A;;;;;;;;;
-CEE-Kupplung SHARK TT 16A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.215-6tt;PCE;215-6tt;;PCE;1;stk;;;;215-6tt;Stecker;400 V;16 A;;;;;;;;;
-CEE-Wandsteckdose 16A, 5p, 400V, 6h, IP44, Schraubanschluss;PCE.115-6;PCE;115-6;;PCE;1;stk;;;;115-6;Stecker;400 V;16 A;;;;;;;;;
-CEE-Stecker SHARK 32A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.025-6;PCE;025-6;;PCE;1;stk;;;;025-6;Stecker;400 V;32 A;;;;;;;;;
-CEE-Stecker SHARK TT 32A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.025-6tt;PCE;025-6tt;;PCE;1;stk;;;;025-6tt;Stecker;400 V;32 A;;;;;;;;;
-CEE-Kupplung SHARK 32A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.225-6;PCE;225-6;;PCE;1;stk;;;;225-6;Stecker;400 V;32 A;;;;;;;;;
-CEE-Kupplung SHARK TT 32A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.225-6tt;PCE;225-6tt;;PCE;1;stk;;;;225-6tt;Stecker;400 V;32 A;;;;;;;;;
-CEE-Wandsteckdose 32A, 5p, 400V, 6h, IP44, Schraubanschluss;PCE.125-6;PCE;125-6;;PCE;1;stk;;;;125-6;Stecker;400 V;32 A;;;;;;;;;
-CEE-Stecker POWER TWIST 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.035-6;PCE;035-6;;PCE;1;stk;;;;035-6;Stecker;400 V;63 A;;;;;;;;;
-CEE-Kupplung POWER TWIST 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.235-6;PCE;235-6;;PCE;1;stk;;;;235-6;Stecker;400 V;63 A;;;;;;;;;
-CEE-Wandsteckdose 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.135-6;PCE;135-6;;PCE;1;stk;;;;135-6;Stecker;400 V;63 A;;;;;;;;;
-CEE-Stecker POWER TWIST 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.045-6;PCE;045-6;;PCE;1;stk;;;;045-6;Stecker;400 V;125 A;;;;;;;;;
-CEE-Kupplung POWER TWIST 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.245-6;PCE;245-6;;PCE;1;stk;;;;245-6;Stecker;400 V;125 A;;;;;;;;;
-CEE-Wandsteckdose 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.145-6;PCE;145-6;;PCE;1;stk;;;;145-6;Stecker;400 V;125 A;;;;;;;;;
-CEE-Stecker 16A, 5p, 400V, 6h, IP44, Schraubanschluss;WAL.210;Walther-Werke;210;;Walther-Werke;1;stk;;;;210;Stecker;400 V;16 A;;;;;;;;;
-CEE-Stecker NEO 16A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW210506SK;Walther-Werke;FW210506SK;;Walther-Werke;1;stk;;;;FW210506SK;Stecker;400 V;16 A;;;;;;;;;
-CEE-Stecker NEO 16A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW210506CC;Walther-Werke;FW210506CC;;Walther-Werke;1;stk;;;;FW210506CC;Stecker;400 V;16 A;;;;;;;;;
-CEE-Kupplung NEO 16A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW310506SK;Walther-Werke;FW310506SK;;Walther-Werke;1;stk;;;;FW310506SK;Stecker;400 V;16 A;;;;;;;;;
-CEE-Kupplung NEO 16A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW310506CC;Walther-Werke;FW310506CC;;Walther-Werke;1;stk;;;;FW310506CC;Stecker;400 V;16 A;;;;;;;;;
-CEE-Wandsteckdose NEO 16A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW110506SK;Walther-Werke;FW110506SK;;Walther-Werke;1;stk;;;;FW110506SK;Stecker;400 V;16 A;;;;;;;;;
-CEE-Stecker 32A, 5p, 400V, 6h, IP44, Schraubanschluss;WAL.230;Walther-Werke;230;;Walther-Werke;1;stk;;;;230;Stecker;400 V;32 A;;;;;;;;;
+CEE-Stecker SHARK 16A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.015-6;PCE;015-6;;PCE;1;stk;;;;015-6;Stecker;400 V;16 A;;;;;;;;;9003399100833
+CEE-Stecker SHARK TT 16A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.015-6tt;PCE;015-6tt;;PCE;1;stk;;;;015-6tt;Stecker;400 V;16 A;;;;;;;;;9003399230103
+CEE-Kupplung SHARK 16A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.215-6;PCE;215-6;;PCE;1;stk;;;;215-6;Stecker;400 V;16 A;;;;;;;;;9003399102134
+CEE-Kupplung SHARK TT 16A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.215-6tt;PCE;215-6tt;;PCE;1;stk;;;;215-6tt;Stecker;400 V;16 A;;;;;;;;;9003399230165
+CEE-Wandsteckdose 16A, 5p, 400V, 6h, IP44, Schraubanschluss;PCE.115-6;PCE;115-6;;PCE;1;stk;;;;115-6;Stecker;400 V;16 A;;;;;;;;;9003399115066
+CEE-Stecker SHARK 32A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.025-6;PCE;025-6;;PCE;1;stk;;;;025-6;Stecker;400 V;32 A;;;;;;;;;9003399125447
+CEE-Stecker SHARK TT 32A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.025-6tt;PCE;025-6tt;;PCE;1;stk;;;;025-6tt;Stecker;400 V;32 A;;;;;;;;;9003399230127
+CEE-Kupplung SHARK 32A, 5p, 400V, 6h, IP44/54, Schraubanschluss;PCE.225-6;PCE;225-6;;PCE;1;stk;;;;225-6;Stecker;400 V;32 A;;;;;;;;;9003399124952
+CEE-Kupplung SHARK TT 32A, 5p, 400V, 6h, IP44/54, schraublos (Turbo Twist);PCE.225-6tt;PCE;225-6tt;;PCE;1;stk;;;;225-6tt;Stecker;400 V;32 A;;;;;;;;;9003399230172
+CEE-Wandsteckdose 32A, 5p, 400V, 6h, IP44, Schraubanschluss;PCE.125-6;PCE;125-6;;PCE;1;stk;;;;125-6;Stecker;400 V;32 A;;;;;;;;;9003399125065
+CEE-Stecker POWER TWIST 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.035-6;PCE;035-6;;PCE;1;stk;;;;035-6;Stecker;400 V;63 A;;;;;;;;;9003399040061
+CEE-Kupplung POWER TWIST 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.235-6;PCE;235-6;;PCE;1;stk;;;;235-6;Stecker;400 V;63 A;;;;;;;;;9003399042294
+CEE-Wandsteckdose 63A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.135-6;PCE;135-6;;PCE;1;stk;;;;135-6;Stecker;400 V;63 A;;;;;;;;;9003399135064
+CEE-Stecker POWER TWIST 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.045-6;PCE;045-6;;PCE;1;stk;;;;045-6;Stecker;400 V;125 A;;;;;;;;;9003399020582
+CEE-Kupplung POWER TWIST 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.245-6;PCE;245-6;;PCE;1;stk;;;;245-6;Stecker;400 V;125 A;;;;;;;;;9003399020599
+CEE-Wandsteckdose 125A, 5p, 400V, 6h, IP67, Schraubanschluss;PCE.145-6;PCE;145-6;;PCE;1;stk;;;;145-6;Stecker;400 V;125 A;;;;;;;;;9003399068164
+CEE-Stecker 16A, 5p, 400V, 6h, IP44, Schraubanschluss;WAL.210;Walther-Werke;210;;Walther-Werke;1;stk;;;;210;Stecker;400 V;16 A;;;;;;;;;4015609000197
+CEE-Stecker NEO 16A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW210506SK;Walther-Werke;FW210506SK;;Walther-Werke;1;stk;;;;FW210506SK;Stecker;400 V;16 A;;;;;;;;;4015609049127
+CEE-Stecker NEO 16A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW210506CC;Walther-Werke;FW210506CC;;Walther-Werke;1;stk;;;;FW210506CC;Stecker;400 V;16 A;;;;;;;;;4015609049110
+CEE-Kupplung NEO 16A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW310506SK;Walther-Werke;FW310506SK;;Walther-Werke;1;stk;;;;FW310506SK;Stecker;400 V;16 A;;;;;;;;;4015609049264
+CEE-Kupplung NEO 16A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW310506CC;Walther-Werke;FW310506CC;;Walther-Werke;1;stk;;;;FW310506CC;Stecker;400 V;16 A;;;;;;;;;4015609049257
+CEE-Wandsteckdose NEO 16A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW110506SK;Walther-Werke;FW110506SK;;Walther-Werke;1;stk;;;;FW110506SK;Stecker;400 V;16 A;;;;;;;;;4015609049042
+CEE-Stecker 32A, 5p, 400V, 6h, IP44, Schraubanschluss;WAL.230;Walther-Werke;230;;Walther-Werke;1;stk;;;;230;Stecker;400 V;32 A;;;;;;;;;4015609000265
 CEE-Stecker NEO 32A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW230506SK;Walther-Werke;FW230506SK;;Walther-Werke;1;stk;;;;FW230506SK;Stecker;400 V;32 A;;;;;;;;;
-CEE-Stecker NEO 32A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW230506CC;Walther-Werke;FW230506CC;;Walther-Werke;1;stk;;;;FW230506CC;Stecker;400 V;32 A;;;;;;;;;
+CEE-Stecker NEO 32A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW230506CC;Walther-Werke;FW230506CC;;Walther-Werke;1;stk;;;;FW230506CC;Stecker;400 V;32 A;;;;;;;;;4015609283958
 CEE-Kupplung NEO 32A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW330506SK;Walther-Werke;FW330506SK;;Walther-Werke;1;stk;;;;FW330506SK;Stecker;400 V;32 A;;;;;;;;;
-CEE-Kupplung NEO 32A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW330506CC;Walther-Werke;FW330506CC;;Walther-Werke;1;stk;;;;FW330506CC;Stecker;400 V;32 A;;;;;;;;;
-CEE-Wandsteckdose NEO 32A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW130506SK;Walther-Werke;FW130506SK;;Walther-Werke;1;stk;;;;FW130506SK;Stecker;400 V;32 A;;;;;;;;;
-CEE-Stecker 63A, 5p, 400V, 6h, IP44/67, Schraubanschluss;WAL.260;Walther-Werke;260;;Walther-Werke;1;stk;;;;260;Stecker;400 V;63 A;;;;;;;;;
+CEE-Kupplung NEO 32A, 5p, 400V, 6h, IP54, Federzug (Käfigzugfeder);WAL.FW330506CC;Walther-Werke;FW330506CC;;Walther-Werke;1;stk;;;;FW330506CC;Stecker;400 V;32 A;;;;;;;;;4015609284887
+CEE-Wandsteckdose NEO 32A, 5p, 400V, 6h, IP54, Schraubanschluss;WAL.FW130506SK;Walther-Werke;FW130506SK;;Walther-Werke;1;stk;;;;FW130506SK;Stecker;400 V;32 A;;;;;;;;;4015609043507
+CEE-Stecker 63A, 5p, 400V, 6h, IP44/67, Schraubanschluss;WAL.260;Walther-Werke;260;;Walther-Werke;1;stk;;;;260;Stecker;400 V;63 A;;;;;;;;;4015609000333
 CEE-Stecker 125A, 5p, 400V, 6h, IP67, Schraubanschluss;WAL.290;Walther-Werke;290;;Walther-Werke;1;stk;;;;290;Stecker;400 V;125 A;;;;;;;;;
-Dreiphasen-Trenntransformator MDT 1500, 1,5 kVA, 3x400V AC -> 3x400V AC;MURR.866092;Murrelektronik;866092;;Murrelektronik;1;stk;;;;MDT 1500-3x400/3x400;Transformatoren;3x400 V / 3x400 V;2,2 A;;;;;;;;;
-Dreiphasen-Trenntransformator MDT 2000, 2,0 kVA, 3x400V AC -> 3x400V AC;MURR.866086;Murrelektronik;866086;;Murrelektronik;1;stk;;;;MDT 2000-3x400/3x400;Transformatoren;3x400 V / 3x400 V;2,9 A;;;;;;;;;
-Dreiphasen-Trenntransformator MDT 4000, 4,0 kVA, 3x400V AC -> 3x200-230V AC;MURR.866833;Murrelektronik;866833;;Murrelektronik;1;stk;;;;MDT 4000-3x400/3x230;Transformatoren;3x400 V / 3x230 V;10,0 A;;;;;;;;;
-Dreiphasen-Trenntransformator MDT 10000, 10,0 kVA, 3x400V AC -> 3x400V AC;MURR.866871;Murrelektronik;866871;;Murrelektronik;1;stk;;;;MDT 10000-3x400/3x400;Transformatoren;3x400 V / 3x400 V;14,4 A;;;;;;;;;
+Dreiphasen-Trenntransformator MDT 1500, 1,5 kVA, 3x400V AC -> 3x400V AC;MURR.866092;Murrelektronik;866092;;Murrelektronik;1;stk;;;;MDT 1500-3x400/3x400;Transformatoren;3x400 V / 3x400 V;2,2 A;;;;;;;;;4048879629539
+Dreiphasen-Trenntransformator MDT 2000, 2,0 kVA, 3x400V AC -> 3x400V AC;MURR.866086;Murrelektronik;866086;;Murrelektronik;1;stk;;;;MDT 2000-3x400/3x400;Transformatoren;3x400 V / 3x400 V;2,9 A;;;;;;;;;4048879073905
+Dreiphasen-Trenntransformator MDT 4000, 4,0 kVA, 3x400V AC -> 3x200-230V AC;MURR.866833;Murrelektronik;866833;;Murrelektronik;1;stk;;;;MDT 4000-3x400/3x230;Transformatoren;3x400 V / 3x230 V;10,0 A;;;;;;;;;4048879526401
+Dreiphasen-Trenntransformator MDT 10000, 10,0 kVA, 3x400V AC -> 3x400V AC;MURR.866871;Murrelektronik;866871;;Murrelektronik;1;stk;;;;MDT 10000-3x400/3x400;Transformatoren;3x400 V / 3x400 V;14,4 A;;;;;;;;;4048879554961
 Sicherheitstransformator MST 0063, 63 VA, 230/400V AC -> 24V AC;MURR.86321;Murrelektronik;86321;;Murrelektronik;1;stk;;;;MST 0063-230-400/24;Transformatoren;230/400 V / 24 V;2,6 A;;;;;;;;;
 Sicherheitstransformator MST 0100, 100 VA, 230/400V AC -> 24V AC;MURR.86322;Murrelektronik;86322;;Murrelektronik;1;stk;;;;MST 0100-230-400/24;Transformatoren;230/400 V / 24 V;4,2 A;;;;;;;;;
 Sicherheitstransformator MST 0160, 160 VA, 230/400V AC -> 24V AC;MURR.86323;Murrelektronik;86323;;Murrelektronik;1;stk;;;;MST 0160-230-400/24;Transformatoren;230/400 V / 24 V;6,7 A;;;;;;;;;
 Sicherheitstransformator MST 0200, 200 VA, 230/400V AC -> 24V AC;MURR.86324;Murrelektronik;86324;;Murrelektronik;1;stk;;;;MST 0200-230-400/24;Transformatoren;230/400 V / 24 V;8,3 A;;;;;;;;;
 Sicherheitstransformator MST 0250, 250 VA, 230/400V AC -> 24V AC;MURR.86325;Murrelektronik;86325;;Murrelektronik;1;stk;;;;MST 0250-230-400/24;Transformatoren;230/400 V / 24 V;10,4 A;;;;;;;;;
-Sicherheitstransformator MST 0320, 320 VA, 230/400V AC -> 24V AC;MURR.86326;Murrelektronik;86326;;Murrelektronik;1;stk;;;;MST 0320-230-400/24;Transformatoren;230/400 V / 24 V;13,3 A;;;;;;;;;
-Sicherheitstransformator MST 0400, 400 VA, 230/400V AC -> 24V AC;MURR.86327;Murrelektronik;86327;;Murrelektronik;1;stk;;;;MST 0400-230-400/24;Transformatoren;230/400 V / 24 V;16,7 A;;;;;;;;;
-Sicherheitstransformator MST 0500, 500 VA, 230/400V AC -> 24V AC;MURR.86328;Murrelektronik;86328;;Murrelektronik;1;stk;;;;MST 0500-230-400/24;Transformatoren;230/400 V / 24 V;20,8 A;;;;;;;;;
-Sicherheitstransformator MST 0630, 630 VA, 230/400V AC -> 24V AC;MURR.86329;Murrelektronik;86329;;Murrelektronik;1;stk;;;;MST 0630-230-400/24;Transformatoren;230/400 V / 24 V;26,3 A;;;;;;;;;
-Sicherheitstransformator MST 1000, 1,0 kVA, 230/400V AC -> 24V AC;MURR.86331;Murrelektronik;86331;;Murrelektronik;1;stk;;;;MST 1000-230-400/24;Transformatoren;230/400 V / 24 V;41,7 A;;;;;;;;;
+Sicherheitstransformator MST 0320, 320 VA, 230/400V AC -> 24V AC;MURR.86326;Murrelektronik;86326;;Murrelektronik;1;stk;;;;MST 0320-230-400/24;Transformatoren;230/400 V / 24 V;13,3 A;;;;;;;;;4048879078610
+Sicherheitstransformator MST 0400, 400 VA, 230/400V AC -> 24V AC;MURR.86327;Murrelektronik;86327;;Murrelektronik;1;stk;;;;MST 0400-230-400/24;Transformatoren;230/400 V / 24 V;16,7 A;;;;;;;;;4048879078603
+Sicherheitstransformator MST 0500, 500 VA, 230/400V AC -> 24V AC;MURR.86328;Murrelektronik;86328;;Murrelektronik;1;stk;;;;MST 0500-230-400/24;Transformatoren;230/400 V / 24 V;20,8 A;;;;;;;;;4048879078597
+Sicherheitstransformator MST 0630, 630 VA, 230/400V AC -> 24V AC;MURR.86329;Murrelektronik;86329;;Murrelektronik;1;stk;;;;MST 0630-230-400/24;Transformatoren;230/400 V / 24 V;26,3 A;;;;;;;;;4048879078580
+Sicherheitstransformator MST 1000, 1,0 kVA, 230/400V AC -> 24V AC;MURR.86331;Murrelektronik;86331;;Murrelektronik;1;stk;;;;MST 1000-230-400/24;Transformatoren;230/400 V / 24 V;41,7 A;;;;;;;;;4048879078566
 Steuer-/Trenntransformator MST 0063, 63 VA, 230/400V AC -> 230V AC;MURR.86301;Murrelektronik;86301;;Murrelektronik;1;stk;;;;MST 0063-230-400/230;Transformatoren;230/400 V / 230 V;0,27 A;;;;;;;;;
 Steuer-/Trenntransformator MST 0100, 100 VA, 230/400V AC -> 230V AC;MURR.86302;Murrelektronik;86302;;Murrelektronik;1;stk;;;;MST 0100-230-400/230;Transformatoren;230/400 V / 230 V;0,43 A;;;;;;;;;
 Steuer-/Trenntransformator MST 0160, 160 VA, 230/400V AC -> 230V AC;MURR.86303;Murrelektronik;86303;;Murrelektronik;1;stk;;;;MST 0160-230-400/230;Transformatoren;230/400 V / 230 V;0,70 A;;;;;;;;;
 Steuer-/Trenntransformator MST 0250, 250 VA, 230/400V AC -> 230V AC;MURR.86305;Murrelektronik;86305;;Murrelektronik;1;stk;;;;MST 0250-230-400/230;Transformatoren;230/400 V / 230 V;1,09 A;;;;;;;;;
-Steuer-/Trenntransformator MST 0320, 320 VA, 230/400V AC -> 230V AC;MURR.86306;Murrelektronik;86306;;Murrelektronik;1;stk;;;;MST 0320-230-400/230;Transformatoren;230/400 V / 230 V;1,39 A;;;;;;;;;
-Steuer-/Trenntransformator MST 0400, 400 VA, 230/400V AC -> 230V AC;MURR.86307;Murrelektronik;86307;;Murrelektronik;1;stk;;;;MST 0400-230-400/230;Transformatoren;230/400 V / 230 V;1,74 A;;;;;;;;;
-Steuer-/Trenntransformator MST 0630, 630 VA, 230/400V AC -> 230V AC;MURR.86309;Murrelektronik;86309;;Murrelektronik;1;stk;;;;MST 0630-230-400/230;Transformatoren;230/400 V / 230 V;2,74 A;;;;;;;;;
-Steuer-/Trenntransformator MST 0800, 800 VA, 230/400V AC -> 230V AC;MURR.86310;Murrelektronik;86310;;Murrelektronik;1;stk;;;;MST 0800-230-400/230;Transformatoren;230/400 V / 230 V;3,48 A;;;;;;;;;
-Steuer-/Trenntransformator MST 1000, 1,0 kVA, 230/400V AC -> 230V AC;MURR.86311;Murrelektronik;86311;;Murrelektronik;1;stk;;;;MST 1000-230-400/230;Transformatoren;230/400 V / 230 V;4,35 A;;;;;;;;;
-Steuer-/Trenntransformator MST 2500, 2,5 kVA, 208-550V AC -> 2x115V (230V) AC;MURR.86154;Murrelektronik;86154;;Murrelektronik;1;stk;;;;MST 2500-208-550/2x115;Transformatoren;208-550 V / 230 V;10,9 A;;;;;;;;;
-Steuer-/Trenntransformator MET 4000, 4,0 kVA, 230V AC -> 230V AC;MURR.86110;Murrelektronik;86110;;Murrelektronik;1;stk;;;;MET 4000-230/230;Transformatoren;230 V / 230 V;17,4 A;;;;;;;;;
-Steuer-/Trenntransformator MET 4000, 4,0 kVA, 400V AC -> 230V AC;MURR.86111;Murrelektronik;86111;;Murrelektronik;1;stk;;;;MET 4000-400/230;Transformatoren;400 V / 230 V;17,4 A;;;;;;;;;
-Steuer-/Trenntransformator MST 6300, 6,3 kVA, 208-550V AC -> 2x115V (230V) AC;MURR.86158;Murrelektronik;86158;;Murrelektronik;1;stk;;;;MST 6300-208-550/2x115;Transformatoren;208-550 V / 230 V;27,4 A;;;;;;;;;
-Siemens SITAS 4AM Sicherheitstransformator 100VA 230V/24V AC IP00;SIE.4AM3442-4TN00-0EA0;Siemens;4AM3442-4TN00-0EA0;;;1;stk;Steuertransformator;;;4AM3442 100VA;Transformatoren;230V/24V AC;;;;;;;;;;
-Siemens SITAS 4AM Sicherheitstransformator 250VA 400V/24V AC IP00;SIE.4AM4042-5AN00-0EA0;Siemens;4AM4042-5AN00-0EA0;;;1;stk;Steuertransformator;;;4AM4042 250VA;Transformatoren;400V/24V AC;;;;;;;;;;
-Siemens SITAS 4AM Sicherheitstransformator 400VA 400V/24V AC IP00;SIE.4AM4642-5AN00-0EA0;Siemens;4AM4642-5AN00-0EA0;;;1;stk;Steuertransformator;;;4AM4642 400VA;Transformatoren;400V/24V AC;16.7A;;;;;;;;;
-Siemens SITAS 4AM Sicherheitstransformator 500VA 230V/24V AC IP00;SIE.4AM4842-4TN00-0EB0;Siemens;4AM4842-4TN00-0EB0;;;1;stk;Steuertransformator;;;4AM4842 500VA;Transformatoren;230V/24V AC;;;;;;;;;;
-Siemens SITAS 4AM Steuer-/Trenntransformator 100VA 400V/230V AC IP00;SIE.4AM3442-5AT10-0FA0;Siemens;4AM3442-5AT10-0FA0;;;1;stk;Steuertransformator;;;4AM3442 100VA;Transformatoren;400V/230V AC;;;;;;;;;;
-Siemens SITAS 4AM Steuer-/Trenntransformator 250VA 400V/230V AC IP00;SIE.4AM4042-5AT10-0FA0;Siemens;4AM4042-5AT10-0FA0;;;1;stk;Steuertransformator;;;4AM4042 250VA;Transformatoren;400V/230V AC;;;;;;;;;;
-Siemens SITAS 4AM Steuer-/Trenntransformator 250VA Multispannung/230V AC IP00;SIE.4AM4042-8DD40-0FA0;Siemens;4AM4042-8DD40-0FA0;;;1;stk;Steuertransformator;;;4AM4042 250VA;Transformatoren;400V/230V AC;;;;;;;;;;
-Siemens SITAS 4AM Steuer-/Trenntransformator 400VA 400V/230V AC IP00;SIE.4AM4642-5AT10-0FA0;Siemens;4AM4642-5AT10-0FA0;;;1;stk;Steuertransformator;;;4AM4642 400VA;Transformatoren;400V/230V AC;1.74A;;;;;;;;;
+Steuer-/Trenntransformator MST 0320, 320 VA, 230/400V AC -> 230V AC;MURR.86306;Murrelektronik;86306;;Murrelektronik;1;stk;;;;MST 0320-230-400/230;Transformatoren;230/400 V / 230 V;1,39 A;;;;;;;;;4048879078672
+Steuer-/Trenntransformator MST 0400, 400 VA, 230/400V AC -> 230V AC;MURR.86307;Murrelektronik;86307;;Murrelektronik;1;stk;;;;MST 0400-230-400/230;Transformatoren;230/400 V / 230 V;1,74 A;;;;;;;;;4048879078665
+Steuer-/Trenntransformator MST 0630, 630 VA, 230/400V AC -> 230V AC;MURR.86309;Murrelektronik;86309;;Murrelektronik;1;stk;;;;MST 0630-230-400/230;Transformatoren;230/400 V / 230 V;2,74 A;;;;;;;;;4048879078641
+Steuer-/Trenntransformator MST 0800, 800 VA, 230/400V AC -> 230V AC;MURR.86310;Murrelektronik;86310;;Murrelektronik;1;stk;;;;MST 0800-230-400/230;Transformatoren;230/400 V / 230 V;3,48 A;;;;;;;;;4048879078634
+Steuer-/Trenntransformator MST 1000, 1,0 kVA, 230/400V AC -> 230V AC;MURR.86311;Murrelektronik;86311;;Murrelektronik;1;stk;;;;MST 1000-230-400/230;Transformatoren;230/400 V / 230 V;4,35 A;;;;;;;;;4048879078627
+Steuer-/Trenntransformator MST 2500, 2,5 kVA, 208-550V AC -> 2x115V (230V) AC;MURR.86154;Murrelektronik;86154;;Murrelektronik;1;stk;;;;MST 2500-208-550/2x115;Transformatoren;208-550 V / 230 V;10,9 A;;;;;;;;;4048879078696
+Steuer-/Trenntransformator MET 4000, 4,0 kVA, 230V AC -> 230V AC;MURR.86110;Murrelektronik;86110;;Murrelektronik;1;stk;;;;MET 4000-230/230;Transformatoren;230 V / 230 V;17,4 A;;;;;;;;;4048879078795
+Steuer-/Trenntransformator MET 4000, 4,0 kVA, 400V AC -> 230V AC;MURR.86111;Murrelektronik;86111;;Murrelektronik;1;stk;;;;MET 4000-400/230;Transformatoren;400 V / 230 V;17,4 A;;;;;;;;;4048879078788
+Steuer-/Trenntransformator MST 6300, 6,3 kVA, 208-550V AC -> 2x115V (230V) AC;MURR.86158;Murrelektronik;86158;;Murrelektronik;1;stk;;;;MST 6300-208-550/2x115;Transformatoren;208-550 V / 230 V;27,4 A;;;;;;;;;4048879496483
+Siemens SITAS 4AM Sicherheitstransformator 100VA 230V/24V AC IP00;SIE.4AM3442-4TN00-0EA0;Siemens;4AM3442-4TN00-0EA0;;;1;stk;Steuertransformator;;;4AM3442 100VA;Transformatoren;230V/24V AC;;;;;;;;;;4001869901336
+Siemens SITAS 4AM Sicherheitstransformator 250VA 400V/24V AC IP00;SIE.4AM4042-5AN00-0EA0;Siemens;4AM4042-5AN00-0EA0;;;1;stk;Steuertransformator;;;4AM4042 250VA;Transformatoren;400V/24V AC;;;;;;;;;;4001869902173
+Siemens SITAS 4AM Sicherheitstransformator 400VA 400V/24V AC IP00;SIE.4AM4642-5AN00-0EA0;Siemens;4AM4642-5AN00-0EA0;;;1;stk;Steuertransformator;;;4AM4642 400VA;Transformatoren;400V/24V AC;16.7A;;;;;;;;;4001869902197
+Siemens SITAS 4AM Sicherheitstransformator 500VA 230V/24V AC IP00;SIE.4AM4842-4TN00-0EB0;Siemens;4AM4842-4TN00-0EB0;;;1;stk;Steuertransformator;;;4AM4842 500VA;Transformatoren;230V/24V AC;;;;;;;;;;4001869908496
+Siemens SITAS 4AM Steuer-/Trenntransformator 100VA 400V/230V AC IP00;SIE.4AM3442-5AT10-0FA0;Siemens;4AM3442-5AT10-0FA0;;;1;stk;Steuertransformator;;;4AM3442 100VA;Transformatoren;400V/230V AC;;;;;;;;;;4001869901954
+Siemens SITAS 4AM Steuer-/Trenntransformator 250VA 400V/230V AC IP00;SIE.4AM4042-5AT10-0FA0;Siemens;4AM4042-5AT10-0FA0;;;1;stk;Steuertransformator;;;4AM4042 250VA;Transformatoren;400V/230V AC;;;;;;;;;;4001869901978
+Siemens SITAS 4AM Steuer-/Trenntransformator 250VA Multispannung/230V AC IP00;SIE.4AM4042-8DD40-0FA0;Siemens;4AM4042-8DD40-0FA0;;;1;stk;Steuertransformator;;;4AM4042 250VA;Transformatoren;400V/230V AC;;;;;;;;;;4001869904757
+Siemens SITAS 4AM Steuer-/Trenntransformator 400VA 400V/230V AC IP00;SIE.4AM4642-5AT10-0FA0;Siemens;4AM4642-5AT10-0FA0;;;1;stk;Steuertransformator;;;4AM4642 400VA;Transformatoren;400V/230V AC;1.74A;;;;;;;;;4001869901992
 Siemens SITAS 4AM Steuer-/Trenntransformator 500VA 400V/230V AC IP00;SIE.4AM5042-5AT10-0FA0;Siemens;4AM5042-5AT10-0FA0;;;1;stk;Steuertransformator;;;4AM5042 500VA;Transformatoren;400V/230V AC;2.17A;;;;;;;;;
-Siemens SITAS 4AM Steuer-/Trenntransformator 1000VA 400V/230V AC IP00;SIE.4AM5742-5AT10-0FA0;Siemens;4AM5742-5AT10-0FA0;;;1;stk;Steuertransformator;;;4AM5742 1000VA;Transformatoren;400V/230V AC;4.35A;;;;;;;;;
+Siemens SITAS 4AM Steuer-/Trenntransformator 1000VA 400V/230V AC IP00;SIE.4AM5742-5AT10-0FA0;Siemens;4AM5742-5AT10-0FA0;;;1;stk;Steuertransformator;;;4AM5742 1000VA;Transformatoren;400V/230V AC;4.35A;;;;;;;;;4001869902036
 Vario-Trennverstärker AD-TV 33 GL, Weitbereichsnetzteil, Hutschiene;ADM.AD-TV33GL;Adamczewski;AD-TV 33 GL;;Adamczewski;1;stk;;;;AD-TV 33 GL;Umformer;20-253 V AC/DC;;;;;;;;;;
 Trennverstärker AD-TV 300 GS, Normsignale (mA/V), Schraubklemmen;ADM.AD-TV300GS;Adamczewski;AD-TV 300 GS;;Adamczewski;1;stk;;;;AD-TV 300 GS;Umformer;20-253 V AC/DC;;;;;;;;;;
 Speisetrennverstärker AD-STV 300 GS, 2-Draht-Transmitterspeisung;ADM.AD-STV300GS;Adamczewski;AD-STV 300 GS;;Adamczewski;1;stk;;;;AD-STV 300 GS;Umformer;20-253 V AC/DC;;;;;;;;;;
 Trennverstärker bipolar/schnell AD-TV 810 GS, Schraubklemmen;ADM.AD-TV810GS;Adamczewski;AD-TV 810 GS;;Adamczewski;1;stk;;;;AD-TV 810 GS;Umformer;20-253 V AC/DC;;;;;;;;;;
 Messwertumformer AD-MV 110 GS, Potentiometer/Widerstand;ADM.AD-MV110GS;Adamczewski;AD-MV 110 GS;;Adamczewski;1;stk;;;;AD-MV 110 GS;Umformer;20-253 V AC/DC;;;;;;;;;;
 Temperatur-Messwertumformer AD-MV 500 GL, Pt100/Thermoelement;ADM.AD-MV500GL;Adamczewski;AD-MV 500 GL;;Adamczewski;1;stk;;;;AD-MV 500 GL;Umformer;20-253 V AC/DC;;;;;;;;;;
-3-Wege-Trennverstärker MINI Analog Pro, konfigurierbar (mA/V), Push-in, 6,2mm;PXC.2902040;Phoenix Contact;2902040;;Phoenix Contact;1;stk;;;;MINI MCR-2-UI-UI-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;
-3-Wege-Trennverstärker MINI Analog Pro, konfigurierbar (mA/V), Schraub, 6,2mm;PXC.2902037;Phoenix Contact;2902037;;Phoenix Contact;1;stk;;;;MINI MCR-2-UI-UI;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;
-3-Wege-Trennverstärker MINI Analog Pro, 0/4-20mA -> 0/4-20mA, Push-in, 6,2mm;PXC.2901999;Phoenix Contact;2901999;;Phoenix Contact;1;stk;;;;MINI MCR-2-I-I-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;
-3-Wege-Speisetrenner MINI Analog Pro, 4-20mA HART, Push-in, 6,2mm;PXC.2902015;Phoenix Contact;2902015;;Phoenix Contact;1;stk;;;;MINI MCR-2-RPSS-I-I-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;
-Passivtrenner 1-kanalig MINI Analog Pro, 4-20mA schleifengespeist, Push-in, 6,2mm;PXC.2901995;Phoenix Contact;2901995;;Phoenix Contact;1;stk;;;;MINI MCR-2-I-I-ILP-PT;Umformer;;;;;6,2;109,8;119,2;;;;
-Temperaturmessumformer RTD MINI Analog Pro, Pt100/2-3-4-Leiter, Push-in, 6,2mm;PXC.2902052;Phoenix Contact;2902052;;Phoenix Contact;1;stk;;;;MINI MCR-2-RTD-UI-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;
-Thermoelement-Messumformer TC MINI Analog Pro, Push-in, 6,2mm;PXC.2905249;Phoenix Contact;2905249;;Phoenix Contact;1;stk;;;;MINI MCR-2-TC-UI-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;
-4-Wege-Universal-Trennverstärker mit Schaltausgang MINI Analog Pro, Push-in, 6,2mm;PXC.2902028;Phoenix Contact;2902028;;Phoenix Contact;1;stk;;;;MINI MCR-2-UNI-UI-UIRO-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;
-Isolierter Trennverstärker / Repeater PR 3103, 0/4-20mA / 0-10V, 24V DC, 6mm;PRE.3103;PR electronics;3103;;PR electronics;1;stk;;;;PR 3103;Umformer;24 V DC;;;;6,1;113;115;;;;
-Isolierter Messumformer PR 3104, analoge Normsignale, 24V DC, 6mm;PRE.3104;PR electronics;3104;;PR electronics;1;stk;;;;PR 3104;Umformer;24 V DC;;;;6,1;113;115;;;;
+3-Wege-Trennverstärker MINI Analog Pro, konfigurierbar (mA/V), Push-in, 6,2mm;PXC.2902040;Phoenix Contact;2902040;;Phoenix Contact;1;stk;;;;MINI MCR-2-UI-UI-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356652063
+3-Wege-Trennverstärker MINI Analog Pro, konfigurierbar (mA/V), Schraub, 6,2mm;PXC.2902037;Phoenix Contact;2902037;;Phoenix Contact;1;stk;;;;MINI MCR-2-UI-UI;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356649728
+3-Wege-Trennverstärker MINI Analog Pro, 0/4-20mA -> 0/4-20mA, Push-in, 6,2mm;PXC.2901999;Phoenix Contact;2901999;;Phoenix Contact;1;stk;;;;MINI MCR-2-I-I-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356649506
+3-Wege-Speisetrenner MINI Analog Pro, 4-20mA HART, Push-in, 6,2mm;PXC.2902015;Phoenix Contact;2902015;;Phoenix Contact;1;stk;;;;MINI MCR-2-RPSS-I-I-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356649544
+Passivtrenner 1-kanalig MINI Analog Pro, 4-20mA schleifengespeist, Push-in, 6,2mm;PXC.2901995;Phoenix Contact;2901995;;Phoenix Contact;1;stk;;;;MINI MCR-2-I-I-ILP-PT;Umformer;;;;;6,2;109,8;119,2;;;;4046356649261
+Temperaturmessumformer RTD MINI Analog Pro, Pt100/2-3-4-Leiter, Push-in, 6,2mm;PXC.2902052;Phoenix Contact;2902052;;Phoenix Contact;1;stk;;;;MINI MCR-2-RTD-UI-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356652094
+Thermoelement-Messumformer TC MINI Analog Pro, Push-in, 6,2mm;PXC.2905249;Phoenix Contact;2905249;;Phoenix Contact;1;stk;;;;MINI MCR-2-TC-UI-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356937313
+4-Wege-Universal-Trennverstärker mit Schaltausgang MINI Analog Pro, Push-in, 6,2mm;PXC.2902028;Phoenix Contact;2902028;;Phoenix Contact;1;stk;;;;MINI MCR-2-UNI-UI-UIRO-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356649698
+Isolierter Trennverstärker / Repeater PR 3103, 0/4-20mA / 0-10V, 24V DC, 6mm;PRE.3103;PR electronics;3103;;PR electronics;1;stk;;;;PR 3103;Umformer;24 V DC;;;;6,1;113;115;;;;5705150954740
+Isolierter Messumformer PR 3104, analoge Normsignale, 24V DC, 6mm;PRE.3104;PR electronics;3104;;PR electronics;1;stk;;;;PR 3104;Umformer;24 V DC;;;;6,1;113;115;;;;5705150961601
 Isolierter Speisetrenner / Signalverdoppler PR 3109, 1 Ein- / 2 Ausgänge, 24V DC, 6mm;PRE.3109;PR electronics;3109;;PR electronics;1;stk;;;;PR 3109;Umformer;24 V DC;;;;6,1;113;115;;;;
-Universal-Messumformer PR 3114, RTD/TC/Ohm/mA/V, 24V DC, 6mm;PRE.3114;PR electronics;3114;;PR electronics;1;stk;;;;PR 3114;Umformer;24 V DC;;;;6,1;113;115;;;;
+Universal-Messumformer PR 3114, RTD/TC/Ohm/mA/V, 24V DC, 6mm;PRE.3114;PR electronics;3114;;PR electronics;1;stk;;;;PR 3114;Umformer;24 V DC;;;;6,1;113;115;;;;0782451500109
 Universal-Trennverstärker uni-/bipolar PR 4104, 21,6-253V AC / 19,2-300V DC;PRE.4104;PR electronics;4104;;PR electronics;1;stk;;;;PR 4104;Umformer;21,6-253 V AC/DC;;;;23,5;109;104;;;;
-Universal-Messumformer PR 4114, RTD/TC/Ohm/mA/V, 21,6-253V AC / 19,2-300V DC;PRE.4114;PR electronics;4114;;PR electronics;1;stk;;;;PR 4114;Umformer;21,6-253 V AC/DC;;;;23,5;109;104;;;;
-Universal-Messumformer mit Relaisausgang PR 4116, 21,6-253V AC / 19,2-300V DC;PRE.4116;PR electronics;4116;;PR electronics;1;stk;;;;PR 4116;Umformer;21,6-253 V AC/DC;;;;23,5;109;104;;;;
-Universal-Grenzwertschalter PR 4131, 2 Relaisausgänge, 21,6-253V AC / 19,2-300V DC;PRE.4131;PR electronics;4131;;PR electronics;1;stk;;;;PR 4131;Umformer;21,6-253 V AC/DC;;;;23,5;109;104;;;;
-Trennverstärker JUMPFLEX 857-400, konfigurierbar (0/4-20mA, 0-10V), 24V DC, 6mm;WAGO.857-400;Wago;857-400;;Wago;1;stk;;;;857-400;Umformer;24 V DC;;;;6;94;97,8;;;;
-Speisetrenner JUMPFLEX 857-420, 2-Draht-Transmitterspeisung, 24V DC, 6mm;WAGO.857-420;Wago;857-420;;Wago;1;stk;;;;857-420;Umformer;24 V DC;;;;6;94;97,8;;;;
-Signalverdoppler JUMPFLEX 857-423, 1 Eingang / 2 Ausgänge, 24V DC, 6mm;WAGO.857-423;Wago;857-423;;Wago;1;stk;;;;857-423;Umformer;24 V DC;;;;6;94;97,8;;;;
-Passivtrenner 1-kanalig JUMPFLEX 857-451, 0/4-20mA, eingangsschleifengespeist, 6mm;WAGO.857-451;Wago;857-451;;Wago;1;stk;;;;857-451;Umformer;;;;;6;94;97,8;;;;
-Passivtrenner 2-kanalig JUMPFLEX 857-452, 0/4-20mA, eingangsschleifengespeist, 6mm;WAGO.857-452;Wago;857-452;;Wago;1;stk;;;;857-452;Umformer;;;;;6;94;97,8;;;;
-Frequenzmessumformer JUMPFLEX 857-500, NAMUR/NPN/PNP, 24V DC, 6mm;WAGO.857-500;Wago;857-500;;Wago;1;stk;;;;857-500;Umformer;24 V DC;;;;6;94;97,8;;;;
-Strommessumformer JUMPFLEX 857-550, AC/DC-Strom, 24V DC, 6mm;WAGO.857-550;Wago;857-550;;Wago;1;stk;;;;857-550;Umformer;24 V DC;;;;6;94;97,8;;;;
-Temperaturmessumformer RTD JUMPFLEX 857-800, Pt100/Pt1000, 24V DC, 6mm;WAGO.857-800;Wago;857-800;;Wago;1;stk;;;;857-800;Umformer;24 V DC;;;;6;94;97,8;;;;
-Temperaturmessumformer Thermoelement JUMPFLEX 857-810, Typ J/K, 24V DC, 6mm;WAGO.857-810;Wago;857-810;;Wago;1;stk;;;;857-810;Umformer;24 V DC;;;;6;94;97,8;;;;
+Universal-Messumformer PR 4114, RTD/TC/Ohm/mA/V, 21,6-253V AC / 19,2-300V DC;PRE.4114;PR electronics;4114;;PR electronics;1;stk;;;;PR 4114;Umformer;21,6-253 V AC/DC;;;;23,5;109;104;;;;5060641281997
+Universal-Messumformer mit Relaisausgang PR 4116, 21,6-253V AC / 19,2-300V DC;PRE.4116;PR electronics;4116;;PR electronics;1;stk;;;;PR 4116;Umformer;21,6-253 V AC/DC;;;;23,5;109;104;;;;5060641225052
+Universal-Grenzwertschalter PR 4131, 2 Relaisausgänge, 21,6-253V AC / 19,2-300V DC;PRE.4131;PR electronics;4131;;PR electronics;1;stk;;;;PR 4131;Umformer;21,6-253 V AC/DC;;;;23,5;109;104;;;;5707157492287
+Trennverstärker JUMPFLEX 857-400, konfigurierbar (0/4-20mA, 0-10V), 24V DC, 6mm;WAGO.857-400;Wago;857-400;;Wago;1;stk;;;;857-400;Umformer;24 V DC;;;;6;94;97,8;;;;4045454471293
+Speisetrenner JUMPFLEX 857-420, 2-Draht-Transmitterspeisung, 24V DC, 6mm;WAGO.857-420;Wago;857-420;;Wago;1;stk;;;;857-420;Umformer;24 V DC;;;;6;94;97,8;;;;4045454471330
+Signalverdoppler JUMPFLEX 857-423, 1 Eingang / 2 Ausgänge, 24V DC, 6mm;WAGO.857-423;Wago;857-423;;Wago;1;stk;;;;857-423;Umformer;24 V DC;;;;6;94;97,8;;;;4045454471316
+Passivtrenner 1-kanalig JUMPFLEX 857-451, 0/4-20mA, eingangsschleifengespeist, 6mm;WAGO.857-451;Wago;857-451;;Wago;1;stk;;;;857-451;Umformer;;;;;6;94;97,8;;;;4045454471323
+Passivtrenner 2-kanalig JUMPFLEX 857-452, 0/4-20mA, eingangsschleifengespeist, 6mm;WAGO.857-452;Wago;857-452;;Wago;1;stk;;;;857-452;Umformer;;;;;6;94;97,8;;;;4045454471354
+Frequenzmessumformer JUMPFLEX 857-500, NAMUR/NPN/PNP, 24V DC, 6mm;WAGO.857-500;Wago;857-500;;Wago;1;stk;;;;857-500;Umformer;24 V DC;;;;6;94;97,8;;;;4066966874105
+Strommessumformer JUMPFLEX 857-550, AC/DC-Strom, 24V DC, 6mm;WAGO.857-550;Wago;857-550;;Wago;1;stk;;;;857-550;Umformer;24 V DC;;;;6;94;97,8;;;;4050821226734
+Temperaturmessumformer RTD JUMPFLEX 857-800, Pt100/Pt1000, 24V DC, 6mm;WAGO.857-800;Wago;857-800;;Wago;1;stk;;;;857-800;Umformer;24 V DC;;;;6;94;97,8;;;;4045454470128
+Temperaturmessumformer Thermoelement JUMPFLEX 857-810, Typ J/K, 24V DC, 6mm;WAGO.857-810;Wago;857-810;;Wago;1;stk;;;;857-810;Umformer;24 V DC;;;;6;94;97,8;;;;4045454470135

@@ -1,68 +1,68 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-ABB SV/S 30.640.5.1 KNX Spannungsversorgung 640mA Diagnose 4TE REG;ABB.2CDG110146R0011;ABB;2CDG110146R0011;;;1;pcs;KNX Spannungsversorgung;;;SV/S 30.640.5.1;KNX;230V AC;0,64A;;;72;90;64.5;;;;
-ABB IPS/S 3.1.1 KNX IP-Schnittstelle 2TE REG;ABB.2CDG110177R0011;ABB;2CDG110177R0011;;;1;pcs;KNX IP-Schnittstelle;;;IPS/S 3.1.1;KNX;30V DC;;;;36;90;64.5;;;;
-ABB SA/S 8.16.2.2 KNX Schaltaktor 8-fach 16A REG;ABB.2CDG110263R0011;ABB;2CDG110263R0011;;;1;pcs;KNX Schaltaktor;;;SA/S 8.16.2.2;KNX;230V AC;16A;;;144;90;64.5;;;;
-ABB JRA/S 4.230.5.1 KNX Jalousieaktor 4-fach 230V AC REG;ABB.2CDG110125R0011;ABB;2CDG110125R0011;;;1;pcs;KNX Jalousieaktor;;;JRA/S 4.230.5.1;KNX;230V AC;;;;72;90;64.5;;;;
-ABB UD/S 4.210.2.1 KNX Universal-Dimmaktor 4-fach 4x210W REG;ABB.2CKA006197A0047;ABB;2CKA006197A0047;;;1;pcs;KNX Dimmaktor;;;UD/S 4.210.2.1;KNX;230V AC;;;;144;90;64.5;;;;
-Busch-Jaeger 6197/13-101 KNX Universal-Dimmaktor 4-fach 4x315W REG;BJ.2CKA006197A0033;Busch-Jaeger;2CKA006197A0033;;;1;pcs;KNX Dimmaktor;;;6197/13-101;KNX;230V AC;;;;144;90;64;;;;
+ABB SV/S 30.640.5.1 KNX Spannungsversorgung 640mA Diagnose 4TE REG;ABB.2CDG110146R0011;ABB;2CDG110146R0011;;;1;pcs;KNX Spannungsversorgung;;;SV/S 30.640.5.1;KNX;230V AC;0,64A;;;72;90;64.5;;;;4016779866699
+ABB IPS/S 3.1.1 KNX IP-Schnittstelle 2TE REG;ABB.2CDG110177R0011;ABB;2CDG110177R0011;;;1;pcs;KNX IP-Schnittstelle;;;IPS/S 3.1.1;KNX;30V DC;;;;36;90;64.5;;;;4016779906517
+ABB SA/S 8.16.2.2 KNX Schaltaktor 8-fach 16A REG;ABB.2CDG110263R0011;ABB;2CDG110263R0011;;;1;pcs;KNX Schaltaktor;;;SA/S 8.16.2.2;KNX;230V AC;16A;;;144;90;64.5;;;;4016779066679
+ABB JRA/S 4.230.5.1 KNX Jalousieaktor 4-fach 230V AC REG;ABB.2CDG110125R0011;ABB;2CDG110125R0011;;;1;pcs;KNX Jalousieaktor;;;JRA/S 4.230.5.1;KNX;230V AC;;;;72;90;64.5;;;;4016779698443
+ABB UD/S 4.210.2.1 KNX Universal-Dimmaktor 4-fach 4x210W REG;ABB.2CKA006197A0047;ABB;2CKA006197A0047;;;1;pcs;KNX Dimmaktor;;;UD/S 4.210.2.1;KNX;230V AC;;;;144;90;64.5;;;;4011395251867
+Busch-Jaeger 6197/13-101 KNX Universal-Dimmaktor 4-fach 4x315W REG;BJ.2CKA006197A0033;Busch-Jaeger;2CKA006197A0033;;;1;pcs;KNX Dimmaktor;;;6197/13-101;KNX;230V AC;;;;144;90;64;;;;4011395163634
 Busch-Jaeger 6197/14 KNX Universal-Dimmaktor 6-fach 6x315W REG;BJ.6197/14;Busch-Jaeger;6197/14;;;1;pcs;KNX Dimmaktor;;;6197/14;KNX;230V AC;;;;216;90;64;;;;
 Busch-Jaeger 6197/15 KNX Universal-Dimmaktor 4-fach 4x600W REG;BJ.6197/15;Busch-Jaeger;6197/15;;;1;pcs;KNX Dimmaktor;;;6197/15;KNX;230V AC;;;;216;90;64;;;;
-Busch-Jaeger 6186/01 UP KNX Netzteil und Busankoppler für ComfortPanel;BJ.2CKA006186A0022;Busch-Jaeger;2CKA006186A0022;;;1;pcs;KNX Systemgerät;;;6186/01 UP;KNX;230V AC;;;;71;71;40;;;;
+Busch-Jaeger 6186/01 UP KNX Netzteil und Busankoppler für ComfortPanel;BJ.2CKA006186A0022;Busch-Jaeger;2CKA006186A0022;;;1;pcs;KNX Systemgerät;;;6186/01 UP;KNX;230V AC;;;;71;71;40;;;;4011395158852
 Busch-Jaeger 6320/38 Busch-triton KNX Bedienelement 3/6-fach mit IR UP;BJ.6320/38;Busch-Jaeger;6320/38;;;1;pcs;KNX Tastsensor;;;6320/38;KNX;30V DC;;;;90;155;25;;;;
-Gira 212200 KNX Spannungsversorgung 320mA mit Drossel REG;GIRA.212200;Gira;212200;;;1;pcs;KNX Spannungsversorgung;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;;
-Gira 213000 KNX Spannungsversorgung 640mA mit Drossel REG;GIRA.213000;Gira;213000;;;1;pcs;KNX Spannungsversorgung;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;;
-Gira 216700 KNX IP-Router Secure 2TE REG;GIRA.216700;Gira;216700;;;1;pcs;KNX IP-Router;;;216700;KNX;30V DC;;;;36;90;65;;;;
-Gira 502800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Standard 16A REG;GIRA.502800;Gira;502800;;;1;pcs;KNX Schaltaktor;;;502800;KNX;230V AC;16A;;;144;90;65;;;;
-Gira 503800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Komfort 16A REG;GIRA.503800;Gira;503800;;;1;pcs;KNX Schaltaktor;;;503800;KNX;230V AC;16A;;;144;90;65;;;;
-Gira 217400 KNX Universal-Dimmaktor 4-fach 4x250W REG;GIRA.217400;Gira;217400;;;1;pcs;KNX Dimmaktor;;;217400;KNX;230V AC;;;;144;90;65;;;;
-Jung 20640 REG KNX Spannungsversorgung 640mA 4TE REG;JUNG.20640REG;Jung;20640 REG;;;1;pcs;KNX Spannungsversorgung;;;20640 REG;KNX;230V AC;0,64A;;;72;90;70;;;;
-Jung IPS 300 SREG KNX IP-Schnittstelle Secure 2TE REG;JUNG.IPS300SREG;Jung;IPS 300 SREG;;;1;pcs;KNX IP-Schnittstelle;;;IPS 300 SREG;KNX;30V DC;;;;36;90;70;;;;
-Jung IPR 300 SREG KNX IP-Router Secure 2TE REG;JUNG.IPR300SREG;Jung;IPR 300 SREG;;;1;pcs;KNX IP-Router;;;IPR 300 SREG;KNX;30V DC;;;;36;90;70;;;;
-Jung 2308.16 REGHM KNX Schaltaktor 8-fach 16A Handbedienung REG;JUNG.2308.16REGHM;Jung;2308.16 REGHM;;;1;pcs;KNX Schaltaktor;;;2308.16 REGHM;KNX;230V AC;16A;;;144;90;70;;;;
-Jung 2504 REGHE KNX Jalousieaktor 4-fach 230V AC 4TE REG;JUNG.2504REGHE;Jung;2504 REGHE;;;1;pcs;KNX Jalousieaktor;;;2504 REGHE;KNX;230V AC;;;;72;90;70;;;;
-Jung 3904 REGHE KNX LED-Universal-Dimmaktor 4-fach REG;JUNG.3904REGHE;Jung;3904 REGHE;;;1;pcs;KNX Dimmaktor;;;3904 REGHE;KNX;230V AC;;;;72;90;70;;;;
-MDT STV-0640.02 KNX Busspannungsversorgung 640mA 4TE REG;MDT.STV-0640.02;MDT;STV-0640.02;;;1;pcs;KNX Spannungsversorgung;;;STV-0640.02;KNX;230V AC;0,64A;;;72;90;65;;;;
-MDT SCN-IP000.03 KNX IP Interface Secure 2TE REG;MDT.SCN-IP000.03;MDT;SCN-IP000.03;;;1;pcs;KNX IP-Schnittstelle;;;SCN-IP000.03;KNX;30V DC;;;;36;90;65;;;;
+Gira 212200 KNX Spannungsversorgung 320mA mit Drossel REG;GIRA.212200;Gira;212200;;;1;pcs;KNX Spannungsversorgung;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;;4010337023227
+Gira 213000 KNX Spannungsversorgung 640mA mit Drossel REG;GIRA.213000;Gira;213000;;;1;pcs;KNX Spannungsversorgung;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;;4010337023234
+Gira 216700 KNX IP-Router Secure 2TE REG;GIRA.216700;Gira;216700;;;1;pcs;KNX IP-Router;;;216700;KNX;30V DC;;;;36;90;65;;;;4010337084440
+Gira 502800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Standard 16A REG;GIRA.502800;Gira;502800;;;1;pcs;KNX Schaltaktor;;;502800;KNX;230V AC;16A;;;144;90;65;;;;4010337061076
+Gira 503800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Komfort 16A REG;GIRA.503800;Gira;503800;;;1;pcs;KNX Schaltaktor;;;503800;KNX;230V AC;16A;;;144;90;65;;;;4010337060994
+Gira 217400 KNX Universal-Dimmaktor 4-fach 4x250W REG;GIRA.217400;Gira;217400;;;1;pcs;KNX Dimmaktor;;;217400;KNX;230V AC;;;;144;90;65;;;;4010337082224
+Jung 20640 REG KNX Spannungsversorgung 640mA 4TE REG;JUNG.20640REG;Jung;20640 REG;;;1;pcs;KNX Spannungsversorgung;;;20640 REG;KNX;230V AC;0,64A;;;72;90;70;;;;4011377159044
+Jung IPS 300 SREG KNX IP-Schnittstelle Secure 2TE REG;JUNG.IPS300SREG;Jung;IPS 300 SREG;;;1;pcs;KNX IP-Schnittstelle;;;IPS 300 SREG;KNX;30V DC;;;;36;90;70;;;;4011377173378
+Jung IPR 300 SREG KNX IP-Router Secure 2TE REG;JUNG.IPR300SREG;Jung;IPR 300 SREG;;;1;pcs;KNX IP-Router;;;IPR 300 SREG;KNX;30V DC;;;;36;90;70;;;;4011377173385
+Jung 2308.16 REGHM KNX Schaltaktor 8-fach 16A Handbedienung REG;JUNG.2308.16REGHM;Jung;2308.16 REGHM;;;1;pcs;KNX Schaltaktor;;;2308.16 REGHM;KNX;230V AC;16A;;;144;90;70;;;;4011377020924
+Jung 2504 REGHE KNX Jalousieaktor 4-fach 230V AC 4TE REG;JUNG.2504REGHE;Jung;2504 REGHE;;;1;pcs;KNX Jalousieaktor;;;2504 REGHE;KNX;230V AC;;;;72;90;70;;;;4011377020955
+Jung 3904 REGHE KNX LED-Universal-Dimmaktor 4-fach REG;JUNG.3904REGHE;Jung;3904 REGHE;;;1;pcs;KNX Dimmaktor;;;3904 REGHE;KNX;230V AC;;;;72;90;70;;;;4011377117020
+MDT STV-0640.02 KNX Busspannungsversorgung 640mA 4TE REG;MDT.STV-0640.02;MDT;STV-0640.02;;;1;pcs;KNX Spannungsversorgung;;;STV-0640.02;KNX;230V AC;0,64A;;;72;90;65;;;;4251916100070
+MDT SCN-IP000.03 KNX IP Interface Secure 2TE REG;MDT.SCN-IP000.03;MDT;SCN-IP000.03;;;1;pcs;KNX IP-Schnittstelle;;;SCN-IP000.03;KNX;30V DC;;;;36;90;65;;;;4251916100100
 MDT AKI-0816.03 KNX Schaltaktor 8-fach 16A 8TE REG;MDT.AKI-0816.03;MDT;AKI-0816.03;;;1;pcs;KNX Schaltaktor;;;AKI-0816.03;KNX;230V AC;16A;;;144;90;65;;;;
-MDT AKS-1216.03 KNX Schaltaktor 12-fach 16A 8TE REG;MDT.AKS-1216.03;MDT;AKS-1216.03;;;1;pcs;KNX Schaltaktor;;;AKS-1216.03;KNX;230V AC;16A;;;144;90;65;;;;
-MDT JAL-0810.02 KNX Jalousieaktor 8-fach 230V AC 8TE REG;MDT.JAL-0810.02;MDT;JAL-0810.02;;;1;pcs;KNX Jalousieaktor;;;JAL-0810.02;KNX;230V AC;10A;;;144;90;65;;;;
-MDT AKD-0401.02 KNX Universal-Dimmaktor 4-fach 6TE REG;MDT.AKD-0401.02;MDT;AKD-0401.02;;;1;pcs;KNX Dimmaktor;;;AKD-0401.02;KNX;230V AC;;;;108;90;65;;;;
-MDT AKH-0800.03 KNX Heizungsaktor 8-fach 4TE REG;MDT.AKH-0800.03;MDT;AKH-0800.03;;;1;pcs;KNX Heizungsaktor;;;AKH-0800.03;KNX;230V AC;;;;72;90;65;;;;
-MDT BE-08000.02 KNX Binäreingang 8-fach potentialfrei 4TE REG;MDT.BE-08000.02;MDT;BE-08000.02;;;1;pcs;KNX Binäreingang;;;BE-08000.02;KNX;30V DC;;;;72;90;65;;;;
-MDT BE-GT2TW.02 KNX Glastaster II Smart weiß mit Temperatursensor UP;MDT.BE-GT2TW.02;MDT;BE-GT2TW.02;;;1;pcs;KNX Tastsensor;;;BE-GT2TW.02;KNX;30V DC;;;;92;92;28;;;;
-Siemens GAMMA N 125/22 KNX Spannungsversorgung 640mA 4TE REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;pcs;KNX Spannungsversorgung;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;
-Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2TE REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;pcs;KNX IP-Schnittstelle;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;
+MDT AKS-1216.03 KNX Schaltaktor 12-fach 16A 8TE REG;MDT.AKS-1216.03;MDT;AKS-1216.03;;;1;pcs;KNX Schaltaktor;;;AKS-1216.03;KNX;230V AC;16A;;;144;90;65;;;;4251916130350
+MDT JAL-0810.02 KNX Jalousieaktor 8-fach 230V AC 8TE REG;MDT.JAL-0810.02;MDT;JAL-0810.02;;;1;pcs;KNX Jalousieaktor;;;JAL-0810.02;KNX;230V AC;10A;;;144;90;65;;;;4251916130633
+MDT AKD-0401.02 KNX Universal-Dimmaktor 4-fach 6TE REG;MDT.AKD-0401.02;MDT;AKD-0401.02;;;1;pcs;KNX Dimmaktor;;;AKD-0401.02;KNX;230V AC;;;;108;90;65;;;;4251916130053
+MDT AKH-0800.03 KNX Heizungsaktor 8-fach 4TE REG;MDT.AKH-0800.03;MDT;AKH-0800.03;;;1;pcs;KNX Heizungsaktor;;;AKH-0800.03;KNX;230V AC;;;;72;90;65;;;;4251916130152
+MDT BE-08000.02 KNX Binäreingang 8-fach potentialfrei 4TE REG;MDT.BE-08000.02;MDT;BE-08000.02;;;1;pcs;KNX Binäreingang;;;BE-08000.02;KNX;30V DC;;;;72;90;65;;;;4251916110079
+MDT BE-GT2TW.02 KNX Glastaster II Smart weiß mit Temperatursensor UP;MDT.BE-GT2TW.02;MDT;BE-GT2TW.02;;;1;pcs;KNX Tastsensor;;;BE-GT2TW.02;KNX;30V DC;;;;92;92;28;;;;4251916112240
+Siemens GAMMA N 125/22 KNX Spannungsversorgung 640mA 4TE REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;pcs;KNX Spannungsversorgung;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;4001869435527
+Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2TE REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;pcs;KNX IP-Schnittstelle;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;4047625006235
 Siemens GAMMA N 512/12 KNX Schaltaktor REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;pcs;KNX Schaltaktor;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;;
-Siemens GAMMA N 523/02 KNX Jalousieaktor REG;SIE.5WG1523-1AB02;Siemens;5WG1523-1AB02;;;1;pcs;KNX Jalousieaktor;;;N 523/02;KNX;230V AC;;;;72;90;60;;;;
+Siemens GAMMA N 523/02 KNX Jalousieaktor REG;SIE.5WG1523-1AB02;Siemens;5WG1523-1AB02;;;1;pcs;KNX Jalousieaktor;;;N 523/02;KNX;230V AC;;;;72;90;60;;;;4001869304632
 Siemens GAMMA N 562/02 KNX Heizungsaktor REG;SIE.5WG1562-1AB02;Siemens;5WG1562-1AB02;;;1;pcs;KNX Heizungsaktor;;;N 562/02;KNX;230V AC;;;;72;90;60;;;;
-Theben PS 640 mA T KNX Spannungsversorgung 640mA 4TE REG;THB.9070958;Theben;9070958;;;1;pcs;KNX Spannungsversorgung;;;PS 640 mA T KNX;KNX;230V AC;0,64A;;;72;90;65;;;;
-Theben Sec KNX Linienkoppler Data Secure 2TE REG;THB.9080048;Theben;9080048;;;1;pcs;KNX Linienkoppler;;;Sec KNX;KNX;30V DC;;;;36;90;65;;;;
-Theben RMG 8 S KNX Schaltaktor 8-fach 16A MIX2 Grundmodul REG;THB.4930220;Theben;4930220;;;1;pcs;KNX Schaltaktor;;;RMG 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;
-Theben RMG 8 T KNX Schalt-/Jalousieaktor 8-fach MIX2 Grundmodul REG;THB.4930200;Theben;4930200;;;1;pcs;KNX Schaltaktor;;;RMG 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;;
-Theben RMG 4 I KNX Schaltaktor 4-fach Strommessung MIX2 Grundmodul REG;THB.4930210;Theben;4930210;;;1;pcs;KNX Schaltaktor;;;RMG 4 I KNX;KNX;230V AC;16A;;;72;90;65;;;;
-Theben JMG 4 T KNX Jalousieaktor 4-fach MIX2 Grundmodul REG;THB.4930250;Theben;4930250;;;1;pcs;KNX Jalousieaktor;;;JMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;;
-Theben DMG 2 T KNX Universal-Dimmaktor 2-fach 400W MIX2 Grundmodul REG;THB.4930270;Theben;4930270;;;1;pcs;KNX Dimmaktor;;;DMG 2 T KNX;KNX;230V AC;;;;72;90;65;;;;
-Theben HMG 4 T KNX Heizungsaktor 4-fach Triac MIX2 Grundmodul REG;THB.4930240;Theben;4930240;;;1;pcs;KNX Heizungsaktor;;;HMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;;
-Theben RM 8 T KNX Schalt-/Jalousieaktor 8-fach FIX1 REG;THB.4940200;Theben;4940200;;;1;pcs;KNX Schaltaktor;;;RM 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;;
-Theben RME 8 S KNX Schaltaktor-Erweiterungsmodul 8-fach MIX2 REG;THB.4930225;Theben;4930225;;;1;pcs;KNX Schaltaktor;;;RME 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;
-Theben JME 4 T KNX Jalousieaktor-Erweiterungsmodul 4-fach MIX2 REG;THB.4930255;Theben;4930255;;;1;pcs;KNX Jalousieaktor;;;JME 4 T KNX;KNX;230V AC;;;;72;90;65;;;;
-Theben thePrema P360 KNX UP Präsenzmelder quadratisch weiß;THB.2079000;Theben;2079000;;;1;pcs;KNX Präsenzmelder;;;thePrema P360 KNX;KNX;30V DC;;;;110;110;47;;;;
-Theben theRonda P360 KNX UP Präsenzmelder rund weiß;THB.2089000;Theben;2089000;;;1;pcs;KNX Präsenzmelder;;;theRonda P360 KNX;KNX;30V DC;;;;110;110;47;;;;
-Theben TA 4.1 KNX Tasterschnittstelle Binäreingang 4-fach UP;THB.4969274;Theben;4969274;;;1;pcs;KNX Binäreingang;;;TA 4.1 KNX;KNX;30V DC;;;;44;44;16;;;;
-Theben Meteodata 140 S 24V KNX Wetterstation Kombisensor;THB.1409201;Theben;1409201;;;1;pcs;KNX Wetterstation;;;Meteodata 140 S KNX;KNX;24V DC;;;;130;68;104;;;;
-Zennio ZPSU640 KNX Spannungsversorgung 640mA mit Hilfsspannung 4,5TE REG;ZEN.ZPSU640;Zennio;ZPSU640;;;1;pcs;KNX Spannungsversorgung;;;ZPSU640;KNX;230V AC;0,64A;;;67;90;79;;;;
-Zennio KIPI SC KNX IP-Interface Secure 2TE REG;ZEN.ZSYKIPISC;Zennio;ZSYKIPISC;;;1;pcs;KNX IP-Schnittstelle;;;KIPI SC;KNX;30V DC;;;;35;90;60;;;;
-Zennio MAXinBOX 8 v4 KNX Multifunktionsaktor 8-fach 16A 4,5TE REG;ZEN.ZIOMB8V4;Zennio;ZIOMB8V4;;;1;pcs;KNX Schaltaktor;;;MAXinBOX 8 v4;KNX;230V AC;16A;;;81;90;60;;;;
-Zennio MAXinBOX 16 v4 KNX Multifunktionsaktor 16-fach 16A 8TE REG;ZEN.ZIOMB16V4;Zennio;ZIOMB16V4;;;1;pcs;KNX Schaltaktor;;;MAXinBOX 16 v4;KNX;230V AC;16A;;;144;90;60;;;;
-Zennio MAXinBOX 24 v2 KNX Multifunktionsaktor 24-fach 16A 12TE REG;ZEN.ZIOMB24V2;Zennio;ZIOMB24V2;;;1;pcs;KNX Schaltaktor;;;MAXinBOX 24 v2;KNX;230V AC;16A;;;216;90;60;;;;
-Zennio DIMinBOX DX2 KNX Universal-Dimmaktor 2-fach RLC/LED 4TE REG;ZEN.ZDI-DBDX2;Zennio;ZDI-DBDX2;;;1;pcs;KNX Dimmaktor;;;DIMinBOX DX2;KNX;230V AC;;;;72;90;60;;;;
-Zennio DIMinBOX DX4 KNX Universal-Dimmaktor 4-fach RLC/LED 8TE REG;ZEN.ZDIDBDX4;Zennio;ZDIDBDX4;;;1;pcs;KNX Dimmaktor;;;DIMinBOX DX4;KNX;230V AC;;;;144;90;60;;;;
-Zennio DIMinBOX 1-10V X4 KNX Dimmaktor 4-fach 1-10V 4TE REG;ZEN.ZDI110X4;Zennio;ZDI110X4;;;1;pcs;KNX Dimmaktor;;;DIMinBOX 1-10V X4;KNX;230V AC;;;;72;90;60;;;;
-Zennio HeatingBOX 230V 2X v2 KNX Heizungsaktor 2-fach 2TE REG;ZEN.ZCL2H230V2;Zennio;ZCL2H230V2;;;1;pcs;KNX Heizungsaktor;;;HeatingBOX 230V 2X v2;KNX;230V AC;;;;35;90;60;;;;
-Zennio HeatingBOX 230V 6X v2 KNX Heizungsaktor 6-fach 4TE REG;ZEN.ZCL6H230V2;Zennio;ZCL6H230V2;;;1;pcs;KNX Heizungsaktor;;;HeatingBOX 230V 6X v2;KNX;230V AC;;;;72;90;60;;;;
-Zennio HeatingBOX 230V 8X v2 KNX Heizungsaktor 8-fach 4,5TE REG;ZEN.ZCL8H230V2;Zennio;ZCL8H230V2;;;1;pcs;KNX Heizungsaktor;;;HeatingBOX 230V 8X v2;KNX;230V AC;;;;81;90;60;;;;
-Zennio RailQUAD 8 v2 KNX Eingangsmodul 8-fach Analog/Digital 2TE REG;ZEN.ZIORQ8V2;Zennio;ZIORQ8V2;;;1;pcs;KNX Binäreingang;;;RailQUAD 8 v2;KNX;30V DC;;;;35;90;60;;;;
+Theben PS 640 mA T KNX Spannungsversorgung 640mA 4TE REG;THB.9070958;Theben;9070958;;;1;pcs;KNX Spannungsversorgung;;;PS 640 mA T KNX;KNX;230V AC;0,64A;;;72;90;65;;;;4003468902295
+Theben Sec KNX Linienkoppler Data Secure 2TE REG;THB.9080048;Theben;9080048;;;1;pcs;KNX Linienkoppler;;;Sec KNX;KNX;30V DC;;;;36;90;65;;;;4003468906255
+Theben RMG 8 S KNX Schaltaktor 8-fach 16A MIX2 Grundmodul REG;THB.4930220;Theben;4930220;;;1;pcs;KNX Schaltaktor;;;RMG 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493069
+Theben RMG 8 T KNX Schalt-/Jalousieaktor 8-fach MIX2 Grundmodul REG;THB.4930200;Theben;4930200;;;1;pcs;KNX Schaltaktor;;;RMG 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468490815
+Theben RMG 4 I KNX Schaltaktor 4-fach Strommessung MIX2 Grundmodul REG;THB.4930210;Theben;4930210;;;1;pcs;KNX Schaltaktor;;;RMG 4 I KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493083
+Theben JMG 4 T KNX Jalousieaktor 4-fach MIX2 Grundmodul REG;THB.4930250;Theben;4930250;;;1;pcs;KNX Jalousieaktor;;;JMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490051
+Theben DMG 2 T KNX Universal-Dimmaktor 2-fach 400W MIX2 Grundmodul REG;THB.4930270;Theben;4930270;;;1;pcs;KNX Dimmaktor;;;DMG 2 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490006
+Theben HMG 4 T KNX Heizungsaktor 4-fach Triac MIX2 Grundmodul REG;THB.4930240;Theben;4930240;;;1;pcs;KNX Heizungsaktor;;;HMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490129
+Theben RM 8 T KNX Schalt-/Jalousieaktor 8-fach FIX1 REG;THB.4940200;Theben;4940200;;;1;pcs;KNX Schaltaktor;;;RM 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468490839
+Theben RME 8 S KNX Schaltaktor-Erweiterungsmodul 8-fach MIX2 REG;THB.4930225;Theben;4930225;;;1;pcs;KNX Schaltaktor;;;RME 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493076
+Theben JME 4 T KNX Jalousieaktor-Erweiterungsmodul 4-fach MIX2 REG;THB.4930255;Theben;4930255;;;1;pcs;KNX Jalousieaktor;;;JME 4 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490075
+Theben thePrema P360 KNX UP Präsenzmelder quadratisch weiß;THB.2079000;Theben;2079000;;;1;pcs;KNX Präsenzmelder;;;thePrema P360 KNX;KNX;30V DC;;;;110;110;47;;;;7612748004450
+Theben theRonda P360 KNX UP Präsenzmelder rund weiß;THB.2089000;Theben;2089000;;;1;pcs;KNX Präsenzmelder;;;theRonda P360 KNX;KNX;30V DC;;;;110;110;47;;;;7612748005433
+Theben TA 4.1 KNX Tasterschnittstelle Binäreingang 4-fach UP;THB.4969274;Theben;4969274;;;1;pcs;KNX Binäreingang;;;TA 4.1 KNX;KNX;30V DC;;;;44;44;16;;;;4003468492109
+Theben Meteodata 140 S 24V KNX Wetterstation Kombisensor;THB.1409201;Theben;1409201;;;1;pcs;KNX Wetterstation;;;Meteodata 140 S KNX;KNX;24V DC;;;;130;68;104;;;;4003468140031
+Zennio ZPSU640 KNX Spannungsversorgung 640mA mit Hilfsspannung 4,5TE REG;ZEN.ZPSU640;Zennio;ZPSU640;;;1;pcs;KNX Spannungsversorgung;;;ZPSU640;KNX;230V AC;0,64A;;;67;90;79;;;;8411080793874
+Zennio KIPI SC KNX IP-Interface Secure 2TE REG;ZEN.ZSYKIPISC;Zennio;ZSYKIPISC;;;1;pcs;KNX IP-Schnittstelle;;;KIPI SC;KNX;30V DC;;;;35;90;60;;;;8411080793881
+Zennio MAXinBOX 8 v4 KNX Multifunktionsaktor 8-fach 16A 4,5TE REG;ZEN.ZIOMB8V4;Zennio;ZIOMB8V4;;;1;pcs;KNX Schaltaktor;;;MAXinBOX 8 v4;KNX;230V AC;16A;;;81;90;60;;;;8411080789167
+Zennio MAXinBOX 16 v4 KNX Multifunktionsaktor 16-fach 16A 8TE REG;ZEN.ZIOMB16V4;Zennio;ZIOMB16V4;;;1;pcs;KNX Schaltaktor;;;MAXinBOX 16 v4;KNX;230V AC;16A;;;144;90;60;;;;8411080789174
+Zennio MAXinBOX 24 v2 KNX Multifunktionsaktor 24-fach 16A 12TE REG;ZEN.ZIOMB24V2;Zennio;ZIOMB24V2;;;1;pcs;KNX Schaltaktor;;;MAXinBOX 24 v2;KNX;230V AC;16A;;;216;90;60;;;;8411080789105
+Zennio DIMinBOX DX2 KNX Universal-Dimmaktor 2-fach RLC/LED 4TE REG;ZEN.ZDI-DBDX2;Zennio;ZDI-DBDX2;;;1;pcs;KNX Dimmaktor;;;DIMinBOX DX2;KNX;230V AC;;;;72;90;60;;;;8411080790767
+Zennio DIMinBOX DX4 KNX Universal-Dimmaktor 4-fach RLC/LED 8TE REG;ZEN.ZDIDBDX4;Zennio;ZDIDBDX4;;;1;pcs;KNX Dimmaktor;;;DIMinBOX DX4;KNX;230V AC;;;;144;90;60;;;;8411080790750
+Zennio DIMinBOX 1-10V X4 KNX Dimmaktor 4-fach 1-10V 4TE REG;ZEN.ZDI110X4;Zennio;ZDI110X4;;;1;pcs;KNX Dimmaktor;;;DIMinBOX 1-10V X4;KNX;230V AC;;;;72;90;60;;;;8435740189098
+Zennio HeatingBOX 230V 2X v2 KNX Heizungsaktor 2-fach 2TE REG;ZEN.ZCL2H230V2;Zennio;ZCL2H230V2;;;1;pcs;KNX Heizungsaktor;;;HeatingBOX 230V 2X v2;KNX;230V AC;;;;35;90;60;;;;8411080790132
+Zennio HeatingBOX 230V 6X v2 KNX Heizungsaktor 6-fach 4TE REG;ZEN.ZCL6H230V2;Zennio;ZCL6H230V2;;;1;pcs;KNX Heizungsaktor;;;HeatingBOX 230V 6X v2;KNX;230V AC;;;;72;90;60;;;;8411080790149
+Zennio HeatingBOX 230V 8X v2 KNX Heizungsaktor 8-fach 4,5TE REG;ZEN.ZCL8H230V2;Zennio;ZCL8H230V2;;;1;pcs;KNX Heizungsaktor;;;HeatingBOX 230V 8X v2;KNX;230V AC;;;;81;90;60;;;;8411080790064
+Zennio RailQUAD 8 v2 KNX Eingangsmodul 8-fach Analog/Digital 2TE REG;ZEN.ZIORQ8V2;Zennio;ZIORQ8V2;;;1;pcs;KNX Binäreingang;;;RailQUAD 8 v2;KNX;30V DC;;;;35;90;60;;;;8435740190797
 Zennio Z41 Pro KNX Touchpanel 4,1 Zoll weiß mit IP UP;ZEN.ZVI-Z41PRO-W;Zennio;ZVI-Z41PRO-W;;;1;pcs;KNX Touchpanel;;;Z41 Pro weiß;KNX;30V DC;;;;82;126;31;;;;
-Zennio Z35 v3 KNX Touchpanel 3,5 Zoll weiß UP;ZEN.ZVIZ35V3W;Zennio;ZVIZ35V3W;;;1;pcs;KNX Touchpanel;;;Z35 v3 weiß;KNX;30V DC;;;;88;88;28;;;;
-Zennio Z50 KNX Touchpanel 5 Zoll weiß UP;ZEN.ZVIZ50W;Zennio;ZVIZ50W;;;1;pcs;KNX Touchpanel;;;Z50 weiß;KNX;30V DC;;;;131;88;28;;;;
+Zennio Z35 v3 KNX Touchpanel 3,5 Zoll weiß UP;ZEN.ZVIZ35V3W;Zennio;ZVIZ35V3W;;;1;pcs;KNX Touchpanel;;;Z35 v3 weiß;KNX;30V DC;;;;88;88;28;;;;8411080802644
+Zennio Z50 KNX Touchpanel 5 Zoll weiß UP;ZEN.ZVIZ50W;Zennio;ZVIZ50W;;;1;pcs;KNX Touchpanel;;;Z50 weiß;KNX;30V DC;;;;131;88;28;;;;8411080802576

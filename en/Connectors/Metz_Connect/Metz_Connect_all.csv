@@ -1,12 +1,12 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-RJ45-Stecker feldkonfektionierbar E-DAT Industry Cat.6A, AWG 22-26, PROFINET, schwarz;METZ.1401405012-I;METZ CONNECT;1401405012-I;;METZ CONNECT;1;pcs;;;;1401405012-I;Connectors;;;;;14;14;52;;;;
+RJ45-Stecker feldkonfektionierbar E-DAT Industry Cat.6A, AWG 22-26, PROFINET, schwarz;METZ.1401405012-I;METZ CONNECT;1401405012-I;;METZ CONNECT;1;pcs;;;;1401405012-I;Connectors;;;;;14;14;52;;;;4250184113881
 RJ45-Stecker feldkonfektionierbar E-DAT Industry Cat.6A, kompakt mit Knickschutz, AWG 24-27;METZ.1401505012-I;METZ CONNECT;1401505012-I;;METZ CONNECT;1;pcs;;;;1401505012-I;Connectors;;;;;14;14;49;;;;
-RJ45-Steckereinsatz feldkonfektionierbar E-DAT Industry Cat.6A (für IP67-Gehäuse);METZ.1401400810-I;METZ CONNECT;1401400810-I;;METZ CONNECT;1;pcs;;;;1401400810-I;Connectors;;;;;14;14;44;;;;
-RJ45-Hutschienenbuchse E-DAT modul REG 1 Port, Cat.6A, IP20, 1 TE, lichtgrau;METZ.1309426003-E;METZ CONNECT;1309426003-E;;METZ CONNECT;1;pcs;;;;E-DAT modul REG;Connectors;;;;;18;60;60;;;;
-Hutschienengehäuse E-DAT modul REG, 1 Port, IP20, 1 TE, unbestückt, lichtgrau;METZ.1309426103-E;METZ CONNECT;1309426103-E;;METZ CONNECT;1;pcs;;;;E-DAT modul REG leer;Connectors;;;;;18;60;60;;;;
-Hutschienengehäuse Modul REGplus, 1 Port, IP20, 1 TE, unbestückt, lichtgrau;METZ.1309427103-E;METZ CONNECT;1309427103-E;;METZ CONNECT;1;pcs;;;;Modul REGplus;Connectors;;;;;18;60;60;;;;
-RJ45-Buchse E-DAT modul 8(8) 180°, Cat.6A, geschirmt, Zinkdruckguss;METZ.130910-I;METZ CONNECT;130910-I;;METZ CONNECT;1;pcs;;;;E-DAT modul 130910-I;Connectors;;;;;15;21;35;;;;
-RJ45-Buchse C6Amodul 180°, Cat.6A, Modul-Bauform, 10Gbit/PoE++;METZ.130B11-E;METZ CONNECT;130B11-E;;METZ CONNECT;1;pcs;;;;C6Amodul 180°;Connectors;;;;;15;21;35;;;;
-RJ45-Buchse C6Amodul K 180°, Cat.6A, Keystone-Bauform, 10Gbit/PoE++;METZ.130B21-E;METZ CONNECT;130B21-E;;METZ CONNECT;1;pcs;;;;C6Amodul K 180°;Connectors;;;;;15;21;35;;;;
-RJ45-Kupplung E-DAT modul 8(8) 180°, Cat.6A, Buchse-Buchse, Modul & Keystone;METZ.1309A0-I;METZ CONNECT;1309A0-I;;METZ CONNECT;1;pcs;;;;E-DAT Kupplung 1309A0-I;Connectors;;;;;15;21;36;;;;
+RJ45-Steckereinsatz feldkonfektionierbar E-DAT Industry Cat.6A (für IP67-Gehäuse);METZ.1401400810-I;METZ CONNECT;1401400810-I;;METZ CONNECT;1;pcs;;;;1401400810-I;Connectors;;;;;14;14;44;;;;4250184114116
+RJ45-Hutschienenbuchse E-DAT modul REG 1 Port, Cat.6A, IP20, 1 TE, lichtgrau;METZ.1309426003-E;METZ CONNECT;1309426003-E;;METZ CONNECT;1;pcs;;;;E-DAT modul REG;Connectors;;;;;18;60;60;;;;4250184106586
+Hutschienengehäuse E-DAT modul REG, 1 Port, IP20, 1 TE, unbestückt, lichtgrau;METZ.1309426103-E;METZ CONNECT;1309426103-E;;METZ CONNECT;1;pcs;;;;E-DAT modul REG leer;Connectors;;;;;18;60;60;;;;4250184106593
+Hutschienengehäuse Modul REGplus, 1 Port, IP20, 1 TE, unbestückt, lichtgrau;METZ.1309427103-E;METZ CONNECT;1309427103-E;;METZ CONNECT;1;pcs;;;;Modul REGplus;Connectors;;;;;18;60;60;;;;4250184136538
+RJ45-Buchse E-DAT modul 8(8) 180°, Cat.6A, geschirmt, Zinkdruckguss;METZ.130910-I;METZ CONNECT;130910-I;;METZ CONNECT;1;pcs;;;;E-DAT modul 130910-I;Connectors;;;;;15;21;35;;;;4250184105473
+RJ45-Buchse C6Amodul 180°, Cat.6A, Modul-Bauform, 10Gbit/PoE++;METZ.130B11-E;METZ CONNECT;130B11-E;;METZ CONNECT;1;pcs;;;;C6Amodul 180°;Connectors;;;;;15;21;35;;;;4250184132646
+RJ45-Buchse C6Amodul K 180°, Cat.6A, Keystone-Bauform, 10Gbit/PoE++;METZ.130B21-E;METZ CONNECT;130B21-E;;METZ CONNECT;1;pcs;;;;C6Amodul K 180°;Connectors;;;;;15;21;35;;;;4250184133483
+RJ45-Kupplung E-DAT modul 8(8) 180°, Cat.6A, Buchse-Buchse, Modul & Keystone;METZ.1309A0-I;METZ CONNECT;1309A0-I;;METZ CONNECT;1;pcs;;;;E-DAT Kupplung 1309A0-I;Connectors;;;;;15;21;36;;;;4250184106616
