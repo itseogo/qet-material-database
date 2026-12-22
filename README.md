@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,696 items, English categories):**
+> **Direct download – complete database (all 2,697 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -183,10 +183,10 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **RZB** | [`RZB_all.csv`](en/Lighting/RZB/RZB_all.csv) | `RZB_LED_Wand_Deckenleuchten` (Flat Polymero Kreis Slim Ø300–460 mm 3000K/4000K/DALI/HF, Sidelite ECO 300 & Less is more 21) |
 | **Schuch** | [`Schuch_all.csv`](en/Lighting/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Series 161 & 162 H50 damp-proof LED wall/ceiling luminaires 1.2/1.5 m IP65) |
 
-#### `en/Measurement/` (87 items)
+#### `en/Measurement/` (88 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Eltako** | [`Eltako_all.csv`](en/Measurement/Eltako/Eltako_all.csv) | `Eltako_Stromzaehler` (WSZ15D 1-phase 32/65 A MID, DSZ15D/DE/DM 3-phase 80 A MID/M-Bus & DSZ15WD 5 A CT energy meters) |
+| **Eltako** | [`Eltako_all.csv`](en/Measurement/Eltako/Eltako_all.csv) | `Eltako_Stromzaehler` (WSZ15D 1-phase 32/65 A MID, DSZ15D/DE/DM 3-phase 80 A MID/M-Bus, DSZ15WD 5 A CT & DSZ16D 100 A MID Modbus RTU/S0 energy meters) |
 | **EMU Electronic** | [`EMU_all.csv`](en/Measurement/EMU/EMU_all.csv) | `EMU_EMCT_Stromwandler` (EMCT 31 100/250/400/5 A current transformers) |
 | **ifm electronic** | [`ifm_all.csv`](en/Measurement/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |
 | **Janitza** | [`Janitza_all.csv`](en/Measurement/Janitza/Janitza_all.csv) | `Janitza_Stromwandler` (ASK/CTB plug-on & KUW1/2/4 split-core current transformers 100–600/5 A), `Janitza_UMG_Energiezaehler` (UMG 103-CBM, UMG 604E-PRO, UMG 96RM-E, UMG 96-PA/-MID+, UMG 96-PQ-L & UMG 801) |
@@ -312,7 +312,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.696 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.697 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -510,10 +510,10 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Spelsberg** | [`Spelsberg_all.csv`](data/Mechanik/Spelsberg/Spelsberg_all.csv) | `Abox_i12_TK_Abzweigdosen` (i 12-L IP55, Abox 025–160 leer & mit Klemmen IP65, TK PC Polycarbonat-Leergehäuse IP66) |
 | **WISKA** | [`WISKA_all.csv`](data/Mechanik/WISKA/WISKA_all.csv) | `COMBI_Kabelabzweigkaesten` (COMBI 108–1210 LG Kabelabzweigkästen IP66/IP67) |
 
-#### `data/Messtechnik/` (87 Artikel)
+#### `data/Messtechnik/` (88 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **Eltako** | [`Eltako_all.csv`](data/Messtechnik/Eltako/Eltako_all.csv) | `Eltako_Stromzaehler` (WSZ15D 1-phasig 32/65 A MID, DSZ15D/DE/DM 3-phasig 80 A MID/M-Bus & DSZ15WD 5 A Wandlerzähler) |
+| **Eltako** | [`Eltako_all.csv`](data/Messtechnik/Eltako/Eltako_all.csv) | `Eltako_Stromzaehler` (WSZ15D 1-phasig 32/65 A MID, DSZ15D/DE/DM 3-phasig 80 A MID/M-Bus, DSZ15WD 5 A Wandlerzähler & DSZ16D 100 A MID Modbus RTU/S0) |
 | **EMU Electronic** | [`EMU_all.csv`](data/Messtechnik/EMU/EMU_all.csv) | `EMU_EMCT_Stromwandler` (EMCT 31 100/250/400/5 A Aufsteck-Stromwandler) |
 | **ifm electronic** | [`ifm_all.csv`](data/Messtechnik/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |
 | **Janitza** | [`Janitza_all.csv`](data/Messtechnik/Janitza/Janitza_all.csv) | `Janitza_Stromwandler` (ASK/CTB Aufsteck- & KUW1/2/4 Kabelumbau-Stromwandler 100–600/5 A), `Janitza_UMG_Energiezaehler` (UMG 103-CBM, UMG 604E-PRO, UMG 96RM-E, UMG 96-PA/-MID+, UMG 96-PQ-L & UMG 801) |
