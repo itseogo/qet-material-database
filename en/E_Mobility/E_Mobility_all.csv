@@ -1,0 +1,46 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+ABB Terra AC W11-G5-R-0 Wallbox 11kW 5m Typ 2 Kabel RFID WLAN/LAN/BT;ABB.6AGC082156;ABB;6AGC082156;;;1;pcs;Wallbox;;;Terra AC W11-G5-R-0;E-Mobility;400V AC;16A;;;;;;;;;8719874450942
+ABB Terra AC W11-G5-R-C-0 Wallbox 11kW 5m Typ 2 Kabel RFID 4G/WLAN/LAN/BT;ABB.6AGC105909;ABB;6AGC105909;;;1;pcs;Wallbox;;;Terra AC W11-G5-R-C-0;E-Mobility;400V AC;16A;;;;;;;;;8719874452892
+ABB Terra AC W22-G5-R-0 Wallbox 22kW 5m Typ 2 Kabel RFID WLAN/LAN/BT;ABB.6AGC082158;ABB;6AGC082158;;;1;pcs;Wallbox;;;Terra AC W22-G5-R-0;E-Mobility;400V AC;32A;;;;;;;;;8719874452052
+ABB Terra AC W22-G5-R-C-0 Wallbox 22kW 5m Typ 2 Kabel RFID 4G/WLAN/LAN/BT;ABB.6AGC082157;ABB;6AGC082157;;;1;pcs;Wallbox;;;Terra AC W22-G5-R-C-0;E-Mobility;400V AC;32A;;;;;;;;;8719874450959
+ABL eMH1 Wallbox 11kW 6,35m Typ 2 Kabel FI Typ A + DC 6mA;ABL.1W1101;ABL;1W1101;;;1;pcs;Wallbox;;;eMH1 1W1101;E-Mobility;400V AC;16A;;;;;;;;;4011721175386
+ABL eMH1 Basic Wallbox 11kW 6,35m Typ 2 Kabel DC 6mA;ABL.1W1108;ABL;1W1108;;;1;pcs;Wallbox;;;eMH1 Basic 1W1108;E-Mobility;400V AC;16A;;;;;;;;;4011721176024
+ABL eMH1 Wallbox 22kW 6,35m Typ 2 Kabel FI Typ A + DC 6mA;ABL.1W2201;ABL;1W2201;;;1;pcs;Wallbox;;;eMH1 1W2201;E-Mobility;400V AC;32A;;;;;;;;;4011721175393
+ABL eMH1 Basic Wallbox 22kW 6,35m Typ 2 Kabel DC 6mA;ABL.1W2208;ABL;1W2208;;;1;pcs;Wallbox;;;eMH1 Basic 1W2208;E-Mobility;400V AC;32A;;;;;;;;;4011721179032
+ABL eM4 Single Controller Wallbox 22kW Typ 2 Steckdose RFID LAN/WLAN/LTE;ABL.100000151;ABL;100000151;;;1;pcs;Wallbox;;;eM4 Single Controller;E-Mobility;400V AC;32A;;;;;;;;;4011721191478
+Fronius Wattpilot Home 11 J 2.0 Wallbox 11kW Typ 2 Buchse WLAN RFID;FRO.4240404;Fronius;4,240,404;;;1;pcs;Wallbox;;;Wattpilot Home 11 J 2.0;E-Mobility;400V AC;16A;;;;;;;;;9007947554505
+Fronius Wattpilot Home 22 J 2.0 Wallbox 22kW Typ 2 Buchse WLAN RFID;FRO.4240403;Fronius;4,240,403;;;1;pcs;Wallbox;;;Wattpilot Home 22 J 2.0;E-Mobility;400V AC;32A;;;;;;;;;9007947554468
+Fronius Wattpilot Go 11 J 2.0 Wallbox mobil 11kW CEE 16A Typ 2 Buchse WLAN RFID;FRO.4240401;Fronius;4,240,401;;;1;pcs;Wallbox;;;Wattpilot Go 11 J 2.0;E-Mobility;400V AC;16A;;;;;;;;;9007947554444
+Fronius Wattpilot Go 22 J 2.0 Wallbox mobil 22kW CEE 32A Typ 2 Buchse WLAN RFID;FRO.4240400;Fronius;4,240,400;;;1;pcs;Wallbox;;;Wattpilot Go 22 J 2.0;E-Mobility;400V AC;32A;;;;;;;;;9007947554406
+go-e Charger Gemini flex 11kW Wallbox CEE 16A Typ 2 Buchse WLAN RFID;GOE.CH-04-11-01;go-e;CH-04-11-01;;;1;pcs;Wallbox;;;Gemini flex 11kW;E-Mobility;400V AC;16A;;;;;;;;;9120087411337
+go-e Charger Gemini flex 22kW Wallbox CEE 32A Typ 2 Buchse WLAN RFID;GOE.CH-04-22-01;go-e;CH-04-22-01;;;1;pcs;Wallbox;;;Gemini flex 22kW;E-Mobility;400V AC;32A;;;;;;;;;9120087411207
+go-e Charger Gemini flex 2.0 11kW Wallbox CEE 16A Typ 2 Buchse WLAN/LTE eSIM RFID;GOE.CH-05-11-01;go-e;CH-05-11-01;;;1;pcs;Wallbox;;;Gemini flex 2.0 11kW;E-Mobility;400V AC;16A;;;;;;;;;9120087411979
+go-e Charger Gemini flex 2.0 22kW Wallbox CEE 32A Typ 2 Buchse WLAN/LTE eSIM RFID;GOE.CH-05-22-01;go-e;CH-05-22-01;;;1;pcs;Wallbox;;;Gemini flex 2.0 22kW;E-Mobility;400V AC;32A;;;;;;;;;9120087411993
+Huawei FusionCharge SCharger-7KS-S0 Wallbox 7,4kW 1-phasig Typ 2 Buchse WLAN/LAN RFID;HUA.SCharger-7KS-S0;Huawei;02314BXJ;;;1;pcs;Wallbox;;;SCharger-7KS-S0;E-Mobility;230V AC;32A;;;;;;;;;4262431422752
+Huawei FusionCharge SCharger-22KT-S0 Wallbox 22kW 3-phasig Typ 2 Buchse WLAN/LAN RFID;HUA.SCharger-22KT-S0;Huawei;02314BXL;;;1;pcs;Wallbox;;;SCharger-22KT-S0;E-Mobility;400V AC;32A;;;;;;;;;4262431422745
+KEBA KeContact P30 c-series Wallbox 22kW Typ 2 Buchse RFID MID-Zähler;KEB.102637;KEBA;102637;;;1;pcs;Wallbox;;;KeContact P30 c-series;E-Mobility;400V AC;32A;;;;;;;;;9120050712041
+KEBA KeContact P30 x-series Wallbox 22kW Typ 2 Buchse 4G/LTE RFID Eichrecht;KEB.121918;KEBA;121918;;;1;pcs;Wallbox;;;KeContact P30 x-series;E-Mobility;400V AC;32A;;;;;;;;;9120050714106
+KEBA KeContact P40 Socket Wallbox 11kW Typ 2 Buchse RFID MID-Zähler schwarz;KEB.140221;KEBA;140221;;;1;pcs;Wallbox;;;KeContact P40 Socket;E-Mobility;400V AC;16A;;;;;;;;;9120050719583
+KEBA KeContact P40 Wallbox 11kW 6m Typ 2 Kabel MID-Zähler Dienstwagen-Edition;KEB.131739;KEBA;131739;;;1;pcs;Wallbox;;;KeContact P40;E-Mobility;400V AC;16A;;;;;;;;;9120050718043
+KEBA KeContact P40 Wallbox 11kW 6m Typ 2 Kabel MessEV eichrechtskonform;KEB.144619;KEBA;144619;;;1;pcs;Wallbox;;;KeContact P40 MessEV;E-Mobility;400V AC;16A;;;;;;;;;9120135311961
+Mennekes AMTRON Compact 2.0 11 C2 Wallbox 11kW 5m Typ 2 Kabel;MEN.1321101205;Mennekes;1321101205;;;1;pcs;Wallbox;;;AMTRON Compact 2.0 11 C2;E-Mobility;400V AC;16A;;;;;;;;;4015394296225
+Mennekes AMTRON Charge Control 11 C2 Wallbox 11kW 7,5m Typ 2 Kabel RFID LAN Zähler;MEN.1349201;Mennekes;1349201;;;1;pcs;Wallbox;;;AMTRON Charge Control 11 C2;E-Mobility;400V AC;16A;;;;;;;;;4015394294870
+Mennekes AMTRON 4You 110 11 C2 Wallbox 11kW 7,5m Typ 2 Kabel schwarz;MEN.1311201205BK;Mennekes;1311201205BK;;;1;pcs;Wallbox;;;AMTRON 4You 110 11 C2;E-Mobility;400V AC;16A;;;;;;;;;4015394301998
+Schneider Electric EVlink Home Wallbox 11kW Typ 2 Steckdose 6mA DC;SCH.EVH4S11N2;Schneider Electric;EVH4S11N2;;;1;pcs;Wallbox;;;EVlink Home 11kW;E-Mobility;400V AC;16A;;;;;;;;;3606482107328
+Schneider Electric EVlink Home Smart Wallbox 11kW 5m Typ 2 Kabel 6mA DC;SCH.EVH4S11NC;Schneider Electric;EVH4S11NC;;;1;pcs;Wallbox;;;EVlink Home Smart 11kW;E-Mobility;400V AC;16A;;;;;;;;;3606482107359
+Schneider Electric EVlink Pro AC Wallbox 11kW Typ 2S Steckdose FI Typ A-SI + 6mA DC;SCH.EVB3S11N4A;Schneider Electric;EVB3S11N4A;;;1;pcs;Wallbox;;;EVlink Pro AC 11kW;E-Mobility;400V AC;16A;;;;;;;;;3606482213104
+Schneider Electric EVlink Pro AC Wallbox 22kW Typ 2S Steckdose 6mA DC;SCH.EVB3S22N4;Schneider Electric;EVB3S22N4;;;1;pcs;Wallbox;;;EVlink Pro AC 22kW;E-Mobility;400V AC;32A;;;;;;;;;3606482213135
+SMA EV Charger 22 Wallbox 1,3-22kW 5m Typ 2 Kabel 1-/3-phasig WLAN/LAN;SMA.EVC22-3AC-10;SMA;EVC22-3AC-10;;;1;pcs;Wallbox;;;EV Charger 22;E-Mobility;400V AC;32A;;;;;;;;;
+SMA eCharger 22 Wallbox 1,38-22kW Typ 2 Steckdose RFID AC-Bidi WLAN/LAN;SMA.EVC22-3AC-20;SMA;EVC22-3AC-20;;;1;pcs;Wallbox;;;eCharger 22;E-Mobility;400V AC;32A;;;;;;;;;
+Tesla Wall Connector Gen 3 Wallbox 22kW 7,3m Typ 2 Kabel WLAN IP55;TES.1529455-02-E;Tesla;1529455-02-E;;;1;pcs;Wallbox;;;Wall Connector Gen 3;E-Mobility;400V AC;32A;;;;;;;;;8720844016310
+Tinkerforge WARP3 Charger Smart Wallbox 11kW 5m Typ 2 Kabel WLAN/LAN/RFID;TFG.WARP3-CS-11KW-50;Tinkerforge;WARP3-CS-11KW-50;;;1;pcs;Wallbox;;;WARP3 Charger Smart 11kW;E-Mobility;400V AC;16A;;;;;;;;;
+Tinkerforge WARP3 Charger Smart Wallbox 22kW 5m Typ 2 Kabel WLAN/LAN/RFID;TFG.WARP3-CS-22KW-50;Tinkerforge;WARP3-CS-22KW-50;;;1;pcs;Wallbox;;;WARP3 Charger Smart 22kW;E-Mobility;400V AC;32A;;;;;;;;;
+Tinkerforge WARP3 Charger Pro Wallbox 11kW 5m Typ 2 Kabel MID-Zähler WLAN/LAN/RFID;TFG.WARP3-CP-11KW-50;Tinkerforge;WARP3-CP-11KW-50;;;1;pcs;Wallbox;;;WARP3 Charger Pro 11kW 5m;E-Mobility;400V AC;16A;;;;;;;;;
+Tinkerforge WARP3 Charger Pro Wallbox 11kW 7,5m Typ 2 Kabel MID-Zähler WLAN/LAN/RFID;TFG.WARP3-CP-11KW-75;Tinkerforge;WARP3-CP-11KW-75;;;1;pcs;Wallbox;;;WARP3 Charger Pro 11kW 7,5m;E-Mobility;400V AC;16A;;;;;;;;;
+Tinkerforge WARP3 Charger Pro Wallbox 22kW 5m Typ 2 Kabel MID-Zähler WLAN/LAN/RFID;TFG.WARP3-CP-22KW-50;Tinkerforge;WARP3-CP-22KW-50;;;1;pcs;Wallbox;;;WARP3 Charger Pro 22kW 5m;E-Mobility;400V AC;32A;;;;;;;;;
+Tinkerforge WARP3 Charger Pro Wallbox 22kW 7,5m Typ 2 Kabel MID-Zähler WLAN/LAN/RFID;TFG.WARP3-CP-22KW-75;Tinkerforge;WARP3-CP-22KW-75;;;1;pcs;Wallbox;;;WARP3 Charger Pro 22kW 7,5m;E-Mobility;400V AC;32A;;;;;;;;;
+VW / Elli ID. Charger Connect 2 Wallbox 11kW 4,5m Typ 2 Kabel WLAN/LAN;VW.139915002;VW / Elli;139915002;;;1;pcs;Wallbox;;;ID. Charger Connect 2 11kW;E-Mobility;400V AC;16A;;;;;;;;;4067989002322
+VW / Elli ID. Charger Connect 2 Wallbox 22kW 7,5m Typ 2 Kabel WLAN/LAN;VW.139915005C;VW / Elli;139915005C;;;1;pcs;Wallbox;;;ID. Charger Connect 2 22kW;E-Mobility;400V AC;32A;;;;;;;;;
+VW / Elli ID. Charger Pro 2 Wallbox 22kW 4,5m Typ 2 Kabel MID-Zähler WLAN/LAN/LTE;VW.139915006D;VW / Elli;139915006D;;;1;pcs;Wallbox;;;ID. Charger Pro 2 22kW 4,5m;E-Mobility;400V AC;32A;;;;;;;;;4067989002605
+VW / Elli ID. Charger Pro 2 Wallbox 22kW 7,5m Typ 2 Kabel MID-Zähler WLAN/LAN/LTE;VW.139915007C;VW / Elli;139915007C;;;1;pcs;Wallbox;;;ID. Charger Pro 2 22kW 7,5m;E-Mobility;400V AC;32A;;;;;;;;;4067989002650

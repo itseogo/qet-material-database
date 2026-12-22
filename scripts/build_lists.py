@@ -44,6 +44,7 @@ COL_GTIN = 23
 
 DIR_TO_EN = {
     "Allgemein": "General",
+    "Elektromobilitaet": "E_Mobility",
     "Gebaeudeinstallation": "Building_Installation",
     "Heizungen": "Heaters",
     "Kabel": "Cables",
@@ -68,6 +69,7 @@ DIR_TO_EN = {
 
 CATEGORY_TO_EN = {
     "Allgemein": "General",
+    "Elektromobilität": "E-Mobility",
     "Gebäudeinstallation": "Building Installation",
     "Heizungen": "Heaters",
     "Kabel": "Cable",
