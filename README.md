@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,689 items, English categories):**
+> **Direct download – complete database (all 2,696 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -56,13 +56,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | :--- | :--- | :--- |
 | **Hager** | [`Hager_all.csv`](en/General/Hager/Hager_all.csv) | `Zaehlerplatz_APZ_EnWG14a_Lastmanagement` (APZ/RfZ power supply kits `ZY3N2LS`/`ZY3N1LS`/`ZY5N2LS`, `ZZ45ZP6`/`ZZ45DS500`, § 14a EnWG kits `ZY14AEHZ`/`ZY14A3P`, load management CT sets `ZY1255LM`/`ZY2505LM`/`ZY4005LM`, `XEM470`/`XEM510` & `EC370`) |
 
-#### `en/E_Mobility/` (48 items)
+#### `en/E_Mobility/` (55 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](en/E_Mobility/ABB/ABB_all.csv) | `Terra_AC_Wallbox` (Terra AC W11/W22-G5-R-0 & -C-0 11/22 kW 5 m Type 2 RFID WLAN/LAN/4G) |
 | **ABL** | [`ABL_all.csv`](en/E_Mobility/ABL/ABL_all.csv) | `eMH1_eM4_Wallbox` (eMH1 / eMH1 Basic 11/22 kW 6.35 m Type 2 & eM4 Single Controller 22 kW) |
 | **Fronius** | [`Fronius_all.csv`](en/E_Mobility/Fronius/Fronius_all.csv) | `Wattpilot_Wallbox` (Wattpilot Home & Go 11/22 J 2.0 & Wattpilot Flex Home/Pro 11/22 C6/C6E) |
 | **go-e** | [`go-e_all.csv`](en/E_Mobility/go-e/go-e_all.csv) | `Gemini_flex_Wallbox` (go-e Charger Gemini flex & Gemini flex 2.0 11/22 kW CEE WLAN/LTE eSIM) |
+| **Hager** | [`Hager_all.csv`](en/E_Mobility/Hager/Hager_all.csv) | `witty_Wallbox` (witty one 11 kW, witty solar / witty+ solar 22 kW, witty share 22 kW & witty pro 22 kW) |
 | **Huawei** | [`Huawei_all.csv`](en/E_Mobility/Huawei/Huawei_all.csv) | `SCharger_Wallbox` (FusionCharge SCharger-7KS-S0 7.4 kW 1-phase & SCharger-22KT-S0 22 kW 3-phase) |
 | **KEBA** | [`KEBA_all.csv`](en/E_Mobility/KEBA/KEBA_all.csv) | `KeContact_P30_P40_Wallbox` (KeContact P30 c-/x-series 22 kW & KeContact P40 11 kW Socket/6 m cable MID/MessEV) |
 | **Mennekes** | [`Mennekes_all.csv`](en/E_Mobility/Mennekes/Mennekes_all.csv) | `AMTRON_Wallbox` (AMTRON Compact 2.0, Charge Control & 4You 110 11 kW Type 2 cable) |
@@ -311,7 +312,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.689 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.696 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -357,13 +358,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | :--- | :--- | :--- |
 | **Hager** | [`Hager_all.csv`](data/Allgemein/Hager/Hager_all.csv) | `Zaehlerplatz_APZ_EnWG14a_Lastmanagement` (APZ/RfZ-Bestückungspakete `ZY3N2LS`/`ZY3N1LS`/`ZY5N2LS`, `ZZ45ZP6`/`ZZ45DS500`, § 14a EnWG-Pakete `ZY14AEHZ`/`ZY14A3P`, Lastmanagement-Wandler-Sets `ZY1255LM`/`ZY2505LM`/`ZY4005LM`, `XEM470`/`XEM510` & `EC370`) |
 
-#### `data/Elektromobilitaet/` (48 Artikel)
+#### `data/Elektromobilitaet/` (55 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data/Elektromobilitaet/ABB/ABB_all.csv) | `Terra_AC_Wallbox` (Terra AC W11/W22-G5-R-0 & -C-0 11/22 kW 5 m Typ 2 RFID WLAN/LAN/4G) |
 | **ABL** | [`ABL_all.csv`](data/Elektromobilitaet/ABL/ABL_all.csv) | `eMH1_eM4_Wallbox` (eMH1 / eMH1 Basic 11/22 kW 6,35 m Typ 2 & eM4 Single Controller 22 kW) |
 | **Fronius** | [`Fronius_all.csv`](data/Elektromobilitaet/Fronius/Fronius_all.csv) | `Wattpilot_Wallbox` (Wattpilot Home & Go 11/22 J 2.0 & Wattpilot Flex Home/Pro 11/22 C6/C6E) |
 | **go-e** | [`go-e_all.csv`](data/Elektromobilitaet/go-e/go-e_all.csv) | `Gemini_flex_Wallbox` (go-e Charger Gemini flex & Gemini flex 2.0 11/22 kW CEE WLAN/LTE eSIM) |
+| **Hager** | [`Hager_all.csv`](data/Elektromobilitaet/Hager/Hager_all.csv) | `witty_Wallbox` (witty one 11 kW, witty solar / witty+ solar 22 kW, witty share 22 kW & witty pro 22 kW) |
 | **Huawei** | [`Huawei_all.csv`](data/Elektromobilitaet/Huawei/Huawei_all.csv) | `SCharger_Wallbox` (FusionCharge SCharger-7KS-S0 7,4 kW 1-phasig & SCharger-22KT-S0 22 kW 3-phasig) |
 | **KEBA** | [`KEBA_all.csv`](data/Elektromobilitaet/KEBA/KEBA_all.csv) | `KeContact_P30_P40_Wallbox` (KeContact P30 c-/x-series 22 kW & KeContact P40 11 kW Socket/6 m Kabel MID/MessEV) |
 | **Mennekes** | [`Mennekes_all.csv`](data/Elektromobilitaet/Mennekes/Mennekes_all.csv) | `AMTRON_Wallbox` (AMTRON Compact 2.0, Charge Control & 4You 110 11 kW Typ 2 Kabel) |
