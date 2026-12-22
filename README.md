@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,510 items, English categories):**
+> **Direct download – complete database (all 2,520 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -180,11 +180,11 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Spelsberg** | [`Spelsberg_all.csv`](en/Mechanics/Spelsberg/Spelsberg_all.csv) | `Abox_i12_TK_Abzweigdosen` (i 12-L IP55, Abox 025–160 empty & with terminals IP65, TK PC polycarbonate terminal boxes IP66) |
 | **WISKA** | [`WISKA_all.csv`](en/Mechanics/WISKA/WISKA_all.csv) | `COMBI_Kabelabzweigkaesten` (COMBI 108–1210 LG junction boxes IP66/IP67) |
 
-#### `en/Photovoltaics/` (53 items)
+#### `en/Photovoltaics/` (63 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **BYD** | [`BYD_all.csv`](en/Photovoltaics/BYD/BYD_all.csv) | `Battery_Box_Premium_HVS_HVM` (HVS 5.1–12.8 kWh & HVM 11.0–22.1 kWh HV battery systems & modules) |
-| **Fronius** | [`Fronius_all.csv`](en/Photovoltaics/Fronius/Fronius_all.csv) | `Symo_GEN24_Wechselrichter` (Symo GEN24 3.0–5.0 & GEN24 6.0–10.0 Plus hybrid inverters), `Fronius_Smart_Meter` (Smart Meter IP, TS 65A-3, TS 5kA-3, TS 100A-1) |
+| **Fronius** | [`Fronius_all.csv`](en/Photovoltaics/Fronius/Fronius_all.csv) | `Symo_GEN24_Wechselrichter` (Symo GEN24 3.0–5.0 & GEN24 6.0–10.0 Plus hybrid inverters), `Fronius_Verto_Wechselrichter` (Verto 25.0–33.3 & Verto 15.0–33.3 Plus hybrid inverters SPD 1+2), `Fronius_Smart_Meter` (Smart Meter IP, TS 65A-3, TS 5kA-3, TS 100A-1) |
 | **Huawei** | [`Huawei_all.csv`](en/Photovoltaics/Huawei/Huawei_all.csv) | `SUN2000_LUNA2000` (SUN2000-M1/MB0/M3 inverters 6–30 kW & LUNA2000-S0/S1 battery storage), `Huawei_Smart_Power_Sensor_EMMA` (DTSU666-H 100A/250A, DDSU666-H & EMMA-A02) |
 | **KOSTAL** | [`KOSTAL_all.csv`](en/Photovoltaics/KOSTAL/KOSTAL_all.csv) | `PLENTICORE_PIKO_Wechselrichter` (PLENTICORE G3 S/M/L hybrid & PIKO CI 30/50/100 commercial inverters) |
 | **SMA** | [`SMA_all.csv`](en/Photovoltaics/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
@@ -280,7 +280,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.510 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.520 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -471,11 +471,11 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Wago** | [`Wago_all.csv`](data/Netzteile/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1,25–20 A, 24 V DC) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data/Netzteile/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
-#### `data/Photovoltaik/` (53 Artikel)
+#### `data/Photovoltaik/` (63 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **BYD** | [`BYD_all.csv`](data/Photovoltaik/BYD/BYD_all.csv) | `Battery_Box_Premium_HVS_HVM` (HVS 5,1–12,8 kWh & HVM 11,0–22,1 kWh Hochvolt-Speicher & Module) |
-| **Fronius** | [`Fronius_all.csv`](data/Photovoltaik/Fronius/Fronius_all.csv) | `Symo_GEN24_Wechselrichter` (Symo GEN24 3.0–5.0 & GEN24 6.0–10.0 Plus Hybrid-Wechselrichter), `Fronius_Smart_Meter` (Smart Meter IP, TS 65A-3, TS 5kA-3, TS 100A-1) |
+| **Fronius** | [`Fronius_all.csv`](data/Photovoltaik/Fronius/Fronius_all.csv) | `Symo_GEN24_Wechselrichter` (Symo GEN24 3.0–5.0 & GEN24 6.0–10.0 Plus Hybrid-Wechselrichter), `Fronius_Verto_Wechselrichter` (Verto 25.0–33.3 & Verto 15.0–33.3 Plus Hybrid-Wechselrichter SPD 1+2), `Fronius_Smart_Meter` (Smart Meter IP, TS 65A-3, TS 5kA-3, TS 100A-1) |
 | **Huawei** | [`Huawei_all.csv`](data/Photovoltaik/Huawei/Huawei_all.csv) | `SUN2000_LUNA2000` (SUN2000-M1/MB0/M3 Wechselrichter 6–30 kW & LUNA2000-S0/S1 Batteriespeicher), `Huawei_Smart_Power_Sensor_EMMA` (DTSU666-H 100A/250A, DDSU666-H & EMMA-A02) |
 | **KOSTAL** | [`KOSTAL_all.csv`](data/Photovoltaik/KOSTAL/KOSTAL_all.csv) | `PLENTICORE_PIKO_Wechselrichter` (PLENTICORE G3 S/M/L Hybrid & PIKO CI 30/50/100 Gewerbe-Wechselrichter) |
 | **SMA** | [`SMA_all.csv`](data/Photovoltaik/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
