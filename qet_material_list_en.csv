@@ -1238,6 +1238,16 @@ ZIEHL STWA1 Durchsteck-Stromwandler bis 100A mit 1m Anschlussleitung;ZHL.S225201
 ZIEHL STWA1H Stromwandler für Hutschienenmontage mit LED-Anzeige;ZHL.S225506;ZIEHL;S225506;;;1;pcs;Stromwandler;;;STWA1H;Measurement;;;;;;;;;;;4016138437621
 ZIEHL STWA1AH Elektronik-Stromwandler 0-15A AC Ausgang 0-20mA;ZHL.S225579;ZIEHL;S225579;;;1;pcs;Stromwandler;;;STWA1AH;Measurement;;15A;;;;;;;;;4016138437645
 ZIEHL STWA2AH Elektronik-Stromwandler Analogausgang 0-20mA;ZHL.S225580;ZIEHL;S225580;;;1;pcs;Stromwandler;;;STWA2AH;Measurement;;;;;;;;;;;4016138437669
+MEAN WELL HDR-15-24 Hutschienen-Netzteil 1-phasig 24V DC 0,63A 15W 1TE;MW.HDR-15-24;MEAN WELL;HDR-15-24;;;1;pcs;Netzteil;;;HDR-15-24;Power Supplies;24V DC;0.63A;;;;;;;;;4711287421643
+MEAN WELL HDR-30-24 Hutschienen-Netzteil 1-phasig 24V DC 1,5A 36W 2TE;MW.HDR-30-24;MEAN WELL;HDR-30-24;;;1;pcs;Netzteil;;;HDR-30-24;Power Supplies;24V DC;1.5A;;;;;;;;;4021087036610
+MEAN WELL HDR-60-24 Hutschienen-Netzteil 1-phasig 24V DC 2,5A 60W 3TE;MW.HDR-60-24;MEAN WELL;HDR-60-24;;;1;pcs;Netzteil;;;HDR-60-24;Power Supplies;24V DC;2.5A;;;;;;;;;4021087036566
+MEAN WELL HDR-100-24N Hutschienen-Netzteil 1-phasig 24V DC 4,2A 100W 4TE;MW.HDR-100-24N;MEAN WELL;HDR-100-24N;;;1;pcs;Netzteil;;;HDR-100-24N;Power Supplies;24V DC;4.2A;;;;;;;;;4711287421810
+MEAN WELL HDR-150-24 Hutschienen-Netzteil 1-phasig 24V DC 6,25A 150W 6TE;MW.HDR-150-24;MEAN WELL;HDR-150-24;;;1;pcs;Netzteil;;;HDR-150-24;Power Supplies;24V DC;6.25A;;;;;;;;;4711287421865
+MEAN WELL NDR-120-24 Industrie-Hutschienen-Netzteil 1-phasig 24V DC 5A 120W;MW.NDR-120-24;MEAN WELL;NDR-120-24;;;1;pcs;Netzteil;;;NDR-120-24;Power Supplies;24V DC;5A;;;;;;;;;4711287422268
+MEAN WELL NDR-240-24 Industrie-Hutschienen-Netzteil 1-phasig 24V DC 10A 240W;MW.NDR-240-24;MEAN WELL;NDR-240-24;;;1;pcs;Netzteil;;;NDR-240-24;Power Supplies;24V DC;10A;;;;;;;;;4711287422282
+MEAN WELL NDR-480-24 Industrie-Hutschienen-Netzteil 1-phasig 24V DC 20A 480W;MW.NDR-480-24;MEAN WELL;NDR-480-24;;;1;pcs;Netzteil;;;NDR-480-24;Power Supplies;24V DC;20A;;;;;;;;;4711287422305
+MEAN WELL SDR-240-24 High-Efficiency Hutschienen-Netzteil 1-phasig 24V DC 10A 240W;MW.SDR-240-24;MEAN WELL;SDR-240-24;;;1;pcs;Netzteil;;;SDR-240-24;Power Supplies;24V DC;10A;;;;;;;;;4021087017954
+MEAN WELL SDR-480-24 High-Efficiency Hutschienen-Netzteil 1-phasig 24V DC 20A 480W;MW.SDR-480-24;MEAN WELL;SDR-480-24;;;1;pcs;Netzteil;;;SDR-480-24;Power Supplies;24V DC;20A;;;;;;;;;4711287422404
 Murrelektronik Emparro 5-100-240/24 Netzteil 1-phasig 24V DC 5A 120W;MURR.85440;Murrelektronik;85440;;;1;pcs;Netzteil;;;Emparro 5-100-240/24;Power Supplies;24V DC;5A;;;50;123;138;;;;4048879402903
 Murrelektronik Emparro 10-100-240/24 Netzteil 1-phasig 24V DC 10A 240W;MURR.85441;Murrelektronik;85441;;;1;pcs;Netzteil;;;Emparro 10-100-240/24;Power Supplies;24V DC;10A;;;65;123;138;;;;4048879381499
 Murrelektronik Emparro 20-100-240/24 Netzteil 1-phasig 24V DC 20A 480W;MURR.85442;Murrelektronik;85442;;;1;pcs;Netzteil;;;Emparro 20-100-240/24;Power Supplies;24V DC;20A;;;85;123;138;;;;4048879402910
@@ -1889,6 +1899,10 @@ Mersen NH2GG50V315 NH-Sicherungseinsatz NH2 gG 315A 500V AC;MER.NH2GG50V315;Mers
 Mersen NH2GG50V400 NH-Sicherungseinsatz NH2 gG 400A 500V AC;MER.NH2GG50V400;Mersen;NH2GG50V400;;;1;pcs;NH-Sicherungseinsatz;;;NH2GG50V400;Protection;500V AC;400A;;;;;;;;;8430399002101
 Mersen NH3GG50V500 NH-Sicherungseinsatz NH3 gG 500A 500V AC;MER.NH3GG50V500;Mersen;NH3GG50V500;;;1;pcs;NH-Sicherungseinsatz;;;NH3GG50V500;Protection;500V AC;500A;;;;;;;;;8430399002309
 Mersen NH3GG50V630 NH-Sicherungseinsatz NH3 gG 630A 500V AC;MER.NH3GG50V630;Mersen;NH3GG50V630;;;1;pcs;NH-Sicherungseinsatz;;;NH3GG50V630;Protection;500V AC;630A;;;;;;;;;8430399002316
+Phoenix Contact CBMC E4 24DC/1-4A NO Elektronischer Schutzschalter 4-kanalig 24V DC 1-4A einstellbar;PXC.2906031;Phoenix Contact;2906031;;;1;pcs;Elektronische Sicherung;;;CBMC E4 24DC/1-4A NO;Protection;24V DC;4A;;;;;;;;;4055626149349
+Phoenix Contact CBMC E4 24DC/1-10A NO Elektronischer Schutzschalter 4-kanalig 24V DC 1-10A einstellbar;PXC.2906032;Phoenix Contact;2906032;;;1;pcs;Elektronische Sicherung;;;CBMC E4 24DC/1-10A NO;Protection;24V DC;10A;;;;;;;;;4055626149356
+Phoenix Contact CBM E4 24DC/0.5-10A NO-R Elektronischer Schutzschalter 4-kanalig 24V DC 0,5-10A aktive Strombegrenzung;PXC.2905743;Phoenix Contact;2905743;;;1;pcs;Elektronische Sicherung;;;CBM E4 24DC/0.5-10A NO-R;Protection;24V DC;10A;;;;;;;;;4046356992350
+Phoenix Contact CBM E8 24DC/0.5-10A NO-R Elektronischer Schutzschalter 8-kanalig 24V DC 0,5-10A aktive Strombegrenzung;PXC.2905744;Phoenix Contact;2905744;;;1;pcs;Elektronische Sicherung;;;CBM E8 24DC/0.5-10A NO-R;Protection;24V DC;10A;;;;;;;;;4046356992367
 Phoenix Contact FLT-SEC-P-T1-3S-350/25-FM Kombiableiter Typ 1+2 TN-S/TT 3+1 25kA mit Fernmeldekontakt;PXC.2905421;Phoenix Contact;2905421;;;1;pcs;Überspannungsschutz;;;FLT-SEC-P-T1-3S-350/25-FM;Protection;230/400V AC;;;;;;;;;;4046356950114
 Phoenix Contact VAL-SEC-T2-3S-350-FM Überspannungsableiter Typ 2 TN-S/TT 3+1 350V mit Fernmeldekontakt;PXC.2905340;Phoenix Contact;2905340;;;1;pcs;Überspannungsschutz;;;VAL-SEC-T2-3S-350-FM;Protection;230/400V AC;;;;;;;;;;4046356948173
 Phoenix Contact VAL-SEC-T2-3C-350-FM Überspannungsableiter Typ 2 TN-C 3-polig 350V mit Fernmeldekontakt;PXC.2905339;Phoenix Contact;2905339;;;1;pcs;Überspannungsschutz;;;VAL-SEC-T2-3C-350-FM;Protection;230/400V AC;;;;;;;;;;4046356948050
@@ -2104,6 +2118,14 @@ Siemens SENTRON 3NA3260 NH-Sicherungseinsatz NH2 gG 400A 500V AC;SIE.3NA3260;Sie
 Siemens SENTRON 3NA3360 NH-Sicherungseinsatz NH3 gG 400A 500V AC;SIE.3NA3360;Siemens;3NA3360;;;1;pcs;NH-Sicherungseinsatz;;;3NA3360;Protection;500V AC;400A;;;;;;;;;4001869056548
 Siemens SENTRON 3NA3365 NH-Sicherungseinsatz NH3 gG 500A 500V AC;SIE.3NA3365;Siemens;3NA3365;;;1;pcs;NH-Sicherungseinsatz;;;3NA3365;Protection;500V AC;500A;;;;;;;;;4001869056593
 Siemens SENTRON 3NA3372 NH-Sicherungseinsatz NH3 gG 630A 500V AC;SIE.3NA3372;Siemens;3NA3372;;;1;pcs;NH-Sicherungseinsatz;;;3NA3372;Protection;500V AC;630A;;;;;;;;;4001869056623
+Siemens SITOP PSE200U 3A Selektivitätsmodul 4-kanalig 24V DC 0,5-3A Sammelmeldekontakt;SIE.6EP1961-2BA11;Siemens;6EP1961-2BA11;;;1;pcs;Elektronische Sicherung;;;SITOP PSE200U 4x3A;Protection;24V DC;3A;;;;;;;;;4025515152651
+Siemens SITOP PSE200U 10A Selektivitätsmodul 4-kanalig 24V DC 3-10A Sammelmeldekontakt;SIE.6EP1961-2BA21;Siemens;6EP1961-2BA21;;;1;pcs;Elektronische Sicherung;;;SITOP PSE200U 4x10A;Protection;24V DC;10A;;;;;;;;;4025515152668
+Siemens SITOP PSE200U 3A Selektivitätsmodul 4-kanalig 24V DC 0,5-3A Einzelkanalmeldung;SIE.6EP1961-2BA31;Siemens;6EP1961-2BA31;;;1;pcs;Elektronische Sicherung;;;SITOP PSE200U 4x3A EK;Protection;24V DC;3A;;;;;;;;;4025515153399
+Siemens SITOP PSE200U 10A Selektivitätsmodul 4-kanalig 24V DC 3-10A Einzelkanalmeldung;SIE.6EP1961-2BA41;Siemens;6EP1961-2BA41;;;1;pcs;Elektronische Sicherung;;;SITOP PSE200U 4x10A EK;Protection;24V DC;10A;;;;;;;;;4025515153405
+Siemens SITOP SEL1200 5A Selektivitätsmodul 8-kanalig 24V DC 1-5A schaltend;SIE.6EP4437-7FB00-3DX0;Siemens;6EP4437-7FB00-3DX0;;;1;pcs;Elektronische Sicherung;;;SITOP SEL1200 8x5A;Protection;24V DC;5A;;;;;;;;;4025515155423
+Siemens SITOP SEL1200 10A Selektivitätsmodul 8-kanalig 24V DC 2-10A schaltend;SIE.6EP4438-7FB00-3DX0;Siemens;6EP4438-7FB00-3DX0;;;1;pcs;Elektronische Sicherung;;;SITOP SEL1200 8x10A;Protection;24V DC;10A;;;;;;;;;4025515155270
+Siemens SITOP SEL1400 5A Selektivitätsmodul 8-kanalig 24V DC 1-5A begrenzend;SIE.6EP4437-7EB00-3DX0;Siemens;6EP4437-7EB00-3DX0;;;1;pcs;Elektronische Sicherung;;;SITOP SEL1400 8x5A;Protection;24V DC;5A;;;;;;;;;4025515155430
+Siemens SITOP SEL1400 10A Selektivitätsmodul 8-kanalig 24V DC 2-10A begrenzend;SIE.6EP4438-7EB00-3DX0;Siemens;6EP4438-7EB00-3DX0;;;1;pcs;Elektronische Sicherung;;;SITOP SEL1400 8x10A;Protection;24V DC;10A;;;;;;;;;4025515155294
 Siemens SENTRON 5SP3 SLS-Schalter SHU E25 1-polig 25A 25kA 40mm Sammelschiene;SIE.5SP3725-2;Siemens;5SP3725-2;;;1;pcs;SLS-Schalter;;;5SP3725-2;Protection;230/400V AC;25A;;;27;151.3;89.5;;;;4001869315027
 Siemens SENTRON 5SP3 SLS-Schalter SHU E35 1-polig 35A 25kA 40mm Sammelschiene;SIE.5SP3735-2;Siemens;5SP3735-2;;;1;pcs;SLS-Schalter;;;5SP3735-2;Protection;230/400V AC;35A;;;27;151.3;89.5;;;;4001869315041
 Siemens SENTRON 5SP3 SLS-Schalter SHU E50 1-polig 50A 25kA 40mm Sammelschiene;SIE.5SP3750-2;Siemens;5SP3750-2;;;1;pcs;SLS-Schalter;;;5SP3750-2;Protection;230/400V AC;50A;;;27;151.3;89.5;;;;4001869315065
@@ -2112,6 +2134,11 @@ Siemens SENTRON 5SP3 SLS-Schalter SHU E25 3-polig 25A 25kA 40mm Sammelschiene;SI
 Siemens SENTRON 5SP3 SLS-Schalter SHU E35 3-polig 35A 25kA 40mm Sammelschiene;SIE.5SP3835-2;Siemens;5SP3835-2;;;1;pcs;SLS-Schalter;;;5SP3835-2;Protection;400V AC;35A;;;81;151.3;89.5;;;;4001869315126
 Siemens SENTRON 5SP3 SLS-Schalter SHU E50 3-polig 50A 25kA 40mm Sammelschiene;SIE.5SP3850-2;Siemens;5SP3850-2;;;1;pcs;SLS-Schalter;;;5SP3850-2;Protection;400V AC;50A;;;81;151.3;89.5;;;;4001869315140
 Siemens SENTRON 5SP3 SLS-Schalter SHU E63 3-polig 63A 25kA 40mm Sammelschiene;SIE.5SP3863-2;Siemens;5SP3863-2;;;1;pcs;SLS-Schalter;;;5SP3863-2;Protection;400V AC;63A;;;81;151.3;89.5;;;;4001869315157
+WAGO 787-1662 EPSITRON Elektronischer Schutzschalter 2-kanalig 24V DC 2-10A einstellbar;WAGO.787-1662;Wago;787-1662;;;1;pcs;Elektronische Sicherung;;;787-1662;Protection;24V DC;10A;;;;;;;;;4050821848349
+WAGO 787-1664 EPSITRON Elektronischer Schutzschalter 4-kanalig 24V DC 2-10A einstellbar;WAGO.787-1664;Wago;787-1664;;;1;pcs;Elektronische Sicherung;;;787-1664;Protection;24V DC;10A;;;;;;;;;4050821502609
+WAGO 787-1668 EPSITRON Elektronischer Schutzschalter 8-kanalig 24V DC 2-10A einstellbar;WAGO.787-1668;Wago;787-1668;;;1;pcs;Elektronische Sicherung;;;787-1668;Protection;24V DC;10A;;;;;;;;;4050821502593
+WAGO 787-2861/100-000 EPSITRON Elektronischer Schutzschalter 1-kanalig 24V DC 1A mit Meldekontakt;WAGO.787-2861-100-000;Wago;787-2861/100-000;;;1;pcs;Elektronische Sicherung;;;787-2861/100-000;Protection;24V DC;1A;;;;;;;;;4066966241839
+WAGO 787-2861/200-000 EPSITRON Elektronischer Schutzschalter 1-kanalig 24V DC 2A mit Meldekontakt;WAGO.787-2861-200-000;Wago;787-2861/200-000;;;1;pcs;Elektronische Sicherung;;;787-2861/200-000;Protection;24V DC;2A;;;;;;;;;4066966241846
 ZIEHL UFR1001E Netz- und Anlagenschutz NA-Schutz VDE-AR-N 4105/4110 24-270V AC/DC;ZHL.S222296;ZIEHL;S222296;;;1;pcs;NA-Schutz;;;UFR1001E;Protection;230V AC;;;;;;;;;;4016138748277
 ZIEHL EFR4001IP Energieflussrelais PAV,E-Überwachung & Einspeiseregler mit Webserver;ZHL.S225762;ZIEHL;S225762;;;1;pcs;PAV,E-Regler;;;EFR4001IP;Protection;230V AC;;;;;;;;;;
 ZIEHL EFR4002IP Energieflussrelais PAV,E-Überwachung EnFluRi-Sensor & Einspeiseregler;ZHL.S227260;ZIEHL;S227260;;;1;pcs;PAV,E-Regler;;;EFR4002IP;Protection;230V AC;;;;;;;;;;
