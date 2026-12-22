@@ -1,8 +1,8 @@
 {
   "database_updated": "2026-12-22T17:16:38Z",
-  "commit": "8341e82",
+  "commit": "84f9e79",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "761aed71e3decff1a542bb4fe5eb3d71e4f047c473af685b535c4440b6d503bb",
+  "all_sha256": "1329d88092679af17dc3dc3c25be50ec524bfbf6e0eb57452f76d2df3d616bcd",
   "manufacturers": [
     {
       "id": "abb",
@@ -208,9 +208,9 @@
       "id": "ifm_electronic",
       "name": "ifm electronic",
       "file": "manufacturers/ifm_electronic.csv",
-      "items": 10,
+      "items": 28,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "2782285236e57b6d0ce9de1ac520dacbc9d6ff3533bfc521eb61759882a2e595"
+      "sha256": "a4b9877af7f615c7449de234e1308c1a3fe79c05b33799417db3344375c832ed"
     },
     {
       "id": "janitza",
@@ -320,9 +320,9 @@
       "id": "murrelektronik",
       "name": "Murrelektronik",
       "file": "manufacturers/murrelektronik.csv",
-      "items": 33,
+      "items": 54,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "4742e3bc9dfcd73760af32259e585434e8ae4278e0882efb20a5f9a76a112c25"
+      "sha256": "b66a1328c661f2d33498772495f56f4cc8a604817efd731f614d8c874452f583"
     },
     {
       "id": "nzr",
@@ -360,9 +360,9 @@
       "id": "pepperl_fuchs",
       "name": "Pepperl+Fuchs",
       "file": "manufacturers/pepperl_fuchs.csv",
-      "items": 8,
+      "items": 25,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "9a697cb231bfd30dd490fd34821d764f84b346d77d85ed0c599ca39be62893cf"
+      "sha256": "3a345daa79413f3d1a9bc3498f0d690720da9cabe64c8ef816fbff2c891444eb"
     },
     {
       "id": "phoenix_contact",
