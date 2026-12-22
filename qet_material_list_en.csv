@@ -694,6 +694,20 @@ Steckbrücke 2-polig FBS 2-10 (Raster 10,2 mm), rot;PXC.3005947;Phoenix Contact;
 Steckbrücke 2-polig FBS 2-12 (Raster 12,2 mm), rot;PXC.3005950;Phoenix Contact;3005950;;Phoenix Contact;1;pcs;;;;FBS 2-12;Terminals;1000 V;76 A;;;;;;;;;4017918168742
 Schnellmontage-Endhalter CLIPFIX 35-5 für NS 35, 5,15 mm breit, grau;PXC.3022276;Phoenix Contact;3022276;;Phoenix Contact;1;pcs;;;;CLIPFIX 35-5;Terminals;;;;;5,15;48,6;32,4;;;;4017918194154
 Schnellmontage-Endhalter CLIPFIX 35 für NS 35, 9,5 mm breit, grau;PXC.3022218;Phoenix Contact;3022218;;Phoenix Contact;1;pcs;;;;CLIPFIX 35;Terminals;;;;;9,5;48,6;35,3;;;;4017918156541
+Phoenix Contact PTFIX 6X10/S GN Verteilerblock Push-in 6x10mm² grün;PXC.1082391;Phoenix Contact;1082391;;;1;pcs;Verteilerblock;;;PTFIX 6X10/S GN;Terminals;450V;57A;;;;;;;;;4055626812571
+Phoenix Contact PTFIX 6X10/S BU Verteilerblock Push-in 6x10mm² blau;PXC.1082388;Phoenix Contact;1082388;;;1;pcs;Verteilerblock;;;PTFIX 6X10/S BU;Terminals;450V;57A;;;;;;;;;4055626813967
+Phoenix Contact PTFIX 6X10/S RD Verteilerblock Push-in 6x10mm² rot;PXC.1082389;Phoenix Contact;1082389;;;1;pcs;Verteilerblock;;;PTFIX 6X10/S RD;Terminals;450V;57A;;;;;;;;;4055626812663
+Phoenix Contact PTFIX 6X10/S YE Verteilerblock Push-in 6x10mm² gelb;PXC.1082390;Phoenix Contact;1082390;;;1;pcs;Verteilerblock;;;PTFIX 6X10/S YE;Terminals;450V;57A;;;;;;;;;
+Phoenix Contact PTFIX 6X10/S BN Verteilerblock Push-in 6x10mm² braun;PXC.1082392;Phoenix Contact;1082392;;;1;pcs;Verteilerblock;;;PTFIX 6X10/S BN;Terminals;450V;57A;;;;;;;;;
+Phoenix Contact PTFIX 6X10/S WH Verteilerblock Push-in 6x10mm² weiß;PXC.1082393;Phoenix Contact;1082393;;;1;pcs;Verteilerblock;;;PTFIX 6X10/S WH;Terminals;450V;57A;;;;;;;;;
+Phoenix Contact PTFIX-NS35 Tragschienenadapter für PTFIX Verteilerblöcke auf NS 35/15;PXC.3274054;Phoenix Contact;3274054;;;1;pcs;Zubehör Klemmen;;;PTFIX-NS35;Terminals;;;;;;;;;;;4055626377162
+Phoenix Contact PTFIX 18X2,5-NS35-FE Verteilerblock Push-in 18x2,5mm² Funktionserde Hutschiene;PXC.3273064;Phoenix Contact;3273064;;;1;pcs;Verteilerblock;;;PTFIX 18X2,5-NS35-FE;Terminals;690V;24A;;;;;;;;;4055626390888
+Phoenix Contact PTFIX 6/6X2,5-NS35 GY Verteilerblock Push-in 1x6mm² + 6x2,5mm² grau Hutschiene;PXC.3273066;Phoenix Contact;3273066;;;1;pcs;Verteilerblock;;;PTFIX 6/6X2,5-NS35 GY;Terminals;690V;24A;;;;;;;;;4055626390895
+Phoenix Contact PTFIX 6/6X2,5-NS35 BU Verteilerblock Push-in 1x6mm² + 6x2,5mm² blau Hutschiene;PXC.3273068;Phoenix Contact;3273068;;;1;pcs;Verteilerblock;;;PTFIX 6/6X2,5-NS35 BU;Terminals;690V;24A;;;;;;;;;4055626390901
+Phoenix Contact PTFIX 6/6X2,5-NS35 RD Verteilerblock Push-in 1x6mm² + 6x2,5mm² rot Hutschiene;PXC.3273070;Phoenix Contact;3273070;;;1;pcs;Verteilerblock;;;PTFIX 6/6X2,5-NS35 RD;Terminals;690V;24A;;;;;;;;;4055626390918
+Phoenix Contact PTFIX 12X2,5-NS35A BN Verteilerblock Push-in 12x2,5mm² braun Hutschiene;PXC.3273164;Phoenix Contact;3273164;;;1;pcs;Verteilerblock;;;PTFIX 12X2,5-NS35A BN;Terminals;690V;24A;;;;;;;;;4055626391403
+Phoenix Contact PTFIX 12X2,5-NS35A WH Verteilerblock Push-in 12x2,5mm² weiß Hutschiene;PXC.3273166;Phoenix Contact;3273166;;;1;pcs;Verteilerblock;;;PTFIX 12X2,5-NS35A WH;Terminals;690V;24A;;;;;;;;;4055626391434
+Phoenix Contact PTFIX 12X2,5-NS35A BK Verteilerblock Push-in 12x2,5mm² schwarz Hutschiene;PXC.3273168;Phoenix Contact;3273168;;;1;pcs;Verteilerblock;;;PTFIX 12X2,5-NS35A BK;Terminals;690V;24A;;;;;;;;;4055626391458
 PE/L/NT Installationsetagenklemme mit N-Trennschlitten PTI 2,5-PE/L/NT, 2,5 mm², grau;PXC.3213946;Phoenix Contact;3213946;;Phoenix Contact;1;pcs;;;;PTI 2,5-PE/L/NT;Terminals;400 V;24 A;;;5,2;101;50,5;;;;4046356609661
 PE/L/L Installationsetagenklemme PTI 2,5-PE/L/L, 2,5 mm², grau;PXC.3213949;Phoenix Contact;3213949;;Phoenix Contact;1;pcs;;;;PTI 2,5-PE/L/L;Terminals;400 V;24 A;;;5,2;101;50,5;;;;4046356609630
 PE/L/N Installationsetagenklemme PTI 2,5-PE/L/N, 2,5 mm², grau;PXC.3213950;Phoenix Contact;3213950;;Phoenix Contact;1;pcs;;;;PTI 2,5-PE/L/N;Terminals;400 V;24 A;;;5,2;101;50,5;;;;4046356609623
@@ -1522,6 +1536,11 @@ Finder 58.34.8.230.0060 Koppelrelais 4W 7A 230V AC Hutschiene;FND.58.34.8.230.00
 Finder 22.21.8.230.4000 Installationsrelais 1S 20A 230V AC 1TE REG;FND.22.21.8.230.4000;Finder;22.21.8.230.4000;;;1;pcs;Installationsrelais;;;22.21.8.230.4000;Relays;230V AC;20A;;;17.5;84;60.8;;;;8012823111087
 Finder 22.22.8.230.4000 Installationsrelais 2S 20A 230V AC 1TE REG;FND.22.22.8.230.4000;Finder;22.22.8.230.4000;;;1;pcs;Installationsrelais;;;22.22.8.230.4000;Relays;230V AC;20A;;;17.5;84;60.8;;;;8012823111094
 Finder 22.32.0.230.4340 Installationsschütz brummfrei 2S 25A 230V AC/DC 1TE REG;FND.22.32.0.230.4340;Finder;22.32.0.230.4340;;;1;pcs;Installationsrelais;;;22.32.0.230.4340;Relays;230V AC/DC;25A;;;17.5;84;60.8;;;;8012823354576
+Finder 22.22.9.024.4000 Installationsrelais 2S 20A 24V DC 1TE REG;FND.22.22.9.024.4000;Finder;22.22.9.024.4000;;;1;pcs;Installationsrelais;;;22.22.9.024.4000;Relays;24V DC;20A;;;17.5;84;60.8;;;;8012823111766
+Finder 22.32.0.024.4340 Installationsschütz brummfrei 2S 25A 24V AC/DC 1TE REG;FND.22.32.0.024.4340;Finder;22.32.0.024.4340;;;1;pcs;Installationsrelais;;;22.32.0.024.4340;Relays;24V AC/DC;25A;;;17.5;84;60.8;;;;8012823354569
+Finder 22.34.0.230.4340 Installationsschütz brummfrei 4S 25A 230V AC/DC 2TE REG;FND.22.34.0.230.4340;Finder;22.34.0.230.4340;;;1;pcs;Installationsrelais;;;22.34.0.230.4340;Relays;230V AC/DC;25A;;;35;84;60.8;;;;8012823352367
+Finder 22.44.0.230.4310 Installationsschütz brummfrei 4S 40A 230V AC/DC 3TE REG;FND.22.44.0.230.4310;Finder;22.44.0.230.4310;;;1;pcs;Installationsrelais;;;22.44.0.230.4310;Relays;230V AC/DC;40A;;;53.5;84;60.8;;;;8012823376219
+Finder 22.64.0.230.4310 Installationsschütz brummfrei 4S 63A 230V AC/DC 3TE REG;FND.22.64.0.230.4310;Finder;22.64.0.230.4310;;;1;pcs;Installationsrelais;;;22.64.0.230.4310;Relays;230V AC/DC;63A;;;53.5;84;60.8;;;;8012823376059
 Finder 38.51.7.024.0050 Koppelrelais schmal 6,2mm 1W 6A 24V DC Hutschiene;FND.38.51.7.024.0050;Finder;38.51.7.024.0050;;;1;pcs;Koppelrelais;;;38.51.7.024.0050;Relays;24V DC;6A;;;6.2;87.9;75.6;;;;8012823122991
 Finder 38.51.8.240.0060 Koppelrelais schmal 6,2mm 1W 6A 230-240V AC Hutschiene;FND.38.51.8.240.0060;Finder;38.51.8.240.0060;;;1;pcs;Koppelrelais;;;38.51.8.240.0060;Relays;230V AC;6A;;;6.2;87.9;75.6;;;;8012823321332
 Finder 40.52.9.024.0000 Miniatur-Leistungsrelais Steckrelais 2W 8A 24V DC;FND.40.52.9.024.0000;Finder;40.52.9.024.0000;;;1;pcs;Steckrelais;;;40.52.9.024.0000;Relays;24V DC;8A;;;12.4;25;29;;;;8012823240435
@@ -1708,6 +1727,13 @@ ABB E203/125r Lasttrennschalter Hauptschalter REG 3-polig 125A 400V AC roter Gri
 ABB SACE Tmax XT1B 160 TMD 100-1000 Kompaktleistungsschalter 3-polig 100A 18kA;ABB.1SDA066807R1;ABB;1SDA066807R1;;;1;pcs;Leistungsschalter;;;XT1B 160 TMD 100;Protection;415V AC;100A;;;76.2;130;70;;;;8015644694487
 ABB SACE Tmax XT1B 160 TMD 160-1600 Kompaktleistungsschalter 3-polig 160A 18kA;ABB.1SDA066809R1;ABB;1SDA066809R1;;;1;pcs;Leistungsschalter;;;XT1B 160 TMD 160;Protection;415V AC;160A;;;76.2;130;70;;;;8015644694494
 ABB SACE Tmax XT3N 250 TMD 250-2500 Kompaktleistungsschalter 3-polig 250A 36kA;ABB.1SDA068059R1;ABB;1SDA068059R1;;;1;pcs;Leistungsschalter;;;XT3N 250 TMD 250;Protection;415V AC;250A;;;105;150;70;;;;8015644019303
+ABB OT16F4C Lastumschalter manuell 4-polig 16A I-0-II;ABB.OT16F4C;ABB;1SCA104831R1001;;;1;pcs;Lastumschalter;;;OT16F4C;Protection;400V AC;16A;;;;;;;;;6417019389752
+ABB OT25F4C Lastumschalter manuell 4-polig 25A I-0-II;ABB.OT25F4C;ABB;1SCA104877R1001;;;1;pcs;Lastumschalter;;;OT25F4C;Protection;400V AC;25A;;;;;;;;;6417019390208
+ABB OT40F4C Lastumschalter manuell 4-polig 40A I-0-II;ABB.OT40F4C;ABB;1SCA104934R1001;;;1;pcs;Lastumschalter;;;OT40F4C;Protection;400V AC;40A;;;;;;;;;6417019390741
+ABB OT63F4C Lastumschalter manuell 4-polig 63A I-0-II;ABB.OT63F4C;ABB;1SCA105369R1001;;;1;pcs;Lastumschalter;;;OT63F4C;Protection;400V AC;63A;;;;;;;;;6417019393131
+ABB OT80F4C Lastumschalter manuell 4-polig 80A I-0-II;ABB.OT80F4C;ABB;1SCA105418R1001;;;1;pcs;Lastumschalter;;;OT80F4C;Protection;400V AC;80A;;;;;;;;;6417019393537
+ABB OT100F4C Lastumschalter manuell 4-polig 100A I-0-II;ABB.OT100F4C;ABB;1SCA105019R1001;;;1;pcs;Lastumschalter;;;OT100F4C;Protection;400V AC;100A;;;;;;;;;6417019391502
+ABB OT125F4C Lastumschalter manuell 4-polig 125A I-0-II;ABB.OT125F4C;ABB;1SCA105054R1001;;;1;pcs;Lastumschalter;;;OT125F4C;Protection;400V AC;125A;;;;;;;;;6417019391847
 Leitungsschutzschalter S201-B6, 6A, 1p, B, 6kA;ABB.2CDS251001R0065;ABB;2CDS251001R0065;;ABB;1;pcs;;;;S201-B6;Protection;230/400 V;6 A;;;17,5;88;69;;;;4016779464901
 Leitungsschutzschalter S201-B10, 10A, 1p, B, 6kA;ABB.2CDS251001R0105;ABB;2CDS251001R0105;;ABB;1;pcs;;;;S201-B10;Protection;230/400 V;10 A;;;17,5;88;69;;;;4016779463805
 Leitungsschutzschalter S201-B16, 16A, 1p, B, 6kA;ABB.2CDS251001R0165;ABB;2CDS251001R0165;;ABB;1;pcs;;;;S201-B16;Protection;230/400 V;16 A;;;17,5;88;69;;;;4016779463904
