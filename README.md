@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,410 items, English categories):**
+> **Direct download – complete database (all 2,426 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -86,14 +86,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **VEGA** | [`VEGA_all.csv`](en/Signal_Conditioners/VEGA/VEGA_all.csv) | `VEGATRENN_Ex_Trenner` (VEGATRENN 141/142 1-/2-channel Ex i power supply isolators 4–20 mA HART) |
 | **Wago** | [`Wago_all.csv`](en/Signal_Conditioners/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` isolation amps, passive isolators, RTD/TC/freq/current) |
 
-#### `en/Cable_Entries/` (71 items)
+#### `en/Cable_Entries/` (87 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Helukabel** | [`Helukabel_all.csv`](en/Cable_Entries/Helukabel/Helukabel_all.csv) | `HELUTOP_HT-PA_Kabelverschraubungen` (HELUTOP HT-PA polyamide cable glands M12–M63 light grey IP68) |
 | **icotek** | [`icotek_all.csv`](en/Cable_Entries/icotek/icotek_all.csv) | `KEL_Kabeleinfuehrungen_KT_Tuellen` (KEL-ER 24/10/7/4 IP66 & KEL-U 24/10 split cable entry frames, KEL-DPZ 24/32 & 24/42 membrane plates, KT 4–14 grommets) |
 | **Kleinhuis** | [`Kleinhuis_all.csv`](en/Cable_Entries/Kleinhuis/Kleinhuis_all.csv) | `IPON_Kabelverschraubungen` (IPON polyamide cable glands M12–M63 light grey IP68) |
 | **Lapp** | [`Lapp_all.csv`](en/Cable_Entries/Lapp/Lapp_all.csv) | `SKINTOP_ST-M_MS-M_Kabelverschraubungen` (SKINTOP ST-M polyamide M12–M63, MS-M brass M16–M40 & MS-SC-M EMC M16–M40 IP68) |
-| **OBO Bettermann** | [`OBO_Bettermann_all.csv`](en/Cable_Entries/OBO_Bettermann/OBO_Bettermann_all.csv) | `V-TEC_VM_Kabelverschraubungen` (V-TEC VM12–VM63 polyamide cable glands light grey IP68) |
+| **OBO Bettermann** | [`OBO_Bettermann_all.csv`](en/Cable_Entries/OBO_Bettermann/OBO_Bettermann_all.csv) | `V-TEC_VM_Kabelverschraubungen` (V-TEC VM12–VM63 polyamide cable glands light grey IP68), `Buegelschellen_2056_C-Schienen` (2056 FT cable clamps Ø 8–64 mm & CM3015/MS4121/MS4141 C-profile rails 2 m) |
 | **Rittal** | [`Rittal_all.csv`](en/Cable_Entries/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 polyamide cable glands M12–M63 incl. locknut IP68) |
 | **WISKA** | [`WISKA_all.csv`](en/Cable_Entries/WISKA/WISKA_all.csv) | `SPRINT_ESKV_Kabelverschraubungen` (SPRINT ESKV 12–63 polyamide cable glands light grey IP68) |
 
@@ -274,7 +274,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.410 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.426 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -360,14 +360,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **VEGA** | [`VEGA_all.csv`](data/Umformer/VEGA/VEGA_all.csv) | `VEGATRENN_Ex_Trenner` (VEGATRENN 141/142 1-/2-kanalige Ex-i Speisetrenner 4–20 mA HART) |
 | **Wago** | [`Wago_all.csv`](data/Umformer/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` Trennverstärker, Passivtrenner, RTD/TC/Frequenz/Strom) |
 
-#### `data/Kabeleinfuehrung/` (71 Artikel)
+#### `data/Kabeleinfuehrung/` (87 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Helukabel** | [`Helukabel_all.csv`](data/Kabeleinfuehrung/Helukabel/Helukabel_all.csv) | `HELUTOP_HT-PA_Kabelverschraubungen` (HELUTOP HT-PA Polyamid-Kabelverschraubungen M12–M63 lichtgrau IP68) |
 | **icotek** | [`icotek_all.csv`](data/Kabeleinfuehrung/icotek/icotek_all.csv) | `KEL_Kabeleinfuehrungen_KT_Tuellen` (KEL-ER 24/10/7/4 IP66 & KEL-U 24/10 teilbare Kabeleinführungsleisten, KEL-DPZ 24/32 & 24/42 Membranplatten, KT 4–14 Tüllen) |
 | **Kleinhuis** | [`Kleinhuis_all.csv`](data/Kabeleinfuehrung/Kleinhuis/Kleinhuis_all.csv) | `IPON_Kabelverschraubungen` (IPON Polyamid-Kabelverschraubungen M12–M63 lichtgrau IP68) |
 | **Lapp** | [`Lapp_all.csv`](data/Kabeleinfuehrung/Lapp/Lapp_all.csv) | `SKINTOP_ST-M_MS-M_Kabelverschraubungen` (SKINTOP ST-M Polyamid M12–M63, MS-M Messing M16–M40 & MS-SC-M EMV M16–M40 IP68) |
-| **OBO Bettermann** | [`OBO_Bettermann_all.csv`](data/Kabeleinfuehrung/OBO_Bettermann/OBO_Bettermann_all.csv) | `V-TEC_VM_Kabelverschraubungen` (V-TEC VM12–VM63 Polyamid-Kabelverschraubungen lichtgrau IP68) |
+| **OBO Bettermann** | [`OBO_Bettermann_all.csv`](data/Kabeleinfuehrung/OBO_Bettermann/OBO_Bettermann_all.csv) | `V-TEC_VM_Kabelverschraubungen` (V-TEC VM12–VM63 Polyamid-Kabelverschraubungen lichtgrau IP68), `Buegelschellen_2056_C-Schienen` (Bügelschellen 2056 FT Ø 8–64 mm & C-Profilschienen CM3015/MS4121/MS4141 2 m) |
 | **Rittal** | [`Rittal_all.csv`](data/Kabeleinfuehrung/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 Polyamid-Kabelverschraubungen M12–M63 inkl. Gegenmutter IP68) |
 | **WISKA** | [`WISKA_all.csv`](data/Kabeleinfuehrung/WISKA/WISKA_all.csv) | `SPRINT_ESKV_Kabelverschraubungen` (SPRINT ESKV 12–63 Polyamid-Kabelverschraubungen lichtgrau IP68) |
 
