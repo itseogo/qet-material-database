@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,546 items, English categories):**
+> **Direct download – complete database (all 2,550 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -166,7 +166,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](en/Measurement/Wago/Wago_all.csv) | `WAGO_855_Stromwandler` (Series 855-305/301 plug-on & 855-4001 split-core current transformers 100–600 A), `WAGO_879_Energiezaehler` (Series 879-3000/3020/3040/3001/3021 MID/METAS direct & CT energy meters Modbus/M-Bus) |
 | **ZIEHL** | [`Ziehl_all.csv`](en/Measurement/Ziehl/Ziehl_all.csv) | `Ziehl_STWA_Stromwandler` (STWA1/1H/1AH/2AH current transformers) |
 
-#### `en/Mechanics/` (159 items)
+#### `en/Mechanics/` (163 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](en/Mechanics/ABB/ABB_all.csv) | `UK600_Kleinverteiler` (Striebel & John UK612E3–UK660E3 flush-mount 12–60 mod.), `ComfortLine_A_Zaehlerschraenke` (A17–A47 1100 mm & A29–A49 1400 mm IP44) |
@@ -175,6 +175,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Hager** | [`Hager_all.csv`](en/Mechanics/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC flush-mount & VA12CN–VA48CN surface-mount), `mini_gamma_vector_Kleinverteiler` (mini gamma GD102N–GD110N 2–10 mod. IP30 & vector VE103L–VE312L 3–36 mod. IP65), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
 | **Hensel** | [`Hensel_all.csv`](en/Mechanics/Hensel/Hensel_all.csv) | `ENYCASE_DK_Kabelabzweigkaesten` (DK 0200–1600 G empty & DK 0202–1616 G with 5-pole terminals, 2.5–16 mm², IP66) |
 | **OBO Bettermann** | [`OBO_Bettermann_all.csv`](en/Mechanics/OBO_Bettermann/OBO_Bettermann_all.csv) | `T-Serie_Kabelabzweigkaesten` (T 40–T 350 junction boxes with plug-in seals, IP55/IP66) |
+| **Pollmann** | [`Pollmann_all.csv`](en/Mechanics/Pollmann/Pollmann_all.csv) | `Verschlussstreifen_ZA` (ZA1 220 mm / 12 mod. & ZA2 1000 mm blanking strips, white & grey) |
 | **Rittal** | [`Rittal_all.csv`](en/Mechanics/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (terminal boxes & E-Boxes IP66), `AX_Kompaktschaltschraenke` (compact enclosures 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (baying enclosures 600–1200×2000 mm IP55), `Montageplatten` (mounting plates for KX/AX/VX25) |
 | **Siemens** | [`Siemens_all.csv`](en/Mechanics/Siemens/Siemens_all.csv) | `ALPHA_SIMBOX_Schaltschraenke` (SIMBOX WP IP65 18–54 mod., ALPHA 400 wall cabinets & ALPHA 630 floor-standing cabinets) |
 | **Spelsberg** | [`Spelsberg_all.csv`](en/Mechanics/Spelsberg/Spelsberg_all.csv) | `Abox_i12_TK_Abzweigdosen` (i 12-L IP55, Abox 025–160 empty & with terminals IP65, TK PC polycarbonate terminal boxes IP66) |
@@ -280,7 +281,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.546 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.550 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -432,7 +433,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **RZB** | [`RZB_all.csv`](data/Leuchten/RZB/RZB_all.csv) | `RZB_LED_Wand_Deckenleuchten` (Flat Polymero Kreis Slim Ø300–460 mm 3000K/4000K/DALI/HF, Sidelite ECO 300 & Less is more 21) |
 | **Schuch** | [`Schuch_all.csv`](data/Leuchten/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Baureihen 161 & 162 H50 Feuchtraum-LED-Wand-/Deckenleuchten 1,2/1,5 m IP65) |
 
-#### `data/Mechanik/` (159 Artikel)
+#### `data/Mechanik/` (163 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data/Mechanik/ABB/ABB_all.csv) | `UK600_Kleinverteiler` (Striebel & John UK612E3–UK660E3 UP 12–60 PLE), `ComfortLine_A_Zaehlerschraenke` (A17–A47 1100 mm & A29–A49 1400 mm IP44) |
@@ -441,6 +442,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Hager** | [`Hager_all.csv`](data/Mechanik/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC UP & VA12CN–VA48CN AP), `mini_gamma_vector_Kleinverteiler` (mini gamma GD102N–GD110N 2–10 PLE IP30 & vector VE103L–VE312L 3–36 PLE IP65), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
 | **Hensel** | [`Hensel_all.csv`](data/Mechanik/Hensel/Hensel_all.csv) | `ENYCASE_DK_Kabelabzweigkaesten` (DK 0200–1600 G leer & DK 0202–1616 G 5-polig mit Klemmen, 2,5–16 mm², IP66) |
 | **OBO Bettermann** | [`OBO_Bettermann_all.csv`](data/Mechanik/OBO_Bettermann/OBO_Bettermann_all.csv) | `T-Serie_Kabelabzweigkaesten` (T 40–T 350 Kabelabzweigkästen mit Einsteckdichtungen, IP55/IP66) |
+| **Pollmann** | [`Pollmann_all.csv`](data/Mechanik/Pollmann/Pollmann_all.csv) | `Verschlussstreifen_ZA` (ZA1 220 mm / 12 TE & ZA2 1000 mm Verschlussstreifen, weiß & grau) |
 | **Rittal** | [`Rittal_all.csv`](data/Mechanik/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (Klemmenkästen & E-Boxen IP66), `AX_Kompaktschaltschraenke` (Kompaktschaltschränke 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (Anreih-Schaltschränke 600–1200×2000 mm IP55), `Montageplatten` (Montageplatten für KX/AX/VX25) |
 | **Siemens** | [`Siemens_all.csv`](data/Mechanik/Siemens/Siemens_all.csv) | `ALPHA_SIMBOX_Schaltschraenke` (SIMBOX WP IP65 18–54 TE, ALPHA 400 Wandverteiler & ALPHA 630 Standschränke) |
 | **Spelsberg** | [`Spelsberg_all.csv`](data/Mechanik/Spelsberg/Spelsberg_all.csv) | `Abox_i12_TK_Abzweigdosen` (i 12-L IP55, Abox 025–160 leer & mit Klemmen IP65, TK PC Polycarbonat-Leergehäuse IP66) |
