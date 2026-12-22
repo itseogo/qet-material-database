@@ -2,17 +2,17 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
 """
 Build combined QElectroTech material list CSV files (English default + optional German)
-from the single-source granular data/<Category>/<Manufacturer>/<Series>.csv files.
+from the single-source granular data-german/<Category>/<Manufacturer>/<Series>.csv files.
 
 Generates (English — default):
-  - en/<EnglishCategory>/<Manufacturer>/<Series>.csv
-  - en/<EnglishCategory>/<Manufacturer>/<Manufacturer>_all.csv
-  - en/<EnglishCategory>/<EnglishCategory>_all.csv
+  - data-english/<EnglishCategory>/<Manufacturer>/<Series>.csv
+  - data-english/<EnglishCategory>/<Manufacturer>/<Manufacturer>_all.csv
+  - data-english/<EnglishCategory>/<EnglishCategory>_all.csv
   - qet_material_list.csv
 
 Generates (German — optional):
-  - data/<Category>/<Manufacturer>/<Manufacturer>_all.csv
-  - data/<Category>/<Category>_all.csv
+  - data-german/<Category>/<Manufacturer>/<Manufacturer>_all.csv
+  - data-german/<Category>/<Category>_all.csv
   - qet_material_list_de.csv
 
 Also validates column counts (24 columns, including GTIN), GTIN-8/12/13/14 check digits,
@@ -24,8 +24,8 @@ import shutil
 import sys
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = REPO_ROOT / "data"
-EN_DIR = REPO_ROOT / "en"
+DATA_DIR = REPO_ROOT / "data-german"
+EN_DIR = REPO_ROOT / "data-english"
 
 HEADER_LINES_DE = [
     "Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN",
