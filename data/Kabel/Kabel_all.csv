@@ -186,6 +186,21 @@ TRONIC-CY (LiYCY) 7x0,5;HELU.16007;Helukabel;16007;;;1;m;;;;;Kabel;500V;;;;7,6;;
 TRONIC-CY (LiYCY) 12x0,5;HELU.16010;Helukabel;16010;;;1;m;;;;;Kabel;500V;;;;9,6;;;;12;WH,BN,GN,YE,GY,PK,BU,RD,BK,VT,GYPK,RDBU;4060892087394
 TRONIC-CY (LiYCY) 2x0,75;HELU.16026;Helukabel;16026;;;1;m;;;;;Kabel;500V;;;;6,0;;;;2;WH,BN;4060892087554
 TRONIC-CY (LiYCY) 4x0,75;HELU.16028;Helukabel;16028;;;1;m;;;;;Kabel;500V;;;;7,0;;;;4;WH,BN,GN,YE;4060892087578
+NSGAFÖU 1,8/3kV 1x1,5 kurzschlussfest;HEL.38501;Helukabel;38501;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x1,5;Kabel;1,8/3kV;;;;7,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x2,5 kurzschlussfest;HEL.38502;Helukabel;38502;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x2,5;Kabel;1,8/3kV;;;;7,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x4 kurzschlussfest;HEL.38503;Helukabel;38503;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x4;Kabel;1,8/3kV;;;;9,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x6 kurzschlussfest;HEL.38504;Helukabel;38504;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x6;Kabel;1,8/3kV;;;;9,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x10 kurzschlussfest;HEL.38505;Helukabel;38505;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x10;Kabel;1,8/3kV;;;;11,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x16 kurzschlussfest;HEL.38506;Helukabel;38506;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x16;Kabel;1,8/3kV;;;;13,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x25 kurzschlussfest;HEL.38507;Helukabel;38507;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x25;Kabel;1,8/3kV;;;;15,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x35 kurzschlussfest;HEL.38508;Helukabel;38508;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x35;Kabel;1,8/3kV;;;;16,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x50 kurzschlussfest;HEL.38509;Helukabel;38509;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x50;Kabel;1,8/3kV;;;;18,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x70 kurzschlussfest;HEL.38510;Helukabel;38510;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x70;Kabel;1,8/3kV;;;;20,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x95 kurzschlussfest;HEL.38511;Helukabel;38511;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x95;Kabel;1,8/3kV;;;;24,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x120 kurzschlussfest;HEL.38513;Helukabel;38513;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x120;Kabel;1,8/3kV;;;;26,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x150 kurzschlussfest;HEL.38514;Helukabel;38514;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x150;Kabel;1,8/3kV;;;;28,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x185 kurzschlussfest;HEL.38512;Helukabel;38512;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x185;Kabel;1,8/3kV;;;;31,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x240 kurzschlussfest;HEL.38515;Helukabel;38515;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x240;Kabel;1,8/3kV;;;;34,5;;;;1;BK;
 NYM-J 3x1,5;HELU.39056;Helukabel;39056;;;1;m;;;;;Kabel;300/500V;;;;8,9;;;;3;BN,BU,GNYE;4060892259449
 NYM-J 3x2,5;HELU.39057;Helukabel;39057;;;1;m;;;;;Kabel;300/500V;;;;10,1;;;;3;BN,BU,GNYE;4060892259456
 NYM-J 5x1,5;HELU.39066;Helukabel;39066;;;1;m;;;;;Kabel;300/500V;;;;10,3;;;;5;BN,BK,GY,BU,GNYE;4060892259548
@@ -233,6 +248,17 @@ Y-CY-JZ 12G0,5;HELU.16208;Helukabel;16208;;;1;m;;;;;Kabel;300/500V;;;;11,3;;;;12
 Y-CY-JZ 12G1,5;HELU.16278;Helukabel;16278;;;1;m;;;;;Kabel;300/500V;;;;14,8;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4060892024184
 UNITRONIC LAN 1000 Cat.7 Simplex 4x2xAWG23 S/FTP;LAPP.2170614;Lapp;2170614;;;1;m;;;;Cat.7 Simplex;Kabel;;;;;7,8;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4044773117295
 UNITRONIC LAN 1000 Cat.7A Duplex 2x(4x2xAWG23) S/FTP;LAPP.2170981;Lapp;2170981;;;1;m;;;;Cat.7A Duplex;Kabel;;;;;15,6;7,8;;;16;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN,WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4064727974149
+H05V-K 1x0,5 grün-gelb;LAPP.4510001;Lapp;4510001;;;1;m;Schaltlitze;;;H05V-K 0,5 GNYE;Kabel;300/500V;;;;2,5;;;;1;GNYE;
+H05V-K 1x0,5 schwarz;LAPP.4510011;Lapp;4510011;;;1;m;Schaltlitze;;;H05V-K 0,5 BK;Kabel;300/500V;;;;2,5;;;;1;BK;4044773397550
+H05V-K 1x0,5 blau;LAPP.4510021;Lapp;4510021;;;1;m;Schaltlitze;;;H05V-K 0,5 BU;Kabel;300/500V;;;;2,5;;;;1;BU;4044774699158
+H05V-K 1x0,75 grün-gelb;LAPP.4510002;Lapp;4510002;;;1;m;Schaltlitze;;;H05V-K 0,75 GNYE;Kabel;300/500V;;;;2,7;;;;1;GNYE;
+H05V-K 1x0,75 schwarz;LAPP.4510012;Lapp;4510012;;;1;m;Schaltlitze;;;H05V-K 0,75 BK;Kabel;300/500V;;;;2,7;;;;1;BK;
+H05V-K 1x0,75 blau;LAPP.4510022;Lapp;4510022;;;1;m;Schaltlitze;;;H05V-K 0,75 BU;Kabel;300/500V;;;;2,7;;;;1;BU;
+H05V-K 1x0,75 dunkelblau;LAPP.4510142;Lapp;4510142;;;1;m;Schaltlitze;;;H05V-K 0,75 DBU;Kabel;300/500V;;;;2,7;;;;1;BU;
+H05V-K 1x1,0 grün-gelb;LAPP.4510003;Lapp;4510003;;;1;m;Schaltlitze;;;H05V-K 1,0 GNYE;Kabel;300/500V;;;;2,8;;;;1;GNYE;
+H05V-K 1x1,0 schwarz;LAPP.4510013;Lapp;4510013;;;1;m;Schaltlitze;;;H05V-K 1,0 BK;Kabel;300/500V;;;;2,8;;;;1;BK;
+H05V-K 1x1,0 blau;LAPP.4510023;Lapp;4510023;;;1;m;Schaltlitze;;;H05V-K 1,0 BU;Kabel;300/500V;;;;2,8;;;;1;BU;
+H05V-K 1x1,0 dunkelblau;LAPP.4510143;Lapp;4510143;;;1;m;Schaltlitze;;;H05V-K 1,0 DBU;Kabel;300/500V;;;;2,8;;;;1;BU;
 H07RN-F 3G1,5;LAPP.1600103;Lapp;1600103;;;1;m;;;;;Kabel;450/750V;;;;11,0;;;;3;BN,BU,GNYE;4044773097603
 H07RN-F 3G2,5;LAPP.1600118;Lapp;1600118;;;1;m;;;;;Kabel;450/750V;;;;13,0;;;;3;BN,BU,GNYE;4044773096323
 H07RN-F 5G1,5;LAPP.16001043;Lapp;16001043;;;1;m;;;;;Kabel;450/750V;;;;13,0;;;;5;BN,BK,GY,BU,GNYE;4044773097528
@@ -254,6 +280,25 @@ H07RN-F 1x185;LAPP.1600175;Lapp;1600175;;;1;m;;;;;Kabel;450/750V;;;;27,9;;;;1;BK
 H07RN-F 1x240;LAPP.1600177;Lapp;1600177;;;1;m;;;;;Kabel;450/750V;;;;31,0;;;;1;BK;4044773093667
 H07RN-F 4G120;LAPP.16001323;Lapp;16001323;;;1;m;;;;;Kabel;450/750V;;;;53,6;;;;4;BN,BK,GY,GNYE;4044773628609
 H07RN-F 5G35;LAPP.16001363;Lapp;16001363;;;1;m;;;;;Kabel;450/750V;;;;39,5;;;;5;BN,BK,GY,BU,GNYE;4044773095470
+H07V-K 1x1,5 grün-gelb;LAPP.4520001;Lapp;4520001;;;1;m;Aderleitung;;;H07V-K 1,5 GNYE;Kabel;450/750V;;;;3,4;;;;1;GNYE;
+H07V-K 1x1,5 schwarz;LAPP.4520011;Lapp;4520011;;;1;m;Aderleitung;;;H07V-K 1,5 BK;Kabel;450/750V;;;;3,4;;;;1;BK;
+H07V-K 1x1,5 blau;LAPP.4520021;Lapp;4520021;;;1;m;Aderleitung;;;H07V-K 1,5 BU;Kabel;450/750V;;;;3,4;;;;1;BU;
+H07V-K 1x2,5 grün-gelb;LAPP.4520002;Lapp;4520002;;;1;m;Aderleitung;;;H07V-K 2,5 GNYE;Kabel;450/750V;;;;4,1;;;;1;GNYE;4044774701332
+H07V-K 1x2,5 schwarz;LAPP.4520012;Lapp;4520012;;;1;m;Aderleitung;;;H07V-K 2,5 BK;Kabel;450/750V;;;;4,1;;;;1;BK;
+H07V-K 1x2,5 blau;LAPP.4520022;Lapp;4520022;;;1;m;Aderleitung;;;H07V-K 2,5 BU;Kabel;450/750V;;;;4,1;;;;1;BU;
+H07V-K 1x4 grün-gelb;LAPP.4520003;Lapp;4520003;;;1;m;Aderleitung;;;H07V-K 4 GNYE;Kabel;450/750V;;;;4,8;;;;1;GNYE;
+H07V-K 1x4 schwarz;LAPP.4520013;Lapp;4520013;;;1;m;Aderleitung;;;H07V-K 4 BK;Kabel;450/750V;;;;4,8;;;;1;BK;
+H07V-K 1x4 blau;LAPP.4520023;Lapp;4520023;;;1;m;Aderleitung;;;H07V-K 4 BU;Kabel;450/750V;;;;4,8;;;;1;BU;
+H07V-K 1x6 grün-gelb;LAPP.4520004;Lapp;4520004;;;1;m;Aderleitung;;;H07V-K 6 GNYE;Kabel;450/750V;;;;5,3;;;;1;GNYE;
+H07V-K 1x6 schwarz;LAPP.4520014;Lapp;4520014;;;1;m;Aderleitung;;;H07V-K 6 BK;Kabel;450/750V;;;;5,3;;;;1;BK;
+H07V-K 1x6 blau;LAPP.4520024;Lapp;4520024;;;1;m;Aderleitung;;;H07V-K 6 BU;Kabel;450/750V;;;;5,3;;;;1;BU;
+H07V-K 1x10 grün-gelb;LAPP.4520005;Lapp;4520005;;;1;m;Aderleitung;;;H07V-K 10 GNYE;Kabel;450/750V;;;;6,8;;;;1;GNYE;
+H07V-K 1x10 schwarz;LAPP.4520015;Lapp;4520015;;;1;m;Aderleitung;;;H07V-K 10 BK;Kabel;450/750V;;;;6,8;;;;1;BK;
+H07V-K 1x10 blau;LAPP.4520025;Lapp;4520025;;;1;m;Aderleitung;;;H07V-K 10 BU;Kabel;450/750V;;;;6,8;;;;1;BU;
+H07V-K 1x16 grün-gelb;LAPP.4520006;Lapp;4520006;;;1;m;Aderleitung;;;H07V-K 16 GNYE;Kabel;450/750V;;;;8,1;;;;1;GNYE;
+H07V-K 1x16 schwarz;LAPP.4520016;Lapp;4520016;;;1;m;Aderleitung;;;H07V-K 16 BK;Kabel;450/750V;;;;8,1;;;;1;BK;
+H07V-K 1x16 blau;LAPP.4520026;Lapp;4520026;;;1;m;Aderleitung;;;H07V-K 16 BU;Kabel;450/750V;;;;8,1;;;;1;BU;
+H07V-K 1x25 schwarz;LAPP.4521011;Lapp;4521011;;;1;m;Aderleitung;;;H07V-K 25 BK;Kabel;450/750V;;;;10,2;;;;1;BK;
 UNITRONIC LiYCY 2x0,25;LAPP.0034402;Lapp;0034402;;;1;m;;;;;Kabel;500V;;;;4,5;;;;2;WH,BN;4044773038958
 UNITRONIC LiYCY 3x0,25;LAPP.0034403;Lapp;0034403;;;1;m;;;;;Kabel;500V;;;;4,7;;;;3;WH,BN,GN;4044773038934
 UNITRONIC LiYCY 4x0,25;LAPP.0034404;Lapp;0034404;;;1;m;;;;;Kabel;500V;;;;5,0;;;;4;WH,BN,GN,YE;4044773038910
@@ -267,6 +312,21 @@ UNITRONIC LiYCY 7x0,5;LAPP.0034607;Lapp;0034607;;;1;m;;;;;Kabel;500V;;;;7,6;;;;7
 UNITRONIC LiYCY 12x0,5;LAPP.0034612;Lapp;0034612;;;1;m;;;;;Kabel;500V;;;;9,6;;;;12;WH,BN,GN,YE,GY,PK,BU,RD,BK,VT,GYPK,RDBU;4044773036374
 UNITRONIC LiYCY 2x0,75;LAPP.0034702;Lapp;0034702;;;1;m;;;;;Kabel;500V;;;;6,0;;;;2;WH,BN;4044773036091
 UNITRONIC LiYCY 4x0,75;LAPP.0034704;Lapp;0034704;;;1;m;;;;;Kabel;500V;;;;7,0;;;;4;WH,BN,GN,YE;4044773036053
+NSGAFÖU 1,8/3kV 1x1,5 kurzschlussfest;LAPP.1600300;Lapp;1600300;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x1,5;Kabel;1,8/3kV;;;;7,0;;;;1;BK;4044774649788
+NSGAFÖU 1,8/3kV 1x2,5 kurzschlussfest;LAPP.1600301;Lapp;1600301;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x2,5;Kabel;1,8/3kV;;;;7,5;;;;1;BK;4044774649795
+NSGAFÖU 1,8/3kV 1x4 kurzschlussfest;LAPP.1600302;Lapp;1600302;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x4;Kabel;1,8/3kV;;;;9,0;;;;1;BK;4044774650005
+NSGAFÖU 1,8/3kV 1x6 kurzschlussfest;LAPP.1600303;Lapp;1600303;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x6;Kabel;1,8/3kV;;;;9,5;;;;1;BK;4044774650012
+NSGAFÖU 1,8/3kV 1x10 kurzschlussfest;LAPP.1600304;Lapp;1600304;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x10;Kabel;1,8/3kV;;;;11,0;;;;1;BK;4044773090987
+NSGAFÖU 1,8/3kV 1x16 kurzschlussfest;LAPP.1600305;Lapp;1600305;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x16;Kabel;1,8/3kV;;;;13,0;;;;1;BK;4044774650029
+NSGAFÖU 1,8/3kV 1x25 kurzschlussfest;LAPP.1600306;Lapp;1600306;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x25;Kabel;1,8/3kV;;;;15,0;;;;1;BK;4044774650036
+NSGAFÖU 1,8/3kV 1x35 kurzschlussfest;LAPP.1600307;Lapp;1600307;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x35;Kabel;1,8/3kV;;;;16,5;;;;1;BK;4044774650043
+NSGAFÖU 1,8/3kV 1x50 kurzschlussfest;LAPP.1600308;Lapp;1600308;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x50;Kabel;1,8/3kV;;;;18,0;;;;1;BK;4044774650050
+NSGAFÖU 1,8/3kV 1x70 kurzschlussfest;LAPP.1600309;Lapp;1600309;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x70;Kabel;1,8/3kV;;;;20,5;;;;1;BK;4044774650067
+NSGAFÖU 1,8/3kV 1x95 kurzschlussfest;LAPP.1600310;Lapp;1600310;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x95;Kabel;1,8/3kV;;;;24,0;;;;1;BK;4044774650074
+NSGAFÖU 1,8/3kV 1x120 kurzschlussfest;LAPP.1600311;Lapp;1600311;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x120;Kabel;1,8/3kV;;;;26,0;;;;1;BK;4044774650227
+NSGAFÖU 1,8/3kV 1x150 kurzschlussfest;LAPP.1600312;Lapp;1600312;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x150;Kabel;1,8/3kV;;;;28,0;;;;1;BK;4044774650234
+NSGAFÖU 1,8/3kV 1x185 kurzschlussfest;LAPP.1600313;Lapp;1600313;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x185;Kabel;1,8/3kV;;;;31,0;;;;1;BK;4044774650241
+NSGAFÖU 1,8/3kV 1x240 kurzschlussfest;LAPP.1600314;Lapp;1600314;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x240;Kabel;1,8/3kV;;;;34,5;;;;1;BK;4044774650258
 NYM-J 3x1,5;LAPP.16000003;Lapp;16000003;;;1;m;;;;;Kabel;300/500V;;;;8,9;;;;3;BN,BU,GNYE;4044773100228
 NYM-J 3x2,5;LAPP.16000213;Lapp;16000213;;;1;m;;;;;Kabel;300/500V;;;;10,1;;;;3;BN,BU,GNYE;4044773099140
 NYM-J 3x4;LAPP.16010223;Lapp;16010223;;;1;m;;;;;Kabel;300/500V;;;;11,6;;;;3;BN,BU,GNYE;4044773088755
