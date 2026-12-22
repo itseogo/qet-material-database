@@ -159,7 +159,8 @@ def translate_row_to_en(row: str, source_path: Path) -> str:
 
 def write_csv(path: Path, rows: list[str], header_lines: list[str]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text("\n".join(header_lines + rows) + "\n", encoding="utf-8")
+    with path.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write("\n".join(header_lines + rows) + "\n")
 
 
 def slugify_manufacturer(name: str) -> str:
