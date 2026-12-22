@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,706 items, English categories):**
+> **Direct download – complete database (all 2,847 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -249,7 +249,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Theben** | [`Theben_all.csv`](en/Relays_Contactors/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` staircase timers, `TR 610`/`612 top3` & `SELEKTA 170 top3` digital/astro time switches) |
 | **Wago** | [`Wago_all.csv`](en/Relays_Contactors/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Series 788 2 CO & Series 858 4 CO, 24 V & 230 V, with & without manual override) |
 
-#### `en/Protection_Devices/` (573 items)
+#### `en/Protection_Devices/` (714 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](en/Protection_Devices/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Type A 30/300 mA & DS201 RCBO), `Motorschutzschalter_MS132` (MS132-0.63 to MS132-32), `SLS-Schalter_S751` (S751/3 40 mm busbar & S751/3DR DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `Lastumschalter_OT` (OT16F4C–OT125F4C 4-pole manual change-over switches), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
@@ -262,7 +262,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Protection_Devices/Phoenix_Contact/Phoenix_Contact_all.csv) | `Ueberspannungsschutz_SEC` (FLT-SEC-P Type 1+2, VAL-SEC Type 2 TN-S/TT/TN-C & PLT-SEC Type 3 SPDs with FM), `CBM_CBMC_Elektronische_Schutzschalter` (CBMC E4 1–4 A/1–10 A & CBM E4/E8 0.5–10 A 24 V DC electronic circuit breakers) |
 | **Rittal** | [`Rittal_all.csv`](en/Protection_Devices/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 for 60 mm busbar) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Protection_Devices/Schneider_Electric/Schneider_Electric_all.csv) | `Acti9_LS_FI` (iC60N 1P/3P B10–C32 6 kA & iID 2P/4P 40 A 30 mA Type A RCCB), `Motorschutzschalter_TeSys_GV2_GV3` (GV2ME05–GV2ME32 & GV3P40–GV3P65) |
-| **Siemens** | [`Siemens_all.csv`](en/Protection_Devices/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Type A 30/300 mA & 5SU1/5SV1 RCBO), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1/3VA2 MCCB 100–630 A), `Netz_Not_Umschalter_3KC` (3KC0 manual 63–400 A 3p/4p & 3KC6 automatic transfer switches 63–160 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 panel & 60 mm busbar), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 gauge pieces), `SITOP_PSE200U_SEL1200_SEL1400` (24 V DC 4-/8-channel electronic selectivity modules) |
+| **Siemens** | [`Siemens_all.csv`](en/Protection_Devices/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Type A 30/300 mA & 5SU1/5SV1 RCBO), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1/3VA2 MCCB 100–630 A), `Netz_Not_Umschalter_3KC` (3KC0 manual 63–400 A 3p/4p & 3KC6 automatic transfer switches 63–160 A), `MINIZED_NEOZED_5SG_Lasttrennschalter` (5SG76 D01, 5SG71 D02, 5SG72 60 mm busbar switch-disconnectors, 5SG1/5SG5/5SG6 NEOZED bases & 5TT3170 monitor), `NH_Lasttrennschalter_3NP1` (NH00–NH3 panel & 60 mm busbar), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01–D03 gG 2–100 A & 5SH5 gauge pieces), `DIAZED_Sicherungen_Sockel` (5SF bases, 5SB/5SC DII–DIV gG 2–100 A & 5SH3 gauge screws), `Zylindersicherungen_3NW` (3NW7 holders & 3NW6 gG / 3NW8 aM cylindrical fuses), `SITOP_PSE200U_SEL1200_SEL1400` (24 V DC 4-/8-channel electronic selectivity modules) |
 | **Wago** | [`Wago_all.csv`](en/Protection_Devices/Wago/Wago_all.csv) | `EPSITRON_787_Elektronische_Schutzschalter` (787-1662/1664/1668 2-/4-/8-channel & 787-2861 1-channel 24 V DC electronic circuit breakers) |
 | **ZIEHL** | [`Ziehl_all.csv`](en/Protection_Devices/Ziehl/Ziehl_all.csv) | `Ziehl_NA_Schutz_PAVE` (UFR1001E grid & plant protection VDE-AR-N 4105, EFR4001IP/4002IP PAV,E controllers & ER6 frame) |
 
@@ -297,7 +297,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.706 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.847 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -536,7 +536,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Theben** | [`Theben_all.csv`](data/Relais_Schuetze/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` Treppenlicht, `TR 610`/`612 top3` & `SELEKTA 170 top3` Digital-/Astro-Zeitschaltuhren) |
 | **Wago** | [`Wago_all.csv`](data/Relais_Schuetze/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Serie 788 2 Wechsler & Serie 858 4 Wechsler, 24 V & 230 V, mit & ohne Handbedienung) |
 
-#### `data/Schutzeinrichtungen/` (573 Artikel)
+#### `data/Schutzeinrichtungen/` (714 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data/Schutzeinrichtungen/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Typ A 30/300 mA & DS201 FI/LS), `Motorschutzschalter_MS132` (MS132-0.63 bis MS132-32), `SLS-Schalter_S751` (S751/3 40 mm Sammelschiene & S751/3DR Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `Lastumschalter_OT` (OT16F4C–OT125F4C 4-polige Hand-Lastumschalter), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
@@ -549,7 +549,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Schutzeinrichtungen/Phoenix_Contact/Phoenix_Contact_all.csv) | `Ueberspannungsschutz_SEC` (FLT-SEC-P Typ 1+2, VAL-SEC Typ 2 TN-S/TT/TN-C & PLT-SEC Typ 3 Ableiter mit FM), `CBM_CBMC_Elektronische_Schutzschalter` (CBMC E4 1–4 A/1–10 A & CBM E4/E8 0,5–10 A elektronische 24 V DC Schutzschalter) |
 | **Rittal** | [`Rittal_all.csv`](data/Schutzeinrichtungen/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 für 60 mm Sammelschiene) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Schutzeinrichtungen/Schneider_Electric/Schneider_Electric_all.csv) | `Acti9_LS_FI` (iC60N 1p/3p B10–C32 6 kA & iID 2p/4p 40 A 30 mA Typ A FI), `Motorschutzschalter_TeSys_GV2_GV3` (GV2ME05–GV2ME32 & GV3P40–GV3P65) |
-| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtungen/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Typ A 30/300 mA & 5SU1/5SV1 FI/LS), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1/3VA2 Kompaktleistungsschalter 100–630 A), `Netz_Not_Umschalter_3KC` (3KC0 manuell 63–400 A 3p/4p & 3KC6 automatische Netzumschalter 63–160 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 Montageplatte & 60 mm Sammelschiene), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 Passhülsen), `SITOP_PSE200U_SEL1200_SEL1400` (24 V DC 4-/8-kanalige elektronische Selektivitätsmodule) |
+| **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtungen/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Typ A 30/300 mA & 5SU1/5SV1 FI/LS), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1/3VA2 Kompaktleistungsschalter 100–630 A), `Netz_Not_Umschalter_3KC` (3KC0 manuell 63–400 A 3p/4p & 3KC6 automatische Netzumschalter 63–160 A), `MINIZED_NEOZED_5SG_Lasttrennschalter` (5SG76 D01, 5SG71 D02, 5SG72 60 mm Reiter-Lasttrennschalter, 5SG1/5SG5/5SG6 NEOZED-Sockel & 5TT3170 Überwachung), `NH_Lasttrennschalter_3NP1` (NH00–NH3 Montageplatte & 60 mm Sammelschiene), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01–D03 gG 2–100 A & 5SH5 Passhülsen), `DIAZED_Sicherungen_Sockel` (5SF Sockel, 5SB/5SC DII–DIV gG 2–100 A & 5SH3 Passschrauben), `Zylindersicherungen_3NW` (3NW7 Halter & 3NW6 gG / 3NW8 aM Zylindersicherungen), `SITOP_PSE200U_SEL1200_SEL1400` (24 V DC 4-/8-kanalige elektronische Selektivitätsmodule) |
 | **Wago** | [`Wago_all.csv`](data/Schutzeinrichtungen/Wago/Wago_all.csv) | `EPSITRON_787_Elektronische_Schutzschalter` (787-1662/1664/1668 2-/4-/8-kanalig & 787-2861 1-kanalig 24 V DC elektronische Schutzschalter) |
 | **ZIEHL** | [`Ziehl_all.csv`](data/Schutzeinrichtungen/Ziehl/Ziehl_all.csv) | `Ziehl_NA_Schutz_PAVE` (UFR1001E Zentraler NA-Schutz VDE-AR-N 4105, EFR4001IP/4002IP PAV,E-Regler & ER6 Einbaurahmen) |
 

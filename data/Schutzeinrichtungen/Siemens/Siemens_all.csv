@@ -1,5 +1,35 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Siemens DIAZED Sicherungssockel DII E27 1-polig 25A 500V Formstoff Rahmenklemme;SIE.5SF1060;Siemens;5SF1060;;;1;stk;DIAZED-Sicherungssockel;;;5SF1060;Schutzeinrichtungen;500V AC;25A;;;;;;;;;
+Siemens DIAZED Sicherungssockel DII E27 3-polig 25A 500V Formstoff Rahmenklemme;SIE.5SF5068;Siemens;5SF5068;;;1;stk;DIAZED-Sicherungssockel;;;5SF5068;Schutzeinrichtungen;500V AC;25A;;;;;;;;;
+Siemens DIAZED Sicherungssockel DIII E33 1-polig 63A 500V Formstoff Rahmenklemme;SIE.5SF1260;Siemens;5SF1260;;;1;stk;DIAZED-Sicherungssockel;;;5SF1260;Schutzeinrichtungen;500V AC;63A;;;;;;;;;
+Siemens DIAZED Sicherungssockel DIII E33 3-polig 63A 500V Formstoff Rahmenklemme;SIE.5SF5268;Siemens;5SF5268;;;1;stk;DIAZED-Sicherungssockel;;;5SF5268;Schutzeinrichtungen;500V AC;63A;;;;;;;;;
+Siemens DIAZED Schraubkappe DII E27 Formstoff mit Prüfloch 500V;SIE.5SH1221;Siemens;5SH1221;;;1;stk;DIAZED-Schraubkappe;;;5SH1221;Schutzeinrichtungen;500V AC;25A;;;;;;;;;
+Siemens DIAZED Schraubkappe DIII E33 Formstoff mit Prüfloch 500V;SIE.5SH1231;Siemens;5SH1231;;;1;stk;DIAZED-Schraubkappe;;;5SH1231;Schutzeinrichtungen;500V AC;63A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 2A rosa 500V AC;SIE.5SB211;Siemens;5SB211;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB211;Schutzeinrichtungen;500V AC;2A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 4A braun 500V AC;SIE.5SB221;Siemens;5SB221;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB221;Schutzeinrichtungen;500V AC;4A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 6A grün 500V AC;SIE.5SB231;Siemens;5SB231;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB231;Schutzeinrichtungen;500V AC;6A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 10A rot 500V AC;SIE.5SB251;Siemens;5SB251;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB251;Schutzeinrichtungen;500V AC;10A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 16A grau 500V AC;SIE.5SB2611;Siemens;5SB2611;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB2611;Schutzeinrichtungen;500V AC;16A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 20A blau 500V AC;SIE.5SB2711;Siemens;5SB2711;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB2711;Schutzeinrichtungen;500V AC;20A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 25A gelb 500V AC;SIE.5SB2811;Siemens;5SB2811;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB2811;Schutzeinrichtungen;500V AC;25A;;;;;;;;;
+Siemens DIAZED DIII Sicherungseinsatz gG 32A violett 500V AC;SIE.5SB4011;Siemens;5SB4011;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB4011;Schutzeinrichtungen;500V AC;32A;;;;;;;;;
+Siemens DIAZED DIII Sicherungseinsatz gG 35A schwarz 500V AC;SIE.5SB4111;Siemens;5SB4111;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB4111;Schutzeinrichtungen;500V AC;35A;;;;;;;;;
+Siemens DIAZED DIII Sicherungseinsatz gG 50A weiß 500V AC;SIE.5SB4211;Siemens;5SB4211;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB4211;Schutzeinrichtungen;500V AC;50A;;;;;;;;;
+Siemens DIAZED DIII Sicherungseinsatz gG 63A kupfer 500V AC;SIE.5SB4311;Siemens;5SB4311;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB4311;Schutzeinrichtungen;500V AC;63A;;;;;;;;;
+Siemens DIAZED DIV Sicherungseinsatz gG 80A silber 500V AC;SIE.5SC211;Siemens;5SC211;;;1;stk;DIAZED-Sicherungseinsatz;;;5SC211;Schutzeinrichtungen;500V AC;80A;;;;;;;;;
+Siemens DIAZED DIV Sicherungseinsatz gG 100A rot 500V AC;SIE.5SC221;Siemens;5SC221;;;1;stk;DIAZED-Sicherungseinsatz;;;5SC221;Schutzeinrichtungen;500V AC;100A;;;;;;;;;
+Siemens DIAZED DII Passschraube 2A rosa;SIE.5SH310;Siemens;5SH310;;;1;stk;DIAZED-Passschraube;;;5SH310;Schutzeinrichtungen;500V AC;2A;;;;;;;;;
+Siemens DIAZED DII Passschraube 4A braun;SIE.5SH311;Siemens;5SH311;;;1;stk;DIAZED-Passschraube;;;5SH311;Schutzeinrichtungen;500V AC;4A;;;;;;;;;
+Siemens DIAZED DII Passschraube 6A grün;SIE.5SH312;Siemens;5SH312;;;1;stk;DIAZED-Passschraube;;;5SH312;Schutzeinrichtungen;500V AC;6A;;;;;;;;;
+Siemens DIAZED DII Passschraube 10A rot;SIE.5SH313;Siemens;5SH313;;;1;stk;DIAZED-Passschraube;;;5SH313;Schutzeinrichtungen;500V AC;10A;;;;;;;;;
+Siemens DIAZED DII Passschraube 16A grau;SIE.5SH314;Siemens;5SH314;;;1;stk;DIAZED-Passschraube;;;5SH314;Schutzeinrichtungen;500V AC;16A;;;;;;;;;
+Siemens DIAZED DII Passschraube 20A blau;SIE.5SH315;Siemens;5SH315;;;1;stk;DIAZED-Passschraube;;;5SH315;Schutzeinrichtungen;500V AC;20A;;;;;;;;;
+Siemens DIAZED DII Passschraube 25A gelb;SIE.5SH316;Siemens;5SH316;;;1;stk;DIAZED-Passschraube;;;5SH316;Schutzeinrichtungen;500V AC;25A;;;;;;;;;
+Siemens DIAZED DIII Passschraube 32A violett;SIE.5SH327;Siemens;5SH327;;;1;stk;DIAZED-Passschraube;;;5SH327;Schutzeinrichtungen;500V AC;32A;;;;;;;;;
+Siemens DIAZED DIII Passschraube 35A schwarz;SIE.5SH317;Siemens;5SH317;;;1;stk;DIAZED-Passschraube;;;5SH317;Schutzeinrichtungen;500V AC;35A;;;;;;;;;
+Siemens DIAZED DIII Passschraube 50A weiß;SIE.5SH318;Siemens;5SH318;;;1;stk;DIAZED-Passschraube;;;5SH318;Schutzeinrichtungen;500V AC;50A;;;;;;;;;
+Siemens DIAZED DIII Passschraube 63A kupfer;SIE.5SH320;Siemens;5SH320;;;1;stk;DIAZED-Passschraube;;;5SH320;Schutzeinrichtungen;500V AC;63A;;;;;;;;;
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 25A 30mA;SIE.5SV3312-6;Siemens;5SV3312-6;;;1;stk;FI-Schalter;;;5SV3312-6;Schutzeinrichtungen;230V AC;25A;;;36;90;70;;;;4001869429632
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 40A 30mA;SIE.5SV3314-6;Siemens;5SV3314-6;;;1;stk;FI-Schalter;;;5SV3314-6;Schutzeinrichtungen;230V AC;40A;;;36;90;70;;;;4001869429649
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 25A 30mA;SIE.5SV3342-6;Siemens;5SV3342-6;;;1;stk;FI-Schalter;;;5SV3342-6;Schutzeinrichtungen;400V AC;25A;;;72;90;70;;;;4001869427768
@@ -89,6 +119,50 @@ Leitungsschutzschalter 5SY4, 32A, 3p, C, 10kA;SIE.5SY4332-7;Siemens;5SY4332-7;;S
 Leitungsschutzschalter 5SY4, 40A, 3p, C, 10kA;SIE.5SY4340-7;Siemens;5SY4340-7;;Siemens;1;stk;;;;5SY4340-7;Schutzeinrichtungen;400 V;40 A;;;54;90;76;;;;4001869181998
 Leitungsschutzschalter 5SY4, 50A, 3p, C, 10kA;SIE.5SY4350-7;Siemens;5SY4350-7;;Siemens;1;stk;;;;5SY4350-7;Schutzeinrichtungen;400 V;50 A;;;54;90;76;;;;4001869182001
 Leitungsschutzschalter 5SY4, 63A, 3p, C, 10kA;SIE.5SY4363-7;Siemens;5SY4363-7;;Siemens;1;stk;;;;5SY4363-7;Schutzeinrichtungen;400 V;63 A;;;54;90;76;;;;4001869182018
+Siemens SENTRON 5SG7611-0KK06 MINIZED Sicherungslasttrennschalter D01 1-polig 6A 1TE;SIE.5SG7611-0KK06;Siemens;5SG7611-0KK06;;;1;stk;Sicherungslasttrennschalter;;;5SG7611-0KK06;Schutzeinrichtungen;230/400V AC;6A;;;18;;;;;;
+Siemens SENTRON 5SG7631-0KK06 MINIZED Sicherungslasttrennschalter D01 3-polig 6A 3TE;SIE.5SG7631-0KK06;Siemens;5SG7631-0KK06;;;1;stk;Sicherungslasttrennschalter;;;5SG7631-0KK06;Schutzeinrichtungen;400V AC;6A;;;54;;;;;;
+Siemens SENTRON 5SG7611-0KK10 MINIZED Sicherungslasttrennschalter D01 1-polig 10A 1TE;SIE.5SG7611-0KK10;Siemens;5SG7611-0KK10;;;1;stk;Sicherungslasttrennschalter;;;5SG7611-0KK10;Schutzeinrichtungen;230/400V AC;10A;;;18;;;;;;
+Siemens SENTRON 5SG7631-0KK10 MINIZED Sicherungslasttrennschalter D01 3-polig 10A 3TE;SIE.5SG7631-0KK10;Siemens;5SG7631-0KK10;;;1;stk;Sicherungslasttrennschalter;;;5SG7631-0KK10;Schutzeinrichtungen;400V AC;10A;;;54;;;;;;
+Siemens SENTRON 5SG7611-0KK16 MINIZED Sicherungslasttrennschalter D01 1-polig 16A 1TE;SIE.5SG7611-0KK16;Siemens;5SG7611-0KK16;;;1;stk;Sicherungslasttrennschalter;;;5SG7611-0KK16;Schutzeinrichtungen;230/400V AC;16A;;;18;;;;;;
+Siemens SENTRON 5SG7651-0KK16 MINIZED Sicherungslasttrennschalter D01 1P+N 16A 2TE;SIE.5SG7651-0KK16;Siemens;5SG7651-0KK16;;;1;stk;Sicherungslasttrennschalter;;;5SG7651-0KK16;Schutzeinrichtungen;230/400V AC;16A;;;36;;;;;;
+Siemens SENTRON 5SG7621-0KK16 MINIZED Sicherungslasttrennschalter D01 2-polig 16A 2TE;SIE.5SG7621-0KK16;Siemens;5SG7621-0KK16;;;1;stk;Sicherungslasttrennschalter;;;5SG7621-0KK16;Schutzeinrichtungen;400V AC;16A;;;36;;;;;;
+Siemens SENTRON 5SG7631-0KK16 MINIZED Sicherungslasttrennschalter D01 3-polig 16A 3TE;SIE.5SG7631-0KK16;Siemens;5SG7631-0KK16;;;1;stk;Sicherungslasttrennschalter;;;5SG7631-0KK16;Schutzeinrichtungen;400V AC;16A;;;54;;;;;;
+Siemens SENTRON 5SG7661-0KK16 MINIZED Sicherungslasttrennschalter D01 3P+N 16A 4TE;SIE.5SG7661-0KK16;Siemens;5SG7661-0KK16;;;1;stk;Sicherungslasttrennschalter;;;5SG7661-0KK16;Schutzeinrichtungen;400V AC;16A;;;72;;;;;;
+Siemens SENTRON 5SG7113 MINIZED Lasttrennschalter mit Sicherungen D02 1-polig 63A 1,5TE;SIE.5SG7113;Siemens;5SG7113;;;1;stk;Lasttrennschalter mit Sicherungen;;;5SG7113;Schutzeinrichtungen;230/400V AC;63A;;;27;;;;;;
+Siemens SENTRON 5SG7153 MINIZED Lasttrennschalter mit Sicherungen D02 1P+N 63A 3TE;SIE.5SG7153;Siemens;5SG7153;;;1;stk;Lasttrennschalter mit Sicherungen;;;5SG7153;Schutzeinrichtungen;230/400V AC;63A;;;54;;;;;;
+Siemens SENTRON 5SG7123 MINIZED Lasttrennschalter mit Sicherungen D02 2-polig 63A 3TE;SIE.5SG7123;Siemens;5SG7123;;;1;stk;Lasttrennschalter mit Sicherungen;;;5SG7123;Schutzeinrichtungen;400V AC;63A;;;54;;;;;;
+Siemens SENTRON 5SG7133 MINIZED Lasttrennschalter mit Sicherungen D02 3-polig 63A 4,5TE;SIE.5SG7133;Siemens;5SG7133;;;1;stk;Lasttrennschalter mit Sicherungen;;;5SG7133;Schutzeinrichtungen;400V AC;63A;;;81;;;;;;
+Siemens SENTRON 5SG7163 MINIZED Lasttrennschalter mit Sicherungen D02 3P+N 63A 6TE;SIE.5SG7163;Siemens;5SG7163;;;1;stk;Lasttrennschalter mit Sicherungen;;;5SG7163;Schutzeinrichtungen;400V AC;63A;;;108;;;;;;
+Siemens SENTRON 5SG7133-8BA25 MINIZED Lasttrennschalter mit Sicherungen D02 3-polig 25A 4,5TE AT;SIE.5SG7133-8BA25;Siemens;5SG7133-8BA25;;;1;stk;Lasttrennschalter mit Sicherungen;;;5SG7133-8BA25;Schutzeinrichtungen;400V AC;25A;;;81;;;;;;
+Siemens SENTRON 5SG7133-8BA35 MINIZED Lasttrennschalter mit Sicherungen D02 3-polig 35A 4,5TE AT;SIE.5SG7133-8BA35;Siemens;5SG7133-8BA35;;;1;stk;Lasttrennschalter mit Sicherungen;;;5SG7133-8BA35;Schutzeinrichtungen;400V AC;35A;;;81;;;;;;
+Siemens SENTRON 5SG7133-8BA50 MINIZED Lasttrennschalter mit Sicherungen D02 3-polig 50A 4,5TE AT;SIE.5SG7133-8BA50;Siemens;5SG7133-8BA50;;;1;stk;Lasttrennschalter mit Sicherungen;;;5SG7133-8BA50;Schutzeinrichtungen;400V AC;50A;;;81;;;;;;
+Siemens SENTRON 5SG7230 NEOZED Reiter-Lasttrennschalter D02 3-polig 63A 60mm Sammelschiene 1,5TE;SIE.5SG7230;Siemens;5SG7230;;;1;stk;Reiter-Lasttrennschalter;;;5SG7230;Schutzeinrichtungen;400V AC;63A;;;27;;;;;;
+Siemens SENTRON 5SG7234-1 NEOZED Reiter-Lasttrennschalter D02 3-polig 63A 60mm Sammelschiene ohne LED 1,5TE;SIE.5SG7234-1;Siemens;5SG7234-1;;;1;stk;Reiter-Lasttrennschalter;;;5SG7234-1;Schutzeinrichtungen;400V AC;63A;;;27;;;;;;
+Siemens SENTRON 5SG7234-2 NEOZED Reiter-Lasttrennschalter D02 3-polig 63A 60mm Sammelschiene mit LED 1,5TE;SIE.5SG7234-2;Siemens;5SG7234-2;;;1;stk;Reiter-Lasttrennschalter;;;5SG7234-2;Schutzeinrichtungen;400V AC;63A;;;27;;;;;;
+Siemens SENTRON 5SG1301 NEOZED Komfortsockel D01 1-polig 16A Formstoff;SIE.5SG1301;Siemens;5SG1301;;;1;stk;NEOZED-Sicherungssockel;;;5SG1301;Schutzeinrichtungen;400V AC;16A;;;;;;;;;
+Siemens SENTRON 5SG5301 NEOZED Komfortsockel D01 3-polig 16A Formstoff;SIE.5SG5301;Siemens;5SG5301;;;1;stk;NEOZED-Sicherungssockel;;;5SG5301;Schutzeinrichtungen;400V AC;16A;;;;;;;;;
+Siemens SENTRON 5SG1302 NEOZED Sicherungssockel D01 1-polig 16A Formstoff ohne LED;SIE.5SG1302;Siemens;5SG1302;;;1;stk;NEOZED-Sicherungssockel;;;5SG1302;Schutzeinrichtungen;400V AC;16A;;;;;;;;;
+Siemens SENTRON 5SG5302 NEOZED Sicherungssockel D01 3-polig 16A Formstoff ohne LED;SIE.5SG5302;Siemens;5SG5302;;;1;stk;NEOZED-Sicherungssockel;;;5SG5302;Schutzeinrichtungen;400V AC;16A;;;;;;;;;
+Siemens SENTRON 5SG1302-1 NEOZED Sicherungssockel D01 1-polig 16A Formstoff mit LED;SIE.5SG1302-1;Siemens;5SG1302-1;;;1;stk;NEOZED-Sicherungssockel;;;5SG1302-1;Schutzeinrichtungen;400V AC;16A;;;;;;;;;
+Siemens SENTRON 5SG5302-1 NEOZED Sicherungssockel D01 3-polig 16A Formstoff mit LED;SIE.5SG5302-1;Siemens;5SG5302-1;;;1;stk;NEOZED-Sicherungssockel;;;5SG5302-1;Schutzeinrichtungen;400V AC;16A;;;;;;;;;
+Siemens SENTRON 5SG1701 NEOZED Komfortsockel D02 1-polig 63A Formstoff;SIE.5SG1701;Siemens;5SG1701;;;1;stk;NEOZED-Sicherungssockel;;;5SG1701;Schutzeinrichtungen;400V AC;63A;;;;;;;;;
+Siemens SENTRON 5SG5701 NEOZED Komfortsockel D02 3-polig 63A Formstoff;SIE.5SG5701;Siemens;5SG5701;;;1;stk;NEOZED-Sicherungssockel;;;5SG5701;Schutzeinrichtungen;400V AC;63A;;;;;;;;;
+Siemens SENTRON 5SG1702 NEOZED Sicherungssockel D02 1-polig 63A Formstoff ohne LED;SIE.5SG1702;Siemens;5SG1702;;;1;stk;NEOZED-Sicherungssockel;;;5SG1702;Schutzeinrichtungen;400V AC;63A;;;;;;;;;
+Siemens SENTRON 5SG5702 NEOZED Sicherungssockel D02 3-polig 63A Formstoff ohne LED;SIE.5SG5702;Siemens;5SG5702;;;1;stk;NEOZED-Sicherungssockel;;;5SG5702;Schutzeinrichtungen;400V AC;63A;;;;;;;;;
+Siemens SENTRON 5SG1702-1 NEOZED Sicherungssockel D02 1-polig 63A Formstoff mit LED;SIE.5SG1702-1;Siemens;5SG1702-1;;;1;stk;NEOZED-Sicherungssockel;;;5SG1702-1;Schutzeinrichtungen;400V AC;63A;;;;;;;;;
+Siemens SENTRON 5SG5702-1 NEOZED Sicherungssockel D02 3-polig 63A Formstoff mit LED;SIE.5SG5702-1;Siemens;5SG5702-1;;;1;stk;NEOZED-Sicherungssockel;;;5SG5702-1;Schutzeinrichtungen;400V AC;63A;;;;;;;;;
+Siemens SENTRON 5SG1812 NEOZED Sicherungssockel D03 1-polig 100A Keramik;SIE.5SG1812;Siemens;5SG1812;;;1;stk;NEOZED-Sicherungssockel;;;5SG1812;Schutzeinrichtungen;400V AC;100A;;;;;;;;;
+Siemens SENTRON 5SG6202 NEOZED Reitersockel D02 3-polig 63A 60mm Sammelschiene Standard 1,5TE;SIE.5SG6202;Siemens;5SG6202;;;1;stk;NEOZED-Reitersockel;;;5SG6202;Schutzeinrichtungen;400V AC;63A;;;27;;;;;;
+Siemens SENTRON 5SG6206 NEOZED Reitersockel D02 3-polig 63A 60mm Sammelschiene Berührungsschutz 1,5TE;SIE.5SG6206;Siemens;5SG6206;;;1;stk;NEOZED-Reitersockel;;;5SG6206;Schutzeinrichtungen;400V AC;63A;;;27;;;;;;
+Siemens SENTRON 5SG6207 NEOZED Reitersockel D02 3-polig 63A 60mm Sammelschiene Berührungsschutz 2TE;SIE.5SG6207;Siemens;5SG6207;;;1;stk;NEOZED-Reitersockel;;;5SG6207;Schutzeinrichtungen;400V AC;63A;;;36;;;;;;
+Siemens SENTRON 5SG6208 NEOZED Reitersockel D02 3-polig 63A 60mm Kompaktsammelschiene 2TE;SIE.5SG6208;Siemens;5SG6208;;;1;stk;NEOZED-Reitersockel;;;5SG6208;Schutzeinrichtungen;400V AC;63A;;;36;;;;;;
+Siemens SENTRON 5SH5527 Reduzierstück D01 für MINIZED D02 / Reiter-Lasttrennschalter;SIE.5SH5527;Siemens;5SH5527;;;1;stk;Zubehör Lasttrennschalter;;;5SH5527;Schutzeinrichtungen;400V AC;16A;;;;;;;;;
+Siemens SENTRON 5SH5525 Hilfsschalter 1W 0,5TE für Reiter-Lasttrennschalter 5SG7230;SIE.5SH5525;Siemens;5SH5525;;;1;stk;Hilfsschalter;;;5SH5525;Schutzeinrichtungen;230V AC;;;;9;;;;;;
+Siemens SENTRON 5SH5526 Seitenmodul 0,5TE für Reiter-Lasttrennschalter 5SG7230;SIE.5SH5526;Siemens;5SH5526;;;1;stk;Zubehör Lasttrennschalter;;;5SH5526;Schutzeinrichtungen;;;;;9;;;;;;
+Siemens SENTRON 5SH5533 Seitenmodul 0,5TE für Reiter-Lasttrennschalter 5SG7234;SIE.5SH5533;Siemens;5SH5533;;;1;stk;Zubehör Lasttrennschalter;;;5SH5533;Schutzeinrichtungen;;;;;9;;;;;;
+Siemens SENTRON 5TT3170 Elektronische Sicherungsüberwachung 3AC 380-415V 230V 4A;SIE.5TT3170;Siemens;5TT3170;;;1;stk;Sicherungsüberwachung;;;5TT3170;Schutzeinrichtungen;400V AC;4A;;;;;;;;;
+Siemens SENTRON 5SH4116 NEOZED Schraubkappe D01 Formstoff mit Prüfloch;SIE.5SH4116;Siemens;5SH4116;;;1;stk;NEOZED-Schraubkappe;;;5SH4116;Schutzeinrichtungen;400V AC;16A;;;;;;;;;
+Siemens SENTRON 5SH4163 NEOZED Schraubkappe D02 Formstoff mit Prüfloch;SIE.5SH4163;Siemens;5SH4163;;;1;stk;NEOZED-Schraubkappe;;;5SH4163;Schutzeinrichtungen;400V AC;63A;;;;;;;;;
 Motorschutzschalter 3RV2 S00, 1,1-1,6A, Schraubanschluss;SIE.3RV2011-1AA10;Siemens;3RV2011-1AA10;;Siemens;1;stk;;;;3RV2011-1AA10;Schutzeinrichtungen;690 V;1,6 A;;;45;97;97;;;;4011209712416
 Motorschutzschalter 3RV2 S00, 1,4-2,0A, Schraubanschluss;SIE.3RV2011-1BA10;Siemens;3RV2011-1BA10;;Siemens;1;stk;;;;3RV2011-1BA10;Schutzeinrichtungen;690 V;2 A;;;45;97;97;;;;4011209712423
 Motorschutzschalter 3RV2 S00, 2,2-3,2A, Schraubanschluss;SIE.3RV2011-1DA10;Siemens;3RV2011-1DA10;;Siemens;1;stk;;;;3RV2011-1DA10;Schutzeinrichtungen;690 V;3,2 A;;;45;97;97;;;;4011209712447
@@ -138,6 +212,20 @@ Siemens NEOZED D02 Passhülse 20A blau;SIE.5SH5020;Siemens;5SH5020;;;1;stk;D02-P
 Siemens NEOZED D02 Passhülse 25A gelb;SIE.5SH5025;Siemens;5SH5025;;;1;stk;D02-Passhülse;;;5SH5025;Schutzeinrichtungen;400V AC;25A;;;;;;;;;4001869024424
 Siemens NEOZED D02 Passhülse 35A schwarz;SIE.5SH5035;Siemens;5SH5035;;;1;stk;D02-Passhülse;;;5SH5035;Schutzeinrichtungen;400V AC;35A;;;;;;;;;4001869024431
 Siemens NEOZED D02 Passhülse 50A weiß;SIE.5SH5050;Siemens;5SH5050;;;1;stk;D02-Passhülse;;;5SH5050;Schutzeinrichtungen;400V AC;50A;;;;;;;;;4001869024448
+Siemens NEOZED D01 Sicherungseinsatz gG 13A schwarz 400V AC;SIE.5SE2013-2A;Siemens;5SE2013-2A;;;1;stk;D01-Sicherungseinsatz;;;5SE2013-2A;Schutzeinrichtungen;400V AC;13A;;;;;;;;;
+Siemens NEOZED D02 Sicherungseinsatz gG 32A violett 400V AC;SIE.5SE2332;Siemens;5SE2332;;;1;stk;D02-Sicherungseinsatz;;;5SE2332;Schutzeinrichtungen;400V AC;32A;;;;;;;;;
+Siemens NEOZED D02 Sicherungseinsatz gG 40A grün 400V AC;SIE.5SE2340;Siemens;5SE2340;;;1;stk;D02-Sicherungseinsatz;;;5SE2340;Schutzeinrichtungen;400V AC;40A;;;;;;;;;
+Siemens NEOZED D03 Sicherungseinsatz gG 80A silber 400V AC;SIE.5SE2280;Siemens;5SE2280;;;1;stk;D03-Sicherungseinsatz;;;5SE2280;Schutzeinrichtungen;400V AC;80A;;;;;;;;;
+Siemens NEOZED D03 Sicherungseinsatz gG 100A rot 400V AC;SIE.5SE2300;Siemens;5SE2300;;;1;stk;D03-Sicherungseinsatz;;;5SE2300;Schutzeinrichtungen;400V AC;100A;;;;;;;;;
+Siemens NEOZED D01 Passhülse 4A braun;SIE.5SH5004;Siemens;5SH5004;;;1;stk;D01-Passhülse;;;5SH5004;Schutzeinrichtungen;400V AC;4A;;;;;;;;;
+Siemens NEOZED D02 Passhülse 32A violett;SIE.5SH5032;Siemens;5SH5032;;;1;stk;D02-Passhülse;;;5SH5032;Schutzeinrichtungen;400V AC;32A;;;;;;;;;
+Siemens NEOZED D02 Passhülse 40A grün;SIE.5SH5040;Siemens;5SH5040;;;1;stk;D02-Passhülse;;;5SH5040;Schutzeinrichtungen;400V AC;40A;;;;;;;;;
+Siemens NEOZED D03 Passhülse 80A silber;SIE.5SH5080;Siemens;5SH5080;;;1;stk;D03-Passhülse;;;5SH5080;Schutzeinrichtungen;400V AC;80A;;;;;;;;;
+Siemens NEOZED D01-in-D02 Passhülse 2A rosa;SIE.5SH5402;Siemens;5SH5402;;;1;stk;D02-Passhülse;;;5SH5402;Schutzeinrichtungen;400V AC;2A;;;;;;;;;
+Siemens NEOZED D01-in-D02 Passhülse 4A braun;SIE.5SH5404;Siemens;5SH5404;;;1;stk;D02-Passhülse;;;5SH5404;Schutzeinrichtungen;400V AC;4A;;;;;;;;;
+Siemens NEOZED D01-in-D02 Passhülse 6A grün;SIE.5SH5406;Siemens;5SH5406;;;1;stk;D02-Passhülse;;;5SH5406;Schutzeinrichtungen;400V AC;6A;;;;;;;;;
+Siemens NEOZED D01-in-D02 Passhülse 10/13A rot;SIE.5SH5410;Siemens;5SH5410;;;1;stk;D02-Passhülse;;;5SH5410;Schutzeinrichtungen;400V AC;10A;;;;;;;;;
+Siemens NEOZED D01-in-D02 Passhülse 16A grau;SIE.5SH5416;Siemens;5SH5416;;;1;stk;D02-Passhülse;;;5SH5416;Schutzeinrichtungen;400V AC;16A;;;;;;;;;
 Siemens SENTRON 3KC0 Netzumschalter Lastumschalter manuell 3-polig 63A;SIE.3KC0326-2ME00-0AA0;Siemens;3KC0326-2ME00-0AA0;;;1;stk;Netzumschalter;;;3KC0 63A 3p;Schutzeinrichtungen;415V AC;63A;;;;;;;;;4001869537375
 Siemens SENTRON 3KC0 Netzumschalter Lastumschalter manuell 4-polig 63A;SIE.3KC0426-2ME00-0AA0;Siemens;3KC0426-2ME00-0AA0;;;1;stk;Netzumschalter;;;3KC0 63A 4p;Schutzeinrichtungen;415V AC;63A;;;;;;;;;4001869537405
 Siemens SENTRON 3KC0 Netzumschalter Lastumschalter manuell 3-polig 100A;SIE.3KC0330-2NE00-0AA0;Siemens;3KC0330-2NE00-0AA0;;;1;stk;Netzumschalter;;;3KC0 100A 3p;Schutzeinrichtungen;415V AC;100A;;;;;;;;;4001869537429
@@ -194,3 +282,56 @@ Siemens SENTRON 5SP3 SLS-Schalter SHU E25 3-polig 25A 25kA 40mm Sammelschiene;SI
 Siemens SENTRON 5SP3 SLS-Schalter SHU E35 3-polig 35A 25kA 40mm Sammelschiene;SIE.5SP3835-2;Siemens;5SP3835-2;;;1;stk;SLS-Schalter;;;5SP3835-2;Schutzeinrichtungen;400V AC;35A;;;81;151.3;89.5;;;;4001869315126
 Siemens SENTRON 5SP3 SLS-Schalter SHU E50 3-polig 50A 25kA 40mm Sammelschiene;SIE.5SP3850-2;Siemens;5SP3850-2;;;1;stk;SLS-Schalter;;;5SP3850-2;Schutzeinrichtungen;400V AC;50A;;;81;151.3;89.5;;;;4001869315140
 Siemens SENTRON 5SP3 SLS-Schalter SHU E63 3-polig 63A 25kA 40mm Sammelschiene;SIE.5SP3863-2;Siemens;5SP3863-2;;;1;stk;SLS-Schalter;;;5SP3863-2;Schutzeinrichtungen;400V AC;63A;;;81;151.3;89.5;;;;4001869315157
+Siemens SENTRON 3NW7013-2 Zylindersicherungshalter 10x38mm 1-polig 32A 690V ohne LED;SIE.3NW7013-2;Siemens;3NW7013-2;;;1;stk;Zylindersicherungshalter;;;3NW7013-2;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW7053-2 Zylindersicherungshalter 10x38mm 1P+N 32A 690V ohne LED;SIE.3NW7053-2;Siemens;3NW7053-2;;;1;stk;Zylindersicherungshalter;;;3NW7053-2;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW7023-2 Zylindersicherungshalter 10x38mm 2-polig 32A 690V ohne LED;SIE.3NW7023-2;Siemens;3NW7023-2;;;1;stk;Zylindersicherungshalter;;;3NW7023-2;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW7033-2 Zylindersicherungshalter 10x38mm 3-polig 32A 690V ohne LED;SIE.3NW7033-2;Siemens;3NW7033-2;;;1;stk;Zylindersicherungshalter;;;3NW7033-2;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW7063-2 Zylindersicherungshalter 10x38mm 3P+N 32A 690V ohne LED;SIE.3NW7063-2;Siemens;3NW7063-2;;;1;stk;Zylindersicherungshalter;;;3NW7063-2;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW7014-2 Zylindersicherungshalter 10x38mm 1-polig 32A 690V mit LED;SIE.3NW7014-2;Siemens;3NW7014-2;;;1;stk;Zylindersicherungshalter;;;3NW7014-2;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW7054-2 Zylindersicherungshalter 10x38mm 1P+N 32A 690V mit LED;SIE.3NW7054-2;Siemens;3NW7054-2;;;1;stk;Zylindersicherungshalter;;;3NW7054-2;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW7024-2 Zylindersicherungshalter 10x38mm 2-polig 32A 690V mit LED;SIE.3NW7024-2;Siemens;3NW7024-2;;;1;stk;Zylindersicherungshalter;;;3NW7024-2;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW7034-2 Zylindersicherungshalter 10x38mm 3-polig 32A 690V mit LED;SIE.3NW7034-2;Siemens;3NW7034-2;;;1;stk;Zylindersicherungshalter;;;3NW7034-2;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW7064-2 Zylindersicherungshalter 10x38mm 3P+N 32A 690V mit LED;SIE.3NW7064-2;Siemens;3NW7064-2;;;1;stk;Zylindersicherungshalter;;;3NW7064-2;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW7111 Zylindersicherungshalter 14x51mm 1-polig 50A 690V ohne LED;SIE.3NW7111;Siemens;3NW7111;;;1;stk;Zylindersicherungshalter;;;3NW7111;Schutzeinrichtungen;690V AC;50A;;;;;;;;;
+Siemens SENTRON 3NW7131 Zylindersicherungshalter 14x51mm 3-polig 50A 690V ohne LED;SIE.3NW7131;Siemens;3NW7131;;;1;stk;Zylindersicherungshalter;;;3NW7131;Schutzeinrichtungen;690V AC;50A;;;;;;;;;
+Siemens SENTRON 3NW7112 Zylindersicherungshalter 14x51mm 1-polig 50A 690V mit LED;SIE.3NW7112;Siemens;3NW7112;;;1;stk;Zylindersicherungshalter;;;3NW7112;Schutzeinrichtungen;690V AC;50A;;;;;;;;;
+Siemens SENTRON 3NW7132 Zylindersicherungshalter 14x51mm 3-polig 50A 690V mit LED;SIE.3NW7132;Siemens;3NW7132;;;1;stk;Zylindersicherungshalter;;;3NW7132;Schutzeinrichtungen;690V AC;50A;;;;;;;;;
+Siemens SENTRON 3NW7211 Zylindersicherungshalter 22x58mm 1-polig 100A 690V ohne LED;SIE.3NW7211;Siemens;3NW7211;;;1;stk;Zylindersicherungshalter;;;3NW7211;Schutzeinrichtungen;690V AC;100A;;;;;;;;;
+Siemens SENTRON 3NW7231 Zylindersicherungshalter 22x58mm 3-polig 100A 690V ohne LED;SIE.3NW7231;Siemens;3NW7231;;;1;stk;Zylindersicherungshalter;;;3NW7231;Schutzeinrichtungen;690V AC;100A;;;;;;;;;
+Siemens SENTRON 3NW6000-1 Zylindersicherungseinsatz 10x38mm gG 0,5A 500V AC;SIE.3NW6000-1;Siemens;3NW6000-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6000-1;Schutzeinrichtungen;500V AC;0,5A;;;;;;;;;
+Siemens SENTRON 3NW6011-1 Zylindersicherungseinsatz 10x38mm gG 1A 500V AC;SIE.3NW6011-1;Siemens;3NW6011-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6011-1;Schutzeinrichtungen;500V AC;1A;;;;;;;;;
+Siemens SENTRON 3NW6002-1 Zylindersicherungseinsatz 10x38mm gG 2A 500V AC;SIE.3NW6002-1;Siemens;3NW6002-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6002-1;Schutzeinrichtungen;500V AC;2A;;;;;;;;;
+Siemens SENTRON 3NW6004-1 Zylindersicherungseinsatz 10x38mm gG 4A 500V AC;SIE.3NW6004-1;Siemens;3NW6004-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6004-1;Schutzeinrichtungen;500V AC;4A;;;;;;;;;
+Siemens SENTRON 3NW6001-1 Zylindersicherungseinsatz 10x38mm gG 6A 500V AC;SIE.3NW6001-1;Siemens;3NW6001-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6001-1;Schutzeinrichtungen;500V AC;6A;;;;;;;;;
+Siemens SENTRON 3NW6008-1 Zylindersicherungseinsatz 10x38mm gG 8A 500V AC;SIE.3NW6008-1;Siemens;3NW6008-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6008-1;Schutzeinrichtungen;500V AC;8A;;;;;;;;;
+Siemens SENTRON 3NW6003-1 Zylindersicherungseinsatz 10x38mm gG 10A 500V AC;SIE.3NW6003-1;Siemens;3NW6003-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6003-1;Schutzeinrichtungen;500V AC;10A;;;;;;;;;
+Siemens SENTRON 3NW6006-1 Zylindersicherungseinsatz 10x38mm gG 12A 500V AC;SIE.3NW6006-1;Siemens;3NW6006-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6006-1;Schutzeinrichtungen;500V AC;12A;;;;;;;;;
+Siemens SENTRON 3NW6005-1 Zylindersicherungseinsatz 10x38mm gG 16A 500V AC;SIE.3NW6005-1;Siemens;3NW6005-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6005-1;Schutzeinrichtungen;500V AC;16A;;;;;;;;;
+Siemens SENTRON 3NW6007-1 Zylindersicherungseinsatz 10x38mm gG 20A 500V AC;SIE.3NW6007-1;Siemens;3NW6007-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6007-1;Schutzeinrichtungen;500V AC;20A;;;;;;;;;
+Siemens SENTRON 3NW6010-1 Zylindersicherungseinsatz 10x38mm gG 25A 500V AC;SIE.3NW6010-1;Siemens;3NW6010-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6010-1;Schutzeinrichtungen;500V AC;25A;;;;;;;;;
+Siemens SENTRON 3NW6012-1 Zylindersicherungseinsatz 10x38mm gG 32A 400V AC;SIE.3NW6012-1;Siemens;3NW6012-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6012-1;Schutzeinrichtungen;400V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW6104-1 Zylindersicherungseinsatz 14x51mm gG 4A 690V AC;SIE.3NW6104-1;Siemens;3NW6104-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6104-1;Schutzeinrichtungen;690V AC;4A;;;;;;;;;
+Siemens SENTRON 3NW6101-1 Zylindersicherungseinsatz 14x51mm gG 6A 690V AC;SIE.3NW6101-1;Siemens;3NW6101-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6101-1;Schutzeinrichtungen;690V AC;6A;;;;;;;;;
+Siemens SENTRON 3NW6103-1 Zylindersicherungseinsatz 14x51mm gG 10A 690V AC;SIE.3NW6103-1;Siemens;3NW6103-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6103-1;Schutzeinrichtungen;690V AC;10A;;;;;;;;;
+Siemens SENTRON 3NW6105-1 Zylindersicherungseinsatz 14x51mm gG 16A 690V AC;SIE.3NW6105-1;Siemens;3NW6105-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6105-1;Schutzeinrichtungen;690V AC;16A;;;;;;;;;
+Siemens SENTRON 3NW6107-1 Zylindersicherungseinsatz 14x51mm gG 20A 690V AC;SIE.3NW6107-1;Siemens;3NW6107-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6107-1;Schutzeinrichtungen;690V AC;20A;;;;;;;;;
+Siemens SENTRON 3NW6110-1 Zylindersicherungseinsatz 14x51mm gG 25A 690V AC;SIE.3NW6110-1;Siemens;3NW6110-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6110-1;Schutzeinrichtungen;690V AC;25A;;;;;;;;;
+Siemens SENTRON 3NW6112-1 Zylindersicherungseinsatz 14x51mm gG 32A 690V AC;SIE.3NW6112-1;Siemens;3NW6112-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6112-1;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW6117-1 Zylindersicherungseinsatz 14x51mm gG 40A 500V AC;SIE.3NW6117-1;Siemens;3NW6117-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6117-1;Schutzeinrichtungen;500V AC;40A;;;;;;;;;
+Siemens SENTRON 3NW6120-1 Zylindersicherungseinsatz 14x51mm gG 50A 500V AC;SIE.3NW6120-1;Siemens;3NW6120-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6120-1;Schutzeinrichtungen;500V AC;50A;;;;;;;;;
+Siemens SENTRON 3NW6205-1 Zylindersicherungseinsatz 22x58mm gG 16A 690V AC;SIE.3NW6205-1;Siemens;3NW6205-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6205-1;Schutzeinrichtungen;690V AC;16A;;;;;;;;;
+Siemens SENTRON 3NW6210-1 Zylindersicherungseinsatz 22x58mm gG 25A 690V AC;SIE.3NW6210-1;Siemens;3NW6210-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6210-1;Schutzeinrichtungen;690V AC;25A;;;;;;;;;
+Siemens SENTRON 3NW6212-1 Zylindersicherungseinsatz 22x58mm gG 32A 690V AC;SIE.3NW6212-1;Siemens;3NW6212-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6212-1;Schutzeinrichtungen;690V AC;32A;;;;;;;;;
+Siemens SENTRON 3NW6217-1 Zylindersicherungseinsatz 22x58mm gG 40A 690V AC;SIE.3NW6217-1;Siemens;3NW6217-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6217-1;Schutzeinrichtungen;690V AC;40A;;;;;;;;;
+Siemens SENTRON 3NW6220-1 Zylindersicherungseinsatz 22x58mm gG 50A 690V AC;SIE.3NW6220-1;Siemens;3NW6220-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6220-1;Schutzeinrichtungen;690V AC;50A;;;;;;;;;
+Siemens SENTRON 3NW6222-1 Zylindersicherungseinsatz 22x58mm gG 63A 500V AC;SIE.3NW6222-1;Siemens;3NW6222-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6222-1;Schutzeinrichtungen;500V AC;63A;;;;;;;;;
+Siemens SENTRON 3NW6224-1 Zylindersicherungseinsatz 22x58mm gG 80A 500V AC;SIE.3NW6224-1;Siemens;3NW6224-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6224-1;Schutzeinrichtungen;500V AC;80A;;;;;;;;;
+Siemens SENTRON 3NW6230-1 Zylindersicherungseinsatz 22x58mm gG 100A 500V AC;SIE.3NW6230-1;Siemens;3NW6230-1;;;1;stk;Zylindersicherungseinsatz;;;3NW6230-1;Schutzeinrichtungen;500V AC;100A;;;;;;;;;
+Siemens SENTRON 3NW8002-1 Zylindersicherungseinsatz 10x38mm aM 2A 500V AC;SIE.3NW8002-1;Siemens;3NW8002-1;;;1;stk;Zylindersicherungseinsatz;;;3NW8002-1;Schutzeinrichtungen;500V AC;2A;;;;;;;;;
+Siemens SENTRON 3NW8004-1 Zylindersicherungseinsatz 10x38mm aM 4A 500V AC;SIE.3NW8004-1;Siemens;3NW8004-1;;;1;stk;Zylindersicherungseinsatz;;;3NW8004-1;Schutzeinrichtungen;500V AC;4A;;;;;;;;;
+Siemens SENTRON 3NW8001-1 Zylindersicherungseinsatz 10x38mm aM 6A 500V AC;SIE.3NW8001-1;Siemens;3NW8001-1;;;1;stk;Zylindersicherungseinsatz;;;3NW8001-1;Schutzeinrichtungen;500V AC;6A;;;;;;;;;
+Siemens SENTRON 3NW8003-1 Zylindersicherungseinsatz 10x38mm aM 10A 500V AC;SIE.3NW8003-1;Siemens;3NW8003-1;;;1;stk;Zylindersicherungseinsatz;;;3NW8003-1;Schutzeinrichtungen;500V AC;10A;;;;;;;;;
+Siemens SENTRON 3NW8005-1 Zylindersicherungseinsatz 10x38mm aM 16A 500V AC;SIE.3NW8005-1;Siemens;3NW8005-1;;;1;stk;Zylindersicherungseinsatz;;;3NW8005-1;Schutzeinrichtungen;500V AC;16A;;;;;;;;;
+Siemens SENTRON 3NW8007-1 Zylindersicherungseinsatz 10x38mm aM 20A 400V AC;SIE.3NW8007-1;Siemens;3NW8007-1;;;1;stk;Zylindersicherungseinsatz;;;3NW8007-1;Schutzeinrichtungen;400V AC;20A;;;;;;;;;
+Siemens SENTRON 3NW8010-1 Zylindersicherungseinsatz 10x38mm aM 25A 400V AC;SIE.3NW8010-1;Siemens;3NW8010-1;;;1;stk;Zylindersicherungseinsatz;;;3NW8010-1;Schutzeinrichtungen;400V AC;25A;;;;;;;;;
+Siemens SENTRON 3NW8012-1 Zylindersicherungseinsatz 10x38mm aM 32A 400V AC;SIE.3NW8012-1;Siemens;3NW8012-1;;;1;stk;Zylindersicherungseinsatz;;;3NW8012-1;Schutzeinrichtungen;400V AC;32A;;;;;;;;;

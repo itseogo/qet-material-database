@@ -1,0 +1,32 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Siemens DIAZED Sicherungssockel DII E27 1-polig 25A 500V Formstoff Rahmenklemme;SIE.5SF1060;Siemens;5SF1060;;;1;stk;DIAZED-Sicherungssockel;;;5SF1060;Schutzeinrichtungen;500V AC;25A;;;;;;;;;
+Siemens DIAZED Sicherungssockel DII E27 3-polig 25A 500V Formstoff Rahmenklemme;SIE.5SF5068;Siemens;5SF5068;;;1;stk;DIAZED-Sicherungssockel;;;5SF5068;Schutzeinrichtungen;500V AC;25A;;;;;;;;;
+Siemens DIAZED Sicherungssockel DIII E33 1-polig 63A 500V Formstoff Rahmenklemme;SIE.5SF1260;Siemens;5SF1260;;;1;stk;DIAZED-Sicherungssockel;;;5SF1260;Schutzeinrichtungen;500V AC;63A;;;;;;;;;
+Siemens DIAZED Sicherungssockel DIII E33 3-polig 63A 500V Formstoff Rahmenklemme;SIE.5SF5268;Siemens;5SF5268;;;1;stk;DIAZED-Sicherungssockel;;;5SF5268;Schutzeinrichtungen;500V AC;63A;;;;;;;;;
+Siemens DIAZED Schraubkappe DII E27 Formstoff mit Prüfloch 500V;SIE.5SH1221;Siemens;5SH1221;;;1;stk;DIAZED-Schraubkappe;;;5SH1221;Schutzeinrichtungen;500V AC;25A;;;;;;;;;
+Siemens DIAZED Schraubkappe DIII E33 Formstoff mit Prüfloch 500V;SIE.5SH1231;Siemens;5SH1231;;;1;stk;DIAZED-Schraubkappe;;;5SH1231;Schutzeinrichtungen;500V AC;63A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 2A rosa 500V AC;SIE.5SB211;Siemens;5SB211;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB211;Schutzeinrichtungen;500V AC;2A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 4A braun 500V AC;SIE.5SB221;Siemens;5SB221;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB221;Schutzeinrichtungen;500V AC;4A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 6A grün 500V AC;SIE.5SB231;Siemens;5SB231;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB231;Schutzeinrichtungen;500V AC;6A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 10A rot 500V AC;SIE.5SB251;Siemens;5SB251;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB251;Schutzeinrichtungen;500V AC;10A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 16A grau 500V AC;SIE.5SB2611;Siemens;5SB2611;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB2611;Schutzeinrichtungen;500V AC;16A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 20A blau 500V AC;SIE.5SB2711;Siemens;5SB2711;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB2711;Schutzeinrichtungen;500V AC;20A;;;;;;;;;
+Siemens DIAZED DII Sicherungseinsatz gG 25A gelb 500V AC;SIE.5SB2811;Siemens;5SB2811;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB2811;Schutzeinrichtungen;500V AC;25A;;;;;;;;;
+Siemens DIAZED DIII Sicherungseinsatz gG 32A violett 500V AC;SIE.5SB4011;Siemens;5SB4011;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB4011;Schutzeinrichtungen;500V AC;32A;;;;;;;;;
+Siemens DIAZED DIII Sicherungseinsatz gG 35A schwarz 500V AC;SIE.5SB4111;Siemens;5SB4111;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB4111;Schutzeinrichtungen;500V AC;35A;;;;;;;;;
+Siemens DIAZED DIII Sicherungseinsatz gG 50A weiß 500V AC;SIE.5SB4211;Siemens;5SB4211;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB4211;Schutzeinrichtungen;500V AC;50A;;;;;;;;;
+Siemens DIAZED DIII Sicherungseinsatz gG 63A kupfer 500V AC;SIE.5SB4311;Siemens;5SB4311;;;1;stk;DIAZED-Sicherungseinsatz;;;5SB4311;Schutzeinrichtungen;500V AC;63A;;;;;;;;;
+Siemens DIAZED DIV Sicherungseinsatz gG 80A silber 500V AC;SIE.5SC211;Siemens;5SC211;;;1;stk;DIAZED-Sicherungseinsatz;;;5SC211;Schutzeinrichtungen;500V AC;80A;;;;;;;;;
+Siemens DIAZED DIV Sicherungseinsatz gG 100A rot 500V AC;SIE.5SC221;Siemens;5SC221;;;1;stk;DIAZED-Sicherungseinsatz;;;5SC221;Schutzeinrichtungen;500V AC;100A;;;;;;;;;
+Siemens DIAZED DII Passschraube 2A rosa;SIE.5SH310;Siemens;5SH310;;;1;stk;DIAZED-Passschraube;;;5SH310;Schutzeinrichtungen;500V AC;2A;;;;;;;;;
+Siemens DIAZED DII Passschraube 4A braun;SIE.5SH311;Siemens;5SH311;;;1;stk;DIAZED-Passschraube;;;5SH311;Schutzeinrichtungen;500V AC;4A;;;;;;;;;
+Siemens DIAZED DII Passschraube 6A grün;SIE.5SH312;Siemens;5SH312;;;1;stk;DIAZED-Passschraube;;;5SH312;Schutzeinrichtungen;500V AC;6A;;;;;;;;;
+Siemens DIAZED DII Passschraube 10A rot;SIE.5SH313;Siemens;5SH313;;;1;stk;DIAZED-Passschraube;;;5SH313;Schutzeinrichtungen;500V AC;10A;;;;;;;;;
+Siemens DIAZED DII Passschraube 16A grau;SIE.5SH314;Siemens;5SH314;;;1;stk;DIAZED-Passschraube;;;5SH314;Schutzeinrichtungen;500V AC;16A;;;;;;;;;
+Siemens DIAZED DII Passschraube 20A blau;SIE.5SH315;Siemens;5SH315;;;1;stk;DIAZED-Passschraube;;;5SH315;Schutzeinrichtungen;500V AC;20A;;;;;;;;;
+Siemens DIAZED DII Passschraube 25A gelb;SIE.5SH316;Siemens;5SH316;;;1;stk;DIAZED-Passschraube;;;5SH316;Schutzeinrichtungen;500V AC;25A;;;;;;;;;
+Siemens DIAZED DIII Passschraube 32A violett;SIE.5SH327;Siemens;5SH327;;;1;stk;DIAZED-Passschraube;;;5SH327;Schutzeinrichtungen;500V AC;32A;;;;;;;;;
+Siemens DIAZED DIII Passschraube 35A schwarz;SIE.5SH317;Siemens;5SH317;;;1;stk;DIAZED-Passschraube;;;5SH317;Schutzeinrichtungen;500V AC;35A;;;;;;;;;
+Siemens DIAZED DIII Passschraube 50A weiß;SIE.5SH318;Siemens;5SH318;;;1;stk;DIAZED-Passschraube;;;5SH318;Schutzeinrichtungen;500V AC;50A;;;;;;;;;
+Siemens DIAZED DIII Passschraube 63A kupfer;SIE.5SH320;Siemens;5SH320;;;1;stk;DIAZED-Passschraube;;;5SH320;Schutzeinrichtungen;500V AC;63A;;;;;;;;;
