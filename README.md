@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,426 items, English categories):**
+> **Direct download – complete database (all 2,439 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -27,6 +27,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
    - [`en/Cables/Cables_all.csv`](en/Cables/Cables_all.csv)
    - [`en/Connectors/Connectors_all.csv`](en/Connectors/Connectors_all.csv)
    - [`en/Contactors/Contactors_all.csv`](en/Contactors/Contactors_all.csv)
+   - [`en/General/General_all.csv`](en/General/General_all.csv)
    - [`en/Heaters/Heaters_all.csv`](en/Heaters/Heaters_all.csv)
    - [`en/KNX/KNX_all.csv`](en/KNX/KNX_all.csv)
    - [`en/Lighting/Lighting_all.csv`](en/Lighting/Lighting_all.csv)
@@ -47,6 +48,11 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
    - `en/<Category>/<Manufacturer>/<Series>.csv` (e.g. [`en/Cables/Lapp/NYM-J.csv`](en/Cables/Lapp/NYM-J.csv), [`en/Cables/Lapp/OELFLEX_CLASSIC_110_CY.csv`](en/Cables/Lapp/OELFLEX_CLASSIC_110_CY.csv), [`en/Cables/Telegaertner/Patchkabel_RJ45.csv`](en/Cables/Telegaertner/Patchkabel_RJ45.csv))
 
 ### Included Categories & Manufacturers
+
+#### `en/General/` (13 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Hager** | [`Hager_all.csv`](en/General/Hager/Hager_all.csv) | `Zaehlerplatz_APZ_EnWG14a_Lastmanagement` (APZ/RfZ power supply kits `ZY3N2LS`/`ZY3N1LS`/`ZY5N2LS`, `ZZ45ZP6`/`ZZ45DS500`, § 14a EnWG kits `ZY14AEHZ`/`ZY14A3P`, load management CT sets `ZY1255LM`/`ZY2505LM`/`ZY4005LM`, `XEM470`/`XEM510` & `EC370`) |
 
 #### `en/Building_Installation/` (32 items)
 | Manufacturer | Combined file | Individual series |
@@ -274,7 +280,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.426 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.439 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -286,6 +292,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 1. **Komplette Datenbank (alle Kategorien & Hersteller):**
    - [`qet_material_list.csv`](qet_material_list.csv)
 2. **Ganze Kategorie (alle Hersteller einer Kategorie):**
+   - [`data/Allgemein/Allgemein_all.csv`](data/Allgemein/Allgemein_all.csv)
    - [`data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv`](data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv)
    - [`data/Heizungen/Heizungen_all.csv`](data/Heizungen/Heizungen_all.csv)
    - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
@@ -311,6 +318,11 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
    - `data/<Kategorie>/<Hersteller>/<Serie>.csv` (z. B. [`data/Kabel/Lapp/NYM-J.csv`](data/Kabel/Lapp/NYM-J.csv), [`data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv`](data/Kabel/Lapp/OELFLEX_CLASSIC_110_CY.csv), [`data/Kabel/Telegaertner/Patchkabel_RJ45.csv`](data/Kabel/Telegaertner/Patchkabel_RJ45.csv))
 
 ### Enthaltene Kategorien & Hersteller
+
+#### `data/Allgemein/` (13 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **Hager** | [`Hager_all.csv`](data/Allgemein/Hager/Hager_all.csv) | `Zaehlerplatz_APZ_EnWG14a_Lastmanagement` (APZ/RfZ-Bestückungspakete `ZY3N2LS`/`ZY3N1LS`/`ZY5N2LS`, `ZZ45ZP6`/`ZZ45DS500`, § 14a EnWG-Pakete `ZY14AEHZ`/`ZY14A3P`, Lastmanagement-Wandler-Sets `ZY1255LM`/`ZY2505LM`/`ZY4005LM`, `XEM470`/`XEM510` & `EC370`) |
 
 #### `data/Gebaeudeinstallation/` (32 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |

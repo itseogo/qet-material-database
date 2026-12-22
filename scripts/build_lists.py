@@ -43,6 +43,7 @@ COL_CATEGORY = 12
 COL_GTIN = 23
 
 DIR_TO_EN = {
+    "Allgemein": "General",
     "Gebaeudeinstallation": "Building_Installation",
     "Heizungen": "Heaters",
     "Kabel": "Cables",
@@ -65,6 +66,7 @@ DIR_TO_EN = {
 }
 
 CATEGORY_TO_EN = {
+    "Allgemein": "General",
     "Gebäudeinstallation": "Building Installation",
     "Heizungen": "Heaters",
     "Kabel": "Cable",

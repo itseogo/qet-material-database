@@ -1,5 +1,18 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Hager ZY3N2LS Bestückungspaket Spannungsversorgung APZ/RfZ Bauhöhe 1100mm mit LS 6A im NAR;HAG.ZY3N2LS;Hager;ZY3N2LS;;;1;stk;Bestückungspaket APZ;;;ZY3N2LS;Allgemein;230V AC;6A;;;;;;;;;3250613806583
+Hager ZY3N1LS Bestückungspaket Spannungsversorgung RfZ Bauhöhe 1100mm mit LS 6A im NAR;HAG.ZY3N1LS;Hager;ZY3N1LS;;;1;stk;Bestückungspaket APZ;;;ZY3N1LS;Allgemein;230V AC;6A;;;;;;;;;3250613806552
+Hager ZY5N2LS Bestückungspaket Spannungsversorgung APZ/RfZ Bauhöhe 1400mm mit LS 6A im NAR;HAG.ZY5N2LS;Hager;ZY5N2LS;;;1;stk;Bestückungspaket APZ;;;ZY5N2LS;Allgemein;230V AC;6A;;;;;;;;;3250613806651
+Hager ZZ45ZP6 RJ45-Buchse Cat.6A geschirmt für RfZ/APZ;HAG.ZZ45ZP6;Hager;ZZ45ZP6;;;1;stk;Zubehör APZ;;;ZZ45ZP6;Allgemein;;;;;;;;;;;3250617851312
+Hager ZZ45DS500 Isolierschlauch für Datenleitung 500mm für RJ45-Module APZ/RfZ;HAG.ZZ45DS500;Hager;ZZ45DS500;;;1;stk;Zubehör APZ;;;ZZ45DS500;Allgemein;;;;;;;;;;;3250617851343
+Hager ZY14AEHZ Bestückungspaket §14a EnWG für eHZ-Zählerplatz mit RfZ;HAG.ZY14AEHZ;Hager;ZY14AEHZ;;;1;stk;Bestückungspaket §14a EnWG;;;ZY14AEHZ;Allgemein;230V AC;;;;;;;;;;3250610144473
+Hager ZY14A3P Bestückungspaket §14a EnWG für 3-Punkt-Zählerplatz;HAG.ZY14A3P;Hager;ZY14A3P;;;1;stk;Bestückungspaket §14a EnWG;;;ZY14A3P;Allgemein;230V AC;;;;;;;;;;3250610144480
+Hager ZY1255LM Bestückungspaket Lastmanagement Wandler-Set 125/5A mit Zubehör;HAG.ZY1255LM;Hager;ZY1255LM;;;1;stk;Lastmanagement Wandler-Set;;;ZY1255LM;Allgemein;230/400V AC;125A;;;;;;;;;3250617626972
+Hager ZY2505LM Bestückungspaket Lastmanagement Wandler-Set 250/5A mit Zubehör;HAG.ZY2505LM;Hager;ZY2505LM;;;1;stk;Lastmanagement Wandler-Set;;;ZY2505LM;Allgemein;230/400V AC;250A;;;;;;;;;3250617626989
+Hager ZY4005LM Bestückungspaket Lastmanagement Wandler-Set 400/5A mit Zubehör;HAG.ZY4005LM;Hager;ZY4005LM;;;1;stk;Lastmanagement Wandler-Set;;;ZY4005LM;Allgemein;230/400V AC;400A;;;;;;;;;3250617626996
+Hager XEM470 Energiemanagement Controller flow;HAG.XEM470;Hager;XEM470;;;1;stk;Energiemanager;;;XEM470;Allgemein;230V AC;;;;;;;;;;
+Hager XEM510 Lastmanager für Ladestationen lokal bis 10 Ladepunkte;HAG.XEM510;Hager;XEM510;;;1;stk;Lastmanager;;;XEM510;Allgemein;230V AC;;;;;;;;;;3250615600639
+Hager EC370 Energiezähler 3-phasig Wandlermessung 50-6000A;HAG.EC370;Hager;EC370;;;1;stk;Energiezähler;;;EC370;Allgemein;230/400V AC;5A;;;;;;;;;3250612233700
 Unterputz-Aus-/Wechselschalter-Einsatz 506 U;JUNG.506U;Jung;506 U;;Jung;1;stk;;;;506 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;4011377262706
 Unterputz-Serienschalter-Einsatz 505 U;JUNG.505U;Jung;505 U;;Jung;1;stk;;;;505 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;4011377261303
 Unterputz-Kreuzschalter-Einsatz 507 U;JUNG.507U;Jung;507 U;;Jung;1;stk;;;;507 U;Gebäudeinstallation;250 V;10 A;;;71;71;32;;;;4011377263307
