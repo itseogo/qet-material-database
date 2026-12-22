@@ -9,18 +9,18 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 3,076 items, English categories):**
-> 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
-> *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
+> **Direct download – complete database (all 3,076 items, English default):**
+> 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
+> *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
 
 ### Structure
 
-Every CSV file in this repository is ready to use directly in QElectroTech (either as your main materials list or via import in the Materials List manager). All files are available with **English** (`en/` & `qet_material_list_en.csv`) and **German** (`data/` & `qet_material_list.csv`) categories and headers, automatically generated from a single source:
+Every CSV file in this repository is ready to use directly in QElectroTech (either as your main materials list or via import in the Materials List manager). **English is the default** (`qet_material_list.csv` & `en/`), with an **optional German edition** (`qet_material_list_de.csv` & `data/`), both automatically generated from a single source:
 
 1. **Complete database (all categories & manufacturers):**
-   - [`qet_material_list_en.csv`](qet_material_list_en.csv) *(English categories)*
-   - [`qet_material_list.csv`](qet_material_list.csv) *(German categories)*
+   - [`qet_material_list.csv`](qet_material_list.csv) *(English — default)*
+   - [`qet_material_list_de.csv`](qet_material_list_de.csv) *(German — optional)*
 2. **Entire category (all manufacturers in one category — English):**
    - [`en/Cable_Entries/Cable_Entries_all.csv`](en/Cable_Entries/Cable_Entries_all.csv)
    - [`en/Cables/Cables_all.csv`](en/Cables/Cables_all.csv)
@@ -270,12 +270,12 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 
 1. Download the desired CSV file via GitHub (**Raw → Save link as…**).
 2. In QElectroTech, go to **Settings → General → Collections → Materials list file** and select the file (or import it into your existing materials list).
-3. To use the unified material and cable list, also enable **Use the materials list file for cable types** (default category `Cable` for `qet_material_list_en.csv` / `en/`, or `Kabel` for German files).
+3. To use the unified material and cable list, also enable **Use the materials list file for cable types** (default category `Cable` for `qet_material_list.csv` / `en/`, or `Kabel` for the optional German files).
 4. For cables, the **`width` (`Width [mm]`)** column stores the approximate outer diameter in mm (for duplex cables, `width` × `height`) for cable gland and cable entry tables.
 
 ### Contributing
 
-Always add or edit items in the single-source series file under `data/<Category>/<Manufacturer>/<Series>.csv`, then run the build script to automatically regenerate and validate all combined German **and** English files (`data/*_all.csv`, `en/**`, `qet_material_list.csv`, and `qet_material_list_en.csv`):
+Always add or edit items in the single-source series file under `data/<Category>/<Manufacturer>/<Series>.csv`, then run the build script to automatically regenerate and validate all combined English (default) **and** optional German files (`en/**`, `qet_material_list.csv`, `data/*_all.csv`, and `qet_material_list_de.csv`):
 
 ```bash
 python scripts/build_lists.py
@@ -297,17 +297,18 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 3.076 Artikel, deutsche Kategorien):**
-> 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
-> *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
+> **Direkt-Download komplette Datenbank (alle 3.076 Artikel):**
+> 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
+> 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
 
 ### Aufbau
 
-Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder als eigene Materialliste oder über den Import im Materiallisten-Manager). Du kannst genau das herunterladen, was du brauchst:
+Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder als eigene Materialliste oder über den Import im Materiallisten-Manager). **Standard ist die englische Datenbank** (`qet_material_list.csv` & `en/`), die **deutsche Version ist optional** (`qet_material_list_de.csv` & `data/`):
 
 1. **Komplette Datenbank (alle Kategorien & Hersteller):**
-   - [`qet_material_list.csv`](qet_material_list.csv)
+   - [`qet_material_list.csv`](qet_material_list.csv) *(Englisch — Standard)*
+   - [`qet_material_list_de.csv`](qet_material_list_de.csv) *(Deutsch — optional)*
 2. **Ganze Kategorie (alle Hersteller einer Kategorie):**
    - [`data/Allgemeine/Allgemeine_all.csv`](data/Allgemeine/Allgemeine_all.csv)
    - [`data/Elektromobilitaet/Elektromobilitaet_all.csv`](data/Elektromobilitaet/Elektromobilitaet_all.csv)
@@ -562,7 +563,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 
 ### Mitwirken
 
-Neue Artikel oder Serien bitte immer in die jeweilige Einzeldatei unter `data/<Kategorie>/<Hersteller>/<Serie>.csv` eintragen und anschließend das Build-Skript ausführen, damit alle deutschen **und** englischen Sammeldateien (`data/*_all.csv`, `en/**`, `qet_material_list.csv` und `qet_material_list_en.csv`) automatisch neu erzeugt und validiert werden:
+Neue Artikel oder Serien bitte immer in die jeweilige Einzeldatei unter `data/<Kategorie>/<Hersteller>/<Serie>.csv` eintragen und anschließend das Build-Skript ausführen, damit alle englischen (Standard) **und** optionalen deutschen Sammeldateien (`en/**`, `qet_material_list.csv`, `data/*_all.csv` und `qet_material_list_de.csv`) automatisch neu erzeugt und validiert werden:
 
 ```bash
 python scripts/build_lists.py

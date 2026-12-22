@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-2.0-or-later
 """
-Build combined QElectroTech material list CSV files (German + English) from the
-single-source granular data/<Category>/<Manufacturer>/<Series>.csv files.
+Build combined QElectroTech material list CSV files (English default + optional German)
+from the single-source granular data/<Category>/<Manufacturer>/<Series>.csv files.
 
-Generates (German):
-  - data/<Category>/<Manufacturer>/<Manufacturer>_all.csv
-  - data/<Category>/<Category>_all.csv
-  - qet_material_list.csv
-
-Generates (English, with English headers, categories such as 'Cable', and 'pcs'):
+Generates (English — default):
   - en/<EnglishCategory>/<Manufacturer>/<Series>.csv
   - en/<EnglishCategory>/<Manufacturer>/<Manufacturer>_all.csv
   - en/<EnglishCategory>/<EnglishCategory>_all.csv
-  - qet_material_list_en.csv
+  - qet_material_list.csv
+
+Generates (German — optional):
+  - data/<Category>/<Manufacturer>/<Manufacturer>_all.csv
+  - data/<Category>/<Category>_all.csv
+  - qet_material_list_de.csv
 
 Also validates column counts (24 columns, including GTIN), GTIN-8/12/13/14 check digits,
 unique article numbers, and complete German -> English category mappings.
@@ -203,9 +203,9 @@ def main() -> int:
             all_rows_de.extend(cat_rows_de)
             all_rows_en.extend(cat_rows_en)
 
-    write_csv(REPO_ROOT / "qet_material_list.csv", all_rows_de, HEADER_LINES_DE)
-    write_csv(REPO_ROOT / "qet_material_list_en.csv", all_rows_en, HEADER_LINES_EN)
-    print(f"Built combined DE + EN lists successfully: {len(all_rows_de)} total items.")
+    write_csv(REPO_ROOT / "qet_material_list.csv", all_rows_en, HEADER_LINES_EN)
+    write_csv(REPO_ROOT / "qet_material_list_de.csv", all_rows_de, HEADER_LINES_DE)
+    print(f"Built combined EN (default) + DE (optional) lists successfully: {len(all_rows_en)} total items.")
     return 0
 
 
