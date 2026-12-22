@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,283 items, English categories):**
+> **Direct download – complete database (all 2,358 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -201,30 +201,32 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](en/Power_Supplies/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1.25–20 A, 24 V DC) |
 | **Weidmüller** | [`Weidmueller_all.csv`](en/Power_Supplies/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
-#### `en/Relays/` (64 items)
+#### `en/Relays/` (81 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
+| **ABB** | [`ABB_all.csv`](en/Relays/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290` impulse switches, `CT-MFS`/`CT-ERD` timers, `CR-M`/`CR-P` plug-in interface relays) |
 | **Eaton** | [`Eaton_all.csv`](en/Relays/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (impulse relays `Z-S`, installation relays `Z-R`, staircase timer `TLE`, multifunction timers `ETR2`/`ETR4`) |
 | **Eltako** | [`Eltako_all.csv`](en/Relays/Eltako/Eltako_all.csv) | `Eltako_Reiheneinbau_Relais` (`ES12` impulse switches, `TLZ12` staircase timers, `MFZ12` multifunction timers, `ER12` relays) |
 | **Finder** | [`Finder_all.csv`](en/Relays/Finder/Finder_all.csv) | `Finder_Relais_Zeitrelais` (Series `20`/`26` impulse, `14` staircase, `80` timer, `22` installation relays, `38`/`48`/`58` coupling relays, `40`/`55` plug-in relays) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Relays/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 CO & 4 CO, 24 V DC & 230 V AC, with & without manual test button) |
+| **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Relays/Schneider_Electric/Schneider_Electric_all.csv) | `Schneider_Relais_Zeitrelais` (`Acti9 iTL` impulse switches, `Zelio RE17/RE22` timers, `Harmony RXM` 2/4 CO plug-in relays) |
 | **Siemens** | [`Siemens_all.csv`](en/Relays/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4` impulse & switching relays, `7LF45` digital time switches, `3RP25` multifunction timers screw & spring-loaded) |
 | **Theben** | [`Theben_all.csv`](en/Relays/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` staircase timers, `TR 610`/`612 top3` & `SELEKTA 170 top3` digital/astro time switches) |
 | **Wago** | [`Wago_all.csv`](en/Relays/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Series 788 2 CO & Series 858 4 CO, 24 V & 230 V, with & without manual override) |
 
-#### `en/Contactors/` (100 items)
+#### `en/Contactors/` (122 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **ABB** | [`ABB_all.csv`](en/Contactors/ABB/ABB_all.csv) | `Installationsschuetze_ESB` (ESB20–ESB63 hum-free REG 230 V & 24 V) |
+| **ABB** | [`ABB_all.csv`](en/Contactors/ABB/ABB_all.csv) | `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3, 100–250 V AC/DC), `Installationsschuetze_ESB` (ESB20–ESB63 hum-free REG 230 V & 24 V) |
 | **Eaton** | [`Eaton_all.csv`](en/Contactors/Eaton/Eaton_all.csv) | `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC / RDC24, screw & Push-in / spring-loaded) |
 | **Legrand** | [`Legrand_all.csv`](en/Contactors/Legrand/Legrand_all.csv) | `Installationsschuetze_CX3` (CX³ 25 A 2 NO / 4 NO REG with & without manual override) |
-| **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Contactors/Schneider_Electric/Schneider_Electric_all.csv) | `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2 NO / 4 NO REG) |
+| **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Contactors/Schneider_Electric/Schneider_Electric_all.csv) | `Schuetze_TeSys_Deca_LC1D` (TeSys Deca LC1D09–LC1D65A, 4–30 kW AC-3, 230 V AC & 24 V DC), `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2 NO / 4 NO REG) |
 | **Siemens** | [`Siemens_all.csv`](en/Contactors/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC, screw & spring-loaded), `Installationsschuetze_5TT5` (5TT5 20–63 A REG 230 V & 24 V) |
 
-#### `en/Protection/` (513 items)
+#### `en/Protection/` (549 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **ABB** | [`ABB_all.csv`](en/Protection/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Type A 30/300 mA & DS201 RCBO), `SLS-Schalter_S751` (S751/3 40 mm busbar & S751/3DR DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
+| **ABB** | [`ABB_all.csv`](en/Protection/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Type A 30/300 mA & DS201 RCBO), `Motorschutzschalter_MS132` (MS132-0.63 to MS132-32), `SLS-Schalter_S751` (S751/3 40 mm busbar & S751/3DR DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
 | **DEHN** | [`DEHN_all.csv`](en/Protection/DEHN/DEHN_all.csv) | `Ueberspannungsschutz_Typ1_2_3` (DEHNshield ZP / DSH, DEHNventil M/M2, DEHNguard M, DEHNrail M, DEHNflex M) |
 | **Eaton** | [`Eaton_all.csv`](en/Protection/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 screw & Push-in, PKZM4 up to 65 A), `FI-LS_PXK`, `FI-Schalter_PXF`, `D02_Neozed_Lasttrennschalter_Sicherungen` (Z-SLS/CEK, D01/D02 fuse links & gauge pieces), `NH_Sicherungseinsaetze_Bussmann` (NH000–NH3 gG 16–630 A) |
 | **Finder** | [`Finder_all.csv`](en/Protection/Finder/Finder_all.csv) | `Ueberspannungsschutz_7P` (Series 7P Type 1+2, Type 2 1p/3p TN-S/TT/TN-C & Type 2+3 SPDs) |
@@ -233,6 +235,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Mersen** | [`Mersen_all.csv`](en/Protection/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1P/3P 63 A D02 fuse disconnectors, NEOZED D01/D02 gG 2–63 A & gauge pieces), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Protection/Phoenix_Contact/Phoenix_Contact_all.csv) | `Ueberspannungsschutz_SEC` (FLT-SEC-P Type 1+2, VAL-SEC Type 2 TN-S/TT/TN-C & PLT-SEC Type 3 SPDs with FM) |
 | **Rittal** | [`Rittal_all.csv`](en/Protection/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 for 60 mm busbar) |
+| **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Protection/Schneider_Electric/Schneider_Electric_all.csv) | `Acti9_LS_FI` (iC60N 1P/3P B10–C32 6 kA & iID 2P/4P 40 A 30 mA Type A RCCB), `Motorschutzschalter_TeSys_GV2_GV3` (GV2ME05–GV2ME32 & GV3P40–GV3P65) |
 | **Siemens** | [`Siemens_all.csv`](en/Protection/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Type A 30/300 mA & 5SU1/5SV1 RCBO), `Motorschutzschalter_3RV2` (S00/S0/S2, screw & spring-loaded, up to 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1/3VA2 MCCB 100–630 A), `Netz_Not_Umschalter_3KC` (3KC0 manual 63–400 A 3p/4p & 3KC6 automatic transfer switches 63–160 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 panel & 60 mm busbar), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 gauge pieces) |
 | **ZIEHL** | [`Ziehl_all.csv`](en/Protection/Ziehl/Ziehl_all.csv) | `Ziehl_NA_Schutz_PAVE` (UFR1001E grid & plant protection VDE-AR-N 4105, EFR4001IP/4002IP PAV,E controllers & ER6 frame) |
 
@@ -267,7 +270,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.283 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.358 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -458,30 +461,32 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **KOSTAL** | [`KOSTAL_all.csv`](data/Photovoltaik/KOSTAL/KOSTAL_all.csv) | `PLENTICORE_PIKO_Wechselrichter` (PLENTICORE G3 S/M/L Hybrid & PIKO CI 30/50/100 Gewerbe-Wechselrichter) |
 | **SMA** | [`SMA_all.csv`](data/Photovoltaik/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 
-#### `data/Relais/` (64 Artikel)
+#### `data/Relais/` (81 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
+| **ABB** | [`ABB_all.csv`](data/Relais/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290` Stromstoßschalter, `CT-MFS`/`CT-ERD` Zeitrelais, `CR-M`/`CR-P` steckbare Interface-Relais) |
 | **Eaton** | [`Eaton_all.csv`](data/Relais/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (Stromstoßschalter `Z-S`, Installationsrelais `Z-R`, Treppenlicht `TLE`, Multifunktions-Zeitrelais `ETR2`/`ETR4`) |
 | **Eltako** | [`Eltako_all.csv`](data/Relais/Eltako/Eltako_all.csv) | `Eltako_Reiheneinbau_Relais` (`ES12` Stromstoßschalter, `TLZ12` Treppenlicht, `MFZ12` Multifunktions-Zeitrelais, `ER12` Schaltrelais) |
 | **Finder** | [`Finder_all.csv`](data/Relais/Finder/Finder_all.csv) | `Finder_Relais_Zeitrelais` (Serie `20`/`26` Stromstoß, `14` Treppenlicht, `80` Zeitrelais, `22` Installationsrelais, `38`/`48`/`58` Koppelrelais, `40`/`55` Steck-/Industrierelais) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Relais/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 Wechsler & 4 Wechsler, 24 V DC & 230 V AC, mit & ohne Handbedienung/Prüftaste) |
+| **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Relais/Schneider_Electric/Schneider_Electric_all.csv) | `Schneider_Relais_Zeitrelais` (`Acti9 iTL` Stromstoßschalter, `Zelio RE17/RE22` Zeitrelais, `Harmony RXM` 2/4W Steckrelais) |
 | **Siemens** | [`Siemens_all.csv`](data/Relais/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4` Stromstoß-/Schaltrelais, `7LF45` Schaltuhren, `3RP25` Multifunktions-Zeitrelais Schraub & Federzug) |
 | **Theben** | [`Theben_all.csv`](data/Relais/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` Treppenlicht, `TR 610`/`612 top3` & `SELEKTA 170 top3` Digital-/Astro-Zeitschaltuhren) |
 | **Wago** | [`Wago_all.csv`](data/Relais/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Serie 788 2 Wechsler & Serie 858 4 Wechsler, 24 V & 230 V, mit & ohne Handbedienung) |
 
-#### `data/Schuetze/` (100 Artikel)
+#### `data/Schuetze/` (122 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **ABB** | [`ABB_all.csv`](data/Schuetze/ABB/ABB_all.csv) | `Installationsschuetze_ESB` (ESB20–ESB63 brummfrei REG 230 V & 24 V) |
+| **ABB** | [`ABB_all.csv`](data/Schuetze/ABB/ABB_all.csv) | `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3, 100–250 V AC/DC), `Installationsschuetze_ESB` (ESB20–ESB63 brummfrei REG 230 V & 24 V) |
 | **Eaton** | [`Eaton_all.csv`](data/Schuetze/Eaton/Eaton_all.csv) | `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC / RDC24, Schraub & Push-in / Federzug) |
 | **Legrand** | [`Legrand_all.csv`](data/Schuetze/Legrand/Legrand_all.csv) | `Installationsschuetze_CX3` (CX³ 25 A 2S / 4S REG mit & ohne Handschalter) |
-| **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Schuetze/Schneider_Electric/Schneider_Electric_all.csv) | `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2S / 4S REG) |
+| **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Schuetze/Schneider_Electric/Schneider_Electric_all.csv) | `Schuetze_TeSys_Deca_LC1D` (TeSys Deca LC1D09–LC1D65A, 4–30 kW AC-3, 230 V AC & 24 V DC), `Installationsschuetze_Acti9_iCT` (Acti9 iCT 25/40/63 A 2S / 4S REG) |
 | **Siemens** | [`Siemens_all.csv`](data/Schuetze/Siemens/Siemens_all.csv) | `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, 230 V AC & 24 V DC, Schraub & Federzug), `Installationsschuetze_5TT5` (5TT5 20–63 A REG 230 V & 24 V) |
 
-#### `data/Schutzeinrichtung/` (513 Artikel)
+#### `data/Schutzeinrichtung/` (549 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **ABB** | [`ABB_all.csv`](data/Schutzeinrichtung/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Typ A 30/300 mA & DS201 FI/LS), `SLS-Schalter_S751` (S751/3 40 mm Sammelschiene & S751/3DR Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
+| **ABB** | [`ABB_all.csv`](data/Schutzeinrichtung/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Typ A 30/300 mA & DS201 FI/LS), `Motorschutzschalter_MS132` (MS132-0.63 bis MS132-32), `SLS-Schalter_S751` (S751/3 40 mm Sammelschiene & S751/3DR Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
 | **DEHN** | [`DEHN_all.csv`](data/Schutzeinrichtung/DEHN/DEHN_all.csv) | `Ueberspannungsschutz_Typ1_2_3` (DEHNshield ZP / DSH, DEHNventil M/M2, DEHNguard M, DEHNrail M, DEHNflex M) |
 | **Eaton** | [`Eaton_all.csv`](data/Schutzeinrichtung/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 Schraub & Push-in, PKZM4 bis 65 A), `FI-LS_PXK`, `FI-Schalter_PXF`, `D02_Neozed_Lasttrennschalter_Sicherungen` (Z-SLS/CEK, D01/D02 Einsätze & Passhülsen), `NH_Sicherungseinsaetze_Bussmann` (NH000–NH3 gG 16–630 A) |
 | **Finder** | [`Finder_all.csv`](data/Schutzeinrichtung/Finder/Finder_all.csv) | `Ueberspannungsschutz_7P` (Serie 7P Typ 1+2, Typ 2 1p/3p TN-S/TT/TN-C & Typ 2+3 Ableiter) |
@@ -490,6 +495,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Mersen** | [`Mersen_all.csv`](data/Schutzeinrichtung/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1p/3p 63 A D02 Lasttrennschalter, NEOZED D01/D02 gG 2–63 A & Passhülsen), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Schutzeinrichtung/Phoenix_Contact/Phoenix_Contact_all.csv) | `Ueberspannungsschutz_SEC` (FLT-SEC-P Typ 1+2, VAL-SEC Typ 2 TN-S/TT/TN-C & PLT-SEC Typ 3 Ableiter mit FM) |
 | **Rittal** | [`Rittal_all.csv`](data/Schutzeinrichtung/Rittal/Rittal_all.csv) | `RiLine60_NH_Lasttrennschalter` (SV 9343.000–310 NH00–NH3 für 60 mm Sammelschiene) |
+| **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Schutzeinrichtung/Schneider_Electric/Schneider_Electric_all.csv) | `Acti9_LS_FI` (iC60N 1p/3p B10–C32 6 kA & iID 2p/4p 40 A 30 mA Typ A FI), `Motorschutzschalter_TeSys_GV2_GV3` (GV2ME05–GV2ME32 & GV3P40–GV3P65) |
 | **Siemens** | [`Siemens_all.csv`](data/Schutzeinrichtung/Siemens/Siemens_all.csv) | `LS-Schalter_5SY` (5SY4, 10 kA), `LS-Schalter_5SL` (5SL6, 6 kA), `FI_FILS_5SV3_5SU1` (5SV3 Typ A 30/300 mA & 5SU1/5SV1 FI/LS), `Motorschutzschalter_3RV2` (S00/S0/S2, Schraub & Federzug, bis 65 A), `SLS-Schalter_5SP3` (1p/3p E25–E63), `Hauptschalter_Leistungsschalter_5TL1_3VA1` (5TL1 REG 32–125 A & 3VA1/3VA2 Kompaktleistungsschalter 100–630 A), `Netz_Not_Umschalter_3KC` (3KC0 manuell 63–400 A 3p/4p & 3KC6 automatische Netzumschalter 63–160 A), `NH_Lasttrennschalter_3NP1` (NH00–NH3 Montageplatte & 60 mm Sammelschiene), `NH_Sicherungseinsaetze_3NA3` (NH000–NH3 gG 16–630 A), `NEOZED_D01_D02_Sicherungen_Passhuelsen` (5SE2 D01/D02 gG 2–63 A & 5SH5 Passhülsen) |
 | **ZIEHL** | [`Ziehl_all.csv`](data/Schutzeinrichtung/Ziehl/Ziehl_all.csv) | `Ziehl_NA_Schutz_PAVE` (UFR1001E Zentraler NA-Schutz VDE-AR-N 4105, EFR4001IP/4002IP PAV,E-Regler & ER6 Einbaurahmen) |
 

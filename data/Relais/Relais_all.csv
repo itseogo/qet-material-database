@@ -1,5 +1,13 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+ABB E290-16-10/230 Stromstoßschalter 16A 1S 230V AC / 110V DC REG;ABB.E290-16-10-230;ABB;2TAZ312000R2011;;;1;stk;Stromstoßschalter;;;E290-16-10/230;Relais;230V AC;16A;;;;;;;;;7612270939602
+ABB E290-16-20/230 Stromstoßschalter 16A 2S 230V AC / 110V DC REG;ABB.E290-16-20-230;ABB;2TAZ312000R2012;;;1;stk;Stromstoßschalter;;;E290-16-20/230;Relais;230V AC;16A;;;;;;;;;7612270939725
+ABB E290-16-10/24 Stromstoßschalter 16A 1S 24V AC / 12V DC REG;ABB.E290-16-10-24;ABB;2TAZ312000R2041;;;1;stk;Stromstoßschalter;;;E290-16-10/24;Relais;24V AC;16A;;;;;;;;;7612270939572
+ABB CT-MFS.21S Multifunktions-Zeitrelais 2W 24-240V AC/DC;ABB.CT-MFS.21S;ABB;1SVR730010R0200;;;1;stk;Zeitrelais;;;CT-MFS.21S;Relais;24-240V AC/DC;;;;;;;;;;4016779851367
+ABB CT-ERD.12 Einschaltverzögertes Zeitrelais 1W 24-240V AC / 24-48V DC;ABB.CT-ERD.12;ABB;1SVR500100R0000;;;1;stk;Zeitrelais;;;CT-ERD.12;Relais;24-240V AC/DC;;;;;;;;;;4013614350658
+ABB CR-M024DC4L Steckbares Interface-Relais 4W 24V DC mit LED und Prüftaste;ABB.CR-M024DC4L;ABB;1SVR405613R1100;;;1;stk;Koppelrelais;;;CR-M024DC4L;Relais;24V DC;;;;;;;;;;4013614497728
+ABB CR-M230AC4L Steckbares Interface-Relais 4W 230V AC mit LED und Prüftaste;ABB.CR-M230AC4L;ABB;1SVR405613R3100;;;1;stk;Koppelrelais;;;CR-M230AC4L;Relais;230V AC;;;;;;;;;;4013614497766
+ABB CR-P024DC2 Steckbares Interface-Relais 2W 24V DC 8A;ABB.CR-P024DC2;ABB;1SVR405601R1000;;;1;stk;Koppelrelais;;;CR-P024DC2;Relais;24V DC;8A;;;;;;;;;4013614498237
 Stromstoßschalter Z-S230/S, 1S, 16A, 230V AC, 1 TE;ETN.265262;Eaton;265262;;Eaton;1;stk;;;;Z-S230/S;Relais;230 V;16 A;;;17,5;80;60;;;;4015082652623
 Stromstoßschalter Z-S230/SS, 2S, 16A, 230V AC, 1 TE;ETN.265271;Eaton;265271;;Eaton;1;stk;;;;Z-S230/SS;Relais;230 V;16 A;;;17,5;80;60;;;;4015082652715
 Stromstoßschalter Z-S24/S, 1S, 16A, 24V AC / 12V DC, 1 TE;ETN.265535;Eaton;265535;;Eaton;1;stk;;;;Z-S24/S;Relais;24 V AC;16 A;;;17,5;80;60;;;;4015082655358
@@ -42,6 +50,15 @@ Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste)
 Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903310;Phoenix Contact;2903310;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/2X21;Relais;230 V AC;10 A;;;31;96;75;;;;4046356732529
 Koppelrelais RIFLINE 4 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903308;Phoenix Contact;2903308;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LDP-24DC/4X21;Relais;24 V DC;6 A;;;31;96;75;;;;4046356732161
 Koppelrelais RIFLINE 4 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903304;Phoenix Contact;2903304;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/4X21;Relais;230 V AC;6 A;;;31;96;75;;;;4046356732536
+Schneider Electric Acti9 iTL Stromstoßschalter 16A 1S 230V AC / 110V DC REG;SCH.A9C30811;Schneider Electric;A9C30811;;;1;stk;Stromstoßschalter;;;iTL 16A 1S 230V;Relais;230V AC;16A;;;;;;;;;3606480088957
+Schneider Electric Acti9 iTL Stromstoßschalter 16A 2S 230V AC / 110V DC REG;SCH.A9C30812;Schneider Electric;A9C30812;;;1;stk;Stromstoßschalter;;;iTL 16A 2S 230V;Relais;230V AC;16A;;;;;;;;;3606480088995
+Schneider Electric Acti9 iTL Stromstoßschalter 16A 1S 24V AC / 12V DC REG;SCH.A9C30111;Schneider Electric;A9C30111;;;1;stk;Stromstoßschalter;;;iTL 16A 1S 24V;Relais;24V AC;16A;;;;;;;;;3606480088971
+Schneider Electric Zelio RE17RMMW Multifunktions-Zeitrelais 1W 8A 12-240V AC/DC;SCH.RE17RMMW;Schneider Electric;RE17RMMW;;;1;stk;Zeitrelais;;;RE17RMMW;Relais;12-240V AC/DC;8A;;;;;;;;;3606480552762
+Schneider Electric Zelio RE22R1MYMR Multifunktions-Zeitrelais 1W 24-240V AC/DC;SCH.RE22R1MYMR;Schneider Electric;RE22R1MYMR;;;1;stk;Zeitrelais;;;RE22R1MYMR;Relais;24-240V AC/DC;;;;;;;;;;3606480792434
+Schneider Electric Harmony RXM4AB2BD Miniatur-Steckrelais 4W 6A 24V DC mit LED und Prüftaste;SCH.RXM4AB2BD;Schneider Electric;RXM4AB2BD;;;1;stk;Koppelrelais;;;RXM4AB2BD;Relais;24V DC;6A;;;;;;;;;3389119403818
+Schneider Electric Harmony RXM4AB2P7 Miniatur-Steckrelais 4W 6A 230V AC mit LED und Prüftaste;SCH.RXM4AB2P7;Schneider Electric;RXM4AB2P7;;;1;stk;Koppelrelais;;;RXM4AB2P7;Relais;230V AC;6A;;;;;;;;;3389119403887
+Schneider Electric Harmony RXM2AB2BD Miniatur-Steckrelais 2W 12A 24V DC mit LED und Prüftaste;SCH.RXM2AB2BD;Schneider Electric;RXM2AB2BD;;;1;stk;Koppelrelais;;;RXM2AB2BD;Relais;24V DC;12A;;;;;;;;;3389119403474
+Schneider Electric Harmony RXM2AB2P7 Miniatur-Steckrelais 2W 12A 230V AC mit LED und Prüftaste;SCH.RXM2AB2P7;Schneider Electric;RXM2AB2P7;;;1;stk;Koppelrelais;;;RXM2AB2P7;Relais;230V AC;12A;;;;;;;;;3389119403535
 Stromstoßschalter SENTRON 5TT4101-0, 1S, 16A, 230V AC, 1 TE;SIE.5TT4101-0;Siemens;5TT4101-0;;Siemens;1;stk;;;;5TT4101-0;Relais;230 V;16 A;;;18;90;70;;;;4001869312408
 Stromstoßschalter SENTRON 5TT4102-0, 2S, 16A, 230V AC, 1 TE;SIE.5TT4102-0;Siemens;5TT4102-0;;Siemens;1;stk;;;;5TT4102-0;Relais;230 V;16 A;;;18;90;70;;;;4001869312453
 Stromstoßschalter SENTRON 5TT4101-2, 1S, 16A, 24V AC, 1 TE;SIE.5TT4101-2;Siemens;5TT4101-2;;Siemens;1;stk;;;;5TT4101-2;Relais;24 V AC;16 A;;;18;90;70;;;;4001869312385

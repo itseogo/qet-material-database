@@ -1339,6 +1339,14 @@ SMA Sunny Tripower X 20 3-phasiger String-Wechselrichter 20kW;SMA.STP20-50;SMA;S
 SMA Sunny Tripower X 25 3-phasiger String-Wechselrichter 25kW;SMA.STP25-50;SMA;STP 25-50;;;1;stk;Wechselrichter;;;STP 25-50;Photovoltaik;400V AC;;;;;;;;;;4262431420529
 SMA Home Storage Batteriemodul 3.28kWh Hochvolt LiFePO4;SMA.HS-BM-3.28-10;SMA;HS-BM-3.28-10;;;1;stk;Batteriespeicher;;;HS-BM-3.28-10;Photovoltaik;;;;;;;;;;;4262431422523
 SMA Home Storage Basis- und Steuereinheit;SMA.HS-BU-10;SMA;HS-BU-10;;;1;stk;Batteriesteuerung;;;HS-BU-10;Photovoltaik;;;;;;;;;;;4262431422530
+ABB E290-16-10/230 Stromstoßschalter 16A 1S 230V AC / 110V DC REG;ABB.E290-16-10-230;ABB;2TAZ312000R2011;;;1;stk;Stromstoßschalter;;;E290-16-10/230;Relais;230V AC;16A;;;;;;;;;7612270939602
+ABB E290-16-20/230 Stromstoßschalter 16A 2S 230V AC / 110V DC REG;ABB.E290-16-20-230;ABB;2TAZ312000R2012;;;1;stk;Stromstoßschalter;;;E290-16-20/230;Relais;230V AC;16A;;;;;;;;;7612270939725
+ABB E290-16-10/24 Stromstoßschalter 16A 1S 24V AC / 12V DC REG;ABB.E290-16-10-24;ABB;2TAZ312000R2041;;;1;stk;Stromstoßschalter;;;E290-16-10/24;Relais;24V AC;16A;;;;;;;;;7612270939572
+ABB CT-MFS.21S Multifunktions-Zeitrelais 2W 24-240V AC/DC;ABB.CT-MFS.21S;ABB;1SVR730010R0200;;;1;stk;Zeitrelais;;;CT-MFS.21S;Relais;24-240V AC/DC;;;;;;;;;;4016779851367
+ABB CT-ERD.12 Einschaltverzögertes Zeitrelais 1W 24-240V AC / 24-48V DC;ABB.CT-ERD.12;ABB;1SVR500100R0000;;;1;stk;Zeitrelais;;;CT-ERD.12;Relais;24-240V AC/DC;;;;;;;;;;4013614350658
+ABB CR-M024DC4L Steckbares Interface-Relais 4W 24V DC mit LED und Prüftaste;ABB.CR-M024DC4L;ABB;1SVR405613R1100;;;1;stk;Koppelrelais;;;CR-M024DC4L;Relais;24V DC;;;;;;;;;;4013614497728
+ABB CR-M230AC4L Steckbares Interface-Relais 4W 230V AC mit LED und Prüftaste;ABB.CR-M230AC4L;ABB;1SVR405613R3100;;;1;stk;Koppelrelais;;;CR-M230AC4L;Relais;230V AC;;;;;;;;;;4013614497766
+ABB CR-P024DC2 Steckbares Interface-Relais 2W 24V DC 8A;ABB.CR-P024DC2;ABB;1SVR405601R1000;;;1;stk;Koppelrelais;;;CR-P024DC2;Relais;24V DC;8A;;;;;;;;;4013614498237
 Stromstoßschalter Z-S230/S, 1S, 16A, 230V AC, 1 TE;ETN.265262;Eaton;265262;;Eaton;1;stk;;;;Z-S230/S;Relais;230 V;16 A;;;17,5;80;60;;;;4015082652623
 Stromstoßschalter Z-S230/SS, 2S, 16A, 230V AC, 1 TE;ETN.265271;Eaton;265271;;Eaton;1;stk;;;;Z-S230/SS;Relais;230 V;16 A;;;17,5;80;60;;;;4015082652715
 Stromstoßschalter Z-S24/S, 1S, 16A, 24V AC / 12V DC, 1 TE;ETN.265535;Eaton;265535;;Eaton;1;stk;;;;Z-S24/S;Relais;24 V AC;16 A;;;17,5;80;60;;;;4015082655358
@@ -1381,6 +1389,15 @@ Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste)
 Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903310;Phoenix Contact;2903310;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/2X21;Relais;230 V AC;10 A;;;31;96;75;;;;4046356732529
 Koppelrelais RIFLINE 4 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903308;Phoenix Contact;2903308;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LDP-24DC/4X21;Relais;24 V DC;6 A;;;31;96;75;;;;4046356732161
 Koppelrelais RIFLINE 4 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903304;Phoenix Contact;2903304;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/4X21;Relais;230 V AC;6 A;;;31;96;75;;;;4046356732536
+Schneider Electric Acti9 iTL Stromstoßschalter 16A 1S 230V AC / 110V DC REG;SCH.A9C30811;Schneider Electric;A9C30811;;;1;stk;Stromstoßschalter;;;iTL 16A 1S 230V;Relais;230V AC;16A;;;;;;;;;3606480088957
+Schneider Electric Acti9 iTL Stromstoßschalter 16A 2S 230V AC / 110V DC REG;SCH.A9C30812;Schneider Electric;A9C30812;;;1;stk;Stromstoßschalter;;;iTL 16A 2S 230V;Relais;230V AC;16A;;;;;;;;;3606480088995
+Schneider Electric Acti9 iTL Stromstoßschalter 16A 1S 24V AC / 12V DC REG;SCH.A9C30111;Schneider Electric;A9C30111;;;1;stk;Stromstoßschalter;;;iTL 16A 1S 24V;Relais;24V AC;16A;;;;;;;;;3606480088971
+Schneider Electric Zelio RE17RMMW Multifunktions-Zeitrelais 1W 8A 12-240V AC/DC;SCH.RE17RMMW;Schneider Electric;RE17RMMW;;;1;stk;Zeitrelais;;;RE17RMMW;Relais;12-240V AC/DC;8A;;;;;;;;;3606480552762
+Schneider Electric Zelio RE22R1MYMR Multifunktions-Zeitrelais 1W 24-240V AC/DC;SCH.RE22R1MYMR;Schneider Electric;RE22R1MYMR;;;1;stk;Zeitrelais;;;RE22R1MYMR;Relais;24-240V AC/DC;;;;;;;;;;3606480792434
+Schneider Electric Harmony RXM4AB2BD Miniatur-Steckrelais 4W 6A 24V DC mit LED und Prüftaste;SCH.RXM4AB2BD;Schneider Electric;RXM4AB2BD;;;1;stk;Koppelrelais;;;RXM4AB2BD;Relais;24V DC;6A;;;;;;;;;3389119403818
+Schneider Electric Harmony RXM4AB2P7 Miniatur-Steckrelais 4W 6A 230V AC mit LED und Prüftaste;SCH.RXM4AB2P7;Schneider Electric;RXM4AB2P7;;;1;stk;Koppelrelais;;;RXM4AB2P7;Relais;230V AC;6A;;;;;;;;;3389119403887
+Schneider Electric Harmony RXM2AB2BD Miniatur-Steckrelais 2W 12A 24V DC mit LED und Prüftaste;SCH.RXM2AB2BD;Schneider Electric;RXM2AB2BD;;;1;stk;Koppelrelais;;;RXM2AB2BD;Relais;24V DC;12A;;;;;;;;;3389119403474
+Schneider Electric Harmony RXM2AB2P7 Miniatur-Steckrelais 2W 12A 230V AC mit LED und Prüftaste;SCH.RXM2AB2P7;Schneider Electric;RXM2AB2P7;;;1;stk;Koppelrelais;;;RXM2AB2P7;Relais;230V AC;12A;;;;;;;;;3389119403535
 Stromstoßschalter SENTRON 5TT4101-0, 1S, 16A, 230V AC, 1 TE;SIE.5TT4101-0;Siemens;5TT4101-0;;Siemens;1;stk;;;;5TT4101-0;Relais;230 V;16 A;;;18;90;70;;;;4001869312408
 Stromstoßschalter SENTRON 5TT4102-0, 2S, 16A, 230V AC, 1 TE;SIE.5TT4102-0;Siemens;5TT4102-0;;Siemens;1;stk;;;;5TT4102-0;Relais;230 V;16 A;;;18;90;70;;;;4001869312453
 Stromstoßschalter SENTRON 5TT4101-2, 1S, 16A, 24V AC, 1 TE;SIE.5TT4101-2;Siemens;5TT4101-2;;Siemens;1;stk;;;;5TT4101-2;Relais;24 V AC;16 A;;;18;90;70;;;;4001869312385
@@ -1408,6 +1425,15 @@ ABB ESB25-40N-06 Installationsschütz REG brummfrei 25A 4S Spule 230V AC/DC 2TE;
 ABB ESB25-40N-01 Installationsschütz REG brummfrei 25A 4S Spule 24V AC/DC 2TE;ABB.1SAE231111R0140;ABB;1SAE231111R0140;;;1;stk;Installationsschütz;;;ESB25-40N-01;Schütze;24V AC/DC;25A;;;36;85;65;;;;4013614517679
 ABB ESB40-40N-06 Installationsschütz REG brummfrei 40A 4S Spule 230V AC/DC 3TE;ABB.1SAE341111R0640;ABB;1SAE341111R0640;;;1;stk;Installationsschütz;;;ESB40-40N-06;Schütze;230V AC/DC;40A;;;54;85;65;;;;4013614518515
 ABB ESB63-40N-06 Installationsschütz REG brummfrei 63A 4S Spule 230V AC/DC 3TE;ABB.1SAE661111R0640;ABB;1SAE661111R0640;;;1;stk;Installationsschütz;;;ESB63-40N-06;Schütze;230V AC/DC;63A;;;54;85;65;;;;4013614533228
+ABB AF09-30-10-13 Leistungsschütz 3-polig 4kW AC-3 1S 100-250V AC/DC;ABB.AF09-30-10-13;ABB;1SBL137001R1310;;;1;stk;Schütz;;;AF09-30-10-13;Schütze;100-250V AC/DC;9A;;;;;;;;;3471523110038
+ABB AF12-30-10-13 Leistungsschütz 3-polig 5,5kW AC-3 1S 100-250V AC/DC;ABB.AF12-30-10-13;ABB;1SBL157001R1310;;;1;stk;Schütz;;;AF12-30-10-13;Schütze;100-250V AC/DC;12A;;;;;;;;;3471523110335
+ABB AF16-30-10-13 Leistungsschütz 3-polig 7,5kW AC-3 1S 100-250V AC/DC;ABB.AF16-30-10-13;ABB;1SBL177001R1310;;;1;stk;Schütz;;;AF16-30-10-13;Schütze;100-250V AC/DC;16A;;;;;;;;;3471523110632
+ABB AF26-30-00-13 Leistungsschütz 3-polig 11kW AC-3 100-250V AC/DC;ABB.AF26-30-00-13;ABB;1SBL237001R1300;;;1;stk;Schütz;;;AF26-30-00-13;Schütze;100-250V AC/DC;26A;;;;;;;;;3471523110939
+ABB AF30-30-00-13 Leistungsschütz 3-polig 15kW AC-3 100-250V AC/DC;ABB.AF30-30-00-13;ABB;1SBL277001R1300;;;1;stk;Schütz;;;AF30-30-00-13;Schütze;100-250V AC/DC;30A;;;;;;;;;3471523111233
+ABB AF38-30-00-13 Leistungsschütz 3-polig 18,5kW AC-3 100-250V AC/DC;ABB.AF38-30-00-13;ABB;1SBL297001R1300;;;1;stk;Schütz;;;AF38-30-00-13;Schütze;100-250V AC/DC;38A;;;;;;;;;3471523111530
+ABB AF40-30-00-13 Leistungsschütz 3-polig 18,5kW AC-3 100-250V AC/DC;ABB.AF40-30-00-13;ABB;1SBL347001R1300;;;1;stk;Schütz;;;AF40-30-00-13;Schütze;100-250V AC/DC;40A;;;;;;;;;3471523132030
+ABB AF52-30-00-13 Leistungsschütz 3-polig 22kW AC-3 100-250V AC/DC;ABB.AF52-30-00-13;ABB;1SBL367001R1300;;;1;stk;Schütz;;;AF52-30-00-13;Schütze;100-250V AC/DC;52A;;;;;;;;;3471523132337
+ABB AF65-30-00-13 Leistungsschütz 3-polig 30kW AC-3 100-250V AC/DC;ABB.AF65-30-00-13;ABB;1SBL387001R1300;;;1;stk;Schütz;;;AF65-30-00-13;Schütze;100-250V AC/DC;65A;;;;;;;;;3471523132634
 Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 230V AC, 1S, Schraub;ETN.276550;Eaton;276550;;Eaton;1;stk;;;;DILM7-10(230V50HZ,240V60HZ);Schütze;400 V;7 A;;;45;68;75;;;;4015082765507
 Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 24V DC, 1S, Schraub;ETN.276565;Eaton;276565;;Eaton;1;stk;;;;DILM7-10(24VDC);Schütze;400 V;7 A;;;45;68;75;;;;4015082765651
 Leistungsschütz DILM7-10-PI, 3 kW / 7A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199219;Eaton;199219;;Eaton;1;stk;;;;DILM7-10-PI(230V50HZ);Schütze;400 V;7 A;;;45;68;75;;;;4015081973033
@@ -1454,6 +1480,19 @@ Schneider Electric Acti9 iCT Installationsschütz REG 25A 4S 230V AC 2TE;SE.A9C2
 Schneider Electric Acti9 iCT Installationsschütz REG 25A 4S 230V AC 2TE;SE.A9C20834;Schneider Electric;A9C20834;;;1;stk;Installationsschütz;;;A9C20834;Schütze;230V AC;25A;;;36;81;60;;;;3606480088599
 Schneider Electric Acti9 iCT Installationsschütz REG 40A 4S 230V AC 3TE;SE.A9C20844;Schneider Electric;A9C20844;;;1;stk;Installationsschütz;;;A9C20844;Schütze;230V AC;40A;;;54;85;60;;;;3606480088629
 Schneider Electric Acti9 iCT Installationsschütz REG 63A 4S 230V AC 3TE;SE.A9C20864;Schneider Electric;A9C20864;;;1;stk;Installationsschütz;;;A9C20864;Schütze;230V AC;63A;;;54;85;60;;;;3606480375156
+Schneider Electric TeSys Deca LC1D09P7 Leistungsschütz 3-polig 4kW AC-3 1S+1Ö 230V AC;SCH.LC1D09P7;Schneider Electric;LC1D09P7;;;1;stk;Schütz;;;LC1D09P7;Schütze;230V AC;9A;;;;;;;;;3389110348903
+Schneider Electric TeSys Deca LC1D12P7 Leistungsschütz 3-polig 5,5kW AC-3 1S+1Ö 230V AC;SCH.LC1D12P7;Schneider Electric;LC1D12P7;;;1;stk;Schütz;;;LC1D12P7;Schütze;230V AC;12A;;;;;;;;;3389110349306
+Schneider Electric TeSys Deca LC1D18P7 Leistungsschütz 3-polig 7,5kW AC-3 1S+1Ö 230V AC;SCH.LC1D18P7;Schneider Electric;LC1D18P7;;;1;stk;Schütz;;;LC1D18P7;Schütze;230V AC;18A;;;;;;;;;3389110349535
+Schneider Electric TeSys Deca LC1D25P7 Leistungsschütz 3-polig 11kW AC-3 1S+1Ö 230V AC;SCH.LC1D25P7;Schneider Electric;LC1D25P7;;;1;stk;Schütz;;;LC1D25P7;Schütze;230V AC;25A;;;;;;;;;3389110349825
+Schneider Electric TeSys Deca LC1D32P7 Leistungsschütz 3-polig 15kW AC-3 1S+1Ö 230V AC;SCH.LC1D32P7;Schneider Electric;LC1D32P7;;;1;stk;Schütz;;;LC1D32P7;Schütze;230V AC;32A;;;;;;;;;3389110350128
+Schneider Electric TeSys Deca LC1D40AP7 Leistungsschütz 3-polig 18,5kW AC-3 1S+1Ö 230V AC;SCH.LC1D40AP7;Schneider Electric;LC1D40AP7;;;1;stk;Schütz;;;LC1D40AP7;Schütze;230V AC;40A;;;;;;;;;3389119408400
+Schneider Electric TeSys Deca LC1D50AP7 Leistungsschütz 3-polig 22kW AC-3 1S+1Ö 230V AC;SCH.LC1D50AP7;Schneider Electric;LC1D50AP7;;;1;stk;Schütz;;;LC1D50AP7;Schütze;230V AC;50A;;;;;;;;;3389119408707
+Schneider Electric TeSys Deca LC1D65AP7 Leistungsschütz 3-polig 30kW AC-3 1S+1Ö 230V AC;SCH.LC1D65AP7;Schneider Electric;LC1D65AP7;;;1;stk;Schütz;;;LC1D65AP7;Schütze;230V AC;65A;;;;;;;;;3389119409025
+Schneider Electric TeSys Deca LC1D09BD Leistungsschütz 3-polig 4kW AC-3 1S+1Ö 24V DC;SCH.LC1D09BD;Schneider Electric;LC1D09BD;;;1;stk;Schütz;;;LC1D09BD;Schütze;24V DC;9A;;;;;;;;;3389110353075
+Schneider Electric TeSys Deca LC1D12BD Leistungsschütz 3-polig 5,5kW AC-3 1S+1Ö 24V DC;SCH.LC1D12BD;Schneider Electric;LC1D12BD;;;1;stk;Schütz;;;LC1D12BD;Schütze;24V DC;12A;;;;;;;;;3389110353716
+Schneider Electric TeSys Deca LC1D18BD Leistungsschütz 3-polig 7,5kW AC-3 1S+1Ö 24V DC;SCH.LC1D18BD;Schneider Electric;LC1D18BD;;;1;stk;Schütz;;;LC1D18BD;Schütze;24V DC;18A;;;;;;;;;3389110354775
+Schneider Electric TeSys Deca LC1D25BD Leistungsschütz 3-polig 11kW AC-3 1S+1Ö 24V DC;SCH.LC1D25BD;Schneider Electric;LC1D25BD;;;1;stk;Schütz;;;LC1D25BD;Schütze;24V DC;25A;;;;;;;;;3389110355994
+Schneider Electric TeSys Deca LC1D32BD Leistungsschütz 3-polig 15kW AC-3 1S+1Ö 24V DC;SCH.LC1D32BD;Schneider Electric;LC1D32BD;;;1;stk;Schütz;;;LC1D32BD;Schütze;24V DC;32A;;;;;;;;;3389110357257
 Siemens SENTRON 5TT5 Installationsschütz REG 20A 2S Spule 230V AC 1TE;SIE.5TT5000-0;Siemens;5TT5000-0;;;1;stk;Installationsschütz;;;5TT5000-0;Schütze;230V AC;20A;;;18;90;71;;;;4001869434957
 Siemens SENTRON 5TT5 Installationsschütz REG 20A 2S Spule 24V AC/DC 1TE;SIE.5TT5000-2;Siemens;5TT5000-2;;;1;stk;Installationsschütz;;;5TT5000-2;Schütze;24V AC/DC;20A;;;18;90;71;;;;4001869434964
 Siemens SENTRON 5TT5 Installationsschütz REG 25A 4S Spule 230V AC 2TE;SIE.5TT5030-0;Siemens;5TT5030-0;;;1;stk;Installationsschütz;;;5TT5030-0;Schütze;230V AC;25A;;;36;90;71;;;;4001869435053
@@ -1549,6 +1588,17 @@ Leitungsschutzschalter S203-C32, 32A, 3p, C, 6kA;ABB.2CDS253001R0324;ABB;2CDS253
 Leitungsschutzschalter S203-C40, 40A, 3p, C, 6kA;ABB.2CDS253001R0404;ABB;2CDS253001R0404;;ABB;1;stk;;;;S203-C40;Schutzeinrichtung;400 V;40 A;;;52,5;88;69;;;;4016779468404
 Leitungsschutzschalter S203-C50, 50A, 3p, C, 6kA;ABB.2CDS253001R0504;ABB;2CDS253001R0504;;ABB;1;stk;;;;S203-C50;Schutzeinrichtung;400 V;50 A;;;52,5;88;69;;;;4016779551069
 Leitungsschutzschalter S203-C63, 63A, 3p, C, 6kA;ABB.2CDS253001R0634;ABB;2CDS253001R0634;;ABB;1;stk;;;;S203-C63;Schutzeinrichtung;400 V;63 A;;;52,5;88;69;;;;4016779551076
+ABB MS132-0.63 Motorschutzschalter 0,40-0,63A 3-polig;ABB.MS132-0.63;ABB;1SAM350000R1004;;;1;stk;Motorschutzschalter;;;MS132-0.63;Schutzeinrichtung;400V AC;0.63A;;;;;;;;;4013614400049
+ABB MS132-1.0 Motorschutzschalter 0,63-1,00A 3-polig;ABB.MS132-1.0;ABB;1SAM350000R1005;;;1;stk;Motorschutzschalter;;;MS132-1.0;Schutzeinrichtung;400V AC;1A;;;;;;;;;4013614400056
+ABB MS132-1.6 Motorschutzschalter 1,00-1,60A 3-polig;ABB.MS132-1.6;ABB;1SAM350000R1006;;;1;stk;Motorschutzschalter;;;MS132-1.6;Schutzeinrichtung;400V AC;1.6A;;;;;;;;;4013614400063
+ABB MS132-2.5 Motorschutzschalter 1,60-2,50A 3-polig;ABB.MS132-2.5;ABB;1SAM350000R1007;;;1;stk;Motorschutzschalter;;;MS132-2.5;Schutzeinrichtung;400V AC;2.5A;;;;;;;;;4013614400070
+ABB MS132-4.0 Motorschutzschalter 2,50-4,00A 3-polig;ABB.MS132-4.0;ABB;1SAM350000R1008;;;1;stk;Motorschutzschalter;;;MS132-4.0;Schutzeinrichtung;400V AC;4A;;;;;;;;;4013614400087
+ABB MS132-6.3 Motorschutzschalter 4,00-6,30A 3-polig;ABB.MS132-6.3;ABB;1SAM350000R1009;;;1;stk;Motorschutzschalter;;;MS132-6.3;Schutzeinrichtung;400V AC;6.3A;;;;;;;;;4013614400094
+ABB MS132-10 Motorschutzschalter 6,30-10,0A 3-polig;ABB.MS132-10;ABB;1SAM350000R1010;;;1;stk;Motorschutzschalter;;;MS132-10;Schutzeinrichtung;400V AC;10A;;;;;;;;;4013614400100
+ABB MS132-16 Motorschutzschalter 10,0-16,0A 3-polig;ABB.MS132-16;ABB;1SAM350000R1011;;;1;stk;Motorschutzschalter;;;MS132-16;Schutzeinrichtung;400V AC;16A;;;;;;;;;4013614400117
+ABB MS132-20 Motorschutzschalter 16,0-20,0A 3-polig;ABB.MS132-20;ABB;1SAM350000R1013;;;1;stk;Motorschutzschalter;;;MS132-20;Schutzeinrichtung;400V AC;20A;;;;;;;;;4013614400131
+ABB MS132-25 Motorschutzschalter 20,0-25,0A 3-polig;ABB.MS132-25;ABB;1SAM350000R1014;;;1;stk;Motorschutzschalter;;;MS132-25;Schutzeinrichtung;400V AC;25A;;;;;;;;;4013614400148
+ABB MS132-32 Motorschutzschalter 25,0-32,0A 3-polig;ABB.MS132-32;ABB;1SAM350000R1015;;;1;stk;Motorschutzschalter;;;MS132-32;Schutzeinrichtung;400V AC;32A;;;;;;;;;4013614400155
 SLS-Schalter S751/3-E25, 25A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4252;ABB;2CDS781001R4252;;ABB;1;stk;;;;S751/3-E25;Schutzeinrichtung;400 V;25 A;;;81;130;92;;;;4016779660501
 SLS-Schalter S751/3-E35, 35A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4352;ABB;2CDS781001R4352;;ABB;1;stk;;;;S751/3-E35;Schutzeinrichtung;400 V;35 A;;;81;130;92;;;;4016779660495
 SLS-Schalter S751/3-E40, 40A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4402;ABB;2CDS781001R4402;;ABB;1;stk;;;;S751/3-E40;Schutzeinrichtung;400 V;40 A;;;81;130;92;;;;4016779660488
@@ -1826,6 +1876,31 @@ Rittal RiLine60 NH-Sicherungslasttrenner NH2 3-polig 400A 60mm Sammelschiene Rah
 Rittal RiLine60 NH-Sicherungslasttrenner NH2 3-polig 400A 60mm Sammelschiene Schraube M10;RIT.9343.210;Rittal;9343.210;;;1;stk;NH-Lasttrennschalter;;;SV 9343.210;Schutzeinrichtung;690V AC;400A;;;210;298;;;;;4028177540392
 Rittal RiLine60 NH-Sicherungslasttrenner NH3 3-polig 630A 60mm Sammelschiene Rahmenklemme;RIT.9343.300;Rittal;9343.300;;;1;stk;NH-Lasttrennschalter;;;SV 9343.300;Schutzeinrichtung;690V AC;630A;;;250;298;;;;;4028177540446
 Rittal RiLine60 NH-Sicherungslasttrenner NH3 3-polig 630A 60mm Sammelschiene Schraube M10;RIT.9343.310;Rittal;9343.310;;;1;stk;NH-Lasttrennschalter;;;SV 9343.310;Schutzeinrichtung;690V AC;630A;;;250;298;;;;;4028177540453
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig B10 6kA;SCH.A9F03110;Schneider Electric;A9F03110;;;1;stk;LS-Schalter;;;iC60N 1P B10;Schutzeinrichtung;230V AC;10A;;;;;;;;;3606480439674
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig B16 6kA;SCH.A9F73116;Schneider Electric;A9F73116;;;1;stk;LS-Schalter;;;iC60N 1P B16;Schutzeinrichtung;230V AC;16A;;;;;;;;;3606480079023
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig B20 6kA;SCH.A9F73120;Schneider Electric;A9F73120;;;1;stk;LS-Schalter;;;iC60N 1P B20;Schutzeinrichtung;230V AC;20A;;;;;;;;;3606480079030
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig C16 6kA;SCH.A9F74116;Schneider Electric;A9F74116;;;1;stk;LS-Schalter;;;iC60N 1P C16;Schutzeinrichtung;230V AC;16A;;;;;;;;;3606480079313
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig C20 6kA;SCH.A9F74120;Schneider Electric;A9F74120;;;1;stk;LS-Schalter;;;iC60N 1P C20;Schutzeinrichtung;230V AC;20A;;;;;;;;;3606480079320
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig C32 6kA;SCH.A9F74132;Schneider Electric;A9F74132;;;1;stk;LS-Schalter;;;iC60N 1P C32;Schutzeinrichtung;230V AC;32A;;;;;;;;;3606480079351
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 3-polig C16 6kA;SCH.A9F74316;Schneider Electric;A9F74316;;;1;stk;LS-Schalter;;;iC60N 3P C16;Schutzeinrichtung;400V AC;16A;;;;;;;;;3606480079658
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 3-polig C20 6kA;SCH.A9F74320;Schneider Electric;A9F74320;;;1;stk;LS-Schalter;;;iC60N 3P C20;Schutzeinrichtung;400V AC;20A;;;;;;;;;3606480079665
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 3-polig C32 6kA;SCH.A9F74332;Schneider Electric;A9F74332;;;1;stk;LS-Schalter;;;iC60N 3P C32;Schutzeinrichtung;400V AC;32A;;;;;;;;;3606480079696
+Schneider Electric Acti9 iID FI-Schutzschalter 2-polig 40A 30mA Typ A;SCH.A9R21240;Schneider Electric;A9R21240;;;1;stk;FI-Schalter;;;iID 2P 40A 30mA A;Schutzeinrichtung;230V AC;40A;;;;;;;;;3606480374685
+Schneider Electric Acti9 iID FI-Schutzschalter 4-polig 40A 30mA Typ A;SCH.A9R21440;Schneider Electric;A9R21440;;;1;stk;FI-Schalter;;;iID 4P 40A 30mA A;Schutzeinrichtung;400V AC;40A;;;;;;;;;3606480090875
+Schneider Electric TeSys GV2ME05 Motorschutzschalter 0,63-1,0A 3-polig;SCH.GV2ME05;Schneider Electric;GV2ME05;;;1;stk;Motorschutzschalter;;;GV2ME05;Schutzeinrichtung;400V AC;1A;;;;;;;;;3389110343038
+Schneider Electric TeSys GV2ME06 Motorschutzschalter 1,0-1,6A 3-polig;SCH.GV2ME06;Schneider Electric;GV2ME06;;;1;stk;Motorschutzschalter;;;GV2ME06;Schutzeinrichtung;400V AC;1.6A;;;;;;;;;3389110343052
+Schneider Electric TeSys GV2ME07 Motorschutzschalter 1,6-2,5A 3-polig;SCH.GV2ME07;Schneider Electric;GV2ME07;;;1;stk;Motorschutzschalter;;;GV2ME07;Schutzeinrichtung;400V AC;2.5A;;;;;;;;;3389110343076
+Schneider Electric TeSys GV2ME08 Motorschutzschalter 2,5-4,0A 3-polig;SCH.GV2ME08;Schneider Electric;GV2ME08;;;1;stk;Motorschutzschalter;;;GV2ME08;Schutzeinrichtung;400V AC;4A;;;;;;;;;3389110343090
+Schneider Electric TeSys GV2ME10 Motorschutzschalter 4,0-6,3A 3-polig;SCH.GV2ME10;Schneider Electric;GV2ME10;;;1;stk;Motorschutzschalter;;;GV2ME10;Schutzeinrichtung;400V AC;6.3A;;;;;;;;;3389110343113
+Schneider Electric TeSys GV2ME14 Motorschutzschalter 6,0-10,0A 3-polig;SCH.GV2ME14;Schneider Electric;GV2ME14;;;1;stk;Motorschutzschalter;;;GV2ME14;Schutzeinrichtung;400V AC;10A;;;;;;;;;3389110343137
+Schneider Electric TeSys GV2ME16 Motorschutzschalter 9,0-14,0A 3-polig;SCH.GV2ME16;Schneider Electric;GV2ME16;;;1;stk;Motorschutzschalter;;;GV2ME16;Schutzeinrichtung;400V AC;14A;;;;;;;;;3389110343175
+Schneider Electric TeSys GV2ME20 Motorschutzschalter 13,0-18,0A 3-polig;SCH.GV2ME20;Schneider Electric;GV2ME20;;;1;stk;Motorschutzschalter;;;GV2ME20;Schutzeinrichtung;400V AC;18A;;;;;;;;;3389110343199
+Schneider Electric TeSys GV2ME21 Motorschutzschalter 17,0-23,0A 3-polig;SCH.GV2ME21;Schneider Electric;GV2ME21;;;1;stk;Motorschutzschalter;;;GV2ME21;Schutzeinrichtung;400V AC;23A;;;;;;;;;3389110343212
+Schneider Electric TeSys GV2ME22 Motorschutzschalter 20,0-25,0A 3-polig;SCH.GV2ME22;Schneider Electric;GV2ME22;;;1;stk;Motorschutzschalter;;;GV2ME22;Schutzeinrichtung;400V AC;25A;;;;;;;;;3389110343250
+Schneider Electric TeSys GV2ME32 Motorschutzschalter 24,0-32,0A 3-polig;SCH.GV2ME32;Schneider Electric;GV2ME32;;;1;stk;Motorschutzschalter;;;GV2ME32;Schutzeinrichtung;400V AC;32A;;;;;;;;;3389110343298
+Schneider Electric TeSys GV3P40 Motorschutzschalter 30-40A 3-polig EverLink;SCH.GV3P40;Schneider Electric;GV3P40;;;1;stk;Motorschutzschalter;;;GV3P40;Schutzeinrichtung;400V AC;40A;;;;;;;;;3389119405393
+Schneider Electric TeSys GV3P50 Motorschutzschalter 37-50A 3-polig EverLink;SCH.GV3P50;Schneider Electric;GV3P50;;;1;stk;Motorschutzschalter;;;GV3P50;Schutzeinrichtung;400V AC;50A;;;;;;;;;3389119405409
+Schneider Electric TeSys GV3P65 Motorschutzschalter 48-65A 3-polig EverLink;SCH.GV3P65;Schneider Electric;GV3P65;;;1;stk;Motorschutzschalter;;;GV3P65;Schutzeinrichtung;400V AC;65A;;;;;;;;;3389119405416
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 25A 30mA;SIE.5SV3312-6;Siemens;5SV3312-6;;;1;stk;FI-Schalter;;;5SV3312-6;Schutzeinrichtung;230V AC;25A;;;36;90;70;;;;4001869429632
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 40A 30mA;SIE.5SV3314-6;Siemens;5SV3314-6;;;1;stk;FI-Schalter;;;5SV3314-6;Schutzeinrichtung;230V AC;40A;;;36;90;70;;;;4001869429649
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 25A 30mA;SIE.5SV3342-6;Siemens;5SV3342-6;;;1;stk;FI-Schalter;;;5SV3342-6;Schutzeinrichtung;400V AC;25A;;;72;90;70;;;;4001869427768

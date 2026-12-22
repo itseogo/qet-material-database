@@ -1,0 +1,13 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+ABB MS132-0.63 Motorschutzschalter 0,40-0,63A 3-polig;ABB.MS132-0.63;ABB;1SAM350000R1004;;;1;stk;Motorschutzschalter;;;MS132-0.63;Schutzeinrichtung;400V AC;0.63A;;;;;;;;;4013614400049
+ABB MS132-1.0 Motorschutzschalter 0,63-1,00A 3-polig;ABB.MS132-1.0;ABB;1SAM350000R1005;;;1;stk;Motorschutzschalter;;;MS132-1.0;Schutzeinrichtung;400V AC;1A;;;;;;;;;4013614400056
+ABB MS132-1.6 Motorschutzschalter 1,00-1,60A 3-polig;ABB.MS132-1.6;ABB;1SAM350000R1006;;;1;stk;Motorschutzschalter;;;MS132-1.6;Schutzeinrichtung;400V AC;1.6A;;;;;;;;;4013614400063
+ABB MS132-2.5 Motorschutzschalter 1,60-2,50A 3-polig;ABB.MS132-2.5;ABB;1SAM350000R1007;;;1;stk;Motorschutzschalter;;;MS132-2.5;Schutzeinrichtung;400V AC;2.5A;;;;;;;;;4013614400070
+ABB MS132-4.0 Motorschutzschalter 2,50-4,00A 3-polig;ABB.MS132-4.0;ABB;1SAM350000R1008;;;1;stk;Motorschutzschalter;;;MS132-4.0;Schutzeinrichtung;400V AC;4A;;;;;;;;;4013614400087
+ABB MS132-6.3 Motorschutzschalter 4,00-6,30A 3-polig;ABB.MS132-6.3;ABB;1SAM350000R1009;;;1;stk;Motorschutzschalter;;;MS132-6.3;Schutzeinrichtung;400V AC;6.3A;;;;;;;;;4013614400094
+ABB MS132-10 Motorschutzschalter 6,30-10,0A 3-polig;ABB.MS132-10;ABB;1SAM350000R1010;;;1;stk;Motorschutzschalter;;;MS132-10;Schutzeinrichtung;400V AC;10A;;;;;;;;;4013614400100
+ABB MS132-16 Motorschutzschalter 10,0-16,0A 3-polig;ABB.MS132-16;ABB;1SAM350000R1011;;;1;stk;Motorschutzschalter;;;MS132-16;Schutzeinrichtung;400V AC;16A;;;;;;;;;4013614400117
+ABB MS132-20 Motorschutzschalter 16,0-20,0A 3-polig;ABB.MS132-20;ABB;1SAM350000R1013;;;1;stk;Motorschutzschalter;;;MS132-20;Schutzeinrichtung;400V AC;20A;;;;;;;;;4013614400131
+ABB MS132-25 Motorschutzschalter 20,0-25,0A 3-polig;ABB.MS132-25;ABB;1SAM350000R1014;;;1;stk;Motorschutzschalter;;;MS132-25;Schutzeinrichtung;400V AC;25A;;;;;;;;;4013614400148
+ABB MS132-32 Motorschutzschalter 25,0-32,0A 3-polig;ABB.MS132-32;ABB;1SAM350000R1015;;;1;stk;Motorschutzschalter;;;MS132-32;Schutzeinrichtung;400V AC;32A;;;;;;;;;4013614400155

@@ -46,6 +46,17 @@ Leitungsschutzschalter S203-C32, 32A, 3p, C, 6kA;ABB.2CDS253001R0324;ABB;2CDS253
 Leitungsschutzschalter S203-C40, 40A, 3p, C, 6kA;ABB.2CDS253001R0404;ABB;2CDS253001R0404;;ABB;1;stk;;;;S203-C40;Schutzeinrichtung;400 V;40 A;;;52,5;88;69;;;;4016779468404
 Leitungsschutzschalter S203-C50, 50A, 3p, C, 6kA;ABB.2CDS253001R0504;ABB;2CDS253001R0504;;ABB;1;stk;;;;S203-C50;Schutzeinrichtung;400 V;50 A;;;52,5;88;69;;;;4016779551069
 Leitungsschutzschalter S203-C63, 63A, 3p, C, 6kA;ABB.2CDS253001R0634;ABB;2CDS253001R0634;;ABB;1;stk;;;;S203-C63;Schutzeinrichtung;400 V;63 A;;;52,5;88;69;;;;4016779551076
+ABB MS132-0.63 Motorschutzschalter 0,40-0,63A 3-polig;ABB.MS132-0.63;ABB;1SAM350000R1004;;;1;stk;Motorschutzschalter;;;MS132-0.63;Schutzeinrichtung;400V AC;0.63A;;;;;;;;;4013614400049
+ABB MS132-1.0 Motorschutzschalter 0,63-1,00A 3-polig;ABB.MS132-1.0;ABB;1SAM350000R1005;;;1;stk;Motorschutzschalter;;;MS132-1.0;Schutzeinrichtung;400V AC;1A;;;;;;;;;4013614400056
+ABB MS132-1.6 Motorschutzschalter 1,00-1,60A 3-polig;ABB.MS132-1.6;ABB;1SAM350000R1006;;;1;stk;Motorschutzschalter;;;MS132-1.6;Schutzeinrichtung;400V AC;1.6A;;;;;;;;;4013614400063
+ABB MS132-2.5 Motorschutzschalter 1,60-2,50A 3-polig;ABB.MS132-2.5;ABB;1SAM350000R1007;;;1;stk;Motorschutzschalter;;;MS132-2.5;Schutzeinrichtung;400V AC;2.5A;;;;;;;;;4013614400070
+ABB MS132-4.0 Motorschutzschalter 2,50-4,00A 3-polig;ABB.MS132-4.0;ABB;1SAM350000R1008;;;1;stk;Motorschutzschalter;;;MS132-4.0;Schutzeinrichtung;400V AC;4A;;;;;;;;;4013614400087
+ABB MS132-6.3 Motorschutzschalter 4,00-6,30A 3-polig;ABB.MS132-6.3;ABB;1SAM350000R1009;;;1;stk;Motorschutzschalter;;;MS132-6.3;Schutzeinrichtung;400V AC;6.3A;;;;;;;;;4013614400094
+ABB MS132-10 Motorschutzschalter 6,30-10,0A 3-polig;ABB.MS132-10;ABB;1SAM350000R1010;;;1;stk;Motorschutzschalter;;;MS132-10;Schutzeinrichtung;400V AC;10A;;;;;;;;;4013614400100
+ABB MS132-16 Motorschutzschalter 10,0-16,0A 3-polig;ABB.MS132-16;ABB;1SAM350000R1011;;;1;stk;Motorschutzschalter;;;MS132-16;Schutzeinrichtung;400V AC;16A;;;;;;;;;4013614400117
+ABB MS132-20 Motorschutzschalter 16,0-20,0A 3-polig;ABB.MS132-20;ABB;1SAM350000R1013;;;1;stk;Motorschutzschalter;;;MS132-20;Schutzeinrichtung;400V AC;20A;;;;;;;;;4013614400131
+ABB MS132-25 Motorschutzschalter 20,0-25,0A 3-polig;ABB.MS132-25;ABB;1SAM350000R1014;;;1;stk;Motorschutzschalter;;;MS132-25;Schutzeinrichtung;400V AC;25A;;;;;;;;;4013614400148
+ABB MS132-32 Motorschutzschalter 25,0-32,0A 3-polig;ABB.MS132-32;ABB;1SAM350000R1015;;;1;stk;Motorschutzschalter;;;MS132-32;Schutzeinrichtung;400V AC;32A;;;;;;;;;4013614400155
 SLS-Schalter S751/3-E25, 25A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4252;ABB;2CDS781001R4252;;ABB;1;stk;;;;S751/3-E25;Schutzeinrichtung;400 V;25 A;;;81;130;92;;;;4016779660501
 SLS-Schalter S751/3-E35, 35A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4352;ABB;2CDS781001R4352;;ABB;1;stk;;;;S751/3-E35;Schutzeinrichtung;400 V;35 A;;;81;130;92;;;;4016779660495
 SLS-Schalter S751/3-E40, 40A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4402;ABB;2CDS781001R4402;;ABB;1;stk;;;;S751/3-E40;Schutzeinrichtung;400 V;40 A;;;81;130;92;;;;4016779660488
@@ -323,6 +334,31 @@ Rittal RiLine60 NH-Sicherungslasttrenner NH2 3-polig 400A 60mm Sammelschiene Rah
 Rittal RiLine60 NH-Sicherungslasttrenner NH2 3-polig 400A 60mm Sammelschiene Schraube M10;RIT.9343.210;Rittal;9343.210;;;1;stk;NH-Lasttrennschalter;;;SV 9343.210;Schutzeinrichtung;690V AC;400A;;;210;298;;;;;4028177540392
 Rittal RiLine60 NH-Sicherungslasttrenner NH3 3-polig 630A 60mm Sammelschiene Rahmenklemme;RIT.9343.300;Rittal;9343.300;;;1;stk;NH-Lasttrennschalter;;;SV 9343.300;Schutzeinrichtung;690V AC;630A;;;250;298;;;;;4028177540446
 Rittal RiLine60 NH-Sicherungslasttrenner NH3 3-polig 630A 60mm Sammelschiene Schraube M10;RIT.9343.310;Rittal;9343.310;;;1;stk;NH-Lasttrennschalter;;;SV 9343.310;Schutzeinrichtung;690V AC;630A;;;250;298;;;;;4028177540453
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig B10 6kA;SCH.A9F03110;Schneider Electric;A9F03110;;;1;stk;LS-Schalter;;;iC60N 1P B10;Schutzeinrichtung;230V AC;10A;;;;;;;;;3606480439674
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig B16 6kA;SCH.A9F73116;Schneider Electric;A9F73116;;;1;stk;LS-Schalter;;;iC60N 1P B16;Schutzeinrichtung;230V AC;16A;;;;;;;;;3606480079023
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig B20 6kA;SCH.A9F73120;Schneider Electric;A9F73120;;;1;stk;LS-Schalter;;;iC60N 1P B20;Schutzeinrichtung;230V AC;20A;;;;;;;;;3606480079030
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig C16 6kA;SCH.A9F74116;Schneider Electric;A9F74116;;;1;stk;LS-Schalter;;;iC60N 1P C16;Schutzeinrichtung;230V AC;16A;;;;;;;;;3606480079313
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig C20 6kA;SCH.A9F74120;Schneider Electric;A9F74120;;;1;stk;LS-Schalter;;;iC60N 1P C20;Schutzeinrichtung;230V AC;20A;;;;;;;;;3606480079320
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 1-polig C32 6kA;SCH.A9F74132;Schneider Electric;A9F74132;;;1;stk;LS-Schalter;;;iC60N 1P C32;Schutzeinrichtung;230V AC;32A;;;;;;;;;3606480079351
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 3-polig C16 6kA;SCH.A9F74316;Schneider Electric;A9F74316;;;1;stk;LS-Schalter;;;iC60N 3P C16;Schutzeinrichtung;400V AC;16A;;;;;;;;;3606480079658
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 3-polig C20 6kA;SCH.A9F74320;Schneider Electric;A9F74320;;;1;stk;LS-Schalter;;;iC60N 3P C20;Schutzeinrichtung;400V AC;20A;;;;;;;;;3606480079665
+Schneider Electric Acti9 iC60N Leitungsschutzschalter 3-polig C32 6kA;SCH.A9F74332;Schneider Electric;A9F74332;;;1;stk;LS-Schalter;;;iC60N 3P C32;Schutzeinrichtung;400V AC;32A;;;;;;;;;3606480079696
+Schneider Electric Acti9 iID FI-Schutzschalter 2-polig 40A 30mA Typ A;SCH.A9R21240;Schneider Electric;A9R21240;;;1;stk;FI-Schalter;;;iID 2P 40A 30mA A;Schutzeinrichtung;230V AC;40A;;;;;;;;;3606480374685
+Schneider Electric Acti9 iID FI-Schutzschalter 4-polig 40A 30mA Typ A;SCH.A9R21440;Schneider Electric;A9R21440;;;1;stk;FI-Schalter;;;iID 4P 40A 30mA A;Schutzeinrichtung;400V AC;40A;;;;;;;;;3606480090875
+Schneider Electric TeSys GV2ME05 Motorschutzschalter 0,63-1,0A 3-polig;SCH.GV2ME05;Schneider Electric;GV2ME05;;;1;stk;Motorschutzschalter;;;GV2ME05;Schutzeinrichtung;400V AC;1A;;;;;;;;;3389110343038
+Schneider Electric TeSys GV2ME06 Motorschutzschalter 1,0-1,6A 3-polig;SCH.GV2ME06;Schneider Electric;GV2ME06;;;1;stk;Motorschutzschalter;;;GV2ME06;Schutzeinrichtung;400V AC;1.6A;;;;;;;;;3389110343052
+Schneider Electric TeSys GV2ME07 Motorschutzschalter 1,6-2,5A 3-polig;SCH.GV2ME07;Schneider Electric;GV2ME07;;;1;stk;Motorschutzschalter;;;GV2ME07;Schutzeinrichtung;400V AC;2.5A;;;;;;;;;3389110343076
+Schneider Electric TeSys GV2ME08 Motorschutzschalter 2,5-4,0A 3-polig;SCH.GV2ME08;Schneider Electric;GV2ME08;;;1;stk;Motorschutzschalter;;;GV2ME08;Schutzeinrichtung;400V AC;4A;;;;;;;;;3389110343090
+Schneider Electric TeSys GV2ME10 Motorschutzschalter 4,0-6,3A 3-polig;SCH.GV2ME10;Schneider Electric;GV2ME10;;;1;stk;Motorschutzschalter;;;GV2ME10;Schutzeinrichtung;400V AC;6.3A;;;;;;;;;3389110343113
+Schneider Electric TeSys GV2ME14 Motorschutzschalter 6,0-10,0A 3-polig;SCH.GV2ME14;Schneider Electric;GV2ME14;;;1;stk;Motorschutzschalter;;;GV2ME14;Schutzeinrichtung;400V AC;10A;;;;;;;;;3389110343137
+Schneider Electric TeSys GV2ME16 Motorschutzschalter 9,0-14,0A 3-polig;SCH.GV2ME16;Schneider Electric;GV2ME16;;;1;stk;Motorschutzschalter;;;GV2ME16;Schutzeinrichtung;400V AC;14A;;;;;;;;;3389110343175
+Schneider Electric TeSys GV2ME20 Motorschutzschalter 13,0-18,0A 3-polig;SCH.GV2ME20;Schneider Electric;GV2ME20;;;1;stk;Motorschutzschalter;;;GV2ME20;Schutzeinrichtung;400V AC;18A;;;;;;;;;3389110343199
+Schneider Electric TeSys GV2ME21 Motorschutzschalter 17,0-23,0A 3-polig;SCH.GV2ME21;Schneider Electric;GV2ME21;;;1;stk;Motorschutzschalter;;;GV2ME21;Schutzeinrichtung;400V AC;23A;;;;;;;;;3389110343212
+Schneider Electric TeSys GV2ME22 Motorschutzschalter 20,0-25,0A 3-polig;SCH.GV2ME22;Schneider Electric;GV2ME22;;;1;stk;Motorschutzschalter;;;GV2ME22;Schutzeinrichtung;400V AC;25A;;;;;;;;;3389110343250
+Schneider Electric TeSys GV2ME32 Motorschutzschalter 24,0-32,0A 3-polig;SCH.GV2ME32;Schneider Electric;GV2ME32;;;1;stk;Motorschutzschalter;;;GV2ME32;Schutzeinrichtung;400V AC;32A;;;;;;;;;3389110343298
+Schneider Electric TeSys GV3P40 Motorschutzschalter 30-40A 3-polig EverLink;SCH.GV3P40;Schneider Electric;GV3P40;;;1;stk;Motorschutzschalter;;;GV3P40;Schutzeinrichtung;400V AC;40A;;;;;;;;;3389119405393
+Schneider Electric TeSys GV3P50 Motorschutzschalter 37-50A 3-polig EverLink;SCH.GV3P50;Schneider Electric;GV3P50;;;1;stk;Motorschutzschalter;;;GV3P50;Schutzeinrichtung;400V AC;50A;;;;;;;;;3389119405409
+Schneider Electric TeSys GV3P65 Motorschutzschalter 48-65A 3-polig EverLink;SCH.GV3P65;Schneider Electric;GV3P65;;;1;stk;Motorschutzschalter;;;GV3P65;Schutzeinrichtung;400V AC;65A;;;;;;;;;3389119405416
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 25A 30mA;SIE.5SV3312-6;Siemens;5SV3312-6;;;1;stk;FI-Schalter;;;5SV3312-6;Schutzeinrichtung;230V AC;25A;;;36;90;70;;;;4001869429632
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 40A 30mA;SIE.5SV3314-6;Siemens;5SV3314-6;;;1;stk;FI-Schalter;;;5SV3314-6;Schutzeinrichtung;230V AC;40A;;;36;90;70;;;;4001869429649
 Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 25A 30mA;SIE.5SV3342-6;Siemens;5SV3342-6;;;1;stk;FI-Schalter;;;5SV3342-6;Schutzeinrichtung;400V AC;25A;;;72;90;70;;;;4001869427768
