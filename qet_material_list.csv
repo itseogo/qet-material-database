@@ -989,6 +989,12 @@ Siemens ALPHA 630 Standschrank IP43 SK1 550x1900x210mm;SIE.8GK1302-8KK22;Siemens
 Siemens ALPHA 630 Standschrank IP43 SK1 800x1900x210mm;SIE.8GK1302-8KK32;Siemens;8GK1302-8KK32;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;800;1900;210;;;;4001869261348
 Siemens ALPHA 630 Standschrank IP43 SK1 1050x1900x210mm;SIE.8GK1302-8KK42;Siemens;8GK1302-8KK42;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;1050;1900;210;;;;4001869261355
 Siemens ALPHA 630 Standschrank IP43 SK1 1300x1900x210mm;SIE.8GK1302-8KK52;Siemens;8GK1302-8KK52;;;1;stk;Standschrank;;;ALPHA 630;Mechanik;;;;;1300;1900;210;;;;4001869261362
+Eltako WSZ15D-32A Wechselstromzähler 1-phasig 32A MID geeicht S0-Schnittstelle 1TE;ELT.28032015;Eltako;28032015;;;1;stk;Energiezähler;;;WSZ15D-32A;Messtechnik;230V AC;32A;;;;;;;;;4010312501627
+Eltako WSZ15D-65A Wechselstromzähler 1-phasig 65A MID geeicht S0-Schnittstelle 2TE;ELT.28065615;Eltako;28065615;;;1;stk;Energiezähler;;;WSZ15D-65A;Messtechnik;230V AC;65A;;;;;;;;;4010312501696
+Eltako DSZ15D-3x80A Drehstromzähler 3-phasig 80A MID geeicht S0-Schnittstelle 4TE;ELT.28380015;Eltako;28380015;;;1;stk;Energiezähler;;;DSZ15D-3x80A;Messtechnik;230/400V AC;80A;;;;;;;;;4010312501634
+Eltako DSZ15DE-3x80A Drehstromzähler 3-phasig 80A ungeeicht S0-Schnittstelle 4TE;ELT.28380615;Eltako;28380615;;;1;stk;Energiezähler;;;DSZ15DE-3x80A;Messtechnik;230/400V AC;80A;;;;;;;;;4010312501719
+Eltako DSZ15DM-3x80A Drehstromzähler 3-phasig 80A MID geeicht M-Bus 4TE;ELT.28380512;Eltako;28380512;;;1;stk;Energiezähler;;;DSZ15DM-3x80A;Messtechnik;230/400V AC;80A;;;;;;;;;4010312501726
+Eltako DSZ15WD-3x5A Wandler-Drehstromzähler 3-phasig 5A MID geeicht S0-Schnittstelle 4TE;ELT.28305015;Eltako;28305015;;;1;stk;Energiezähler;;;DSZ15WD-3x5A;Messtechnik;230/400V AC;5A;;;;;;;;;4010312501641
 EMU Electronic EMCT 31 Aufsteck-Stromwandler 100/5A 2.5VA Kl.1 30x10mm;EMU.CT.31.100;EMU Electronic;CT.31.100;;;1;stk;Stromwandler;;;EMCT 31 100/5A;Messtechnik;;100A;;;;;;;;;7649991279298
 EMU Electronic EMCT 31 Aufsteck-Stromwandler 250/5A 5VA Kl.0.5 30x10mm;EMU.CT.31.250;EMU Electronic;CT.31.250;;;1;stk;Stromwandler;;;EMCT 31 250/5A;Messtechnik;;250A;;;;;;;;;7649991279328
 EMU Electronic EMCT 31 Aufsteck-Stromwandler 400/5A 5VA Kl.0.5 30x10mm;EMU.CT.31.400;EMU Electronic;CT.31.400;;;1;stk;Stromwandler;;;EMCT 31 400/5A;Messtechnik;;400A;;;;;;;;;7649991279342
@@ -1006,6 +1012,22 @@ Janitza ASK/CTB Aufsteck-Stromwandler 100/5A Kl.1;JAN.1503272;Janitza;1503272;;;
 Janitza ASK Aufsteck-Stromwandler 100/5A Kl.1;JAN.1503208;Janitza;1503208;;;1;stk;Stromwandler;;;ASK 100/5A;Messtechnik;;100A;;;;;;;;;4251861100507
 Janitza ASK/CTB Aufsteck-Stromwandler 250/5A Kl.1;JAN.1503275;Janitza;1503275;;;1;stk;Stromwandler;;;CTB 250/5A;Messtechnik;;250A;;;;;;;;;4251861100569
 Janitza ASK/CTB Aufsteck-Stromwandler 400/5A Kl.1;JAN.1503277;Janitza;1503277;;;1;stk;Stromwandler;;;CTB 400/5A;Messtechnik;;400A;;;;;;;;;4251861100583
+Janitza KUW1/40 Kabelumbau-Stromwandler 250/5A Kl.0.5 1VA Ø18mm;JAN.1503331;Janitza;1503331;;;1;stk;Stromwandler;;;KUW1/40 250/5A;Messtechnik;;250A;;;;;;;;;4251861101030
+Janitza KUW2/40 Kabelumbau-Stromwandler 250/5A Kl.1 1VA Ø28mm;JAN.1503353;Janitza;1503353;;;1;stk;Stromwandler;;;KUW2/40 250/5A;Messtechnik;;250A;;;;;;;;;4251861100972
+Janitza KUW2/40 Kabelumbau-Stromwandler 300/5A Kl.1 1VA Ø28mm;JAN.1503355;Janitza;1503355;;;1;stk;Stromwandler;;;KUW2/40 300/5A;Messtechnik;;300A;;;;;;;;;4251861100965
+Janitza KUW2/40 Kabelumbau-Stromwandler 400/5A Kl.1 1VA Ø28mm;JAN.1503357;Janitza;1503357;;;1;stk;Stromwandler;;;KUW2/40 400/5A;Messtechnik;;400A;;;;;;;;;4251861100958
+Janitza KUW2/40 Kabelumbau-Stromwandler 500/5A Kl.1 1VA Ø28mm;JAN.1503359;Janitza;1503359;;;1;stk;Stromwandler;;;KUW2/40 500/5A;Messtechnik;;500A;;;;;;;;;
+Janitza KUW4/60 Kabelumbau-Stromwandler 400/5A Kl.1 0.5VA Ø42mm;JAN.1503369;Janitza;1503369;;;1;stk;Stromwandler;;;KUW4/60 400/5A;Messtechnik;;400A;;;;;;;;;
+Janitza KUW4/60 Kabelumbau-Stromwandler 600/5A Kl.0.5 0.5VA Ø42mm;JAN.1503373;Janitza;1503373;;;1;stk;Stromwandler;;;KUW4/60 600/5A;Messtechnik;;600A;;;;;;;;;4251861101320
+Janitza UMG 103-CBM Universalmessgerät Hutschiene Modbus RTU 4MB Speicher;JAN.5228001;Janitza;5228001;;;1;stk;Energiezähler;;;UMG 103-CBM;Messtechnik;230/400V AC;5A;;;;;;;;;4251861100194
+Janitza UMG 604E-PRO Netzanalysator Hutschiene 230V Ethernet/Webserver;JAN.5216202;Janitza;5216202;;;1;stk;Energiezähler;;;UMG 604E-PRO;Messtechnik;230V AC;5A;;;;;;;;;4251861102181
+Janitza UMG 604E-PRO Netzanalysator Hutschiene 24V Ethernet/Webserver;JAN.5216222;Janitza;5216222;;;1;stk;Energiezähler;;;UMG 604E-PRO 24V;Messtechnik;24V DC;5A;;;;;;;;;4251861102310
+Janitza UMG 96RM-E Universalmessgerät Schalttafel 96x96 90-277V Ethernet/RS485/RCM;JAN.5222062;Janitza;5222062;;;1;stk;Energiezähler;;;UMG 96RM-E;Messtechnik;90-277V AC;5A;;;;;;;;;4251861100156
+Janitza UMG 96-PA Universalmessgerät Schalttafel 96x96 90-277V Farbdisplay;JAN.5232001;Janitza;5232001;;;1;stk;Energiezähler;;;UMG 96-PA;Messtechnik;90-277V AC;5A;;;;;;;;;4251861100026
+Janitza UMG 96-PA-MID+ Universalmessgerät Schalttafel 96x96 MID-geeicht;JAN.5232004;Janitza;5232004;;;1;stk;Energiezähler;;;UMG 96-PA-MID+;Messtechnik;90-277V AC;5A;;;;;;;;;4251861100088
+Janitza UMG 96-PQ-L Netzanalysator Power Quality Schalttafel 96x96 90-277V;JAN.5236001;Janitza;5236001;;;1;stk;Energiezähler;;;UMG 96-PQ-L;Messtechnik;90-277V AC;5A;;;;;;;;;4251861102570
+Janitza UMG 96-PQ-L Netzanalysator Klasse S Low Power Schalttafel 96x96;JAN.5236026;Janitza;5236026;;;1;stk;Energiezähler;;;UMG 96-PQ-L LP;Messtechnik;24V DC;5A;;;;;;;;;4251861104147
+Janitza UMG 801 Energiemessgerät Hutschiene 8TE OPC UA 4GB Speicher 24V DC;JAN.5231003;Janitza;5231003;;;1;stk;Energiezähler;;;UMG 801;Messtechnik;24V DC;5A;;;;;;;;;4251861103201
 NZR ENZR 3010 Aufsteck-Stromwandler MessEV geeicht 100/5A 2.5VA Kl.0.5;NZR.42121537;NZR;42121537;;;1;stk;Stromwandler;;;ENZR 3010 100/5A;Messtechnik;;100A;;;;;;;;;4048652120611
 NZR ENZR 3010 Aufsteck-Stromwandler MessEV geeicht 250/5A 5VA Kl.0.5;NZR.42121540;NZR;42121540;;;1;stk;Stromwandler;;;ENZR 3010 250/5A;Messtechnik;;250A;;;;;;;;;4048652120642
 NZR ENZR 3010 Aufsteck-Stromwandler MessEV geeicht 400/5A 5VA Kl.0.5;NZR.42121542;NZR;42121542;;;1;stk;Stromwandler;;;ENZR 3010 400/5A;Messtechnik;;400A;;;;;;;;;4048652120666
@@ -1037,8 +1059,6 @@ VEGA VEGASWING 51 Vibrationsgrenzschalter für Flüssigkeiten;VEGA.PSW51;VEGA;PS
 VEGA VEGAMET 841 Auswert- und Anzeigegerät 4-20mA HART Feldgehäuse;VEGA.MET841;VEGA;MET841;;;1;stk;Auswertgerät;;;VEGAMET 841;Messtechnik;230V AC;;;;;;;;;;
 VEGA VEGAWELL 52 Hydrostatischer Hängedruckmessumformer Pegelsonde 4-20mA Keramikmesszelle;VEGA.WL52;VEGA;WL52;;;1;stk;Füllstandssensor;;;VEGAWELL 52;Messtechnik;24V DC;;;;;;;;;;
 VEGA VEGABOX 03 Druckausgleichs- und Klemmengehäuse mit Belüftungsfilter für VEGAWELL;VEGA.BOX03;VEGA;BOX03;;;1;stk;Druckausgleichsgehäuse;;;VEGABOX 03;Messtechnik;;;;;;;;;;;
-VEGA VEGATRENN 141 Einkanaliger Ex-i Speisetrenner 4-20mA HART Weitbereichsnetzteil;VEGA.TRENN141;VEGA;TRENN141;;;1;stk;Ex-Speisetrenner;;;VEGATRENN 141;Messtechnik;24-230V AC/DC;;;;;;;;;;
-VEGA VEGATRENN 142 Zweikanaliger Ex-i Speisetrenner 4-20mA HART Weitbereichsnetzteil;VEGA.TRENN142;VEGA;TRENN142;;;1;stk;Ex-Speisetrenner;;;VEGATRENN 142;Messtechnik;24-230V AC/DC;;;;;;;;;;
 WAGO 855-305/100-201 Aufsteck-Stromwandler 100/5A 2.5VA Kl.1;WAGO.855-305/100-201;Wago;855-305/100-201;;;1;stk;Stromwandler;;;855-305 100/5A;Messtechnik;;100A;;;;;;;;;4050821749332
 WAGO 855-305/250-501 Aufsteck-Stromwandler 250/5A 5VA Kl.1;WAGO.855-305/250-501;Wago;855-305/250-501;;;1;stk;Stromwandler;;;855-305 250/5A;Messtechnik;;250A;;;;;;;;;4050821749363
 WAGO 855-305/400-1001 Aufsteck-Stromwandler 400/5A 10VA Kl.1;WAGO.855-305/400-1001;Wago;855-305/400-1001;;;1;stk;Stromwandler;;;855-305 400/5A;Messtechnik;;400A;;;;;;;;;4050821749387
@@ -1047,6 +1067,11 @@ WAGO 855-301/100-201 Aufsteck-Stromwandler 100/1A 2.5VA Kl.1;WAGO.855-301/100-20
 WAGO 855-301/250-501 Aufsteck-Stromwandler 250/1A 5VA Kl.1;WAGO.855-301/250-501;Wago;855-301/250-501;;;1;stk;Stromwandler;;;855-301 250/1A;Messtechnik;;250A;;;;;;;;;4050821616900
 WAGO 855-301/400-1001 Aufsteck-Stromwandler 400/1A 10VA Kl.1;WAGO.855-301/400-1001;Wago;855-301/400-1001;;;1;stk;Stromwandler;;;855-301 400/1A;Messtechnik;;400A;;;;;;;;;4050821616917
 WAGO 855-4001/100-001 Kabelumbau-Stromwandler teilbar 100/1A Kl.1;WAGO.855-4001/100-001;Wago;855-4001/100-001;;;1;stk;Kabelumbauwandler;;;855-4001 100/1A;Messtechnik;;100A;;;;;;;;;4050821880578
+WAGO 879-3000 Energiezähler Direktanschluss 65A MID Modbus/M-Bus 2xS0 (4PU);WAGO.879-3000;Wago;879-3000;;;1;stk;Energiezähler;;;879-3000;Messtechnik;230/400V AC;65A;;;;;;;;;4066966125405
+WAGO 879-3020 Energiezähler Direktanschluss 65A MID Modbus/M-Bus 2xS0 (4PS);WAGO.879-3020;Wago;879-3020;;;1;stk;Energiezähler;;;879-3020;Messtechnik;230/400V AC;65A;;;;;;;;;4066966125412
+WAGO 879-3040 Energiezähler Wandleranschluss 1A/5A MID Modbus/M-Bus 2xS0 (2PU CT);WAGO.879-3040;Wago;879-3040;;;1;stk;Energiezähler;;;879-3040;Messtechnik;230/400V AC;5A;;;;;;;;;4066966177299
+WAGO 879-3001 Energiezähler Direktanschluss 65A MID/METAS Modbus/M-Bus (4PU);WAGO.879-3001;Wago;879-3001;;;1;stk;Energiezähler;;;879-3001;Messtechnik;230/400V AC;65A;;;;;;;;;4066966439137
+WAGO 879-3021 Energiezähler Direktanschluss 65A MID/METAS Modbus/M-Bus (4PS);WAGO.879-3021;Wago;879-3021;;;1;stk;Energiezähler;;;879-3021;Messtechnik;230/400V AC;65A;;;;;;;;;4066966438680
 ZIEHL STWA1 Durchsteck-Stromwandler bis 100A mit 1m Anschlussleitung;ZHL.S225201;ZIEHL;S225201;;;1;stk;Stromwandler;;;STWA1;Messtechnik;;100A;;;;;;;;;
 ZIEHL STWA1H Stromwandler für Hutschienenmontage mit LED-Anzeige;ZHL.S225506;ZIEHL;S225506;;;1;stk;Stromwandler;;;STWA1H;Messtechnik;;;;;;;;;;;4016138437621
 ZIEHL STWA1AH Elektronik-Stromwandler 0-15A AC Ausgang 0-20mA;ZHL.S225579;ZIEHL;S225579;;;1;stk;Stromwandler;;;STWA1AH;Messtechnik;;15A;;;;;;;;;4016138437645
@@ -1499,6 +1524,11 @@ Eaton Bussmann 315NHG2B NH-Sicherungseinsatz NH2 gG 315A 500V AC;ETN.315NHG2B;Ea
 Eaton Bussmann 400NHG2B NH-Sicherungseinsatz NH2 gG 400A 500V AC;ETN.400NHG2B;Eaton;400NHG2B;;;1;stk;NH-Sicherungseinsatz;;;400NHG2B;Schutzeinrichtung;500V AC;400A;;;;;;;;;5027590479776
 Eaton Bussmann 500NHG3B NH-Sicherungseinsatz NH3 gG 500A 500V AC;ETN.500NHG3B;Eaton;500NHG3B;;;1;stk;NH-Sicherungseinsatz;;;500NHG3B;Schutzeinrichtung;500V AC;500A;;;;;;;;;5027590482745
 Eaton Bussmann 630NHG3B NH-Sicherungseinsatz NH3 gG 630A 500V AC;ETN.630NHG3B;Eaton;630NHG3B;;;1;stk;NH-Sicherungseinsatz;;;630NHG3B;Schutzeinrichtung;500V AC;630A;;;;;;;;;5027590484879
+Finder 7P.04.8.260.1025 Kombiableiter Typ 1+2 3-phasig TN-S/TT 25kA mit Fernmeldekontakt;FND.7P.04.8.260.1025;Finder;7P.04.8.260.1025;;;1;stk;Überspannungsschutz;;;7P.04.8.260.1025;Schutzeinrichtung;230/400V AC;;;;;;;;;;8012823354125
+Finder 7P.24.8.275.1020 Überspannungsableiter Typ 2 3-phasig TN-S/TT mit Fernmeldekontakt;FND.7P.24.8.275.1020;Finder;7P.24.8.275.1020;;;1;stk;Überspannungsschutz;;;7P.24.8.275.1020;Schutzeinrichtung;230/400V AC;;;;;;;;;;8012823334707
+Finder 7P.23.8.275.1020 Überspannungsableiter Typ 2 3-phasig TN-C mit Fernmeldekontakt;FND.7P.23.8.275.1020;Finder;7P.23.8.275.1020;;;1;stk;Überspannungsschutz;;;7P.23.8.275.1020;Schutzeinrichtung;230/400V AC;;;;;;;;;;8012823344393
+Finder 7P.22.8.275.1020 Überspannungsableiter Typ 2 1-phasig TN-S/TT mit Fernmeldekontakt;FND.7P.22.8.275.1020;Finder;7P.22.8.275.1020;;;1;stk;Überspannungsschutz;;;7P.22.8.275.1020;Schutzeinrichtung;230V AC;;;;;;;;;;8012823334691
+Finder 7P.24.8.275.K110 Kompakt-Überspannungsableiter Typ 2+3 3-phasig TN-S/TT;FND.7P.24.8.275.K110;Finder;7P.24.8.275.K110;;;1;stk;Überspannungsschutz;;;7P.24.8.275.K110;Schutzeinrichtung;230/400V AC;;;;;;;;;;8012823455884
 Hager CDS240D FI-Schutzschalter Typ A 2-polig 40A 30mA QuickConnect;HAG.CDS240D;Hager;CDS240D;;;1;stk;FI-Schalter;;;CDS240D;Schutzeinrichtung;230V AC;40A;;;35;83;70;;;;3250611610830
 Hager CDS440D FI-Schutzschalter Typ A 4-polig 40A 30mA QuickConnect;HAG.CDS440D;Hager;CDS440D;;;1;stk;FI-Schalter;;;CDS440D;Schutzeinrichtung;400V AC;40A;;;70;83;70;;;;3250611610861
 Hager CDS463D FI-Schutzschalter Typ A 4-polig 63A 30mA QuickConnect;HAG.CDS463D;Hager;CDS463D;;;1;stk;FI-Schalter;;;CDS463D;Schutzeinrichtung;400V AC;63A;;;70;83;70;;;;3250611610878
@@ -1637,6 +1667,10 @@ Mersen NH2GG50V315 NH-Sicherungseinsatz NH2 gG 315A 500V AC;MER.NH2GG50V315;Mers
 Mersen NH2GG50V400 NH-Sicherungseinsatz NH2 gG 400A 500V AC;MER.NH2GG50V400;Mersen;NH2GG50V400;;;1;stk;NH-Sicherungseinsatz;;;NH2GG50V400;Schutzeinrichtung;500V AC;400A;;;;;;;;;8430399002101
 Mersen NH3GG50V500 NH-Sicherungseinsatz NH3 gG 500A 500V AC;MER.NH3GG50V500;Mersen;NH3GG50V500;;;1;stk;NH-Sicherungseinsatz;;;NH3GG50V500;Schutzeinrichtung;500V AC;500A;;;;;;;;;8430399002309
 Mersen NH3GG50V630 NH-Sicherungseinsatz NH3 gG 630A 500V AC;MER.NH3GG50V630;Mersen;NH3GG50V630;;;1;stk;NH-Sicherungseinsatz;;;NH3GG50V630;Schutzeinrichtung;500V AC;630A;;;;;;;;;8430399002316
+Phoenix Contact FLT-SEC-P-T1-3S-350/25-FM Kombiableiter Typ 1+2 TN-S/TT 3+1 25kA mit Fernmeldekontakt;PXC.2905421;Phoenix Contact;2905421;;;1;stk;Überspannungsschutz;;;FLT-SEC-P-T1-3S-350/25-FM;Schutzeinrichtung;230/400V AC;;;;;;;;;;4046356950114
+Phoenix Contact VAL-SEC-T2-3S-350-FM Überspannungsableiter Typ 2 TN-S/TT 3+1 350V mit Fernmeldekontakt;PXC.2905340;Phoenix Contact;2905340;;;1;stk;Überspannungsschutz;;;VAL-SEC-T2-3S-350-FM;Schutzeinrichtung;230/400V AC;;;;;;;;;;4046356948173
+Phoenix Contact VAL-SEC-T2-3C-350-FM Überspannungsableiter Typ 2 TN-C 3-polig 350V mit Fernmeldekontakt;PXC.2905339;Phoenix Contact;2905339;;;1;stk;Überspannungsschutz;;;VAL-SEC-T2-3C-350-FM;Schutzeinrichtung;230/400V AC;;;;;;;;;;4046356948050
+Phoenix Contact PLT-SEC-T3-230-FM-UT Geräteschutz Typ 3 230V AC/DC Schraubanschluss mit Fernmeldekontakt;PXC.2907919;Phoenix Contact;2907919;;;1;stk;Überspannungsschutz;;;PLT-SEC-T3-230-FM-UT;Schutzeinrichtung;230V AC/DC;;;;;;;;;;4055626257457
 Rittal RiLine60 NH-Sicherungslasttrenner NH00 3-polig 160A 60mm Sammelschiene Rahmenklemme;RIT.9343.000;Rittal;9343.000;;;1;stk;NH-Lasttrennschalter;;;SV 9343.000;Schutzeinrichtung;690V AC;160A;;;106;194;;;;;4028177540255
 Rittal RiLine60 NH-Sicherungslasttrenner NH00 3-polig 160A 60mm Sammelschiene Schraube M8;RIT.9343.010;Rittal;9343.010;;;1;stk;NH-Lasttrennschalter;;;SV 9343.010;Schutzeinrichtung;690V AC;160A;;;106;194;;;;;4028177540262
 Rittal RiLine60 NH-Sicherungslasttrenner NH1 3-polig 250A 60mm Sammelschiene Rahmenklemme;RIT.9343.100;Rittal;9343.100;;;1;stk;NH-Lasttrennschalter;;;SV 9343.100;Schutzeinrichtung;690V AC;250A;;;184;298;;;;;4028177540323
@@ -2091,6 +2125,8 @@ Universal-Trennverstärker uni-/bipolar PR 4104, 21,6-253V AC / 19,2-300V DC;PRE
 Universal-Messumformer PR 4114, RTD/TC/Ohm/mA/V, 21,6-253V AC / 19,2-300V DC;PRE.4114;PR electronics;4114;;PR electronics;1;stk;;;;PR 4114;Umformer;21,6-253 V AC/DC;;;;23,5;109;104;;;;5060641281997
 Universal-Messumformer mit Relaisausgang PR 4116, 21,6-253V AC / 19,2-300V DC;PRE.4116;PR electronics;4116;;PR electronics;1;stk;;;;PR 4116;Umformer;21,6-253 V AC/DC;;;;23,5;109;104;;;;5060641225052
 Universal-Grenzwertschalter PR 4131, 2 Relaisausgänge, 21,6-253V AC / 19,2-300V DC;PRE.4131;PR electronics;4131;;PR electronics;1;stk;;;;PR 4131;Umformer;21,6-253 V AC/DC;;;;23,5;109;104;;;;5707157492287
+VEGA VEGATRENN 141 Einkanaliger Ex-i Speisetrenner 4-20mA HART Weitbereichsnetzteil;VEGA.TRENN141;VEGA;TRENN141;;;1;stk;Ex-Speisetrenner;;;VEGATRENN 141;Umformer;24-230V AC/DC;;;;;;;;;;
+VEGA VEGATRENN 142 Zweikanaliger Ex-i Speisetrenner 4-20mA HART Weitbereichsnetzteil;VEGA.TRENN142;VEGA;TRENN142;;;1;stk;Ex-Speisetrenner;;;VEGATRENN 142;Umformer;24-230V AC/DC;;;;;;;;;;
 Trennverstärker JUMPFLEX 857-400, konfigurierbar (0/4-20mA, 0-10V), 24V DC, 6mm;WAGO.857-400;Wago;857-400;;Wago;1;stk;;;;857-400;Umformer;24 V DC;;;;6;94;97,8;;;;4045454471293
 Speisetrenner JUMPFLEX 857-420, 2-Draht-Transmitterspeisung, 24V DC, 6mm;WAGO.857-420;Wago;857-420;;Wago;1;stk;;;;857-420;Umformer;24 V DC;;;;6;94;97,8;;;;4045454471330
 Signalverdoppler JUMPFLEX 857-423, 1 Eingang / 2 Ausgänge, 24V DC, 6mm;WAGO.857-423;Wago;857-423;;Wago;1;stk;;;;857-423;Umformer;24 V DC;;;;6;94;97,8;;;;4045454471316

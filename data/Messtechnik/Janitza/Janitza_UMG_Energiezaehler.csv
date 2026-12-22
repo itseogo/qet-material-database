@@ -1,0 +1,11 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Janitza UMG 103-CBM Universalmessgerät Hutschiene Modbus RTU 4MB Speicher;JAN.5228001;Janitza;5228001;;;1;stk;Energiezähler;;;UMG 103-CBM;Messtechnik;230/400V AC;5A;;;;;;;;;4251861100194
+Janitza UMG 604E-PRO Netzanalysator Hutschiene 230V Ethernet/Webserver;JAN.5216202;Janitza;5216202;;;1;stk;Energiezähler;;;UMG 604E-PRO;Messtechnik;230V AC;5A;;;;;;;;;4251861102181
+Janitza UMG 604E-PRO Netzanalysator Hutschiene 24V Ethernet/Webserver;JAN.5216222;Janitza;5216222;;;1;stk;Energiezähler;;;UMG 604E-PRO 24V;Messtechnik;24V DC;5A;;;;;;;;;4251861102310
+Janitza UMG 96RM-E Universalmessgerät Schalttafel 96x96 90-277V Ethernet/RS485/RCM;JAN.5222062;Janitza;5222062;;;1;stk;Energiezähler;;;UMG 96RM-E;Messtechnik;90-277V AC;5A;;;;;;;;;4251861100156
+Janitza UMG 96-PA Universalmessgerät Schalttafel 96x96 90-277V Farbdisplay;JAN.5232001;Janitza;5232001;;;1;stk;Energiezähler;;;UMG 96-PA;Messtechnik;90-277V AC;5A;;;;;;;;;4251861100026
+Janitza UMG 96-PA-MID+ Universalmessgerät Schalttafel 96x96 MID-geeicht;JAN.5232004;Janitza;5232004;;;1;stk;Energiezähler;;;UMG 96-PA-MID+;Messtechnik;90-277V AC;5A;;;;;;;;;4251861100088
+Janitza UMG 96-PQ-L Netzanalysator Power Quality Schalttafel 96x96 90-277V;JAN.5236001;Janitza;5236001;;;1;stk;Energiezähler;;;UMG 96-PQ-L;Messtechnik;90-277V AC;5A;;;;;;;;;4251861102570
+Janitza UMG 96-PQ-L Netzanalysator Klasse S Low Power Schalttafel 96x96;JAN.5236026;Janitza;5236026;;;1;stk;Energiezähler;;;UMG 96-PQ-L LP;Messtechnik;24V DC;5A;;;;;;;;;4251861104147
+Janitza UMG 801 Energiemessgerät Hutschiene 8TE OPC UA 4GB Speicher 24V DC;JAN.5231003;Janitza;5231003;;;1;stk;Energiezähler;;;UMG 801;Messtechnik;24V DC;5A;;;;;;;;;4251861103201

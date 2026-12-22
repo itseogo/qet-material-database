@@ -1,5 +1,11 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Eltako WSZ15D-32A Wechselstromzähler 1-phasig 32A MID geeicht S0-Schnittstelle 1TE;ELT.28032015;Eltako;28032015;;;1;pcs;Energiezähler;;;WSZ15D-32A;Measurement;230V AC;32A;;;;;;;;;4010312501627
+Eltako WSZ15D-65A Wechselstromzähler 1-phasig 65A MID geeicht S0-Schnittstelle 2TE;ELT.28065615;Eltako;28065615;;;1;pcs;Energiezähler;;;WSZ15D-65A;Measurement;230V AC;65A;;;;;;;;;4010312501696
+Eltako DSZ15D-3x80A Drehstromzähler 3-phasig 80A MID geeicht S0-Schnittstelle 4TE;ELT.28380015;Eltako;28380015;;;1;pcs;Energiezähler;;;DSZ15D-3x80A;Measurement;230/400V AC;80A;;;;;;;;;4010312501634
+Eltako DSZ15DE-3x80A Drehstromzähler 3-phasig 80A ungeeicht S0-Schnittstelle 4TE;ELT.28380615;Eltako;28380615;;;1;pcs;Energiezähler;;;DSZ15DE-3x80A;Measurement;230/400V AC;80A;;;;;;;;;4010312501719
+Eltako DSZ15DM-3x80A Drehstromzähler 3-phasig 80A MID geeicht M-Bus 4TE;ELT.28380512;Eltako;28380512;;;1;pcs;Energiezähler;;;DSZ15DM-3x80A;Measurement;230/400V AC;80A;;;;;;;;;4010312501726
+Eltako DSZ15WD-3x5A Wandler-Drehstromzähler 3-phasig 5A MID geeicht S0-Schnittstelle 4TE;ELT.28305015;Eltako;28305015;;;1;pcs;Energiezähler;;;DSZ15WD-3x5A;Measurement;230/400V AC;5A;;;;;;;;;4010312501641
 EMU Electronic EMCT 31 Aufsteck-Stromwandler 100/5A 2.5VA Kl.1 30x10mm;EMU.CT.31.100;EMU Electronic;CT.31.100;;;1;pcs;Stromwandler;;;EMCT 31 100/5A;Measurement;;100A;;;;;;;;;7649991279298
 EMU Electronic EMCT 31 Aufsteck-Stromwandler 250/5A 5VA Kl.0.5 30x10mm;EMU.CT.31.250;EMU Electronic;CT.31.250;;;1;pcs;Stromwandler;;;EMCT 31 250/5A;Measurement;;250A;;;;;;;;;7649991279328
 EMU Electronic EMCT 31 Aufsteck-Stromwandler 400/5A 5VA Kl.0.5 30x10mm;EMU.CT.31.400;EMU Electronic;CT.31.400;;;1;pcs;Stromwandler;;;EMCT 31 400/5A;Measurement;;400A;;;;;;;;;7649991279342
@@ -17,6 +23,22 @@ Janitza ASK/CTB Aufsteck-Stromwandler 100/5A Kl.1;JAN.1503272;Janitza;1503272;;;
 Janitza ASK Aufsteck-Stromwandler 100/5A Kl.1;JAN.1503208;Janitza;1503208;;;1;pcs;Stromwandler;;;ASK 100/5A;Measurement;;100A;;;;;;;;;4251861100507
 Janitza ASK/CTB Aufsteck-Stromwandler 250/5A Kl.1;JAN.1503275;Janitza;1503275;;;1;pcs;Stromwandler;;;CTB 250/5A;Measurement;;250A;;;;;;;;;4251861100569
 Janitza ASK/CTB Aufsteck-Stromwandler 400/5A Kl.1;JAN.1503277;Janitza;1503277;;;1;pcs;Stromwandler;;;CTB 400/5A;Measurement;;400A;;;;;;;;;4251861100583
+Janitza KUW1/40 Kabelumbau-Stromwandler 250/5A Kl.0.5 1VA Ø18mm;JAN.1503331;Janitza;1503331;;;1;pcs;Stromwandler;;;KUW1/40 250/5A;Measurement;;250A;;;;;;;;;4251861101030
+Janitza KUW2/40 Kabelumbau-Stromwandler 250/5A Kl.1 1VA Ø28mm;JAN.1503353;Janitza;1503353;;;1;pcs;Stromwandler;;;KUW2/40 250/5A;Measurement;;250A;;;;;;;;;4251861100972
+Janitza KUW2/40 Kabelumbau-Stromwandler 300/5A Kl.1 1VA Ø28mm;JAN.1503355;Janitza;1503355;;;1;pcs;Stromwandler;;;KUW2/40 300/5A;Measurement;;300A;;;;;;;;;4251861100965
+Janitza KUW2/40 Kabelumbau-Stromwandler 400/5A Kl.1 1VA Ø28mm;JAN.1503357;Janitza;1503357;;;1;pcs;Stromwandler;;;KUW2/40 400/5A;Measurement;;400A;;;;;;;;;4251861100958
+Janitza KUW2/40 Kabelumbau-Stromwandler 500/5A Kl.1 1VA Ø28mm;JAN.1503359;Janitza;1503359;;;1;pcs;Stromwandler;;;KUW2/40 500/5A;Measurement;;500A;;;;;;;;;
+Janitza KUW4/60 Kabelumbau-Stromwandler 400/5A Kl.1 0.5VA Ø42mm;JAN.1503369;Janitza;1503369;;;1;pcs;Stromwandler;;;KUW4/60 400/5A;Measurement;;400A;;;;;;;;;
+Janitza KUW4/60 Kabelumbau-Stromwandler 600/5A Kl.0.5 0.5VA Ø42mm;JAN.1503373;Janitza;1503373;;;1;pcs;Stromwandler;;;KUW4/60 600/5A;Measurement;;600A;;;;;;;;;4251861101320
+Janitza UMG 103-CBM Universalmessgerät Hutschiene Modbus RTU 4MB Speicher;JAN.5228001;Janitza;5228001;;;1;pcs;Energiezähler;;;UMG 103-CBM;Measurement;230/400V AC;5A;;;;;;;;;4251861100194
+Janitza UMG 604E-PRO Netzanalysator Hutschiene 230V Ethernet/Webserver;JAN.5216202;Janitza;5216202;;;1;pcs;Energiezähler;;;UMG 604E-PRO;Measurement;230V AC;5A;;;;;;;;;4251861102181
+Janitza UMG 604E-PRO Netzanalysator Hutschiene 24V Ethernet/Webserver;JAN.5216222;Janitza;5216222;;;1;pcs;Energiezähler;;;UMG 604E-PRO 24V;Measurement;24V DC;5A;;;;;;;;;4251861102310
+Janitza UMG 96RM-E Universalmessgerät Schalttafel 96x96 90-277V Ethernet/RS485/RCM;JAN.5222062;Janitza;5222062;;;1;pcs;Energiezähler;;;UMG 96RM-E;Measurement;90-277V AC;5A;;;;;;;;;4251861100156
+Janitza UMG 96-PA Universalmessgerät Schalttafel 96x96 90-277V Farbdisplay;JAN.5232001;Janitza;5232001;;;1;pcs;Energiezähler;;;UMG 96-PA;Measurement;90-277V AC;5A;;;;;;;;;4251861100026
+Janitza UMG 96-PA-MID+ Universalmessgerät Schalttafel 96x96 MID-geeicht;JAN.5232004;Janitza;5232004;;;1;pcs;Energiezähler;;;UMG 96-PA-MID+;Measurement;90-277V AC;5A;;;;;;;;;4251861100088
+Janitza UMG 96-PQ-L Netzanalysator Power Quality Schalttafel 96x96 90-277V;JAN.5236001;Janitza;5236001;;;1;pcs;Energiezähler;;;UMG 96-PQ-L;Measurement;90-277V AC;5A;;;;;;;;;4251861102570
+Janitza UMG 96-PQ-L Netzanalysator Klasse S Low Power Schalttafel 96x96;JAN.5236026;Janitza;5236026;;;1;pcs;Energiezähler;;;UMG 96-PQ-L LP;Measurement;24V DC;5A;;;;;;;;;4251861104147
+Janitza UMG 801 Energiemessgerät Hutschiene 8TE OPC UA 4GB Speicher 24V DC;JAN.5231003;Janitza;5231003;;;1;pcs;Energiezähler;;;UMG 801;Measurement;24V DC;5A;;;;;;;;;4251861103201
 NZR ENZR 3010 Aufsteck-Stromwandler MessEV geeicht 100/5A 2.5VA Kl.0.5;NZR.42121537;NZR;42121537;;;1;pcs;Stromwandler;;;ENZR 3010 100/5A;Measurement;;100A;;;;;;;;;4048652120611
 NZR ENZR 3010 Aufsteck-Stromwandler MessEV geeicht 250/5A 5VA Kl.0.5;NZR.42121540;NZR;42121540;;;1;pcs;Stromwandler;;;ENZR 3010 250/5A;Measurement;;250A;;;;;;;;;4048652120642
 NZR ENZR 3010 Aufsteck-Stromwandler MessEV geeicht 400/5A 5VA Kl.0.5;NZR.42121542;NZR;42121542;;;1;pcs;Stromwandler;;;ENZR 3010 400/5A;Measurement;;400A;;;;;;;;;4048652120666
@@ -48,8 +70,6 @@ VEGA VEGASWING 51 Vibrationsgrenzschalter für Flüssigkeiten;VEGA.PSW51;VEGA;PS
 VEGA VEGAMET 841 Auswert- und Anzeigegerät 4-20mA HART Feldgehäuse;VEGA.MET841;VEGA;MET841;;;1;pcs;Auswertgerät;;;VEGAMET 841;Measurement;230V AC;;;;;;;;;;
 VEGA VEGAWELL 52 Hydrostatischer Hängedruckmessumformer Pegelsonde 4-20mA Keramikmesszelle;VEGA.WL52;VEGA;WL52;;;1;pcs;Füllstandssensor;;;VEGAWELL 52;Measurement;24V DC;;;;;;;;;;
 VEGA VEGABOX 03 Druckausgleichs- und Klemmengehäuse mit Belüftungsfilter für VEGAWELL;VEGA.BOX03;VEGA;BOX03;;;1;pcs;Druckausgleichsgehäuse;;;VEGABOX 03;Measurement;;;;;;;;;;;
-VEGA VEGATRENN 141 Einkanaliger Ex-i Speisetrenner 4-20mA HART Weitbereichsnetzteil;VEGA.TRENN141;VEGA;TRENN141;;;1;pcs;Ex-Speisetrenner;;;VEGATRENN 141;Measurement;24-230V AC/DC;;;;;;;;;;
-VEGA VEGATRENN 142 Zweikanaliger Ex-i Speisetrenner 4-20mA HART Weitbereichsnetzteil;VEGA.TRENN142;VEGA;TRENN142;;;1;pcs;Ex-Speisetrenner;;;VEGATRENN 142;Measurement;24-230V AC/DC;;;;;;;;;;
 WAGO 855-305/100-201 Aufsteck-Stromwandler 100/5A 2.5VA Kl.1;WAGO.855-305/100-201;Wago;855-305/100-201;;;1;pcs;Stromwandler;;;855-305 100/5A;Measurement;;100A;;;;;;;;;4050821749332
 WAGO 855-305/250-501 Aufsteck-Stromwandler 250/5A 5VA Kl.1;WAGO.855-305/250-501;Wago;855-305/250-501;;;1;pcs;Stromwandler;;;855-305 250/5A;Measurement;;250A;;;;;;;;;4050821749363
 WAGO 855-305/400-1001 Aufsteck-Stromwandler 400/5A 10VA Kl.1;WAGO.855-305/400-1001;Wago;855-305/400-1001;;;1;pcs;Stromwandler;;;855-305 400/5A;Measurement;;400A;;;;;;;;;4050821749387
@@ -58,6 +78,11 @@ WAGO 855-301/100-201 Aufsteck-Stromwandler 100/1A 2.5VA Kl.1;WAGO.855-301/100-20
 WAGO 855-301/250-501 Aufsteck-Stromwandler 250/1A 5VA Kl.1;WAGO.855-301/250-501;Wago;855-301/250-501;;;1;pcs;Stromwandler;;;855-301 250/1A;Measurement;;250A;;;;;;;;;4050821616900
 WAGO 855-301/400-1001 Aufsteck-Stromwandler 400/1A 10VA Kl.1;WAGO.855-301/400-1001;Wago;855-301/400-1001;;;1;pcs;Stromwandler;;;855-301 400/1A;Measurement;;400A;;;;;;;;;4050821616917
 WAGO 855-4001/100-001 Kabelumbau-Stromwandler teilbar 100/1A Kl.1;WAGO.855-4001/100-001;Wago;855-4001/100-001;;;1;pcs;Kabelumbauwandler;;;855-4001 100/1A;Measurement;;100A;;;;;;;;;4050821880578
+WAGO 879-3000 Energiezähler Direktanschluss 65A MID Modbus/M-Bus 2xS0 (4PU);WAGO.879-3000;Wago;879-3000;;;1;pcs;Energiezähler;;;879-3000;Measurement;230/400V AC;65A;;;;;;;;;4066966125405
+WAGO 879-3020 Energiezähler Direktanschluss 65A MID Modbus/M-Bus 2xS0 (4PS);WAGO.879-3020;Wago;879-3020;;;1;pcs;Energiezähler;;;879-3020;Measurement;230/400V AC;65A;;;;;;;;;4066966125412
+WAGO 879-3040 Energiezähler Wandleranschluss 1A/5A MID Modbus/M-Bus 2xS0 (2PU CT);WAGO.879-3040;Wago;879-3040;;;1;pcs;Energiezähler;;;879-3040;Measurement;230/400V AC;5A;;;;;;;;;4066966177299
+WAGO 879-3001 Energiezähler Direktanschluss 65A MID/METAS Modbus/M-Bus (4PU);WAGO.879-3001;Wago;879-3001;;;1;pcs;Energiezähler;;;879-3001;Measurement;230/400V AC;65A;;;;;;;;;4066966439137
+WAGO 879-3021 Energiezähler Direktanschluss 65A MID/METAS Modbus/M-Bus (4PS);WAGO.879-3021;Wago;879-3021;;;1;pcs;Energiezähler;;;879-3021;Measurement;230/400V AC;65A;;;;;;;;;4066966438680
 ZIEHL STWA1 Durchsteck-Stromwandler bis 100A mit 1m Anschlussleitung;ZHL.S225201;ZIEHL;S225201;;;1;pcs;Stromwandler;;;STWA1;Measurement;;100A;;;;;;;;;
 ZIEHL STWA1H Stromwandler für Hutschienenmontage mit LED-Anzeige;ZHL.S225506;ZIEHL;S225506;;;1;pcs;Stromwandler;;;STWA1H;Measurement;;;;;;;;;;;4016138437621
 ZIEHL STWA1AH Elektronik-Stromwandler 0-15A AC Ausgang 0-20mA;ZHL.S225579;ZIEHL;S225579;;;1;pcs;Stromwandler;;;STWA1AH;Measurement;;15A;;;;;;;;;4016138437645
