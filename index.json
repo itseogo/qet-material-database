@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-22T17:16:38Z",
-  "commit": "84f9e79",
+  "database_updated": "2026-12-22T18:40:54Z",
+  "commit": "2854f3f",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "1329d88092679af17dc3dc3c25be50ec524bfbf6e0eb57452f76d2df3d616bcd",
+  "all_sha256": "498b7185cfd75f2015b8dc69faec5c5bc70895fdec71bd83cee6a79580e23dc2",
   "manufacturers": [
     {
       "id": "abb",
@@ -173,6 +173,14 @@
       "sha256": "450b9358b8a4051d93d2b8a19cd13abdd0493ed966190b448f49db2fdd057c5e"
     },
     {
+      "id": "harting",
+      "name": "HARTING",
+      "file": "manufacturers/harting.csv",
+      "items": 34,
+      "updated": "2026-12-22T18:40:54Z",
+      "sha256": "4b2e1cf66073a41281e604ebcc0f613d4df8bb5305873e8a4ff853c213fee94d"
+    },
+    {
       "id": "helukabel",
       "name": "Helukabel",
       "file": "manufacturers/helukabel.csv",
@@ -209,7 +217,7 @@
       "name": "ifm electronic",
       "file": "manufacturers/ifm_electronic.csv",
       "items": 28,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-22T18:39:04Z",
       "sha256": "a4b9877af7f615c7449de234e1308c1a3fe79c05b33799417db3344375c832ed"
     },
     {
@@ -320,9 +328,9 @@
       "id": "murrelektronik",
       "name": "Murrelektronik",
       "file": "manufacturers/murrelektronik.csv",
-      "items": 54,
-      "updated": "2026-12-22T17:16:38Z",
-      "sha256": "b66a1328c661f2d33498772495f56f4cc8a604817efd731f614d8c874452f583"
+      "items": 68,
+      "updated": "2026-12-22T18:39:04Z",
+      "sha256": "917e824f8a03d816a0a4c60aafcc8ca43f85420c39b5e8f7fd1737b884dc1be0"
     },
     {
       "id": "nzr",
@@ -361,7 +369,7 @@
       "name": "Pepperl+Fuchs",
       "file": "manufacturers/pepperl_fuchs.csv",
       "items": 25,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-22T18:39:04Z",
       "sha256": "3a345daa79413f3d1a9bc3498f0d690720da9cabe64c8ef816fbff2c891444eb"
     },
     {
