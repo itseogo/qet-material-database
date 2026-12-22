@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,136 items, English categories):**
+> **Direct download – complete database (all 2,179 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -142,23 +142,26 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](en/Measurement/Wago/Wago_all.csv) | `WAGO_855_Stromwandler` (Series 855-305/301 plug-on & 855-4001 split-core current transformers 100–600 A), `WAGO_879_Energiezaehler` (Series 879-3000/3020/3040/3001/3021 MID/METAS direct & CT energy meters Modbus/M-Bus) |
 | **ZIEHL** | [`Ziehl_all.csv`](en/Measurement/Ziehl/Ziehl_all.csv) | `Ziehl_STWA_Stromwandler` (STWA1/1H/1AH/2AH current transformers) |
 
-#### `en/Mechanics/` (102 items)
+#### `en/Mechanics/` (135 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](en/Mechanics/ABB/ABB_all.csv) | `UK600_Kleinverteiler` (Striebel & John UK612E3–UK660E3 flush-mount 12–60 mod.), `ComfortLine_A_Zaehlerschraenke` (A17–A47 1100 mm & A29–A49 1400 mm IP44) |
 | **ABN** | [`ABN_all.csv`](en/Mechanics/ABN/ABN_all.csv) | `Amigo_Kleinverteiler` (A12UP–A48UP flush-mount & A12A–A48A surface-mount 12–48 mod.), `S-Serie_Zaehlerschraenke` (S27–S47 1100 mm & S29–S49 1400 mm IP43) |
+| **Eaton** | [`Eaton_all.csv`](en/Mechanics/Eaton/Eaton_all.csv) | `CI-K_Isolierstoffgehaeuse` (CI-K1 to CI-K4 IP65 insulated terminal boxes with DIN rail `-TS` or mounting plate `-M`) |
 | **Hager** | [`Hager_all.csv`](en/Mechanics/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC flush-mount & VA12CN–VA48CN surface-mount), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
+| **Hensel** | [`Hensel_all.csv`](en/Mechanics/Hensel/Hensel_all.csv) | `ENYCASE_DK_Kabelabzweigkaesten` (DK 0200–1600 G empty & DK 0202–1616 G with 5-pole terminals, 2.5–16 mm², IP66) |
 | **Rittal** | [`Rittal_all.csv`](en/Mechanics/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (terminal boxes & E-Boxes IP66), `AX_Kompaktschaltschraenke` (compact enclosures 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (baying enclosures 600–1200×2000 mm IP55), `Montageplatten` (mounting plates for KX/AX/VX25) |
 | **Siemens** | [`Siemens_all.csv`](en/Mechanics/Siemens/Siemens_all.csv) | `ALPHA_SIMBOX_Schaltschraenke` (SIMBOX WP IP65 18–54 mod., ALPHA 400 wall cabinets & ALPHA 630 floor-standing cabinets) |
+| **Spelsberg** | [`Spelsberg_all.csv`](en/Mechanics/Spelsberg/Spelsberg_all.csv) | `Abox_i12_TK_Abzweigdosen` (i 12-L IP55, Abox 025–160 empty & with terminals IP65, TK PC polycarbonate terminal boxes IP66) |
 
-#### `en/Photovoltaics/` (43 items)
+#### `en/Photovoltaics/` (53 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **BYD** | [`BYD_all.csv`](en/Photovoltaics/BYD/BYD_all.csv) | `Battery_Box_Premium_HVS_HVM` (HVS 5.1–12.8 kWh & HVM 11.0–22.1 kWh HV battery systems & modules) |
-| **Fronius** | [`Fronius_all.csv`](en/Photovoltaics/Fronius/Fronius_all.csv) | `Symo_GEN24_Wechselrichter` (Symo GEN24 3.0–5.0 & GEN24 6.0–10.0 Plus hybrid inverters) |
-| **Huawei** | [`Huawei_all.csv`](en/Photovoltaics/Huawei/Huawei_all.csv) | `SUN2000_LUNA2000` (SUN2000-M1/MB0/M3 inverters 6–30 kW & LUNA2000-S0/S1 battery storage) |
+| **Fronius** | [`Fronius_all.csv`](en/Photovoltaics/Fronius/Fronius_all.csv) | `Symo_GEN24_Wechselrichter` (Symo GEN24 3.0–5.0 & GEN24 6.0–10.0 Plus hybrid inverters), `Fronius_Smart_Meter` (Smart Meter IP, TS 65A-3, TS 5kA-3, TS 100A-1) |
+| **Huawei** | [`Huawei_all.csv`](en/Photovoltaics/Huawei/Huawei_all.csv) | `SUN2000_LUNA2000` (SUN2000-M1/MB0/M3 inverters 6–30 kW & LUNA2000-S0/S1 battery storage), `Huawei_Smart_Power_Sensor_EMMA` (DTSU666-H 100A/250A, DDSU666-H & EMMA-A02) |
 | **KOSTAL** | [`KOSTAL_all.csv`](en/Photovoltaics/KOSTAL/KOSTAL_all.csv) | `PLENTICORE_PIKO_Wechselrichter` (PLENTICORE G3 S/M/L hybrid & PIKO CI 30/50/100 commercial inverters) |
-| **SMA** | [`SMA_all.csv`](en/Photovoltaics/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage) |
+| **SMA** | [`SMA_all.csv`](en/Photovoltaics/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 
 #### `en/PLC/` (88 items)
 | Manufacturer | Combined file | Individual series |
@@ -246,7 +249,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.136 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.179 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -374,14 +377,17 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **R. STAHL** | [`R_Stahl_all.csv`](data/Leuchten/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 ATEX Zone 1/21 LED-Langfeldleuchten & EXLUX 6009 Notleuchten) |
 | **Rittal** | [`Rittal_all.csv`](data/Leuchten/Rittal/Rittal_all.csv) | `SZ_LED_Systemleuchten` (SZ 2500.100–310 LED-Systemleuchten 400–1200 lm) |
 
-#### `data/Mechanik/` (102 Artikel)
+#### `data/Mechanik/` (135 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data/Mechanik/ABB/ABB_all.csv) | `UK600_Kleinverteiler` (Striebel & John UK612E3–UK660E3 UP 12–60 PLE), `ComfortLine_A_Zaehlerschraenke` (A17–A47 1100 mm & A29–A49 1400 mm IP44) |
 | **ABN** | [`ABN_all.csv`](data/Mechanik/ABN/ABN_all.csv) | `Amigo_Kleinverteiler` (A12UP–A48UP UP & A12A–A48A AP 12–48 TE), `S-Serie_Zaehlerschraenke` (S27–S47 1100 mm & S29–S49 1400 mm IP43) |
+| **Eaton** | [`Eaton_all.csv`](data/Mechanik/Eaton/Eaton_all.csv) | `CI-K_Isolierstoffgehaeuse` (CI-K1 bis CI-K4 IP65 Isolierstoff-Klemmenkästen mit Tragschiene `-TS` oder Montageplatte `-M`) |
 | **Hager** | [`Hager_all.csv`](data/Mechanik/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC UP & VA12CN–VA48CN AP), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
+| **Hensel** | [`Hensel_all.csv`](data/Mechanik/Hensel/Hensel_all.csv) | `ENYCASE_DK_Kabelabzweigkaesten` (DK 0200–1600 G leer & DK 0202–1616 G 5-polig mit Klemmen, 2,5–16 mm², IP66) |
 | **Rittal** | [`Rittal_all.csv`](data/Mechanik/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (Klemmenkästen & E-Boxen IP66), `AX_Kompaktschaltschraenke` (Kompaktschaltschränke 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (Anreih-Schaltschränke 600–1200×2000 mm IP55), `Montageplatten` (Montageplatten für KX/AX/VX25) |
 | **Siemens** | [`Siemens_all.csv`](data/Mechanik/Siemens/Siemens_all.csv) | `ALPHA_SIMBOX_Schaltschraenke` (SIMBOX WP IP65 18–54 TE, ALPHA 400 Wandverteiler & ALPHA 630 Standschränke) |
+| **Spelsberg** | [`Spelsberg_all.csv`](data/Mechanik/Spelsberg/Spelsberg_all.csv) | `Abox_i12_TK_Abzweigdosen` (i 12-L IP55, Abox 025–160 leer & mit Klemmen IP65, TK PC Polycarbonat-Leergehäuse IP66) |
 
 #### `data/Messtechnik/` (87 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
@@ -407,14 +413,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Wago** | [`Wago_all.csv`](data/Netzteile/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1,25–20 A, 24 V DC) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data/Netzteile/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
-#### `data/Photovoltaik/` (43 Artikel)
+#### `data/Photovoltaik/` (53 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **BYD** | [`BYD_all.csv`](data/Photovoltaik/BYD/BYD_all.csv) | `Battery_Box_Premium_HVS_HVM` (HVS 5,1–12,8 kWh & HVM 11,0–22,1 kWh Hochvolt-Speicher & Module) |
-| **Fronius** | [`Fronius_all.csv`](data/Photovoltaik/Fronius/Fronius_all.csv) | `Symo_GEN24_Wechselrichter` (Symo GEN24 3.0–5.0 & GEN24 6.0–10.0 Plus Hybrid-Wechselrichter) |
-| **Huawei** | [`Huawei_all.csv`](data/Photovoltaik/Huawei/Huawei_all.csv) | `SUN2000_LUNA2000` (SUN2000-M1/MB0/M3 Wechselrichter 6–30 kW & LUNA2000-S0/S1 Batteriespeicher) |
+| **Fronius** | [`Fronius_all.csv`](data/Photovoltaik/Fronius/Fronius_all.csv) | `Symo_GEN24_Wechselrichter` (Symo GEN24 3.0–5.0 & GEN24 6.0–10.0 Plus Hybrid-Wechselrichter), `Fronius_Smart_Meter` (Smart Meter IP, TS 65A-3, TS 5kA-3, TS 100A-1) |
+| **Huawei** | [`Huawei_all.csv`](data/Photovoltaik/Huawei/Huawei_all.csv) | `SUN2000_LUNA2000` (SUN2000-M1/MB0/M3 Wechselrichter 6–30 kW & LUNA2000-S0/S1 Batteriespeicher), `Huawei_Smart_Power_Sensor_EMMA` (DTSU666-H 100A/250A, DDSU666-H & EMMA-A02) |
 | **KOSTAL** | [`KOSTAL_all.csv`](data/Photovoltaik/KOSTAL/KOSTAL_all.csv) | `PLENTICORE_PIKO_Wechselrichter` (PLENTICORE G3 S/M/L Hybrid & PIKO CI 30/50/100 Gewerbe-Wechselrichter) |
-| **SMA** | [`SMA_all.csv`](data/Photovoltaik/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage) |
+| **SMA** | [`SMA_all.csv`](data/Photovoltaik/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 
 #### `data/Relais/` (64 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |

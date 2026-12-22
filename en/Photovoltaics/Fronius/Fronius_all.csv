@@ -1,5 +1,9 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Fronius Smart Meter IP 3-phasiger Wandler-Energiezähler LAN/WLAN;FRO.4204110347;Fronius;42,0411,0347;;;1;pcs;Smart Meter;;;Smart Meter IP;Photovoltaics;230/400V AC;5A;;;;;;;;;9007947561848
+Fronius Smart Meter TS 65A-3 3-phasiger Direktmess-Energiezähler 65A Modbus RTU;FRO.4204110345;Fronius;42,0411,0345;;;1;pcs;Smart Meter;;;Smart Meter TS 65A-3;Photovoltaics;230/400V AC;65A;;;;;;;;;9007947551788
+Fronius Smart Meter TS 5kA-3 3-phasiger Wandler-Energiezähler bis 5000A Modbus RTU;FRO.4204110346;Fronius;42,0411,0346;;;1;pcs;Smart Meter;;;Smart Meter TS 5kA-3;Photovoltaics;230/400V AC;5A;;;;;;;;;9007947404213
+Fronius Smart Meter TS 100A-1 1-phasiger Direktmess-Energiezähler 100A Modbus RTU;FRO.4204110344;Fronius;42,0411,0344;;;1;pcs;Smart Meter;;;Smart Meter TS 100A-1;Photovoltaics;230V AC;100A;;;;;;;;;9007947551771
 Fronius Symo GEN24 3.0 3-phasiger PV-Wechselrichter 3kW;FRO.4210150;Fronius;4,210,150;;;1;pcs;Wechselrichter;;;Symo GEN24 3.0;Photovoltaics;400V AC;;;;;;;;;;9007947330406
 Fronius Symo GEN24 4.0 3-phasiger PV-Wechselrichter 4kW;FRO.4210151;Fronius;4,210,151;;;1;pcs;Wechselrichter;;;Symo GEN24 4.0;Photovoltaics;400V AC;;;;;;;;;;9007947330611
 Fronius Symo GEN24 5.0 3-phasiger PV-Wechselrichter 5kW;FRO.4210152;Fronius;4,210,152;;;1;pcs;Wechselrichter;;;Symo GEN24 5.0;Photovoltaics;400V AC;;;;;;;;;;9007947330642
