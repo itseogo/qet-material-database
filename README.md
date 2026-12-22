@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,550 items, English categories):**
+> **Direct download – complete database (all 2,585 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,6 +25,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
    - [`en/Building_Installation/Building_Installation_all.csv`](en/Building_Installation/Building_Installation_all.csv)
    - [`en/Cable_Entries/Cable_Entries_all.csv`](en/Cable_Entries/Cable_Entries_all.csv)
    - [`en/Cables/Cables_all.csv`](en/Cables/Cables_all.csv)
+   - [`en/Climate_Control/Climate_Control_all.csv`](en/Climate_Control/Climate_Control_all.csv)
    - [`en/Connectors/Connectors_all.csv`](en/Connectors/Connectors_all.csv)
    - [`en/Contactors/Contactors_all.csv`](en/Contactors/Contactors_all.csv)
    - [`en/General/General_all.csv`](en/General/General_all.csv)
@@ -134,6 +135,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Siemens** | [`Siemens_all.csv`](en/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02) |
 | **Theben** | [`Theben_all.csv`](en/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec coupler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Zennio** | [`Zennio_all.csv`](en/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
+
+#### `en/Climate_Control/` (35 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **ELMEKO** | [`ELMEKO_all.csv`](en/Climate_Control/ELMEKO/ELMEKO_all.csv) | `LV_Filterluefter_PK_Kuehlgeraete` (PK 50/100 Peltier cooling units 24 V DC & LV 100–410 filter fans 230 V AC) |
+| **Fuhrmeister** | [`Fuhrmeister_all.csv`](en/Climate_Control/Fuhrmeister/Fuhrmeister_all.csv) | `FC-IND_Filterluefter` (Series D FC-IND filter fans 230 V AC & 24 V DC IP54) |
+| **Rittal** | [`Rittal_all.csv`](en/Climate_Control/Rittal/Rittal_all.csv) | `TopTherm_Filterluefter` (SK 3237.100–3244.100 20–770 m³/h 230 V AC), `Blue_e_Plus_Kuehlgeraete` (SK 3185–3189 Blue e+ wall-mounted cooling units 1.6–5.5 kW) |
+| **STEGO** | [`STEGO_all.csv`](en/Climate_Control/STEGO/STEGO_all.csv) | `FPI_018_Filterluefter` (FPI 018 Filter Fan Plus sizes 1–5 230 V AC & FPI 118 exhaust filters sizes 1–3) |
 
 #### `en/Heaters/` (31 items)
 | Manufacturer | Combined file | Individual series |
@@ -281,7 +290,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.550 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.585 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -299,6 +308,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
    - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
    - [`data/Kabeleinfuehrung/Kabeleinfuehrung_all.csv`](data/Kabeleinfuehrung/Kabeleinfuehrung_all.csv)
    - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
+   - [`data/Klimatisierung/Klimatisierung_all.csv`](data/Klimatisierung/Klimatisierung_all.csv)
    - [`data/KNX/KNX_all.csv`](data/KNX/KNX_all.csv)
    - [`data/Leuchten/Leuchten_all.csv`](data/Leuchten/Leuchten_all.csv)
    - [`data/Mechanik/Mechanik_all.csv`](data/Mechanik/Mechanik_all.csv)
@@ -415,6 +425,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Siemens** | [`Siemens_all.csv`](data/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02) |
 | **Theben** | [`Theben_all.csv`](data/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec Koppler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Zennio** | [`Zennio_all.csv`](data/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
+
+#### `data/Klimatisierung/` (35 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **ELMEKO** | [`ELMEKO_all.csv`](data/Klimatisierung/ELMEKO/ELMEKO_all.csv) | `LV_Filterluefter_PK_Kuehlgeraete` (PK 50/100 Peltier-Kühlgeräte 24 V DC & LV 100–410 Filterlüfter 230 V AC) |
+| **Fuhrmeister** | [`Fuhrmeister_all.csv`](data/Klimatisierung/Fuhrmeister/Fuhrmeister_all.csv) | `FC-IND_Filterluefter` (Serie D FC-IND Filterlüfter 230 V AC & 24 V DC IP54) |
+| **Rittal** | [`Rittal_all.csv`](data/Klimatisierung/Rittal/Rittal_all.csv) | `TopTherm_Filterluefter` (SK 3237.100–3244.100 20–770 m³/h 230 V AC), `Blue_e_Plus_Kuehlgeraete` (SK 3185–3189 Blue e+ Wandanbau-Kühlgeräte 1,6–5,5 kW) |
+| **STEGO** | [`STEGO_all.csv`](data/Klimatisierung/STEGO/STEGO_all.csv) | `FPI_018_Filterluefter` (FPI 018 Filterlüfter Plus Gr. 1–5 230 V AC & FPI 118 Austrittsfilter Gr. 1–3) |
 
 #### `data/Heizungen/` (31 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
