@@ -33,6 +33,11 @@ H07RN-F 1x240;HELU.37015;Helukabel;37015;;;1;m;;;;;Kabel;450/750V;;;;31,0;;;;1;B
 H07RN-F 1x300;HELU.37016;Helukabel;37016;;;1;m;;;;;Kabel;450/750V;;;;34,5;;;;1;BK;
 H07RN-F 4G35;HELU.37052;Helukabel;37052;;;1;m;;;;;Kabel;450/750V;;;;35,0;;;;4;BN,BK,GY,GNYE;4060892164408
 H07RN-F 4G50;HELU.37053;Helukabel;37053;;;1;m;;;;;Kabel;450/750V;;;;40,5;;;;4;BN,BK,GY,GNYE;
+Helukabel J-Y(St)Y Lg 2x2x0,6 Fernmelde-Installationsleitung grau;HELU.33001;Helukabel;33001;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 2x2x0,6;Kabel;;;;;5,0;;;;4;RD,BU,WH,YE;
+Helukabel J-Y(St)Y Lg 2x2x0,8 Fernmelde-Installationsleitung grau;HELU.33018;Helukabel;33018;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 2x2x0,8;Kabel;;;;;6,0;;;;4;RD,BU,WH,YE;
+Helukabel J-Y(St)Y Lg 4x2x0,8 Fernmelde-Installationsleitung grau;HELU.33020;Helukabel;33020;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 4x2x0,8;Kabel;;;;;8,5;;;;8;VDE 0815;
+Helukabel J-Y(St)Y Lg 6x2x0,8 Fernmelde-Installationsleitung grau;HELU.33022;Helukabel;33022;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 6x2x0,8;Kabel;;;;;10,0;;;;12;VDE 0815;
+Helukabel J-Y(St)Y Lg 10x2x0,8 Fernmelde-Installationsleitung grau;HELU.33024;Helukabel;33024;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 10x2x0,8;Kabel;;;;;12,0;;;;20;VDE 0815;
 OZ-500 2x0,5;HELU.10001;Helukabel;10001;;;1;m;;;;;Kabel;300/500V;;;;4,8;;;;2;1,2;4060892001192
 OZ-500 2x0,75;HELU.10030;Helukabel;10030;;;1;m;;;;;Kabel;300/500V;;;;5,4;;;;2;1,2;4060892001482
 OZ-500 2x1;HELU.10060;Helukabel;10060;;;1;m;;;;;Kabel;300/500V;;;;5,7;;;;2;1,2;4060892001789
