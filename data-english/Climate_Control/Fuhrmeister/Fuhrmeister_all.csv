@@ -1,14 +1,14 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Fuhrmeister FC-IND-F001 Filterlüfter 10/12 m³/h 230V AC IP54 RAL 7035;FUH.20.INDX.F001.0101;Fuhrmeister;20.INDX.F001.0101;;;1;pcs;Filterlüfter;;;FC-IND-F001;Climate Control;230V AC;;;;112;112;70;;;;
-Fuhrmeister FC-IND-F002 Filterlüfter 20 m³/h 230V AC IP54 RAL 7035;FUH.20.INDX.F002.0101;Fuhrmeister;20.INDX.F002.0101;;;1;pcs;Filterlüfter;;;FC-IND-F002;Climate Control;230V AC;;;;112;112;57;;;;
-Fuhrmeister FC-IND-F004 Filterlüfter 44/46 m³/h 230V AC IP54 RAL 7035;FUH.20.INDX.F004.0101;Fuhrmeister;20.INDX.F004.0101;;;1;pcs;Filterlüfter;;;FC-IND-F004;Climate Control;230V AC;;;;150;150;71;;;;
-Fuhrmeister FC-IND-F010 Filterlüfter 100/105 m³/h 230V AC IP54 RAL 7035;FUH.20.INDX.F010.0101;Fuhrmeister;20.INDX.F010.0101;;;1;pcs;Filterlüfter;;;FC-IND-F010;Climate Control;230V AC;;;;205;205;106;;;;
-Fuhrmeister FC-IND-F004 Filterlüfter 40 m³/h 24V DC IP54 RAL 7035;FUH.20.INDX.F004.0108;Fuhrmeister;20.INDX.F004.0108;;;1;pcs;Filterlüfter;;;FC-IND-F004 24V;Climate Control;24V DC;;;;112;112;70;;;;
-Fuhrmeister FC-IND-F005 Filterlüfter 50-57 m³/h 24V DC IP54 RAL 7035;FUH.20.INDX.F005.0108;Fuhrmeister;20.INDX.F005.0108;;;1;pcs;Filterlüfter;;;FC-IND-F005 24V;Climate Control;24V DC;;;;150;150;71;;;;
-Fuhrmeister FC-IND-F014 Filterlüfter 100 m³/h 24V DC IP54 RAL 7035;FUH.20.INDX.F014.0108;Fuhrmeister;20.INDX.F014.0108;;;1;pcs;Filterlüfter;;;FC-IND-F014 24V;Climate Control;24V DC;;;;205;205;106;;;;
-Fuhrmeister FC-IND-F112 Austrittsfilter Ausschnitt 92x92mm IP54 RAL 7035;FUH.20.INDX.F112.0100;Fuhrmeister;20.INDX.F112.0100;;;1;pcs;Austrittsfilter;;;FC-IND-F112;Climate Control;;;;;112;112;;;;;
-Fuhrmeister FC-IND-F150 Austrittsfilter Ausschnitt 124x124mm IP54 RAL 7035;FUH.20.INDX.F150.0100;Fuhrmeister;20.INDX.F150.0100;;;1;pcs;Austrittsfilter;;;FC-IND-F150;Climate Control;;;;;150;150;;;;;
-Fuhrmeister FC-IND-F205 Austrittsfilter Ausschnitt 177x177mm IP54 RAL 7035;FUH.20.INDX.F205.0100;Fuhrmeister;20.INDX.F205.0100;;;1;pcs;Austrittsfilter;;;FC-IND-F205;Climate Control;;;;;205;205;;;;;
-Fuhrmeister FC-IND-F252 Austrittsfilter Ausschnitt 223x223mm IP54 RAL 7035;FUH.20.INDX.F252.0100;Fuhrmeister;20.INDX.F252.0100;;;1;pcs;Austrittsfilter;;;FC-IND-F252;Climate Control;;;;;252;252;;;;;
-Fuhrmeister FC-IND-F325 Austrittsfilter Ausschnitt 292x292mm IP54 RAL 7035;FUH.20.INDX.F325.0100;Fuhrmeister;20.INDX.F325.0100;;;1;pcs;Austrittsfilter;;;FC-IND-F325;Climate Control;;;;;325;325;;;;;
+Fuhrmeister FC-IND-F001 Filter fan 10/12 m³/h 230V AC IP54 RAL 7035;FUH.20.INDX.F001.0101;Fuhrmeister;20.INDX.F001.0101;;;1;pcs;Filter fan;;;FC-IND-F001;Climate Control;230V AC;;;;112;112;70;;;;
+Fuhrmeister FC-IND-F002 Filter fan 20 m³/h 230V AC IP54 RAL 7035;FUH.20.INDX.F002.0101;Fuhrmeister;20.INDX.F002.0101;;;1;pcs;Filter fan;;;FC-IND-F002;Climate Control;230V AC;;;;112;112;57;;;;
+Fuhrmeister FC-IND-F004 Filter fan 44/46 m³/h 230V AC IP54 RAL 7035;FUH.20.INDX.F004.0101;Fuhrmeister;20.INDX.F004.0101;;;1;pcs;Filter fan;;;FC-IND-F004;Climate Control;230V AC;;;;150;150;71;;;;
+Fuhrmeister FC-IND-F010 Filter fan 100/105 m³/h 230V AC IP54 RAL 7035;FUH.20.INDX.F010.0101;Fuhrmeister;20.INDX.F010.0101;;;1;pcs;Filter fan;;;FC-IND-F010;Climate Control;230V AC;;;;205;205;106;;;;
+Fuhrmeister FC-IND-F004 Filter fan 40 m³/h 24V DC IP54 RAL 7035;FUH.20.INDX.F004.0108;Fuhrmeister;20.INDX.F004.0108;;;1;pcs;Filter fan;;;FC-IND-F004 24V;Climate Control;24V DC;;;;112;112;70;;;;
+Fuhrmeister FC-IND-F005 Filter fan 50-57 m³/h 24V DC IP54 RAL 7035;FUH.20.INDX.F005.0108;Fuhrmeister;20.INDX.F005.0108;;;1;pcs;Filter fan;;;FC-IND-F005 24V;Climate Control;24V DC;;;;150;150;71;;;;
+Fuhrmeister FC-IND-F014 Filter fan 100 m³/h 24V DC IP54 RAL 7035;FUH.20.INDX.F014.0108;Fuhrmeister;20.INDX.F014.0108;;;1;pcs;Filter fan;;;FC-IND-F014 24V;Climate Control;24V DC;;;;205;205;106;;;;
+Fuhrmeister FC-IND-F112 Exhaust filter Ausschnitt 92x92mm IP54 RAL 7035;FUH.20.INDX.F112.0100;Fuhrmeister;20.INDX.F112.0100;;;1;pcs;Exhaust filter;;;FC-IND-F112;Climate Control;;;;;112;112;;;;;
+Fuhrmeister FC-IND-F150 Exhaust filter Ausschnitt 124x124mm IP54 RAL 7035;FUH.20.INDX.F150.0100;Fuhrmeister;20.INDX.F150.0100;;;1;pcs;Exhaust filter;;;FC-IND-F150;Climate Control;;;;;150;150;;;;;
+Fuhrmeister FC-IND-F205 Exhaust filter Ausschnitt 177x177mm IP54 RAL 7035;FUH.20.INDX.F205.0100;Fuhrmeister;20.INDX.F205.0100;;;1;pcs;Exhaust filter;;;FC-IND-F205;Climate Control;;;;;205;205;;;;;
+Fuhrmeister FC-IND-F252 Exhaust filter Ausschnitt 223x223mm IP54 RAL 7035;FUH.20.INDX.F252.0100;Fuhrmeister;20.INDX.F252.0100;;;1;pcs;Exhaust filter;;;FC-IND-F252;Climate Control;;;;;252;252;;;;;
+Fuhrmeister FC-IND-F325 Exhaust filter Ausschnitt 292x292mm IP54 RAL 7035;FUH.20.INDX.F325.0100;Fuhrmeister;20.INDX.F325.0100;;;1;pcs;Exhaust filter;;;FC-IND-F325;Climate Control;;;;;325;325;;;;;

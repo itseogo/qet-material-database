@@ -1,14 +1,14 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-B&R X20CP1584 X20 CPU Intel Atom Ethernet POWERLINK X2X;BR.X20CP1584;B&R;X20CP1584;;;1;pcs;SPS CPU;;;X20CP1584;PLC;24V DC;;;;150;99;85;;;;
-B&R X20CP1586 X20 CPU Intel Atom High-End Ethernet POWERLINK X2X;BR.X20CP1586;B&R;X20CP1586;;;1;pcs;SPS CPU;;;X20CP1586;PLC;24V DC;;;;150;99;85;;;;
-B&R X20CP0484 X20 Compact-S CPU ARM Ethernet POWERLINK X2X;BR.X20CP0484;B&R;X20CP0484;;;1;pcs;SPS CPU;;;X20CP0484;PLC;24V DC;;;;37.5;99;75;;;;
-B&R X20BC0083 X20 Bus Controller POWERLINK;BR.X20BC0083;B&R;X20BC0083;;;1;pcs;Buscontroller;;;X20BC0083;PLC;24V DC;;;;37.5;99;75;;;;
-B&R X20PS9400 X20 Einspeisemodul 24V DC für Bus und I/O;BR.X20PS9400;B&R;X20PS9400;;;1;pcs;SPS-Einspeisung;;;X20PS9400;PLC;24V DC;;;;37.5;99;73.5;;;;
-B&R X20DI9371 X20 Digitaleingangsmodul 12x 24V DC;BR.X20DI9371;B&R;X20DI9371;;;1;pcs;SPS Eingangsmodul;;;X20DI9371;PLC;24V DC;;;;12.5;99;75;;;;
-B&R X20DO9322 X20 Digitalausgangsmodul 12x 24V DC 0,5A;BR.X20DO9322;B&R;X20DO9322;;;1;pcs;SPS Ausgangsmodul;;;X20DO9322;PLC;24V DC;;;;12.5;99;75;;;;
-B&R X20AI4622 X20 Analogeingangsmodul 4x ±10V / 0-20mA 12Bit;BR.X20AI4622;B&R;X20AI4622;;;1;pcs;SPS Analogmodul;;;X20AI4622;PLC;24V DC;;;;12.5;99;75;;;;
-B&R X20AO4622 X20 Analogausgangsmodul 4x ±10V / 0-20mA 12Bit;BR.X20AO4622;B&R;X20AO4622;;;1;pcs;SPS Analogmodul;;;X20AO4622;PLC;24V DC;;;;12.5;99;75;;;;
-B&R X20AT4222 X20 Temperatureingangsmodul 4x PT100/PT1000;BR.X20AT4222;B&R;X20AT4222;;;1;pcs;SPS Temperaturmodul;;;X20AT4222;PLC;24V DC;;;;12.5;99;75;;;;
-B&R X20BM11 X20 Busmodul 24V DC kodiert (Standard-Sockel);BR.X20BM11;B&R;X20BM11;;;1;pcs;X20 Busmodul;;;X20BM11;PLC;24V DC;;;;12.5;99;72;;;;
-B&R X20TB12 X20 Klemmenblock 12-polig steckbar Push-in;BR.X20TB12;B&R;X20TB12;;;1;pcs;X20 Klemmenblock;;;X20TB12;PLC;24V DC;;;;12.5;99;30;;;;
+B&R X20CP1584 X20 CPU Intel Atom Ethernet POWERLINK X2X;BR.X20CP1584;B&R;X20CP1584;;;1;pcs;PLC CPU;;;X20CP1584;PLC;24V DC;;;;150;99;85;;;;
+B&R X20CP1586 X20 CPU Intel Atom High-End Ethernet POWERLINK X2X;BR.X20CP1586;B&R;X20CP1586;;;1;pcs;PLC CPU;;;X20CP1586;PLC;24V DC;;;;150;99;85;;;;
+B&R X20CP0484 X20 Compact-S CPU ARM Ethernet POWERLINK X2X;BR.X20CP0484;B&R;X20CP0484;;;1;pcs;PLC CPU;;;X20CP0484;PLC;24V DC;;;;37.5;99;75;;;;
+B&R X20BC0083 X20 Bus Controller POWERLINK;BR.X20BC0083;B&R;X20BC0083;;;1;pcs;Bus controller;;;X20BC0083;PLC;24V DC;;;;37.5;99;75;;;;
+B&R X20PS9400 X20 Einspeisemodul 24V DC for Bus and I/O;BR.X20PS9400;B&R;X20PS9400;;;1;pcs;PLC power feed module;;;X20PS9400;PLC;24V DC;;;;37.5;99;73.5;;;;
+B&R X20DI9371 X20 digital input module 12x 24V DC;BR.X20DI9371;B&R;X20DI9371;;;1;pcs;PLC input module;;;X20DI9371;PLC;24V DC;;;;12.5;99;75;;;;
+B&R X20DO9322 X20 digital output module 12x 24V DC 0,5A;BR.X20DO9322;B&R;X20DO9322;;;1;pcs;PLC output module;;;X20DO9322;PLC;24V DC;;;;12.5;99;75;;;;
+B&R X20AI4622 X20 analog input module 4x ±10V / 0-20mA 12Bit;BR.X20AI4622;B&R;X20AI4622;;;1;pcs;PLC analog module;;;X20AI4622;PLC;24V DC;;;;12.5;99;75;;;;
+B&R X20AO4622 X20 Analogausgangsmodul 4x ±10V / 0-20mA 12Bit;BR.X20AO4622;B&R;X20AO4622;;;1;pcs;PLC analog module;;;X20AO4622;PLC;24V DC;;;;12.5;99;75;;;;
+B&R X20AT4222 X20 Temperatureingangsmodul 4x PT100/PT1000;BR.X20AT4222;B&R;X20AT4222;;;1;pcs;PLC temperature module;;;X20AT4222;PLC;24V DC;;;;12.5;99;75;;;;
+B&R X20BM11 X20 Busmodul 24V DC kodiert (Standard-Sockel);BR.X20BM11;B&R;X20BM11;;;1;pcs;X20 bus module;;;X20BM11;PLC;24V DC;;;;12.5;99;72;;;;
+B&R X20TB12 X20 Klemmenblock 12-pole steckbar Push-in;BR.X20TB12;B&R;X20TB12;;;1;pcs;X20 terminal block;;;X20TB12;PLC;24V DC;;;;12.5;99;30;;;;

@@ -1,6 +1,6 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-WAGO 852-111 Industrial ECO Switch 5-Port 100BASE-TX;WAGO.852-111;Wago;852-111;;;1;pcs;Ethernet-Switch;;;852-111;PLC;24V DC;;;;23.4;73.8;109.2;;;;4045454847593
-WAGO 852-112 Industrial ECO Switch 8-Port 100BASE-TX;WAGO.852-112;Wago;852-112;;;1;pcs;Ethernet-Switch;;;852-112;PLC;24V DC;;;;109.2;73.8;24;;;;4045454847586
-WAGO 852-1102 Industrial Switch 8-Port 1000BASE-T Gigabit;WAGO.852-1102;Wago;852-1102;;;1;pcs;Ethernet-Switch;;;852-1102;PLC;24V DC;;;;50;116;105;;;;4055143500173
-WAGO 852-1305 Industrial Managed Switch 8x Gigabit RJ45 + 4x SFP;WAGO.852-1305;Wago;852-1305;;;1;pcs;Ethernet-Switch;;;852-1305;PLC;24V DC;;;;50;162;120;;;;4055143327169
+WAGO 852-111 Industrial ECO Switch 5-Port 100BASE-TX;WAGO.852-111;Wago;852-111;;;1;pcs;Ethernet switch;;;852-111;PLC;24V DC;;;;23.4;73.8;109.2;;;;4045454847593
+WAGO 852-112 Industrial ECO Switch 8-Port 100BASE-TX;WAGO.852-112;Wago;852-112;;;1;pcs;Ethernet switch;;;852-112;PLC;24V DC;;;;109.2;73.8;24;;;;4045454847586
+WAGO 852-1102 Industrial Switch 8-Port 1000BASE-T Gigabit;WAGO.852-1102;Wago;852-1102;;;1;pcs;Ethernet switch;;;852-1102;PLC;24V DC;;;;50;116;105;;;;4055143500173
+WAGO 852-1305 Industrial Managed Switch 8x Gigabit RJ45 + 4x SFP;WAGO.852-1305;Wago;852-1305;;;1;pcs;Ethernet switch;;;852-1305;PLC;24V DC;;;;50;162;120;;;;4055143327169

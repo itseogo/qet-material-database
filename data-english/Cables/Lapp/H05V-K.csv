@@ -1,13 +1,13 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-H05V-K 1x0,5 grün-gelb;LAPP.4510001;Lapp;4510001;;;1;m;Schaltlitze;;;H05V-K 0,5 GNYE;Cable;300/500V;;;;2,5;;;;1;GNYE;
-H05V-K 1x0,5 schwarz;LAPP.4510011;Lapp;4510011;;;1;m;Schaltlitze;;;H05V-K 0,5 BK;Cable;300/500V;;;;2,5;;;;1;BK;4044773397550
-H05V-K 1x0,5 blau;LAPP.4510021;Lapp;4510021;;;1;m;Schaltlitze;;;H05V-K 0,5 BU;Cable;300/500V;;;;2,5;;;;1;BU;4044774699158
-H05V-K 1x0,75 grün-gelb;LAPP.4510002;Lapp;4510002;;;1;m;Schaltlitze;;;H05V-K 0,75 GNYE;Cable;300/500V;;;;2,7;;;;1;GNYE;
-H05V-K 1x0,75 schwarz;LAPP.4510012;Lapp;4510012;;;1;m;Schaltlitze;;;H05V-K 0,75 BK;Cable;300/500V;;;;2,7;;;;1;BK;
-H05V-K 1x0,75 blau;LAPP.4510022;Lapp;4510022;;;1;m;Schaltlitze;;;H05V-K 0,75 BU;Cable;300/500V;;;;2,7;;;;1;BU;
-H05V-K 1x0,75 dunkelblau;LAPP.4510142;Lapp;4510142;;;1;m;Schaltlitze;;;H05V-K 0,75 DBU;Cable;300/500V;;;;2,7;;;;1;BU;
-H05V-K 1x1,0 grün-gelb;LAPP.4510003;Lapp;4510003;;;1;m;Schaltlitze;;;H05V-K 1,0 GNYE;Cable;300/500V;;;;2,8;;;;1;GNYE;
-H05V-K 1x1,0 schwarz;LAPP.4510013;Lapp;4510013;;;1;m;Schaltlitze;;;H05V-K 1,0 BK;Cable;300/500V;;;;2,8;;;;1;BK;
-H05V-K 1x1,0 blau;LAPP.4510023;Lapp;4510023;;;1;m;Schaltlitze;;;H05V-K 1,0 BU;Cable;300/500V;;;;2,8;;;;1;BU;
-H05V-K 1x1,0 dunkelblau;LAPP.4510143;Lapp;4510143;;;1;m;Schaltlitze;;;H05V-K 1,0 DBU;Cable;300/500V;;;;2,8;;;;1;BU;
+H05V-K 1x0,5 green/yellow;LAPP.4510001;Lapp;4510001;;;1;m;Hook-up wire;;;H05V-K 0,5 GNYE;Cable;300/500V;;;;2,5;;;;1;GNYE;
+H05V-K 1x0,5 black;LAPP.4510011;Lapp;4510011;;;1;m;Hook-up wire;;;H05V-K 0,5 BK;Cable;300/500V;;;;2,5;;;;1;BK;4044773397550
+H05V-K 1x0,5 blue;LAPP.4510021;Lapp;4510021;;;1;m;Hook-up wire;;;H05V-K 0,5 BU;Cable;300/500V;;;;2,5;;;;1;BU;4044774699158
+H05V-K 1x0,75 green/yellow;LAPP.4510002;Lapp;4510002;;;1;m;Hook-up wire;;;H05V-K 0,75 GNYE;Cable;300/500V;;;;2,7;;;;1;GNYE;
+H05V-K 1x0,75 black;LAPP.4510012;Lapp;4510012;;;1;m;Hook-up wire;;;H05V-K 0,75 BK;Cable;300/500V;;;;2,7;;;;1;BK;
+H05V-K 1x0,75 blue;LAPP.4510022;Lapp;4510022;;;1;m;Hook-up wire;;;H05V-K 0,75 BU;Cable;300/500V;;;;2,7;;;;1;BU;
+H05V-K 1x0,75 dunkelblau;LAPP.4510142;Lapp;4510142;;;1;m;Hook-up wire;;;H05V-K 0,75 DBU;Cable;300/500V;;;;2,7;;;;1;BU;
+H05V-K 1x1,0 green/yellow;LAPP.4510003;Lapp;4510003;;;1;m;Hook-up wire;;;H05V-K 1,0 GNYE;Cable;300/500V;;;;2,8;;;;1;GNYE;
+H05V-K 1x1,0 black;LAPP.4510013;Lapp;4510013;;;1;m;Hook-up wire;;;H05V-K 1,0 BK;Cable;300/500V;;;;2,8;;;;1;BK;
+H05V-K 1x1,0 blue;LAPP.4510023;Lapp;4510023;;;1;m;Hook-up wire;;;H05V-K 1,0 BU;Cable;300/500V;;;;2,8;;;;1;BU;
+H05V-K 1x1,0 dunkelblau;LAPP.4510143;Lapp;4510143;;;1;m;Hook-up wire;;;H05V-K 1,0 DBU;Cable;300/500V;;;;2,8;;;;1;BU;

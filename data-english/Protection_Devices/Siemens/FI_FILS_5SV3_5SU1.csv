@@ -1,59 +1,59 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 25A 30mA;SIE.5SV3312-6;Siemens;5SV3312-6;;;1;pcs;FI-Schalter;;;5SV3312-6;Protection devices;230V AC;25A;;;36;90;70;;;;4001869429632
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 2-polig 40A 30mA;SIE.5SV3314-6;Siemens;5SV3314-6;;;1;pcs;FI-Schalter;;;5SV3314-6;Protection devices;230V AC;40A;;;36;90;70;;;;4001869429649
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 25A 30mA;SIE.5SV3342-6;Siemens;5SV3342-6;;;1;pcs;FI-Schalter;;;5SV3342-6;Protection devices;400V AC;25A;;;72;90;70;;;;4001869427768
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 40A 30mA;SIE.5SV3344-6;Siemens;5SV3344-6;;;1;pcs;FI-Schalter;;;5SV3344-6;Protection devices;400V AC;40A;;;72;90;70;;;;4001869427775
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 63A 30mA;SIE.5SV3346-6;Siemens;5SV3346-6;;;1;pcs;FI-Schalter;;;5SV3346-6;Protection devices;400V AC;63A;;;72;90;70;;;;4001869427782
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 40A 300mA;SIE.5SV3644-6;Siemens;5SV3644-6;;;1;pcs;FI-Schalter;;;5SV3644-6;Protection devices;400V AC;40A;;;72;90;70;;;;4001869427850
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 63A 300mA;SIE.5SV3646-6;Siemens;5SV3646-6;;;1;pcs;FI-Schalter;;;5SV3646-6;Protection devices;400V AC;63A;;;72;90;70;;;;4001869427867
-Siemens SENTRON 5SU1 FI/LS-Schalter Typ A 1P+N B10 30mA 6kA 2TE;SIE.5SU1356-6KK10;Siemens;5SU1356-6KK10;;;1;pcs;FI/LS-Schalter;;;5SU1356-6KK10;Protection devices;230V AC;10A;;;36;90;70;;;;4001869306704
-Siemens SENTRON 5SU1 FI/LS-Schalter Typ A 1P+N B16 30mA 6kA 2TE;SIE.5SU1356-6KK16;Siemens;5SU1356-6KK16;;;1;pcs;FI/LS-Schalter;;;5SU1356-6KK16;Protection devices;230V AC;16A;;;36;90;70;;;;4001869306728
-Siemens SENTRON 5SU1 FI/LS-Schalter Typ A 1P+N C16 30mA 6kA 2TE;SIE.5SU1356-7KK16;Siemens;5SU1356-7KK16;;;1;pcs;FI/LS-Schalter;;;5SU1356-7KK16;Protection devices;230V AC;16A;;;36;90;70;;;;4001869306827
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ A 1P+N B16 30mA 6kA 1TE;SIE.5SV1316-6KK16;Siemens;5SV1316-6KK16;;;1;pcs;FI/LS-Schalter;;;5SV1316-6KK16;Protection devices;230V AC;16A;;;18;90;70;;;;4001869557779
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 80A 30mA;SIE.5SV3347-6;Siemens;5SV3347-6;;;1;pcs;FI-Schalter;;;5SV3347-6;Protection devices;400V AC;80A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 100A 30mA;SIE.5SV3348-6;Siemens;5SV3348-6;;;1;pcs;FI-Schalter;;;5SV3348-6;Protection devices;400V AC;100A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A 4-polig 125A 30mA;SIE.5SV3345-6;Siemens;5SV3345-6;;;1;pcs;FI-Schalter;;;5SV3345-6;Protection devices;400V AC;125A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A selektiv [S] 4-polig 40A 300mA;SIE.5SV3644-8;Siemens;5SV3644-8;;;1;pcs;FI-Schalter;;;5SV3644-8;Protection devices;400V AC;40A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ A selektiv [S] 4-polig 63A 300mA;SIE.5SV3646-8;Siemens;5SV3646-8;;;1;pcs;FI-Schalter;;;5SV3646-8;Protection devices;400V AC;63A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ F [K] 2-polig 25A 30mA;SIE.5SV3312-3;Siemens;5SV3312-3;;;1;pcs;FI-Schalter;;;5SV3312-3;Protection devices;230V AC;25A;;;36;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ F [K] 2-polig 40A 30mA;SIE.5SV3314-3;Siemens;5SV3314-3;;;1;pcs;FI-Schalter;;;5SV3314-3;Protection devices;230V AC;40A;;;36;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ F [K] 4-polig 25A 30mA;SIE.5SV3342-3;Siemens;5SV3342-3;;;1;pcs;FI-Schalter;;;5SV3342-3;Protection devices;400V AC;25A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ F [K] 4-polig 40A 30mA;SIE.5SV3344-3;Siemens;5SV3344-3;;;1;pcs;FI-Schalter;;;5SV3344-3;Protection devices;400V AC;40A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ F [K] 4-polig 63A 30mA;SIE.5SV3346-3;Siemens;5SV3346-3;;;1;pcs;FI-Schalter;;;5SV3346-3;Protection devices;400V AC;63A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ F [K] 4-polig 80A 30mA;SIE.5SV3347-3;Siemens;5SV3347-3;;;1;pcs;FI-Schalter;;;5SV3347-3;Protection devices;400V AC;80A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ F [K] 4-polig 40A 300mA;SIE.5SV3644-3;Siemens;5SV3644-3;;;1;pcs;FI-Schalter;;;5SV3644-3;Protection devices;400V AC;40A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 FI-Schutzschalter Typ F [K] 4-polig 63A 300mA;SIE.5SV3646-3;Siemens;5SV3646-3;;;1;pcs;FI-Schalter;;;5SV3646-3;Protection devices;400V AC;63A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 SIQUENCE FI-Schutzschalter Typ B [K] 4-polig 25A 30mA;SIE.5SV3342-4;Siemens;5SV3342-4;;;1;pcs;FI-Schalter;;;5SV3342-4;Protection devices;400V AC;25A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 SIQUENCE FI-Schutzschalter Typ B [K] 4-polig 40A 30mA;SIE.5SV3344-4;Siemens;5SV3344-4;;;1;pcs;FI-Schalter;;;5SV3344-4;Protection devices;400V AC;40A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 SIQUENCE FI-Schutzschalter Typ B [K] 4-polig 63A 30mA;SIE.5SV3346-4;Siemens;5SV3346-4;;;1;pcs;FI-Schalter;;;5SV3346-4;Protection devices;400V AC;63A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 SIQUENCE FI-Schutzschalter Typ B [K] 4-polig 80A 30mA;SIE.5SV3347-4;Siemens;5SV3347-4;;;1;pcs;FI-Schalter;;;5SV3347-4;Protection devices;400V AC;80A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 SIQUENCE FI-Schutzschalter Typ B [K] 4-polig 40A 300mA;SIE.5SV3644-4;Siemens;5SV3644-4;;;1;pcs;FI-Schalter;;;5SV3644-4;Protection devices;400V AC;40A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 SIQUENCE FI-Schutzschalter Typ B [K] 4-polig 63A 300mA;SIE.5SV3646-4;Siemens;5SV3646-4;;;1;pcs;FI-Schalter;;;5SV3646-4;Protection devices;400V AC;63A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 SIQUENCE FI-Schutzschalter Typ B+ [K] 4-polig 40A 30mA;SIE.5SV3344-4KK14;Siemens;5SV3344-4KK14;;;1;pcs;FI-Schalter;;;5SV3344-4KK14;Protection devices;400V AC;40A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 SIQUENCE FI-Schutzschalter Typ B+ [K] 4-polig 63A 30mA;SIE.5SV3346-4KK14;Siemens;5SV3346-4KK14;;;1;pcs;FI-Schalter;;;5SV3346-4KK14;Protection devices;400V AC;63A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 SIQUENCE FI-Schutzschalter Typ B+ [K] 4-polig 40A 300mA;SIE.5SV3644-4KK14;Siemens;5SV3644-4KK14;;;1;pcs;FI-Schalter;;;5SV3644-4KK14;Protection devices;400V AC;40A;;;72;90;70;;;;
-Siemens SENTRON 5SV3 SIQUENCE FI-Schutzschalter Typ B+ [K] 4-polig 63A 300mA;SIE.5SV3646-4KK14;Siemens;5SV3646-4KK14;;;1;pcs;FI-Schalter;;;5SV3646-4KK14;Protection devices;400V AC;63A;;;72;90;70;;;;
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ A 1P+N B6 30mA 6kA 1TE;SIE.5SV1316-6KK06;Siemens;5SV1316-6KK06;;;1;pcs;FI/LS-Schalter;;;5SV1316-6KK06;Protection devices;230V AC;6A;;;18;90;70;;;;
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ A 1P+N B10 30mA 6kA 1TE;SIE.5SV1316-6KK10;Siemens;5SV1316-6KK10;;;1;pcs;FI/LS-Schalter;;;5SV1316-6KK10;Protection devices;230V AC;10A;;;18;90;70;;;;
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ A 1P+N B13 30mA 6kA 1TE;SIE.5SV1316-6KK13;Siemens;5SV1316-6KK13;;;1;pcs;FI/LS-Schalter;;;5SV1316-6KK13;Protection devices;230V AC;13A;;;18;90;70;;;;
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ A 1P+N C6 30mA 6kA 1TE;SIE.5SV1316-7KK06;Siemens;5SV1316-7KK06;;;1;pcs;FI/LS-Schalter;;;5SV1316-7KK06;Protection devices;230V AC;6A;;;18;90;70;;;;
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ A 1P+N C10 30mA 6kA 1TE;SIE.5SV1316-7KK10;Siemens;5SV1316-7KK10;;;1;pcs;FI/LS-Schalter;;;5SV1316-7KK10;Protection devices;230V AC;10A;;;18;90;70;;;;
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ A 1P+N C13 30mA 6kA 1TE;SIE.5SV1316-7KK13;Siemens;5SV1316-7KK13;;;1;pcs;FI/LS-Schalter;;;5SV1316-7KK13;Protection devices;230V AC;13A;;;18;90;70;;;;
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ A 1P+N C16 30mA 6kA 1TE;SIE.5SV1316-7KK16;Siemens;5SV1316-7KK16;;;1;pcs;FI/LS-Schalter;;;5SV1316-7KK16;Protection devices;230V AC;16A;;;18;90;70;;;;
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ F [K] 1P+N B10 30mA 6kA 1TE;SIE.5SV1316-3KK10;Siemens;5SV1316-3KK10;;;1;pcs;FI/LS-Schalter;;;5SV1316-3KK10;Protection devices;230V AC;10A;;;18;90;70;;;;
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ F [K] 1P+N B16 30mA 6kA 1TE;SIE.5SV1316-3KK16;Siemens;5SV1316-3KK16;;;1;pcs;FI/LS-Schalter;;;5SV1316-3KK16;Protection devices;230V AC;16A;;;18;90;70;;;;
-Siemens SENTRON 5SV1 Kompakt-FI/LS-Schalter Typ F [K] 1P+N C16 30mA 6kA 1TE;SIE.5SV1316-4KK16;Siemens;5SV1316-4KK16;;;1;pcs;FI/LS-Schalter;;;5SV1316-4KK16;Protection devices;230V AC;16A;;;18;90;70;;;;
-Siemens SENTRON 5ST3010 Hilfsschalter AS 1S+1Ö 0,5TE für 5SL/5SY/5SV/5SU1/5SV6;SIE.5ST3010;Siemens;5ST3010;;;1;pcs;Hilfsschalter;;;5ST3010;Protection devices;230V AC;;;;9;90;70;;;;
-Siemens SENTRON 5ST3011 Hilfsschalter AS 2S 0,5TE für 5SL/5SY/5SV/5SU1/5SV6;SIE.5ST3011;Siemens;5ST3011;;;1;pcs;Hilfsschalter;;;5ST3011;Protection devices;230V AC;;;;9;90;70;;;;
-Siemens SENTRON 5ST3012 Hilfsschalter AS 2Ö 0,5TE für 5SL/5SY/5SV/5SU1/5SV6;SIE.5ST3012;Siemens;5ST3012;;;1;pcs;Hilfsschalter;;;5ST3012;Protection devices;230V AC;;;;9;90;70;;;;
-Siemens SENTRON 5ST3016 Hilfsschalter AS 1W 0,5TE für 5SL/5SY/5SV/5SU1/5SV6;SIE.5ST3016;Siemens;5ST3016;;;1;pcs;Hilfsschalter;;;5ST3016;Protection devices;230V AC;;;;9;90;70;;;;
-Siemens SENTRON 5ST3020 Fehlersignalschalter FC 1S+1Ö 0,5TE für 5SL/5SY/5SV/5SU1/5SV6;SIE.5ST3020;Siemens;5ST3020;;;1;pcs;Fehlersignalschalter;;;5ST3020;Protection devices;230V AC;;;;9;90;70;;;;
-Siemens SENTRON 5ST3062 Hilfs-/Fehlersignalschalter AS+FC 1W+1W 0,5TE;SIE.5ST3062;Siemens;5ST3062;;;1;pcs;Hilfsschalter;;;5ST3062;Protection devices;230V AC;;;;9;90;70;;;;
-Siemens SENTRON 5ST3062-0MC Hilfs-/Fehlersignalschalter AS+FC 5ST3 COM Funk 0,5TE;SIE.5ST3062-0MC;Siemens;5ST3062-0MC;;;1;pcs;Hilfsschalter;;;5ST3062-0MC;Protection devices;230V AC;;;;9;90;70;;;;
-Siemens SENTRON 5ST3030 Arbeitsstromauslöser ST 110-415V AC / 110-220V DC 1TE;SIE.5ST3030;Siemens;5ST3030;;;1;pcs;Arbeitsstromauslöser;;;5ST3030;Protection devices;230V AC;;;;18;90;70;;;;
-Siemens SENTRON 5ST3031 Arbeitsstromauslöser ST 24-48V AC/DC 1TE;SIE.5ST3031;Siemens;5ST3031;;;1;pcs;Arbeitsstromauslöser;;;5ST3031;Protection devices;24V AC/DC;;;;18;90;70;;;;
-Siemens SENTRON 5ST3040 Unterspannungsauslöser UR 230V AC mit Hilfsschalter 1TE;SIE.5ST3040;Siemens;5ST3040;;;1;pcs;Unterspannungsauslöser;;;5ST3040;Protection devices;230V AC;;;;18;90;70;;;;
-Siemens SENTRON 5ST3042 Unterspannungsauslöser UR 24V DC mit Hilfsschalter 1TE;SIE.5ST3042;Siemens;5ST3042;;;1;pcs;Unterspannungsauslöser;;;5ST3042;Protection devices;24V DC;;;;18;90;70;;;;
-Siemens SENTRON 5ST3055 Fernantrieb RCA Power 12-30V AC / 12-48V DC;SIE.5ST3055;Siemens;5ST3055;;;1;pcs;Fernantrieb;;;5ST3055;Protection devices;24V DC;;;;36;90;70;;;;
-Siemens SENTRON 5ST3056 Fernantrieb RCA Power 177-270V AC;SIE.5ST3056;Siemens;5ST3056;;;1;pcs;Fernantrieb;;;5ST3056;Protection devices;230V AC;;;;36;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A 2-pole 25A 30mA;SIE.5SV3312-6;Siemens;5SV3312-6;;;1;pcs;RCCB;;;5SV3312-6;Protection devices;230V AC;25A;;;36;90;70;;;;4001869429632
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A 2-pole 40A 30mA;SIE.5SV3314-6;Siemens;5SV3314-6;;;1;pcs;RCCB;;;5SV3314-6;Protection devices;230V AC;40A;;;36;90;70;;;;4001869429649
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A 4-pole 25A 30mA;SIE.5SV3342-6;Siemens;5SV3342-6;;;1;pcs;RCCB;;;5SV3342-6;Protection devices;400V AC;25A;;;72;90;70;;;;4001869427768
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A 4-pole 40A 30mA;SIE.5SV3344-6;Siemens;5SV3344-6;;;1;pcs;RCCB;;;5SV3344-6;Protection devices;400V AC;40A;;;72;90;70;;;;4001869427775
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A 4-pole 63A 30mA;SIE.5SV3346-6;Siemens;5SV3346-6;;;1;pcs;RCCB;;;5SV3346-6;Protection devices;400V AC;63A;;;72;90;70;;;;4001869427782
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A 4-pole 40A 300mA;SIE.5SV3644-6;Siemens;5SV3644-6;;;1;pcs;RCCB;;;5SV3644-6;Protection devices;400V AC;40A;;;72;90;70;;;;4001869427850
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A 4-pole 63A 300mA;SIE.5SV3646-6;Siemens;5SV3646-6;;;1;pcs;RCCB;;;5SV3646-6;Protection devices;400V AC;63A;;;72;90;70;;;;4001869427867
+Siemens SENTRON 5SU1 RCBO Type A 1P+N B10 30mA 6kA 2 mod.;SIE.5SU1356-6KK10;Siemens;5SU1356-6KK10;;;1;pcs;RCBO;;;5SU1356-6KK10;Protection devices;230V AC;10A;;;36;90;70;;;;4001869306704
+Siemens SENTRON 5SU1 RCBO Type A 1P+N B16 30mA 6kA 2 mod.;SIE.5SU1356-6KK16;Siemens;5SU1356-6KK16;;;1;pcs;RCBO;;;5SU1356-6KK16;Protection devices;230V AC;16A;;;36;90;70;;;;4001869306728
+Siemens SENTRON 5SU1 RCBO Type A 1P+N C16 30mA 6kA 2 mod.;SIE.5SU1356-7KK16;Siemens;5SU1356-7KK16;;;1;pcs;RCBO;;;5SU1356-7KK16;Protection devices;230V AC;16A;;;36;90;70;;;;4001869306827
+Siemens SENTRON 5SV1 Compact RCBO Type A 1P+N B16 30mA 6kA 1 mod.;SIE.5SV1316-6KK16;Siemens;5SV1316-6KK16;;;1;pcs;RCBO;;;5SV1316-6KK16;Protection devices;230V AC;16A;;;18;90;70;;;;4001869557779
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A 4-pole 80A 30mA;SIE.5SV3347-6;Siemens;5SV3347-6;;;1;pcs;RCCB;;;5SV3347-6;Protection devices;400V AC;80A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A 4-pole 100A 30mA;SIE.5SV3348-6;Siemens;5SV3348-6;;;1;pcs;RCCB;;;5SV3348-6;Protection devices;400V AC;100A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A 4-pole 125A 30mA;SIE.5SV3345-6;Siemens;5SV3345-6;;;1;pcs;RCCB;;;5SV3345-6;Protection devices;400V AC;125A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A selective [S] 4-pole 40A 300mA;SIE.5SV3644-8;Siemens;5SV3644-8;;;1;pcs;RCCB;;;5SV3644-8;Protection devices;400V AC;40A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type A selective [S] 4-pole 63A 300mA;SIE.5SV3646-8;Siemens;5SV3646-8;;;1;pcs;RCCB;;;5SV3646-8;Protection devices;400V AC;63A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type F [K] 2-pole 25A 30mA;SIE.5SV3312-3;Siemens;5SV3312-3;;;1;pcs;RCCB;;;5SV3312-3;Protection devices;230V AC;25A;;;36;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type F [K] 2-pole 40A 30mA;SIE.5SV3314-3;Siemens;5SV3314-3;;;1;pcs;RCCB;;;5SV3314-3;Protection devices;230V AC;40A;;;36;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type F [K] 4-pole 25A 30mA;SIE.5SV3342-3;Siemens;5SV3342-3;;;1;pcs;RCCB;;;5SV3342-3;Protection devices;400V AC;25A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type F [K] 4-pole 40A 30mA;SIE.5SV3344-3;Siemens;5SV3344-3;;;1;pcs;RCCB;;;5SV3344-3;Protection devices;400V AC;40A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type F [K] 4-pole 63A 30mA;SIE.5SV3346-3;Siemens;5SV3346-3;;;1;pcs;RCCB;;;5SV3346-3;Protection devices;400V AC;63A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type F [K] 4-pole 80A 30mA;SIE.5SV3347-3;Siemens;5SV3347-3;;;1;pcs;RCCB;;;5SV3347-3;Protection devices;400V AC;80A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type F [K] 4-pole 40A 300mA;SIE.5SV3644-3;Siemens;5SV3644-3;;;1;pcs;RCCB;;;5SV3644-3;Protection devices;400V AC;40A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 Residual current circuit breaker (RCCB) Type F [K] 4-pole 63A 300mA;SIE.5SV3646-3;Siemens;5SV3646-3;;;1;pcs;RCCB;;;5SV3646-3;Protection devices;400V AC;63A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 SIQUENCE Residual current circuit breaker (RCCB) Type B [K] 4-pole 25A 30mA;SIE.5SV3342-4;Siemens;5SV3342-4;;;1;pcs;RCCB;;;5SV3342-4;Protection devices;400V AC;25A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 SIQUENCE Residual current circuit breaker (RCCB) Type B [K] 4-pole 40A 30mA;SIE.5SV3344-4;Siemens;5SV3344-4;;;1;pcs;RCCB;;;5SV3344-4;Protection devices;400V AC;40A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 SIQUENCE Residual current circuit breaker (RCCB) Type B [K] 4-pole 63A 30mA;SIE.5SV3346-4;Siemens;5SV3346-4;;;1;pcs;RCCB;;;5SV3346-4;Protection devices;400V AC;63A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 SIQUENCE Residual current circuit breaker (RCCB) Type B [K] 4-pole 80A 30mA;SIE.5SV3347-4;Siemens;5SV3347-4;;;1;pcs;RCCB;;;5SV3347-4;Protection devices;400V AC;80A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 SIQUENCE Residual current circuit breaker (RCCB) Type B [K] 4-pole 40A 300mA;SIE.5SV3644-4;Siemens;5SV3644-4;;;1;pcs;RCCB;;;5SV3644-4;Protection devices;400V AC;40A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 SIQUENCE Residual current circuit breaker (RCCB) Type B [K] 4-pole 63A 300mA;SIE.5SV3646-4;Siemens;5SV3646-4;;;1;pcs;RCCB;;;5SV3646-4;Protection devices;400V AC;63A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 SIQUENCE Residual current circuit breaker (RCCB) Type B+ [K] 4-pole 40A 30mA;SIE.5SV3344-4KK14;Siemens;5SV3344-4KK14;;;1;pcs;RCCB;;;5SV3344-4KK14;Protection devices;400V AC;40A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 SIQUENCE Residual current circuit breaker (RCCB) Type B+ [K] 4-pole 63A 30mA;SIE.5SV3346-4KK14;Siemens;5SV3346-4KK14;;;1;pcs;RCCB;;;5SV3346-4KK14;Protection devices;400V AC;63A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 SIQUENCE Residual current circuit breaker (RCCB) Type B+ [K] 4-pole 40A 300mA;SIE.5SV3644-4KK14;Siemens;5SV3644-4KK14;;;1;pcs;RCCB;;;5SV3644-4KK14;Protection devices;400V AC;40A;;;72;90;70;;;;
+Siemens SENTRON 5SV3 SIQUENCE Residual current circuit breaker (RCCB) Type B+ [K] 4-pole 63A 300mA;SIE.5SV3646-4KK14;Siemens;5SV3646-4KK14;;;1;pcs;RCCB;;;5SV3646-4KK14;Protection devices;400V AC;63A;;;72;90;70;;;;
+Siemens SENTRON 5SV1 Compact RCBO Type A 1P+N B6 30mA 6kA 1 mod.;SIE.5SV1316-6KK06;Siemens;5SV1316-6KK06;;;1;pcs;RCBO;;;5SV1316-6KK06;Protection devices;230V AC;6A;;;18;90;70;;;;
+Siemens SENTRON 5SV1 Compact RCBO Type A 1P+N B10 30mA 6kA 1 mod.;SIE.5SV1316-6KK10;Siemens;5SV1316-6KK10;;;1;pcs;RCBO;;;5SV1316-6KK10;Protection devices;230V AC;10A;;;18;90;70;;;;
+Siemens SENTRON 5SV1 Compact RCBO Type A 1P+N B13 30mA 6kA 1 mod.;SIE.5SV1316-6KK13;Siemens;5SV1316-6KK13;;;1;pcs;RCBO;;;5SV1316-6KK13;Protection devices;230V AC;13A;;;18;90;70;;;;
+Siemens SENTRON 5SV1 Compact RCBO Type A 1P+N C6 30mA 6kA 1 mod.;SIE.5SV1316-7KK06;Siemens;5SV1316-7KK06;;;1;pcs;RCBO;;;5SV1316-7KK06;Protection devices;230V AC;6A;;;18;90;70;;;;
+Siemens SENTRON 5SV1 Compact RCBO Type A 1P+N C10 30mA 6kA 1 mod.;SIE.5SV1316-7KK10;Siemens;5SV1316-7KK10;;;1;pcs;RCBO;;;5SV1316-7KK10;Protection devices;230V AC;10A;;;18;90;70;;;;
+Siemens SENTRON 5SV1 Compact RCBO Type A 1P+N C13 30mA 6kA 1 mod.;SIE.5SV1316-7KK13;Siemens;5SV1316-7KK13;;;1;pcs;RCBO;;;5SV1316-7KK13;Protection devices;230V AC;13A;;;18;90;70;;;;
+Siemens SENTRON 5SV1 Compact RCBO Type A 1P+N C16 30mA 6kA 1 mod.;SIE.5SV1316-7KK16;Siemens;5SV1316-7KK16;;;1;pcs;RCBO;;;5SV1316-7KK16;Protection devices;230V AC;16A;;;18;90;70;;;;
+Siemens SENTRON 5SV1 Compact RCBO Type F [K] 1P+N B10 30mA 6kA 1 mod.;SIE.5SV1316-3KK10;Siemens;5SV1316-3KK10;;;1;pcs;RCBO;;;5SV1316-3KK10;Protection devices;230V AC;10A;;;18;90;70;;;;
+Siemens SENTRON 5SV1 Compact RCBO Type F [K] 1P+N B16 30mA 6kA 1 mod.;SIE.5SV1316-3KK16;Siemens;5SV1316-3KK16;;;1;pcs;RCBO;;;5SV1316-3KK16;Protection devices;230V AC;16A;;;18;90;70;;;;
+Siemens SENTRON 5SV1 Compact RCBO Type F [K] 1P+N C16 30mA 6kA 1 mod.;SIE.5SV1316-4KK16;Siemens;5SV1316-4KK16;;;1;pcs;RCBO;;;5SV1316-4KK16;Protection devices;230V AC;16A;;;18;90;70;;;;
+Siemens SENTRON 5ST3010 Auxiliary switch AS 1NO+1NC 0,5 mod. for 5SL/5SY/5SV/5SU1/5SV6;SIE.5ST3010;Siemens;5ST3010;;;1;pcs;Auxiliary switch;;;5ST3010;Protection devices;230V AC;;;;9;90;70;;;;
+Siemens SENTRON 5ST3011 Auxiliary switch AS 2NO 0,5 mod. for 5SL/5SY/5SV/5SU1/5SV6;SIE.5ST3011;Siemens;5ST3011;;;1;pcs;Auxiliary switch;;;5ST3011;Protection devices;230V AC;;;;9;90;70;;;;
+Siemens SENTRON 5ST3012 Auxiliary switch AS 2NC 0,5 mod. for 5SL/5SY/5SV/5SU1/5SV6;SIE.5ST3012;Siemens;5ST3012;;;1;pcs;Auxiliary switch;;;5ST3012;Protection devices;230V AC;;;;9;90;70;;;;
+Siemens SENTRON 5ST3016 Auxiliary switch AS 1CO 0,5 mod. for 5SL/5SY/5SV/5SU1/5SV6;SIE.5ST3016;Siemens;5ST3016;;;1;pcs;Auxiliary switch;;;5ST3016;Protection devices;230V AC;;;;9;90;70;;;;
+Siemens SENTRON 5ST3020 Fault signal contact FC 1NO+1NC 0,5 mod. for 5SL/5SY/5SV/5SU1/5SV6;SIE.5ST3020;Siemens;5ST3020;;;1;pcs;Fault signal contact;;;5ST3020;Protection devices;230V AC;;;;9;90;70;;;;
+Siemens SENTRON 5ST3062 Auxiliary/fault signal switch AS+FC 1CO+1CO 0,5 mod.;SIE.5ST3062;Siemens;5ST3062;;;1;pcs;Auxiliary switch;;;5ST3062;Protection devices;230V AC;;;;9;90;70;;;;
+Siemens SENTRON 5ST3062-0MC Auxiliary/fault signal switch AS+FC 5ST3 COM wireless 0,5 mod.;SIE.5ST3062-0MC;Siemens;5ST3062-0MC;;;1;pcs;Auxiliary switch;;;5ST3062-0MC;Protection devices;230V AC;;;;9;90;70;;;;
+Siemens SENTRON 5ST3030 Shunt release ST 110-415V AC / 110-220V DC 1 mod.;SIE.5ST3030;Siemens;5ST3030;;;1;pcs;Shunt release;;;5ST3030;Protection devices;230V AC;;;;18;90;70;;;;
+Siemens SENTRON 5ST3031 Shunt release ST 24-48V AC/DC 1 mod.;SIE.5ST3031;Siemens;5ST3031;;;1;pcs;Shunt release;;;5ST3031;Protection devices;24V AC/DC;;;;18;90;70;;;;
+Siemens SENTRON 5ST3040 Undervoltage release UR 230V AC with Auxiliary switch 1 mod.;SIE.5ST3040;Siemens;5ST3040;;;1;pcs;Undervoltage release;;;5ST3040;Protection devices;230V AC;;;;18;90;70;;;;
+Siemens SENTRON 5ST3042 Undervoltage release UR 24V DC with Auxiliary switch 1 mod.;SIE.5ST3042;Siemens;5ST3042;;;1;pcs;Undervoltage release;;;5ST3042;Protection devices;24V DC;;;;18;90;70;;;;
+Siemens SENTRON 5ST3055 Remote operating mechanism RCA Power 12-30V AC / 12-48V DC;SIE.5ST3055;Siemens;5ST3055;;;1;pcs;Remote operating mechanism;;;5ST3055;Protection devices;24V DC;;;;36;90;70;;;;
+Siemens SENTRON 5ST3056 Remote operating mechanism RCA Power 177-270V AC;SIE.5ST3056;Siemens;5ST3056;;;1;pcs;Remote operating mechanism;;;5ST3056;Protection devices;230V AC;;;;36;90;70;;;;

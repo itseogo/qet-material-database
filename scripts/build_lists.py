@@ -23,6 +23,8 @@ from pathlib import Path
 import shutil
 import sys
 
+from i18n_en import translate_function, translate_text
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data-german"
 EN_DIR = REPO_ROOT / "data-english"
@@ -38,7 +40,11 @@ HEADER_LINES_EN = [
 ]
 
 EXPECTED_COLS = 24
+COL_DESC = 0
 COL_UNITY = 7
+COL_FUNC = 8
+COL_COMMENT = 9
+COL_NOTES = 10
 COL_CATEGORY = 12
 COL_GTIN = 23
 
@@ -122,6 +128,12 @@ def read_series_rows(path: Path) -> list[str]:
 
 def translate_row_to_en(row: str, source_path: Path) -> str:
     cols = row.split(";")
+    cols[COL_DESC] = translate_text(cols[COL_DESC])
+    cols[COL_FUNC] = translate_function(cols[COL_FUNC])
+    if cols[COL_COMMENT]:
+        cols[COL_COMMENT] = translate_text(cols[COL_COMMENT])
+    if cols[COL_NOTES]:
+        cols[COL_NOTES] = translate_text(cols[COL_NOTES])
     cat = cols[COL_CATEGORY]
     if cat in CATEGORY_TO_EN:
         cols[COL_CATEGORY] = CATEGORY_TO_EN[cat]

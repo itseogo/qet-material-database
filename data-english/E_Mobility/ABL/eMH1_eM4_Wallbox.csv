@@ -1,7 +1,7 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-ABL eMH1 Wallbox 11kW 6,35m Typ 2 Kabel FI Typ A + DC 6mA;ABL.1W1101;ABL;1W1101;;;1;pcs;Wallbox;;;eMH1 1W1101;E-Mobility;400V AC;16A;;;;;;;;;4011721175386
-ABL eMH1 Basic Wallbox 11kW 6,35m Typ 2 Kabel DC 6mA;ABL.1W1108;ABL;1W1108;;;1;pcs;Wallbox;;;eMH1 Basic 1W1108;E-Mobility;400V AC;16A;;;;;;;;;4011721176024
-ABL eMH1 Wallbox 22kW 6,35m Typ 2 Kabel FI Typ A + DC 6mA;ABL.1W2201;ABL;1W2201;;;1;pcs;Wallbox;;;eMH1 1W2201;E-Mobility;400V AC;32A;;;;;;;;;4011721175393
-ABL eMH1 Basic Wallbox 22kW 6,35m Typ 2 Kabel DC 6mA;ABL.1W2208;ABL;1W2208;;;1;pcs;Wallbox;;;eMH1 Basic 1W2208;E-Mobility;400V AC;32A;;;;;;;;;4011721179032
-ABL eM4 Single Controller Wallbox 22kW Typ 2 Steckdose RFID LAN/WLAN/LTE;ABL.100000151;ABL;100000151;;;1;pcs;Wallbox;;;eM4 Single Controller;E-Mobility;400V AC;32A;;;;;;;;;4011721191478
+ABL eMH1 Wallbox 11kW 6,35m Type 2 cable FI Type A + DC 6mA;ABL.1W1101;ABL;1W1101;;;1;pcs;EV Wallbox;;;eMH1 1W1101;E-Mobility;400V AC;16A;;;;;;;;;4011721175386
+ABL eMH1 Basic Wallbox 11kW 6,35m Type 2 cable DC 6mA;ABL.1W1108;ABL;1W1108;;;1;pcs;EV Wallbox;;;eMH1 Basic 1W1108;E-Mobility;400V AC;16A;;;;;;;;;4011721176024
+ABL eMH1 Wallbox 22kW 6,35m Type 2 cable FI Type A + DC 6mA;ABL.1W2201;ABL;1W2201;;;1;pcs;EV Wallbox;;;eMH1 1W2201;E-Mobility;400V AC;32A;;;;;;;;;4011721175393
+ABL eMH1 Basic Wallbox 22kW 6,35m Type 2 cable DC 6mA;ABL.1W2208;ABL;1W2208;;;1;pcs;EV Wallbox;;;eMH1 Basic 1W2208;E-Mobility;400V AC;32A;;;;;;;;;4011721179032
+ABL eM4 Single Controller Wallbox 22kW Type 2 Socket RFID LAN/WLAN/LTE;ABL.100000151;ABL;100000151;;;1;pcs;EV Wallbox;;;eM4 Single Controller;E-Mobility;400V AC;32A;;;;;;;;;4011721191478

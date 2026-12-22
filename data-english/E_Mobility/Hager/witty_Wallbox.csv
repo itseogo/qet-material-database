@@ -1,9 +1,9 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Hager witty one Wallbox 11kW 6,5m Typ 2 Kabel DC 6mA IP55;HAG.XVR111C;Hager;XVR111C;;;1;pcs;Wallbox;;;witty one 11kW Kabel;E-Mobility;400V AC;16A;;;;;;;;;3250610103470
-Hager witty one Wallbox 11kW Typ 2S Steckdose DC 6mA IP55;HAG.XVR111S;Hager;XVR111S;;;1;pcs;Wallbox;;;witty one 11kW Steckdose;E-Mobility;400V AC;16A;;;;;;;;;3250610103487
-Hager witty solar Wallbox 22kW Typ 2 Steckdose RFID Modbus TCP DC 6mA IP55;HAG.XEV1K22T2S;Hager;XEV1K22T2S;;;1;pcs;Wallbox;;;witty solar 22kW;E-Mobility;400V AC;32A;;;;;;;;;3250610010198
-Hager witty share Wallbox 22kW Typ 2 Steckdose OCPP RFID MID-Zähler IP55;HAG.XEV1R22T2ER;Hager;XEV1R22T2ER;;;1;pcs;Wallbox;;;witty share 22kW;E-Mobility;400V AC;32A;;;;;;;;;3250610010068
-Hager witty pro Wallbox 22kW Typ 2 Kabel OCPP Lastmanagement MID-Zähler;HAG.XVL122CLM;Hager;XVL122CLM;;;1;pcs;Wallbox;;;witty pro 22kW Kabel;E-Mobility;400V AC;32A;;;;;;;;;3250610094822
-Hager witty pro Wallbox 22kW Typ 2S Steckdose OCPP Lastmanagement MID-Zähler;HAG.XVL122SLM;Hager;XVL122SLM;;;1;pcs;Wallbox;;;witty pro 22kW Steckdose;E-Mobility;400V AC;32A;;;;;;;;;3250610087855
-Hager witty+ solar Wallbox 22kW Typ 2 Kabel MID-Zähler flow EMC;HAG.XVL122CFL;Hager;XVL122CFL;;;1;pcs;Wallbox;;;witty+ solar 22kW;E-Mobility;400V AC;32A;;;;;;;;;3250610087862
+Hager witty one Wallbox 11kW 6,5m Type 2 cable DC 6mA IP55;HAG.XVR111C;Hager;XVR111C;;;1;pcs;EV Wallbox;;;witty one 11kW Kabel;E-Mobility;400V AC;16A;;;;;;;;;3250610103470
+Hager witty one Wallbox 11kW Type 2NO Socket DC 6mA IP55;HAG.XVR111S;Hager;XVR111S;;;1;pcs;EV Wallbox;;;witty one 11kW Steckdose;E-Mobility;400V AC;16A;;;;;;;;;3250610103487
+Hager witty solar Wallbox 22kW Type 2 Socket RFID Modbus TCP DC 6mA IP55;HAG.XEV1K22T2S;Hager;XEV1K22T2S;;;1;pcs;EV Wallbox;;;witty solar 22kW;E-Mobility;400V AC;32A;;;;;;;;;3250610010198
+Hager witty share Wallbox 22kW Type 2 Socket OCPP RFID MID meter IP55;HAG.XEV1R22T2ER;Hager;XEV1R22T2ER;;;1;pcs;EV Wallbox;;;witty share 22kW;E-Mobility;400V AC;32A;;;;;;;;;3250610010068
+Hager witty pro Wallbox 22kW Type 2 cable OCPP Lastmanagement MID meter;HAG.XVL122CLM;Hager;XVL122CLM;;;1;pcs;EV Wallbox;;;witty pro 22kW Kabel;E-Mobility;400V AC;32A;;;;;;;;;3250610094822
+Hager witty pro Wallbox 22kW Type 2NO Socket OCPP Lastmanagement MID meter;HAG.XVL122SLM;Hager;XVL122SLM;;;1;pcs;EV Wallbox;;;witty pro 22kW Steckdose;E-Mobility;400V AC;32A;;;;;;;;;3250610087855
+Hager witty+ solar Wallbox 22kW Type 2 cable MID meter flow EMC;HAG.XVL122CFL;Hager;XVL122CFL;;;1;pcs;EV Wallbox;;;witty+ solar 22kW;E-Mobility;400V AC;32A;;;;;;;;;3250610087862

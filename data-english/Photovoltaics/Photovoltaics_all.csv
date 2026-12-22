@@ -1,65 +1,65 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-BYD Battery-Box Premium HVS Batteriemodul 2.56kWh Hochvolt LiFePO4;BYD.12911241-00;BYD;12911241-00;;;1;pcs;Batteriemodul;;;HVS 2.56kWh;Photovoltaics;;;;;;;;;;;4062852661569
-BYD Battery-Box Premium HVS 5.1 Hochvolt-Speichersystem 5.12kWh inkl. BCU;BYD.HVS-5.1;BYD;HVS 5.1;;;1;pcs;Batteriespeicher;;;HVS 5.1;Photovoltaics;;;;;;;;;;;4250889671501
-BYD Battery-Box Premium HVS 7.7 Hochvolt-Speichersystem 7.68kWh inkl. BCU;BYD.HVS-7.7;BYD;HVS 7.7;;;1;pcs;Batteriespeicher;;;HVS 7.7;Photovoltaics;;;;;;;;;;;4250889671495
-BYD Battery-Box Premium HVS 10.2 Hochvolt-Speichersystem 10.24kWh inkl. BCU;BYD.HVS-10.2;BYD;HVS 10.2;;;1;pcs;Batteriespeicher;;;HVS 10.2;Photovoltaics;;;;;;;;;;;4250889671488
-BYD Battery-Box Premium HVS 12.8 Hochvolt-Speichersystem 12.80kWh inkl. BCU;BYD.HVS-12.8;BYD;HVS 12.8;;;1;pcs;Batteriespeicher;;;HVS 12.8;Photovoltaics;;;;;;;;;;;4250889671471
-BYD Battery-Box Premium HVM Batteriemodul 2.76kWh Hochvolt LiFePO4;BYD.14039384-00;BYD;14039384-00;;;1;pcs;Batteriemodul;;;HVM 2.76kWh;Photovoltaics;;;;;;;;;;;4062852662177
-BYD Battery-Box Premium HVM 11.0 Hochvolt-Speichersystem 11.04kWh inkl. BCU;BYD.HVM-11.0;BYD;HVM 11.0;;;1;pcs;Batteriespeicher;;;HVM 11.0;Photovoltaics;;;;;;;;;;;4250889671457
-BYD Battery-Box Premium HVM 16.6 Hochvolt-Speichersystem 16.56kWh inkl. BCU;BYD.HVM-16.6;BYD;HVM 16.6;;;1;pcs;Batteriespeicher;;;HVM 16.6;Photovoltaics;;;;;;;;;;;4250889671433
-BYD Battery-Box Premium HVM 22.1 Hochvolt-Speichersystem 22.08kWh inkl. BCU;BYD.HVM-22.1;BYD;HVM 22.1;;;1;pcs;Batteriespeicher;;;HVM 22.1;Photovoltaics;;;;;;;;;;;4250889671419
-Fronius Smart Meter IP 3-phasiger Wandler-Energiezähler LAN/WLAN;FRO.4204110347;Fronius;42,0411,0347;;;1;pcs;Smart Meter;;;Smart Meter IP;Photovoltaics;230/400V AC;5A;;;;;;;;;9007947561848
-Fronius Smart Meter TS 65A-3 3-phasiger Direktmess-Energiezähler 65A Modbus RTU;FRO.4204110345;Fronius;42,0411,0345;;;1;pcs;Smart Meter;;;Smart Meter TS 65A-3;Photovoltaics;230/400V AC;65A;;;;;;;;;9007947551788
-Fronius Smart Meter TS 5kA-3 3-phasiger Wandler-Energiezähler bis 5000A Modbus RTU;FRO.4204110346;Fronius;42,0411,0346;;;1;pcs;Smart Meter;;;Smart Meter TS 5kA-3;Photovoltaics;230/400V AC;5A;;;;;;;;;9007947404213
-Fronius Smart Meter TS 100A-1 1-phasiger Direktmess-Energiezähler 100A Modbus RTU;FRO.4204110344;Fronius;42,0411,0344;;;1;pcs;Smart Meter;;;Smart Meter TS 100A-1;Photovoltaics;230V AC;100A;;;;;;;;;9007947551771
-Fronius Verto 25.0 3-phasiger PV-Wechselrichter 25kW SPD Typ 1+2;FRO.4210400;Fronius;4,210,400;;;1;pcs;Wechselrichter;;;Verto 25.0;Photovoltaics;400V AC;;;;;;;;;;9007947628312
-Fronius Verto 27.0 3-phasiger PV-Wechselrichter 27kW SPD Typ 1+2;FRO.4210402;Fronius;4,210,402;;;1;pcs;Wechselrichter;;;Verto 27.0;Photovoltaics;400V AC;;;;;;;;;;9007947628268
-Fronius Verto 30.0 3-phasiger PV-Wechselrichter 30kW SPD Typ 1+2;FRO.4210404;Fronius;4,210,404;;;1;pcs;Wechselrichter;;;Verto 30.0;Photovoltaics;400V AC;;;;;;;;;;9007947628343
-Fronius Verto 33.3 3-phasiger PV-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210406;Fronius;4,210,406;;;1;pcs;Wechselrichter;;;Verto 33.3;Photovoltaics;400V AC;;;;;;;;;;9007947628299
-Fronius Verto 15.0 Plus 3-phasiger Hybrid-Wechselrichter 15kW SPD Typ 1+2;FRO.4210450;Fronius;4,210,450;;;1;pcs;Hybrid-Wechselrichter;;;Verto 15.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658425
-Fronius Verto 17.5 Plus 3-phasiger Hybrid-Wechselrichter 17,5kW SPD Typ 1+2;FRO.4210452;Fronius;4,210,452;;;1;pcs;Hybrid-Wechselrichter;;;Verto 17.5 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658562
-Fronius Verto 20.0 Plus 3-phasiger Hybrid-Wechselrichter 20kW SPD Typ 1+2;FRO.4210454;Fronius;4,210,454;;;1;pcs;Hybrid-Wechselrichter;;;Verto 20.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658500
-Fronius Verto 25.0 Plus 3-phasiger Hybrid-Wechselrichter 25kW SPD Typ 1+2;FRO.4210456;Fronius;4,210,456;;;1;pcs;Hybrid-Wechselrichter;;;Verto 25.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658463
-Fronius Verto 30.0 Plus 3-phasiger Hybrid-Wechselrichter 30kW SPD Typ 1+2;FRO.4210458;Fronius;4,210,458;;;1;pcs;Hybrid-Wechselrichter;;;Verto 30.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658524
-Fronius Verto 33.3 Plus 3-phasiger Hybrid-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210460;Fronius;4,210,460;;;1;pcs;Hybrid-Wechselrichter;;;Verto 33.3 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658432
-Fronius Symo GEN24 3.0 3-phasiger PV-Wechselrichter 3kW;FRO.4210150;Fronius;4,210,150;;;1;pcs;Wechselrichter;;;Symo GEN24 3.0;Photovoltaics;400V AC;;;;;;;;;;9007947330406
-Fronius Symo GEN24 4.0 3-phasiger PV-Wechselrichter 4kW;FRO.4210151;Fronius;4,210,151;;;1;pcs;Wechselrichter;;;Symo GEN24 4.0;Photovoltaics;400V AC;;;;;;;;;;9007947330611
-Fronius Symo GEN24 5.0 3-phasiger PV-Wechselrichter 5kW;FRO.4210152;Fronius;4,210,152;;;1;pcs;Wechselrichter;;;Symo GEN24 5.0;Photovoltaics;400V AC;;;;;;;;;;9007947330642
-Fronius Symo GEN24 6.0 Plus 3-phasiger Hybrid-Wechselrichter 6kW;FRO.4210153;Fronius;4,210,153;;;1;pcs;Hybrid-Wechselrichter;;;Symo GEN24 6.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947330673
-Fronius Symo GEN24 7.0 Plus 3-phasiger Hybrid-Wechselrichter 7kW;FRO.4210154;Fronius;4,210,154;;;1;pcs;Hybrid-Wechselrichter;;;Symo GEN24 7.0 Plus;Photovoltaics;400V AC;;;;;;;;;;
-Fronius Symo GEN24 8.0 Plus 3-phasiger Hybrid-Wechselrichter 8kW;FRO.4210155;Fronius;4,210,155;;;1;pcs;Hybrid-Wechselrichter;;;Symo GEN24 8.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947330734
-Fronius Symo GEN24 9.0 Plus 3-phasiger Hybrid-Wechselrichter 9kW;FRO.4210156;Fronius;4,210,156;;;1;pcs;Hybrid-Wechselrichter;;;Symo GEN24 9.0 Plus;Photovoltaics;400V AC;;;;;;;;;;
-Fronius Symo GEN24 10.0 Plus 3-phasiger Hybrid-Wechselrichter 10kW;FRO.4210157;Fronius;4,210,157;;;1;pcs;Hybrid-Wechselrichter;;;Symo GEN24 10.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947330796
-Huawei Smart Power Sensor DTSU666-H 3-phasiger Energiezähler 100A mit Klappwandlern RS485;HUA.DTSU666-H-100A;Huawei;20022249;;;1;pcs;Smart Meter;;;DTSU666-H 100A;Photovoltaics;230/400V AC;100A;;;;;;;;;4251297396086
-Huawei Smart Power Sensor DTSU666-H 250A 3-phasiger Energiezähler 250A/50mA mit Klappwandlern RS485;HUA.DTSU666-H-250A;Huawei;DTSU666-H 250A;;;1;pcs;Smart Meter;;;DTSU666-H 250A;Photovoltaics;230/400V AC;250A;;;;;;;;;
-Huawei Smart Power Sensor DDSU666-H 1-phasiger Energiezähler 100A mit Klappwandler RS485;HUA.DDSU666-H;Huawei;20022248;;;1;pcs;Smart Meter;;;DDSU666-H;Photovoltaics;230V AC;100A;;;;;;;;;4059915068427
-Huawei EMMA-A02 Energy Management Assistant 3-phasiger Energiemanager 63A WLAN/FE/RS485;HUA.EMMA-A02;Huawei;02314JES-001;;;1;pcs;Energiemanager;;;EMMA-A02;Photovoltaics;230/400V AC;63A;;;;;;;;;4251842805001
-Huawei SUN2000-6KTL-M1 3-phasiger Hybrid-Wechselrichter 6kW;HUA.SUN2000-6KTL-M1;Huawei;SUN2000-6KTL-M1;;;1;pcs;Hybrid-Wechselrichter;;;SUN2000-6KTL-M1;Photovoltaics;400V AC;;;;;;;;;;
-Huawei SUN2000-8KTL-M1 3-phasiger Hybrid-Wechselrichter 8kW;HUA.SUN2000-8KTL-M1;Huawei;SUN2000-8KTL-M1;;;1;pcs;Hybrid-Wechselrichter;;;SUN2000-8KTL-M1;Photovoltaics;400V AC;;;;;;;;;;
-Huawei SUN2000-10KTL-M1 3-phasiger Hybrid-Wechselrichter 10kW;HUA.SUN2000-10KTL-M1;Huawei;SUN2000-10KTL-M1;;;1;pcs;Hybrid-Wechselrichter;;;SUN2000-10KTL-M1;Photovoltaics;400V AC;;;;;;;;;;
-Huawei SUN2000-15K-MB0 3-phasiger Hybrid-Wechselrichter 15kW;HUA.SUN2000-15K-MB0;Huawei;SUN2000-15K-MB0;;;1;pcs;Hybrid-Wechselrichter;;;SUN2000-15K-MB0;Photovoltaics;400V AC;;;;;;;;;;
-Huawei SUN2000-20K-MB0 3-phasiger Hybrid-Wechselrichter 20kW;HUA.SUN2000-20K-MB0;Huawei;SUN2000-20K-MB0;;;1;pcs;Hybrid-Wechselrichter;;;SUN2000-20K-MB0;Photovoltaics;400V AC;;;;;;;;;;
-Huawei SUN2000-30KTL-M3 3-phasiger Gewerbe-Wechselrichter 30kW;HUA.SUN2000-30KTL-M3;Huawei;SUN2000-30KTL-M3;;;1;pcs;Wechselrichter;;;SUN2000-30KTL-M3;Photovoltaics;400V AC;;;;;;;;;;
-Huawei LUNA2000-5KW-C0 Leistungsmodul (BMS) für LUNA2000-S0 Speicher;HUA.LUNA2000-5KW-C0;Huawei;LUNA2000-5KW-C0;;;1;pcs;Batteriesteuerung;;;LUNA2000-5KW-C0;Photovoltaics;;;;;;;;;;;
-Huawei LUNA2000-5-E0 Batteriemodul 5kWh Hochvolt LiFePO4 (S0);HUA.LUNA2000-5-E0;Huawei;LUNA2000-5-E0;;;1;pcs;Batteriespeicher;;;LUNA2000-5-E0;Photovoltaics;;;;;;;;;;;
-Huawei LUNA2000-10KW-C1 Leistungsmodul (BMS) für LUNA2000-S1 Speicher;HUA.LUNA2000-10KW-C1;Huawei;LUNA2000-10KW-C1;;;1;pcs;Batteriesteuerung;;;LUNA2000-10KW-C1;Photovoltaics;;;;;;;;;;;
-Huawei LUNA2000-7-E1 Batteriemodul 6.9kWh Hochvolt LiFePO4 (S1);HUA.LUNA2000-7-E1;Huawei;LUNA2000-7-E1;;;1;pcs;Batteriespeicher;;;LUNA2000-7-E1;Photovoltaics;;;;;;;;;;;
-KOSTAL PLENTICORE G3 S 3-phasiger Hybrid-Wechselrichter 4-7kW;KOS.PLENTICORE-G3-S;KOSTAL;PLENTICORE G3 S;;;1;pcs;Hybrid-Wechselrichter;;;PLENTICORE G3 S;Photovoltaics;400V AC;;;;;;;;;;4260558950424
-KOSTAL PLENTICORE G3 M 3-phasiger Hybrid-Wechselrichter 8.5-12.5kW;KOS.PLENTICORE-G3-M;KOSTAL;PLENTICORE G3 M;;;1;pcs;Hybrid-Wechselrichter;;;PLENTICORE G3 M;Photovoltaics;400V AC;;;;;;;;;;4260558950431
-KOSTAL PLENTICORE G3 L 3-phasiger Hybrid-Wechselrichter 15-20kW;KOS.PLENTICORE-G3-L;KOSTAL;PLENTICORE G3 L;;;1;pcs;Hybrid-Wechselrichter;;;PLENTICORE G3 L;Photovoltaics;400V AC;;;;;;;;;;4260558950448
-KOSTAL PIKO CI 30 3-phasiger Gewerbe-Wechselrichter 30kW;KOS.PIKO-CI-30;KOSTAL;PIKO CI 30;;;1;pcs;Wechselrichter;;;PIKO CI 30;Photovoltaics;400V AC;;;;;;;;;;4260558950127
-KOSTAL PIKO CI 50 3-phasiger Gewerbe-Wechselrichter 50kW;KOS.PIKO-CI-50;KOSTAL;PIKO CI 50;;;1;pcs;Wechselrichter;;;PIKO CI 50;Photovoltaics;400V AC;;;;;;;;;;4260558950110
-KOSTAL PIKO CI 100 3-phasiger Gewerbe-Wechselrichter 100kW;KOS.PIKO-CI-100;KOSTAL;PIKO CI 100;;;1;pcs;Wechselrichter;;;PIKO CI 100;Photovoltaics;400V AC;;;;;;;;;;4260558950400
-SMA Sunny Home Manager 2.0 3-phasiger Energiemanager & Energiezähler 63A Ethernet;SMA.HM-20;SMA;HM-20;;;1;pcs;Energiemanager;;;HM-20;Photovoltaics;230/400V AC;63A;;;;;;;;;0712971135390
-SMA Energy Meter 3-phasiger bidirektionaler Energiezähler 63A Speedwire/Ethernet;SMA.EMETER-20;SMA;EMETER-20;;;1;pcs;Smart Meter;;;EMETER-20;Photovoltaics;230/400V AC;63A;;;;;;;;;0712971128484
-SMA Sunny Tripower Smart Energy 5.0 3-phasiger Hybrid-Wechselrichter 5kW;SMA.STP5.0-3SE-40;SMA;STP5.0-3SE-40;;;1;pcs;Hybrid-Wechselrichter;;;STP5.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420451
-SMA Sunny Tripower Smart Energy 6.0 3-phasiger Hybrid-Wechselrichter 6kW;SMA.STP6.0-3SE-40;SMA;STP6.0-3SE-40;;;1;pcs;Hybrid-Wechselrichter;;;STP6.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420468
-SMA Sunny Tripower Smart Energy 8.0 3-phasiger Hybrid-Wechselrichter 8kW;SMA.STP8.0-3SE-40;SMA;STP8.0-3SE-40;;;1;pcs;Hybrid-Wechselrichter;;;STP8.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420475
-SMA Sunny Tripower Smart Energy 10.0 3-phasiger Hybrid-Wechselrichter 10kW;SMA.STP10.0-3SE-40;SMA;STP10.0-3SE-40;;;1;pcs;Hybrid-Wechselrichter;;;STP10.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420482
-SMA Sunny Tripower X 12 3-phasiger String-Wechselrichter 12kW;SMA.STP12-50;SMA;STP 12-50;;;1;pcs;Wechselrichter;;;STP 12-50;Photovoltaics;400V AC;;;;;;;;;;4262431420499
-SMA Sunny Tripower X 15 3-phasiger String-Wechselrichter 15kW;SMA.STP15-50;SMA;STP 15-50;;;1;pcs;Wechselrichter;;;STP 15-50;Photovoltaics;400V AC;;;;;;;;;;4262431420505
-SMA Sunny Tripower X 20 3-phasiger String-Wechselrichter 20kW;SMA.STP20-50;SMA;STP 20-50;;;1;pcs;Wechselrichter;;;STP 20-50;Photovoltaics;400V AC;;;;;;;;;;4262431420512
-SMA Sunny Tripower X 25 3-phasiger String-Wechselrichter 25kW;SMA.STP25-50;SMA;STP 25-50;;;1;pcs;Wechselrichter;;;STP 25-50;Photovoltaics;400V AC;;;;;;;;;;4262431420529
-SMA Home Storage Batteriemodul 3.28kWh Hochvolt LiFePO4;SMA.HS-BM-3.28-10;SMA;HS-BM-3.28-10;;;1;pcs;Batteriespeicher;;;HS-BM-3.28-10;Photovoltaics;;;;;;;;;;;4262431422523
-SMA Home Storage Basis- und Steuereinheit;SMA.HS-BU-10;SMA;HS-BU-10;;;1;pcs;Batteriesteuerung;;;HS-BU-10;Photovoltaics;;;;;;;;;;;4262431422530
+BYD Battery-Box Premium HVS Battery module 2.56kWh Hochvolt LiFePO4;BYD.12911241-00;BYD;12911241-00;;;1;pcs;Battery module;;;HVS 2.56kWh;Photovoltaics;;;;;;;;;;;4062852661569
+BYD Battery-Box Premium HVS 5.1 Hochvolt-Speichersystem 5.12kWh inkl. BCU;BYD.HVS-5.1;BYD;HVS 5.1;;;1;pcs;Battery storage;;;HVS 5.1;Photovoltaics;;;;;;;;;;;4250889671501
+BYD Battery-Box Premium HVS 7.7 Hochvolt-Speichersystem 7.68kWh inkl. BCU;BYD.HVS-7.7;BYD;HVS 7.7;;;1;pcs;Battery storage;;;HVS 7.7;Photovoltaics;;;;;;;;;;;4250889671495
+BYD Battery-Box Premium HVS 10.2 Hochvolt-Speichersystem 10.24kWh inkl. BCU;BYD.HVS-10.2;BYD;HVS 10.2;;;1;pcs;Battery storage;;;HVS 10.2;Photovoltaics;;;;;;;;;;;4250889671488
+BYD Battery-Box Premium HVS 12.8 Hochvolt-Speichersystem 12.80kWh inkl. BCU;BYD.HVS-12.8;BYD;HVS 12.8;;;1;pcs;Battery storage;;;HVS 12.8;Photovoltaics;;;;;;;;;;;4250889671471
+BYD Battery-Box Premium HVM Battery module 2.76kWh Hochvolt LiFePO4;BYD.14039384-00;BYD;14039384-00;;;1;pcs;Battery module;;;HVM 2.76kWh;Photovoltaics;;;;;;;;;;;4062852662177
+BYD Battery-Box Premium HVM 11.0 Hochvolt-Speichersystem 11.04kWh inkl. BCU;BYD.HVM-11.0;BYD;HVM 11.0;;;1;pcs;Battery storage;;;HVM 11.0;Photovoltaics;;;;;;;;;;;4250889671457
+BYD Battery-Box Premium HVM 16.6 Hochvolt-Speichersystem 16.56kWh inkl. BCU;BYD.HVM-16.6;BYD;HVM 16.6;;;1;pcs;Battery storage;;;HVM 16.6;Photovoltaics;;;;;;;;;;;4250889671433
+BYD Battery-Box Premium HVM 22.1 Hochvolt-Speichersystem 22.08kWh inkl. BCU;BYD.HVM-22.1;BYD;HVM 22.1;;;1;pcs;Battery storage;;;HVM 22.1;Photovoltaics;;;;;;;;;;;4250889671419
+Fronius Smart Meter IP 3-phase Wandler-Energy meter LAN/WLAN;FRO.4204110347;Fronius;42,0411,0347;;;1;pcs;Smart meter;;;Smart Meter IP;Photovoltaics;230/400V AC;5A;;;;;;;;;9007947561848
+Fronius Smart Meter TS 65A-3 3-phase Direktmess-Energy meter 65A Modbus RTU;FRO.4204110345;Fronius;42,0411,0345;;;1;pcs;Smart meter;;;Smart Meter TS 65A-3;Photovoltaics;230/400V AC;65A;;;;;;;;;9007947551788
+Fronius Smart Meter TS 5kA-3 3-phase Wandler-Energy meter to 5000A Modbus RTU;FRO.4204110346;Fronius;42,0411,0346;;;1;pcs;Smart meter;;;Smart Meter TS 5kA-3;Photovoltaics;230/400V AC;5A;;;;;;;;;9007947404213
+Fronius Smart Meter TS 100A-1 1-phase Direktmess-Energy meter 100A Modbus RTU;FRO.4204110344;Fronius;42,0411,0344;;;1;pcs;Smart meter;;;Smart Meter TS 100A-1;Photovoltaics;230V AC;100A;;;;;;;;;9007947551771
+Fronius Verto 25.0 3-phase PV inverter 25kW SPD Type 1+2;FRO.4210400;Fronius;4,210,400;;;1;pcs;Inverter;;;Verto 25.0;Photovoltaics;400V AC;;;;;;;;;;9007947628312
+Fronius Verto 27.0 3-phase PV inverter 27kW SPD Type 1+2;FRO.4210402;Fronius;4,210,402;;;1;pcs;Inverter;;;Verto 27.0;Photovoltaics;400V AC;;;;;;;;;;9007947628268
+Fronius Verto 30.0 3-phase PV inverter 30kW SPD Type 1+2;FRO.4210404;Fronius;4,210,404;;;1;pcs;Inverter;;;Verto 30.0;Photovoltaics;400V AC;;;;;;;;;;9007947628343
+Fronius Verto 33.3 3-phase PV inverter 33,3kW SPD Type 1+2;FRO.4210406;Fronius;4,210,406;;;1;pcs;Inverter;;;Verto 33.3;Photovoltaics;400V AC;;;;;;;;;;9007947628299
+Fronius Verto 15.0 Plus 3-phase Hybrid inverter 15kW SPD Type 1+2;FRO.4210450;Fronius;4,210,450;;;1;pcs;Hybrid inverter;;;Verto 15.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658425
+Fronius Verto 17.5 Plus 3-phase Hybrid inverter 17,5kW SPD Type 1+2;FRO.4210452;Fronius;4,210,452;;;1;pcs;Hybrid inverter;;;Verto 17.5 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658562
+Fronius Verto 20.0 Plus 3-phase Hybrid inverter 20kW SPD Type 1+2;FRO.4210454;Fronius;4,210,454;;;1;pcs;Hybrid inverter;;;Verto 20.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658500
+Fronius Verto 25.0 Plus 3-phase Hybrid inverter 25kW SPD Type 1+2;FRO.4210456;Fronius;4,210,456;;;1;pcs;Hybrid inverter;;;Verto 25.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658463
+Fronius Verto 30.0 Plus 3-phase Hybrid inverter 30kW SPD Type 1+2;FRO.4210458;Fronius;4,210,458;;;1;pcs;Hybrid inverter;;;Verto 30.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658524
+Fronius Verto 33.3 Plus 3-phase Hybrid inverter 33,3kW SPD Type 1+2;FRO.4210460;Fronius;4,210,460;;;1;pcs;Hybrid inverter;;;Verto 33.3 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658432
+Fronius Symo GEN24 3.0 3-phase PV inverter 3kW;FRO.4210150;Fronius;4,210,150;;;1;pcs;Inverter;;;Symo GEN24 3.0;Photovoltaics;400V AC;;;;;;;;;;9007947330406
+Fronius Symo GEN24 4.0 3-phase PV inverter 4kW;FRO.4210151;Fronius;4,210,151;;;1;pcs;Inverter;;;Symo GEN24 4.0;Photovoltaics;400V AC;;;;;;;;;;9007947330611
+Fronius Symo GEN24 5.0 3-phase PV inverter 5kW;FRO.4210152;Fronius;4,210,152;;;1;pcs;Inverter;;;Symo GEN24 5.0;Photovoltaics;400V AC;;;;;;;;;;9007947330642
+Fronius Symo GEN24 6.0 Plus 3-phase Hybrid inverter 6kW;FRO.4210153;Fronius;4,210,153;;;1;pcs;Hybrid inverter;;;Symo GEN24 6.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947330673
+Fronius Symo GEN24 7.0 Plus 3-phase Hybrid inverter 7kW;FRO.4210154;Fronius;4,210,154;;;1;pcs;Hybrid inverter;;;Symo GEN24 7.0 Plus;Photovoltaics;400V AC;;;;;;;;;;
+Fronius Symo GEN24 8.0 Plus 3-phase Hybrid inverter 8kW;FRO.4210155;Fronius;4,210,155;;;1;pcs;Hybrid inverter;;;Symo GEN24 8.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947330734
+Fronius Symo GEN24 9.0 Plus 3-phase Hybrid inverter 9kW;FRO.4210156;Fronius;4,210,156;;;1;pcs;Hybrid inverter;;;Symo GEN24 9.0 Plus;Photovoltaics;400V AC;;;;;;;;;;
+Fronius Symo GEN24 10.0 Plus 3-phase Hybrid inverter 10kW;FRO.4210157;Fronius;4,210,157;;;1;pcs;Hybrid inverter;;;Symo GEN24 10.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947330796
+Huawei Smart Power Sensor DTSU666-H 3-phase Energy meter 100A with Klappwandlern RS485;HUA.DTSU666-H-100A;Huawei;20022249;;;1;pcs;Smart meter;;;DTSU666-H 100A;Photovoltaics;230/400V AC;100A;;;;;;;;;4251297396086
+Huawei Smart Power Sensor DTSU666-H 250A 3-phase Energy meter 250A/50mA with Klappwandlern RS485;HUA.DTSU666-H-250A;Huawei;DTSU666-H 250A;;;1;pcs;Smart meter;;;DTSU666-H 250A;Photovoltaics;230/400V AC;250A;;;;;;;;;
+Huawei Smart Power Sensor DDSU666-H 1-phase Energy meter 100A with Klappwandler RS485;HUA.DDSU666-H;Huawei;20022248;;;1;pcs;Smart meter;;;DDSU666-H;Photovoltaics;230V AC;100A;;;;;;;;;4059915068427
+Huawei EMMA-A02 Energy Management Assistant 3-phase Energiemanager 63A WLAN/FE/RS485;HUA.EMMA-A02;Huawei;02314JES-001;;;1;pcs;Energy manager;;;EMMA-A02;Photovoltaics;230/400V AC;63A;;;;;;;;;4251842805001
+Huawei SUN2000-6KTL-M1 3-phase Hybrid inverter 6kW;HUA.SUN2000-6KTL-M1;Huawei;SUN2000-6KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-6KTL-M1;Photovoltaics;400V AC;;;;;;;;;;
+Huawei SUN2000-8KTL-M1 3-phase Hybrid inverter 8kW;HUA.SUN2000-8KTL-M1;Huawei;SUN2000-8KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-8KTL-M1;Photovoltaics;400V AC;;;;;;;;;;
+Huawei SUN2000-10KTL-M1 3-phase Hybrid inverter 10kW;HUA.SUN2000-10KTL-M1;Huawei;SUN2000-10KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-10KTL-M1;Photovoltaics;400V AC;;;;;;;;;;
+Huawei SUN2000-15K-MB0 3-phase Hybrid inverter 15kW;HUA.SUN2000-15K-MB0;Huawei;SUN2000-15K-MB0;;;1;pcs;Hybrid inverter;;;SUN2000-15K-MB0;Photovoltaics;400V AC;;;;;;;;;;
+Huawei SUN2000-20K-MB0 3-phase Hybrid inverter 20kW;HUA.SUN2000-20K-MB0;Huawei;SUN2000-20K-MB0;;;1;pcs;Hybrid inverter;;;SUN2000-20K-MB0;Photovoltaics;400V AC;;;;;;;;;;
+Huawei SUN2000-30KTL-M3 3-phase Gewerbe-Inverter 30kW;HUA.SUN2000-30KTL-M3;Huawei;SUN2000-30KTL-M3;;;1;pcs;Inverter;;;SUN2000-30KTL-M3;Photovoltaics;400V AC;;;;;;;;;;
+Huawei LUNA2000-5KW-C0 Leistungsmodul (BMS) for LUNA2000-S0 Speicher;HUA.LUNA2000-5KW-C0;Huawei;LUNA2000-5KW-C0;;;1;pcs;Battery controller;;;LUNA2000-5KW-C0;Photovoltaics;;;;;;;;;;;
+Huawei LUNA2000-5-E0 Battery module 5kWh Hochvolt LiFePO4 (S0);HUA.LUNA2000-5-E0;Huawei;LUNA2000-5-E0;;;1;pcs;Battery storage;;;LUNA2000-5-E0;Photovoltaics;;;;;;;;;;;
+Huawei LUNA2000-10KW-C1 Leistungsmodul (BMS) for LUNA2000-S1 Speicher;HUA.LUNA2000-10KW-C1;Huawei;LUNA2000-10KW-C1;;;1;pcs;Battery controller;;;LUNA2000-10KW-C1;Photovoltaics;;;;;;;;;;;
+Huawei LUNA2000-7-E1 Battery module 6.9kWh Hochvolt LiFePO4 (S1);HUA.LUNA2000-7-E1;Huawei;LUNA2000-7-E1;;;1;pcs;Battery storage;;;LUNA2000-7-E1;Photovoltaics;;;;;;;;;;;
+KOSTAL PLENTICORE G3 S 3-phase Hybrid inverter 4-7kW;KOS.PLENTICORE-G3-S;KOSTAL;PLENTICORE G3 S;;;1;pcs;Hybrid inverter;;;PLENTICORE G3 S;Photovoltaics;400V AC;;;;;;;;;;4260558950424
+KOSTAL PLENTICORE G3 M 3-phase Hybrid inverter 8.5-12.5kW;KOS.PLENTICORE-G3-M;KOSTAL;PLENTICORE G3 M;;;1;pcs;Hybrid inverter;;;PLENTICORE G3 M;Photovoltaics;400V AC;;;;;;;;;;4260558950431
+KOSTAL PLENTICORE G3 L 3-phase Hybrid inverter 15-20kW;KOS.PLENTICORE-G3-L;KOSTAL;PLENTICORE G3 L;;;1;pcs;Hybrid inverter;;;PLENTICORE G3 L;Photovoltaics;400V AC;;;;;;;;;;4260558950448
+KOSTAL PIKO CI 30 3-phase Gewerbe-Inverter 30kW;KOS.PIKO-CI-30;KOSTAL;PIKO CI 30;;;1;pcs;Inverter;;;PIKO CI 30;Photovoltaics;400V AC;;;;;;;;;;4260558950127
+KOSTAL PIKO CI 50 3-phase Gewerbe-Inverter 50kW;KOS.PIKO-CI-50;KOSTAL;PIKO CI 50;;;1;pcs;Inverter;;;PIKO CI 50;Photovoltaics;400V AC;;;;;;;;;;4260558950110
+KOSTAL PIKO CI 100 3-phase Gewerbe-Inverter 100kW;KOS.PIKO-CI-100;KOSTAL;PIKO CI 100;;;1;pcs;Inverter;;;PIKO CI 100;Photovoltaics;400V AC;;;;;;;;;;4260558950400
+SMA Sunny Home Manager 2.0 3-phase Energiemanager & Energy meter 63A Ethernet;SMA.HM-20;SMA;HM-20;;;1;pcs;Energy manager;;;HM-20;Photovoltaics;230/400V AC;63A;;;;;;;;;0712971135390
+SMA Energy Meter 3-phase bidirektionaler Energy meter 63A Speedwire/Ethernet;SMA.EMETER-20;SMA;EMETER-20;;;1;pcs;Smart meter;;;EMETER-20;Photovoltaics;230/400V AC;63A;;;;;;;;;0712971128484
+SMA Sunny Tripower Smart Energy 5.0 3-phase Hybrid inverter 5kW;SMA.STP5.0-3SE-40;SMA;STP5.0-3SE-40;;;1;pcs;Hybrid inverter;;;STP5.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420451
+SMA Sunny Tripower Smart Energy 6.0 3-phase Hybrid inverter 6kW;SMA.STP6.0-3SE-40;SMA;STP6.0-3SE-40;;;1;pcs;Hybrid inverter;;;STP6.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420468
+SMA Sunny Tripower Smart Energy 8.0 3-phase Hybrid inverter 8kW;SMA.STP8.0-3SE-40;SMA;STP8.0-3SE-40;;;1;pcs;Hybrid inverter;;;STP8.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420475
+SMA Sunny Tripower Smart Energy 10.0 3-phase Hybrid inverter 10kW;SMA.STP10.0-3SE-40;SMA;STP10.0-3SE-40;;;1;pcs;Hybrid inverter;;;STP10.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420482
+SMA Sunny Tripower X 12 3-phase String-Inverter 12kW;SMA.STP12-50;SMA;STP 12-50;;;1;pcs;Inverter;;;STP 12-50;Photovoltaics;400V AC;;;;;;;;;;4262431420499
+SMA Sunny Tripower X 15 3-phase String-Inverter 15kW;SMA.STP15-50;SMA;STP 15-50;;;1;pcs;Inverter;;;STP 15-50;Photovoltaics;400V AC;;;;;;;;;;4262431420505
+SMA Sunny Tripower X 20 3-phase String-Inverter 20kW;SMA.STP20-50;SMA;STP 20-50;;;1;pcs;Inverter;;;STP 20-50;Photovoltaics;400V AC;;;;;;;;;;4262431420512
+SMA Sunny Tripower X 25 3-phase String-Inverter 25kW;SMA.STP25-50;SMA;STP 25-50;;;1;pcs;Inverter;;;STP 25-50;Photovoltaics;400V AC;;;;;;;;;;4262431420529
+SMA Home Storage Battery module 3.28kWh Hochvolt LiFePO4;SMA.HS-BM-3.28-10;SMA;HS-BM-3.28-10;;;1;pcs;Battery storage;;;HS-BM-3.28-10;Photovoltaics;;;;;;;;;;;4262431422523
+SMA Home Storage Basis- and Steuereinheit;SMA.HS-BU-10;SMA;HS-BU-10;;;1;pcs;Battery controller;;;HS-BU-10;Photovoltaics;;;;;;;;;;;4262431422530

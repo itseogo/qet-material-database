@@ -1,7 +1,7 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Moxa EDS-2005-EL Unmanaged Industrial Ethernet Switch 5x RJ45;MOXA.EDS-2005-EL;Moxa;EDS-2005-EL;;;1;pcs;Ethernet-Switch;;;EDS-2005-EL;PLC;24V DC;;;;18;81;65;;;;
-Moxa EDS-2008-EL Unmanaged Industrial Ethernet Switch 8x RJ45;MOXA.EDS-2008-EL;Moxa;EDS-2008-EL;;;1;pcs;Ethernet-Switch;;;EDS-2008-EL;PLC;24V DC;;;;18;81;65;;;;
-Moxa EDS-G2005-EL Unmanaged Gigabit Switch 5x RJ45 Metall;MOXA.EDS-G2005-EL;Moxa;EDS-G2005-EL;;;1;pcs;Ethernet-Switch;;;EDS-G2005-EL;PLC;24V DC;;;;18;81;65;;;;
-Moxa EDS-G2008-EL Unmanaged Gigabit Switch 8x RJ45 Metall;MOXA.EDS-G2008-EL;Moxa;EDS-G2008-EL;;;1;pcs;Ethernet-Switch;;;EDS-G2008-EL;PLC;24V DC;;;;36;81;65;;;;
-Moxa EDS-208A Unmanaged Industrial Ethernet Switch 8x RJ45 Aluminium;MOXA.EDS-208A;Moxa;EDS-208A;;;1;pcs;Ethernet-Switch;;;EDS-208A;PLC;24V DC;;;;50;115;70;;;;
+Moxa EDS-2005-EL Unmanaged Industrial Ethernet Switch 5x RJ45;MOXA.EDS-2005-EL;Moxa;EDS-2005-EL;;;1;pcs;Ethernet switch;;;EDS-2005-EL;PLC;24V DC;;;;18;81;65;;;;
+Moxa EDS-2008-EL Unmanaged Industrial Ethernet Switch 8x RJ45;MOXA.EDS-2008-EL;Moxa;EDS-2008-EL;;;1;pcs;Ethernet switch;;;EDS-2008-EL;PLC;24V DC;;;;18;81;65;;;;
+Moxa EDS-G2005-EL Unmanaged Gigabit Switch 5x RJ45 metal;MOXA.EDS-G2005-EL;Moxa;EDS-G2005-EL;;;1;pcs;Ethernet switch;;;EDS-G2005-EL;PLC;24V DC;;;;18;81;65;;;;
+Moxa EDS-G2008-EL Unmanaged Gigabit Switch 8x RJ45 metal;MOXA.EDS-G2008-EL;Moxa;EDS-G2008-EL;;;1;pcs;Ethernet switch;;;EDS-G2008-EL;PLC;24V DC;;;;36;81;65;;;;
+Moxa EDS-208A Unmanaged Industrial Ethernet Switch 8x RJ45 Aluminium;MOXA.EDS-208A;Moxa;EDS-208A;;;1;pcs;Ethernet switch;;;EDS-208A;PLC;24V DC;;;;50;115;70;;;;

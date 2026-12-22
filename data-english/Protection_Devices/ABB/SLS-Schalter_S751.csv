@@ -1,11 +1,11 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-SLS-Schalter S751/3-E25, 25A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4252;ABB;2CDS781001R4252;;ABB;1;pcs;;;;S751/3-E25;Protection devices;400 V;25 A;;;81;130;92;;;;4016779660501
-SLS-Schalter S751/3-E35, 35A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4352;ABB;2CDS781001R4352;;ABB;1;pcs;;;;S751/3-E35;Protection devices;400 V;35 A;;;81;130;92;;;;4016779660495
-SLS-Schalter S751/3-E40, 40A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4402;ABB;2CDS781001R4402;;ABB;1;pcs;;;;S751/3-E40;Protection devices;400 V;40 A;;;81;130;92;;;;4016779660488
-SLS-Schalter S751/3-E50, 50A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4502;ABB;2CDS781001R4502;;ABB;1;pcs;;;;S751/3-E50;Protection devices;400 V;50 A;;;81;130;92;;;;4016779660471
-SLS-Schalter S751/3-E63, 63A, 3p, E, 25kA, 40mm Sammelschiene;ABB.2CDS781001R4632;ABB;2CDS781001R4632;;ABB;1;pcs;;;;S751/3-E63;Protection devices;400 V;63 A;;;81;130;92;;;;4016779660464
-SLS-Schalter S751/3DR-E25, 25A, 3p, E, 25kA, Hutschiene;ABB.2CDH781001R2252;ABB;2CDH781001R2252;;ABB;1;pcs;SLS-Schalter;;;S751/3DR-E25;Protection devices;400 V;25 A;;;81;130;92;;;;4016779838825
-SLS-Schalter S751/3DR-E35, 35A, 3p, E, 25kA, Hutschiene;ABB.2CDH781001R2352;ABB;2CDH781001R2352;;ABB;1;pcs;SLS-Schalter;;;S751/3DR-E35;Protection devices;400 V;35 A;;;81;130;92;;;;4016779838849
-SLS-Schalter S751/3DR-E50, 50A, 3p, E, 25kA, Hutschiene;ABB.2CDH781001R2502;ABB;2CDH781001R2502;;ABB;1;pcs;SLS-Schalter;;;S751/3DR-E50;Protection devices;400 V;50 A;;;81;130;92;;;;4016779838887
-SLS-Schalter S751/3DR-E63, 63A, 3p, E, 25kA, Hutschiene;ABB.2CDH781001R2632;ABB;2CDH781001R2632;;ABB;1;pcs;SLS-Schalter;;;S751/3DR-E63;Protection devices;400 V;63 A;;;81;130;92;;;;4016779838900
+Selective main circuit breaker S751/3-E25, 25A, 3p, E, 25kA, 40mm busbar;ABB.2CDS781001R4252;ABB;2CDS781001R4252;;ABB;1;pcs;;;;S751/3-E25;Protection devices;400 V;25 A;;;81;130;92;;;;4016779660501
+Selective main circuit breaker S751/3-E35, 35A, 3p, E, 25kA, 40mm busbar;ABB.2CDS781001R4352;ABB;2CDS781001R4352;;ABB;1;pcs;;;;S751/3-E35;Protection devices;400 V;35 A;;;81;130;92;;;;4016779660495
+Selective main circuit breaker S751/3-E40, 40A, 3p, E, 25kA, 40mm busbar;ABB.2CDS781001R4402;ABB;2CDS781001R4402;;ABB;1;pcs;;;;S751/3-E40;Protection devices;400 V;40 A;;;81;130;92;;;;4016779660488
+Selective main circuit breaker S751/3-E50, 50A, 3p, E, 25kA, 40mm busbar;ABB.2CDS781001R4502;ABB;2CDS781001R4502;;ABB;1;pcs;;;;S751/3-E50;Protection devices;400 V;50 A;;;81;130;92;;;;4016779660471
+Selective main circuit breaker S751/3-E63, 63A, 3p, E, 25kA, 40mm busbar;ABB.2CDS781001R4632;ABB;2CDS781001R4632;;ABB;1;pcs;;;;S751/3-E63;Protection devices;400 V;63 A;;;81;130;92;;;;4016779660464
+Selective main circuit breaker S751/3DR-E25, 25A, 3p, E, 25kA, DIN rail;ABB.2CDH781001R2252;ABB;2CDH781001R2252;;ABB;1;pcs;Selective main circuit breaker (SLS);;;S751/3DR-E25;Protection devices;400 V;25 A;;;81;130;92;;;;4016779838825
+Selective main circuit breaker S751/3DR-E35, 35A, 3p, E, 25kA, DIN rail;ABB.2CDH781001R2352;ABB;2CDH781001R2352;;ABB;1;pcs;Selective main circuit breaker (SLS);;;S751/3DR-E35;Protection devices;400 V;35 A;;;81;130;92;;;;4016779838849
+Selective main circuit breaker S751/3DR-E50, 50A, 3p, E, 25kA, DIN rail;ABB.2CDH781001R2502;ABB;2CDH781001R2502;;ABB;1;pcs;Selective main circuit breaker (SLS);;;S751/3DR-E50;Protection devices;400 V;50 A;;;81;130;92;;;;4016779838887
+Selective main circuit breaker S751/3DR-E63, 63A, 3p, E, 25kA, DIN rail;ABB.2CDH781001R2632;ABB;2CDH781001R2632;;ABB;1;pcs;Selective main circuit breaker (SLS);;;S751/3DR-E63;Protection devices;400 V;63 A;;;81;130;92;;;;4016779838900

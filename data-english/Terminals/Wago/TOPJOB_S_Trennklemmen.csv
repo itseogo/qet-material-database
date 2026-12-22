@@ -1,13 +1,13 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-2-Leiter-Basisklemme für Trenn-/Funktionsstecker, 2,5 mm², grau;WAGO.2002-1661;Wago;2002-1661;;Wago;1;pcs;;;;2002-1661;Terminals;400 V;16 A;;;5,2;66,1;32,9;;;;4055143897143
-3-Leiter-Basisklemme für Trenn-/Funktionsstecker, 2,5 mm², grau;WAGO.2002-1761;Wago;2002-1761;;Wago;1;pcs;;;;2002-1761;Terminals;400 V;16 A;;;5,2;76,8;32,9;;;;4055143873420
-4-Leiter-Basisklemme für Trenn-/Funktionsstecker, 2,5 mm², grau;WAGO.2002-1861;Wago;2002-1861;;Wago;1;pcs;;;;2002-1861;Terminals;400 V;16 A;;;5,2;87,5;32,9;;;;4055143868174
-2-Leiter-Messertrennklemme, 2,5 mm², grau;WAGO.2002-1671;Wago;2002-1671;;Wago;1;pcs;;;;2002-1671;Terminals;400 V;16 A;;;5,2;66,5;32,9;;;;4055143872713
-3-Leiter-Messertrennklemme, 2,5 mm², grau;WAGO.2002-1771;Wago;2002-1771;;Wago;1;pcs;;;;2002-1771;Terminals;400 V;16 A;;;5,2;76,8;32,9;;;;4055143867078
-4-Leiter-Messertrennklemme, 2,5 mm², grau;WAGO.2002-1871;Wago;2002-1871;;Wago;1;pcs;;;;2002-1871;Terminals;400 V;16 A;;;5,2;87,5;32,9;;;;4055143868167
-2-Leiter-Basisklemme für Trenn-/Funktionsstecker, 4 mm², grau;WAGO.2004-1661;Wago;2004-1661;;Wago;1;pcs;;;;2004-1661;Terminals;400 V;16 A;;;6,2;66,1;32,9;;;;4066966574876
-2-Leiter-Basisklemme für Trenn-/Funktionsstecker, 6 mm², grau;WAGO.2006-1661;Wago;2006-1661;;Wago;1;pcs;;;;2006-1661;Terminals;800 V;30 A;;;7,5;96,3;32,9;;;;4050821182894
-2-Leiter-Messertrennklemme mit Schwenktrennmesser, 6 mm², grau;WAGO.2006-1671;Wago;2006-1671;;Wago;1;pcs;;;;2006-1671;Terminals;800 V;30 A;;;7,5;96,3;36,8;;;;4050821182078
-1-Leiter-N-Trennklemme, 10 mm², blau;WAGO.2010-7114;Wago;2010-7114;;Wago;1;pcs;;;;2010-7114;Terminals;250 V;57 A;;;10;67,3;38,1;;;;4055143879699
-1-Leiter-N-Trennklemme, 16 mm², blau;WAGO.2016-7714;Wago;2016-7714;;Wago;1;pcs;;;;2016-7714;Terminals;250 V;76 A;;;12;99,7;40,8;;;;4045454685300
+2-Leiter-base terminal for Trenn-/function plug, 2,5 mm², grey;WAGO.2002-1661;Wago;2002-1661;;Wago;1;pcs;;;;2002-1661;Terminals;400 V;16 A;;;5,2;66,1;32,9;;;;4055143897143
+3-Leiter-base terminal for Trenn-/function plug, 2,5 mm², grey;WAGO.2002-1761;Wago;2002-1761;;Wago;1;pcs;;;;2002-1761;Terminals;400 V;16 A;;;5,2;76,8;32,9;;;;4055143873420
+4-Leiter-base terminal for Trenn-/function plug, 2,5 mm², grey;WAGO.2002-1861;Wago;2002-1861;;Wago;1;pcs;;;;2002-1861;Terminals;400 V;16 A;;;5,2;87,5;32,9;;;;4055143868174
+2-Leiter-knife disconnect terminal, 2,5 mm², grey;WAGO.2002-1671;Wago;2002-1671;;Wago;1;pcs;;;;2002-1671;Terminals;400 V;16 A;;;5,2;66,5;32,9;;;;4055143872713
+3-Leiter-knife disconnect terminal, 2,5 mm², grey;WAGO.2002-1771;Wago;2002-1771;;Wago;1;pcs;;;;2002-1771;Terminals;400 V;16 A;;;5,2;76,8;32,9;;;;4055143867078
+4-Leiter-knife disconnect terminal, 2,5 mm², grey;WAGO.2002-1871;Wago;2002-1871;;Wago;1;pcs;;;;2002-1871;Terminals;400 V;16 A;;;5,2;87,5;32,9;;;;4055143868167
+2-Leiter-base terminal for Trenn-/function plug, 4 mm², grey;WAGO.2004-1661;Wago;2004-1661;;Wago;1;pcs;;;;2004-1661;Terminals;400 V;16 A;;;6,2;66,1;32,9;;;;4066966574876
+2-Leiter-base terminal for Trenn-/function plug, 6 mm², grey;WAGO.2006-1661;Wago;2006-1661;;Wago;1;pcs;;;;2006-1661;Terminals;800 V;30 A;;;7,5;96,3;32,9;;;;4050821182894
+2-Leiter-knife disconnect terminal with Schwenktrennmesser, 6 mm², grey;WAGO.2006-1671;Wago;2006-1671;;Wago;1;pcs;;;;2006-1671;Terminals;800 V;30 A;;;7,5;96,3;36,8;;;;4050821182078
+1-Leiter-N-Disconnect terminal, 10 mm², blue;WAGO.2010-7114;Wago;2010-7114;;Wago;1;pcs;;;;2010-7114;Terminals;250 V;57 A;;;10;67,3;38,1;;;;4055143879699
+1-Leiter-N-Disconnect terminal, 16 mm², blue;WAGO.2016-7714;Wago;2016-7714;;Wago;1;pcs;;;;2016-7714;Terminals;250 V;76 A;;;12;99,7;40,8;;;;4045454685300

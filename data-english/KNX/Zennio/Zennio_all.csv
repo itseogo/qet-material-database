@@ -1,17 +1,17 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Zennio ZPSU640 KNX Spannungsversorgung 640mA mit Hilfsspannung 4,5TE REG;ZEN.ZPSU640;Zennio;ZPSU640;;;1;pcs;KNX Spannungsversorgung;;;ZPSU640;KNX;230V AC;0,64A;;;67;90;79;;;;8411080793874
-Zennio KIPI SC KNX IP-Interface Secure 2TE REG;ZEN.ZSYKIPISC;Zennio;ZSYKIPISC;;;1;pcs;KNX IP-Schnittstelle;;;KIPI SC;KNX;30V DC;;;;35;90;60;;;;8411080793881
-Zennio MAXinBOX 8 v4 KNX Multifunktionsaktor 8-fach 16A 4,5TE REG;ZEN.ZIOMB8V4;Zennio;ZIOMB8V4;;;1;pcs;KNX Schaltaktor;;;MAXinBOX 8 v4;KNX;230V AC;16A;;;81;90;60;;;;8411080789167
-Zennio MAXinBOX 16 v4 KNX Multifunktionsaktor 16-fach 16A 8TE REG;ZEN.ZIOMB16V4;Zennio;ZIOMB16V4;;;1;pcs;KNX Schaltaktor;;;MAXinBOX 16 v4;KNX;230V AC;16A;;;144;90;60;;;;8411080789174
-Zennio MAXinBOX 24 v2 KNX Multifunktionsaktor 24-fach 16A 12TE REG;ZEN.ZIOMB24V2;Zennio;ZIOMB24V2;;;1;pcs;KNX Schaltaktor;;;MAXinBOX 24 v2;KNX;230V AC;16A;;;216;90;60;;;;8411080789105
-Zennio DIMinBOX DX2 KNX Universal-Dimmaktor 2-fach RLC/LED 4TE REG;ZEN.ZDI-DBDX2;Zennio;ZDI-DBDX2;;;1;pcs;KNX Dimmaktor;;;DIMinBOX DX2;KNX;230V AC;;;;72;90;60;;;;8411080790767
-Zennio DIMinBOX DX4 KNX Universal-Dimmaktor 4-fach RLC/LED 8TE REG;ZEN.ZDIDBDX4;Zennio;ZDIDBDX4;;;1;pcs;KNX Dimmaktor;;;DIMinBOX DX4;KNX;230V AC;;;;144;90;60;;;;8411080790750
-Zennio DIMinBOX 1-10V X4 KNX Dimmaktor 4-fach 1-10V 4TE REG;ZEN.ZDI110X4;Zennio;ZDI110X4;;;1;pcs;KNX Dimmaktor;;;DIMinBOX 1-10V X4;KNX;230V AC;;;;72;90;60;;;;8435740189098
-Zennio HeatingBOX 230V 2X v2 KNX Heizungsaktor 2-fach 2TE REG;ZEN.ZCL2H230V2;Zennio;ZCL2H230V2;;;1;pcs;KNX Heizungsaktor;;;HeatingBOX 230V 2X v2;KNX;230V AC;;;;35;90;60;;;;8411080790132
-Zennio HeatingBOX 230V 6X v2 KNX Heizungsaktor 6-fach 4TE REG;ZEN.ZCL6H230V2;Zennio;ZCL6H230V2;;;1;pcs;KNX Heizungsaktor;;;HeatingBOX 230V 6X v2;KNX;230V AC;;;;72;90;60;;;;8411080790149
-Zennio HeatingBOX 230V 8X v2 KNX Heizungsaktor 8-fach 4,5TE REG;ZEN.ZCL8H230V2;Zennio;ZCL8H230V2;;;1;pcs;KNX Heizungsaktor;;;HeatingBOX 230V 8X v2;KNX;230V AC;;;;81;90;60;;;;8411080790064
-Zennio RailQUAD 8 v2 KNX Eingangsmodul 8-fach Analog/Digital 2TE REG;ZEN.ZIORQ8V2;Zennio;ZIORQ8V2;;;1;pcs;KNX Binäreingang;;;RailQUAD 8 v2;KNX;30V DC;;;;35;90;60;;;;8435740190797
-Zennio Z41 Pro KNX Touchpanel 4,1 Zoll weiß mit IP UP;ZEN.ZVI-Z41PRO-W;Zennio;ZVI-Z41PRO-W;;;1;pcs;KNX Touchpanel;;;Z41 Pro weiß;KNX;30V DC;;;;82;126;31;;;;
-Zennio Z35 v3 KNX Touchpanel 3,5 Zoll weiß UP;ZEN.ZVIZ35V3W;Zennio;ZVIZ35V3W;;;1;pcs;KNX Touchpanel;;;Z35 v3 weiß;KNX;30V DC;;;;88;88;28;;;;8411080802644
-Zennio Z50 KNX Touchpanel 5 Zoll weiß UP;ZEN.ZVIZ50W;Zennio;ZVIZ50W;;;1;pcs;KNX Touchpanel;;;Z50 weiß;KNX;30V DC;;;;131;88;28;;;;8411080802576
+Zennio ZPSU640 KNX Power supply 640mA with Hilfsspannung 4,5 mod. REG;ZEN.ZPSU640;Zennio;ZPSU640;;;1;pcs;KNX power supply;;;ZPSU640;KNX;230V AC;0,64A;;;67;90;79;;;;8411080793874
+Zennio KIPI SC KNX IP-Interface Secure 2 mod. REG;ZEN.ZSYKIPISC;Zennio;ZSYKIPISC;;;1;pcs;KNX IP interface;;;KIPI SC;KNX;30V DC;;;;35;90;60;;;;8411080793881
+Zennio MAXinBOX 8 v4 KNX Multifunktionsaktor 8-way 16A 4,5 mod. REG;ZEN.ZIOMB8V4;Zennio;ZIOMB8V4;;;1;pcs;KNX switch actuator;;;MAXinBOX 8 v4;KNX;230V AC;16A;;;81;90;60;;;;8411080789167
+Zennio MAXinBOX 16 v4 KNX Multifunktionsaktor 16-way 16A 8 mod. REG;ZEN.ZIOMB16V4;Zennio;ZIOMB16V4;;;1;pcs;KNX switch actuator;;;MAXinBOX 16 v4;KNX;230V AC;16A;;;144;90;60;;;;8411080789174
+Zennio MAXinBOX 24 v2 KNX Multifunktionsaktor 24-way 16A 12 mod. REG;ZEN.ZIOMB24V2;Zennio;ZIOMB24V2;;;1;pcs;KNX switch actuator;;;MAXinBOX 24 v2;KNX;230V AC;16A;;;216;90;60;;;;8411080789105
+Zennio DIMinBOX DX2 KNX Universal-Dimming actuator 2-way RLC/LED 4 mod. REG;ZEN.ZDI-DBDX2;Zennio;ZDI-DBDX2;;;1;pcs;KNX dimming actuator;;;DIMinBOX DX2;KNX;230V AC;;;;72;90;60;;;;8411080790767
+Zennio DIMinBOX DX4 KNX Universal-Dimming actuator 4-way RLC/LED 8 mod. REG;ZEN.ZDIDBDX4;Zennio;ZDIDBDX4;;;1;pcs;KNX dimming actuator;;;DIMinBOX DX4;KNX;230V AC;;;;144;90;60;;;;8411080790750
+Zennio DIMinBOX 1-10V X4 KNX Dimming actuator 4-way 1-10V 4 mod. REG;ZEN.ZDI110X4;Zennio;ZDI110X4;;;1;pcs;KNX dimming actuator;;;DIMinBOX 1-10V X4;KNX;230V AC;;;;72;90;60;;;;8435740189098
+Zennio HeatingBOX 230V 2X v2 KNX Heating actuator 2-way 2 mod. REG;ZEN.ZCL2H230V2;Zennio;ZCL2H230V2;;;1;pcs;KNX heating actuator;;;HeatingBOX 230V 2X v2;KNX;230V AC;;;;35;90;60;;;;8411080790132
+Zennio HeatingBOX 230V 6X v2 KNX Heating actuator 6-way 4 mod. REG;ZEN.ZCL6H230V2;Zennio;ZCL6H230V2;;;1;pcs;KNX heating actuator;;;HeatingBOX 230V 6X v2;KNX;230V AC;;;;72;90;60;;;;8411080790149
+Zennio HeatingBOX 230V 8X v2 KNX Heating actuator 8-way 4,5 mod. REG;ZEN.ZCL8H230V2;Zennio;ZCL8H230V2;;;1;pcs;KNX heating actuator;;;HeatingBOX 230V 8X v2;KNX;230V AC;;;;81;90;60;;;;8411080790064
+Zennio RailQUAD 8 v2 KNX Eingangsmodul 8-way Analog/Digital 2 mod. REG;ZEN.ZIORQ8V2;Zennio;ZIORQ8V2;;;1;pcs;KNX binary input;;;RailQUAD 8 v2;KNX;30V DC;;;;35;90;60;;;;8435740190797
+Zennio Z41 Pro KNX Touchpanel 4,1 Zoll white with IP UP;ZEN.ZVI-Z41PRO-W;Zennio;ZVI-Z41PRO-W;;;1;pcs;KNX touch panel;;;Z41 Pro weiß;KNX;30V DC;;;;82;126;31;;;;
+Zennio Z35 v3 KNX Touchpanel 3,5 Zoll white UP;ZEN.ZVIZ35V3W;Zennio;ZVIZ35V3W;;;1;pcs;KNX touch panel;;;Z35 v3 weiß;KNX;30V DC;;;;88;88;28;;;;8411080802644
+Zennio Z50 KNX Touchpanel 5 Zoll white UP;ZEN.ZVIZ50W;Zennio;ZVIZ50W;;;1;pcs;KNX touch panel;;;Z50 weiß;KNX;30V DC;;;;131;88;28;;;;8411080802576

@@ -1,13 +1,13 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Faber Kabel A-2Y(L)2Y St III Bd 2x2x0,6 Fernmelde-Außenkabel Erdkabel;FAB.110080;Faber Kabel;110080;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,6;Cable;;;;;8,5;;;;4;VDE 0816;
-Faber Kabel A-2Y(L)2Y St III Bd 4x2x0,6 Fernmelde-Außenkabel Erdkabel;FAB.110075;Faber Kabel;110075;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,6;Cable;;;;;10,5;;;;8;VDE 0816;
-Faber Kabel A-2Y(L)2Y St III Bd 6x2x0,6 Fernmelde-Außenkabel Erdkabel;FAB.110025;Faber Kabel;110025;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,6;Cable;;;;;11,5;;;;12;VDE 0816;
-Faber Kabel A-2Y(L)2Y St III Bd 10x2x0,6 Fernmelde-Außenkabel Erdkabel;FAB.110029;Faber Kabel;110029;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,6;Cable;;;;;13,0;;;;20;VDE 0816;
-Faber Kabel A-2Y(L)2Y St III Bd 2x2x0,8 Fernmelde-Außenkabel Erdkabel;FAB.110076;Faber Kabel;110076;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,8;Cable;;;;;9,5;;;;4;VDE 0816;
-Faber Kabel A-2Y(L)2Y St III Bd 4x2x0,8 Fernmelde-Außenkabel Erdkabel;FAB.110024;Faber Kabel;110024;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,8;Cable;;;;;12,0;;;;8;VDE 0816;
-Faber Kabel A-2Y(L)2Y St III Bd 6x2x0,8 Fernmelde-Außenkabel Erdkabel;FAB.110026;Faber Kabel;110026;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,8;Cable;;;;;13,5;;;;12;VDE 0816;
-Faber Kabel A-2Y(L)2Y St III Bd 10x2x0,8 Fernmelde-Außenkabel Erdkabel;FAB.110030;Faber Kabel;110030;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,8;Cable;;;;;15,5;;;;20;VDE 0816;
+Faber cable A-2Y(L)2Y St III Bd 2x2x0,6 Outdoor telecom cable Underground cable;FAB.110080;Faber Kabel;110080;;;1;m;Telecom cable;;;A-2Y(L)2Y 2x2x0,6;Cable;;;;;8,5;;;;4;VDE 0816;
+Faber cable A-2Y(L)2Y St III Bd 4x2x0,6 Outdoor telecom cable Underground cable;FAB.110075;Faber Kabel;110075;;;1;m;Telecom cable;;;A-2Y(L)2Y 4x2x0,6;Cable;;;;;10,5;;;;8;VDE 0816;
+Faber cable A-2Y(L)2Y St III Bd 6x2x0,6 Outdoor telecom cable Underground cable;FAB.110025;Faber Kabel;110025;;;1;m;Telecom cable;;;A-2Y(L)2Y 6x2x0,6;Cable;;;;;11,5;;;;12;VDE 0816;
+Faber cable A-2Y(L)2Y St III Bd 10x2x0,6 Outdoor telecom cable Underground cable;FAB.110029;Faber Kabel;110029;;;1;m;Telecom cable;;;A-2Y(L)2Y 10x2x0,6;Cable;;;;;13,0;;;;20;VDE 0816;
+Faber cable A-2Y(L)2Y St III Bd 2x2x0,8 Outdoor telecom cable Underground cable;FAB.110076;Faber Kabel;110076;;;1;m;Telecom cable;;;A-2Y(L)2Y 2x2x0,8;Cable;;;;;9,5;;;;4;VDE 0816;
+Faber cable A-2Y(L)2Y St III Bd 4x2x0,8 Outdoor telecom cable Underground cable;FAB.110024;Faber Kabel;110024;;;1;m;Telecom cable;;;A-2Y(L)2Y 4x2x0,8;Cable;;;;;12,0;;;;8;VDE 0816;
+Faber cable A-2Y(L)2Y St III Bd 6x2x0,8 Outdoor telecom cable Underground cable;FAB.110026;Faber Kabel;110026;;;1;m;Telecom cable;;;A-2Y(L)2Y 6x2x0,8;Cable;;;;;13,5;;;;12;VDE 0816;
+Faber cable A-2Y(L)2Y St III Bd 10x2x0,8 Outdoor telecom cable Underground cable;FAB.110030;Faber Kabel;110030;;;1;m;Telecom cable;;;A-2Y(L)2Y 10x2x0,8;Cable;;;;;15,5;;;;20;VDE 0816;
 Faber dataline 1000 Cat.7 Simplex 4x2xAWG23 S/FTP;FABER.100952;Faber Kabel;100952;;;1;m;;;;Cat.7 Simplex;Cable;;;;;7,4;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4035996094142
 Faber dataline 1000 Cat.7 Duplex 2x(4x2xAWG23) S/FTP;FABER.100951;Faber Kabel;100951;;;1;m;;;;Cat.7 Duplex;Cable;;;;;15,6;7,0;;;16;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN,WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4035996092773
 H07RN-F 2x1;FABER.050170;Faber Kabel;050170;;;1;m;;;;;Cable;450/750V;;;;7,9;;;;2;BN,BU;
@@ -46,14 +46,14 @@ H07RN-F 5G50;FABER.050217;Faber Kabel;050217;;;1;m;;;;;Cable;450/750V;;;;44,5;;;
 H07RN-F 5G70;FABER.050319;Faber Kabel;050319;;;1;m;;;;;Cable;450/750V;;;;48,5;;;;5;BN,BK,GY,BU,GNYE;
 H07RN-F 5G95;FABER.050352;Faber Kabel;050352;;;1;m;;;;;Cable;450/750V;;;;58,0;;;;5;BN,BK,GY,BU,GNYE;
 H07RN-F 5G120;FABER.121493;Faber Kabel;121493;;;1;m;;;;;Cable;450/750V;;;;63,0;;;;5;BN,BK,GY,BU,GNYE;
-Faber Kabel J-Y(St)Y Lg 2x2x0,6 Fernmelde-Installationsleitung grau;FAB.100003;Faber Kabel;100003;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 2x2x0,6;Cable;;;;;5,0;;;;4;RD,BU,WH,YE;
-Faber Kabel J-Y(St)Y Lg 2x2x0,8 Fernmelde-Installationsleitung grau;FAB.100004;Faber Kabel;100004;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 2x2x0,8;Cable;;;;;6,0;;;;4;RD,BU,WH,YE;4028232100196
-Faber Kabel J-Y(St)Y Lg 4x2x0,8 Fernmelde-Installationsleitung grau;FAB.100008;Faber Kabel;100008;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 4x2x0,8;Cable;;;;;8,5;;;;8;VDE 0815;
-Faber Kabel J-Y(St)Y Lg 6x2x0,8 Fernmelde-Installationsleitung grau;FAB.100012;Faber Kabel;100012;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 6x2x0,8;Cable;;;;;10,0;;;;12;VDE 0815;
-Faber Kabel J-Y(St)Y Lg 10x2x0,8 Fernmelde-Installationsleitung grau;FAB.100018;Faber Kabel;100018;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 10x2x0,8;Cable;;;;;12,0;;;;20;VDE 0815;
-Faber Kabel EIB-Busleitung KNX 2x2x0,8 PVC grün;FAB.101010;Faber Kabel;101010;;;1;m;KNX-Busleitung;;;EIB-Busleitung 2x2x0,8 PVC;Cable;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;
-Faber Kabel EIB-Busleitung KNX 2x2x0,8 FRNC halogenfrei grün;FAB.101049;Faber Kabel;101049;;;1;m;KNX-Busleitung;;;EIB-Busleitung 2x2x0,8 FRNC;Cable;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;
-Faber Kabel EIB-Busleitung KNX 2x2x0,8 PE Erdverlegung schwarz;FAB.101639;Faber Kabel;101639;;;1;m;KNX-Busleitung;;;EIB-Busleitung 2x2x0,8 PE;Cable;30V DC;;;;6,8;;;;4;RD,BK,WH,YE;
+Faber cable J-Y(St)Y Lg 2x2x0,6 Indoor telecom cable grey;FAB.100003;Faber Kabel;100003;;;1;m;Telecom cable;;;J-Y(St)Y 2x2x0,6;Cable;;;;;5,0;;;;4;RD,BU,WH,YE;
+Faber cable J-Y(St)Y Lg 2x2x0,8 Indoor telecom cable grey;FAB.100004;Faber Kabel;100004;;;1;m;Telecom cable;;;J-Y(St)Y 2x2x0,8;Cable;;;;;6,0;;;;4;RD,BU,WH,YE;4028232100196
+Faber cable J-Y(St)Y Lg 4x2x0,8 Indoor telecom cable grey;FAB.100008;Faber Kabel;100008;;;1;m;Telecom cable;;;J-Y(St)Y 4x2x0,8;Cable;;;;;8,5;;;;8;VDE 0815;
+Faber cable J-Y(St)Y Lg 6x2x0,8 Indoor telecom cable grey;FAB.100012;Faber Kabel;100012;;;1;m;Telecom cable;;;J-Y(St)Y 6x2x0,8;Cable;;;;;10,0;;;;12;VDE 0815;
+Faber cable J-Y(St)Y Lg 10x2x0,8 Indoor telecom cable grey;FAB.100018;Faber Kabel;100018;;;1;m;Telecom cable;;;J-Y(St)Y 10x2x0,8;Cable;;;;;12,0;;;;20;VDE 0815;
+Faber cable EIB-Busleitung KNX 2x2x0,8 PVC green;FAB.101010;Faber Kabel;101010;;;1;m;KNX bus cable;;;EIB-Busleitung 2x2x0,8 PVC;Cable;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;
+Faber cable EIB-Busleitung KNX 2x2x0,8 FRNC halogen-free green;FAB.101049;Faber Kabel;101049;;;1;m;KNX bus cable;;;EIB-Busleitung 2x2x0,8 FRNC;Cable;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;
+Faber cable EIB-Busleitung KNX 2x2x0,8 PE direct burial black;FAB.101639;Faber Kabel;101639;;;1;m;KNX bus cable;;;EIB-Busleitung 2x2x0,8 PE;Cable;30V DC;;;;6,8;;;;4;RD,BK,WH,YE;
 LiYCY 2x0,25;FABER.030280;Faber Kabel;030280;;;1;m;;;;;Cable;500V;;;;4,5;;;;2;WH,BN;
 LiYCY 4x0,25;FABER.030282;Faber Kabel;030282;;;1;m;;;;;Cable;500V;;;;5,0;;;;4;WH,BN,GN,YE;
 LiYCY 2x0,5;FABER.030325;Faber Kabel;030325;;;1;m;;;;;Cable;500V;;;;5,6;;;;2;WH,BN;
@@ -119,14 +119,14 @@ YSLYCY-JZ 5x6;FABER.031344;Faber Kabel;031344;;;1;m;;;;;Cable;300/500V;;;;17,3;;
 YSLYCY-JZ 7x1,5;FABER.030428;Faber Kabel;030428;;;1;m;;;;;Cable;300/500V;;;;11,3;;;;7;1,2,3,4,5,6,GNYE;
 YSLYCY-JZ 7x2,5;FABER.030535;Faber Kabel;030535;;;1;m;;;;;Cable;300/500V;;;;13,9;;;;7;1,2,3,4,5,6,GNYE;
 YSLYCY-JZ 12x1,5;FABER.030451;Faber Kabel;030451;;;1;m;;;;;Cable;300/500V;;;;14,8;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;
-Helukabel A-2Y(L)2Y St III Bd 2x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34100;Helukabel;34100;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,6;Cable;;;;;8,5;;;;4;VDE 0816;4060892261084
-Helukabel A-2Y(L)2Y St III Bd 4x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34101;Helukabel;34101;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,6;Cable;;;;;10,5;;;;8;VDE 0816;4060892261091
-Helukabel A-2Y(L)2Y St III Bd 6x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34102;Helukabel;34102;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,6;Cable;;;;;11,5;;;;12;VDE 0816;4060892261107
-Helukabel A-2Y(L)2Y St III Bd 10x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34103;Helukabel;34103;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,6;Cable;;;;;13,0;;;;20;VDE 0816;4060892261114
-Helukabel A-2Y(L)2Y St III Bd 2x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34130;Helukabel;34130;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,8;Cable;;;;;9,5;;;;4;VDE 0816;4060892261244
-Helukabel A-2Y(L)2Y St III Bd 4x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34131;Helukabel;34131;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,8;Cable;;;;;12,0;;;;8;VDE 0816;4060892261251
-Helukabel A-2Y(L)2Y St III Bd 6x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34132;Helukabel;34132;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,8;Cable;;;;;13,5;;;;12;VDE 0816;4060892261268
-Helukabel A-2Y(L)2Y St III Bd 10x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34133;Helukabel;34133;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,8;Cable;;;;;15,5;;;;20;VDE 0816;
+Helukabel A-2Y(L)2Y St III Bd 2x2x0,6 Outdoor telecom cable Underground cable;HELU.34100;Helukabel;34100;;;1;m;Telecom cable;;;A-2Y(L)2Y 2x2x0,6;Cable;;;;;8,5;;;;4;VDE 0816;4060892261084
+Helukabel A-2Y(L)2Y St III Bd 4x2x0,6 Outdoor telecom cable Underground cable;HELU.34101;Helukabel;34101;;;1;m;Telecom cable;;;A-2Y(L)2Y 4x2x0,6;Cable;;;;;10,5;;;;8;VDE 0816;4060892261091
+Helukabel A-2Y(L)2Y St III Bd 6x2x0,6 Outdoor telecom cable Underground cable;HELU.34102;Helukabel;34102;;;1;m;Telecom cable;;;A-2Y(L)2Y 6x2x0,6;Cable;;;;;11,5;;;;12;VDE 0816;4060892261107
+Helukabel A-2Y(L)2Y St III Bd 10x2x0,6 Outdoor telecom cable Underground cable;HELU.34103;Helukabel;34103;;;1;m;Telecom cable;;;A-2Y(L)2Y 10x2x0,6;Cable;;;;;13,0;;;;20;VDE 0816;4060892261114
+Helukabel A-2Y(L)2Y St III Bd 2x2x0,8 Outdoor telecom cable Underground cable;HELU.34130;Helukabel;34130;;;1;m;Telecom cable;;;A-2Y(L)2Y 2x2x0,8;Cable;;;;;9,5;;;;4;VDE 0816;4060892261244
+Helukabel A-2Y(L)2Y St III Bd 4x2x0,8 Outdoor telecom cable Underground cable;HELU.34131;Helukabel;34131;;;1;m;Telecom cable;;;A-2Y(L)2Y 4x2x0,8;Cable;;;;;12,0;;;;8;VDE 0816;4060892261251
+Helukabel A-2Y(L)2Y St III Bd 6x2x0,8 Outdoor telecom cable Underground cable;HELU.34132;Helukabel;34132;;;1;m;Telecom cable;;;A-2Y(L)2Y 6x2x0,8;Cable;;;;;13,5;;;;12;VDE 0816;4060892261268
+Helukabel A-2Y(L)2Y St III Bd 10x2x0,8 Outdoor telecom cable Underground cable;HELU.34133;Helukabel;34133;;;1;m;Telecom cable;;;A-2Y(L)2Y 10x2x0,8;Cable;;;;;15,5;;;;20;VDE 0816;
 HELUKAT 1200-7A Cat.7A Simplex 4x2xAWG23 S/FTP;HELU.803380;Helukabel;803380;;;1;m;;;;Cat.7A Simplex;Cable;;;;;7,5;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4060892313967
 H07RN-F 2x1;HELU.37019;Helukabel;37019;;;1;m;;;;;Cable;450/750V;;;;7,9;;;;2;BN,BU;4060892164088
 H07RN-F 2x1,5;HELU.37020;Helukabel;37020;;;1;m;;;;;Cable;450/750V;;;;10,0;;;;2;BN,BU;4060892164095
@@ -152,11 +152,11 @@ H07RN-F 1x240;HELU.37015;Helukabel;37015;;;1;m;;;;;Cable;450/750V;;;;31,0;;;;1;B
 H07RN-F 1x300;HELU.37016;Helukabel;37016;;;1;m;;;;;Cable;450/750V;;;;34,5;;;;1;BK;
 H07RN-F 4G35;HELU.37052;Helukabel;37052;;;1;m;;;;;Cable;450/750V;;;;35,0;;;;4;BN,BK,GY,GNYE;4060892164408
 H07RN-F 4G50;HELU.37053;Helukabel;37053;;;1;m;;;;;Cable;450/750V;;;;40,5;;;;4;BN,BK,GY,GNYE;
-Helukabel J-Y(St)Y Lg 2x2x0,6 Fernmelde-Installationsleitung grau;HELU.33001;Helukabel;33001;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 2x2x0,6;Cable;;;;;5,0;;;;4;RD,BU,WH,YE;
-Helukabel J-Y(St)Y Lg 2x2x0,8 Fernmelde-Installationsleitung grau;HELU.33018;Helukabel;33018;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 2x2x0,8;Cable;;;;;6,0;;;;4;RD,BU,WH,YE;
-Helukabel J-Y(St)Y Lg 4x2x0,8 Fernmelde-Installationsleitung grau;HELU.33020;Helukabel;33020;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 4x2x0,8;Cable;;;;;8,5;;;;8;VDE 0815;
-Helukabel J-Y(St)Y Lg 6x2x0,8 Fernmelde-Installationsleitung grau;HELU.33022;Helukabel;33022;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 6x2x0,8;Cable;;;;;10,0;;;;12;VDE 0815;
-Helukabel J-Y(St)Y Lg 10x2x0,8 Fernmelde-Installationsleitung grau;HELU.33024;Helukabel;33024;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 10x2x0,8;Cable;;;;;12,0;;;;20;VDE 0815;
+Helukabel J-Y(St)Y Lg 2x2x0,6 Indoor telecom cable grey;HELU.33001;Helukabel;33001;;;1;m;Telecom cable;;;J-Y(St)Y 2x2x0,6;Cable;;;;;5,0;;;;4;RD,BU,WH,YE;
+Helukabel J-Y(St)Y Lg 2x2x0,8 Indoor telecom cable grey;HELU.33018;Helukabel;33018;;;1;m;Telecom cable;;;J-Y(St)Y 2x2x0,8;Cable;;;;;6,0;;;;4;RD,BU,WH,YE;
+Helukabel J-Y(St)Y Lg 4x2x0,8 Indoor telecom cable grey;HELU.33020;Helukabel;33020;;;1;m;Telecom cable;;;J-Y(St)Y 4x2x0,8;Cable;;;;;8,5;;;;8;VDE 0815;
+Helukabel J-Y(St)Y Lg 6x2x0,8 Indoor telecom cable grey;HELU.33022;Helukabel;33022;;;1;m;Telecom cable;;;J-Y(St)Y 6x2x0,8;Cable;;;;;10,0;;;;12;VDE 0815;
+Helukabel J-Y(St)Y Lg 10x2x0,8 Indoor telecom cable grey;HELU.33024;Helukabel;33024;;;1;m;Telecom cable;;;J-Y(St)Y 10x2x0,8;Cable;;;;;12,0;;;;20;VDE 0815;
 OZ-500 2x0,5;HELU.10001;Helukabel;10001;;;1;m;;;;;Cable;300/500V;;;;4,8;;;;2;1,2;4060892001192
 OZ-500 2x0,75;HELU.10030;Helukabel;10030;;;1;m;;;;;Cable;300/500V;;;;5,4;;;;2;1,2;4060892001482
 OZ-500 2x1;HELU.10060;Helukabel;10060;;;1;m;;;;;Cable;300/500V;;;;5,7;;;;2;1,2;4060892001789
@@ -204,9 +204,9 @@ JZ-500 16G0,5;HELU.10183;Helukabel;10183;;;1;m;;;;;Cable;300/500V;;;;10,0;;;;16;
 JZ-500 16G0,75;HELU.10049;Helukabel;10049;;;1;m;;;;;Cable;300/500V;;;;11,2;;;;16;1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,GNYE;4060892001673
 JZ-500 16G1;HELU.10075;Helukabel;10075;;;1;m;;;;;Cable;300/500V;;;;11,8;;;;16;1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,GNYE;4060892001932
 JZ-500 16G1,5;HELU.10106;Helukabel;10106;;;1;m;;;;;Cable;300/500V;;;;13,4;;;;16;1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,GNYE;4060892002243
-Helukabel E-BUS / KNX-Busleitung 2x2x0,8 PVC;HELU.81081;Helukabel;81081;;;1;m;KNX-Busleitung;;;E-BUS KNX 2x2x0,8 PVC;Cable;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;4060892315473
-Helukabel E-BUS / KNX-Busleitung 2x2x0,8 FRNC halogenfrei;HELU.80826;Helukabel;80826;;;1;m;KNX-Busleitung;;;E-BUS KNX 2x2x0,8 FRNC;Cable;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;4060892315459
-Helukabel E-BUS / KNX-Busleitung 2x2x0,8 PE Erdverlegung schwarz;HELU.802800;Helukabel;802800;;;1;m;KNX-Busleitung;;;E-BUS KNX 2x2x0,8 PE;Cable;30V DC;;;;6,8;;;;4;RD,BK,WH,YE;4060892315497
+Helukabel E-BUS / KNX bus cable 2x2x0,8 PVC;HELU.81081;Helukabel;81081;;;1;m;KNX bus cable;;;E-BUS KNX 2x2x0,8 PVC;Cable;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;4060892315473
+Helukabel E-BUS / KNX bus cable 2x2x0,8 FRNC halogen-free;HELU.80826;Helukabel;80826;;;1;m;KNX bus cable;;;E-BUS KNX 2x2x0,8 FRNC;Cable;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;4060892315459
+Helukabel E-BUS / KNX bus cable 2x2x0,8 PE direct burial black;HELU.802800;Helukabel;802800;;;1;m;KNX bus cable;;;E-BUS KNX 2x2x0,8 PE;Cable;30V DC;;;;6,8;;;;4;RD,BK,WH,YE;4060892315497
 TRONIC-CY (LiYCY) 2x0,25;HELU.20029;Helukabel;20029;;;1;m;;;;;Cable;500V;;;;4,5;;;;2;WH,BN;4060892088452
 TRONIC-CY (LiYCY) 4x0,25;HELU.20031;Helukabel;20031;;;1;m;;;;;Cable;500V;;;;5,0;;;;4;WH,BN,GN,YE;4060892088476
 TRONIC-CY (LiYCY) 6x0,25;HELU.20033;Helukabel;20033;;;1;m;;;;;Cable;500V;;;;6,0;;;;6;WH,BN,GN,YE,GY,PK;4060892088490
@@ -218,21 +218,21 @@ TRONIC-CY (LiYCY) 7x0,5;HELU.16007;Helukabel;16007;;;1;m;;;;;Cable;500V;;;;7,6;;
 TRONIC-CY (LiYCY) 12x0,5;HELU.16010;Helukabel;16010;;;1;m;;;;;Cable;500V;;;;9,6;;;;12;WH,BN,GN,YE,GY,PK,BU,RD,BK,VT,GYPK,RDBU;4060892087394
 TRONIC-CY (LiYCY) 2x0,75;HELU.16026;Helukabel;16026;;;1;m;;;;;Cable;500V;;;;6,0;;;;2;WH,BN;4060892087554
 TRONIC-CY (LiYCY) 4x0,75;HELU.16028;Helukabel;16028;;;1;m;;;;;Cable;500V;;;;7,0;;;;4;WH,BN,GN,YE;4060892087578
-NSGAFÖU 1,8/3kV 1x1,5 kurzschlussfest;HEL.38501;Helukabel;38501;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x1,5;Cable;1,8/3kV;;;;7,0;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x2,5 kurzschlussfest;HEL.38502;Helukabel;38502;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x2,5;Cable;1,8/3kV;;;;7,5;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x4 kurzschlussfest;HEL.38503;Helukabel;38503;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x4;Cable;1,8/3kV;;;;9,0;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x6 kurzschlussfest;HEL.38504;Helukabel;38504;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x6;Cable;1,8/3kV;;;;9,5;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x10 kurzschlussfest;HEL.38505;Helukabel;38505;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x10;Cable;1,8/3kV;;;;11,0;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x16 kurzschlussfest;HEL.38506;Helukabel;38506;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x16;Cable;1,8/3kV;;;;13,0;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x25 kurzschlussfest;HEL.38507;Helukabel;38507;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x25;Cable;1,8/3kV;;;;15,0;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x35 kurzschlussfest;HEL.38508;Helukabel;38508;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x35;Cable;1,8/3kV;;;;16,5;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x50 kurzschlussfest;HEL.38509;Helukabel;38509;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x50;Cable;1,8/3kV;;;;18,0;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x70 kurzschlussfest;HEL.38510;Helukabel;38510;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x70;Cable;1,8/3kV;;;;20,5;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x95 kurzschlussfest;HEL.38511;Helukabel;38511;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x95;Cable;1,8/3kV;;;;24,0;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x120 kurzschlussfest;HEL.38513;Helukabel;38513;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x120;Cable;1,8/3kV;;;;26,0;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x150 kurzschlussfest;HEL.38514;Helukabel;38514;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x150;Cable;1,8/3kV;;;;28,0;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x185 kurzschlussfest;HEL.38512;Helukabel;38512;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x185;Cable;1,8/3kV;;;;31,0;;;;1;BK;
-NSGAFÖU 1,8/3kV 1x240 kurzschlussfest;HEL.38515;Helukabel;38515;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x240;Cable;1,8/3kV;;;;34,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x1,5 short-circuit-proof;HEL.38501;Helukabel;38501;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x1,5;Cable;1,8/3kV;;;;7,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x2,5 short-circuit-proof;HEL.38502;Helukabel;38502;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x2,5;Cable;1,8/3kV;;;;7,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x4 short-circuit-proof;HEL.38503;Helukabel;38503;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x4;Cable;1,8/3kV;;;;9,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x6 short-circuit-proof;HEL.38504;Helukabel;38504;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x6;Cable;1,8/3kV;;;;9,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x10 short-circuit-proof;HEL.38505;Helukabel;38505;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x10;Cable;1,8/3kV;;;;11,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x16 short-circuit-proof;HEL.38506;Helukabel;38506;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x16;Cable;1,8/3kV;;;;13,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x25 short-circuit-proof;HEL.38507;Helukabel;38507;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x25;Cable;1,8/3kV;;;;15,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x35 short-circuit-proof;HEL.38508;Helukabel;38508;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x35;Cable;1,8/3kV;;;;16,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x50 short-circuit-proof;HEL.38509;Helukabel;38509;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x50;Cable;1,8/3kV;;;;18,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x70 short-circuit-proof;HEL.38510;Helukabel;38510;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x70;Cable;1,8/3kV;;;;20,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x95 short-circuit-proof;HEL.38511;Helukabel;38511;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x95;Cable;1,8/3kV;;;;24,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x120 short-circuit-proof;HEL.38513;Helukabel;38513;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x120;Cable;1,8/3kV;;;;26,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x150 short-circuit-proof;HEL.38514;Helukabel;38514;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x150;Cable;1,8/3kV;;;;28,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x185 short-circuit-proof;HEL.38512;Helukabel;38512;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x185;Cable;1,8/3kV;;;;31,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x240 short-circuit-proof;HEL.38515;Helukabel;38515;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x240;Cable;1,8/3kV;;;;34,5;;;;1;BK;
 NYM-J 3x1,5;HELU.39056;Helukabel;39056;;;1;m;;;;;Cable;300/500V;;;;8,9;;;;3;BN,BU,GNYE;4060892259449
 NYM-J 3x2,5;HELU.39057;Helukabel;39057;;;1;m;;;;;Cable;300/500V;;;;10,1;;;;3;BN,BU,GNYE;4060892259456
 NYM-J 5x1,5;HELU.39066;Helukabel;39066;;;1;m;;;;;Cable;300/500V;;;;10,3;;;;5;BN,BK,GY,BU,GNYE;4060892259548
@@ -278,27 +278,27 @@ Y-CY-JZ 7G1,5;HELU.16275;Helukabel;16275;;;1;m;;;;;Cable;300/500V;;;;11,3;;;;7;1
 Y-CY-JZ 7G2,5;HELU.16297;Helukabel;16297;;;1;m;;;;;Cable;300/500V;;;;13,9;;;;7;1,2,3,4,5,6,GNYE;4060892024368
 Y-CY-JZ 12G0,5;HELU.16208;Helukabel;16208;;;1;m;;;;;Cable;300/500V;;;;11,3;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4060892023521
 Y-CY-JZ 12G1,5;HELU.16278;Helukabel;16278;;;1;m;;;;;Cable;300/500V;;;;14,8;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4060892024184
-Lapp A-2Y(L)2Y St III Bd 2x2x0,6 Fernmelde-Außenkabel Erdkabel;LAPP.1591050;Lapp;1591050;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,6;Cable;;;;;8,5;;;;4;VDE 0816;4044773105872
-Lapp A-2Y(L)2Y St III Bd 4x2x0,6 Fernmelde-Außenkabel Erdkabel;LAPP.1591051;Lapp;1591051;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,6;Cable;;;;;10,5;;;;8;VDE 0816;
-Lapp A-2Y(L)2Y St III Bd 6x2x0,6 Fernmelde-Außenkabel Erdkabel;LAPP.1591052;Lapp;1591052;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,6;Cable;;;;;11,5;;;;12;VDE 0816;4044774745374
-Lapp A-2Y(L)2Y St III Bd 10x2x0,6 Fernmelde-Außenkabel Erdkabel;LAPP.1591053;Lapp;1591053;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,6;Cable;;;;;13,0;;;;20;VDE 0816;4044774745435
-Lapp A-2Y(L)2Y St III Bd 2x2x0,8 Fernmelde-Außenkabel Erdkabel;LAPP.1591150;Lapp;1591150;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,8;Cable;;;;;9,5;;;;4;VDE 0816;4044773104479
-Lapp A-2Y(L)2Y St III Bd 4x2x0,8 Fernmelde-Außenkabel Erdkabel;LAPP.1591151;Lapp;1591151;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,8;Cable;;;;;12,0;;;;8;VDE 0816;4044773104448
-Lapp A-2Y(L)2Y St III Bd 6x2x0,8 Fernmelde-Außenkabel Erdkabel;LAPP.1591152;Lapp;1591152;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,8;Cable;;;;;13,5;;;;12;VDE 0816;4044774745855
-Lapp A-2Y(L)2Y St III Bd 10x2x0,8 Fernmelde-Außenkabel Erdkabel;LAPP.1591153;Lapp;1591153;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,8;Cable;;;;;15,5;;;;20;VDE 0816;4044774745893
+Lapp A-2Y(L)2Y St III Bd 2x2x0,6 Outdoor telecom cable Underground cable;LAPP.1591050;Lapp;1591050;;;1;m;Telecom cable;;;A-2Y(L)2Y 2x2x0,6;Cable;;;;;8,5;;;;4;VDE 0816;4044773105872
+Lapp A-2Y(L)2Y St III Bd 4x2x0,6 Outdoor telecom cable Underground cable;LAPP.1591051;Lapp;1591051;;;1;m;Telecom cable;;;A-2Y(L)2Y 4x2x0,6;Cable;;;;;10,5;;;;8;VDE 0816;
+Lapp A-2Y(L)2Y St III Bd 6x2x0,6 Outdoor telecom cable Underground cable;LAPP.1591052;Lapp;1591052;;;1;m;Telecom cable;;;A-2Y(L)2Y 6x2x0,6;Cable;;;;;11,5;;;;12;VDE 0816;4044774745374
+Lapp A-2Y(L)2Y St III Bd 10x2x0,6 Outdoor telecom cable Underground cable;LAPP.1591053;Lapp;1591053;;;1;m;Telecom cable;;;A-2Y(L)2Y 10x2x0,6;Cable;;;;;13,0;;;;20;VDE 0816;4044774745435
+Lapp A-2Y(L)2Y St III Bd 2x2x0,8 Outdoor telecom cable Underground cable;LAPP.1591150;Lapp;1591150;;;1;m;Telecom cable;;;A-2Y(L)2Y 2x2x0,8;Cable;;;;;9,5;;;;4;VDE 0816;4044773104479
+Lapp A-2Y(L)2Y St III Bd 4x2x0,8 Outdoor telecom cable Underground cable;LAPP.1591151;Lapp;1591151;;;1;m;Telecom cable;;;A-2Y(L)2Y 4x2x0,8;Cable;;;;;12,0;;;;8;VDE 0816;4044773104448
+Lapp A-2Y(L)2Y St III Bd 6x2x0,8 Outdoor telecom cable Underground cable;LAPP.1591152;Lapp;1591152;;;1;m;Telecom cable;;;A-2Y(L)2Y 6x2x0,8;Cable;;;;;13,5;;;;12;VDE 0816;4044774745855
+Lapp A-2Y(L)2Y St III Bd 10x2x0,8 Outdoor telecom cable Underground cable;LAPP.1591153;Lapp;1591153;;;1;m;Telecom cable;;;A-2Y(L)2Y 10x2x0,8;Cable;;;;;15,5;;;;20;VDE 0816;4044774745893
 UNITRONIC LAN 1000 Cat.7 Simplex 4x2xAWG23 S/FTP;LAPP.2170614;Lapp;2170614;;;1;m;;;;Cat.7 Simplex;Cable;;;;;7,8;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4044773117295
 UNITRONIC LAN 1000 Cat.7A Duplex 2x(4x2xAWG23) S/FTP;LAPP.2170981;Lapp;2170981;;;1;m;;;;Cat.7A Duplex;Cable;;;;;15,6;7,8;;;16;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN,WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4064727974149
-H05V-K 1x0,5 grün-gelb;LAPP.4510001;Lapp;4510001;;;1;m;Schaltlitze;;;H05V-K 0,5 GNYE;Cable;300/500V;;;;2,5;;;;1;GNYE;
-H05V-K 1x0,5 schwarz;LAPP.4510011;Lapp;4510011;;;1;m;Schaltlitze;;;H05V-K 0,5 BK;Cable;300/500V;;;;2,5;;;;1;BK;4044773397550
-H05V-K 1x0,5 blau;LAPP.4510021;Lapp;4510021;;;1;m;Schaltlitze;;;H05V-K 0,5 BU;Cable;300/500V;;;;2,5;;;;1;BU;4044774699158
-H05V-K 1x0,75 grün-gelb;LAPP.4510002;Lapp;4510002;;;1;m;Schaltlitze;;;H05V-K 0,75 GNYE;Cable;300/500V;;;;2,7;;;;1;GNYE;
-H05V-K 1x0,75 schwarz;LAPP.4510012;Lapp;4510012;;;1;m;Schaltlitze;;;H05V-K 0,75 BK;Cable;300/500V;;;;2,7;;;;1;BK;
-H05V-K 1x0,75 blau;LAPP.4510022;Lapp;4510022;;;1;m;Schaltlitze;;;H05V-K 0,75 BU;Cable;300/500V;;;;2,7;;;;1;BU;
-H05V-K 1x0,75 dunkelblau;LAPP.4510142;Lapp;4510142;;;1;m;Schaltlitze;;;H05V-K 0,75 DBU;Cable;300/500V;;;;2,7;;;;1;BU;
-H05V-K 1x1,0 grün-gelb;LAPP.4510003;Lapp;4510003;;;1;m;Schaltlitze;;;H05V-K 1,0 GNYE;Cable;300/500V;;;;2,8;;;;1;GNYE;
-H05V-K 1x1,0 schwarz;LAPP.4510013;Lapp;4510013;;;1;m;Schaltlitze;;;H05V-K 1,0 BK;Cable;300/500V;;;;2,8;;;;1;BK;
-H05V-K 1x1,0 blau;LAPP.4510023;Lapp;4510023;;;1;m;Schaltlitze;;;H05V-K 1,0 BU;Cable;300/500V;;;;2,8;;;;1;BU;
-H05V-K 1x1,0 dunkelblau;LAPP.4510143;Lapp;4510143;;;1;m;Schaltlitze;;;H05V-K 1,0 DBU;Cable;300/500V;;;;2,8;;;;1;BU;
+H05V-K 1x0,5 green/yellow;LAPP.4510001;Lapp;4510001;;;1;m;Hook-up wire;;;H05V-K 0,5 GNYE;Cable;300/500V;;;;2,5;;;;1;GNYE;
+H05V-K 1x0,5 black;LAPP.4510011;Lapp;4510011;;;1;m;Hook-up wire;;;H05V-K 0,5 BK;Cable;300/500V;;;;2,5;;;;1;BK;4044773397550
+H05V-K 1x0,5 blue;LAPP.4510021;Lapp;4510021;;;1;m;Hook-up wire;;;H05V-K 0,5 BU;Cable;300/500V;;;;2,5;;;;1;BU;4044774699158
+H05V-K 1x0,75 green/yellow;LAPP.4510002;Lapp;4510002;;;1;m;Hook-up wire;;;H05V-K 0,75 GNYE;Cable;300/500V;;;;2,7;;;;1;GNYE;
+H05V-K 1x0,75 black;LAPP.4510012;Lapp;4510012;;;1;m;Hook-up wire;;;H05V-K 0,75 BK;Cable;300/500V;;;;2,7;;;;1;BK;
+H05V-K 1x0,75 blue;LAPP.4510022;Lapp;4510022;;;1;m;Hook-up wire;;;H05V-K 0,75 BU;Cable;300/500V;;;;2,7;;;;1;BU;
+H05V-K 1x0,75 dunkelblau;LAPP.4510142;Lapp;4510142;;;1;m;Hook-up wire;;;H05V-K 0,75 DBU;Cable;300/500V;;;;2,7;;;;1;BU;
+H05V-K 1x1,0 green/yellow;LAPP.4510003;Lapp;4510003;;;1;m;Hook-up wire;;;H05V-K 1,0 GNYE;Cable;300/500V;;;;2,8;;;;1;GNYE;
+H05V-K 1x1,0 black;LAPP.4510013;Lapp;4510013;;;1;m;Hook-up wire;;;H05V-K 1,0 BK;Cable;300/500V;;;;2,8;;;;1;BK;
+H05V-K 1x1,0 blue;LAPP.4510023;Lapp;4510023;;;1;m;Hook-up wire;;;H05V-K 1,0 BU;Cable;300/500V;;;;2,8;;;;1;BU;
+H05V-K 1x1,0 dunkelblau;LAPP.4510143;Lapp;4510143;;;1;m;Hook-up wire;;;H05V-K 1,0 DBU;Cable;300/500V;;;;2,8;;;;1;BU;
 H07RN-F 3G1,5;LAPP.1600103;Lapp;1600103;;;1;m;;;;;Cable;450/750V;;;;11,0;;;;3;BN,BU,GNYE;4044773097603
 H07RN-F 3G2,5;LAPP.1600118;Lapp;1600118;;;1;m;;;;;Cable;450/750V;;;;13,0;;;;3;BN,BU,GNYE;4044773096323
 H07RN-F 5G1,5;LAPP.16001043;Lapp;16001043;;;1;m;;;;;Cable;450/750V;;;;13,0;;;;5;BN,BK,GY,BU,GNYE;4044773097528
@@ -320,33 +320,33 @@ H07RN-F 1x185;LAPP.1600175;Lapp;1600175;;;1;m;;;;;Cable;450/750V;;;;27,9;;;;1;BK
 H07RN-F 1x240;LAPP.1600177;Lapp;1600177;;;1;m;;;;;Cable;450/750V;;;;31,0;;;;1;BK;4044773093667
 H07RN-F 4G120;LAPP.16001323;Lapp;16001323;;;1;m;;;;;Cable;450/750V;;;;53,6;;;;4;BN,BK,GY,GNYE;4044773628609
 H07RN-F 5G35;LAPP.16001363;Lapp;16001363;;;1;m;;;;;Cable;450/750V;;;;39,5;;;;5;BN,BK,GY,BU,GNYE;4044773095470
-H07V-K 1x1,5 grün-gelb;LAPP.4520001;Lapp;4520001;;;1;m;Aderleitung;;;H07V-K 1,5 GNYE;Cable;450/750V;;;;3,4;;;;1;GNYE;
-H07V-K 1x1,5 schwarz;LAPP.4520011;Lapp;4520011;;;1;m;Aderleitung;;;H07V-K 1,5 BK;Cable;450/750V;;;;3,4;;;;1;BK;
-H07V-K 1x1,5 blau;LAPP.4520021;Lapp;4520021;;;1;m;Aderleitung;;;H07V-K 1,5 BU;Cable;450/750V;;;;3,4;;;;1;BU;
-H07V-K 1x2,5 grün-gelb;LAPP.4520002;Lapp;4520002;;;1;m;Aderleitung;;;H07V-K 2,5 GNYE;Cable;450/750V;;;;4,1;;;;1;GNYE;4044774701332
-H07V-K 1x2,5 schwarz;LAPP.4520012;Lapp;4520012;;;1;m;Aderleitung;;;H07V-K 2,5 BK;Cable;450/750V;;;;4,1;;;;1;BK;
-H07V-K 1x2,5 blau;LAPP.4520022;Lapp;4520022;;;1;m;Aderleitung;;;H07V-K 2,5 BU;Cable;450/750V;;;;4,1;;;;1;BU;
-H07V-K 1x4 grün-gelb;LAPP.4520003;Lapp;4520003;;;1;m;Aderleitung;;;H07V-K 4 GNYE;Cable;450/750V;;;;4,8;;;;1;GNYE;
-H07V-K 1x4 schwarz;LAPP.4520013;Lapp;4520013;;;1;m;Aderleitung;;;H07V-K 4 BK;Cable;450/750V;;;;4,8;;;;1;BK;
-H07V-K 1x4 blau;LAPP.4520023;Lapp;4520023;;;1;m;Aderleitung;;;H07V-K 4 BU;Cable;450/750V;;;;4,8;;;;1;BU;
-H07V-K 1x6 grün-gelb;LAPP.4520004;Lapp;4520004;;;1;m;Aderleitung;;;H07V-K 6 GNYE;Cable;450/750V;;;;5,3;;;;1;GNYE;
-H07V-K 1x6 schwarz;LAPP.4520014;Lapp;4520014;;;1;m;Aderleitung;;;H07V-K 6 BK;Cable;450/750V;;;;5,3;;;;1;BK;
-H07V-K 1x6 blau;LAPP.4520024;Lapp;4520024;;;1;m;Aderleitung;;;H07V-K 6 BU;Cable;450/750V;;;;5,3;;;;1;BU;
-H07V-K 1x10 grün-gelb;LAPP.4520005;Lapp;4520005;;;1;m;Aderleitung;;;H07V-K 10 GNYE;Cable;450/750V;;;;6,8;;;;1;GNYE;
-H07V-K 1x10 schwarz;LAPP.4520015;Lapp;4520015;;;1;m;Aderleitung;;;H07V-K 10 BK;Cable;450/750V;;;;6,8;;;;1;BK;
-H07V-K 1x10 blau;LAPP.4520025;Lapp;4520025;;;1;m;Aderleitung;;;H07V-K 10 BU;Cable;450/750V;;;;6,8;;;;1;BU;
-H07V-K 1x16 grün-gelb;LAPP.4520006;Lapp;4520006;;;1;m;Aderleitung;;;H07V-K 16 GNYE;Cable;450/750V;;;;8,1;;;;1;GNYE;
-H07V-K 1x16 schwarz;LAPP.4520016;Lapp;4520016;;;1;m;Aderleitung;;;H07V-K 16 BK;Cable;450/750V;;;;8,1;;;;1;BK;
-H07V-K 1x16 blau;LAPP.4520026;Lapp;4520026;;;1;m;Aderleitung;;;H07V-K 16 BU;Cable;450/750V;;;;8,1;;;;1;BU;
-H07V-K 1x25 schwarz;LAPP.4521011;Lapp;4521011;;;1;m;Aderleitung;;;H07V-K 25 BK;Cable;450/750V;;;;10,2;;;;1;BK;
-Lapp J-Y(St)Y Lg 2x2x0,6 Fernmelde-Installationsleitung grau;LAPP.1591301;Lapp;1591301;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 2x2x0,6;Cable;;;;;5,0;;;;4;RD,BU,WH,YE;4044774746579
-Lapp J-Y(St)Y Lg 2x2x0,8 Fernmelde-Installationsleitung grau;LAPP.1591501;Lapp;1591501;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 2x2x0,8;Cable;;;;;6,0;;;;4;RD,BU,WH,YE;4044774747248
-Lapp J-Y(St)Y Lg 4x2x0,8 Fernmelde-Installationsleitung grau;LAPP.1591503;Lapp;1591503;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 4x2x0,8;Cable;;;;;8,5;;;;8;VDE 0815;4044774747330
-Lapp J-Y(St)Y Lg 6x2x0,8 Fernmelde-Installationsleitung grau;LAPP.1591505;Lapp;1591505;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 6x2x0,8;Cable;;;;;10,0;;;;12;VDE 0815;4044774747415
-Lapp J-Y(St)Y Lg 10x2x0,8 Fernmelde-Installationsleitung grau;LAPP.1591507;Lapp;1591507;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 10x2x0,8;Cable;;;;;12,0;;;;20;VDE 0815;4044774747484
-Lapp UNITRONIC BUS EIB KNX-Busleitung 2x2x0,8 PVC grün;LAPP.2170240;Lapp;2170240;;;1;m;KNX-Busleitung;;;UNITRONIC BUS EIB 2x2x0,8;Cable;30V DC;;;;6,1;;;;4;RD,BK,WH,YE;4044773123449
-Lapp UNITRONIC BUS EIB H KNX-Busleitung 2x2x0,8 halogenfrei LSZH grün;LAPP.2170241;Lapp;2170241;;;1;m;KNX-Busleitung;;;UNITRONIC BUS EIB H 2x2x0,8;Cable;30V DC;;;;6,1;;;;4;RD,BK,WH,YE;4044773123425
-Lapp UNITRONIC BUS EIB COMBI KNX-Busleitung 2x2x0,8 + 3x1,5mm² grün;LAPP.2170242;Lapp;2170242;;;1;m;KNX-Busleitung;;;UNITRONIC BUS EIB COMBI;Cable;300V AC;;;;11,4;;;;7;RD,BK,WH,YE,BN,BU,GNYE;4044773123418
+H07V-K 1x1,5 green/yellow;LAPP.4520001;Lapp;4520001;;;1;m;Single-core wire;;;H07V-K 1,5 GNYE;Cable;450/750V;;;;3,4;;;;1;GNYE;
+H07V-K 1x1,5 black;LAPP.4520011;Lapp;4520011;;;1;m;Single-core wire;;;H07V-K 1,5 BK;Cable;450/750V;;;;3,4;;;;1;BK;
+H07V-K 1x1,5 blue;LAPP.4520021;Lapp;4520021;;;1;m;Single-core wire;;;H07V-K 1,5 BU;Cable;450/750V;;;;3,4;;;;1;BU;
+H07V-K 1x2,5 green/yellow;LAPP.4520002;Lapp;4520002;;;1;m;Single-core wire;;;H07V-K 2,5 GNYE;Cable;450/750V;;;;4,1;;;;1;GNYE;4044774701332
+H07V-K 1x2,5 black;LAPP.4520012;Lapp;4520012;;;1;m;Single-core wire;;;H07V-K 2,5 BK;Cable;450/750V;;;;4,1;;;;1;BK;
+H07V-K 1x2,5 blue;LAPP.4520022;Lapp;4520022;;;1;m;Single-core wire;;;H07V-K 2,5 BU;Cable;450/750V;;;;4,1;;;;1;BU;
+H07V-K 1x4 green/yellow;LAPP.4520003;Lapp;4520003;;;1;m;Single-core wire;;;H07V-K 4 GNYE;Cable;450/750V;;;;4,8;;;;1;GNYE;
+H07V-K 1x4 black;LAPP.4520013;Lapp;4520013;;;1;m;Single-core wire;;;H07V-K 4 BK;Cable;450/750V;;;;4,8;;;;1;BK;
+H07V-K 1x4 blue;LAPP.4520023;Lapp;4520023;;;1;m;Single-core wire;;;H07V-K 4 BU;Cable;450/750V;;;;4,8;;;;1;BU;
+H07V-K 1x6 green/yellow;LAPP.4520004;Lapp;4520004;;;1;m;Single-core wire;;;H07V-K 6 GNYE;Cable;450/750V;;;;5,3;;;;1;GNYE;
+H07V-K 1x6 black;LAPP.4520014;Lapp;4520014;;;1;m;Single-core wire;;;H07V-K 6 BK;Cable;450/750V;;;;5,3;;;;1;BK;
+H07V-K 1x6 blue;LAPP.4520024;Lapp;4520024;;;1;m;Single-core wire;;;H07V-K 6 BU;Cable;450/750V;;;;5,3;;;;1;BU;
+H07V-K 1x10 green/yellow;LAPP.4520005;Lapp;4520005;;;1;m;Single-core wire;;;H07V-K 10 GNYE;Cable;450/750V;;;;6,8;;;;1;GNYE;
+H07V-K 1x10 black;LAPP.4520015;Lapp;4520015;;;1;m;Single-core wire;;;H07V-K 10 BK;Cable;450/750V;;;;6,8;;;;1;BK;
+H07V-K 1x10 blue;LAPP.4520025;Lapp;4520025;;;1;m;Single-core wire;;;H07V-K 10 BU;Cable;450/750V;;;;6,8;;;;1;BU;
+H07V-K 1x16 green/yellow;LAPP.4520006;Lapp;4520006;;;1;m;Single-core wire;;;H07V-K 16 GNYE;Cable;450/750V;;;;8,1;;;;1;GNYE;
+H07V-K 1x16 black;LAPP.4520016;Lapp;4520016;;;1;m;Single-core wire;;;H07V-K 16 BK;Cable;450/750V;;;;8,1;;;;1;BK;
+H07V-K 1x16 blue;LAPP.4520026;Lapp;4520026;;;1;m;Single-core wire;;;H07V-K 16 BU;Cable;450/750V;;;;8,1;;;;1;BU;
+H07V-K 1x25 black;LAPP.4521011;Lapp;4521011;;;1;m;Single-core wire;;;H07V-K 25 BK;Cable;450/750V;;;;10,2;;;;1;BK;
+Lapp J-Y(St)Y Lg 2x2x0,6 Indoor telecom cable grey;LAPP.1591301;Lapp;1591301;;;1;m;Telecom cable;;;J-Y(St)Y 2x2x0,6;Cable;;;;;5,0;;;;4;RD,BU,WH,YE;4044774746579
+Lapp J-Y(St)Y Lg 2x2x0,8 Indoor telecom cable grey;LAPP.1591501;Lapp;1591501;;;1;m;Telecom cable;;;J-Y(St)Y 2x2x0,8;Cable;;;;;6,0;;;;4;RD,BU,WH,YE;4044774747248
+Lapp J-Y(St)Y Lg 4x2x0,8 Indoor telecom cable grey;LAPP.1591503;Lapp;1591503;;;1;m;Telecom cable;;;J-Y(St)Y 4x2x0,8;Cable;;;;;8,5;;;;8;VDE 0815;4044774747330
+Lapp J-Y(St)Y Lg 6x2x0,8 Indoor telecom cable grey;LAPP.1591505;Lapp;1591505;;;1;m;Telecom cable;;;J-Y(St)Y 6x2x0,8;Cable;;;;;10,0;;;;12;VDE 0815;4044774747415
+Lapp J-Y(St)Y Lg 10x2x0,8 Indoor telecom cable grey;LAPP.1591507;Lapp;1591507;;;1;m;Telecom cable;;;J-Y(St)Y 10x2x0,8;Cable;;;;;12,0;;;;20;VDE 0815;4044774747484
+Lapp UNITRONIC BUS EIB KNX bus cable 2x2x0,8 PVC green;LAPP.2170240;Lapp;2170240;;;1;m;KNX bus cable;;;UNITRONIC BUS EIB 2x2x0,8;Cable;30V DC;;;;6,1;;;;4;RD,BK,WH,YE;4044773123449
+Lapp UNITRONIC BUS EIB H KNX bus cable 2x2x0,8 halogen-free LSZH green;LAPP.2170241;Lapp;2170241;;;1;m;KNX bus cable;;;UNITRONIC BUS EIB H 2x2x0,8;Cable;30V DC;;;;6,1;;;;4;RD,BK,WH,YE;4044773123425
+Lapp UNITRONIC BUS EIB COMBI KNX bus cable 2x2x0,8 + 3x1,5mm² green;LAPP.2170242;Lapp;2170242;;;1;m;KNX bus cable;;;UNITRONIC BUS EIB COMBI;Cable;300V AC;;;;11,4;;;;7;RD,BK,WH,YE,BN,BU,GNYE;4044773123418
 UNITRONIC LiYCY 2x0,25;LAPP.0034402;Lapp;0034402;;;1;m;;;;;Cable;500V;;;;4,5;;;;2;WH,BN;4044773038958
 UNITRONIC LiYCY 3x0,25;LAPP.0034403;Lapp;0034403;;;1;m;;;;;Cable;500V;;;;4,7;;;;3;WH,BN,GN;4044773038934
 UNITRONIC LiYCY 4x0,25;LAPP.0034404;Lapp;0034404;;;1;m;;;;;Cable;500V;;;;5,0;;;;4;WH,BN,GN,YE;4044773038910
@@ -360,21 +360,21 @@ UNITRONIC LiYCY 7x0,5;LAPP.0034607;Lapp;0034607;;;1;m;;;;;Cable;500V;;;;7,6;;;;7
 UNITRONIC LiYCY 12x0,5;LAPP.0034612;Lapp;0034612;;;1;m;;;;;Cable;500V;;;;9,6;;;;12;WH,BN,GN,YE,GY,PK,BU,RD,BK,VT,GYPK,RDBU;4044773036374
 UNITRONIC LiYCY 2x0,75;LAPP.0034702;Lapp;0034702;;;1;m;;;;;Cable;500V;;;;6,0;;;;2;WH,BN;4044773036091
 UNITRONIC LiYCY 4x0,75;LAPP.0034704;Lapp;0034704;;;1;m;;;;;Cable;500V;;;;7,0;;;;4;WH,BN,GN,YE;4044773036053
-NSGAFÖU 1,8/3kV 1x1,5 kurzschlussfest;LAPP.1600300;Lapp;1600300;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x1,5;Cable;1,8/3kV;;;;7,0;;;;1;BK;4044774649788
-NSGAFÖU 1,8/3kV 1x2,5 kurzschlussfest;LAPP.1600301;Lapp;1600301;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x2,5;Cable;1,8/3kV;;;;7,5;;;;1;BK;4044774649795
-NSGAFÖU 1,8/3kV 1x4 kurzschlussfest;LAPP.1600302;Lapp;1600302;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x4;Cable;1,8/3kV;;;;9,0;;;;1;BK;4044774650005
-NSGAFÖU 1,8/3kV 1x6 kurzschlussfest;LAPP.1600303;Lapp;1600303;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x6;Cable;1,8/3kV;;;;9,5;;;;1;BK;4044774650012
-NSGAFÖU 1,8/3kV 1x10 kurzschlussfest;LAPP.1600304;Lapp;1600304;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x10;Cable;1,8/3kV;;;;11,0;;;;1;BK;4044773090987
-NSGAFÖU 1,8/3kV 1x16 kurzschlussfest;LAPP.1600305;Lapp;1600305;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x16;Cable;1,8/3kV;;;;13,0;;;;1;BK;4044774650029
-NSGAFÖU 1,8/3kV 1x25 kurzschlussfest;LAPP.1600306;Lapp;1600306;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x25;Cable;1,8/3kV;;;;15,0;;;;1;BK;4044774650036
-NSGAFÖU 1,8/3kV 1x35 kurzschlussfest;LAPP.1600307;Lapp;1600307;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x35;Cable;1,8/3kV;;;;16,5;;;;1;BK;4044774650043
-NSGAFÖU 1,8/3kV 1x50 kurzschlussfest;LAPP.1600308;Lapp;1600308;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x50;Cable;1,8/3kV;;;;18,0;;;;1;BK;4044774650050
-NSGAFÖU 1,8/3kV 1x70 kurzschlussfest;LAPP.1600309;Lapp;1600309;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x70;Cable;1,8/3kV;;;;20,5;;;;1;BK;4044774650067
-NSGAFÖU 1,8/3kV 1x95 kurzschlussfest;LAPP.1600310;Lapp;1600310;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x95;Cable;1,8/3kV;;;;24,0;;;;1;BK;4044774650074
-NSGAFÖU 1,8/3kV 1x120 kurzschlussfest;LAPP.1600311;Lapp;1600311;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x120;Cable;1,8/3kV;;;;26,0;;;;1;BK;4044774650227
-NSGAFÖU 1,8/3kV 1x150 kurzschlussfest;LAPP.1600312;Lapp;1600312;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x150;Cable;1,8/3kV;;;;28,0;;;;1;BK;4044774650234
-NSGAFÖU 1,8/3kV 1x185 kurzschlussfest;LAPP.1600313;Lapp;1600313;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x185;Cable;1,8/3kV;;;;31,0;;;;1;BK;4044774650241
-NSGAFÖU 1,8/3kV 1x240 kurzschlussfest;LAPP.1600314;Lapp;1600314;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x240;Cable;1,8/3kV;;;;34,5;;;;1;BK;4044774650258
+NSGAFÖU 1,8/3kV 1x1,5 short-circuit-proof;LAPP.1600300;Lapp;1600300;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x1,5;Cable;1,8/3kV;;;;7,0;;;;1;BK;4044774649788
+NSGAFÖU 1,8/3kV 1x2,5 short-circuit-proof;LAPP.1600301;Lapp;1600301;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x2,5;Cable;1,8/3kV;;;;7,5;;;;1;BK;4044774649795
+NSGAFÖU 1,8/3kV 1x4 short-circuit-proof;LAPP.1600302;Lapp;1600302;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x4;Cable;1,8/3kV;;;;9,0;;;;1;BK;4044774650005
+NSGAFÖU 1,8/3kV 1x6 short-circuit-proof;LAPP.1600303;Lapp;1600303;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x6;Cable;1,8/3kV;;;;9,5;;;;1;BK;4044774650012
+NSGAFÖU 1,8/3kV 1x10 short-circuit-proof;LAPP.1600304;Lapp;1600304;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x10;Cable;1,8/3kV;;;;11,0;;;;1;BK;4044773090987
+NSGAFÖU 1,8/3kV 1x16 short-circuit-proof;LAPP.1600305;Lapp;1600305;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x16;Cable;1,8/3kV;;;;13,0;;;;1;BK;4044774650029
+NSGAFÖU 1,8/3kV 1x25 short-circuit-proof;LAPP.1600306;Lapp;1600306;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x25;Cable;1,8/3kV;;;;15,0;;;;1;BK;4044774650036
+NSGAFÖU 1,8/3kV 1x35 short-circuit-proof;LAPP.1600307;Lapp;1600307;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x35;Cable;1,8/3kV;;;;16,5;;;;1;BK;4044774650043
+NSGAFÖU 1,8/3kV 1x50 short-circuit-proof;LAPP.1600308;Lapp;1600308;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x50;Cable;1,8/3kV;;;;18,0;;;;1;BK;4044774650050
+NSGAFÖU 1,8/3kV 1x70 short-circuit-proof;LAPP.1600309;Lapp;1600309;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x70;Cable;1,8/3kV;;;;20,5;;;;1;BK;4044774650067
+NSGAFÖU 1,8/3kV 1x95 short-circuit-proof;LAPP.1600310;Lapp;1600310;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x95;Cable;1,8/3kV;;;;24,0;;;;1;BK;4044774650074
+NSGAFÖU 1,8/3kV 1x120 short-circuit-proof;LAPP.1600311;Lapp;1600311;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x120;Cable;1,8/3kV;;;;26,0;;;;1;BK;4044774650227
+NSGAFÖU 1,8/3kV 1x150 short-circuit-proof;LAPP.1600312;Lapp;1600312;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x150;Cable;1,8/3kV;;;;28,0;;;;1;BK;4044774650234
+NSGAFÖU 1,8/3kV 1x185 short-circuit-proof;LAPP.1600313;Lapp;1600313;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x185;Cable;1,8/3kV;;;;31,0;;;;1;BK;4044774650241
+NSGAFÖU 1,8/3kV 1x240 short-circuit-proof;LAPP.1600314;Lapp;1600314;;;1;m;Short-circuit-proof cable;;;NSGAFÖU 1x240;Cable;1,8/3kV;;;;34,5;;;;1;BK;4044774650258
 NYM-J 3x1,5;LAPP.16000003;Lapp;16000003;;;1;m;;;;;Cable;300/500V;;;;8,9;;;;3;BN,BU,GNYE;4044773100228
 NYM-J 3x2,5;LAPP.16000213;Lapp;16000213;;;1;m;;;;;Cable;300/500V;;;;10,1;;;;3;BN,BU,GNYE;4044773099140
 NYM-J 3x4;LAPP.16010223;Lapp;16010223;;;1;m;;;;;Cable;300/500V;;;;11,6;;;;3;BN,BU,GNYE;4044773088755
@@ -482,10 +482,10 @@ NYY-J 12x1,5;LAPP.1550006;Lapp;1550006;;;1;m;;;;;Cable;0,6/1kV;;;;19,0;;;;12;1,2
 ÖLFLEX CLASSIC 110 CY 12G1;LAPP.1135212;Lapp;1135212;;;1;m;;;;;Cable;300/500V;;;;13,3;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4044773097252
 ÖLFLEX CLASSIC 110 CY 12G1,5;LAPP.1135312;Lapp;1135312;;;1;m;;;;;Cable;300/500V;;;;14,8;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4044773096521
 ÖLFLEX CLASSIC 110 CY 16G1;LAPP.1135216;Lapp;1135216;;;1;m;;;;;Cable;300/500V;;;;14,8;;;;16;1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,GNYE;4044773097207
-Patchkabel RJ45 Cat.6A S/FTP 0,5m grau;TELEG.L00001A0079;Telegärtner;100007964;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4018359286026
-Patchkabel RJ45 Cat.6A S/FTP 1,0m grau;TELEG.L00001A0081;Telegärtner;100008035;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4018359378905
-Patchkabel RJ45 Cat.6A S/FTP 2,0m grau;TELEG.L00001A0083;Telegärtner;100008459;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;
-Patchkabel RJ45 Cat.6A S/FTP 3,0m grau;TELEG.L00001A0085;Telegärtner;100008465;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4018359286583
-Patchkabel RJ45 Cat.6A S/FTP 5,0m grau;TELEG.L00001A0087;Telegärtner;100008471;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;
-Patchkabel RJ45 Cat.6A S/FTP 7,5m grau;TELEG.L00001A0091;Telegärtner;100008826;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4018359286651
-Patchkabel RJ45 Cat.6A S/FTP 10,0m grau;TELEG.L00001A0093;Telegärtner;100008827;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4018359286668
+Patch cord RJ45 Cat.6A S/FTP 0,5m grey;TELEG.L00001A0079;Telegärtner;100007964;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4018359286026
+Patch cord RJ45 Cat.6A S/FTP 1,0m grey;TELEG.L00001A0081;Telegärtner;100008035;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4018359378905
+Patch cord RJ45 Cat.6A S/FTP 2,0m grey;TELEG.L00001A0083;Telegärtner;100008459;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;
+Patch cord RJ45 Cat.6A S/FTP 3,0m grey;TELEG.L00001A0085;Telegärtner;100008465;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4018359286583
+Patch cord RJ45 Cat.6A S/FTP 5,0m grey;TELEG.L00001A0087;Telegärtner;100008471;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;
+Patch cord RJ45 Cat.6A S/FTP 7,5m grey;TELEG.L00001A0091;Telegärtner;100008826;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4018359286651
+Patch cord RJ45 Cat.6A S/FTP 10,0m grey;TELEG.L00001A0093;Telegärtner;100008827;;;1;pcs;;;;RJ45 Cat.6A;Cable;;;;;6,2;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4018359286668

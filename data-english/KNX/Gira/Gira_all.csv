@@ -1,8 +1,8 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Gira 212200 KNX Spannungsversorgung 320mA mit Drossel REG;GIRA.212200;Gira;212200;;;1;pcs;KNX Spannungsversorgung;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;;4010337023227
-Gira 213000 KNX Spannungsversorgung 640mA mit Drossel REG;GIRA.213000;Gira;213000;;;1;pcs;KNX Spannungsversorgung;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;;4010337023234
-Gira 216700 KNX IP-Router Secure 2TE REG;GIRA.216700;Gira;216700;;;1;pcs;KNX IP-Router;;;216700;KNX;30V DC;;;;36;90;65;;;;4010337084440
-Gira 502800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Standard 16A REG;GIRA.502800;Gira;502800;;;1;pcs;KNX Schaltaktor;;;502800;KNX;230V AC;16A;;;144;90;65;;;;4010337061076
-Gira 503800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Komfort 16A REG;GIRA.503800;Gira;503800;;;1;pcs;KNX Schaltaktor;;;503800;KNX;230V AC;16A;;;144;90;65;;;;4010337060994
-Gira 217400 KNX Universal-Dimmaktor 4-fach 4x250W REG;GIRA.217400;Gira;217400;;;1;pcs;KNX Dimmaktor;;;217400;KNX;230V AC;;;;144;90;65;;;;4010337082224
+Gira 212200 KNX Power supply 320mA with Drossel REG;GIRA.212200;Gira;212200;;;1;pcs;KNX power supply;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;;4010337023227
+Gira 213000 KNX Power supply 640mA with Drossel REG;GIRA.213000;Gira;213000;;;1;pcs;KNX power supply;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;;4010337023234
+Gira 216700 KNX IP-Router Secure 2 mod. REG;GIRA.216700;Gira;216700;;;1;pcs;KNX IP router;;;216700;KNX;30V DC;;;;36;90;65;;;;4010337084440
+Gira 502800 KNX Switch actuator 16-way / Blind actuator 8-way Standard 16A REG;GIRA.502800;Gira;502800;;;1;pcs;KNX switch actuator;;;502800;KNX;230V AC;16A;;;144;90;65;;;;4010337061076
+Gira 503800 KNX Switch actuator 16-way / Blind actuator 8-way Komfort 16A REG;GIRA.503800;Gira;503800;;;1;pcs;KNX switch actuator;;;503800;KNX;230V AC;16A;;;144;90;65;;;;4010337060994
+Gira 217400 KNX Universal-Dimming actuator 4-way 4x250W REG;GIRA.217400;Gira;217400;;;1;pcs;KNX dimming actuator;;;217400;KNX;230V AC;;;;144;90;65;;;;4010337082224

@@ -1,44 +1,44 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Abschluss- und Zwischenplatte, Serie 2000 (2-Leiter), 0,7 mm, grau;WAGO.2000-1291;Wago;2000-1291;;Wago;1;pcs;;;;2000-1291;Terminals;;;;;0,7;48,5;33;;;;4045454711344
-Abschluss- und Zwischenplatte, Serie 2001 (2-Leiter), 0,8 mm, grau;WAGO.2001-1291;Wago;2001-1291;;Wago;1;pcs;;;;2001-1291;Terminals;;;;;0,8;48,5;33;;;;
-Abschluss- und Zwischenplatte, Serie 2002 (2-Leiter), 0,8 mm, grau;WAGO.2002-1291;Wago;2002-1291;;Wago;1;pcs;;;;2002-1291;Terminals;;;;;0,8;48,5;33;;;;4055143234085
-Abschluss- und Zwischenplatte, Serie 2002 (3-Leiter), 0,8 mm, grau;WAGO.2002-1391;Wago;2002-1391;;Wago;1;pcs;;;;2002-1391;Terminals;;;;;0,8;59,2;33;;;;4055143234214
-Abschluss- und Zwischenplatte, Serie 2002 (4-Leiter), 0,8 mm, grau;WAGO.2002-1491;Wago;2002-1491;;Wago;1;pcs;;;;2002-1491;Terminals;;;;;0,8;69,9;33;;;;4055143234238
-Abschluss- und Zwischenplatte, Serie 2002 (Trenn-/Sicherungsklemmen), 1 mm, grau;WAGO.2002-1691;Wago;2002-1691;;Wago;1;pcs;;;;2002-1691;Terminals;;;;;1;66,1;33;;;;4045454343224
-Abschluss- und Zwischenplatte, Serie 2002 (Doppelstockklemmen), 0,8 mm, grau;WAGO.2002-2291;Wago;2002-2291;;Wago;1;pcs;;;;2002-2291;Terminals;;;;;0,8;69,7;51,7;;;;4044918691161
-Abschluss- und Zwischenplatte, Serie 2002 (Dreistockklemmen), 0,8 mm, grau;WAGO.2002-3291;Wago;2002-3291;;Wago;1;pcs;;;;2002-3291;Terminals;;;;;0,8;93,3;69,5;;;;4044918691239
-Abschluss- und Zwischenplatte, Serie 2003 (Installationsetagenklemmen), 0,8 mm, orange;WAGO.2003-7692;Wago;2003-7692;;Wago;1;pcs;;;;2003-7692;Terminals;;;;;0,8;96;42,3;;;;4044918925648
-Abschluss- und Zwischenplatte, Serie 2004 (2-Leiter), 1 mm, grau;WAGO.2004-1291;Wago;2004-1291;;Wago;1;pcs;;;;2004-1291;Terminals;;;;;1;52,3;33;;;;4017332071376
-Abschluss- und Zwischenplatte, Serie 2004 (3-Leiter), 1 mm, grau;WAGO.2004-1391;Wago;2004-1391;;Wago;1;pcs;;;;2004-1391;Terminals;;;;;1;65,5;33;;;;4044918161787
-Abschluss- und Zwischenplatte, Serie 2004 (4-Leiter), 1 mm, grau;WAGO.2004-1491;Wago;2004-1491;;Wago;1;pcs;;;;2004-1491;Terminals;;;;;1;78,7;33;;;;4044918332347
-Abschluss- und Zwischenplatte, Serie 2005 (Installationsetagenklemmen), 1 mm, orange;WAGO.2005-7692;Wago;2005-7692;;Wago;1;pcs;;;;2005-7692;Terminals;;;;;1;123,9;41,7;;;;4045454448172
-Abschluss- und Zwischenplatte, Serie 2006 (2-Leiter), 1 mm, grau;WAGO.2006-1291;Wago;2006-1291;;Wago;1;pcs;;;;2006-1291;Terminals;;;;;1;57,4;33;;;;4017332072595
-Abschluss- und Zwischenplatte, Serie 2006 (3-Leiter), 1 mm, grau;WAGO.2006-1391;Wago;2006-1391;;Wago;1;pcs;;;;2006-1391;Terminals;;;;;1;73,3;33;;;;4017332073318
-Abschluss- und Zwischenplatte, Serie 2010 (2-Leiter), 1 mm, grau;WAGO.2010-1291;Wago;2010-1291;;Wago;1;pcs;;;;2010-1291;Terminals;;;;;1;67,8;36,9;;;;4044918144148
-Abschluss- und Zwischenplatte, Serie 2010 (3-Leiter), 1 mm, grau;WAGO.2010-1391;Wago;2010-1391;;Wago;1;pcs;;;;2010-1391;Terminals;;;;;1;89;36,9;;;;4044918271752
-Abschluss- und Zwischenplatte, Serie 2016 (2-Leiter), 1 mm, grau;WAGO.2016-1291;Wago;2016-1291;;Wago;1;pcs;;;;2016-1291;Terminals;;;;;1;69,8;36,9;;;;4044918121835
-Abschluss- und Zwischenplatte, Serie 2016 (3-Leiter), 1 mm, grau;WAGO.2016-1391;Wago;2016-1391;;Wago;1;pcs;;;;2016-1391;Terminals;;;;;1;91,8;36,9;;;;4044918121859
-Kammbrücker 2-fach, Serie 2000 (1 mm²), isoliert, lichtgrau;WAGO.2000-402;Wago;2000-402;;Wago;1;pcs;;;;2000-402;Terminals;800 V;13,5 A;;;;;;;;;4055143692441
-Kammbrücker 2-fach, Serie 2001 (1,5 mm²), isoliert, lichtgrau;WAGO.2001-402;Wago;2001-402;;Wago;1;pcs;;;;2001-402;Terminals;800 V;18 A;;;;;;;;;4055143698412
-Kammbrücker 2-fach, Serie 2002 (2,5 mm²), isoliert, lichtgrau;WAGO.2002-402;Wago;2002-402;;Wago;1;pcs;;;;2002-402;Terminals;800 V;25 A;;;;;;;;;4055143687171
-Kammbrücker 3-fach, Serie 2002 (2,5 mm²), isoliert, lichtgrau;WAGO.2002-403;Wago;2002-403;;Wago;1;pcs;;;;2002-403;Terminals;800 V;25 A;;;;;;;;;4055143687331
-Kammbrücker 4-fach, Serie 2002 (2,5 mm²), isoliert, lichtgrau;WAGO.2002-404;Wago;2002-404;;Wago;1;pcs;;;;2002-404;Terminals;800 V;25 A;;;;;;;;;4055143687362
-Kammbrücker 5-fach, Serie 2002 (2,5 mm²), isoliert, lichtgrau;WAGO.2002-405;Wago;2002-405;;Wago;1;pcs;;;;2002-405;Terminals;800 V;25 A;;;;;;;;;4055143687393
-Kammbrücker 10-fach, Serie 2002 (2,5 mm²), isoliert, lichtgrau;WAGO.2002-410;Wago;2002-410;;Wago;1;pcs;;;;2002-410;Terminals;800 V;25 A;;;;;;;;;4055143690386
-Kammbrücker 2-fach, Serie 2004 (4 mm²), isoliert, lichtgrau;WAGO.2004-402;Wago;2004-402;;Wago;1;pcs;;;;2004-402;Terminals;800 V;32 A;;;;;;;;;4055143700153
-Kammbrücker 3-fach, Serie 2004 (4 mm²), isoliert, lichtgrau;WAGO.2004-403;Wago;2004-403;;Wago;1;pcs;;;;2004-403;Terminals;800 V;32 A;;;;;;;;;4055143699761
-Kammbrücker 4-fach, Serie 2004 (4 mm²), isoliert, lichtgrau;WAGO.2004-404;Wago;2004-404;;Wago;1;pcs;;;;2004-404;Terminals;800 V;32 A;;;;;;;;;4055143699846
-Kammbrücker 5-fach, Serie 2004 (4 mm²), isoliert, lichtgrau;WAGO.2004-405;Wago;2004-405;;Wago;1;pcs;;;;2004-405;Terminals;800 V;32 A;;;;;;;;;4055143699891
-Kammbrücker 10-fach, Serie 2004 (4 mm²), isoliert, lichtgrau;WAGO.2004-410;Wago;2004-410;;Wago;1;pcs;;;;2004-410;Terminals;800 V;32 A;;;;;;;;;4055143700634
-Kammbrücker 2-fach, Serie 2006 (6 mm²), isoliert, lichtgrau;WAGO.2006-402;Wago;2006-402;;Wago;1;pcs;;;;2006-402;Terminals;800 V;41 A;;;;;;;;;4055143701358
-Kammbrücker 3-fach, Serie 2006 (6 mm²), isoliert, lichtgrau;WAGO.2006-403;Wago;2006-403;;Wago;1;pcs;;;;2006-403;Terminals;800 V;41 A;;;;;;;;;4055143701372
-Kammbrücker 5-fach, Serie 2006 (6 mm²), isoliert, lichtgrau;WAGO.2006-405;Wago;2006-405;;Wago;1;pcs;;;;2006-405;Terminals;800 V;41 A;;;;;;;;;4055143701433
-Kammbrücker 2-fach, Serie 2010 (10 mm²), isoliert, lichtgrau;WAGO.2010-402;Wago;2010-402;;Wago;1;pcs;;;;2010-402;Terminals;800 V;57 A;;;;;;;;;4055143701938
-Kammbrücker 3-fach, Serie 2010 (10 mm²), isoliert, lichtgrau;WAGO.2010-403;Wago;2010-403;;Wago;1;pcs;;;;2010-403;Terminals;800 V;57 A;;;;;;;;;4055143701952
-Kammbrücker 5-fach, Serie 2010 (10 mm²), isoliert, lichtgrau;WAGO.2010-405;Wago;2010-405;;Wago;1;pcs;;;;2010-405;Terminals;800 V;57 A;;;;;;;;;4055143701990
-Kammbrücker 2-fach, Serie 2016 (16 mm²), isoliert, lichtgrau;WAGO.2016-402;Wago;2016-402;;Wago;1;pcs;;;;2016-402;Terminals;800 V;76 A;;;;;;;;;4055143702072
-Kammbrücker 3-fach, Serie 2016 (16 mm²), isoliert, lichtgrau;WAGO.2016-403;Wago;2016-403;;Wago;1;pcs;;;;2016-403;Terminals;800 V;76 A;;;;;;;;;4055143702096
-Kammbrücker 5-fach, Serie 2016 (16 mm²), isoliert, lichtgrau;WAGO.2016-405;Wago;2016-405;;Wago;1;pcs;;;;2016-405;Terminals;800 V;76 A;;;;;;;;;4055143702195
-Schraubenlose Endklammer für Tragschiene DIN 35, 6 mm breit, grau;WAGO.249-116;Wago;249-116;;Wago;1;pcs;;;;249-116;Terminals;;;;;6;35;30,5;;;;4017332270823
-Schraubenlose Endklammer für Tragschiene DIN 35, 10 mm breit, grau;WAGO.249-117;Wago;249-117;;Wago;1;pcs;;;;249-117;Terminals;;;;;10;35;30,5;;;;4017332270830
+Abschluss- and Zwischenplatte, Series 2000 (2-Leiter), 0,7 mm, grey;WAGO.2000-1291;Wago;2000-1291;;Wago;1;pcs;;;;2000-1291;Terminals;;;;;0,7;48,5;33;;;;4045454711344
+Abschluss- and Zwischenplatte, Series 2001 (2-Leiter), 0,8 mm, grey;WAGO.2001-1291;Wago;2001-1291;;Wago;1;pcs;;;;2001-1291;Terminals;;;;;0,8;48,5;33;;;;
+Abschluss- and Zwischenplatte, Series 2002 (2-Leiter), 0,8 mm, grey;WAGO.2002-1291;Wago;2002-1291;;Wago;1;pcs;;;;2002-1291;Terminals;;;;;0,8;48,5;33;;;;4055143234085
+Abschluss- and Zwischenplatte, Series 2002 (3-Leiter), 0,8 mm, grey;WAGO.2002-1391;Wago;2002-1391;;Wago;1;pcs;;;;2002-1391;Terminals;;;;;0,8;59,2;33;;;;4055143234214
+Abschluss- and Zwischenplatte, Series 2002 (4-Leiter), 0,8 mm, grey;WAGO.2002-1491;Wago;2002-1491;;Wago;1;pcs;;;;2002-1491;Terminals;;;;;0,8;69,9;33;;;;4055143234238
+Abschluss- and Zwischenplatte, Series 2002 (Trenn-/Sicherungsklemmen), 1 mm, grey;WAGO.2002-1691;Wago;2002-1691;;Wago;1;pcs;;;;2002-1691;Terminals;;;;;1;66,1;33;;;;4045454343224
+Abschluss- and Zwischenplatte, Series 2002 (Doppelstockklemmen), 0,8 mm, grey;WAGO.2002-2291;Wago;2002-2291;;Wago;1;pcs;;;;2002-2291;Terminals;;;;;0,8;69,7;51,7;;;;4044918691161
+Abschluss- and Zwischenplatte, Series 2002 (Dreistockklemmen), 0,8 mm, grey;WAGO.2002-3291;Wago;2002-3291;;Wago;1;pcs;;;;2002-3291;Terminals;;;;;0,8;93,3;69,5;;;;4044918691239
+Abschluss- and Zwischenplatte, Series 2003 (Installationsetagenklemmen), 0,8 mm, orange;WAGO.2003-7692;Wago;2003-7692;;Wago;1;pcs;;;;2003-7692;Terminals;;;;;0,8;96;42,3;;;;4044918925648
+Abschluss- and Zwischenplatte, Series 2004 (2-Leiter), 1 mm, grey;WAGO.2004-1291;Wago;2004-1291;;Wago;1;pcs;;;;2004-1291;Terminals;;;;;1;52,3;33;;;;4017332071376
+Abschluss- and Zwischenplatte, Series 2004 (3-Leiter), 1 mm, grey;WAGO.2004-1391;Wago;2004-1391;;Wago;1;pcs;;;;2004-1391;Terminals;;;;;1;65,5;33;;;;4044918161787
+Abschluss- and Zwischenplatte, Series 2004 (4-Leiter), 1 mm, grey;WAGO.2004-1491;Wago;2004-1491;;Wago;1;pcs;;;;2004-1491;Terminals;;;;;1;78,7;33;;;;4044918332347
+Abschluss- and Zwischenplatte, Series 2005 (Installationsetagenklemmen), 1 mm, orange;WAGO.2005-7692;Wago;2005-7692;;Wago;1;pcs;;;;2005-7692;Terminals;;;;;1;123,9;41,7;;;;4045454448172
+Abschluss- and Zwischenplatte, Series 2006 (2-Leiter), 1 mm, grey;WAGO.2006-1291;Wago;2006-1291;;Wago;1;pcs;;;;2006-1291;Terminals;;;;;1;57,4;33;;;;4017332072595
+Abschluss- and Zwischenplatte, Series 2006 (3-Leiter), 1 mm, grey;WAGO.2006-1391;Wago;2006-1391;;Wago;1;pcs;;;;2006-1391;Terminals;;;;;1;73,3;33;;;;4017332073318
+Abschluss- and Zwischenplatte, Series 2010 (2-Leiter), 1 mm, grey;WAGO.2010-1291;Wago;2010-1291;;Wago;1;pcs;;;;2010-1291;Terminals;;;;;1;67,8;36,9;;;;4044918144148
+Abschluss- and Zwischenplatte, Series 2010 (3-Leiter), 1 mm, grey;WAGO.2010-1391;Wago;2010-1391;;Wago;1;pcs;;;;2010-1391;Terminals;;;;;1;89;36,9;;;;4044918271752
+Abschluss- and Zwischenplatte, Series 2016 (2-Leiter), 1 mm, grey;WAGO.2016-1291;Wago;2016-1291;;Wago;1;pcs;;;;2016-1291;Terminals;;;;;1;69,8;36,9;;;;4044918121835
+Abschluss- and Zwischenplatte, Series 2016 (3-Leiter), 1 mm, grey;WAGO.2016-1391;Wago;2016-1391;;Wago;1;pcs;;;;2016-1391;Terminals;;;;;1;91,8;36,9;;;;4044918121859
+Jumper bar 2-way, Series 2000 (1 mm²), isoliert, light grey;WAGO.2000-402;Wago;2000-402;;Wago;1;pcs;;;;2000-402;Terminals;800 V;13,5 A;;;;;;;;;4055143692441
+Jumper bar 2-way, Series 2001 (1,5 mm²), isoliert, light grey;WAGO.2001-402;Wago;2001-402;;Wago;1;pcs;;;;2001-402;Terminals;800 V;18 A;;;;;;;;;4055143698412
+Jumper bar 2-way, Series 2002 (2,5 mm²), isoliert, light grey;WAGO.2002-402;Wago;2002-402;;Wago;1;pcs;;;;2002-402;Terminals;800 V;25 A;;;;;;;;;4055143687171
+Jumper bar 3-way, Series 2002 (2,5 mm²), isoliert, light grey;WAGO.2002-403;Wago;2002-403;;Wago;1;pcs;;;;2002-403;Terminals;800 V;25 A;;;;;;;;;4055143687331
+Jumper bar 4-way, Series 2002 (2,5 mm²), isoliert, light grey;WAGO.2002-404;Wago;2002-404;;Wago;1;pcs;;;;2002-404;Terminals;800 V;25 A;;;;;;;;;4055143687362
+Jumper bar 5-way, Series 2002 (2,5 mm²), isoliert, light grey;WAGO.2002-405;Wago;2002-405;;Wago;1;pcs;;;;2002-405;Terminals;800 V;25 A;;;;;;;;;4055143687393
+Jumper bar 10-way, Series 2002 (2,5 mm²), isoliert, light grey;WAGO.2002-410;Wago;2002-410;;Wago;1;pcs;;;;2002-410;Terminals;800 V;25 A;;;;;;;;;4055143690386
+Jumper bar 2-way, Series 2004 (4 mm²), isoliert, light grey;WAGO.2004-402;Wago;2004-402;;Wago;1;pcs;;;;2004-402;Terminals;800 V;32 A;;;;;;;;;4055143700153
+Jumper bar 3-way, Series 2004 (4 mm²), isoliert, light grey;WAGO.2004-403;Wago;2004-403;;Wago;1;pcs;;;;2004-403;Terminals;800 V;32 A;;;;;;;;;4055143699761
+Jumper bar 4-way, Series 2004 (4 mm²), isoliert, light grey;WAGO.2004-404;Wago;2004-404;;Wago;1;pcs;;;;2004-404;Terminals;800 V;32 A;;;;;;;;;4055143699846
+Jumper bar 5-way, Series 2004 (4 mm²), isoliert, light grey;WAGO.2004-405;Wago;2004-405;;Wago;1;pcs;;;;2004-405;Terminals;800 V;32 A;;;;;;;;;4055143699891
+Jumper bar 10-way, Series 2004 (4 mm²), isoliert, light grey;WAGO.2004-410;Wago;2004-410;;Wago;1;pcs;;;;2004-410;Terminals;800 V;32 A;;;;;;;;;4055143700634
+Jumper bar 2-way, Series 2006 (6 mm²), isoliert, light grey;WAGO.2006-402;Wago;2006-402;;Wago;1;pcs;;;;2006-402;Terminals;800 V;41 A;;;;;;;;;4055143701358
+Jumper bar 3-way, Series 2006 (6 mm²), isoliert, light grey;WAGO.2006-403;Wago;2006-403;;Wago;1;pcs;;;;2006-403;Terminals;800 V;41 A;;;;;;;;;4055143701372
+Jumper bar 5-way, Series 2006 (6 mm²), isoliert, light grey;WAGO.2006-405;Wago;2006-405;;Wago;1;pcs;;;;2006-405;Terminals;800 V;41 A;;;;;;;;;4055143701433
+Jumper bar 2-way, Series 2010 (10 mm²), isoliert, light grey;WAGO.2010-402;Wago;2010-402;;Wago;1;pcs;;;;2010-402;Terminals;800 V;57 A;;;;;;;;;4055143701938
+Jumper bar 3-way, Series 2010 (10 mm²), isoliert, light grey;WAGO.2010-403;Wago;2010-403;;Wago;1;pcs;;;;2010-403;Terminals;800 V;57 A;;;;;;;;;4055143701952
+Jumper bar 5-way, Series 2010 (10 mm²), isoliert, light grey;WAGO.2010-405;Wago;2010-405;;Wago;1;pcs;;;;2010-405;Terminals;800 V;57 A;;;;;;;;;4055143701990
+Jumper bar 2-way, Series 2016 (16 mm²), isoliert, light grey;WAGO.2016-402;Wago;2016-402;;Wago;1;pcs;;;;2016-402;Terminals;800 V;76 A;;;;;;;;;4055143702072
+Jumper bar 3-way, Series 2016 (16 mm²), isoliert, light grey;WAGO.2016-403;Wago;2016-403;;Wago;1;pcs;;;;2016-403;Terminals;800 V;76 A;;;;;;;;;4055143702096
+Jumper bar 5-way, Series 2016 (16 mm²), isoliert, light grey;WAGO.2016-405;Wago;2016-405;;Wago;1;pcs;;;;2016-405;Terminals;800 V;76 A;;;;;;;;;4055143702195
+Schraubenlose End stop for Tragschiene DIN 35, 6 mm breit, grey;WAGO.249-116;Wago;249-116;;Wago;1;pcs;;;;249-116;Terminals;;;;;6;35;30,5;;;;4017332270823
+Schraubenlose End stop for Tragschiene DIN 35, 10 mm breit, grey;WAGO.249-117;Wago;249-117;;Wago;1;pcs;;;;249-117;Terminals;;;;;10;35;30,5;;;;4017332270830
