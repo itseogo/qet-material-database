@@ -1,0 +1,120 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+ABB Terra AC W11-G5-R-0 Wallbox 11kW 5m Type 2 cable RFID WLAN/LAN/BT;ABB.6AGC082156;ABB;6AGC082156;;;1;pcs;EV Wallbox;;;Terra AC W11-G5-R-0;E-Mobility;400V AC;16A;;;;;;;;;8719874450942
+ABB Terra AC W11-G5-R-C-0 Wallbox 11kW 5m Type 2 cable RFID 4G/WLAN/LAN/BT;ABB.6AGC105909;ABB;6AGC105909;;;1;pcs;EV Wallbox;;;Terra AC W11-G5-R-C-0;E-Mobility;400V AC;16A;;;;;;;;;8719874452892
+ABB Terra AC W22-G5-R-0 Wallbox 22kW 5m Type 2 cable RFID WLAN/LAN/BT;ABB.6AGC082158;ABB;6AGC082158;;;1;pcs;EV Wallbox;;;Terra AC W22-G5-R-0;E-Mobility;400V AC;32A;;;;;;;;;8719874452052
+ABB Terra AC W22-G5-R-C-0 Wallbox 22kW 5m Type 2 cable RFID 4G/WLAN/LAN/BT;ABB.6AGC082157;ABB;6AGC082157;;;1;pcs;EV Wallbox;;;Terra AC W22-G5-R-C-0;E-Mobility;400V AC;32A;;;;;;;;;8719874450959
+ABB Striebel & John ZKH5 Main line branch terminal 5-pole 25/16mm² fingersicher;ABB.ZKH5;ABB;2CPX054070R9999;;;1;pcs;Main line branch terminal;;;ZKH5;Terminals;400V AC;80A;;;;;;;;;4011617540700
+ABB Striebel & John ZHK355 Main line branch terminal 5-pole 35/25mm² 100A fingersicher;ABB.ZHK355;ABB;2CPX054370R9999;;;1;pcs;Main line branch terminal;;;ZHK355;Terminals;400V AC;100A;;;;;;;;;4011617543701
+ABB SV/S 30.640.5.1 KNX Power supply 640mA Diagnose 4 mod. REG;ABB.2CDG110146R0011;ABB;2CDG110146R0011;;;1;pcs;KNX power supply;;;SV/S 30.640.5.1;KNX;230V AC;0,64A;;;72;90;64.5;;;;4016779866699
+ABB IPS/S 3.1.1 KNX IP-Schnittstelle 2 mod. REG;ABB.2CDG110177R0011;ABB;2CDG110177R0011;;;1;pcs;KNX IP interface;;;IPS/S 3.1.1;KNX;30V DC;;;;36;90;64.5;;;;4016779906517
+ABB SA/S 8.16.2.2 KNX Switch actuator 8-way 16A REG;ABB.2CDG110263R0011;ABB;2CDG110263R0011;;;1;pcs;KNX switch actuator;;;SA/S 8.16.2.2;KNX;230V AC;16A;;;144;90;64.5;;;;4016779066679
+ABB JRA/S 4.230.5.1 KNX Blind actuator 4-way 230V AC REG;ABB.2CDG110125R0011;ABB;2CDG110125R0011;;;1;pcs;KNX blind actuator;;;JRA/S 4.230.5.1;KNX;230V AC;;;;72;90;64.5;;;;4016779698443
+ABB UD/S 4.210.2.1 KNX Universal-Dimming actuator 4-way 4x210W REG;ABB.2CKA006197A0047;ABB;2CKA006197A0047;;;1;pcs;KNX dimming actuator;;;UD/S 4.210.2.1;KNX;230V AC;;;;144;90;64.5;;;;4011395251867
+ABB Striebel & John ComfortLine A Wandschrank 1-field 1100x300x215mm IP44 SKII;ABB.2CPX052030R9999;ABB;2CPX052030R9999;;;1;pcs;Meter cabinet;;;A17;Mechanics;;;;;300;1100;215;;;;4011617520306
+ABB Striebel & John ComfortLine A Wandschrank 2-field 1100x550x215mm IP44 SKII;ABB.2CPX052031R9999;ABB;2CPX052031R9999;;;1;pcs;Meter cabinet;;;A27;Mechanics;;;;;550;1100;215;;;;4011617520313
+ABB Striebel & John ComfortLine A Wandschrank 3-field 1100x800x215mm IP44 SKII;ABB.2CPX052032R9999;ABB;2CPX052032R9999;;;1;pcs;Meter cabinet;;;A37;Mechanics;;;;;800;1100;215;;;;4011617520320
+ABB Striebel & John ComfortLine A Wandschrank 4-field 1100x1050x215mm IP44 SKII;ABB.2CPX052033R9999;ABB;2CPX052033R9999;;;1;pcs;Meter cabinet;;;A47;Mechanics;;;;;1050;1100;215;;;;4011617520337
+ABB Striebel & John ComfortLine A Wandschrank 2-field 1400x550x215mm IP44 SKII;ABB.2CPX052041R9999;ABB;2CPX052041R9999;;;1;pcs;Meter cabinet;;;A29;Mechanics;;;;;550;1400;215;;;;4011617520412
+ABB Striebel & John ComfortLine A Wandschrank 3-field 1400x800x215mm IP44 SKII;ABB.2CPX052042R9999;ABB;2CPX052042R9999;;;1;pcs;Meter cabinet;;;A39;Mechanics;;;;;800;1400;215;;;;4011617520429
+ABB Striebel & John ComfortLine A Wandschrank 4-field 1400x1050x215mm IP44 SKII;ABB.2CPX052043R9999;ABB;2CPX052043R9999;;;1;pcs;Meter cabinet;;;A49;Mechanics;;;;;1050;1400;215;;;;4011617520436
+ABB Striebel & John UK600 Unterputz-Small distribution board 1-row 12PLE IP30 with door;ABB.2CPX077840R9999;ABB;2CPX077840R9999;;;1;pcs;Flush-mount distribution board;;;UK612E3;Mechanics;;;;;384;372;97;;;;4011617778400
+ABB Striebel & John UK600 Unterputz-Small distribution board 2-row 24PLE IP30 with door;ABB.2CPX077841R9999;ABB;2CPX077841R9999;;;1;pcs;Flush-mount distribution board;;;UK624E3;Mechanics;;;;;384;497;97;;;;4011617778417
+ABB Striebel & John UK600 Unterputz-Small distribution board 3-row 36PLE IP30 with door;ABB.2CPX077842R9999;ABB;2CPX077842R9999;;;1;pcs;Flush-mount distribution board;;;UK636E3;Mechanics;;;;;384;622;97;;;;4011617778424
+ABB Striebel & John UK600 Unterputz-Small distribution board 4-row 48PLE IP30 with door;ABB.2CPX077843R9999;ABB;2CPX077843R9999;;;1;pcs;Flush-mount distribution board;;;UK648E3;Mechanics;;;;;384;747;97;;;;4011617778431
+ABB Striebel & John UK600 Unterputz-Small distribution board 5-row 60PLE IP30 with door;ABB.2CPX077844R9999;ABB;2CPX077844R9999;;;1;pcs;Flush-mount distribution board;;;UK660E3;Mechanics;;;;;384;872;97;;;;4011617778448
+ABB E290-16-10/230 Impulse switch 16A 1NO 230V AC / 110V DC REG;ABB.E290-16-10-230;ABB;2TAZ312000R2011;;;1;pcs;Impulse switch;;;E290-16-10/230;Relays, contactors;230V AC;16A;;;;;;;;;7612270939602
+ABB E290-16-20/230 Impulse switch 16A 2NO 230V AC / 110V DC REG;ABB.E290-16-20-230;ABB;2TAZ312000R2012;;;1;pcs;Impulse switch;;;E290-16-20/230;Relays, contactors;230V AC;16A;;;;;;;;;7612270939725
+ABB E290-16-10/24 Impulse switch 16A 1NO 24V AC / 12V DC REG;ABB.E290-16-10-24;ABB;2TAZ312000R2041;;;1;pcs;Impulse switch;;;E290-16-10/24;Relays, contactors;24V AC;16A;;;;;;;;;7612270939572
+ABB CT-MFS.21NO Multifunction time relay 2CO 24-240V AC/DC;ABB.CT-MFS.21S;ABB;1SVR730010R0200;;;1;pcs;Time relay;;;CT-MFS.21S;Relays, contactors;24-240V AC/DC;;;;;;;;;;4016779851367
+ABB CT-ERD.12 Einschaltverzögertes Time relay 1CO 24-240V AC / 24-48V DC;ABB.CT-ERD.12;ABB;1SVR500100R0000;;;1;pcs;Time relay;;;CT-ERD.12;Relays, contactors;24-240V AC/DC;;;;;;;;;;4013614350658
+ABB CR-M024DC4L Steckbares Interface-Relais 4CO 24V DC with LED and test button;ABB.CR-M024DC4L;ABB;1SVR405613R1100;;;1;pcs;Coupling relay;;;CR-M024DC4L;Relays, contactors;24V DC;;;;;;;;;;4013614497728
+ABB CR-M230AC4L Steckbares Interface-Relais 4CO 230V AC with LED and test button;ABB.CR-M230AC4L;ABB;1SVR405613R3100;;;1;pcs;Coupling relay;;;CR-M230AC4L;Relays, contactors;230V AC;;;;;;;;;;4013614497766
+ABB CR-P024DC2 Steckbares Interface-Relais 2CO 24V DC 8A;ABB.CR-P024DC2;ABB;1SVR405601R1000;;;1;pcs;Coupling relay;;;CR-P024DC2;Relays, contactors;24V DC;8A;;;;;;;;;4013614498237
+ABB ESB20-20N-06 Installation contactor REG hum-free 20A 2NO Spule 230V AC/DC 1 mod.;ABB.1SBE121111R0620;ABB;1SBE121111R0620;;;1;pcs;Installation contactor;;;ESB20-20N-06;Relays, contactors;230V AC/DC;20A;;;18;85;65;;;;3471523007505
+ABB ESB25-40N-06 Installation contactor REG hum-free 25A 4NO Spule 230V AC/DC 2 mod.;ABB.1SAE231111R0640;ABB;1SAE231111R0640;;;1;pcs;Installation contactor;;;ESB25-40N-06;Relays, contactors;230V AC/DC;25A;;;36;85;65;;;;4013614517952
+ABB ESB25-40N-01 Installation contactor REG hum-free 25A 4NO Spule 24V AC/DC 2 mod.;ABB.1SAE231111R0140;ABB;1SAE231111R0140;;;1;pcs;Installation contactor;;;ESB25-40N-01;Relays, contactors;24V AC/DC;25A;;;36;85;65;;;;4013614517679
+ABB ESB40-40N-06 Installation contactor REG hum-free 40A 4NO Spule 230V AC/DC 3 mod.;ABB.1SAE341111R0640;ABB;1SAE341111R0640;;;1;pcs;Installation contactor;;;ESB40-40N-06;Relays, contactors;230V AC/DC;40A;;;54;85;65;;;;4013614518515
+ABB ESB63-40N-06 Installation contactor REG hum-free 63A 4NO Spule 230V AC/DC 3 mod.;ABB.1SAE661111R0640;ABB;1SAE661111R0640;;;1;pcs;Installation contactor;;;ESB63-40N-06;Relays, contactors;230V AC/DC;63A;;;54;85;65;;;;4013614533228
+ABB AF09-30-10-13 Power contactor 3-pole 4kW AC-3 1NO 100-250V AC/DC;ABB.AF09-30-10-13;ABB;1SBL137001R1310;;;1;pcs;Contactor;;;AF09-30-10-13;Relays, contactors;100-250V AC/DC;9A;;;;;;;;;3471523110038
+ABB AF12-30-10-13 Power contactor 3-pole 5,5kW AC-3 1NO 100-250V AC/DC;ABB.AF12-30-10-13;ABB;1SBL157001R1310;;;1;pcs;Contactor;;;AF12-30-10-13;Relays, contactors;100-250V AC/DC;12A;;;;;;;;;3471523110335
+ABB AF16-30-10-13 Power contactor 3-pole 7,5kW AC-3 1NO 100-250V AC/DC;ABB.AF16-30-10-13;ABB;1SBL177001R1310;;;1;pcs;Contactor;;;AF16-30-10-13;Relays, contactors;100-250V AC/DC;16A;;;;;;;;;3471523110632
+ABB AF26-30-00-13 Power contactor 3-pole 11kW AC-3 100-250V AC/DC;ABB.AF26-30-00-13;ABB;1SBL237001R1300;;;1;pcs;Contactor;;;AF26-30-00-13;Relays, contactors;100-250V AC/DC;26A;;;;;;;;;3471523110939
+ABB AF30-30-00-13 Power contactor 3-pole 15kW AC-3 100-250V AC/DC;ABB.AF30-30-00-13;ABB;1SBL277001R1300;;;1;pcs;Contactor;;;AF30-30-00-13;Relays, contactors;100-250V AC/DC;30A;;;;;;;;;3471523111233
+ABB AF38-30-00-13 Power contactor 3-pole 18,5kW AC-3 100-250V AC/DC;ABB.AF38-30-00-13;ABB;1SBL297001R1300;;;1;pcs;Contactor;;;AF38-30-00-13;Relays, contactors;100-250V AC/DC;38A;;;;;;;;;3471523111530
+ABB AF40-30-00-13 Power contactor 3-pole 18,5kW AC-3 100-250V AC/DC;ABB.AF40-30-00-13;ABB;1SBL347001R1300;;;1;pcs;Contactor;;;AF40-30-00-13;Relays, contactors;100-250V AC/DC;40A;;;;;;;;;3471523132030
+ABB AF52-30-00-13 Power contactor 3-pole 22kW AC-3 100-250V AC/DC;ABB.AF52-30-00-13;ABB;1SBL367001R1300;;;1;pcs;Contactor;;;AF52-30-00-13;Relays, contactors;100-250V AC/DC;52A;;;;;;;;;3471523132337
+ABB AF65-30-00-13 Power contactor 3-pole 30kW AC-3 100-250V AC/DC;ABB.AF65-30-00-13;ABB;1SBL387001R1300;;;1;pcs;Contactor;;;AF65-30-00-13;Relays, contactors;100-250V AC/DC;65A;;;;;;;;;3471523132634
+ABB ILTS-E3D0 D02 Neozed Fuse switch-disconnector REG 3-pole 63A DIN rail;ABB.2CDE103001R1901;ABB;2CDE103001R1901;;;1;pcs;D02 fuse switch-disconnector;;;ILTS-E3D0;Protection devices;400V AC;63A;;;81;85;70;;;;4016779653497
+ABB ILTS-E3+N D02 Neozed Fuse switch-disconnector REG 3-pole+N 63A DIN rail;ABB.2CDE103101R1901;ABB;2CDE103101R1901;;;1;pcs;D02 fuse switch-disconnector;;;ILTS-E3+N;Protection devices;400V AC;63A;;;108;85;70;;;;4016779653503
+ABB F202 A-40/0.03 Residual current circuit breaker (RCCB) Type A 2-pole 40A 30mA;ABB.2CSF202101R1400;ABB;2CSF202101R1400;;;1;pcs;RCCB;;;F202 A-40/0.03;Protection devices;230V AC;40A;;;35;85;69;;;;8012542782605
+ABB F204 A-40/0.03 Residual current circuit breaker (RCCB) Type A 4-pole 40A 30mA;ABB.2CSF204101R1400;ABB;2CSF204101R1400;;;1;pcs;RCCB;;;F204 A-40/0.03;Protection devices;400V AC;40A;;;70;85;69;;;;8012542783503
+ABB F204 A-63/0.03 Residual current circuit breaker (RCCB) Type A 4-pole 63A 30mA;ABB.2CSF204101R1630;ABB;2CSF204101R1630;;;1;pcs;RCCB;;;F204 A-63/0.03;Protection devices;400V AC;63A;;;70;85;69;;;;8012542783602
+ABB F204 A-40/0.3 Residual current circuit breaker (RCCB) Type A 4-pole 40A 300mA;ABB.2CSF204101R3400;ABB;2CSF204101R3400;;;1;pcs;RCCB;;;F204 A-40/0.3;Protection devices;400V AC;40A;;;70;85;69;;;;8012542783800
+ABB F204 A-63/0.3 Residual current circuit breaker (RCCB) Type A 4-pole 63A 300mA;ABB.2CSF204101R3630;ABB;2CSF204101R3630;;;1;pcs;RCCB;;;F204 A-63/0.3;Protection devices;400V AC;63A;;;70;85;69;;;;8012542783909
+ABB F204 A S-40/0.3 Residual current circuit breaker (RCCB) Type A selective 4-pole 40A 300mA;ABB.2CSF204201R3400;ABB;2CSF204201R3400;;;1;pcs;RCCB;;;F204 A S-40/0.3;Protection devices;400V AC;40A;;;70;85;69;;;;8012542784708
+ABB F204 A S-63/0.3 Residual current circuit breaker (RCCB) Type A selective 4-pole 63A 300mA;ABB.2CSF204201R3630;ABB;2CSF204201R3630;;;1;pcs;RCCB;;;F204 A S-63/0.3;Protection devices;400V AC;63A;;;70;85;69;;;;8012542784807
+ABB DS201 A-B10/0.03 RCBO Type A 1P+N B10 30mA 6kA 2 mod.;ABB.2CSR255180R1105;ABB;2CSR255180R1105;;;1;pcs;RCBO;;;DS201 A-B10/0.03;Protection devices;230V AC;10A;;;35;85;69;;;;8012542066118
+ABB DS201 A-B16/0.03 RCBO Type A 1P+N B16 30mA 6kA 2 mod.;ABB.2CSR255180R1165;ABB;2CSR255180R1165;;;1;pcs;RCBO;;;DS201 A-B16/0.03;Protection devices;230V AC;16A;;;35;85;69;;;;8012542058519
+ABB DS201 A-C16/0.03 RCBO Type A 1P+N C16 30mA 6kA 2 mod.;ABB.2CSR255180R1164;ABB;2CSR255180R1164;;;1;pcs;RCBO;;;DS201 A-C16/0.03;Protection devices;230V AC;16A;;;35;85;69;;;;8012542739319
+ABB SD203/32 Switch-disconnector Main switch REG 3-pole 32A 440V AC;ABB.2CDD283101R0032;ABB;2CDD283101R0032;;;1;pcs;Main switch DIN rail;;;SD203/32;Protection devices;440V AC;32A;;;52.5;88;69;;;;4016779904209
+ABB SD203/63 Switch-disconnector Main switch REG 3-pole 63A 440V AC;ABB.2CDD283101R0063;ABB;2CDD283101R0063;;;1;pcs;Main switch DIN rail;;;SD203/63;Protection devices;440V AC;63A;;;52.5;88;69;;;;4016779904230
+ABB SD204/63 Switch-disconnector Main switch REG 4-pole 63A 440V AC;ABB.2CDD284101R0063;ABB;2CDD284101R0063;;;1;pcs;Main switch DIN rail;;;SD204/63;Protection devices;440V AC;63A;;;70;88;69;;;;4016779904292
+ABB E203/80r Switch-disconnector Main switch REG 3-pole 80A 400V AC roter Griff;ABB.2CDE283001R0080;ABB;2CDE283001R0080;;;1;pcs;Main switch DIN rail;;;E203/80r;Protection devices;400V AC;80A;;;52.5;85;69;;;;4016779646109
+ABB E203/100r Switch-disconnector Main switch REG 3-pole 100A 400V AC roter Griff;ABB.2CDE283001R0100;ABB;2CDE283001R0100;;;1;pcs;Main switch DIN rail;;;E203/100r;Protection devices;400V AC;100A;;;52.5;85;69;;;;4016779646123
+ABB E203/125r Switch-disconnector Main switch REG 3-pole 125A 400V AC roter Griff;ABB.2CDE283001R0125;ABB;2CDE283001R0125;;;1;pcs;Main switch DIN rail;;;E203/125r;Protection devices;400V AC;125A;;;52.5;85;69;;;;4016779646147
+ABB SACE Tmax XT1B 160 TMD 100-1000 Molded case circuit breaker 3-pole 100A 18kA;ABB.1SDA066807R1;ABB;1SDA066807R1;;;1;pcs;Molded case circuit breaker (MCCB);;;XT1B 160 TMD 100;Protection devices;415V AC;100A;;;76.2;130;70;;;;8015644694487
+ABB SACE Tmax XT1B 160 TMD 160-1600 Molded case circuit breaker 3-pole 160A 18kA;ABB.1SDA066809R1;ABB;1SDA066809R1;;;1;pcs;Molded case circuit breaker (MCCB);;;XT1B 160 TMD 160;Protection devices;415V AC;160A;;;76.2;130;70;;;;8015644694494
+ABB SACE Tmax XT3N 250 TMD 250-2500 Molded case circuit breaker 3-pole 250A 36kA;ABB.1SDA068059R1;ABB;1SDA068059R1;;;1;pcs;Molded case circuit breaker (MCCB);;;XT3N 250 TMD 250;Protection devices;415V AC;250A;;;105;150;70;;;;8015644019303
+ABB OT16F4C Change-over switch manual 4-pole 16A I-0-II;ABB.OT16F4C;ABB;1SCA104831R1001;;;1;pcs;Change-over switch;;;OT16F4C;Protection devices;400V AC;16A;;;;;;;;;6417019389752
+ABB OT25F4C Change-over switch manual 4-pole 25A I-0-II;ABB.OT25F4C;ABB;1SCA104877R1001;;;1;pcs;Change-over switch;;;OT25F4C;Protection devices;400V AC;25A;;;;;;;;;6417019390208
+ABB OT40F4C Change-over switch manual 4-pole 40A I-0-II;ABB.OT40F4C;ABB;1SCA104934R1001;;;1;pcs;Change-over switch;;;OT40F4C;Protection devices;400V AC;40A;;;;;;;;;6417019390741
+ABB OT63F4C Change-over switch manual 4-pole 63A I-0-II;ABB.OT63F4C;ABB;1SCA105369R1001;;;1;pcs;Change-over switch;;;OT63F4C;Protection devices;400V AC;63A;;;;;;;;;6417019393131
+ABB OT80F4C Change-over switch manual 4-pole 80A I-0-II;ABB.OT80F4C;ABB;1SCA105418R1001;;;1;pcs;Change-over switch;;;OT80F4C;Protection devices;400V AC;80A;;;;;;;;;6417019393537
+ABB OT100F4C Change-over switch manual 4-pole 100A I-0-II;ABB.OT100F4C;ABB;1SCA105019R1001;;;1;pcs;Change-over switch;;;OT100F4C;Protection devices;400V AC;100A;;;;;;;;;6417019391502
+ABB OT125F4C Change-over switch manual 4-pole 125A I-0-II;ABB.OT125F4C;ABB;1SCA105054R1001;;;1;pcs;Change-over switch;;;OT125F4C;Protection devices;400V AC;125A;;;;;;;;;6417019391847
+Miniature circuit breaker S201-B6, 6A, 1p, B, 6kA;ABB.2CDS251001R0065;ABB;2CDS251001R0065;;ABB;1;pcs;;;;S201-B6;Protection devices;230/400 V;6 A;;;17,5;88;69;;;;4016779464901
+Miniature circuit breaker S201-B10, 10A, 1p, B, 6kA;ABB.2CDS251001R0105;ABB;2CDS251001R0105;;ABB;1;pcs;;;;S201-B10;Protection devices;230/400 V;10 A;;;17,5;88;69;;;;4016779463805
+Miniature circuit breaker S201-B16, 16A, 1p, B, 6kA;ABB.2CDS251001R0165;ABB;2CDS251001R0165;;ABB;1;pcs;;;;S201-B16;Protection devices;230/400 V;16 A;;;17,5;88;69;;;;4016779463904
+Miniature circuit breaker S201-B20, 20A, 1p, B, 6kA;ABB.2CDS251001R0205;ABB;2CDS251001R0205;;ABB;1;pcs;;;;S201-B20;Protection devices;230/400 V;20 A;;;17,5;88;69;;;;4016779465106
+Miniature circuit breaker S201-B25, 25A, 1p, B, 6kA;ABB.2CDS251001R0255;ABB;2CDS251001R0255;;ABB;1;pcs;;;;S201-B25;Protection devices;230/400 V;25 A;;;17,5;88;69;;;;4016779465205
+Miniature circuit breaker S201-B32, 32A, 1p, B, 6kA;ABB.2CDS251001R0325;ABB;2CDS251001R0325;;ABB;1;pcs;;;;S201-B32;Protection devices;230/400 V;32 A;;;17,5;88;69;;;;4016779465304
+Miniature circuit breaker S201-C6, 6A, 1p, C, 6kA;ABB.2CDS251001R0064;ABB;2CDS251001R0064;;ABB;1;pcs;;;;S201-C6;Protection devices;230/400 V;6 A;;;17,5;88;69;;;;4016779464000
+Miniature circuit breaker S201-C10, 10A, 1p, C, 6kA;ABB.2CDS251001R0104;ABB;2CDS251001R0104;;ABB;1;pcs;;;;S201-C10;Protection devices;230/400 V;10 A;;;17,5;88;69;;;;4016779464208
+Miniature circuit breaker S201-C16, 16A, 1p, C, 6kA;ABB.2CDS251001R0164;ABB;2CDS251001R0164;;ABB;1;pcs;;;;S201-C16;Protection devices;230/400 V;16 A;;;17,5;88;69;;;;4016779464406
+Miniature circuit breaker S201-C20, 20A, 1p, C, 6kA;ABB.2CDS251001R0204;ABB;2CDS251001R0204;;ABB;1;pcs;;;;S201-C20;Protection devices;230/400 V;20 A;;;17,5;88;69;;;;4016779464505
+Miniature circuit breaker S201-C25, 25A, 1p, C, 6kA;ABB.2CDS251001R0254;ABB;2CDS251001R0254;;ABB;1;pcs;;;;S201-C25;Protection devices;230/400 V;25 A;;;17,5;88;69;;;;4016779464604
+Miniature circuit breaker S201-C32, 32A, 1p, C, 6kA;ABB.2CDS251001R0324;ABB;2CDS251001R0324;;ABB;1;pcs;;;;S201-C32;Protection devices;230/400 V;32 A;;;17,5;88;69;;;;4016779464703
+Miniature circuit breaker S203-B16, 16A, 3p, B, 6kA;ABB.2CDS253001R0165;ABB;2CDS253001R0165;;ABB;1;pcs;;;;S203-B16;Protection devices;400 V;16 A;;;52,5;88;69;;;;4016779469005
+Miniature circuit breaker S203-B20, 20A, 3p, B, 6kA;ABB.2CDS253001R0205;ABB;2CDS253001R0205;;ABB;1;pcs;;;;S203-B20;Protection devices;400 V;20 A;;;52,5;88;69;;;;4016779469104
+Miniature circuit breaker S203-B25, 25A, 3p, B, 6kA;ABB.2CDS253001R0255;ABB;2CDS253001R0255;;ABB;1;pcs;;;;S203-B25;Protection devices;400 V;25 A;;;52,5;88;69;;;;4016779469203
+Miniature circuit breaker S203-B32, 32A, 3p, B, 6kA;ABB.2CDS253001R0325;ABB;2CDS253001R0325;;ABB;1;pcs;;;;S203-B32;Protection devices;400 V;32 A;;;52,5;88;69;;;;4016779469302
+Miniature circuit breaker S203-C6, 6A, 3p, C, 6kA;ABB.2CDS253001R0064;ABB;2CDS253001R0064;;ABB;1;pcs;;;;S203-C6;Protection devices;400 V;6 A;;;52,5;88;69;;;;4016779467506
+Miniature circuit breaker S203-C10, 10A, 3p, C, 6kA;ABB.2CDS253001R0104;ABB;2CDS253001R0104;;ABB;1;pcs;;;;S203-C10;Protection devices;400 V;10 A;;;52,5;88;69;;;;4016779467803
+Miniature circuit breaker S203-C16, 16A, 3p, C, 6kA;ABB.2CDS253001R0164;ABB;2CDS253001R0164;;ABB;1;pcs;;;;S203-C16;Protection devices;400 V;16 A;;;52,5;88;69;;;;4016779468008
+Miniature circuit breaker S203-C20, 20A, 3p, C, 6kA;ABB.2CDS253001R0204;ABB;2CDS253001R0204;;ABB;1;pcs;;;;S203-C20;Protection devices;400 V;20 A;;;52,5;88;69;;;;4016779468107
+Miniature circuit breaker S203-C25, 25A, 3p, C, 6kA;ABB.2CDS253001R0254;ABB;2CDS253001R0254;;ABB;1;pcs;;;;S203-C25;Protection devices;400 V;25 A;;;52,5;88;69;;;;4016779468206
+Miniature circuit breaker S203-C32, 32A, 3p, C, 6kA;ABB.2CDS253001R0324;ABB;2CDS253001R0324;;ABB;1;pcs;;;;S203-C32;Protection devices;400 V;32 A;;;52,5;88;69;;;;4016779468305
+Miniature circuit breaker S203-C40, 40A, 3p, C, 6kA;ABB.2CDS253001R0404;ABB;2CDS253001R0404;;ABB;1;pcs;;;;S203-C40;Protection devices;400 V;40 A;;;52,5;88;69;;;;4016779468404
+Miniature circuit breaker S203-C50, 50A, 3p, C, 6kA;ABB.2CDS253001R0504;ABB;2CDS253001R0504;;ABB;1;pcs;;;;S203-C50;Protection devices;400 V;50 A;;;52,5;88;69;;;;4016779551069
+Miniature circuit breaker S203-C63, 63A, 3p, C, 6kA;ABB.2CDS253001R0634;ABB;2CDS253001R0634;;ABB;1;pcs;;;;S203-C63;Protection devices;400 V;63 A;;;52,5;88;69;;;;4016779551076
+ABB MS132-0.63 Motor starter protector 0,40-0,63A 3-pole;ABB.MS132-0.63;ABB;1SAM350000R1004;;;1;pcs;Motor starter protector;;;MS132-0.63;Protection devices;400V AC;0.63A;;;;;;;;;4013614400049
+ABB MS132-1.0 Motor starter protector 0,63-1,00A 3-pole;ABB.MS132-1.0;ABB;1SAM350000R1005;;;1;pcs;Motor starter protector;;;MS132-1.0;Protection devices;400V AC;1A;;;;;;;;;4013614400056
+ABB MS132-1.6 Motor starter protector 1,00-1,60A 3-pole;ABB.MS132-1.6;ABB;1SAM350000R1006;;;1;pcs;Motor starter protector;;;MS132-1.6;Protection devices;400V AC;1.6A;;;;;;;;;4013614400063
+ABB MS132-2.5 Motor starter protector 1,60-2,50A 3-pole;ABB.MS132-2.5;ABB;1SAM350000R1007;;;1;pcs;Motor starter protector;;;MS132-2.5;Protection devices;400V AC;2.5A;;;;;;;;;4013614400070
+ABB MS132-4.0 Motor starter protector 2,50-4,00A 3-pole;ABB.MS132-4.0;ABB;1SAM350000R1008;;;1;pcs;Motor starter protector;;;MS132-4.0;Protection devices;400V AC;4A;;;;;;;;;4013614400087
+ABB MS132-6.3 Motor starter protector 4,00-6,30A 3-pole;ABB.MS132-6.3;ABB;1SAM350000R1009;;;1;pcs;Motor starter protector;;;MS132-6.3;Protection devices;400V AC;6.3A;;;;;;;;;4013614400094
+ABB MS132-10 Motor starter protector 6,30-10,0A 3-pole;ABB.MS132-10;ABB;1SAM350000R1010;;;1;pcs;Motor starter protector;;;MS132-10;Protection devices;400V AC;10A;;;;;;;;;4013614400100
+ABB MS132-16 Motor starter protector 10,0-16,0A 3-pole;ABB.MS132-16;ABB;1SAM350000R1011;;;1;pcs;Motor starter protector;;;MS132-16;Protection devices;400V AC;16A;;;;;;;;;4013614400117
+ABB MS132-20 Motor starter protector 16,0-20,0A 3-pole;ABB.MS132-20;ABB;1SAM350000R1013;;;1;pcs;Motor starter protector;;;MS132-20;Protection devices;400V AC;20A;;;;;;;;;4013614400131
+ABB MS132-25 Motor starter protector 20,0-25,0A 3-pole;ABB.MS132-25;ABB;1SAM350000R1014;;;1;pcs;Motor starter protector;;;MS132-25;Protection devices;400V AC;25A;;;;;;;;;4013614400148
+ABB MS132-32 Motor starter protector 25,0-32,0A 3-pole;ABB.MS132-32;ABB;1SAM350000R1015;;;1;pcs;Motor starter protector;;;MS132-32;Protection devices;400V AC;32A;;;;;;;;;4013614400155
+Selective main circuit breaker S751/3-E25, 25A, 3p, E, 25kA, 40mm busbar;ABB.2CDS781001R4252;ABB;2CDS781001R4252;;ABB;1;pcs;;;;S751/3-E25;Protection devices;400 V;25 A;;;81;130;92;;;;4016779660501
+Selective main circuit breaker S751/3-E35, 35A, 3p, E, 25kA, 40mm busbar;ABB.2CDS781001R4352;ABB;2CDS781001R4352;;ABB;1;pcs;;;;S751/3-E35;Protection devices;400 V;35 A;;;81;130;92;;;;4016779660495
+Selective main circuit breaker S751/3-E40, 40A, 3p, E, 25kA, 40mm busbar;ABB.2CDS781001R4402;ABB;2CDS781001R4402;;ABB;1;pcs;;;;S751/3-E40;Protection devices;400 V;40 A;;;81;130;92;;;;4016779660488
+Selective main circuit breaker S751/3-E50, 50A, 3p, E, 25kA, 40mm busbar;ABB.2CDS781001R4502;ABB;2CDS781001R4502;;ABB;1;pcs;;;;S751/3-E50;Protection devices;400 V;50 A;;;81;130;92;;;;4016779660471
+Selective main circuit breaker S751/3-E63, 63A, 3p, E, 25kA, 40mm busbar;ABB.2CDS781001R4632;ABB;2CDS781001R4632;;ABB;1;pcs;;;;S751/3-E63;Protection devices;400 V;63 A;;;81;130;92;;;;4016779660464
+Selective main circuit breaker S751/3DR-E25, 25A, 3p, E, 25kA, DIN rail;ABB.2CDH781001R2252;ABB;2CDH781001R2252;;ABB;1;pcs;Selective main circuit breaker (SLS);;;S751/3DR-E25;Protection devices;400 V;25 A;;;81;130;92;;;;4016779838825
+Selective main circuit breaker S751/3DR-E35, 35A, 3p, E, 25kA, DIN rail;ABB.2CDH781001R2352;ABB;2CDH781001R2352;;ABB;1;pcs;Selective main circuit breaker (SLS);;;S751/3DR-E35;Protection devices;400 V;35 A;;;81;130;92;;;;4016779838849
+Selective main circuit breaker S751/3DR-E50, 50A, 3p, E, 25kA, DIN rail;ABB.2CDH781001R2502;ABB;2CDH781001R2502;;ABB;1;pcs;Selective main circuit breaker (SLS);;;S751/3DR-E50;Protection devices;400 V;50 A;;;81;130;92;;;;4016779838887
+Selective main circuit breaker S751/3DR-E63, 63A, 3p, E, 25kA, DIN rail;ABB.2CDH781001R2632;ABB;2CDH781001R2632;;ABB;1;pcs;Selective main circuit breaker (SLS);;;S751/3DR-E63;Protection devices;400 V;63 A;;;81;130;92;;;;4016779838900

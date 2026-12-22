@@ -1,0 +1,16 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+SMA EV Charger 22 Wallbox 1,3-22kW 5m Type 2 cable 1-/3-phase WLAN/LAN;SMA.EVC22-3AC-10;SMA;EVC22-3AC-10;;;1;pcs;EV Wallbox;;;EV Charger 22;E-Mobility;400V AC;32A;;;;;;;;;
+SMA eCharger 22 Wallbox 1,38-22kW Type 2 Socket RFID AC-Bidi WLAN/LAN;SMA.EVC22-3AC-20;SMA;EVC22-3AC-20;;;1;pcs;EV Wallbox;;;eCharger 22;E-Mobility;400V AC;32A;;;;;;;;;
+SMA Sunny Home Manager 2.0 3-phase Energiemanager & Energy meter 63A Ethernet;SMA.HM-20;SMA;HM-20;;;1;pcs;Energy manager;;;HM-20;Photovoltaics;230/400V AC;63A;;;;;;;;;0712971135390
+SMA Energy Meter 3-phase bidirektionaler Energy meter 63A Speedwire/Ethernet;SMA.EMETER-20;SMA;EMETER-20;;;1;pcs;Smart meter;;;EMETER-20;Photovoltaics;230/400V AC;63A;;;;;;;;;0712971128484
+SMA Sunny Tripower Smart Energy 5.0 3-phase Hybrid inverter 5kW;SMA.STP5.0-3SE-40;SMA;STP5.0-3SE-40;;;1;pcs;Hybrid inverter;;;STP5.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420451
+SMA Sunny Tripower Smart Energy 6.0 3-phase Hybrid inverter 6kW;SMA.STP6.0-3SE-40;SMA;STP6.0-3SE-40;;;1;pcs;Hybrid inverter;;;STP6.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420468
+SMA Sunny Tripower Smart Energy 8.0 3-phase Hybrid inverter 8kW;SMA.STP8.0-3SE-40;SMA;STP8.0-3SE-40;;;1;pcs;Hybrid inverter;;;STP8.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420475
+SMA Sunny Tripower Smart Energy 10.0 3-phase Hybrid inverter 10kW;SMA.STP10.0-3SE-40;SMA;STP10.0-3SE-40;;;1;pcs;Hybrid inverter;;;STP10.0-3SE-40;Photovoltaics;400V AC;;;;;;;;;;4262431420482
+SMA Sunny Tripower X 12 3-phase String-Inverter 12kW;SMA.STP12-50;SMA;STP 12-50;;;1;pcs;Inverter;;;STP 12-50;Photovoltaics;400V AC;;;;;;;;;;4262431420499
+SMA Sunny Tripower X 15 3-phase String-Inverter 15kW;SMA.STP15-50;SMA;STP 15-50;;;1;pcs;Inverter;;;STP 15-50;Photovoltaics;400V AC;;;;;;;;;;4262431420505
+SMA Sunny Tripower X 20 3-phase String-Inverter 20kW;SMA.STP20-50;SMA;STP 20-50;;;1;pcs;Inverter;;;STP 20-50;Photovoltaics;400V AC;;;;;;;;;;4262431420512
+SMA Sunny Tripower X 25 3-phase String-Inverter 25kW;SMA.STP25-50;SMA;STP 25-50;;;1;pcs;Inverter;;;STP 25-50;Photovoltaics;400V AC;;;;;;;;;;4262431420529
+SMA Home Storage Battery module 3.28kWh Hochvolt LiFePO4;SMA.HS-BM-3.28-10;SMA;HS-BM-3.28-10;;;1;pcs;Battery storage;;;HS-BM-3.28-10;Photovoltaics;;;;;;;;;;;4262431422523
+SMA Home Storage Basis- and Steuereinheit;SMA.HS-BU-10;SMA;HS-BU-10;;;1;pcs;Battery controller;;;HS-BU-10;Photovoltaics;;;;;;;;;;;4262431422530

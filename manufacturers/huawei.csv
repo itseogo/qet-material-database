@@ -1,0 +1,18 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Huawei FusionCharge SCharger-7KS-S0 Wallbox 7,4kW 1-phase Type 2 socket WLAN/LAN RFID;HUA.SCharger-7KS-S0;Huawei;02314BXJ;;;1;pcs;EV Wallbox;;;SCharger-7KS-S0;E-Mobility;230V AC;32A;;;;;;;;;4262431422752
+Huawei FusionCharge SCharger-22KT-S0 Wallbox 22kW 3-phase Type 2 socket WLAN/LAN RFID;HUA.SCharger-22KT-S0;Huawei;02314BXL;;;1;pcs;EV Wallbox;;;SCharger-22KT-S0;E-Mobility;400V AC;32A;;;;;;;;;4262431422745
+Huawei Smart Power Sensor DTSU666-H 3-phase Energy meter 100A with Klappwandlern RS485;HUA.DTSU666-H-100A;Huawei;20022249;;;1;pcs;Smart meter;;;DTSU666-H 100A;Photovoltaics;230/400V AC;100A;;;;;;;;;4251297396086
+Huawei Smart Power Sensor DTSU666-H 250A 3-phase Energy meter 250A/50mA with Klappwandlern RS485;HUA.DTSU666-H-250A;Huawei;DTSU666-H 250A;;;1;pcs;Smart meter;;;DTSU666-H 250A;Photovoltaics;230/400V AC;250A;;;;;;;;;
+Huawei Smart Power Sensor DDSU666-H 1-phase Energy meter 100A with Klappwandler RS485;HUA.DDSU666-H;Huawei;20022248;;;1;pcs;Smart meter;;;DDSU666-H;Photovoltaics;230V AC;100A;;;;;;;;;4059915068427
+Huawei EMMA-A02 Energy Management Assistant 3-phase Energiemanager 63A WLAN/FE/RS485;HUA.EMMA-A02;Huawei;02314JES-001;;;1;pcs;Energy manager;;;EMMA-A02;Photovoltaics;230/400V AC;63A;;;;;;;;;4251842805001
+Huawei SUN2000-6KTL-M1 3-phase Hybrid inverter 6kW;HUA.SUN2000-6KTL-M1;Huawei;SUN2000-6KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-6KTL-M1;Photovoltaics;400V AC;;;;;;;;;;
+Huawei SUN2000-8KTL-M1 3-phase Hybrid inverter 8kW;HUA.SUN2000-8KTL-M1;Huawei;SUN2000-8KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-8KTL-M1;Photovoltaics;400V AC;;;;;;;;;;
+Huawei SUN2000-10KTL-M1 3-phase Hybrid inverter 10kW;HUA.SUN2000-10KTL-M1;Huawei;SUN2000-10KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-10KTL-M1;Photovoltaics;400V AC;;;;;;;;;;
+Huawei SUN2000-15K-MB0 3-phase Hybrid inverter 15kW;HUA.SUN2000-15K-MB0;Huawei;SUN2000-15K-MB0;;;1;pcs;Hybrid inverter;;;SUN2000-15K-MB0;Photovoltaics;400V AC;;;;;;;;;;
+Huawei SUN2000-20K-MB0 3-phase Hybrid inverter 20kW;HUA.SUN2000-20K-MB0;Huawei;SUN2000-20K-MB0;;;1;pcs;Hybrid inverter;;;SUN2000-20K-MB0;Photovoltaics;400V AC;;;;;;;;;;
+Huawei SUN2000-30KTL-M3 3-phase Gewerbe-Inverter 30kW;HUA.SUN2000-30KTL-M3;Huawei;SUN2000-30KTL-M3;;;1;pcs;Inverter;;;SUN2000-30KTL-M3;Photovoltaics;400V AC;;;;;;;;;;
+Huawei LUNA2000-5KW-C0 Leistungsmodul (BMS) for LUNA2000-S0 Speicher;HUA.LUNA2000-5KW-C0;Huawei;LUNA2000-5KW-C0;;;1;pcs;Battery controller;;;LUNA2000-5KW-C0;Photovoltaics;;;;;;;;;;;
+Huawei LUNA2000-5-E0 Battery module 5kWh Hochvolt LiFePO4 (S0);HUA.LUNA2000-5-E0;Huawei;LUNA2000-5-E0;;;1;pcs;Battery storage;;;LUNA2000-5-E0;Photovoltaics;;;;;;;;;;;
+Huawei LUNA2000-10KW-C1 Leistungsmodul (BMS) for LUNA2000-S1 Speicher;HUA.LUNA2000-10KW-C1;Huawei;LUNA2000-10KW-C1;;;1;pcs;Battery controller;;;LUNA2000-10KW-C1;Photovoltaics;;;;;;;;;;;
+Huawei LUNA2000-7-E1 Battery module 6.9kWh Hochvolt LiFePO4 (S1);HUA.LUNA2000-7-E1;Huawei;LUNA2000-7-E1;;;1;pcs;Battery storage;;;LUNA2000-7-E1;Photovoltaics;;;;;;;;;;;

@@ -1,0 +1,15 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+VEGA VEGAPULS C 11 80GHz Radarsensor level to 10m 4-20mA IP66/IP68;VEGA.PSC11;VEGA;PSC11;;;1;pcs;Level sensor;;;VEGAPULS C 11;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
+VEGA VEGAPULS C 21 80GHz Radarsensor level to 20m 4-20mA IP66/IP68;VEGA.PSC21;VEGA;PSC21;;;1;pcs;Level sensor;;;VEGAPULS C 21;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
+VEGA VEGAPULS C 22 80GHz Radarsensor level to 20m 4-20mA HART;VEGA.PSC22;VEGA;PSC22;;;1;pcs;Level sensor;;;VEGAPULS C 22;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
+VEGA VEGAPULS C 23 80GHz Radarsensor level to 30m 4-20mA HART;VEGA.PSC23;VEGA;PSC23;;;1;pcs;Level sensor;;;VEGAPULS C 23;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
+VEGA VEGABAR 28 Druckmessumformer ceramic/metal 4-20mA Bluetooth;VEGA.PBR28;VEGA;PBR28;;;1;pcs;Pressure sensor;;;VEGABAR 28;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
+VEGA VEGABAR 38 Druckmessumformer with Display 360°-Statusanzeige IO-Link;VEGA.PBR38;VEGA;PBR38;;;1;pcs;Pressure sensor;;;VEGABAR 38;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
+VEGA VEGAPOINT 21 Kapazitiver Grenzstandschalter IO-Link Hygiene;VEGA.PNT21;VEGA;PNT21;;;1;pcs;Point level switch;;;VEGAPOINT 21;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
+VEGA VEGASWING 51 Vibrationsgrenzschalter for Flüssigkeiten;VEGA.PSW51;VEGA;PSW51;;;1;pcs;Point level switch;;;VEGASWING 51;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
+VEGA VEGAMET 841 Auswert- and Anzeigegerät 4-20mA HART Feldgehäuse;VEGA.MET841;VEGA;MET841;;;1;pcs;Evaluation unit;;;VEGAMET 841;Measuring instruments, testing equipment;230V AC;;;;;;;;;;
+VEGA VEGAWELL 52 Hydrostatischer Hängedruckmessumformer Pegelsonde 4-20mA Keramikmesszelle;VEGA.WL52;VEGA;WL52;;;1;pcs;Level sensor;;;VEGAWELL 52;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
+VEGA VEGABOX 03 Druckausgleichs- and Klemmengehäuse with Belüftungsfilter for VEGAWELL;VEGA.BOX03;VEGA;BOX03;;;1;pcs;Pressure compensation box;;;VEGABOX 03;Measuring instruments, testing equipment;;;;;;;;;;;
+VEGA VEGATRENN 141 Einkanaliger Ex-i Power supply isolator 4-20mA HART Weitbereichsnetzteil;VEGA.TRENN141;VEGA;TRENN141;;;1;pcs;Ex i power supply isolator;;;VEGATRENN 141;Converters;24-230V AC/DC;;;;;;;;;;
+VEGA VEGATRENN 142 Zweikanaliger Ex-i Power supply isolator 4-20mA HART Weitbereichsnetzteil;VEGA.TRENN142;VEGA;TRENN142;;;1;pcs;Ex i power supply isolator;;;VEGATRENN 142;Converters;24-230V AC/DC;;;;;;;;;;
