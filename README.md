@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,358 items, English categories):**
+> **Direct download – complete database (all 2,383 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -136,13 +136,15 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Rittal** | [`Rittal_all.csv`](en/Heaters/Rittal/Rittal_all.csv) | `SK_Schaltschrankheizungen` (SK 3105.310–370 10–150 W without fan & SK 3105.380–400 250–800 W with fan) |
 | **STEGO** | [`STEGO_all.csv`](en/Heaters/STEGO/STEGO_all.csv) | `STEGO_Schaltschrankheizungen` (HG 140 15–150 W, CS 060 / CSF 060 touch-safe 50–150 W, HGL 046 250 W & CR 027 550 W fan heaters) |
 
-#### `en/Lighting/` (25 items)
+#### `en/Lighting/` (50 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ELMEKO** | [`ELMEKO_all.csv`](en/Lighting/ELMEKO/ELMEKO_all.csv) | `ELMEKO_LED_Schrankleuchten` (LMX-360, LLX-400/800, LEX-350 LED enclosure lights) |
 | **icotek** | [`icotek_all.csv`](en/Lighting/icotek/icotek_all.csv) | `ALLIOLiGHT_Schrankleuchten` (ALLIO 24 V/230 V & ALU-LINE LED enclosure lights) |
-| **R. STAHL** | [`R_Stahl_all.csv`](en/Lighting/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 Zone 1/21 LED linear luminaires & EXLUX 6009 emergency luminaires) |
+| **R. STAHL** | [`R_Stahl_all.csv`](en/Lighting/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 Zone 1/21 LED linear luminaires & EXLUX 6009 emergency luminaires), `EXLUX_6402_6050_6036_LED` (EXLUX 6402 Zone 2/22 LED wall/ceiling luminaires, 6036 tubular & 6050 universal LED luminaires) |
 | **Rittal** | [`Rittal_all.csv`](en/Lighting/Rittal/Rittal_all.csv) | `SZ_LED_Systemleuchten` (SZ 2500.100–310 LED system lights 400–1200 lm) |
+| **RZB** | [`RZB_all.csv`](en/Lighting/RZB/RZB_all.csv) | `RZB_LED_Wand_Deckenleuchten` (Flat Polymero Kreis Slim Ø300–460 mm 3000K/4000K/DALI/HF, Sidelite ECO 300 & Less is more 21) |
+| **Schuch** | [`Schuch_all.csv`](en/Lighting/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Series 161 & 162 H50 damp-proof LED wall/ceiling luminaires 1.2/1.5 m IP65) |
 
 #### `en/Measurement/` (87 items)
 | Manufacturer | Combined file | Individual series |
@@ -270,7 +272,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.358 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.383 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -406,13 +408,15 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Rittal** | [`Rittal_all.csv`](data/Heizungen/Rittal/Rittal_all.csv) | `SK_Schaltschrankheizungen` (SK 3105.310–370 10–150 W ohne Lüfter & SK 3105.380–400 250–800 W mit Lüfter) |
 | **STEGO** | [`STEGO_all.csv`](data/Heizungen/STEGO/STEGO_all.csv) | `STEGO_Schaltschrankheizungen` (HG 140 15–150 W, CS 060 / CSF 060 berührsicher 50–150 W, HGL 046 250 W & CR 027 550 W Heizgebläse) |
 
-#### `data/Leuchten/` (25 Artikel)
+#### `data/Leuchten/` (50 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ELMEKO** | [`ELMEKO_all.csv`](data/Leuchten/ELMEKO/ELMEKO_all.csv) | `ELMEKO_LED_Schrankleuchten` (LMX-360, LLX-400/800, LEX-350 LED-Schaltschrankleuchten) |
 | **icotek** | [`icotek_all.csv`](data/Leuchten/icotek/icotek_all.csv) | `ALLIOLiGHT_Schrankleuchten` (ALLIO 24 V/230 V & ALU-LINE LED-Schaltschrankleuchten) |
-| **R. STAHL** | [`R_Stahl_all.csv`](data/Leuchten/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 ATEX Zone 1/21 LED-Langfeldleuchten & EXLUX 6009 Notleuchten) |
+| **R. STAHL** | [`R_Stahl_all.csv`](data/Leuchten/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 ATEX Zone 1/21 LED-Langfeldleuchten & EXLUX 6009 Notleuchten), `EXLUX_6402_6050_6036_LED` (EXLUX 6402 Zone 2/22 LED-Wand-/Deckenleuchten, 6036 Rohrleuchten & 6050 Universalstrahler) |
 | **Rittal** | [`Rittal_all.csv`](data/Leuchten/Rittal/Rittal_all.csv) | `SZ_LED_Systemleuchten` (SZ 2500.100–310 LED-Systemleuchten 400–1200 lm) |
+| **RZB** | [`RZB_all.csv`](data/Leuchten/RZB/RZB_all.csv) | `RZB_LED_Wand_Deckenleuchten` (Flat Polymero Kreis Slim Ø300–460 mm 3000K/4000K/DALI/HF, Sidelite ECO 300 & Less is more 21) |
+| **Schuch** | [`Schuch_all.csv`](data/Leuchten/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Baureihen 161 & 162 H50 Feuchtraum-LED-Wand-/Deckenleuchten 1,2/1,5 m IP65) |
 
 #### `data/Mechanik/` (148 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
