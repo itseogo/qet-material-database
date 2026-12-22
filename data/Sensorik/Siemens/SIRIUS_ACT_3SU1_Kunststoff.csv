@@ -1,26 +1,26 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, schwarz;SIE.3SU1000-0AB10-0AA0;Siemens;3SU1000-0AB10-0AA0;;Siemens;1;stk;;;;3SU1000-0AB10-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;;
-Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, rot;SIE.3SU1000-0AB20-0AA0;Siemens;3SU1000-0AB20-0AA0;;Siemens;1;stk;;;;3SU1000-0AB20-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;;
-Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, grün;SIE.3SU1000-0AB40-0AA0;Siemens;3SU1000-0AB40-0AA0;;Siemens;1;stk;;;;3SU1000-0AB40-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;;
-NOT-HALT Pilzdrucktaster SIRIUS ACT 22mm, Kunststoff, 40mm, Drehentriegelung, rot;SIE.3SU1000-1HB20-0AA0;Siemens;3SU1000-1HB20-0AA0;;Siemens;1;stk;;;;3SU1000-1HB20-0AA0;Sensorik;;;;;40;40;46,4;;;;
+Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, schwarz;SIE.3SU1000-0AB10-0AA0;Siemens;3SU1000-0AB10-0AA0;;Siemens;1;stk;;;;3SU1000-0AB10-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;;4011209956667
+Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, rot;SIE.3SU1000-0AB20-0AA0;Siemens;3SU1000-0AB20-0AA0;;Siemens;1;stk;;;;3SU1000-0AB20-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;;4011209947146
+Drucktaster SIRIUS ACT 22mm, Kunststoff, flach, tastend, grün;SIE.3SU1000-0AB40-0AA0;Siemens;3SU1000-0AB40-0AA0;;Siemens;1;stk;;;;3SU1000-0AB40-0AA0;Sensorik;;;;;29,5;29,5;24,3;;;;4011209937819
+NOT-HALT Pilzdrucktaster SIRIUS ACT 22mm, Kunststoff, 40mm, Drehentriegelung, rot;SIE.3SU1000-1HB20-0AA0;Siemens;3SU1000-1HB20-0AA0;;Siemens;1;stk;;;;3SU1000-1HB20-0AA0;Sensorik;;;;;40;40;46,4;;;;4011209937758
 Wahlschalter SIRIUS ACT 22mm, Kunststoff, 2 Stellungen O-I, verrastend, weiß;SIE.3SU1000-2BF60-0AA0;Siemens;3SU1000-2BF60-0AA0;;Siemens;1;stk;;;;3SU1000-2BF60-0AA0;Sensorik;;;;;32,3;32,3;28,8;;;;
 Wahlschalter SIRIUS ACT 22mm, Kunststoff, 3 Stellungen I-O-II, tastend, weiß;SIE.3SU1000-2BM60-0AA0;Siemens;3SU1000-2BM60-0AA0;;Siemens;1;stk;;;;3SU1000-2BM60-0AA0;Sensorik;;;;;32,3;32,3;28,8;;;;
-Schlüsselschalter SIRIUS ACT 22mm, Kunststoff, RONIS SB30, 2 Stellungen O-I, verrastend;SIE.3SU1000-4BF11-0AA0;Siemens;3SU1000-4BF11-0AA0;;Siemens;1;stk;;;;3SU1000-4BF11-0AA0;Sensorik;;;;;29,5;29,5;49,4;;;;
-Halter für 3 Module SIRIUS ACT 22mm, Kunststoff;SIE.3SU1500-0AA10-0AA0;Siemens;3SU1500-0AA10-0AA0;;Siemens;1;stk;;;;3SU1500-0AA10-0AA0;Sensorik;;;;;30;40;18,1;;;;
-Kontaktmodul SIRIUS ACT, 1 Schließer (1S), Schraubanschluss;SIE.3SU1400-1AA10-1BA0;Siemens;3SU1400-1AA10-1BA0;;Siemens;1;stk;;;;3SU1400-1AA10-1BA0;Sensorik;500 V;10 A;;;9,8;33,2;27,7;;;;
-Kontaktmodul SIRIUS ACT, 1 Öffner (1Ö), Schraubanschluss;SIE.3SU1400-1AA10-1CA0;Siemens;3SU1400-1AA10-1CA0;;Siemens;1;stk;;;;3SU1400-1AA10-1CA0;Sensorik;500 V;10 A;;;9,8;33,2;27,7;;;;
-Kontaktmodul SIRIUS ACT, 1 Schließer (1S), Federzuganschluss;SIE.3SU1400-1AA10-3BA0;Siemens;3SU1400-1AA10-3BA0;;Siemens;1;stk;;;;3SU1400-1AA10-3BA0;Sensorik;500 V;10 A;;;9,8;36;27,7;;;;
-Kontaktmodul SIRIUS ACT, 1 Öffner (1Ö), Federzuganschluss;SIE.3SU1400-1AA10-3CA0;Siemens;3SU1400-1AA10-3CA0;;Siemens;1;stk;;;;3SU1400-1AA10-3CA0;Sensorik;500 V;10 A;;;9,8;36;27,7;;;;
-LED-Modul SIRIUS ACT, rot, 24V AC/DC, Schraubanschluss;SIE.3SU1401-1BB20-1AA0;Siemens;3SU1401-1BB20-1AA0;;Siemens;1;stk;;;;3SU1401-1BB20-1AA0;Sensorik;24 V;;;;9,8;33,2;29,4;;;;
-LED-Modul SIRIUS ACT, grün, 24V AC/DC, Schraubanschluss;SIE.3SU1401-1BB40-1AA0;Siemens;3SU1401-1BB40-1AA0;;Siemens;1;stk;;;;3SU1401-1BB40-1AA0;Sensorik;24 V;;;;9,8;33,2;29,4;;;;
-LED-Modul SIRIUS ACT, weiß, 230V AC, Schraubanschluss;SIE.3SU1401-1BF60-1AA0;Siemens;3SU1401-1BF60-1AA0;;Siemens;1;stk;;;;3SU1401-1BF60-1AA0;Sensorik;230 V;;;;9,8;33,2;29,4;;;;
-Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED rot, 24V AC/DC, Schraub;SIE.3SU1102-6AA20-1AA0;Siemens;3SU1102-6AA20-1AA0;;Siemens;1;stk;;;;3SU1102-6AA20-1AA0;Sensorik;24 V;;;;30;40;60,4;;;;
-Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED gelb, 24V AC/DC, Schraub;SIE.3SU1102-6AA30-1AA0;Siemens;3SU1102-6AA30-1AA0;;Siemens;1;stk;;;;3SU1102-6AA30-1AA0;Sensorik;24 V;;;;30;40;60,4;;;;
-Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED grün, 24V AC/DC, Schraub;SIE.3SU1102-6AA40-1AA0;Siemens;3SU1102-6AA40-1AA0;;Siemens;1;stk;;;;3SU1102-6AA40-1AA0;Sensorik;24 V;;;;30;40;60,4;;;;
-Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED weiß, 24V AC/DC, Schraub;SIE.3SU1102-6AA60-1AA0;Siemens;3SU1102-6AA60-1AA0;;Siemens;1;stk;;;;3SU1102-6AA60-1AA0;Sensorik;24 V;;;;30;40;60,4;;;;
-Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED rot, 230V AC, Schraub;SIE.3SU1106-6AA20-1AA0;Siemens;3SU1106-6AA20-1AA0;;Siemens;1;stk;;;;3SU1106-6AA20-1AA0;Sensorik;230 V;;;;30;40;60,4;;;;
-Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED grün, 230V AC, Schraub;SIE.3SU1106-6AA40-1AA0;Siemens;3SU1106-6AA40-1AA0;;Siemens;1;stk;;;;3SU1106-6AA40-1AA0;Sensorik;230 V;;;;30;40;60,4;;;;
-Leergehäuse SIRIUS ACT 22mm, Kunststoff, 1 Befehlsstelle, grau;SIE.3SU1801-0AA00-0AB1;Siemens;3SU1801-0AA00-0AB1;;Siemens;1;stk;;;;3SU1801-0AA00-0AB1;Sensorik;;;;;85;85;64;;;;
-Leergehäuse SIRIUS ACT 22mm, Kunststoff, 2 Befehlsstellen, grau;SIE.3SU1802-0AA00-0AB1;Siemens;3SU1802-0AA00-0AB1;;Siemens;1;stk;;;;3SU1802-0AA00-0AB1;Sensorik;;;;;85;114;64;;;;
-Leergehäuse SIRIUS ACT 22mm, Kunststoff, 3 Befehlsstellen, grau;SIE.3SU1803-0AA00-0AB1;Siemens;3SU1803-0AA00-0AB1;;Siemens;1;stk;;;;3SU1803-0AA00-0AB1;Sensorik;;;;;85;154;64;;;;
+Schlüsselschalter SIRIUS ACT 22mm, Kunststoff, RONIS SB30, 2 Stellungen O-I, verrastend;SIE.3SU1000-4BF11-0AA0;Siemens;3SU1000-4BF11-0AA0;;Siemens;1;stk;;;;3SU1000-4BF11-0AA0;Sensorik;;;;;29,5;29,5;49,4;;;;4011209962514
+Halter für 3 Module SIRIUS ACT 22mm, Kunststoff;SIE.3SU1500-0AA10-0AA0;Siemens;3SU1500-0AA10-0AA0;;Siemens;1;stk;;;;3SU1500-0AA10-0AA0;Sensorik;;;;;30;40;18,1;;;;4011209947726
+Kontaktmodul SIRIUS ACT, 1 Schließer (1S), Schraubanschluss;SIE.3SU1400-1AA10-1BA0;Siemens;3SU1400-1AA10-1BA0;;Siemens;1;stk;;;;3SU1400-1AA10-1BA0;Sensorik;500 V;10 A;;;9,8;33,2;27,7;;;;4011209937215
+Kontaktmodul SIRIUS ACT, 1 Öffner (1Ö), Schraubanschluss;SIE.3SU1400-1AA10-1CA0;Siemens;3SU1400-1AA10-1CA0;;Siemens;1;stk;;;;3SU1400-1AA10-1CA0;Sensorik;500 V;10 A;;;9,8;33,2;27,7;;;;4011209950887
+Kontaktmodul SIRIUS ACT, 1 Schließer (1S), Federzuganschluss;SIE.3SU1400-1AA10-3BA0;Siemens;3SU1400-1AA10-3BA0;;Siemens;1;stk;;;;3SU1400-1AA10-3BA0;Sensorik;500 V;10 A;;;9,8;36;27,7;;;;4011209950894
+Kontaktmodul SIRIUS ACT, 1 Öffner (1Ö), Federzuganschluss;SIE.3SU1400-1AA10-3CA0;Siemens;3SU1400-1AA10-3CA0;;Siemens;1;stk;;;;3SU1400-1AA10-3CA0;Sensorik;500 V;10 A;;;9,8;36;27,7;;;;4011209950900
+LED-Modul SIRIUS ACT, rot, 24V AC/DC, Schraubanschluss;SIE.3SU1401-1BB20-1AA0;Siemens;3SU1401-1BB20-1AA0;;Siemens;1;stk;;;;3SU1401-1BB20-1AA0;Sensorik;24 V;;;;9,8;33,2;29,4;;;;4011209943100
+LED-Modul SIRIUS ACT, grün, 24V AC/DC, Schraubanschluss;SIE.3SU1401-1BB40-1AA0;Siemens;3SU1401-1BB40-1AA0;;Siemens;1;stk;;;;3SU1401-1BB40-1AA0;Sensorik;24 V;;;;9,8;33,2;29,4;;;;4011209943094
+LED-Modul SIRIUS ACT, weiß, 230V AC, Schraubanschluss;SIE.3SU1401-1BF60-1AA0;Siemens;3SU1401-1BF60-1AA0;;Siemens;1;stk;;;;3SU1401-1BF60-1AA0;Sensorik;230 V;;;;9,8;33,2;29,4;;;;4011209943537
+Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED rot, 24V AC/DC, Schraub;SIE.3SU1102-6AA20-1AA0;Siemens;3SU1102-6AA20-1AA0;;Siemens;1;stk;;;;3SU1102-6AA20-1AA0;Sensorik;24 V;;;;30;40;60,4;;;;4011209957909
+Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED gelb, 24V AC/DC, Schraub;SIE.3SU1102-6AA30-1AA0;Siemens;3SU1102-6AA30-1AA0;;Siemens;1;stk;;;;3SU1102-6AA30-1AA0;Sensorik;24 V;;;;30;40;60,4;;;;4011209957916
+Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED grün, 24V AC/DC, Schraub;SIE.3SU1102-6AA40-1AA0;Siemens;3SU1102-6AA40-1AA0;;Siemens;1;stk;;;;3SU1102-6AA40-1AA0;Sensorik;24 V;;;;30;40;60,4;;;;4011209957923
+Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED weiß, 24V AC/DC, Schraub;SIE.3SU1102-6AA60-1AA0;Siemens;3SU1102-6AA60-1AA0;;Siemens;1;stk;;;;3SU1102-6AA60-1AA0;Sensorik;24 V;;;;30;40;60,4;;;;4011209957947
+Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED rot, 230V AC, Schraub;SIE.3SU1106-6AA20-1AA0;Siemens;3SU1106-6AA20-1AA0;;Siemens;1;stk;;;;3SU1106-6AA20-1AA0;Sensorik;230 V;;;;30;40;60,4;;;;4011209959507
+Leuchtmelder komplett SIRIUS ACT 22mm, Kunststoff, LED grün, 230V AC, Schraub;SIE.3SU1106-6AA40-1AA0;Siemens;3SU1106-6AA40-1AA0;;Siemens;1;stk;;;;3SU1106-6AA40-1AA0;Sensorik;230 V;;;;30;40;60,4;;;;4011209959521
+Leergehäuse SIRIUS ACT 22mm, Kunststoff, 1 Befehlsstelle, grau;SIE.3SU1801-0AA00-0AB1;Siemens;3SU1801-0AA00-0AB1;;Siemens;1;stk;;;;3SU1801-0AA00-0AB1;Sensorik;;;;;85;85;64;;;;4011209968264
+Leergehäuse SIRIUS ACT 22mm, Kunststoff, 2 Befehlsstellen, grau;SIE.3SU1802-0AA00-0AB1;Siemens;3SU1802-0AA00-0AB1;;Siemens;1;stk;;;;3SU1802-0AA00-0AB1;Sensorik;;;;;85;114;64;;;;4011209969339
+Leergehäuse SIRIUS ACT 22mm, Kunststoff, 3 Befehlsstellen, grau;SIE.3SU1803-0AA00-0AB1;Siemens;3SU1803-0AA00-0AB1;;Siemens;1;stk;;;;3SU1803-0AA00-0AB1;Sensorik;;;;;85;154;64;;;;4011209970199

@@ -1,20 +1,20 @@
 ﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-YSLY-OZ 2x0,5;FABER.030642;Faber Kabel;030642;;;1;m;;;;;Kabel;300/500V;;;;4,8;;;;2;1,2;
-YSLY-OZ 2x0,75;FABER.030103;Faber Kabel;030103;;;1;m;;;;;Kabel;300/500V;;;;5,4;;;;2;1,2;
-YSLY-OZ 2x1;FABER.030168;Faber Kabel;030168;;;1;m;;;;;Kabel;300/500V;;;;5,7;;;;2;1,2;
-YSLY-OZ 2x1,5;FABER.030140;Faber Kabel;030140;;;1;m;;;;;Kabel;300/500V;;;;6,3;;;;2;1,2;
-YSLY-JZ 3x0,5;FABER.030643;Faber Kabel;030643;;;1;m;;;;;Kabel;300/500V;;;;5,1;;;;3;1,2,GNYE;
-YSLY-JZ 3x0,75;FABER.030102;Faber Kabel;030102;;;1;m;;;;;Kabel;300/500V;;;;5,7;;;;3;1,2,GNYE;
-YSLY-JZ 3x1;FABER.030121;Faber Kabel;030121;;;1;m;;;;;Kabel;300/500V;;;;6,0;;;;3;1,2,GNYE;
-YSLY-JZ 3x1,5;FABER.030141;Faber Kabel;030141;;;1;m;;;;;Kabel;300/500V;;;;6,7;;;;3;1,2,GNYE;
+YSLY-OZ 2x0,5;FABER.030642;Faber Kabel;030642;;;1;m;;;;;Kabel;300/500V;;;;4,8;;;;2;1,2;4035996038085
+YSLY-OZ 2x0,75;FABER.030103;Faber Kabel;030103;;;1;m;;;;;Kabel;300/500V;;;;5,4;;;;2;1,2;4035996038115
+YSLY-OZ 2x1;FABER.030168;Faber Kabel;030168;;;1;m;;;;;Kabel;300/500V;;;;5,7;;;;2;1,2;4035996038146
+YSLY-OZ 2x1,5;FABER.030140;Faber Kabel;030140;;;1;m;;;;;Kabel;300/500V;;;;6,3;;;;2;1,2;4035996038405
+YSLY-JZ 3x0,5;FABER.030643;Faber Kabel;030643;;;1;m;;;;;Kabel;300/500V;;;;5,1;;;;3;1,2,GNYE;4035996035848
+YSLY-JZ 3x0,75;FABER.030102;Faber Kabel;030102;;;1;m;;;;;Kabel;300/500V;;;;5,7;;;;3;1,2,GNYE;4035996035879
+YSLY-JZ 3x1;FABER.030121;Faber Kabel;030121;;;1;m;;;;;Kabel;300/500V;;;;6,0;;;;3;1,2,GNYE;4035996035909
+YSLY-JZ 3x1,5;FABER.030141;Faber Kabel;030141;;;1;m;;;;;Kabel;300/500V;;;;6,7;;;;3;1,2,GNYE;4035996035930
 YSLY-JZ 3x2,5;FABER.030158;Faber Kabel;030158;;;1;m;;;;;Kabel;300/500V;;;;8,1;;;;3;1,2,GNYE;
-YSLY-JZ 5x0,75;FABER.030105;Faber Kabel;030105;;;1;m;;;;;Kabel;300/500V;;;;6,7;;;;5;1,2,3,4,GNYE;
-YSLY-JZ 5x1;FABER.030123;Faber Kabel;030123;;;1;m;;;;;Kabel;300/500V;;;;7,1;;;;5;1,2,3,4,GNYE;
-YSLY-JZ 5x1,5;FABER.030143;Faber Kabel;030143;;;1;m;;;;;Kabel;300/500V;;;;8,1;;;;5;1,2,3,4,GNYE;
+YSLY-JZ 5x0,75;FABER.030105;Faber Kabel;030105;;;1;m;;;;;Kabel;300/500V;;;;6,7;;;;5;1,2,3,4,GNYE;4035996036319
+YSLY-JZ 5x1;FABER.030123;Faber Kabel;030123;;;1;m;;;;;Kabel;300/500V;;;;7,1;;;;5;1,2,3,4,GNYE;4035996036340
+YSLY-JZ 5x1,5;FABER.030143;Faber Kabel;030143;;;1;m;;;;;Kabel;300/500V;;;;8,1;;;;5;1,2,3,4,GNYE;4035996036371
 YSLY-JZ 5x2,5;FABER.030160;Faber Kabel;030160;;;1;m;;;;;Kabel;300/500V;;;;10,0;;;;5;1,2,3,4,GNYE;
-YSLY-JZ 5x4;FABER.030593;Faber Kabel;030593;;;1;m;;;;;Kabel;300/500V;;;;12,1;;;;5;1,2,3,4,GNYE;
+YSLY-JZ 5x4;FABER.030593;Faber Kabel;030593;;;1;m;;;;;Kabel;300/500V;;;;12,1;;;;5;1,2,3,4,GNYE;4035996142164
 YSLY-JZ 5x6;FABER.030594;Faber Kabel;030594;;;1;m;;;;;Kabel;300/500V;;;;14,5;;;;5;1,2,3,4,GNYE;
-YSLY-JZ 7x1,5;FABER.030144;Faber Kabel;030144;;;1;m;;;;;Kabel;300/500V;;;;8,9;;;;7;1,2,3,4,5,6,GNYE;
+YSLY-JZ 7x1,5;FABER.030144;Faber Kabel;030144;;;1;m;;;;;Kabel;300/500V;;;;8,9;;;;7;1,2,3,4,5,6,GNYE;4035996036616
 YSLY-JZ 7x2,5;FABER.030161;Faber Kabel;030161;;;1;m;;;;;Kabel;300/500V;;;;11,1;;;;7;1,2,3,4,5,6,GNYE;
 YSLY-JZ 12x1,5;FABER.030148;Faber Kabel;030148;;;1;m;;;;;Kabel;300/500V;;;;12,0;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;
