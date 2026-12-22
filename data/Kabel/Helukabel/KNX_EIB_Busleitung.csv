@@ -1,0 +1,5 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Helukabel E-BUS / KNX-Busleitung 2x2x0,8 PVC;HELU.81081;Helukabel;81081;;;1;m;KNX-Busleitung;;;E-BUS KNX 2x2x0,8 PVC;Kabel;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;4060892315473
+Helukabel E-BUS / KNX-Busleitung 2x2x0,8 FRNC halogenfrei;HELU.80826;Helukabel;80826;;;1;m;KNX-Busleitung;;;E-BUS KNX 2x2x0,8 FRNC;Kabel;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;4060892315459
+Helukabel E-BUS / KNX-Busleitung 2x2x0,8 PE Erdverlegung schwarz;HELU.802800;Helukabel;802800;;;1;m;KNX-Busleitung;;;E-BUS KNX 2x2x0,8 PE;Kabel;30V DC;;;;6,8;;;;4;RD,BK,WH,YE;4060892315497

@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 3,287 items, English default):**
+> **Direct download – complete database (all 3,296 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -119,12 +119,12 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Rittal** | [`Rittal_all.csv`](en/Cable_Entries/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 polyamide cable glands M12–M63 incl. locknut IP68) |
 | **WISKA** | [`WISKA_all.csv`](en/Cable_Entries/WISKA/WISKA_all.csv) | `SPRINT_ESKV_Kabelverschraubungen` (SPRINT ESKV 12–63 polyamide cable glands light grey IP68) |
 
-#### `en/Cables/` (480 items)
+#### `en/Cables/` (489 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Lapp** | [`Lapp_all.csv`](en/Cables/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (up to 240 mm²), `H05V-K` (0.5–1.0 mm²), `H07V-K` (1.5–25 mm²), `NSGAFOEU` (1.8/3 kV short-circuit-proof 1.5–240 mm²), `LiYCY`, `A-2YL2Y` (2x2–10x2 0.6/0.8 mm outdoor telecom), `J-YStY` (2x2–10x2 0.6/0.8 mm indoor telecom), `Cat7_Verlegekabel` (Simplex & Duplex) |
-| **Helukabel** | [`Helukabel_all.csv`](en/Cables/Helukabel/Helukabel_all.csv) | `NYM-J`, `NYY-J`, `JZ-500_OZ-500`, `Y-CY-JZ_Y-CY-OZ`, `H07RN-F` (up to 300 mm²), `NSGAFOEU` (1.8/3 kV short-circuit-proof 1.5–240 mm²), `LiYCY`, `A-2YL2Y` (2x2–10x2 0.6/0.8 mm outdoor telecom), `J-YStY` (2x2–10x2 0.6/0.8 mm indoor telecom), `Cat7_Verlegekabel` |
-| **Faber Kabel** | [`Faber_Kabel_all.csv`](en/Cables/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `A-2YL2Y` (2x2–10x2 0.6/0.8 mm outdoor telecom), `J-YStY` (2x2–10x2 0.6/0.8 mm indoor telecom), `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Lapp** | [`Lapp_all.csv`](en/Cables/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (up to 240 mm²), `H05V-K` (0.5–1.0 mm²), `H07V-K` (1.5–25 mm²), `NSGAFOEU` (1.8/3 kV short-circuit-proof 1.5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (UNITRONIC BUS EIB PVC/H/COMBI), `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Helukabel** | [`Helukabel_all.csv`](en/Cables/Helukabel/Helukabel_all.csv) | `NYM-J`, `NYY-J`, `JZ-500_OZ-500`, `Y-CY-JZ_Y-CY-OZ`, `H07RN-F` (up to 300 mm²), `NSGAFOEU` (1.8/3 kV short-circuit-proof 1.5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (E-BUS KNX PVC/FRNC/PE), `Cat7_Verlegekabel` |
+| **Faber Kabel** | [`Faber_Kabel_all.csv`](en/Cables/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (EIB KNX PVC/FRNC/PE), `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Telegärtner** | [`Telegaertner_all.csv`](en/Cables/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0.5 m – 10.0 m, pre-assembled) |
 
 #### `en/Terminals/` (386 items)
@@ -297,7 +297,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 3.287 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 3.296 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -417,12 +417,12 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Rittal** | [`Rittal_all.csv`](data/Kabeleinfuehrung/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 Polyamid-Kabelverschraubungen M12–M63 inkl. Gegenmutter IP68) |
 | **WISKA** | [`WISKA_all.csv`](data/Kabeleinfuehrung/WISKA/WISKA_all.csv) | `SPRINT_ESKV_Kabelverschraubungen` (SPRINT ESKV 12–63 Polyamid-Kabelverschraubungen lichtgrau IP68) |
 
-#### `data/Kabel/` (480 Artikel)
+#### `data/Kabel/` (489 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **Lapp** | [`Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (bis 240 mm²), `H05V-K` (0,5–1,0 mm²), `H07V-K` (1,5–25 mm²), `NSGAFOEU` (1,8/3 kV kurzschlussfest 1,5–240 mm²), `LiYCY`, `A-2YL2Y` (2x2–10x2 0,6/0,8 mm Fernmelde-Erdkabel), `J-YStY` (2x2–10x2 0,6/0,8 mm Fernmeldeleitung), `Cat7_Verlegekabel` (Simplex & Duplex) |
-| **Helukabel** | [`Helukabel_all.csv`](data/Kabel/Helukabel/Helukabel_all.csv) | `NYM-J`, `NYY-J`, `JZ-500_OZ-500`, `Y-CY-JZ_Y-CY-OZ`, `H07RN-F` (bis 300 mm²), `NSGAFOEU` (1,8/3 kV kurzschlussfest 1,5–240 mm²), `LiYCY`, `A-2YL2Y` (2x2–10x2 0,6/0,8 mm Fernmelde-Erdkabel), `J-YStY` (2x2–10x2 0,6/0,8 mm Fernmeldeleitung), `Cat7_Verlegekabel` |
-| **Faber Kabel** | [`Faber_Kabel_all.csv`](data/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (bis 300 mm²), `LiYCY`, `A-2YL2Y` (2x2–10x2 0,6/0,8 mm Fernmelde-Erdkabel), `J-YStY` (2x2–10x2 0,6/0,8 mm Fernmeldeleitung), `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Lapp** | [`Lapp_all.csv`](data/Kabel/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (bis 240 mm²), `H05V-K` (0,5–1,0 mm²), `H07V-K` (1,5–25 mm²), `NSGAFOEU` (1,8/3 kV kurzschlussfest 1,5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (UNITRONIC BUS EIB PVC/H/COMBI), `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Helukabel** | [`Helukabel_all.csv`](data/Kabel/Helukabel/Helukabel_all.csv) | `NYM-J`, `NYY-J`, `JZ-500_OZ-500`, `Y-CY-JZ_Y-CY-OZ`, `H07RN-F` (bis 300 mm²), `NSGAFOEU` (1,8/3 kV kurzschlussfest 1,5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (E-BUS KNX PVC/FRNC/PE), `Cat7_Verlegekabel` |
+| **Faber Kabel** | [`Faber_Kabel_all.csv`](data/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (bis 300 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (EIB KNX PVC/FRNC/PE), `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Telegärtner** | [`Telegaertner_all.csv`](data/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0,5 m – 10,0 m, fertig konfektioniert) |
 
 #### `data/Klemmen/` (386 Artikel)
