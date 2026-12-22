@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 3,076 items, English default):**
+> **Direct download – complete database (all 3,226 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -71,13 +71,13 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Tinkerforge** | [`Tinkerforge_all.csv`](en/E_Mobility/Tinkerforge/Tinkerforge_all.csv) | `WARP3_Charger_Wallbox` (WARP3 Charger Smart & Pro 11/22 kW 5 m / 7.5 m Type 2 cable MID/RFID) |
 | **VW / Elli** | [`VW_Elli_all.csv`](en/E_Mobility/VW_Elli/VW_Elli_all.csv) | `ID_Charger_Elli_Wallbox` (ID. Charger Connect 2 & Pro 2 11/22 kW 4.5 m / 7.5 m Type 2 cable MID/LTE) |
 
-#### `en/Sensors_Switches_Pushbuttons/` (72 items)
+#### `en/Sensors_Switches_Pushbuttons/` (130 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](en/Sensors_Switches_Pushbuttons/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET NC/NO/CO & twin thermostats for enclosures) |
 | **Jung** | [`Jung_all.csv`](en/Sensors_Switches_Pushbuttons/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (surface-mount IP44 switches & sockets), `A-Serie_Unterputz` (flush-mount inserts `505 U`–`539 VU`, `A 1520 WW`, rockers & frames) |
 | **Rittal** | [`Rittal_all.csv`](en/Sensors_Switches_Pushbuttons/Rittal/Rittal_all.csv) | `SK_Thermostate_Hygrostate` (SK 3110.000 thermostat, SK 3118.000 hygrostat, SK 3114.200 digital temperature controller) |
-| **Siemens** | [`Siemens_all.csv`](en/Sensors_Switches_Pushbuttons/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm plastic pushbuttons, E-STOP, selector/key switches, indicator lights 24 V/230 V, contact & LED modules, enclosures), `DELTA_SENTRON_Steckdosen` (SENTRON `5TE6800/01/03` DIN-rail REG sockets, DELTA i-system `5UB1` flush sockets & DELTA fläche `5UB4711` IP44) |
+| **Siemens** | [`Siemens_all.csv`](en/Sensors_Switches_Pushbuttons/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm plastic pushbuttons, E-STOP, selector/key switches, indicator lights, contact & LED modules, enclosures), `SIRIUS_ACT_3SU1_Komplettgeraete` (22 mm plastic & metal complete pushbuttons, illuminated pushbuttons, E-STOPs, indicator lights 24 V/230 V, buzzers & potentiometers), `DELTA_SENTRON_Steckdosen` (SENTRON `5TE6800/01/03` DIN-rail REG sockets, DELTA i-system `5UB1` flush sockets & DELTA fläche `5UB4711` IP44) |
 | **STEGO** | [`STEGO_all.csv`](en/Sensors_Switches_Pushbuttons/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 NC, KTS 011 NO, ZR 011 twin thermostat, ETF 012 electronic hygrotherm) |
 
 #### `en/Plugs/` (69 items)
@@ -95,7 +95,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Murrelektronik** | [`Murrelektronik_all.csv`](en/Transformers/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6.3 kVA), `MDT_Drehstrom_400V` (3-phase 1.5–10 kVA) |
 | **Siemens** | [`Siemens_all.csv`](en/Transformers/Siemens/Siemens_all.csv) | `SITAS_4AM_Transformatoren` (SITAS 4AM control/isolation/safety transformers 100–1000 VA, 400 V/230 V & 230/400 V → 24 V) |
 
-#### `en/Converters/` (73 items)
+#### `en/Converters/` (121 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Adamczewski** | [`Adamczewski_all.csv`](en/Converters/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
@@ -104,7 +104,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **PR electronics** | [`PR_electronics_all.csv`](en/Converters/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Converters/Schneider_Electric/Schneider_Electric_all.csv) | `Altivar_ATV320` (Altivar Machine ATV320 VFDs 0.37–2.2 kW 1~ 230 V & 0.75–15 kW 3~ 400 V) |
 | **SEW-EURODRIVE** | [`SEW_Eurodrive_all.csv`](en/Converters/SEW_Eurodrive/SEW_Eurodrive_all.csv) | `MOVITRAC_B_Frequenzumrichter` (MOVITRAC B MC07B VFDs 0.55–11 kW 3~ 400 V) |
-| **Siemens** | [`Siemens_all.csv`](en/Converters/Siemens/Siemens_all.csv) | `SINAMICS_V20_Frequenzumrichter` (SINAMICS V20 VFDs 0.37–1.5 kW 1~ 230 V & 0.75–15 kW 3~ 400 V) |
+| **Siemens** | [`Siemens_all.csv`](en/Converters/Siemens/Siemens_all.csv) | `SINAMICS_V20_Frequenzumrichter` (SINAMICS V20 VFDs 0.37–1.5 kW 1~ 230 V & 0.75–15 kW 3~ 400 V), `Sanftstarter_3RW30_3RW52` (SIRIUS 3RW30 soft starters 1.5–55 kW & 3RW52 3-phase soft starters 5.5–110 kW, 24 V & 230 V) |
 | **VEGA** | [`VEGA_all.csv`](en/Converters/VEGA/VEGA_all.csv) | `VEGATRENN_Ex_Trenner` (VEGATRENN 141/142 1-/2-channel Ex i power supply isolators 4–20 mA HART) |
 | **Wago** | [`Wago_all.csv`](en/Converters/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` isolation amps, passive isolators, RTD/TC/freq/current) |
 
@@ -235,7 +235,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](en/Voltage_Source_Generator/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1.25–20 A, 24 V DC) |
 | **Weidmüller** | [`Weidmueller_all.csv`](en/Voltage_Source_Generator/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
-#### `en/Relays_Contactors/` (208 items)
+#### `en/Relays_Contactors/` (252 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](en/Relays_Contactors/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Installationsschuetze_ESB` (ESB20–ESB63 REG) |
@@ -245,7 +245,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Legrand** | [`Legrand_all.csv`](en/Relays_Contactors/Legrand/Legrand_all.csv) | `Installationsschuetze_CX3` (CX³ 25 A 2 NO / 4 NO REG with & without manual override) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Relays_Contactors/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 CO & 4 CO, 24 V DC & 230 V AC, with & without manual test button) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Relays_Contactors/Schneider_Electric/Schneider_Electric_all.csv) | `Schneider_Relais_Zeitrelais` (`Acti9 iTL`, `Zelio RE17/RE22`, `Harmony RXM`), `Schuetze_TeSys_Deca_LC1D` (LC1D09–LC1D65A, 4–30 kW AC-3), `Installationsschuetze_Acti9_iCT` (25/40/63 A REG) |
-| **Siemens** | [`Siemens_all.csv`](en/Relays_Contactors/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, screw & spring-loaded), `Installationsschuetze_5TT5` (20–63 A REG) |
+| **Siemens** | [`Siemens_all.csv`](en/Relays_Contactors/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, screw & spring-loaded), `Stern_Dreieck_3RA24` (SIRIUS 3RA24 star-delta combinations 5.5–90 kW, 3RA29 assembly kits & 3RA2816 function module), `Installationsschuetze_5TT5` (20–63 A REG) |
 | **Theben** | [`Theben_all.csv`](en/Relays_Contactors/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` staircase timers, `TR 610`/`612 top3` & `SELEKTA 170 top3` digital/astro time switches) |
 | **Wago** | [`Wago_all.csv`](en/Relays_Contactors/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Series 788 2 CO & Series 858 4 CO, 24 V & 230 V, with & without manual override) |
 
@@ -297,7 +297,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 3.076 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 3.226 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -359,13 +359,13 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Tinkerforge** | [`Tinkerforge_all.csv`](data/Elektromobilitaet/Tinkerforge/Tinkerforge_all.csv) | `WARP3_Charger_Wallbox` (WARP3 Charger Smart & Pro 11/22 kW 5 m / 7,5 m Typ 2 Kabel MID/RFID) |
 | **VW / Elli** | [`VW_Elli_all.csv`](data/Elektromobilitaet/VW_Elli/VW_Elli_all.csv) | `ID_Charger_Elli_Wallbox` (ID. Charger Connect 2 & Pro 2 11/22 kW 4,5 m / 7,5 m Typ 2 Kabel MID/LTE) |
 
-#### `data/Sensorik_Schalter_Taster/` (72 Artikel)
+#### `data/Sensorik_Schalter_Taster/` (130 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data/Sensorik_Schalter_Taster/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET Öffner/Schließer/Wechsler & Doppelthermostat für Schaltschränke) |
 | **Jung** | [`Jung_all.csv`](data/Sensorik_Schalter_Taster/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (Aufputz-Feuchtraum IP44 Schalter & Steckdosen), `A-Serie_Unterputz` (UP-Einsätze `505 U`–`539 VU`, `A 1520 WW`, Wippen & Rahmen alpinweiß) |
 | **Rittal** | [`Rittal_all.csv`](data/Sensorik_Schalter_Taster/Rittal/Rittal_all.csv) | `SK_Thermostate_Hygrostate` (SK 3110.000 Thermostat, SK 3118.000 Hygrostat, SK 3114.200 Digital-Temperaturregler) |
-| **Siemens** | [`Siemens_all.csv`](data/Sensorik_Schalter_Taster/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm Kunststoff Drucktaster, NOT-HALT, Wahl-/Schlüsselschalter, Leuchtmelder 24 V/230 V, Kontakt-/LED-Module, Gehäuse), `DELTA_SENTRON_Steckdosen` (SENTRON `5TE6800/01/03` Hutschienen-Steckdosen REG, DELTA i-system `5UB1` UP & DELTA fläche `5UB4711` IP44) |
+| **Siemens** | [`Siemens_all.csv`](data/Sensorik_Schalter_Taster/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm Kunststoff Drucktaster, NOT-HALT, Wahl-/Schlüsselschalter, Leuchtmelder, Kontakt-/LED-Module, Gehäuse), `SIRIUS_ACT_3SU1_Komplettgeraete` (22 mm Kunststoff & Metall Komplett-Drucktaster, Leuchtdrucktaster, NOT-HALT, Leuchtmelder 24 V/230 V, Summer & Potentiometer), `DELTA_SENTRON_Steckdosen` (SENTRON `5TE6800/01/03` Hutschienen-Steckdosen REG, DELTA i-system `5UB1` UP & DELTA fläche `5UB4711` IP44) |
 | **STEGO** | [`STEGO_all.csv`](data/Sensorik_Schalter_Taster/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 Öffner, KTS 011 Schließer, ZR 011 Zwillings-Thermostat, ETF 012 elektronischer Hygrotherm) |
 
 #### `data/SPS/` (88 Artikel)
@@ -393,7 +393,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data/Transformatoren/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6,3 kVA), `MDT_Drehstrom_400V` (Drehstrom 1,5–10 kVA) |
 | **Siemens** | [`Siemens_all.csv`](data/Transformatoren/Siemens/Siemens_all.csv) | `SITAS_4AM_Transformatoren` (SITAS 4AM Steuer-/Trenn-/Sicherheitstransformatoren 100–1000 VA, 400 V/230 V & 230/400 V → 24 V) |
 
-#### `data/Umformer/` (73 Artikel)
+#### `data/Umformer/` (121 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Adamczewski** | [`Adamczewski_all.csv`](data/Umformer/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
@@ -402,7 +402,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **PR electronics** | [`PR_electronics_all.csv`](data/Umformer/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Umformer/Schneider_Electric/Schneider_Electric_all.csv) | `Altivar_ATV320` (Altivar Machine ATV320 Frequenzumrichter 0,37–2,2 kW 1~ 230 V & 0,75–15 kW 3~ 400 V) |
 | **SEW-EURODRIVE** | [`SEW_Eurodrive_all.csv`](data/Umformer/SEW_Eurodrive/SEW_Eurodrive_all.csv) | `MOVITRAC_B_Frequenzumrichter` (MOVITRAC B MC07B Frequenzumrichter 0,55–11 kW 3~ 400 V) |
-| **Siemens** | [`Siemens_all.csv`](data/Umformer/Siemens/Siemens_all.csv) | `SINAMICS_V20_Frequenzumrichter` (SINAMICS V20 Frequenzumrichter 0,37–1,5 kW 1~ 230 V & 0,75–15 kW 3~ 400 V) |
+| **Siemens** | [`Siemens_all.csv`](data/Umformer/Siemens/Siemens_all.csv) | `SINAMICS_V20_Frequenzumrichter` (SINAMICS V20 Frequenzumrichter 0,37–1,5 kW 1~ 230 V & 0,75–15 kW 3~ 400 V), `Sanftstarter_3RW30_3RW52` (SIRIUS 3RW30 Sanftstarter 1,5–55 kW & 3RW52 3-phasige Sanftstarter 5,5–110 kW, 24 V & 230 V) |
 | **VEGA** | [`VEGA_all.csv`](data/Umformer/VEGA/VEGA_all.csv) | `VEGATRENN_Ex_Trenner` (VEGATRENN 141/142 1-/2-kanalige Ex-i Speisetrenner 4–20 mA HART) |
 | **Wago** | [`Wago_all.csv`](data/Umformer/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` Trennverstärker, Passivtrenner, RTD/TC/Frequenz/Strom) |
 
@@ -523,7 +523,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **KOSTAL** | [`KOSTAL_all.csv`](data/Photovoltaik/KOSTAL/KOSTAL_all.csv) | `PLENTICORE_PIKO_Wechselrichter` (PLENTICORE G3 S/M/L Hybrid & PIKO CI 30/50/100 Gewerbe-Wechselrichter) |
 | **SMA** | [`SMA_all.csv`](data/Photovoltaik/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 
-#### `data/Relais_Schuetze/` (208 Artikel)
+#### `data/Relais_Schuetze/` (252 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data/Relais_Schuetze/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Installationsschuetze_ESB` (ESB20–ESB63 REG) |
@@ -533,7 +533,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Legrand** | [`Legrand_all.csv`](data/Relais_Schuetze/Legrand/Legrand_all.csv) | `Installationsschuetze_CX3` (CX³ 25 A 2S / 4S REG mit & ohne Handschalter) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Relais_Schuetze/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 Wechsler & 4 Wechsler, 24 V DC & 230 V AC, mit & ohne Handbedienung/Prüftaste) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Relais_Schuetze/Schneider_Electric/Schneider_Electric_all.csv) | `Schneider_Relais_Zeitrelais` (`Acti9 iTL`, `Zelio RE17/RE22`, `Harmony RXM`), `Schuetze_TeSys_Deca_LC1D` (LC1D09–LC1D65A, 4–30 kW AC-3), `Installationsschuetze_Acti9_iCT` (25/40/63 A REG) |
-| **Siemens** | [`Siemens_all.csv`](data/Relais_Schuetze/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, Schraub & Federzug), `Installationsschuetze_5TT5` (20–63 A REG) |
+| **Siemens** | [`Siemens_all.csv`](data/Relais_Schuetze/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, Schraub & Federzug), `Stern_Dreieck_3RA24` (SIRIUS 3RA24 Stern-Dreieck-Kombinationen 5,5–90 kW, 3RA29 Bausätze & 3RA2816 Funktionsmodul), `Installationsschuetze_5TT5` (20–63 A REG) |
 | **Theben** | [`Theben_all.csv`](data/Relais_Schuetze/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` Treppenlicht, `TR 610`/`612 top3` & `SELEKTA 170 top3` Digital-/Astro-Zeitschaltuhren) |
 | **Wago** | [`Wago_all.csv`](data/Relais_Schuetze/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Serie 788 2 Wechsler & Serie 858 4 Wechsler, 24 V & 230 V, mit & ohne Handbedienung) |
 
