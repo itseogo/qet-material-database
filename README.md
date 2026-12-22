@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 3,226 items, English default):**
+> **Direct download – complete database (all 3,248 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -224,14 +224,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](en/PLC/Wago/Wago_all.csv) | `WAGO_IO_750_PFC200` (PFC200 750-8212/8210, CC100 751-9301, 750-375 PN, DI/DO/AI/AO/RTD), `Industrial_Switches_852` (852-111/112 ECO, 852-1102 Gigabit, 852-1305 Managed) |
 | **Weidmüller** | [`Weidmueller_all.csv`](en/PLC/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (UC20-WL2000-AC, UR20-FBC-PN-IRT-V2, DI/DO/AI/AO/RTD & UR20-PF-I) |
 
-#### `en/Voltage_Source_Generator/` (83 items)
+#### `en/Voltage_Source_Generator/` (105 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **MEAN WELL** | [`MEAN_WELL_all.csv`](en/Voltage_Source_Generator/MEAN_WELL/MEAN_WELL_all.csv) | `HDR_NDR_SDR_Netzteile` (HDR-15–150, NDR-120–480 & SDR-240/480 DIN-rail 24 V DC power supplies) |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](en/Voltage_Source_Generator/Murrelektronik/Murrelektronik_all.csv) | `Emparro_Netzteile` (Emparro 1AC 5–20 A & 3AC 10–40 A, 24 V DC) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Voltage_Source_Generator/Phoenix_Contact/Phoenix_Contact_all.csv) | `QUINT4_TRIO_Netzteile` (QUINT4-PS 1AC/3AC 2.5–40 A & TRIO-PS-2G 3–20 A, 24 V DC), `QUINT_TRIO_USV_Batterien` (QUINT4-UPS 5–40 A / 500 VA, TRIO-UPS-2G & UPS-BAT PB/LI battery modules) |
 | **PULS** | [`PULS_all.csv`](en/Voltage_Source_Generator/PULS/PULS_all.csv) | `DIMENSION_Netzteile` (CS5/CS10, CP5/CP10/CP20, QS10/QS20, QT20/QT40, 24 V DC) |
-| **Siemens** | [`Siemens_all.csv`](en/Voltage_Source_Generator/Siemens/Siemens_all.csv) | `SITOP_PSU6200_Netzteile` (SITOP PSU6200 1AC 1.3–20 A & 3AC 20–40 A, 24 V DC) |
+| **Siemens** | [`Siemens_all.csv`](en/Voltage_Source_Generator/Siemens/Siemens_all.csv) | `SITOP_PSU6200_Netzteile` (SITOP PSU6200 1AC 1.3–20 A & 3AC 20–40 A, 24 V DC), `SITOP_LOGO_Power_UPS1600` (4AC2402 REG, LOGO!Power 1.3–4 A, SITOP PSU8200/8600, UPS1600 10/20 A & UPS1100/BAT1600 battery modules) |
 | **Wago** | [`Wago_all.csv`](en/Voltage_Source_Generator/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1.25–20 A, 24 V DC) |
 | **Weidmüller** | [`Weidmueller_all.csv`](en/Voltage_Source_Generator/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
@@ -297,7 +297,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 3.226 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 3.248 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -503,14 +503,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Wago** | [`Wago_all.csv`](data/Messgeraete_Pruefeinrichtungen/Wago/Wago_all.csv) | `WAGO_855_Stromwandler` (Serie 855-305/301 Aufsteck- & 855-4001 Kabelumbau-Stromwandler 100–600 A), `WAGO_879_Energiezaehler` (Serie 879-3000/3020/3040/3001/3021 MID/METAS Direkt- & Wandler-Energiezähler Modbus/M-Bus) |
 | **ZIEHL** | [`Ziehl_all.csv`](data/Messgeraete_Pruefeinrichtungen/Ziehl/Ziehl_all.csv) | `Ziehl_STWA_Stromwandler` (STWA1/1H/1AH/2AH Stromwandler) |
 
-#### `data/Spannungsquelle_und_Generator/` (83 Artikel)
+#### `data/Spannungsquelle_und_Generator/` (105 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **MEAN WELL** | [`MEAN_WELL_all.csv`](data/Spannungsquelle_und_Generator/MEAN_WELL/MEAN_WELL_all.csv) | `HDR_NDR_SDR_Netzteile` (HDR-15–150, NDR-120–480 & SDR-240/480 Hutschienen-Netzteile 24 V DC) |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data/Spannungsquelle_und_Generator/Murrelektronik/Murrelektronik_all.csv) | `Emparro_Netzteile` (Emparro 1-phasig 5–20 A & 3-phasig 10–40 A, 24 V DC) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Spannungsquelle_und_Generator/Phoenix_Contact/Phoenix_Contact_all.csv) | `QUINT4_TRIO_Netzteile` (QUINT4-PS 1AC/3AC 2,5–40 A & TRIO-PS-2G 3–20 A, 24 V DC), `QUINT_TRIO_USV_Batterien` (QUINT4-UPS 5–40 A / 500 VA, TRIO-UPS-2G & UPS-BAT Blei-AGM / LiFePO4 Batteriemodule) |
 | **PULS** | [`PULS_all.csv`](data/Spannungsquelle_und_Generator/PULS/PULS_all.csv) | `DIMENSION_Netzteile` (CS5/CS10, CP5/CP10/CP20, QS10/QS20, QT20/QT40, 24 V DC) |
-| **Siemens** | [`Siemens_all.csv`](data/Spannungsquelle_und_Generator/Siemens/Siemens_all.csv) | `SITOP_PSU6200_Netzteile` (SITOP PSU6200 1-phasig 1,3–20 A & 3-phasig 20–40 A, 24 V DC) |
+| **Siemens** | [`Siemens_all.csv`](data/Spannungsquelle_und_Generator/Siemens/Siemens_all.csv) | `SITOP_PSU6200_Netzteile` (SITOP PSU6200 1-phasig 1,3–20 A & 3-phasig 20–40 A, 24 V DC), `SITOP_LOGO_Power_UPS1600` (4AC2402 REG, LOGO!Power 1,3–4 A, SITOP PSU8200/8600, UPS1600 10/20 A & UPS1100/BAT1600 Batteriemodule) |
 | **Wago** | [`Wago_all.csv`](data/Spannungsquelle_und_Generator/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1,25–20 A, 24 V DC) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data/Spannungsquelle_und_Generator/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
