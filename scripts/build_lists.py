@@ -279,7 +279,8 @@ def main() -> int:
             all_rows_de.extend(cat_rows_de)
             all_rows_en.extend(cat_rows_en)
 
-    write_csv(REPO_ROOT / "qet_material_list.csv", all_rows_en, HEADER_LINES_EN)
+    all_csv_path = REPO_ROOT / "qet_material_list.csv"
+    write_csv(all_csv_path, all_rows_en, HEADER_LINES_EN)
     write_csv(REPO_ROOT / "qet_material_list_de.csv", all_rows_de, HEADER_LINES_DE)
 
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -308,6 +309,8 @@ def main() -> int:
     index_payload = {
         "database_updated": db_updated,
         "commit": git_short_commit(),
+        "all_csv": "qet_material_list.csv",
+        "all_sha256": hashlib.sha256(all_csv_path.read_bytes()).hexdigest(),
         "manufacturers": manufacturers_index,
     }
     (REPO_ROOT / "index.json").write_text(
