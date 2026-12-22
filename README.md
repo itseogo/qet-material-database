@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,179 items, English categories):**
+> **Direct download – complete database (all 2,234 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -23,6 +23,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
    - [`qet_material_list.csv`](qet_material_list.csv) *(German categories)*
 2. **Entire category (all manufacturers in one category — English):**
    - [`en/Building_Installation/Building_Installation_all.csv`](en/Building_Installation/Building_Installation_all.csv)
+   - [`en/Cable_Entries/Cable_Entries_all.csv`](en/Cable_Entries/Cable_Entries_all.csv)
    - [`en/Cables/Cables_all.csv`](en/Cables/Cables_all.csv)
    - [`en/Connectors/Connectors_all.csv`](en/Connectors/Connectors_all.csv)
    - [`en/Contactors/Contactors_all.csv`](en/Contactors/Contactors_all.csv)
@@ -84,6 +85,15 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **PR electronics** | [`PR_electronics_all.csv`](en/Signal_Conditioners/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
 | **VEGA** | [`VEGA_all.csv`](en/Signal_Conditioners/VEGA/VEGA_all.csv) | `VEGATRENN_Ex_Trenner` (VEGATRENN 141/142 1-/2-channel Ex i power supply isolators 4–20 mA HART) |
 | **Wago** | [`Wago_all.csv`](en/Signal_Conditioners/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` isolation amps, passive isolators, RTD/TC/freq/current) |
+
+#### `en/Cable_Entries/` (55 items)
+| Manufacturer | Combined file | Individual series |
+| :--- | :--- | :--- |
+| **Helukabel** | [`Helukabel_all.csv`](en/Cable_Entries/Helukabel/Helukabel_all.csv) | `HELUTOP_HT-PA_Kabelverschraubungen` (HELUTOP HT-PA polyamide cable glands M12–M63 light grey IP68) |
+| **icotek** | [`icotek_all.csv`](en/Cable_Entries/icotek/icotek_all.csv) | `KEL_Kabeleinfuehrungen_KT_Tuellen` (KEL-ER 24/10/7/4 IP66 & KEL-U 24/10 split cable entry frames, KEL-DPZ 24/32 & 24/42 membrane plates, KT 4–14 grommets) |
+| **Kleinhuis** | [`Kleinhuis_all.csv`](en/Cable_Entries/Kleinhuis/Kleinhuis_all.csv) | `IPON_Kabelverschraubungen` (IPON polyamide cable glands M12–M63 light grey IP68) |
+| **Lapp** | [`Lapp_all.csv`](en/Cable_Entries/Lapp/Lapp_all.csv) | `SKINTOP_ST-M_MS-M_Kabelverschraubungen` (SKINTOP ST-M polyamide M12–M63, MS-M brass M16–M40 & MS-SC-M EMC M16–M40 IP68) |
+| **Rittal** | [`Rittal_all.csv`](en/Cable_Entries/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 polyamide cable glands M12–M63 incl. locknut IP68) |
 
 #### `en/Cables/` (381 items)
 | Manufacturer | Combined file | Individual series |
@@ -249,7 +259,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.179 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.234 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -264,6 +274,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
    - [`data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv`](data/Gebaeudeinstallation/Gebaeudeinstallation_all.csv)
    - [`data/Heizungen/Heizungen_all.csv`](data/Heizungen/Heizungen_all.csv)
    - [`data/Kabel/Kabel_all.csv`](data/Kabel/Kabel_all.csv)
+   - [`data/Kabeleinfuehrung/Kabeleinfuehrung_all.csv`](data/Kabeleinfuehrung/Kabeleinfuehrung_all.csv)
    - [`data/Klemmen/Klemmen_all.csv`](data/Klemmen/Klemmen_all.csv)
    - [`data/KNX/KNX_all.csv`](data/KNX/KNX_all.csv)
    - [`data/Leuchten/Leuchten_all.csv`](data/Leuchten/Leuchten_all.csv)
@@ -333,6 +344,15 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **PR electronics** | [`PR_electronics_all.csv`](data/Umformer/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
 | **VEGA** | [`VEGA_all.csv`](data/Umformer/VEGA/VEGA_all.csv) | `VEGATRENN_Ex_Trenner` (VEGATRENN 141/142 1-/2-kanalige Ex-i Speisetrenner 4–20 mA HART) |
 | **Wago** | [`Wago_all.csv`](data/Umformer/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` Trennverstärker, Passivtrenner, RTD/TC/Frequenz/Strom) |
+
+#### `data/Kabeleinfuehrung/` (55 Artikel)
+| Hersteller | Gesamtdatei | Einzelserien |
+| :--- | :--- | :--- |
+| **Helukabel** | [`Helukabel_all.csv`](data/Kabeleinfuehrung/Helukabel/Helukabel_all.csv) | `HELUTOP_HT-PA_Kabelverschraubungen` (HELUTOP HT-PA Polyamid-Kabelverschraubungen M12–M63 lichtgrau IP68) |
+| **icotek** | [`icotek_all.csv`](data/Kabeleinfuehrung/icotek/icotek_all.csv) | `KEL_Kabeleinfuehrungen_KT_Tuellen` (KEL-ER 24/10/7/4 IP66 & KEL-U 24/10 teilbare Kabeleinführungsleisten, KEL-DPZ 24/32 & 24/42 Membranplatten, KT 4–14 Tüllen) |
+| **Kleinhuis** | [`Kleinhuis_all.csv`](data/Kabeleinfuehrung/Kleinhuis/Kleinhuis_all.csv) | `IPON_Kabelverschraubungen` (IPON Polyamid-Kabelverschraubungen M12–M63 lichtgrau IP68) |
+| **Lapp** | [`Lapp_all.csv`](data/Kabeleinfuehrung/Lapp/Lapp_all.csv) | `SKINTOP_ST-M_MS-M_Kabelverschraubungen` (SKINTOP ST-M Polyamid M12–M63, MS-M Messing M16–M40 & MS-SC-M EMV M16–M40 IP68) |
+| **Rittal** | [`Rittal_all.csv`](data/Kabeleinfuehrung/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 Polyamid-Kabelverschraubungen M12–M63 inkl. Gegenmutter IP68) |
 
 #### `data/Kabel/` (381 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
