@@ -1,5 +1,13 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Helukabel A-2Y(L)2Y St III Bd 2x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34100;Helukabel;34100;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,6;Kabel;;;;;8,5;;;;4;VDE 0816;4060892261084
+Helukabel A-2Y(L)2Y St III Bd 4x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34101;Helukabel;34101;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,6;Kabel;;;;;10,5;;;;8;VDE 0816;4060892261091
+Helukabel A-2Y(L)2Y St III Bd 6x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34102;Helukabel;34102;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,6;Kabel;;;;;11,5;;;;12;VDE 0816;4060892261107
+Helukabel A-2Y(L)2Y St III Bd 10x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34103;Helukabel;34103;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,6;Kabel;;;;;13,0;;;;20;VDE 0816;4060892261114
+Helukabel A-2Y(L)2Y St III Bd 2x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34130;Helukabel;34130;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,8;Kabel;;;;;9,5;;;;4;VDE 0816;4060892261244
+Helukabel A-2Y(L)2Y St III Bd 4x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34131;Helukabel;34131;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,8;Kabel;;;;;12,0;;;;8;VDE 0816;4060892261251
+Helukabel A-2Y(L)2Y St III Bd 6x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34132;Helukabel;34132;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,8;Kabel;;;;;13,5;;;;12;VDE 0816;4060892261268
+Helukabel A-2Y(L)2Y St III Bd 10x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34133;Helukabel;34133;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,8;Kabel;;;;;15,5;;;;20;VDE 0816;
 HELUKAT 1200-7A Cat.7A Simplex 4x2xAWG23 S/FTP;HELU.803380;Helukabel;803380;;;1;m;;;;Cat.7A Simplex;Kabel;;;;;7,5;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4060892313967
 H07RN-F 2x1;HELU.37019;Helukabel;37019;;;1;m;;;;;Kabel;450/750V;;;;7,9;;;;2;BN,BU;4060892164088
 H07RN-F 2x1,5;HELU.37020;Helukabel;37020;;;1;m;;;;;Kabel;450/750V;;;;10,0;;;;2;BN,BU;4060892164095

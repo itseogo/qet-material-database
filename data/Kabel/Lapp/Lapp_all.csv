@@ -1,5 +1,13 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Lapp A-2Y(L)2Y St III Bd 2x2x0,6 Fernmelde-Außenkabel Erdkabel;LAPP.1591050;Lapp;1591050;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,6;Kabel;;;;;8,5;;;;4;VDE 0816;4044773105872
+Lapp A-2Y(L)2Y St III Bd 4x2x0,6 Fernmelde-Außenkabel Erdkabel;LAPP.1591051;Lapp;1591051;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,6;Kabel;;;;;10,5;;;;8;VDE 0816;
+Lapp A-2Y(L)2Y St III Bd 6x2x0,6 Fernmelde-Außenkabel Erdkabel;LAPP.1591052;Lapp;1591052;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,6;Kabel;;;;;11,5;;;;12;VDE 0816;4044774745374
+Lapp A-2Y(L)2Y St III Bd 10x2x0,6 Fernmelde-Außenkabel Erdkabel;LAPP.1591053;Lapp;1591053;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,6;Kabel;;;;;13,0;;;;20;VDE 0816;4044774745435
+Lapp A-2Y(L)2Y St III Bd 2x2x0,8 Fernmelde-Außenkabel Erdkabel;LAPP.1591150;Lapp;1591150;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,8;Kabel;;;;;9,5;;;;4;VDE 0816;4044773104479
+Lapp A-2Y(L)2Y St III Bd 4x2x0,8 Fernmelde-Außenkabel Erdkabel;LAPP.1591151;Lapp;1591151;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,8;Kabel;;;;;12,0;;;;8;VDE 0816;4044773104448
+Lapp A-2Y(L)2Y St III Bd 6x2x0,8 Fernmelde-Außenkabel Erdkabel;LAPP.1591152;Lapp;1591152;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,8;Kabel;;;;;13,5;;;;12;VDE 0816;4044774745855
+Lapp A-2Y(L)2Y St III Bd 10x2x0,8 Fernmelde-Außenkabel Erdkabel;LAPP.1591153;Lapp;1591153;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,8;Kabel;;;;;15,5;;;;20;VDE 0816;4044774745893
 UNITRONIC LAN 1000 Cat.7 Simplex 4x2xAWG23 S/FTP;LAPP.2170614;Lapp;2170614;;;1;m;;;;Cat.7 Simplex;Kabel;;;;;7,8;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4044773117295
 UNITRONIC LAN 1000 Cat.7A Duplex 2x(4x2xAWG23) S/FTP;LAPP.2170981;Lapp;2170981;;;1;m;;;;Cat.7A Duplex;Kabel;;;;;15,6;7,8;;;16;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN,WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4064727974149
 H05V-K 1x0,5 grün-gelb;LAPP.4510001;Lapp;4510001;;;1;m;Schaltlitze;;;H05V-K 0,5 GNYE;Kabel;300/500V;;;;2,5;;;;1;GNYE;
