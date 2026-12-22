@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-22T18:40:54Z",
-  "commit": "2854f3f",
+  "database_updated": "2026-12-22T18:40:57Z",
+  "commit": "393a58e",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "498b7185cfd75f2015b8dc69faec5c5bc70895fdec71bd83cee6a79580e23dc2",
+  "all_sha256": "3a67667fc82fe389ff933f2e0ed3bbbaf49c6385dab1404a73d5640ac8bfa51a",
   "manufacturers": [
     {
       "id": "abb",
@@ -170,15 +170,15 @@
       "file": "manufacturers/hager.csv",
       "items": 124,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "450b9358b8a4051d93d2b8a19cd13abdd0493ed966190b448f49db2fdd057c5e"
+      "sha256": "f3ff8f108422bd168569a45164bf8a340279b6c0d0ca5379a3b34bd6cf6524ee"
     },
     {
       "id": "harting",
       "name": "HARTING",
       "file": "manufacturers/harting.csv",
       "items": 34,
-      "updated": "2026-12-22T18:40:54Z",
-      "sha256": "4b2e1cf66073a41281e604ebcc0f613d4df8bb5305873e8a4ff853c213fee94d"
+      "updated": "2026-12-22T18:40:57Z",
+      "sha256": "595ef9dce344439a19e2bca421a36ebbecb20d0c2ce3a21e7059f6ba99185fbc"
     },
     {
       "id": "helukabel",
@@ -218,7 +218,7 @@
       "file": "manufacturers/ifm_electronic.csv",
       "items": 28,
       "updated": "2026-12-22T18:39:04Z",
-      "sha256": "a4b9877af7f615c7449de234e1308c1a3fe79c05b33799417db3344375c832ed"
+      "sha256": "a17a5c1193955c32108bd14b1df4b3bbf9af26b2c6e23893610f777cfd57eca5"
     },
     {
       "id": "janitza",
@@ -314,7 +314,7 @@
       "file": "manufacturers/metz_connect.csv",
       "items": 10,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "558cf90263d153663911a0b8d2e33bcc162ac82ebe3629177c9f548103159c08"
+      "sha256": "7b5db01bf739f915652499a223a82b83f415f1818be1894b31554670604258c8"
     },
     {
       "id": "moxa",
@@ -329,8 +329,8 @@
       "name": "Murrelektronik",
       "file": "manufacturers/murrelektronik.csv",
       "items": 68,
-      "updated": "2026-12-22T18:39:04Z",
-      "sha256": "917e824f8a03d816a0a4c60aafcc8ca43f85420c39b5e8f7fd1737b884dc1be0"
+      "updated": "2026-12-22T18:40:57Z",
+      "sha256": "9edc19b033de5ba317cd3fb02fb01544b1ad4e4e41e449728d0cf58b0d2f427e"
     },
     {
       "id": "nzr",
@@ -370,7 +370,7 @@
       "file": "manufacturers/pepperl_fuchs.csv",
       "items": 25,
       "updated": "2026-12-22T18:39:04Z",
-      "sha256": "3a345daa79413f3d1a9bc3498f0d690720da9cabe64c8ef816fbff2c891444eb"
+      "sha256": "70141caab63be008e95386744e097358d00abca64cfd38ca32429d5370aab200"
     },
     {
       "id": "phoenix_contact",
