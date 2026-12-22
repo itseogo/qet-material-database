@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 2,601 items, English categories):**
+> **Direct download – complete database (all 2,641 items, English categories):**
 > 👉 [Download `qet_material_list_en.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) *(Right-click → "Save link as…")*
 > *(German categories: [`qet_material_list.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -84,12 +84,16 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Murrelektronik** | [`Murrelektronik_all.csv`](en/Transformers/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6.3 kVA), `MDT_Drehstrom_400V` (3-phase 1.5–10 kVA) |
 | **Siemens** | [`Siemens_all.csv`](en/Transformers/Siemens/Siemens_all.csv) | `SITAS_4AM_Transformatoren` (SITAS 4AM control/isolation/safety transformers 100–1000 VA, 400 V/230 V & 230/400 V → 24 V) |
 
-#### `en/Signal_Conditioners/` (33 items)
+#### `en/Signal_Conditioners/` (73 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Adamczewski** | [`Adamczewski_all.csv`](en/Signal_Conditioners/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
+| **Danfoss** | [`Danfoss_all.csv`](en/Signal_Conditioners/Danfoss/Danfoss_all.csv) | `VLT_Micro_Drive_FC51` (VLT Micro Drive FC 51 VFDs 0.37–1.5 kW 1~ 230 V & 0.37–7.5 kW 3~ 400 V) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](en/Signal_Conditioners/Phoenix_Contact/Phoenix_Contact_all.csv) | `MINI_Analog_Pro_Trennverstaerker` (`MINI MCR-2` isolation amps, passive isolators, RTD/TC) |
 | **PR electronics** | [`PR_electronics_all.csv`](en/Signal_Conditioners/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
+| **Schneider Electric** | [`Schneider_Electric_all.csv`](en/Signal_Conditioners/Schneider_Electric/Schneider_Electric_all.csv) | `Altivar_ATV320` (Altivar Machine ATV320 VFDs 0.37–2.2 kW 1~ 230 V & 0.75–15 kW 3~ 400 V) |
+| **SEW-EURODRIVE** | [`SEW_Eurodrive_all.csv`](en/Signal_Conditioners/SEW_Eurodrive/SEW_Eurodrive_all.csv) | `MOVITRAC_B_Frequenzumrichter` (MOVITRAC B MC07B VFDs 0.55–11 kW 3~ 400 V) |
+| **Siemens** | [`Siemens_all.csv`](en/Signal_Conditioners/Siemens/Siemens_all.csv) | `SINAMICS_V20_Frequenzumrichter` (SINAMICS V20 VFDs 0.37–1.5 kW 1~ 230 V & 0.75–15 kW 3~ 400 V) |
 | **VEGA** | [`VEGA_all.csv`](en/Signal_Conditioners/VEGA/VEGA_all.csv) | `VEGATRENN_Ex_Trenner` (VEGATRENN 141/142 1-/2-channel Ex i power supply isolators 4–20 mA HART) |
 | **Wago** | [`Wago_all.csv`](en/Signal_Conditioners/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` isolation amps, passive isolators, RTD/TC/freq/current) |
 
@@ -290,7 +294,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 2.601 Artikel, deutsche Kategorien):**
+> **Direkt-Download komplette Datenbank (alle 2.641 Artikel, deutsche Kategorien):**
 > 👉 [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > *(Englische Kategorien: [`qet_material_list_en.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_en.csv) & Ordner `en/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -374,12 +378,16 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data/Transformatoren/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6,3 kVA), `MDT_Drehstrom_400V` (Drehstrom 1,5–10 kVA) |
 | **Siemens** | [`Siemens_all.csv`](data/Transformatoren/Siemens/Siemens_all.csv) | `SITAS_4AM_Transformatoren` (SITAS 4AM Steuer-/Trenn-/Sicherheitstransformatoren 100–1000 VA, 400 V/230 V & 230/400 V → 24 V) |
 
-#### `data/Umformer/` (33 Artikel)
+#### `data/Umformer/` (73 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Adamczewski** | [`Adamczewski_all.csv`](data/Umformer/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
+| **Danfoss** | [`Danfoss_all.csv`](data/Umformer/Danfoss/Danfoss_all.csv) | `VLT_Micro_Drive_FC51` (VLT Micro Drive FC 51 Frequenzumrichter 0,37–1,5 kW 1~ 230 V & 0,37–7,5 kW 3~ 400 V) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data/Umformer/Phoenix_Contact/Phoenix_Contact_all.csv) | `MINI_Analog_Pro_Trennverstaerker` (`MINI MCR-2` Trennverstärker, Passivtrenner, RTD/TC) |
 | **PR electronics** | [`PR_electronics_all.csv`](data/Umformer/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
+| **Schneider Electric** | [`Schneider_Electric_all.csv`](data/Umformer/Schneider_Electric/Schneider_Electric_all.csv) | `Altivar_ATV320` (Altivar Machine ATV320 Frequenzumrichter 0,37–2,2 kW 1~ 230 V & 0,75–15 kW 3~ 400 V) |
+| **SEW-EURODRIVE** | [`SEW_Eurodrive_all.csv`](data/Umformer/SEW_Eurodrive/SEW_Eurodrive_all.csv) | `MOVITRAC_B_Frequenzumrichter` (MOVITRAC B MC07B Frequenzumrichter 0,55–11 kW 3~ 400 V) |
+| **Siemens** | [`Siemens_all.csv`](data/Umformer/Siemens/Siemens_all.csv) | `SINAMICS_V20_Frequenzumrichter` (SINAMICS V20 Frequenzumrichter 0,37–1,5 kW 1~ 230 V & 0,75–15 kW 3~ 400 V) |
 | **VEGA** | [`VEGA_all.csv`](data/Umformer/VEGA/VEGA_all.csv) | `VEGATRENN_Ex_Trenner` (VEGATRENN 141/142 1-/2-kanalige Ex-i Speisetrenner 4–20 mA HART) |
 | **Wago** | [`Wago_all.csv`](data/Umformer/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` Trennverstärker, Passivtrenner, RTD/TC/Frequenz/Strom) |
 
