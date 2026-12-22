@@ -1,27 +1,27 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Abschlussdeckel D-PT 1,5/S (2-Leiter), 2,2 mm, grau;PXC.3208142;Phoenix Contact;3208142;;Phoenix Contact;1;stk;;;;D-PT 1,5/S;Klemmen;;;;;2,2;45;24,3;;;;
-Abschlussdeckel D-ST 2,5 (für PT 2,5, 2-Leiter), 2,2 mm, grau;PXC.3030417;Phoenix Contact;3030417;;Phoenix Contact;1;stk;;;;D-ST 2,5;Klemmen;;;;;2,2;48,6;29,1;;;;
-Abschlussdeckel D-ST 2,5-TWIN (für PT 2,5-TWIN, 3-Leiter), 2,2 mm, grau;PXC.3030488;Phoenix Contact;3030488;;Phoenix Contact;1;stk;;;;D-ST 2,5-TWIN;Klemmen;;;;;2,2;60,5;29,1;;;;
-Abschlussdeckel D-ST 2,5-QUATTRO (für PT 2,5-QUATTRO, 4-Leiter), 2,2 mm, grau;PXC.3030514;Phoenix Contact;3030514;;Phoenix Contact;1;stk;;;;D-ST 2,5-QUATTRO;Klemmen;;;;;2,2;72,2;29,1;;;;
-Abschlussdeckel D-ST 4 (für PT 4, 2-Leiter), 2,2 mm, grau;PXC.3030420;Phoenix Contact;3030420;;Phoenix Contact;1;stk;;;;D-ST 4;Klemmen;;;;;2,2;56;29,1;;;;
-Abschlussdeckel D-PT 6 (2-Leiter), 2,2 mm, grau;PXC.3212044;Phoenix Contact;3212044;;Phoenix Contact;1;stk;;;;D-PT 6;Klemmen;;;;;2,2;57,7;36;;;;
-Abschlussdeckel D-PT 10 (2-Leiter), 2,2 mm, grau;PXC.3212057;Phoenix Contact;3212057;;Phoenix Contact;1;stk;;;;D-PT 10;Klemmen;;;;;2,2;67,7;42,6;;;;
-Abschlussdeckel D-PT 16 N (2-Leiter), 2,2 mm, grau;PXC.3212060;Phoenix Contact;3212060;;Phoenix Contact;1;stk;;;;D-PT 16 N;Klemmen;;;;;2,2;75,4;44,6;;;;
-Abschlussdeckel D-PTTB 2,5 (für Doppelstockklemmen), 2,2 mm, grau;PXC.3211634;Phoenix Contact;3211634;;Phoenix Contact;1;stk;;;;D-PTTB 2,5;Klemmen;;;;;2,2;68;39,6;;;;
-Abschlussdeckel D-PTI/3 (für Installationsetagenklemmen), 2,2 mm, grau;PXC.3213975;Phoenix Contact;3213975;;Phoenix Contact;1;stk;;;;D-PTI/3;Klemmen;;;;;2,2;101;48,2;;;;
-Steckbrücke 2-polig FBS 2-3,5 (Raster 3,5 mm), rot;PXC.3213014;Phoenix Contact;3213014;;Phoenix Contact;1;stk;;;;FBS 2-3,5;Klemmen;500 V;17,5 A;;;;;;;;;
-Steckbrücke 2-polig FBS 2-5 (Raster 5,2 mm), rot;PXC.3030161;Phoenix Contact;3030161;;Phoenix Contact;1;stk;;;;FBS 2-5;Klemmen;800 V;24 A;;;;;;;;;
-Steckbrücke 3-polig FBS 3-5 (Raster 5,2 mm), rot;PXC.3030174;Phoenix Contact;3030174;;Phoenix Contact;1;stk;;;;FBS 3-5;Klemmen;800 V;24 A;;;;;;;;;
-Steckbrücke 4-polig FBS 4-5 (Raster 5,2 mm), rot;PXC.3030187;Phoenix Contact;3030187;;Phoenix Contact;1;stk;;;;FBS 4-5;Klemmen;800 V;24 A;;;;;;;;;
-Steckbrücke 5-polig FBS 5-5 (Raster 5,2 mm), rot;PXC.3030190;Phoenix Contact;3030190;;Phoenix Contact;1;stk;;;;FBS 5-5;Klemmen;800 V;24 A;;;;;;;;;
-Steckbrücke 10-polig FBS 10-5 (Raster 5,2 mm), rot;PXC.3030213;Phoenix Contact;3030213;;Phoenix Contact;1;stk;;;;FBS 10-5;Klemmen;800 V;24 A;;;;;;;;;
-Steckbrücke 2-polig FBS 2-6 (Raster 6,2 mm), rot;PXC.3030336;Phoenix Contact;3030336;;Phoenix Contact;1;stk;;;;FBS 2-6;Klemmen;800 V;32 A;;;;;;;;;
-Steckbrücke 3-polig FBS 3-6 (Raster 6,2 mm), rot;PXC.3030242;Phoenix Contact;3030242;;Phoenix Contact;1;stk;;;;FBS 3-6;Klemmen;800 V;32 A;;;;;;;;;
-Steckbrücke 5-polig FBS 5-6 (Raster 6,2 mm), rot;PXC.3030349;Phoenix Contact;3030349;;Phoenix Contact;1;stk;;;;FBS 5-6;Klemmen;800 V;32 A;;;;;;;;;
-Steckbrücke 10-polig FBS 10-6 (Raster 6,2 mm), rot;PXC.3030271;Phoenix Contact;3030271;;Phoenix Contact;1;stk;;;;FBS 10-6;Klemmen;800 V;32 A;;;;;;;;;
-Steckbrücke 2-polig FBS 2-8 (Raster 8,2 mm), rot;PXC.3030284;Phoenix Contact;3030284;;Phoenix Contact;1;stk;;;;FBS 2-8;Klemmen;1000 V;41 A;;;;;;;;;
-Steckbrücke 2-polig FBS 2-10 (Raster 10,2 mm), rot;PXC.3005947;Phoenix Contact;3005947;;Phoenix Contact;1;stk;;;;FBS 2-10;Klemmen;1000 V;57 A;;;;;;;;;
-Steckbrücke 2-polig FBS 2-12 (Raster 12,2 mm), rot;PXC.3005950;Phoenix Contact;3005950;;Phoenix Contact;1;stk;;;;FBS 2-12;Klemmen;1000 V;76 A;;;;;;;;;
-Schnellmontage-Endhalter CLIPFIX 35-5 für NS 35, 5,15 mm breit, grau;PXC.3022276;Phoenix Contact;3022276;;Phoenix Contact;1;stk;;;;CLIPFIX 35-5;Klemmen;;;;;5,15;48,6;32,4;;;;
-Schnellmontage-Endhalter CLIPFIX 35 für NS 35, 9,5 mm breit, grau;PXC.3022218;Phoenix Contact;3022218;;Phoenix Contact;1;stk;;;;CLIPFIX 35;Klemmen;;;;;9,5;48,6;35,3;;;;
+Abschlussdeckel D-PT 1,5/S (2-Leiter), 2,2 mm, grau;PXC.3208142;Phoenix Contact;3208142;;Phoenix Contact;1;stk;;;;D-PT 1,5/S;Klemmen;;;;;2,2;45;24,3;;;;4046356564397
+Abschlussdeckel D-ST 2,5 (für PT 2,5, 2-Leiter), 2,2 mm, grau;PXC.3030417;Phoenix Contact;3030417;;Phoenix Contact;1;stk;;;;D-ST 2,5;Klemmen;;;;;2,2;48,6;29,1;;;;4017918188047
+Abschlussdeckel D-ST 2,5-TWIN (für PT 2,5-TWIN, 3-Leiter), 2,2 mm, grau;PXC.3030488;Phoenix Contact;3030488;;Phoenix Contact;1;stk;;;;D-ST 2,5-TWIN;Klemmen;;;;;2,2;60,5;29,1;;;;4017918187996
+Abschlussdeckel D-ST 2,5-QUATTRO (für PT 2,5-QUATTRO, 4-Leiter), 2,2 mm, grau;PXC.3030514;Phoenix Contact;3030514;;Phoenix Contact;1;stk;;;;D-ST 2,5-QUATTRO;Klemmen;;;;;2,2;72,2;29,1;;;;4017918187972
+Abschlussdeckel D-ST 4 (für PT 4, 2-Leiter), 2,2 mm, grau;PXC.3030420;Phoenix Contact;3030420;;Phoenix Contact;1;stk;;;;D-ST 4;Klemmen;;;;;2,2;56;29,1;;;;4017918188030
+Abschlussdeckel D-PT 6 (2-Leiter), 2,2 mm, grau;PXC.3212044;Phoenix Contact;3212044;;Phoenix Contact;1;stk;;;;D-PT 6;Klemmen;;;;;2,2;57,7;36;;;;4046356494786
+Abschlussdeckel D-PT 10 (2-Leiter), 2,2 mm, grau;PXC.3212057;Phoenix Contact;3212057;;Phoenix Contact;1;stk;;;;D-PT 10;Klemmen;;;;;2,2;67,7;42,6;;;;4046356703772
+Abschlussdeckel D-PT 16 N (2-Leiter), 2,2 mm, grau;PXC.3212060;Phoenix Contact;3212060;;Phoenix Contact;1;stk;;;;D-PT 16 N;Klemmen;;;;;2,2;75,4;44,6;;;;4046356494854
+Abschlussdeckel D-PTTB 2,5 (für Doppelstockklemmen), 2,2 mm, grau;PXC.3211634;Phoenix Contact;3211634;;Phoenix Contact;1;stk;;;;D-PTTB 2,5;Klemmen;;;;;2,2;68;39,6;;;;4046356428378
+Abschlussdeckel D-PTI/3 (für Installationsetagenklemmen), 2,2 mm, grau;PXC.3213975;Phoenix Contact;3213975;;Phoenix Contact;1;stk;;;;D-PTI/3;Klemmen;;;;;2,2;101;48,2;;;;4046356609838
+Steckbrücke 2-polig FBS 2-3,5 (Raster 3,5 mm), rot;PXC.3213014;Phoenix Contact;3213014;;Phoenix Contact;1;stk;;;;FBS 2-3,5;Klemmen;500 V;17,5 A;;;;;;;;;4046356549219
+Steckbrücke 2-polig FBS 2-5 (Raster 5,2 mm), rot;PXC.3030161;Phoenix Contact;3030161;;Phoenix Contact;1;stk;;;;FBS 2-5;Klemmen;800 V;24 A;;;;;;;;;4017918188511
+Steckbrücke 3-polig FBS 3-5 (Raster 5,2 mm), rot;PXC.3030174;Phoenix Contact;3030174;;Phoenix Contact;1;stk;;;;FBS 3-5;Klemmen;800 V;24 A;;;;;;;;;4017918188528
+Steckbrücke 4-polig FBS 4-5 (Raster 5,2 mm), rot;PXC.3030187;Phoenix Contact;3030187;;Phoenix Contact;1;stk;;;;FBS 4-5;Klemmen;800 V;24 A;;;;;;;;;4017918193829
+Steckbrücke 5-polig FBS 5-5 (Raster 5,2 mm), rot;PXC.3030190;Phoenix Contact;3030190;;Phoenix Contact;1;stk;;;;FBS 5-5;Klemmen;800 V;24 A;;;;;;;;;4017918188535
+Steckbrücke 10-polig FBS 10-5 (Raster 5,2 mm), rot;PXC.3030213;Phoenix Contact;3030213;;Phoenix Contact;1;stk;;;;FBS 10-5;Klemmen;800 V;24 A;;;;;;;;;4017918188542
+Steckbrücke 2-polig FBS 2-6 (Raster 6,2 mm), rot;PXC.3030336;Phoenix Contact;3030336;;Phoenix Contact;1;stk;;;;FBS 2-6;Klemmen;800 V;32 A;;;;;;;;;4017918188818
+Steckbrücke 3-polig FBS 3-6 (Raster 6,2 mm), rot;PXC.3030242;Phoenix Contact;3030242;;Phoenix Contact;1;stk;;;;FBS 3-6;Klemmen;800 V;32 A;;;;;;;;;4017918188566
+Steckbrücke 5-polig FBS 5-6 (Raster 6,2 mm), rot;PXC.3030349;Phoenix Contact;3030349;;Phoenix Contact;1;stk;;;;FBS 5-6;Klemmen;800 V;32 A;;;;;;;;;4017918188801
+Steckbrücke 10-polig FBS 10-6 (Raster 6,2 mm), rot;PXC.3030271;Phoenix Contact;3030271;;Phoenix Contact;1;stk;;;;FBS 10-6;Klemmen;800 V;32 A;;;;;;;;;4017918188580
+Steckbrücke 2-polig FBS 2-8 (Raster 8,2 mm), rot;PXC.3030284;Phoenix Contact;3030284;;Phoenix Contact;1;stk;;;;FBS 2-8;Klemmen;1000 V;41 A;;;;;;;;;4017918188603
+Steckbrücke 2-polig FBS 2-10 (Raster 10,2 mm), rot;PXC.3005947;Phoenix Contact;3005947;;Phoenix Contact;1;stk;;;;FBS 2-10;Klemmen;1000 V;57 A;;;;;;;;;4017918168759
+Steckbrücke 2-polig FBS 2-12 (Raster 12,2 mm), rot;PXC.3005950;Phoenix Contact;3005950;;Phoenix Contact;1;stk;;;;FBS 2-12;Klemmen;1000 V;76 A;;;;;;;;;4017918168742
+Schnellmontage-Endhalter CLIPFIX 35-5 für NS 35, 5,15 mm breit, grau;PXC.3022276;Phoenix Contact;3022276;;Phoenix Contact;1;stk;;;;CLIPFIX 35-5;Klemmen;;;;;5,15;48,6;32,4;;;;4017918194154
+Schnellmontage-Endhalter CLIPFIX 35 für NS 35, 9,5 mm breit, grau;PXC.3022218;Phoenix Contact;3022218;;Phoenix Contact;1;stk;;;;CLIPFIX 35;Klemmen;;;;;9,5;48,6;35,3;;;;4017918156541

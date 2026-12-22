@@ -1,17 +1,17 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 2.5mm² grau;SIE.8WH6000-0AF00;Siemens;8WH6000-0AF00;;;1;stk;Durchgangsklemme;;;8WH6 2.5mm²;Klemmen;800V;24A;;;5.2;;;;;;
-Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 2.5mm² blau;SIE.8WH6000-0AF01;Siemens;8WH6000-0AF01;;;1;stk;Neutralleiterklemme;;;8WH6 2.5mm²;Klemmen;800V;24A;;;5.2;;;;;;
-Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 2.5mm² grün-gelb;SIE.8WH6000-0CF07;Siemens;8WH6000-0CF07;;;1;stk;Schutzleiterklemme;;;8WH6 2.5mm² PE;Klemmen;;;;;5.2;;;;;;
-Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 4mm² grau;SIE.8WH6000-0AG00;Siemens;8WH6000-0AG00;;;1;stk;Durchgangsklemme;;;8WH6 4mm²;Klemmen;800V;32A;;;6.2;;;;;;
-Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 4mm² blau;SIE.8WH6000-0AG01;Siemens;8WH6000-0AG01;;;1;stk;Neutralleiterklemme;;;8WH6 4mm²;Klemmen;800V;32A;;;6.2;;;;;;
-Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 4mm² grün-gelb;SIE.8WH6000-0CG07;Siemens;8WH6000-0CG07;;;1;stk;Schutzleiterklemme;;;8WH6 4mm² PE;Klemmen;;;;;6.2;;;;;;
-Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 6mm² grau;SIE.8WH6000-0AH00;Siemens;8WH6000-0AH00;;;1;stk;Durchgangsklemme;;;8WH6 6mm²;Klemmen;800V;41A;;;8.2;;;;;;
-Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 6mm² blau;SIE.8WH6000-0AH01;Siemens;8WH6000-0AH01;;;1;stk;Neutralleiterklemme;;;8WH6 6mm²;Klemmen;800V;41A;;;8.2;;;;;;
-Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 6mm² grün-gelb;SIE.8WH6000-0CH07;Siemens;8WH6000-0CH07;;;1;stk;Schutzleiterklemme;;;8WH6 6mm² PE;Klemmen;;;;;8.2;;;;;;
-Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 10mm² grau;SIE.8WH6000-0AJ00;Siemens;8WH6000-0AJ00;;;1;stk;Durchgangsklemme;;;8WH6 10mm²;Klemmen;800V;57A;;;10.2;;;;;;
-Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 10mm² blau;SIE.8WH6000-0AJ01;Siemens;8WH6000-0AJ01;;;1;stk;Neutralleiterklemme;;;8WH6 10mm²;Klemmen;800V;57A;;;10.2;;;;;;
-Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 10mm² grün-gelb;SIE.8WH6000-0CJ07;Siemens;8WH6000-0CJ07;;;1;stk;Schutzleiterklemme;;;8WH6 10mm² PE;Klemmen;;;;;10.2;;;;;;
-Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 16mm² grau;SIE.8WH6000-0AK00;Siemens;8WH6000-0AK00;;;1;stk;Durchgangsklemme;;;8WH6 16mm²;Klemmen;800V;76A;;;12.2;;;;;;
-Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 16mm² blau;SIE.8WH6000-0AK01;Siemens;8WH6000-0AK01;;;1;stk;Neutralleiterklemme;;;8WH6 16mm²;Klemmen;800V;76A;;;12.2;;;;;;
-Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 16mm² grün-gelb;SIE.8WH6000-0CK07;Siemens;8WH6000-0CK07;;;1;stk;Schutzleiterklemme;;;8WH6 16mm² PE;Klemmen;;;;;12.2;;;;;;
+Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 2.5mm² grau;SIE.8WH6000-0AF00;Siemens;8WH6000-0AF00;;;1;stk;Durchgangsklemme;;;8WH6 2.5mm²;Klemmen;800V;24A;;;5.2;;;;;;4001869416007
+Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 2.5mm² blau;SIE.8WH6000-0AF01;Siemens;8WH6000-0AF01;;;1;stk;Neutralleiterklemme;;;8WH6 2.5mm²;Klemmen;800V;24A;;;5.2;;;;;;4001869416014
+Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 2.5mm² grün-gelb;SIE.8WH6000-0CF07;Siemens;8WH6000-0CF07;;;1;stk;Schutzleiterklemme;;;8WH6 2.5mm² PE;Klemmen;;;;;5.2;;;;;;4001869416021
+Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 4mm² grau;SIE.8WH6000-0AG00;Siemens;8WH6000-0AG00;;;1;stk;Durchgangsklemme;;;8WH6 4mm²;Klemmen;800V;32A;;;6.2;;;;;;4001869444901
+Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 4mm² blau;SIE.8WH6000-0AG01;Siemens;8WH6000-0AG01;;;1;stk;Neutralleiterklemme;;;8WH6 4mm²;Klemmen;800V;32A;;;6.2;;;;;;4001869447636
+Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 4mm² grün-gelb;SIE.8WH6000-0CG07;Siemens;8WH6000-0CG07;;;1;stk;Schutzleiterklemme;;;8WH6 4mm² PE;Klemmen;;;;;6.2;;;;;;4001869447643
+Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 6mm² grau;SIE.8WH6000-0AH00;Siemens;8WH6000-0AH00;;;1;stk;Durchgangsklemme;;;8WH6 6mm²;Klemmen;800V;41A;;;8.2;;;;;;4001869471471
+Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 6mm² blau;SIE.8WH6000-0AH01;Siemens;8WH6000-0AH01;;;1;stk;Neutralleiterklemme;;;8WH6 6mm²;Klemmen;800V;41A;;;8.2;;;;;;4001869471488
+Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 6mm² grün-gelb;SIE.8WH6000-0CH07;Siemens;8WH6000-0CH07;;;1;stk;Schutzleiterklemme;;;8WH6 6mm² PE;Klemmen;;;;;8.2;;;;;;4001869471495
+Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 10mm² grau;SIE.8WH6000-0AJ00;Siemens;8WH6000-0AJ00;;;1;stk;Durchgangsklemme;;;8WH6 10mm²;Klemmen;800V;57A;;;10.2;;;;;;4001869471501
+Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 10mm² blau;SIE.8WH6000-0AJ01;Siemens;8WH6000-0AJ01;;;1;stk;Neutralleiterklemme;;;8WH6 10mm²;Klemmen;800V;57A;;;10.2;;;;;;4001869471518
+Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 10mm² grün-gelb;SIE.8WH6000-0CJ07;Siemens;8WH6000-0CJ07;;;1;stk;Schutzleiterklemme;;;8WH6 10mm² PE;Klemmen;;;;;10.2;;;;;;4001869471525
+Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 16mm² grau;SIE.8WH6000-0AK00;Siemens;8WH6000-0AK00;;;1;stk;Durchgangsklemme;;;8WH6 16mm²;Klemmen;800V;76A;;;12.2;;;;;;4001869522234
+Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 16mm² blau;SIE.8WH6000-0AK01;Siemens;8WH6000-0AK01;;;1;stk;Neutralleiterklemme;;;8WH6 16mm²;Klemmen;800V;76A;;;12.2;;;;;;4001869522241
+Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 16mm² grün-gelb;SIE.8WH6000-0CK07;Siemens;8WH6000-0CK07;;;1;stk;Schutzleiterklemme;;;8WH6 16mm² PE;Klemmen;;;;;12.2;;;;;;4001869522258
