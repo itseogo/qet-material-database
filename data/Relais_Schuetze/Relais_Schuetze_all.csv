@@ -1,0 +1,210 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+ABB E290-16-10/230 Stromstoßschalter 16A 1S 230V AC / 110V DC REG;ABB.E290-16-10-230;ABB;2TAZ312000R2011;;;1;stk;Stromstoßschalter;;;E290-16-10/230;Relais, Schütze;230V AC;16A;;;;;;;;;7612270939602
+ABB E290-16-20/230 Stromstoßschalter 16A 2S 230V AC / 110V DC REG;ABB.E290-16-20-230;ABB;2TAZ312000R2012;;;1;stk;Stromstoßschalter;;;E290-16-20/230;Relais, Schütze;230V AC;16A;;;;;;;;;7612270939725
+ABB E290-16-10/24 Stromstoßschalter 16A 1S 24V AC / 12V DC REG;ABB.E290-16-10-24;ABB;2TAZ312000R2041;;;1;stk;Stromstoßschalter;;;E290-16-10/24;Relais, Schütze;24V AC;16A;;;;;;;;;7612270939572
+ABB CT-MFS.21S Multifunktions-Zeitrelais 2W 24-240V AC/DC;ABB.CT-MFS.21S;ABB;1SVR730010R0200;;;1;stk;Zeitrelais;;;CT-MFS.21S;Relais, Schütze;24-240V AC/DC;;;;;;;;;;4016779851367
+ABB CT-ERD.12 Einschaltverzögertes Zeitrelais 1W 24-240V AC / 24-48V DC;ABB.CT-ERD.12;ABB;1SVR500100R0000;;;1;stk;Zeitrelais;;;CT-ERD.12;Relais, Schütze;24-240V AC/DC;;;;;;;;;;4013614350658
+ABB CR-M024DC4L Steckbares Interface-Relais 4W 24V DC mit LED und Prüftaste;ABB.CR-M024DC4L;ABB;1SVR405613R1100;;;1;stk;Koppelrelais;;;CR-M024DC4L;Relais, Schütze;24V DC;;;;;;;;;;4013614497728
+ABB CR-M230AC4L Steckbares Interface-Relais 4W 230V AC mit LED und Prüftaste;ABB.CR-M230AC4L;ABB;1SVR405613R3100;;;1;stk;Koppelrelais;;;CR-M230AC4L;Relais, Schütze;230V AC;;;;;;;;;;4013614497766
+ABB CR-P024DC2 Steckbares Interface-Relais 2W 24V DC 8A;ABB.CR-P024DC2;ABB;1SVR405601R1000;;;1;stk;Koppelrelais;;;CR-P024DC2;Relais, Schütze;24V DC;8A;;;;;;;;;4013614498237
+ABB ESB20-20N-06 Installationsschütz REG brummfrei 20A 2S Spule 230V AC/DC 1TE;ABB.1SBE121111R0620;ABB;1SBE121111R0620;;;1;stk;Installationsschütz;;;ESB20-20N-06;Relais, Schütze;230V AC/DC;20A;;;18;85;65;;;;3471523007505
+ABB ESB25-40N-06 Installationsschütz REG brummfrei 25A 4S Spule 230V AC/DC 2TE;ABB.1SAE231111R0640;ABB;1SAE231111R0640;;;1;stk;Installationsschütz;;;ESB25-40N-06;Relais, Schütze;230V AC/DC;25A;;;36;85;65;;;;4013614517952
+ABB ESB25-40N-01 Installationsschütz REG brummfrei 25A 4S Spule 24V AC/DC 2TE;ABB.1SAE231111R0140;ABB;1SAE231111R0140;;;1;stk;Installationsschütz;;;ESB25-40N-01;Relais, Schütze;24V AC/DC;25A;;;36;85;65;;;;4013614517679
+ABB ESB40-40N-06 Installationsschütz REG brummfrei 40A 4S Spule 230V AC/DC 3TE;ABB.1SAE341111R0640;ABB;1SAE341111R0640;;;1;stk;Installationsschütz;;;ESB40-40N-06;Relais, Schütze;230V AC/DC;40A;;;54;85;65;;;;4013614518515
+ABB ESB63-40N-06 Installationsschütz REG brummfrei 63A 4S Spule 230V AC/DC 3TE;ABB.1SAE661111R0640;ABB;1SAE661111R0640;;;1;stk;Installationsschütz;;;ESB63-40N-06;Relais, Schütze;230V AC/DC;63A;;;54;85;65;;;;4013614533228
+ABB AF09-30-10-13 Leistungsschütz 3-polig 4kW AC-3 1S 100-250V AC/DC;ABB.AF09-30-10-13;ABB;1SBL137001R1310;;;1;stk;Schütz;;;AF09-30-10-13;Relais, Schütze;100-250V AC/DC;9A;;;;;;;;;3471523110038
+ABB AF12-30-10-13 Leistungsschütz 3-polig 5,5kW AC-3 1S 100-250V AC/DC;ABB.AF12-30-10-13;ABB;1SBL157001R1310;;;1;stk;Schütz;;;AF12-30-10-13;Relais, Schütze;100-250V AC/DC;12A;;;;;;;;;3471523110335
+ABB AF16-30-10-13 Leistungsschütz 3-polig 7,5kW AC-3 1S 100-250V AC/DC;ABB.AF16-30-10-13;ABB;1SBL177001R1310;;;1;stk;Schütz;;;AF16-30-10-13;Relais, Schütze;100-250V AC/DC;16A;;;;;;;;;3471523110632
+ABB AF26-30-00-13 Leistungsschütz 3-polig 11kW AC-3 100-250V AC/DC;ABB.AF26-30-00-13;ABB;1SBL237001R1300;;;1;stk;Schütz;;;AF26-30-00-13;Relais, Schütze;100-250V AC/DC;26A;;;;;;;;;3471523110939
+ABB AF30-30-00-13 Leistungsschütz 3-polig 15kW AC-3 100-250V AC/DC;ABB.AF30-30-00-13;ABB;1SBL277001R1300;;;1;stk;Schütz;;;AF30-30-00-13;Relais, Schütze;100-250V AC/DC;30A;;;;;;;;;3471523111233
+ABB AF38-30-00-13 Leistungsschütz 3-polig 18,5kW AC-3 100-250V AC/DC;ABB.AF38-30-00-13;ABB;1SBL297001R1300;;;1;stk;Schütz;;;AF38-30-00-13;Relais, Schütze;100-250V AC/DC;38A;;;;;;;;;3471523111530
+ABB AF40-30-00-13 Leistungsschütz 3-polig 18,5kW AC-3 100-250V AC/DC;ABB.AF40-30-00-13;ABB;1SBL347001R1300;;;1;stk;Schütz;;;AF40-30-00-13;Relais, Schütze;100-250V AC/DC;40A;;;;;;;;;3471523132030
+ABB AF52-30-00-13 Leistungsschütz 3-polig 22kW AC-3 100-250V AC/DC;ABB.AF52-30-00-13;ABB;1SBL367001R1300;;;1;stk;Schütz;;;AF52-30-00-13;Relais, Schütze;100-250V AC/DC;52A;;;;;;;;;3471523132337
+ABB AF65-30-00-13 Leistungsschütz 3-polig 30kW AC-3 100-250V AC/DC;ABB.AF65-30-00-13;ABB;1SBL387001R1300;;;1;stk;Schütz;;;AF65-30-00-13;Relais, Schütze;100-250V AC/DC;65A;;;;;;;;;3471523132634
+Stromstoßschalter Z-S230/S, 1S, 16A, 230V AC, 1 TE;ETN.265262;Eaton;265262;;Eaton;1;stk;;;;Z-S230/S;Relais, Schütze;230 V;16 A;;;17,5;80;60;;;;4015082652623
+Stromstoßschalter Z-S230/SS, 2S, 16A, 230V AC, 1 TE;ETN.265271;Eaton;265271;;Eaton;1;stk;;;;Z-S230/SS;Relais, Schütze;230 V;16 A;;;17,5;80;60;;;;4015082652715
+Stromstoßschalter Z-S24/S, 1S, 16A, 24V AC / 12V DC, 1 TE;ETN.265535;Eaton;265535;;Eaton;1;stk;;;;Z-S24/S;Relais, Schütze;24 V AC;16 A;;;17,5;80;60;;;;4015082655358
+Treppenlicht-Zeitschalter TLE, elektronisch, 1S, 16A, 230V AC, 1 TE;ETN.101064;Eaton;101064;;Eaton;1;stk;;;;TLE;Relais, Schütze;230 V;16 A;;;17,5;80;60;;;;4015081011698
+Multifunktions-Zeitrelais ETR4-69-A, 1W, 0,05s-100h, 24-240V AC/DC;ETN.031891;Eaton;031891;;Eaton;1;stk;;;;ETR4-69-A;Relais, Schütze;24-240 V AC/DC;6 A;;;22,5;83;103;;;;4015080318910
+Multifunktions-Zeitrelais ETR2-69, 1W, 0,05s-100h, 24-240V AC / 24-48V DC, 1 TE;ETN.262689;Eaton;262689;;Eaton;1;stk;;;;ETR2-69;Relais, Schütze;24-240 V AC;6 A;;;17,5;70;63;;;;4015082626891
+Installationsrelais Z-R230/S, 1S, 20A, 230V AC, 1 TE;ETN.265149;Eaton;265149;;Eaton;1;stk;;;;Z-R230/S;Relais, Schütze;230 V;20 A;;;17,5;80;60;;;;4015082651497
+Installationsrelais Z-R230/SS, 2S, 20A, 230V AC, 1 TE;ETN.265168;Eaton;265168;;Eaton;1;stk;;;;Z-R230/SS;Relais, Schütze;230 V;20 A;;;17,5;80;60;;;;4015082651688
+Installationsrelais Z-R24/S, 1S, 20A, 24V AC, 1 TE;ETN.265160;Eaton;265160;;Eaton;1;stk;;;;Z-R24/S;Relais, Schütze;24 V AC;20 A;;;17,5;80;60;;;;4015082651602
+Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 230V AC, 1S, Schraub;ETN.276550;Eaton;276550;;Eaton;1;stk;;;;DILM7-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;7 A;;;45;68;75;;;;4015082765507
+Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 24V DC, 1S, Schraub;ETN.276565;Eaton;276565;;Eaton;1;stk;;;;DILM7-10(24VDC);Relais, Schütze;400 V;7 A;;;45;68;75;;;;4015082765651
+Leistungsschütz DILM7-10-PI, 3 kW / 7A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199219;Eaton;199219;;Eaton;1;stk;;;;DILM7-10-PI(230V50HZ);Relais, Schütze;400 V;7 A;;;45;68;75;;;;4015081973033
+Leistungsschütz DILM7-10-PI, 3 kW / 7A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199223;Eaton;199223;;Eaton;1;stk;;;;DILM7-10-PI(24VDC);Relais, Schütze;400 V;7 A;;;45;68;75;;;;4015081973071
+Leistungsschütz DILM9-10, 4 kW / 9A (AC-3), 230V AC, 1S, Schraub;ETN.276690;Eaton;276690;;Eaton;1;stk;;;;DILM9-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;9 A;;;45;68;75;;;;4015082766900
+Leistungsschütz DILM9-10, 4 kW / 9A (AC-3), 24V DC, 1S, Schraub;ETN.276705;Eaton;276705;;Eaton;1;stk;;;;DILM9-10(24VDC);Relais, Schütze;400 V;9 A;;;45;68;75;;;;4015082767051
+Leistungsschütz DILM9-10-PI, 4 kW / 9A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199229;Eaton;199229;;Eaton;1;stk;;;;DILM9-10-PI(230V50HZ);Relais, Schütze;400 V;9 A;;;45;68;75;;;;4015081973132
+Leistungsschütz DILM9-10-PI, 4 kW / 9A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199233;Eaton;199233;;Eaton;1;stk;;;;DILM9-10-PI(24VDC);Relais, Schütze;400 V;9 A;;;45;68;75;;;;4015081973170
+Leistungsschütz DILM12-10, 5,5 kW / 12A (AC-3), 230V AC, 1S, Schraub;ETN.276830;Eaton;276830;;Eaton;1;stk;;;;DILM12-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;12 A;;;45;68;75;;;;4015082768300
+Leistungsschütz DILM12-10, 5,5 kW / 12A (AC-3), 24V DC, 1S, Schraub;ETN.276845;Eaton;276845;;Eaton;1;stk;;;;DILM12-10(24VDC);Relais, Schütze;400 V;12 A;;;45;68;75;;;;4015082768454
+Leistungsschütz DILM12-10-PI, 5,5 kW / 12A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199239;Eaton;199239;;Eaton;1;stk;;;;DILM12-10-PI(230V50HZ);Relais, Schütze;400 V;12 A;;;45;68;75;;;;4015081973231
+Leistungsschütz DILM12-10-PI, 5,5 kW / 12A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199243;Eaton;199243;;Eaton;1;stk;;;;DILM12-10-PI(24VDC);Relais, Schütze;400 V;12 A;;;45;68;75;;;;4015081973279
+Leistungsschütz DILM15-10, 7,5 kW / 15,5A (AC-3), 230V AC, 1S, Schraub;ETN.290058;Eaton;290058;;Eaton;1;stk;;;;DILM15-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;15,5 A;;;45;68;75;;;;4015082900588
+Leistungsschütz DILM15-10, 7,5 kW / 15,5A (AC-3), 24V DC, 1S, Schraub;ETN.290073;Eaton;290073;;Eaton;1;stk;;;;DILM15-10(24VDC);Relais, Schütze;400 V;15,5 A;;;45;68;75;;;;4015082900731
+Leistungsschütz DILM15-10-PI, 7,5 kW / 15,5A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199249;Eaton;199249;;Eaton;1;stk;;;;DILM15-10-PI(230V50HZ);Relais, Schütze;400 V;15,5 A;;;45;68;75;;;;4015081973330
+Leistungsschütz DILM15-10-PI, 7,5 kW / 15,5A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199253;Eaton;199253;;Eaton;1;stk;;;;DILM15-10-PI(24VDC);Relais, Schütze;400 V;15,5 A;;;45;68;75;;;;4015081973378
+Leistungsschütz DILM17-10, 7,5 kW / 18A (AC-3), 230V AC, 1S, Schraub;ETN.277004;Eaton;277004;;Eaton;1;stk;;;;DILM17-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;18 A;;;45;85;97;;;;4015082770044
+Leistungsschütz DILM17-10, 7,5 kW / 18A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277018;Eaton;277018;;Eaton;1;stk;;;;DILM17-10(RDC24);Relais, Schütze;400 V;18 A;;;45;85;97;;;;4015082770181
+Leistungsschütz DILMC17-10, 7,5 kW / 18A (AC-3), 230V AC, 1S, Federzug;ETN.277581;Eaton;277581;;Eaton;1;stk;;;;DILMC17-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;18 A;;;45;85;97;;;;4015082775810
+Leistungsschütz DILMC17-10, 7,5 kW / 18A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277595;Eaton;277595;;Eaton;1;stk;;;;DILMC17-10(RDC24);Relais, Schütze;400 V;18 A;;;45;85;97;;;;4015082775957
+Leistungsschütz DILM25-10, 11 kW / 25A (AC-3), 230V AC, 1S, Schraub;ETN.277132;Eaton;277132;;Eaton;1;stk;;;;DILM25-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;25 A;;;45;85;97;;;;4015082771324
+Leistungsschütz DILM25-10, 11 kW / 25A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277146;Eaton;277146;;Eaton;1;stk;;;;DILM25-10(RDC24);Relais, Schütze;400 V;25 A;;;45;85;97;;;;4015082771461
+Leistungsschütz DILMC25-10, 11 kW / 25A (AC-3), 230V AC, 1S, Federzug;ETN.277641;Eaton;277641;;Eaton;1;stk;;;;DILMC25-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;25 A;;;45;85;97;;;;4015082776411
+Leistungsschütz DILMC25-10, 11 kW / 25A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277655;Eaton;277655;;Eaton;1;stk;;;;DILMC25-10(RDC24);Relais, Schütze;400 V;25 A;;;45;85;97;;;;4015082776558
+Leistungsschütz DILM32-10, 15 kW / 32A (AC-3), 230V AC, 1S, Schraub;ETN.277260;Eaton;277260;;Eaton;1;stk;;;;DILM32-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;32 A;;;45;85;97;;;;4015082772604
+Leistungsschütz DILM32-10, 15 kW / 32A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277274;Eaton;277274;;Eaton;1;stk;;;;DILM32-10(RDC24);Relais, Schütze;400 V;32 A;;;45;85;97;;;;4015082772741
+Leistungsschütz DILMC32-10, 15 kW / 32A (AC-3), 230V AC, 1S, Federzug;ETN.277701;Eaton;277701;;Eaton;1;stk;;;;DILMC32-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;32 A;;;45;85;97;;;;4015082777012
+Leistungsschütz DILMC32-10, 15 kW / 32A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277715;Eaton;277715;;Eaton;1;stk;;;;DILMC32-10(RDC24);Relais, Schütze;400 V;32 A;;;45;85;97;;;;4015082777159
+Leistungsschütz DILM38-10, 18,5 kW / 38A (AC-3), 230V AC, 1S, Schraub;ETN.112428;Eaton;112428;;Eaton;1;stk;;;;DILM38-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;38 A;;;45;85;97;;;;4015081119868
+Leistungsschütz DILM38-10, 18,5 kW / 38A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.112442;Eaton;112442;;Eaton;1;stk;;;;DILM38-10(RDC24);Relais, Schütze;400 V;38 A;;;45;85;97;;;;4015081119981
+Leistungsschütz DILM40, 18,5 kW / 40A (AC-3), 230V AC, Schraub;ETN.277766;Eaton;277766;;Eaton;1;stk;;;;DILM40(230V50HZ,240V60HZ);Relais, Schütze;400 V;40 A;;;55;115;132;;;;4015082777661
+Leistungsschütz DILM40, 18,5 kW / 40A (AC-3), 24V DC (RDC24), Schraub;ETN.277780;Eaton;277780;;Eaton;1;stk;;;;DILM40(RDC24);Relais, Schütze;400 V;40 A;;;55;115;132;;;;4015082777807
+Leistungsschütz DILM50, 22 kW / 50A (AC-3), 230V AC, Schraub;ETN.277830;Eaton;277830;;Eaton;1;stk;;;;DILM50(230V50HZ,240V60HZ);Relais, Schütze;400 V;50 A;;;55;115;132;;;;4015082778309
+Leistungsschütz DILM50, 22 kW / 50A (AC-3), 24V DC (RDC24), Schraub;ETN.277844;Eaton;277844;;Eaton;1;stk;;;;DILM50(RDC24);Relais, Schütze;400 V;50 A;;;55;115;132;;;;4015082778446
+Leistungsschütz DILM65, 30 kW / 65A (AC-3), 230V AC, Schraub;ETN.277894;Eaton;277894;;Eaton;1;stk;;;;DILM65(230V50HZ,240V60HZ);Relais, Schütze;400 V;65 A;;;55;115;132;;;;4015082778941
+Leistungsschütz DILM65, 30 kW / 65A (AC-3), 24V DC (RDC24), Schraub;ETN.277908;Eaton;277908;;Eaton;1;stk;;;;DILM65(RDC24);Relais, Schütze;400 V;65 A;;;55;115;132;;;;4015082779085
+Stromstoßschalter ES12-100-230V, 1S, 16A, 230V AC, 1 TE;ELT.21100000;Eltako;21100000;;Eltako;1;stk;;;;ES12-100-230V;Relais, Schütze;230 V;16 A;;;18;90;58;;;;4010312110096
+Stromstoßschalter ES12-200-UC, 2S, 16A, 8-230V UC, 1 TE;ELT.21200002;Eltako;21200002;;Eltako;1;stk;;;;ES12-200-UC;Relais, Schütze;8-230 V UC;16 A;;;18;90;58;;;;4010312108048
+Stromstoßschalter ES12DX-UC, 1S, 16A, 8-230V UC, DX-Technik, 1 TE;ELT.21100002;Eltako;21100002;;Eltako;1;stk;;;;ES12DX-UC;Relais, Schütze;8-230 V UC;16 A;;;18;90;58;;;;4010312107959
+Treppenlicht-Zeitschalter TLZ12-8E-230V+UC, 1S, 16A, 1 TE;ELT.23100830;Eltako;23100830;;Eltako;1;stk;;;;TLZ12-8E-230V+UC;Relais, Schütze;230 V / 8-230 V UC;16 A;;;18;90;58;;;;4010312400807
+Treppenlicht-Zeitschalter TLZ12D-plus, digital, 1S, 16A, 230V+UC, 1 TE;ELT.23100800;Eltako;23100800;;Eltako;1;stk;;;;TLZ12D-plus;Relais, Schütze;230 V / 8-230 V UC;16 A;;;18;90;58;;;;4010312401712
+Multifunktions-Zeitrelais MFZ12DDX-UC, digital, 1W, 16A, 8-230V UC, 1 TE;ELT.23001004;Eltako;23001004;;Eltako;1;stk;;;;MFZ12DDX-UC;Relais, Schütze;8-230 V UC;16 A;;;18;90;58;;;;4010312603079
+Multifunktions-Zeitrelais MFZ12-230V, 1W, 16A, 230V AC, 1 TE;ELT.23100530;Eltako;23100530;;Eltako;1;stk;;;;MFZ12-230V;Relais, Schütze;230 V;16 A;;;18;90;58;;;;4010312603147
+Schaltrelais ER12-110-UC, 1S+1Ö, 16A, 8-230V UC, 1 TE;ELT.22110002;Eltako;22110002;;Eltako;1;stk;;;;ER12-110-UC;Relais, Schütze;8-230 V UC;16 A;;;18;90;58;;;;4010312205440
+Schaltrelais ER12-200-UC, 2S, 16A, 8-230V UC, 1 TE;ELT.22200002;Eltako;22200002;;Eltako;1;stk;;;;ER12-200-UC;Relais, Schütze;8-230 V UC;16 A;;;18;90;58;;;;4010312205433
+Schaltrelais ER12DX-UC, 1W, 16A, 8-230V UC, DX-Technik, 1 TE;ELT.22100002;Eltako;22100002;;Eltako;1;stk;;;;ER12DX-UC;Relais, Schütze;8-230 V UC;16 A;;;18;90;58;;;;4010312205402
+Finder 20.21.8.230.0000 Stromstoßschalter REG 1S 16A 230V AC 1TE;FND.20.21.8.230.0000;Finder;20.21.8.230.0000;;;1;stk;Stromstoßschalter;;;20.21.8.230.0000;Relais, Schütze;230V AC;16A;;;17.5;84;60;;;;8012823236797
+Finder 26.01.8.230.0000 Stromstoßschalter UP 1S 10A 230V AC;FND.26.01.8.230.0000;Finder;26.01.8.230.0000;;;1;stk;Stromstoßschalter;;;26.01.8.230.0000;Relais, Schütze;230V AC;10A;;;46.6;46.6;26;;;;8012823238074
+Finder 14.01.8.230.0000 Treppenlichtautomat elektronisch 16A 230V AC 1TE REG;FND.14.01.8.230.0000;Finder;14.01.8.230.0000;;;1;stk;Treppenlichtautomat;;;14.01.8.230.0000;Relais, Schütze;230V AC;16A;;;17.5;88.8;60.8;;;;8012823236742
+Finder 80.01.0.240.0000 Multifunktions-Zeitrelais 1W 16A 12-240V AC/DC 1TE REG;FND.80.01.0.240.0000;Finder;80.01.0.240.0000;;;1;stk;Zeitrelais;;;80.01.0.240.0000;Relais, Schütze;12-240V AC/DC;16A;;;17.5;84;60.8;;;;8012823274393
+Finder 48.52.7.024.0050 Koppelrelais 2W 8A 24V DC Hutschiene;FND.48.52.7.024.0050;Finder;48.52.7.024.0050;;;1;stk;Koppelrelais;;;48.52.7.024.0050;Relais, Schütze;24V DC;8A;;;15.8;78.6;75.3;;;;8012823120324
+Finder 48.52.8.230.0060 Koppelrelais 2W 8A 230V AC Hutschiene;FND.48.52.8.230.0060;Finder;48.52.8.230.0060;;;1;stk;Koppelrelais;;;48.52.8.230.0060;Relais, Schütze;230V AC;8A;;;15.8;78.6;75.3;;;;8012823120355
+Finder 58.34.9.024.0050 Koppelrelais 4W 7A 24V DC Hutschiene;FND.58.34.9.024.0050;Finder;58.34.9.024.0050;;;1;stk;Koppelrelais;;;58.34.9.024.0050;Relais, Schütze;24V DC;7A;;;27;78.4;86.9;;;;8012823118437
+Finder 58.34.8.230.0060 Koppelrelais 4W 7A 230V AC Hutschiene;FND.58.34.8.230.0060;Finder;58.34.8.230.0060;;;1;stk;Koppelrelais;;;58.34.8.230.0060;Relais, Schütze;230V AC;7A;;;27;78.4;86.9;;;;8012823118413
+Finder 22.21.8.230.4000 Installationsrelais 1S 20A 230V AC 1TE REG;FND.22.21.8.230.4000;Finder;22.21.8.230.4000;;;1;stk;Installationsrelais;;;22.21.8.230.4000;Relais, Schütze;230V AC;20A;;;17.5;84;60.8;;;;8012823111087
+Finder 22.22.8.230.4000 Installationsrelais 2S 20A 230V AC 1TE REG;FND.22.22.8.230.4000;Finder;22.22.8.230.4000;;;1;stk;Installationsrelais;;;22.22.8.230.4000;Relais, Schütze;230V AC;20A;;;17.5;84;60.8;;;;8012823111094
+Finder 22.32.0.230.4340 Installationsschütz brummfrei 2S 25A 230V AC/DC 1TE REG;FND.22.32.0.230.4340;Finder;22.32.0.230.4340;;;1;stk;Installationsrelais;;;22.32.0.230.4340;Relais, Schütze;230V AC/DC;25A;;;17.5;84;60.8;;;;8012823354576
+Finder 22.22.9.024.4000 Installationsrelais 2S 20A 24V DC 1TE REG;FND.22.22.9.024.4000;Finder;22.22.9.024.4000;;;1;stk;Installationsrelais;;;22.22.9.024.4000;Relais, Schütze;24V DC;20A;;;17.5;84;60.8;;;;8012823111766
+Finder 22.32.0.024.4340 Installationsschütz brummfrei 2S 25A 24V AC/DC 1TE REG;FND.22.32.0.024.4340;Finder;22.32.0.024.4340;;;1;stk;Installationsrelais;;;22.32.0.024.4340;Relais, Schütze;24V AC/DC;25A;;;17.5;84;60.8;;;;8012823354569
+Finder 22.34.0.230.4340 Installationsschütz brummfrei 4S 25A 230V AC/DC 2TE REG;FND.22.34.0.230.4340;Finder;22.34.0.230.4340;;;1;stk;Installationsrelais;;;22.34.0.230.4340;Relais, Schütze;230V AC/DC;25A;;;35;84;60.8;;;;8012823352367
+Finder 22.44.0.230.4310 Installationsschütz brummfrei 4S 40A 230V AC/DC 3TE REG;FND.22.44.0.230.4310;Finder;22.44.0.230.4310;;;1;stk;Installationsrelais;;;22.44.0.230.4310;Relais, Schütze;230V AC/DC;40A;;;53.5;84;60.8;;;;8012823376219
+Finder 22.64.0.230.4310 Installationsschütz brummfrei 4S 63A 230V AC/DC 3TE REG;FND.22.64.0.230.4310;Finder;22.64.0.230.4310;;;1;stk;Installationsrelais;;;22.64.0.230.4310;Relais, Schütze;230V AC/DC;63A;;;53.5;84;60.8;;;;8012823376059
+Finder 38.51.7.024.0050 Koppelrelais schmal 6,2mm 1W 6A 24V DC Hutschiene;FND.38.51.7.024.0050;Finder;38.51.7.024.0050;;;1;stk;Koppelrelais;;;38.51.7.024.0050;Relais, Schütze;24V DC;6A;;;6.2;87.9;75.6;;;;8012823122991
+Finder 38.51.8.240.0060 Koppelrelais schmal 6,2mm 1W 6A 230-240V AC Hutschiene;FND.38.51.8.240.0060;Finder;38.51.8.240.0060;;;1;stk;Koppelrelais;;;38.51.8.240.0060;Relais, Schütze;230V AC;6A;;;6.2;87.9;75.6;;;;8012823321332
+Finder 40.52.9.024.0000 Miniatur-Leistungsrelais Steckrelais 2W 8A 24V DC;FND.40.52.9.024.0000;Finder;40.52.9.024.0000;;;1;stk;Steckrelais;;;40.52.9.024.0000;Relais, Schütze;24V DC;8A;;;12.4;25;29;;;;8012823240435
+Finder 40.61.9.024.0000 Miniatur-Leistungsrelais Steckrelais 1W 16A 24V DC;FND.40.61.9.024.0000;Finder;40.61.9.024.0000;;;1;stk;Steckrelais;;;40.61.9.024.0000;Relais, Schütze;24V DC;16A;;;12.4;25;29;;;;8012823244419
+Finder 55.34.9.024.0040 Industrie-Steckrelais 4W 7A 24V DC mit Prüftaste;FND.55.34.9.024.0040;Finder;55.34.9.024.0040;;;1;stk;Industrierelais;;;55.34.9.024.0040;Relais, Schütze;24V DC;7A;;;20.7;37.2;27.7;;;;8012823076645
+Finder 55.34.8.230.0040 Industrie-Steckrelais 4W 7A 230V AC mit Prüftaste;FND.55.34.8.230.0040;Finder;55.34.8.230.0040;;;1;stk;Industrierelais;;;55.34.8.230.0040;Relais, Schütze;230V AC;7A;;;20.7;37.2;27.7;;;;8012823077024
+Legrand CX3 Installationsschütz REG brummfrei 25A 2S 230V AC mit Handschalter;LEG.412501;Legrand;412501;;;1;stk;Installationsschütz;;;CX3 412501;Relais, Schütze;230V AC;25A;;;17.8;83;66;;;;3245064125017
+Legrand CX3 Installationsschütz REG 25A 2S 230V AC ohne Handschalter;LEG.412523;Legrand;412523;;;1;stk;Installationsschütz;;;CX3 412523;Relais, Schütze;230V AC;25A;;;17.8;83;66;;;;3245064125239
+Legrand CX3 Installationsschütz REG 25A 2S 230V AC mit Handschalter;LEG.412544;Legrand;412544;;;1;stk;Installationsschütz;;;CX3 412544;Relais, Schütze;230V AC;25A;;;17.8;83;66;;;;3245064125444
+Legrand CX3 Installationsschütz REG 25A 4S 230V AC mit Handschalter;LEG.412551;Legrand;412551;;;1;stk;Installationsschütz;;;CX3 412551;Relais, Schütze;230V AC;25A;;;35.6;83;66;;;;3245064125512
+Legrand CX3 Installationsschütz REG brummfrei 25A 2S 230V AC mit Handschalter;LEG.412558;Legrand;412558;;;1;stk;Installationsschütz;;;CX3 412558;Relais, Schütze;230V AC;25A;;;17.8;83;66;;;;3245064125581
+Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, ohne Handbedienung;PXC.2903334;Phoenix Contact;2903334;;Phoenix Contact;1;stk;;;;RIF-1-RPT-LDP-24DC/2X21;Relais, Schütze;24 V DC;8 A;;;16;93;75;;;;4046356732277
+Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, ohne Handbedienung;PXC.2903331;Phoenix Contact;2903331;;Phoenix Contact;1;stk;;;;RIF-1-RPT-LV-230AC/2X21;Relais, Schütze;230 V AC;8 A;;;16;93;75;;;;4046356732307
+Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903315;Phoenix Contact;2903315;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LDP-24DC/2X21;Relais, Schütze;24 V DC;10 A;;;31;96;75;;;;4046356732178
+Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903310;Phoenix Contact;2903310;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/2X21;Relais, Schütze;230 V AC;10 A;;;31;96;75;;;;4046356732529
+Koppelrelais RIFLINE 4 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903308;Phoenix Contact;2903308;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LDP-24DC/4X21;Relais, Schütze;24 V DC;6 A;;;31;96;75;;;;4046356732161
+Koppelrelais RIFLINE 4 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903304;Phoenix Contact;2903304;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/4X21;Relais, Schütze;230 V AC;6 A;;;31;96;75;;;;4046356732536
+Schneider Electric Acti9 iCT Installationsschütz REG 25A 2S 230V AC 1TE;SE.A9C20732;Schneider Electric;A9C20732;;;1;stk;Installationsschütz;;;A9C20732;Relais, Schütze;230V AC;25A;;;18;81;60;;;;3606480088575
+Schneider Electric Acti9 iCT Installationsschütz REG 25A 4S 230V AC 2TE;SE.A9C20734;Schneider Electric;A9C20734;;;1;stk;Installationsschütz;;;A9C20734;Relais, Schütze;230V AC;25A;;;36;81;60;;;;
+Schneider Electric Acti9 iCT Installationsschütz REG 25A 4S 230V AC 2TE;SE.A9C20834;Schneider Electric;A9C20834;;;1;stk;Installationsschütz;;;A9C20834;Relais, Schütze;230V AC;25A;;;36;81;60;;;;3606480088599
+Schneider Electric Acti9 iCT Installationsschütz REG 40A 4S 230V AC 3TE;SE.A9C20844;Schneider Electric;A9C20844;;;1;stk;Installationsschütz;;;A9C20844;Relais, Schütze;230V AC;40A;;;54;85;60;;;;3606480088629
+Schneider Electric Acti9 iCT Installationsschütz REG 63A 4S 230V AC 3TE;SE.A9C20864;Schneider Electric;A9C20864;;;1;stk;Installationsschütz;;;A9C20864;Relais, Schütze;230V AC;63A;;;54;85;60;;;;3606480375156
+Schneider Electric Acti9 iTL Stromstoßschalter 16A 1S 230V AC / 110V DC REG;SCH.A9C30811;Schneider Electric;A9C30811;;;1;stk;Stromstoßschalter;;;iTL 16A 1S 230V;Relais, Schütze;230V AC;16A;;;;;;;;;3606480088957
+Schneider Electric Acti9 iTL Stromstoßschalter 16A 2S 230V AC / 110V DC REG;SCH.A9C30812;Schneider Electric;A9C30812;;;1;stk;Stromstoßschalter;;;iTL 16A 2S 230V;Relais, Schütze;230V AC;16A;;;;;;;;;3606480088995
+Schneider Electric Acti9 iTL Stromstoßschalter 16A 1S 24V AC / 12V DC REG;SCH.A9C30111;Schneider Electric;A9C30111;;;1;stk;Stromstoßschalter;;;iTL 16A 1S 24V;Relais, Schütze;24V AC;16A;;;;;;;;;3606480088971
+Schneider Electric Zelio RE17RMMW Multifunktions-Zeitrelais 1W 8A 12-240V AC/DC;SCH.RE17RMMW;Schneider Electric;RE17RMMW;;;1;stk;Zeitrelais;;;RE17RMMW;Relais, Schütze;12-240V AC/DC;8A;;;;;;;;;3606480552762
+Schneider Electric Zelio RE22R1MYMR Multifunktions-Zeitrelais 1W 24-240V AC/DC;SCH.RE22R1MYMR;Schneider Electric;RE22R1MYMR;;;1;stk;Zeitrelais;;;RE22R1MYMR;Relais, Schütze;24-240V AC/DC;;;;;;;;;;3606480792434
+Schneider Electric Harmony RXM4AB2BD Miniatur-Steckrelais 4W 6A 24V DC mit LED und Prüftaste;SCH.RXM4AB2BD;Schneider Electric;RXM4AB2BD;;;1;stk;Koppelrelais;;;RXM4AB2BD;Relais, Schütze;24V DC;6A;;;;;;;;;3389119403818
+Schneider Electric Harmony RXM4AB2P7 Miniatur-Steckrelais 4W 6A 230V AC mit LED und Prüftaste;SCH.RXM4AB2P7;Schneider Electric;RXM4AB2P7;;;1;stk;Koppelrelais;;;RXM4AB2P7;Relais, Schütze;230V AC;6A;;;;;;;;;3389119403887
+Schneider Electric Harmony RXM2AB2BD Miniatur-Steckrelais 2W 12A 24V DC mit LED und Prüftaste;SCH.RXM2AB2BD;Schneider Electric;RXM2AB2BD;;;1;stk;Koppelrelais;;;RXM2AB2BD;Relais, Schütze;24V DC;12A;;;;;;;;;3389119403474
+Schneider Electric Harmony RXM2AB2P7 Miniatur-Steckrelais 2W 12A 230V AC mit LED und Prüftaste;SCH.RXM2AB2P7;Schneider Electric;RXM2AB2P7;;;1;stk;Koppelrelais;;;RXM2AB2P7;Relais, Schütze;230V AC;12A;;;;;;;;;3389119403535
+Schneider Electric TeSys Deca LC1D09P7 Leistungsschütz 3-polig 4kW AC-3 1S+1Ö 230V AC;SCH.LC1D09P7;Schneider Electric;LC1D09P7;;;1;stk;Schütz;;;LC1D09P7;Relais, Schütze;230V AC;9A;;;;;;;;;3389110348903
+Schneider Electric TeSys Deca LC1D12P7 Leistungsschütz 3-polig 5,5kW AC-3 1S+1Ö 230V AC;SCH.LC1D12P7;Schneider Electric;LC1D12P7;;;1;stk;Schütz;;;LC1D12P7;Relais, Schütze;230V AC;12A;;;;;;;;;3389110349306
+Schneider Electric TeSys Deca LC1D18P7 Leistungsschütz 3-polig 7,5kW AC-3 1S+1Ö 230V AC;SCH.LC1D18P7;Schneider Electric;LC1D18P7;;;1;stk;Schütz;;;LC1D18P7;Relais, Schütze;230V AC;18A;;;;;;;;;3389110349535
+Schneider Electric TeSys Deca LC1D25P7 Leistungsschütz 3-polig 11kW AC-3 1S+1Ö 230V AC;SCH.LC1D25P7;Schneider Electric;LC1D25P7;;;1;stk;Schütz;;;LC1D25P7;Relais, Schütze;230V AC;25A;;;;;;;;;3389110349825
+Schneider Electric TeSys Deca LC1D32P7 Leistungsschütz 3-polig 15kW AC-3 1S+1Ö 230V AC;SCH.LC1D32P7;Schneider Electric;LC1D32P7;;;1;stk;Schütz;;;LC1D32P7;Relais, Schütze;230V AC;32A;;;;;;;;;3389110350128
+Schneider Electric TeSys Deca LC1D40AP7 Leistungsschütz 3-polig 18,5kW AC-3 1S+1Ö 230V AC;SCH.LC1D40AP7;Schneider Electric;LC1D40AP7;;;1;stk;Schütz;;;LC1D40AP7;Relais, Schütze;230V AC;40A;;;;;;;;;3389119408400
+Schneider Electric TeSys Deca LC1D50AP7 Leistungsschütz 3-polig 22kW AC-3 1S+1Ö 230V AC;SCH.LC1D50AP7;Schneider Electric;LC1D50AP7;;;1;stk;Schütz;;;LC1D50AP7;Relais, Schütze;230V AC;50A;;;;;;;;;3389119408707
+Schneider Electric TeSys Deca LC1D65AP7 Leistungsschütz 3-polig 30kW AC-3 1S+1Ö 230V AC;SCH.LC1D65AP7;Schneider Electric;LC1D65AP7;;;1;stk;Schütz;;;LC1D65AP7;Relais, Schütze;230V AC;65A;;;;;;;;;3389119409025
+Schneider Electric TeSys Deca LC1D09BD Leistungsschütz 3-polig 4kW AC-3 1S+1Ö 24V DC;SCH.LC1D09BD;Schneider Electric;LC1D09BD;;;1;stk;Schütz;;;LC1D09BD;Relais, Schütze;24V DC;9A;;;;;;;;;3389110353075
+Schneider Electric TeSys Deca LC1D12BD Leistungsschütz 3-polig 5,5kW AC-3 1S+1Ö 24V DC;SCH.LC1D12BD;Schneider Electric;LC1D12BD;;;1;stk;Schütz;;;LC1D12BD;Relais, Schütze;24V DC;12A;;;;;;;;;3389110353716
+Schneider Electric TeSys Deca LC1D18BD Leistungsschütz 3-polig 7,5kW AC-3 1S+1Ö 24V DC;SCH.LC1D18BD;Schneider Electric;LC1D18BD;;;1;stk;Schütz;;;LC1D18BD;Relais, Schütze;24V DC;18A;;;;;;;;;3389110354775
+Schneider Electric TeSys Deca LC1D25BD Leistungsschütz 3-polig 11kW AC-3 1S+1Ö 24V DC;SCH.LC1D25BD;Schneider Electric;LC1D25BD;;;1;stk;Schütz;;;LC1D25BD;Relais, Schütze;24V DC;25A;;;;;;;;;3389110355994
+Schneider Electric TeSys Deca LC1D32BD Leistungsschütz 3-polig 15kW AC-3 1S+1Ö 24V DC;SCH.LC1D32BD;Schneider Electric;LC1D32BD;;;1;stk;Schütz;;;LC1D32BD;Relais, Schütze;24V DC;32A;;;;;;;;;3389110357257
+Siemens SENTRON 5TT5 Installationsschütz REG 20A 2S Spule 230V AC 1TE;SIE.5TT5000-0;Siemens;5TT5000-0;;;1;stk;Installationsschütz;;;5TT5000-0;Relais, Schütze;230V AC;20A;;;18;90;71;;;;4001869434957
+Siemens SENTRON 5TT5 Installationsschütz REG 20A 2S Spule 24V AC/DC 1TE;SIE.5TT5000-2;Siemens;5TT5000-2;;;1;stk;Installationsschütz;;;5TT5000-2;Relais, Schütze;24V AC/DC;20A;;;18;90;71;;;;4001869434964
+Siemens SENTRON 5TT5 Installationsschütz REG 25A 4S Spule 230V AC 2TE;SIE.5TT5030-0;Siemens;5TT5030-0;;;1;stk;Installationsschütz;;;5TT5030-0;Relais, Schütze;230V AC;25A;;;36;90;71;;;;4001869435053
+Siemens SENTRON 5TT5 Installationsschütz REG 40A 4S Spule 230V AC 3TE;SIE.5TT5040-0;Siemens;5TT5040-0;;;1;stk;Installationsschütz;;;5TT5040-0;Relais, Schütze;230V AC;40A;;;54;90;71;;;;4001869435183
+Siemens SENTRON 5TT5 Installationsschütz REG 63A 4S Spule 230V AC 3TE;SIE.5TT5050-0;Siemens;5TT5050-0;;;1;stk;Installationsschütz;;;5TT5050-0;Relais, Schütze;230V AC;63A;;;54;90;71;;;;4001869435268
+Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2015-1AP01;Siemens;3RT2015-1AP01;;Siemens;1;stk;;;;3RT2015-1AP01;Relais, Schütze;400 V;7 A;;;45;58;73;;;;4011209780767
+Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2015-1BB41;Siemens;3RT2015-1BB41;;Siemens;1;stk;;;;3RT2015-1BB41;Relais, Schütze;400 V;7 A;;;45;58;73;;;;4011209780774
+Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2015-2AP01;Siemens;3RT2015-2AP01;;Siemens;1;stk;;;;3RT2015-2AP01;Relais, Schütze;400 V;7 A;;;45;70;73;;;;4011209785212
+Leistungsschütz 3RT2 S00, 3 kW / 7A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2015-2BB41;Siemens;3RT2015-2BB41;;Siemens;1;stk;;;;3RT2015-2BB41;Relais, Schütze;400 V;7 A;;;45;70;73;;;;4011209785243
+Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2016-1AP01;Siemens;3RT2016-1AP01;;Siemens;1;stk;;;;3RT2016-1AP01;Relais, Schütze;400 V;9 A;;;45;58;73;;;;4011209783904
+Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2016-1BB41;Siemens;3RT2016-1BB41;;Siemens;1;stk;;;;3RT2016-1BB41;Relais, Schütze;400 V;9 A;;;45;58;73;;;;4011209783942
+Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2016-2AP01;Siemens;3RT2016-2AP01;;Siemens;1;stk;;;;3RT2016-2AP01;Relais, Schütze;400 V;9 A;;;45;70;73;;;;4011209785335
+Leistungsschütz 3RT2 S00, 4 kW / 9A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2016-2BB41;Siemens;3RT2016-2BB41;;Siemens;1;stk;;;;3RT2016-2BB41;Relais, Schütze;400 V;9 A;;;45;70;73;;;;4011209785366
+Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2017-1AP01;Siemens;3RT2017-1AP01;;Siemens;1;stk;;;;3RT2017-1AP01;Relais, Schütze;400 V;12 A;;;45;58;73;;;;4011209783980
+Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2017-1BB41;Siemens;3RT2017-1BB41;;Siemens;1;stk;;;;3RT2017-1BB41;Relais, Schütze;400 V;12 A;;;45;58;73;;;;4011209784024
+Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2017-2AP01;Siemens;3RT2017-2AP01;;Siemens;1;stk;;;;3RT2017-2AP01;Relais, Schütze;400 V;12 A;;;45;70;73;;;;4011209785441
+Leistungsschütz 3RT2 S00, 5,5 kW / 12A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2017-2BB41;Siemens;3RT2017-2BB41;;Siemens;1;stk;;;;3RT2017-2BB41;Relais, Schütze;400 V;12 A;;;45;70;73;;;;4011209785489
+Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 230V AC, 1S, Schraub;SIE.3RT2018-1AP01;Siemens;3RT2018-1AP01;;Siemens;1;stk;;;;3RT2018-1AP01;Relais, Schütze;400 V;16 A;;;45;58;73;;;;4011209784079
+Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 24V DC, 1S, Schraub;SIE.3RT2018-1BB41;Siemens;3RT2018-1BB41;;Siemens;1;stk;;;;3RT2018-1BB41;Relais, Schütze;400 V;16 A;;;45;58;73;;;;4011209784093
+Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 230V AC, 1S, Federzug;SIE.3RT2018-2AP01;Siemens;3RT2018-2AP01;;Siemens;1;stk;;;;3RT2018-2AP01;Relais, Schütze;400 V;16 A;;;45;70;73;;;;4011209785557
+Leistungsschütz 3RT2 S00, 7,5 kW / 16A (AC-3), 24V DC, 1S, Federzug;SIE.3RT2018-2BB41;Siemens;3RT2018-2BB41;;Siemens;1;stk;;;;3RT2018-2BB41;Relais, Schütze;400 V;16 A;;;45;70;73;;;;4011209785588
+Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2025-1AP00;Siemens;3RT2025-1AP00;;Siemens;1;stk;;;;3RT2025-1AP00;Relais, Schütze;400 V;17 A;;;45;85;97;;;;4011209832268
+Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2025-1BB40;Siemens;3RT2025-1BB40;;Siemens;1;stk;;;;3RT2025-1BB40;Relais, Schütze;400 V;17 A;;;45;85;107;;;;4011209832459
+Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2025-2AP00;Siemens;3RT2025-2AP00;;Siemens;1;stk;;;;3RT2025-2AP00;Relais, Schütze;400 V;17 A;;;45;102;97;;;;4011209832480
+Leistungsschütz 3RT2 S0, 7,5 kW / 17A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2025-2BB40;Siemens;3RT2025-2BB40;;Siemens;1;stk;;;;3RT2025-2BB40;Relais, Schütze;400 V;17 A;;;45;102;107;;;;4011209832558
+Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2026-1AP00;Siemens;3RT2026-1AP00;;Siemens;1;stk;;;;3RT2026-1AP00;Relais, Schütze;400 V;25 A;;;45;85;97;;;;4011209790148
+Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2026-1BB40;Siemens;3RT2026-1BB40;;Siemens;1;stk;;;;3RT2026-1BB40;Relais, Schütze;400 V;25 A;;;45;85;107;;;;4011209790131
+Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2026-2AP00;Siemens;3RT2026-2AP00;;Siemens;1;stk;;;;3RT2026-2AP00;Relais, Schütze;400 V;25 A;;;45;102;97;;;;4011209790162
+Leistungsschütz 3RT2 S0, 11 kW / 25A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2026-2BB40;Siemens;3RT2026-2BB40;;Siemens;1;stk;;;;3RT2026-2BB40;Relais, Schütze;400 V;25 A;;;45;102;107;;;;4011209790186
+Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2027-1AP00;Siemens;3RT2027-1AP00;;Siemens;1;stk;;;;3RT2027-1AP00;Relais, Schütze;400 V;32 A;;;45;85;97;;;;4011209789647
+Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2027-1BB40;Siemens;3RT2027-1BB40;;Siemens;1;stk;;;;3RT2027-1BB40;Relais, Schütze;400 V;32 A;;;45;85;107;;;;4011209790087
+Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2027-2AP00;Siemens;3RT2027-2AP00;;Siemens;1;stk;;;;3RT2027-2AP00;Relais, Schütze;400 V;32 A;;;45;102;97;;;;4011209790209
+Leistungsschütz 3RT2 S0, 15 kW / 32A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2027-2BB40;Siemens;3RT2027-2BB40;;Siemens;1;stk;;;;3RT2027-2BB40;Relais, Schütze;400 V;32 A;;;45;102;107;;;;4011209790223
+Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2028-1AP00;Siemens;3RT2028-1AP00;;Siemens;1;stk;;;;3RT2028-1AP00;Relais, Schütze;400 V;38 A;;;45;85;97;;;;4011209833630
+Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 24V DC, 1S+1Ö, Schraub;SIE.3RT2028-1BB40;Siemens;3RT2028-1BB40;;Siemens;1;stk;;;;3RT2028-1BB40;Relais, Schütze;400 V;38 A;;;45;85;107;;;;4011209833821
+Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 230V AC, 1S+1Ö, Federzug;SIE.3RT2028-2AP00;Siemens;3RT2028-2AP00;;Siemens;1;stk;;;;3RT2028-2AP00;Relais, Schütze;400 V;38 A;;;45;102;97;;;;4011209833852
+Leistungsschütz 3RT2 S0, 18,5 kW / 38A (AC-3), 24V DC, 1S+1Ö, Federzug;SIE.3RT2028-2BB40;Siemens;3RT2028-2BB40;;Siemens;1;stk;;;;3RT2028-2BB40;Relais, Schütze;400 V;38 A;;;45;102;107;;;;4011209833920
+Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2035-1AP00;Siemens;3RT2035-1AP00;;Siemens;1;stk;;;;3RT2035-1AP00;Relais, Schütze;400 V;41 A;;;55;114;130;;;;4011209939226
+Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 20-33V AC/DC, 1S+1Ö, Schraub;SIE.3RT2035-1NB30;Siemens;3RT2035-1NB30;;Siemens;1;stk;;;;3RT2035-1NB30;Relais, Schütze;400 V;41 A;;;55;114;130;;;;4011209939400
+Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 230V AC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2035-3AP00;Siemens;3RT2035-3AP00;;Siemens;1;stk;;;;3RT2035-3AP00;Relais, Schütze;400 V;41 A;;;55;114;130;;;;4011209941403
+Leistungsschütz 3RT2 S2, 18,5 kW / 41A (AC-3), 20-33V AC/DC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2035-3NB30;Siemens;3RT2035-3NB30;;Siemens;1;stk;;;;3RT2035-3NB30;Relais, Schütze;400 V;41 A;;;55;114;130;;;;4011209941434
+Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2036-1AP00;Siemens;3RT2036-1AP00;;Siemens;1;stk;;;;3RT2036-1AP00;Relais, Schütze;400 V;51 A;;;55;114;130;;;;4011209939820
+Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 20-33V AC/DC, 1S+1Ö, Schraub;SIE.3RT2036-1NB30;Siemens;3RT2036-1NB30;;Siemens;1;stk;;;;3RT2036-1NB30;Relais, Schütze;400 V;51 A;;;55;114;130;;;;4011209939905
+Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 230V AC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2036-3AP00;Siemens;3RT2036-3AP00;;Siemens;1;stk;;;;3RT2036-3AP00;Relais, Schütze;400 V;51 A;;;55;114;130;;;;4011209941540
+Leistungsschütz 3RT2 S2, 22 kW / 51A (AC-3), 20-33V AC/DC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2036-3NB30;Siemens;3RT2036-3NB30;;Siemens;1;stk;;;;3RT2036-3NB30;Relais, Schütze;400 V;51 A;;;55;114;130;;;;4011209941588
+Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 230V AC, 1S+1Ö, Schraub;SIE.3RT2037-1AP00;Siemens;3RT2037-1AP00;;Siemens;1;stk;;;;3RT2037-1AP00;Relais, Schütze;400 V;65 A;;;55;114;130;;;;4011209940536
+Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 20-33V AC/DC, 1S+1Ö, Schraub;SIE.3RT2037-1NB30;Siemens;3RT2037-1NB30;;Siemens;1;stk;;;;3RT2037-1NB30;Relais, Schütze;400 V;65 A;;;55;114;130;;;;4011209940604
+Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 230V AC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2037-3AP00;Siemens;3RT2037-3AP00;;Siemens;1;stk;;;;3RT2037-3AP00;Relais, Schütze;400 V;65 A;;;55;114;130;;;;4011209941687
+Leistungsschütz 3RT2 S2, 30 kW / 65A (AC-3), 20-33V AC/DC, 1S+1Ö, Haupt Schraub / Hilf Federzug;SIE.3RT2037-3NB30;Siemens;3RT2037-3NB30;;Siemens;1;stk;;;;3RT2037-3NB30;Relais, Schütze;400 V;65 A;;;55;114;130;;;;4011209941717
+Stromstoßschalter SENTRON 5TT4101-0, 1S, 16A, 230V AC, 1 TE;SIE.5TT4101-0;Siemens;5TT4101-0;;Siemens;1;stk;;;;5TT4101-0;Relais, Schütze;230 V;16 A;;;18;90;70;;;;4001869312408
+Stromstoßschalter SENTRON 5TT4102-0, 2S, 16A, 230V AC, 1 TE;SIE.5TT4102-0;Siemens;5TT4102-0;;Siemens;1;stk;;;;5TT4102-0;Relais, Schütze;230 V;16 A;;;18;90;70;;;;4001869312453
+Stromstoßschalter SENTRON 5TT4101-2, 1S, 16A, 24V AC, 1 TE;SIE.5TT4101-2;Siemens;5TT4101-2;;Siemens;1;stk;;;;5TT4101-2;Relais, Schütze;24 V AC;16 A;;;18;90;70;;;;4001869312385
+Schaltrelais SENTRON 5TT4201-0, 1S, 16A, 230V AC, 1 TE;SIE.5TT4201-0;Siemens;5TT4201-0;;Siemens;1;stk;;;;5TT4201-0;Relais, Schütze;230 V;16 A;;;18;90;70;;;;4001869312705
+Schaltrelais SENTRON 5TT4202-0, 2S, 16A, 230V AC, 1 TE;SIE.5TT4202-0;Siemens;5TT4202-0;;Siemens;1;stk;;;;5TT4202-0;Relais, Schütze;230 V;16 A;;;18;90;70;;;;4001869312750
+Zeitschaltuhr digital SENTRON 7LF4511-0, 1-Kanal, TOP, 230V AC, 2 TE;SIE.7LF4511-0;Siemens;7LF4511-0;;Siemens;1;stk;;;;7LF4511-0;Relais, Schütze;230 V;16 A;;;36;83;64;;;;4001869473512
+Zeitschaltuhr digital SENTRON 7LF4521-0, 1-Kanal, Profi, 230V AC, 2 TE;SIE.7LF4521-0;Siemens;7LF4521-0;;Siemens;1;stk;;;;7LF4521-0;Relais, Schütze;230 V;16 A;;;36;83;64;;;;4001869473536
+Multifunktions-Zeitrelais SIRIUS 3RP2505-1AW30, 1W, 12-240V AC/DC, Schraub;SIE.3RP2505-1AW30;Siemens;3RP2505-1AW30;;Siemens;1;stk;;;;3RP2505-1AW30;Relais, Schütze;12-240 V AC/DC;3 A;;;17,5;100;90;;;;4011209943476
+Multifunktions-Zeitrelais SIRIUS 3RP2505-1BW30, 2W, 12-240V AC/DC, Schraub;SIE.3RP2505-1BW30;Siemens;3RP2505-1BW30;;Siemens;1;stk;;;;3RP2505-1BW30;Relais, Schütze;12-240 V AC/DC;3 A;;;22,5;100;90;;;;4011209943513
+Multifunktions-Zeitrelais SIRIUS 3RP2505-2AW30, 1W, 12-240V AC/DC, Federzug;SIE.3RP2505-2AW30;Siemens;3RP2505-2AW30;;Siemens;1;stk;;;;3RP2505-2AW30;Relais, Schütze;12-240 V AC/DC;3 A;;;17,5;100;90;;;;4011209943483
+Multifunktions-Zeitrelais SIRIUS 3RP2505-2BW30, 2W, 12-240V AC/DC, Federzug;SIE.3RP2505-2BW30;Siemens;3RP2505-2BW30;;Siemens;1;stk;;;;3RP2505-2BW30;Relais, Schütze;12-240 V AC/DC;3 A;;;22,5;100;90;;;;4011209943520
+Theben ELPA 8 Treppenlicht-Zeitschalter elektromechanisch 1TE REG;THB.0080002;Theben;0080002;;;1;stk;Treppenlichtautomat;;;ELPA 8;Relais, Schütze;230V AC;16A;;;17.5;85.5;65.5;;;;4003468010068
+Theben ELPA 6 Treppenlicht-Zeitschalter Multifunktion 1TE REG;THB.0060002;Theben;0060002;;;1;stk;Treppenlichtautomat;;;ELPA 6;Relais, Schütze;230V AC;16A;;;17.5;85.5;65.5;;;;4003468010525
+Theben TR 610 top3 Digitale Zeitschaltuhr 1-Kanal Wochenprogramm 2TE REG;THB.6100130;Theben;6100130;;;1;stk;Zeitschaltuhr;;;TR 610 top3;Relais, Schütze;230V AC;16A;;;35;90;65.5;;;;4003468610299
+Theben TR 612 top3 Digitale Zeitschaltuhr 2-Kanal Wochenprogramm 2TE REG;THB.6120130;Theben;6120130;;;1;stk;Zeitschaltuhr;;;TR 612 top3;Relais, Schütze;230V AC;16A;;;35;90;65.5;;;;4003468610305
+Theben SELEKTA 170 top3 Digitale Astro-Zeitschaltuhr 1-Kanal 2TE REG;THB.1700130;Theben;1700130;;;1;stk;Astro-Zeitschaltuhr;;;SELEKTA 170 top3;Relais, Schütze;230V AC;16A;;;35;90;65.5;;;;4003468170120
+Koppelrelais Serie 788, 2 Wechsler, 24V DC, Push-in, ohne Handbedienung;WAGO.788-312;Wago;788-312;;Wago;1;stk;;;;788-312;Relais, Schütze;24 V DC;8 A;;;15;86;54;;;;4055143184137
+Koppelrelais Serie 788, 2 Wechsler, 230V AC, Push-in, ohne Handbedienung;WAGO.788-516;Wago;788-516;;Wago;1;stk;;;;788-516;Relais, Schütze;230 V AC;8 A;;;15;86;54;;;;4055143192378
+Koppelrelais Serie 788, 2 Wechsler, 24V AC, Push-in, mit Handbedienung;WAGO.788-546;Wago;788-546;;Wago;1;stk;;;;788-546;Relais, Schütze;24 V AC;8 A;;;15;86;54;;;;4050821226826
+Koppelrelais Serie 788, 2 Wechsler, 230V AC, Push-in, mit Handbedienung;WAGO.788-549;Wago;788-549;;Wago;1;stk;;;;788-549;Relais, Schütze;230 V AC;8 A;;;15;86;54;;;;4050821226802
+Koppelrelais Serie 858, 4 Wechsler, 24V DC, Push-in, mit Handbedienung;WAGO.858-304;Wago;858-304;;Wago;1;stk;;;;858-304;Relais, Schütze;24 V DC;5 A;;;31;97;73;;;;4055143567770
+Koppelrelais Serie 858, 4 Wechsler, 230V AC, Push-in, mit Handbedienung;WAGO.858-508;Wago;858-508;;Wago;1;stk;;;;858-508;Relais, Schütze;230 V AC;5 A;;;31;97;73;;;;4055143568340

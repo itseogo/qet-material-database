@@ -1,0 +1,47 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Stromstoßschalter Z-S230/S, 1S, 16A, 230V AC, 1 TE;ETN.265262;Eaton;265262;;Eaton;1;stk;;;;Z-S230/S;Relais, Schütze;230 V;16 A;;;17,5;80;60;;;;4015082652623
+Stromstoßschalter Z-S230/SS, 2S, 16A, 230V AC, 1 TE;ETN.265271;Eaton;265271;;Eaton;1;stk;;;;Z-S230/SS;Relais, Schütze;230 V;16 A;;;17,5;80;60;;;;4015082652715
+Stromstoßschalter Z-S24/S, 1S, 16A, 24V AC / 12V DC, 1 TE;ETN.265535;Eaton;265535;;Eaton;1;stk;;;;Z-S24/S;Relais, Schütze;24 V AC;16 A;;;17,5;80;60;;;;4015082655358
+Treppenlicht-Zeitschalter TLE, elektronisch, 1S, 16A, 230V AC, 1 TE;ETN.101064;Eaton;101064;;Eaton;1;stk;;;;TLE;Relais, Schütze;230 V;16 A;;;17,5;80;60;;;;4015081011698
+Multifunktions-Zeitrelais ETR4-69-A, 1W, 0,05s-100h, 24-240V AC/DC;ETN.031891;Eaton;031891;;Eaton;1;stk;;;;ETR4-69-A;Relais, Schütze;24-240 V AC/DC;6 A;;;22,5;83;103;;;;4015080318910
+Multifunktions-Zeitrelais ETR2-69, 1W, 0,05s-100h, 24-240V AC / 24-48V DC, 1 TE;ETN.262689;Eaton;262689;;Eaton;1;stk;;;;ETR2-69;Relais, Schütze;24-240 V AC;6 A;;;17,5;70;63;;;;4015082626891
+Installationsrelais Z-R230/S, 1S, 20A, 230V AC, 1 TE;ETN.265149;Eaton;265149;;Eaton;1;stk;;;;Z-R230/S;Relais, Schütze;230 V;20 A;;;17,5;80;60;;;;4015082651497
+Installationsrelais Z-R230/SS, 2S, 20A, 230V AC, 1 TE;ETN.265168;Eaton;265168;;Eaton;1;stk;;;;Z-R230/SS;Relais, Schütze;230 V;20 A;;;17,5;80;60;;;;4015082651688
+Installationsrelais Z-R24/S, 1S, 20A, 24V AC, 1 TE;ETN.265160;Eaton;265160;;Eaton;1;stk;;;;Z-R24/S;Relais, Schütze;24 V AC;20 A;;;17,5;80;60;;;;4015082651602
+Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 230V AC, 1S, Schraub;ETN.276550;Eaton;276550;;Eaton;1;stk;;;;DILM7-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;7 A;;;45;68;75;;;;4015082765507
+Leistungsschütz DILM7-10, 3 kW / 7A (AC-3), 24V DC, 1S, Schraub;ETN.276565;Eaton;276565;;Eaton;1;stk;;;;DILM7-10(24VDC);Relais, Schütze;400 V;7 A;;;45;68;75;;;;4015082765651
+Leistungsschütz DILM7-10-PI, 3 kW / 7A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199219;Eaton;199219;;Eaton;1;stk;;;;DILM7-10-PI(230V50HZ);Relais, Schütze;400 V;7 A;;;45;68;75;;;;4015081973033
+Leistungsschütz DILM7-10-PI, 3 kW / 7A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199223;Eaton;199223;;Eaton;1;stk;;;;DILM7-10-PI(24VDC);Relais, Schütze;400 V;7 A;;;45;68;75;;;;4015081973071
+Leistungsschütz DILM9-10, 4 kW / 9A (AC-3), 230V AC, 1S, Schraub;ETN.276690;Eaton;276690;;Eaton;1;stk;;;;DILM9-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;9 A;;;45;68;75;;;;4015082766900
+Leistungsschütz DILM9-10, 4 kW / 9A (AC-3), 24V DC, 1S, Schraub;ETN.276705;Eaton;276705;;Eaton;1;stk;;;;DILM9-10(24VDC);Relais, Schütze;400 V;9 A;;;45;68;75;;;;4015082767051
+Leistungsschütz DILM9-10-PI, 4 kW / 9A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199229;Eaton;199229;;Eaton;1;stk;;;;DILM9-10-PI(230V50HZ);Relais, Schütze;400 V;9 A;;;45;68;75;;;;4015081973132
+Leistungsschütz DILM9-10-PI, 4 kW / 9A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199233;Eaton;199233;;Eaton;1;stk;;;;DILM9-10-PI(24VDC);Relais, Schütze;400 V;9 A;;;45;68;75;;;;4015081973170
+Leistungsschütz DILM12-10, 5,5 kW / 12A (AC-3), 230V AC, 1S, Schraub;ETN.276830;Eaton;276830;;Eaton;1;stk;;;;DILM12-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;12 A;;;45;68;75;;;;4015082768300
+Leistungsschütz DILM12-10, 5,5 kW / 12A (AC-3), 24V DC, 1S, Schraub;ETN.276845;Eaton;276845;;Eaton;1;stk;;;;DILM12-10(24VDC);Relais, Schütze;400 V;12 A;;;45;68;75;;;;4015082768454
+Leistungsschütz DILM12-10-PI, 5,5 kW / 12A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199239;Eaton;199239;;Eaton;1;stk;;;;DILM12-10-PI(230V50HZ);Relais, Schütze;400 V;12 A;;;45;68;75;;;;4015081973231
+Leistungsschütz DILM12-10-PI, 5,5 kW / 12A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199243;Eaton;199243;;Eaton;1;stk;;;;DILM12-10-PI(24VDC);Relais, Schütze;400 V;12 A;;;45;68;75;;;;4015081973279
+Leistungsschütz DILM15-10, 7,5 kW / 15,5A (AC-3), 230V AC, 1S, Schraub;ETN.290058;Eaton;290058;;Eaton;1;stk;;;;DILM15-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;15,5 A;;;45;68;75;;;;4015082900588
+Leistungsschütz DILM15-10, 7,5 kW / 15,5A (AC-3), 24V DC, 1S, Schraub;ETN.290073;Eaton;290073;;Eaton;1;stk;;;;DILM15-10(24VDC);Relais, Schütze;400 V;15,5 A;;;45;68;75;;;;4015082900731
+Leistungsschütz DILM15-10-PI, 7,5 kW / 15,5A (AC-3), 230V AC, 1S, Push-in (Federzug);ETN.199249;Eaton;199249;;Eaton;1;stk;;;;DILM15-10-PI(230V50HZ);Relais, Schütze;400 V;15,5 A;;;45;68;75;;;;4015081973330
+Leistungsschütz DILM15-10-PI, 7,5 kW / 15,5A (AC-3), 24V DC, 1S, Push-in (Federzug);ETN.199253;Eaton;199253;;Eaton;1;stk;;;;DILM15-10-PI(24VDC);Relais, Schütze;400 V;15,5 A;;;45;68;75;;;;4015081973378
+Leistungsschütz DILM17-10, 7,5 kW / 18A (AC-3), 230V AC, 1S, Schraub;ETN.277004;Eaton;277004;;Eaton;1;stk;;;;DILM17-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;18 A;;;45;85;97;;;;4015082770044
+Leistungsschütz DILM17-10, 7,5 kW / 18A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277018;Eaton;277018;;Eaton;1;stk;;;;DILM17-10(RDC24);Relais, Schütze;400 V;18 A;;;45;85;97;;;;4015082770181
+Leistungsschütz DILMC17-10, 7,5 kW / 18A (AC-3), 230V AC, 1S, Federzug;ETN.277581;Eaton;277581;;Eaton;1;stk;;;;DILMC17-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;18 A;;;45;85;97;;;;4015082775810
+Leistungsschütz DILMC17-10, 7,5 kW / 18A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277595;Eaton;277595;;Eaton;1;stk;;;;DILMC17-10(RDC24);Relais, Schütze;400 V;18 A;;;45;85;97;;;;4015082775957
+Leistungsschütz DILM25-10, 11 kW / 25A (AC-3), 230V AC, 1S, Schraub;ETN.277132;Eaton;277132;;Eaton;1;stk;;;;DILM25-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;25 A;;;45;85;97;;;;4015082771324
+Leistungsschütz DILM25-10, 11 kW / 25A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277146;Eaton;277146;;Eaton;1;stk;;;;DILM25-10(RDC24);Relais, Schütze;400 V;25 A;;;45;85;97;;;;4015082771461
+Leistungsschütz DILMC25-10, 11 kW / 25A (AC-3), 230V AC, 1S, Federzug;ETN.277641;Eaton;277641;;Eaton;1;stk;;;;DILMC25-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;25 A;;;45;85;97;;;;4015082776411
+Leistungsschütz DILMC25-10, 11 kW / 25A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277655;Eaton;277655;;Eaton;1;stk;;;;DILMC25-10(RDC24);Relais, Schütze;400 V;25 A;;;45;85;97;;;;4015082776558
+Leistungsschütz DILM32-10, 15 kW / 32A (AC-3), 230V AC, 1S, Schraub;ETN.277260;Eaton;277260;;Eaton;1;stk;;;;DILM32-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;32 A;;;45;85;97;;;;4015082772604
+Leistungsschütz DILM32-10, 15 kW / 32A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.277274;Eaton;277274;;Eaton;1;stk;;;;DILM32-10(RDC24);Relais, Schütze;400 V;32 A;;;45;85;97;;;;4015082772741
+Leistungsschütz DILMC32-10, 15 kW / 32A (AC-3), 230V AC, 1S, Federzug;ETN.277701;Eaton;277701;;Eaton;1;stk;;;;DILMC32-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;32 A;;;45;85;97;;;;4015082777012
+Leistungsschütz DILMC32-10, 15 kW / 32A (AC-3), 24V DC (RDC24), 1S, Federzug;ETN.277715;Eaton;277715;;Eaton;1;stk;;;;DILMC32-10(RDC24);Relais, Schütze;400 V;32 A;;;45;85;97;;;;4015082777159
+Leistungsschütz DILM38-10, 18,5 kW / 38A (AC-3), 230V AC, 1S, Schraub;ETN.112428;Eaton;112428;;Eaton;1;stk;;;;DILM38-10(230V50HZ,240V60HZ);Relais, Schütze;400 V;38 A;;;45;85;97;;;;4015081119868
+Leistungsschütz DILM38-10, 18,5 kW / 38A (AC-3), 24V DC (RDC24), 1S, Schraub;ETN.112442;Eaton;112442;;Eaton;1;stk;;;;DILM38-10(RDC24);Relais, Schütze;400 V;38 A;;;45;85;97;;;;4015081119981
+Leistungsschütz DILM40, 18,5 kW / 40A (AC-3), 230V AC, Schraub;ETN.277766;Eaton;277766;;Eaton;1;stk;;;;DILM40(230V50HZ,240V60HZ);Relais, Schütze;400 V;40 A;;;55;115;132;;;;4015082777661
+Leistungsschütz DILM40, 18,5 kW / 40A (AC-3), 24V DC (RDC24), Schraub;ETN.277780;Eaton;277780;;Eaton;1;stk;;;;DILM40(RDC24);Relais, Schütze;400 V;40 A;;;55;115;132;;;;4015082777807
+Leistungsschütz DILM50, 22 kW / 50A (AC-3), 230V AC, Schraub;ETN.277830;Eaton;277830;;Eaton;1;stk;;;;DILM50(230V50HZ,240V60HZ);Relais, Schütze;400 V;50 A;;;55;115;132;;;;4015082778309
+Leistungsschütz DILM50, 22 kW / 50A (AC-3), 24V DC (RDC24), Schraub;ETN.277844;Eaton;277844;;Eaton;1;stk;;;;DILM50(RDC24);Relais, Schütze;400 V;50 A;;;55;115;132;;;;4015082778446
+Leistungsschütz DILM65, 30 kW / 65A (AC-3), 230V AC, Schraub;ETN.277894;Eaton;277894;;Eaton;1;stk;;;;DILM65(230V50HZ,240V60HZ);Relais, Schütze;400 V;65 A;;;55;115;132;;;;4015082778941
+Leistungsschütz DILM65, 30 kW / 65A (AC-3), 24V DC (RDC24), Schraub;ETN.277908;Eaton;277908;;Eaton;1;stk;;;;DILM65(RDC24);Relais, Schütze;400 V;65 A;;;55;115;132;;;;4015082779085

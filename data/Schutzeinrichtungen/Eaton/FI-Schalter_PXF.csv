@@ -1,0 +1,4 @@
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+FI-Schalter, 40A, 4p, 30mA, Typ A;ETN.236776;Eaton;236776;;Eaton;1;stk;;;;PXF-40/4/003-A;Schutzeinrichtungen;;;;;72;80;70,5;;;;4015082367763
+FI-Schalter, 63A, 4p, 30mA, Typ A;ETN.236780;Eaton;236780;;Eaton;1;stk;;;;PXF-63/4/003-A;Schutzeinrichtungen;;63A;;;72;80;70,5;;;;4015082367800
