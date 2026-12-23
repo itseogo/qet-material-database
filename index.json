@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T22:59:04Z",
-  "commit": "1678162",
+  "database_updated": "2026-12-23T23:21:03Z",
+  "commit": "65c3618",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "c979d5456f948adbea1117800936b6fc625c76ffe67c5345716f2bd173ef06c9",
+  "all_sha256": "01171569678483c3a3280d2d5cca01e1cb1396555ee01f38594f4b6e8b89c258",
   "manufacturers": [
     {
       "id": "abb",
@@ -613,6 +613,14 @@
       "sha256": "efec77f1c37fa892f8df5ee5ada4838b51522479aae5825bc3cc2e159e836cc9"
     },
     {
+      "id": "trendnet",
+      "name": "TRENDnet",
+      "file": "manufacturers/trendnet.csv",
+      "items": 1,
+      "updated": "2026-12-23T23:21:03Z",
+      "sha256": "4bdc2f4ac4700240bf14d77e21f16759cf037ac2f06cc511f78b12f0a6e7b94a"
+    },
+    {
       "id": "vega",
       "name": "VEGA",
       "file": "manufacturers/vega.csv",
@@ -625,7 +633,7 @@
       "name": "Victron Energy B.V.",
       "file": "manufacturers/victron_energy_b_v.csv",
       "items": 1,
-      "updated": "2026-12-23T22:59:04Z",
+      "updated": "2026-12-23T22:59:58Z",
       "sha256": "4c71ea46aaeb82568f389b84f8c30932a23b126610a9a69e176a81d9d598a209"
     },
     {
