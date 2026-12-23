@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T23:21:03Z",
-  "commit": "65c3618",
+  "database_updated": "2026-12-23T23:50:59Z",
+  "commit": "df8c0d7",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "01171569678483c3a3280d2d5cca01e1cb1396555ee01f38594f4b6e8b89c258",
+  "all_sha256": "717c6f4fe8ae9e3ff2936e560f3ebfe672f001966eddfe8ddb039f06018fc396",
   "manufacturers": [
     {
       "id": "abb",
@@ -59,6 +59,14 @@
       "items": 11,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "6bbdda851d71b78f65fa311d9084bb17660f2e38a29ff2e8b058e92f67523dc8"
+    },
+    {
+      "id": "brainboxes",
+      "name": "Brainboxes",
+      "file": "manufacturers/brainboxes.csv",
+      "items": 1,
+      "updated": "2026-12-23T23:50:59Z",
+      "sha256": "56e07a739eb814dcfaba50f5dcbe90c9eac739ed38ce0e501dc0f4dfa80ca0fe"
     },
     {
       "id": "busch_jaeger",
@@ -617,7 +625,7 @@
       "name": "TRENDnet",
       "file": "manufacturers/trendnet.csv",
       "items": 1,
-      "updated": "2026-12-23T23:21:03Z",
+      "updated": "2026-12-23T23:21:17Z",
       "sha256": "4bdc2f4ac4700240bf14d77e21f16759cf037ac2f06cc511f78b12f0a6e7b94a"
     },
     {

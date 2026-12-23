@@ -104,6 +104,7 @@ FUNCTION_TO_EN: dict[str, str] = {
     "Kapazitiver Sensor": "Capacitive sensor",
     "LED-Signalisierung": "LED signalling",
     "DC-DC-Wandler": "DC-DC converter",
+    "Ethernet-I/O-Modul": "Ethernet I/O module",
     "Keystonemodul": "Keystone module",
     "Kleingehäuse": "Small enclosure",
     "Kleinsteuerung": "Logic module",
