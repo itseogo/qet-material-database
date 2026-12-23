@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 5,180 items, English default):**
+> **Direct download – complete database (all 5,181 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (86 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (87 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -118,7 +118,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data-english/Transformers/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6.3 kVA), `MDT_Drehstrom_400V` (3-phase 1.5–10 kVA) |
 | **Siemens** | [`Siemens_all.csv`](data-english/Transformers/Siemens/Siemens_all.csv) | `SITAS_4AM_Transformatoren` (SITAS 4AM control/isolation/safety transformers 100–1000 VA, 400 V/230 V & 230/400 V → 24 V) |
 
-#### `data-english/Converters/` (139 items)
+#### `data-english/Converters/` (140 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Adamczewski** | [`Adamczewski_all.csv`](data-english/Converters/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
@@ -130,6 +130,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **SEW-EURODRIVE** | [`SEW_Eurodrive_all.csv`](data-english/Converters/SEW_Eurodrive/SEW_Eurodrive_all.csv) | `MOVITRAC_B_Frequenzumrichter` (MOVITRAC B MC07B VFDs 0.55–11 kW 3~ 400 V) |
 | **Siemens** | [`Siemens_all.csv`](data-english/Converters/Siemens/Siemens_all.csv) | `SINAMICS_V20_Frequenzumrichter` (SINAMICS V20 VFDs 0.37–1.5 kW 1~ 230 V & 0.75–15 kW 3~ 400 V), `Sanftstarter_3RW30_3RW52` (SIRIUS 3RW30 soft starters 1.5–55 kW & 3RW52 3-phase soft starters 5.5–110 kW, 24 V & 230 V) |
 | **VEGA** | [`VEGA_all.csv`](data-english/Converters/VEGA/VEGA_all.csv) | `VEGATRENN_Ex_Trenner` (VEGATRENN 141/142 1-/2-channel Ex i power supply isolators 4–20 mA HART) |
+| **Victron Energy** | [`Victron_Energy_all.csv`](data-english/Converters/Victron_Energy/Victron_Energy_all.csv) | `Orion_Tr_DC_DC_Wandler` (Orion-Tr 48/24-16A (380W) isolated DC-DC converter 48 V to 24 V 16 A) |
 | **Wago** | [`Wago_all.csv`](data-english/Converters/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` isolation amps, passive isolators, RTD/TC/freq/current) |
 
 #### `data-english/Cable_Entries/` (87 items)
@@ -349,7 +350,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 86 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 87 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -452,7 +453,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data-german/Transformatoren/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6,3 kVA), `MDT_Drehstrom_400V` (Drehstrom 1,5–10 kVA) |
 | **Siemens** | [`Siemens_all.csv`](data-german/Transformatoren/Siemens/Siemens_all.csv) | `SITAS_4AM_Transformatoren` (SITAS 4AM Steuer-/Trenn-/Sicherheitstransformatoren 100–1000 VA, 400 V/230 V & 230/400 V → 24 V) |
 
-#### `data-german/Umformer/` (139 Artikel)
+#### `data-german/Umformer/` (140 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Adamczewski** | [`Adamczewski_all.csv`](data-german/Umformer/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
@@ -464,6 +465,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **SEW-EURODRIVE** | [`SEW_Eurodrive_all.csv`](data-german/Umformer/SEW_Eurodrive/SEW_Eurodrive_all.csv) | `MOVITRAC_B_Frequenzumrichter` (MOVITRAC B MC07B Frequenzumrichter 0,55–11 kW 3~ 400 V) |
 | **Siemens** | [`Siemens_all.csv`](data-german/Umformer/Siemens/Siemens_all.csv) | `SINAMICS_V20_Frequenzumrichter` (SINAMICS V20 Frequenzumrichter 0,37–1,5 kW 1~ 230 V & 0,75–15 kW 3~ 400 V), `Sanftstarter_3RW30_3RW52` (SIRIUS 3RW30 Sanftstarter 1,5–55 kW & 3RW52 3-phasige Sanftstarter 5,5–110 kW, 24 V & 230 V) |
 | **VEGA** | [`VEGA_all.csv`](data-german/Umformer/VEGA/VEGA_all.csv) | `VEGATRENN_Ex_Trenner` (VEGATRENN 141/142 1-/2-kanalige Ex-i Speisetrenner 4–20 mA HART) |
+| **Victron Energy** | [`Victron_Energy_all.csv`](data-german/Umformer/Victron_Energy/Victron_Energy_all.csv) | `Orion_Tr_DC_DC_Wandler` (Orion-Tr 48/24-16A (380W) isolierter DC-DC-Wandler 48 V auf 24 V 16 A) |
 | **Wago** | [`Wago_all.csv`](data-german/Umformer/Wago/Wago_all.csv) | `JUMPFLEX_857_Trennverstaerker` (`857-400`–`857-810` Trennverstärker, Passivtrenner, RTD/TC/Frequenz/Strom) |
 
 #### `data-german/Kabeleinfuehrung/` (87 Artikel)

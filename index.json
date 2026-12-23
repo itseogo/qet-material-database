@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T22:37:11Z",
-  "commit": "b4ac7f4",
+  "database_updated": "2026-12-23T22:59:04Z",
+  "commit": "1678162",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "7fd9e63e9b8c9576674612cdfdcbdaf45699ad05c24d81648e615a9233841840",
+  "all_sha256": "c979d5456f948adbea1117800936b6fc625c76ffe67c5345716f2bd173ef06c9",
   "manufacturers": [
     {
       "id": "abb",
@@ -281,7 +281,7 @@
       "name": "ifm electronic",
       "file": "manufacturers/ifm_electronic.csv",
       "items": 29,
-      "updated": "2026-12-22T18:39:04Z",
+      "updated": "2026-12-23T22:52:10Z",
       "sha256": "caa50680906a160ac3ef86f849c575960e2aa1f7371c9c117a29d138eb3e2d78"
     },
     {
@@ -621,6 +621,14 @@
       "sha256": "1a232a2bfaf4620536aab1713c9c45a5e60f3507363def974ffc66fea8ec3663"
     },
     {
+      "id": "victron_energy_b_v",
+      "name": "Victron Energy B.V.",
+      "file": "manufacturers/victron_energy_b_v.csv",
+      "items": 1,
+      "updated": "2026-12-23T22:59:04Z",
+      "sha256": "4c71ea46aaeb82568f389b84f8c30932a23b126610a9a69e176a81d9d598a209"
+    },
+    {
       "id": "vw_elli",
       "name": "VW / Elli",
       "file": "manufacturers/vw_elli.csv",
@@ -634,7 +642,7 @@
       "file": "manufacturers/wago.csv",
       "items": 223,
       "updated": "2026-12-23T14:33:08Z",
-      "sha256": "4b2103a5905ba0758e560051c6c91d17c3d9bfea44261f11a114f45b066a14c1"
+      "sha256": "9bafd75ab13cda8c82ceea16a55ae0692da475ab9649b6953d6436af09558f01"
     },
     {
       "id": "walther_werke",
