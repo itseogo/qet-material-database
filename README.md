@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 3,438 items, English default):**
+> **Direct download – complete database (all 3,474 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (72 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (73 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -96,13 +96,16 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Siemens** | [`Siemens_all.csv`](data-english/Sensors_Switches_Pushbuttons/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm plastic pushbuttons, E-STOP, selector/key switches, indicator lights, contact & LED modules, enclosures), `SIRIUS_ACT_3SU1_Komplettgeraete` (22 mm plastic & metal complete pushbuttons, illuminated pushbuttons, E-STOPs, indicator lights 24 V/230 V, buzzers & potentiometers), `DELTA_SENTRON_Steckdosen` (SENTRON `5TE6800/01/03` DIN-rail REG sockets, DELTA i-system `5UB1` flush sockets & DELTA fläche `5UB4711` IP44) |
 | **STEGO** | [`STEGO_all.csv`](data-english/Sensors_Switches_Pushbuttons/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 NC, KTS 011 NO, ZR 011 twin thermostat, ETF 012 electronic hygrotherm) |
 
-#### `data-english/Plugs/` (69 items)
+#### `data-english/Plugs/` (153 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Bals** | [`Bals_all.csv`](data-english/Plugs/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A screw & QUICK-CONNECT) |
+| **HARTING** | [`HARTING_all.csv`](data-english/Plugs/HARTING/HARTING_all.csv) | `Han_Industriesteckverbinder` (Han 3A–24B inserts 3+PE–24+PE, screw & crimp, bulkhead & hood housings, IP65/IP67) |
 | **Mennekes** | [`Mennekes_all.csv`](data-english/Plugs/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra screw / SafeCONTACT) |
 | **METZ CONNECT** | [`Metz_Connect_all.csv`](data-english/Plugs/Metz_Connect/Metz_Connect_all.csv) | `RJ45_Stecker_REG_Buchsen` (field-terminable Cat.6A RJ45 plugs, E-DAT/C6Amodul RJ45 jacks & REG/REGplus DIN-rail sockets) |
+| **Murrelektronik** | [`Murrelektronik_all.csv`](data-english/Plugs/Murrelektronik/Murrelektronik_all.csv) | `M12_Steckverbinder` (M12 A-coded 4/5-pole straight & 90° plugs, screw & IDC termination, IP67) |
 | **PCE** | [`PCE_all.csv`](data-english/Plugs/PCE/PCE_all.csv) | `SCHUKO_CEE_Shark_PowerTwist` (Taurus2 SCHUKO, SHARK 16/32 A screw & Turbo Twist `tt`, POWER TWIST 63/125 A) |
+| **Rutenbeck** | [`Rutenbeck_all.csv`](data-english/Plugs/Rutenbeck/Rutenbeck_all.csv) | `Netzwerkdosen_UP_Cat6A` (Cat.6A iso & ClassEA iso flush-mount network outlets 8/8 & 8, shielded, IP21), `Patchpanel_19Zoll_Cat6A` (PP-Cat.6A iso-24/1 & PP-ClassEA iso-24/1 19"/1 HE 24-port patch panels), `LWL_Dosen_UP_Montageadapter` (SC-D/LC-Q-MA Up flush-mount fibre adapters 1/2-way, pure white & mouse grey), `LWL_Keystone_Module` (KMK-LC-D & KMK-SC fibre keystone modules, OM3/OM4/OM5/OS2, with & without shutter) |
 | **Walther-Werke** | [`Walther_all.csv`](data-english/Plugs/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO screw `SK` & spring-loaded `CC`, 63/125 A) |
 
 #### `data-english/Transformers/` (37 items)
@@ -313,7 +316,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 3.438 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 3.474 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -329,7 +332,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 72 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 73 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -410,13 +413,16 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Wago** | [`Wago_all.csv`](data-german/SPS/Wago/Wago_all.csv) | `WAGO_IO_750_PFC200` (PFC200 750-8212/8210, CC100 751-9301, 750-375 PN, DI/DO/AI/AO/RTD), `Industrial_Switches_852` (852-111/112 ECO, 852-1102 Gigabit, 852-1305 Managed) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/SPS/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (UC20-WL2000-AC, UR20-FBC-PN-IRT-V2, DI/DO/AI/AO/RTD & UR20-PF-I) |
 
-#### `data-german/Stecker/` (69 Artikel)
+#### `data-german/Stecker/` (153 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Bals** | [`Bals_all.csv`](data-german/Stecker/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A Schraub & QUICK-CONNECT) |
+| **HARTING** | [`HARTING_all.csv`](data-german/Stecker/HARTING/HARTING_all.csv) | `Han_Industriesteckverbinder` (Han 3A–24B Stift-/Buchseneinsätze 3+PE–24+PE, Schraub & Crimp, Anbau- & Tüllengehäuse, IP65/IP67) |
 | **Mennekes** | [`Mennekes_all.csv`](data-german/Stecker/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra Schraub / SafeCONTACT) |
 | **METZ CONNECT** | [`Metz_Connect_all.csv`](data-german/Stecker/Metz_Connect/Metz_Connect_all.csv) | `RJ45_Stecker_REG_Buchsen` (feldkonfektionierbare Cat.6A RJ45-Stecker, E-DAT/C6Amodul Buchsen & REG/REGplus Hutschienen-Buchsen) |
+| **Murrelektronik** | [`Murrelektronik_all.csv`](data-german/Stecker/Murrelektronik/Murrelektronik_all.csv) | `M12_Steckverbinder` (M12 A-kodiert 4/5-polig, gerade & gewinkelt, Schraub- & Schneidklemme, IP67) |
 | **PCE** | [`PCE_all.csv`](data-german/Stecker/PCE/PCE_all.csv) | `SCHUKO_CEE_Shark_PowerTwist` (Taurus2 SCHUKO, SHARK 16/32 A Schraub & Turbo Twist `tt`, POWER TWIST 63/125 A) |
+| **Rutenbeck** | [`Rutenbeck_all.csv`](data-german/Stecker/Rutenbeck/Rutenbeck_all.csv) | `Netzwerkdosen_UP_Cat6A` (Cat.6A iso & ClassEA iso Netzwerkdosen Unterputz 8/8 & 8, geschirmt, IP21), `Patchpanel_19Zoll_Cat6A` (PP-Cat.6A iso-24/1 & PP-ClassEA iso-24/1 19"/1 HE 24-Port Patchpanel), `LWL_Dosen_UP_Montageadapter` (SC-D/LC-Q-MA Up Montageadapter 1/2-fach für LWL-Keystonemodul, reinweiß & mausgrau), `LWL_Keystone_Module` (KMK-LC-D & KMK-SC LWL-Keystonemodule OM3/OM4/OM5/OS2, mit & ohne Shutter) |
 | **Walther-Werke** | [`Walther_all.csv`](data-german/Stecker/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO Schraub `SK` & Federzug `CC`, 63/125 A) |
 
 #### `data-german/Transformatoren/` (37 Artikel)

@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T14:33:08Z",
-  "commit": "a50b954",
+  "database_updated": "2026-12-23T15:49:30Z",
+  "commit": "bd973ef",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "41aefa34ff9603b246000dfefd470d90bc4513f246e3ab8b9a3bfebe25136bbf",
+  "all_sha256": "af111b1d289328b00c29775f91a760c368dec6ab5cdcbb254358bc90bbf55376",
   "manufacturers": [
     {
       "id": "abb",
@@ -353,7 +353,7 @@
       "name": "Oppermann Regelgeräte",
       "file": "manufacturers_de/oppermann_regelgeraete.csv",
       "items": 12,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-23T14:37:45Z",
       "sha256": "240eebab81d237d9a7b200591d410e9ab29b8821345ba8e6f8d1ff059b0f7d4e"
     },
     {
@@ -419,6 +419,14 @@
       "items": 97,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "a35ffc46800131b7134833c6ded1cbddd12dd3e6a425700af66eb59ec1bbf652"
+    },
+    {
+      "id": "rutenbeck",
+      "name": "Rutenbeck",
+      "file": "manufacturers_de/rutenbeck.csv",
+      "items": 36,
+      "updated": "2026-12-23T15:49:30Z",
+      "sha256": "41cf5b65d7656388295de1cccf550de50baabee7535dfc771bd37e7ae08c1ff1"
     },
     {
       "id": "rzb",
