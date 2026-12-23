@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T19:37:33Z",
-  "commit": "6d004b4",
+  "database_updated": "2026-12-23T19:49:45Z",
+  "commit": "f673975",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "a185c092fc7c3f28af8997fcf68acad0d0ae52880eaa4408ca8d56d9051335a8",
+  "all_sha256": "3b10c175627b4f5b07d5058e7f0aaa57ffbd7bcd040e91c570926f040792fde8",
   "manufacturers": [
     {
       "id": "abb",
@@ -269,6 +269,14 @@
       "sha256": "55fa2953198900d9856b519a2bbb0b7a05ad130c9474acdbe40a5de4740e3ab0"
     },
     {
+      "id": "indexa_gmbh",
+      "name": "Indexa GmbH",
+      "file": "manufacturers/indexa_gmbh.csv",
+      "items": 10,
+      "updated": "2026-12-23T19:49:45Z",
+      "sha256": "8d2404834bfe0c1d0262ff6bcf945a80dd016db85ac7231240a7fcd5bcde5df6"
+    },
+    {
       "id": "janitza",
       "name": "Janitza",
       "file": "manufacturers/janitza.csv",
@@ -450,7 +458,7 @@
       "file": "manufacturers/pr_electronics.csv",
       "items": 8,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "982c6fb417b04c1d4d578b4382bdcd12b0348e02c7c0cfa45f5f01a138fe9a2f"
+      "sha256": "b4873841d699e6a3804cab747d175c574aaa119e777d207fb63650394b173bfd"
     },
     {
       "id": "puls",
@@ -625,7 +633,7 @@
       "name": "Wieland Electric GmbH",
       "file": "manufacturers/wieland_electric_gmbh.csv",
       "items": 479,
-      "updated": "2026-12-23T19:37:33Z",
+      "updated": "2026-12-23T19:40:58Z",
       "sha256": "f7536ea0857d9d4a84f113d5a62098e3382b755a86e7cbe615b6660f6f6ab9e0"
     },
     {

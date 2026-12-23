@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T19:37:33Z",
-  "commit": "6d004b4",
+  "database_updated": "2026-12-23T19:49:45Z",
+  "commit": "f673975",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "369c52bc44d37e92c09745aff1dd7c26ac6c894b14c1e5f3ffcf66eb5df5566d",
+  "all_sha256": "a3c3c9b5f0f469bb53142053d153f6591ac211754c8df1e76c7b5acb5439fe28",
   "manufacturers": [
     {
       "id": "abb",
@@ -267,6 +267,14 @@
       "items": 28,
       "updated": "2026-12-22T18:39:04Z",
       "sha256": "0fefd3dfcbcd3fb9f19de78329372dc8d8d8cd5f5d8e75f95ecdb2f5f90aa25c"
+    },
+    {
+      "id": "indexa_gmbh",
+      "name": "Indexa GmbH",
+      "file": "manufacturers_de/indexa_gmbh.csv",
+      "items": 10,
+      "updated": "2026-12-23T19:49:45Z",
+      "sha256": "dbde9c0f1b4a88f87bf3e39be231eb5b62cefd73cf8a910d20be9c82633c9543"
     },
     {
       "id": "janitza",
@@ -625,7 +633,7 @@
       "name": "Wieland Electric GmbH",
       "file": "manufacturers_de/wieland_electric_gmbh.csv",
       "items": 479,
-      "updated": "2026-12-23T19:37:33Z",
+      "updated": "2026-12-23T19:40:58Z",
       "sha256": "fd84eda09a7056893397a3ddbe105e997feea390c49029cc0f5583ca1b4a6b34"
     },
     {
