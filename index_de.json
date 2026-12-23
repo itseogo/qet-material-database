@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T14:27:18Z",
-  "commit": "3c1c52e",
+  "database_updated": "2026-12-23T14:28:41Z",
+  "commit": "d162834",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "855ff0453a09f3075c6c0f461a5d699f5e4e75e325681a3a2995f298017b5839",
+  "all_sha256": "9d193c2ec81ddb66ca8def73e8842761d7cdd83e0fdf22f510f337336896a565",
   "manufacturers": [
     {
       "id": "abb",
@@ -73,7 +73,7 @@
       "name": "Danfoss",
       "file": "manufacturers_de/danfoss.csv",
       "items": 26,
-      "updated": "2026-12-23T14:27:18Z",
+      "updated": "2026-12-23T14:28:41Z",
       "sha256": "58633ec11d01dd257f2afdcd7e0ac159b81adc4e68e5bd6bc509bff687bed50b"
     },
     {
@@ -536,9 +536,9 @@
       "id": "wago",
       "name": "Wago",
       "file": "manufacturers_de/wago.csv",
-      "items": 203,
+      "items": 223,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "515ad1eb499a93536d02c58c55fec26de4f8a59cad0385d2c5a338266d2a22f4"
+      "sha256": "fbae4b182b1c58547ae5d789580227835f114c6c4d1347be7471d44c4a931651"
     },
     {
       "id": "walther_werke",
