@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T16:00:19Z",
-  "commit": "1c03ebf",
+  "database_updated": "2026-12-23T16:12:19Z",
+  "commit": "aa3ea36",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "81762f33ca3f2dff1651cfd68b51039107cdc0a3c859a2faaef8706bc417377f",
+  "all_sha256": "e279fa895dbf8ea345aed4d83b126b379a4d3545a80fbddc82e66878fc250d46",
   "manufacturers": [
     {
       "id": "abb",
@@ -49,7 +49,7 @@
       "name": "Balluff GmbH",
       "file": "manufacturers/balluff_gmbh.csv",
       "items": 20,
-      "updated": "2026-12-23T16:00:19Z",
+      "updated": "2026-12-23T16:04:23Z",
       "sha256": "c8183787d7b7a9920217bfdedd3a65a70af456f90a151ee82d2f40ae17ada72a"
     },
     {
@@ -91,6 +91,14 @@
       "items": 22,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "8e9c04b3efcf5c6a3075445ac27d35c4d9a74228ea8c95d25c4f6689713b4950"
+    },
+    {
+      "id": "doepke_schaltgeraete_gmbh",
+      "name": "Doepke Schaltgeräte GmbH",
+      "file": "manufacturers/doepke_schaltgeraete_gmbh.csv",
+      "items": 28,
+      "updated": "2026-12-23T16:12:19Z",
+      "sha256": "7184f8176660323e1b9a5b334615bbf0b3c7ea131438d311e22d418ec9553acb"
     },
     {
       "id": "eaton",
