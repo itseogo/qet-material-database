@@ -227,6 +227,8 @@ FUNCTION_TO_EN: dict[str, str] = {
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions
 DESC_REPLACEMENTS: list[tuple[str, str]] = [
     # Multi-word & compound electrical terms (longest first)
+    ("2-Leiter-Hochstrom-Durchgangsklemme", "2-conductor high-current feed-through terminal"),
+    ("2-Leiter-Hochstrom-Schutzleiterklemme (PE)", "2-conductor high-current ground terminal (PE)"),
     ("Automatischer Netzumschalter", "Automatic transfer switch"),
     ("Fernbetätigter Netzumschalter", "Remote transfer switch"),
     ("Handbetätigter Netzumschalter", "Manual transfer switch"),

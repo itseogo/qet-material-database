@@ -1,6 +1,6 @@
 {
-  "database_updated": "2026-12-23T14:28:41Z",
-  "commit": "d162834",
+  "database_updated": "2026-12-23T14:33:08Z",
+  "commit": "bb17a75",
   "all_csv": "qet_material_list_de.csv",
   "all_sha256": "9d193c2ec81ddb66ca8def73e8842761d7cdd83e0fdf22f510f337336896a565",
   "manufacturers": [
@@ -537,7 +537,7 @@
       "name": "Wago",
       "file": "manufacturers_de/wago.csv",
       "items": 223,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-23T14:33:08Z",
       "sha256": "fbae4b182b1c58547ae5d789580227835f114c6c4d1347be7471d44c4a931651"
     },
     {
