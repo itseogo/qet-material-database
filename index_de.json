@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T16:12:19Z",
-  "commit": "aa3ea36",
+  "database_updated": "2026-12-23T16:23:01Z",
+  "commit": "d882bb2",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "a0ee2f03069402788cf1e496e4385ffcbf6b805f81d2fdc015cca2634f006351",
+  "all_sha256": "9572f11f9efdbb7f42afa273d167773d3eb775c2c40046478e23b86cf424bc05",
   "manufacturers": [
     {
       "id": "abb",
@@ -97,7 +97,7 @@
       "name": "Doepke Schaltgeräte GmbH",
       "file": "manufacturers_de/doepke_schaltgeraete_gmbh.csv",
       "items": 28,
-      "updated": "2026-12-23T16:12:19Z",
+      "updated": "2026-12-23T16:15:50Z",
       "sha256": "a8e7bc21fc81ca0880789c79dad7f0d121d0991431732be5cf6c48e6899596cd"
     },
     {
@@ -131,6 +131,14 @@
       "items": 3,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "cf9230933860b3eaf2fd8941a00281f3d2c13bda96e407e23e7f69beeaa19a26"
+    },
+    {
+      "id": "eska_erich_schweizer_gmbh",
+      "name": "ESKA Erich Schweizer GmbH",
+      "file": "manufacturers_de/eska_erich_schweizer_gmbh.csv",
+      "items": 36,
+      "updated": "2026-12-23T16:23:01Z",
+      "sha256": "69b29a160cef91d83aa5224319f363737d2ff2189b8eb75f62a256ea71d7b444"
     },
     {
       "id": "faber_kabel",
