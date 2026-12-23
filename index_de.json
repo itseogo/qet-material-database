@@ -1,8 +1,8 @@
 {
   "database_updated": "2026-12-23T14:33:08Z",
-  "commit": "bb17a75",
+  "commit": "a50b954",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "9d193c2ec81ddb66ca8def73e8842761d7cdd83e0fdf22f510f337336896a565",
+  "all_sha256": "41aefa34ff9603b246000dfefd470d90bc4513f246e3ab8b9a3bfebe25136bbf",
   "manufacturers": [
     {
       "id": "abb",
@@ -352,9 +352,9 @@
       "id": "oppermann_regelgeraete",
       "name": "Oppermann Regelgeräte",
       "file": "manufacturers_de/oppermann_regelgeraete.csv",
-      "items": 9,
+      "items": 12,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "cffebb80ddef54b1c0eb52788aaa218be8e0abba057922b300edb1e462b8b6d8"
+      "sha256": "240eebab81d237d9a7b200591d410e9ab29b8821345ba8e6f8d1ff059b0f7d4e"
     },
     {
       "id": "pce",
