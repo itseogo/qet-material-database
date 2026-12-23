@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T20:07:49Z",
-  "commit": "1c64182",
+  "database_updated": "2026-12-23T21:39:01Z",
+  "commit": "f4017c6",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "296917b941df2e1ec1ddbe420c3eedbd06ee33ba448ff16b4537b1e0d22aa02d",
+  "all_sha256": "61bf826ba41f23e7286215f309724f573c4fba00187362fdab852e9816bf37b8",
   "manufacturers": [
     {
       "id": "abb",
@@ -233,7 +233,7 @@
       "name": "Helios Ventilatoren GmbH + Co KG",
       "file": "manufacturers/helios_ventilatoren_gmbh_co_kg.csv",
       "items": 42,
-      "updated": "2026-12-23T20:07:49Z",
+      "updated": "2026-12-23T20:09:45Z",
       "sha256": "6a7c5b108190e8b49aa802d64b386649add81ce2c157424027d13b223dde9b8c"
     },
     {
@@ -339,6 +339,14 @@
       "items": 37,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "5543152cb904687723a2fed2715ae42ebaaf2f104a2a9fbe230bb721214b678b"
+    },
+    {
+      "id": "leuze_electronic_gmbh_co_kg",
+      "name": "Leuze electronic GmbH + Co. KG",
+      "file": "manufacturers/leuze_electronic_gmbh_co_kg.csv",
+      "items": 495,
+      "updated": "2026-12-23T21:39:01Z",
+      "sha256": "0c8a6833633b9000ad44b4538f273bb4e423c8da920bd8a5a32f8cbefa26b2ab"
     },
     {
       "id": "mdt",
