@@ -1,19 +1,19 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-STEGO HG 140 PTC enclosure heater PTC 15CO 120-240V AC/DC;STG.14000.0-00;STEGO;14000.0-00;;;1;pcs;Enclosure heater;;;HG 140 15W;Heater;230V AC;;;;;;;;;;4251823472154
-STEGO HG 140 PTC enclosure heater PTC 30CO 120-240V AC/DC;STG.14001.0-00;STEGO;14001.0-00;;;1;pcs;Enclosure heater;;;HG 140 30W;Heater;230V AC;;;;;;;;;;4251823472161
-STEGO HG 140 PTC enclosure heater PTC 45CO 120-240V AC/DC;STG.14003.0-00;STEGO;14003.0-00;;;1;pcs;Enclosure heater;;;HG 140 45W;Heater;230V AC;;;;;;;;;;4251823472321
-STEGO HG 140 PTC enclosure heater PTC 60CO 120-240V AC/DC;STG.14005.0-00;STEGO;14005.0-00;;;1;pcs;Enclosure heater;;;HG 140 60W;Heater;230V AC;;;;;;;;;;4251823472369
-STEGO HG 140 PTC enclosure heater PTC 75CO 120-240V AC/DC;STG.14006.0-00;STEGO;14006.0-00;;;1;pcs;Enclosure heater;;;HG 140 75W;Heater;230V AC;;;;;;;;;;4251823472437
-STEGO HG 140 PTC enclosure heater PTC 100CO 120-240V AC/DC;STG.14007.0-00;STEGO;14007.0-00;;;1;pcs;Enclosure heater;;;HG 140 100W;Heater;230V AC;;;;;;;;;;4251823472383
-STEGO HG 140 PTC enclosure heater PTC 150CO 120-240V AC/DC;STG.14008.0-00;STEGO;14008.0-00;;;1;pcs;Enclosure heater;;;HG 140 150W;Heater;230V AC;;;;;;;;;;4251823472420
-STEGO CS 060 Berührsichere Enclosure heater PTC 50CO 120-240V AC/DC;STG.06000.0-00;STEGO;06000.0-00;;;1;pcs;Enclosure heater;;;CS 060 50W;Heater;230V AC;;;;;;;;;;4251823467280
-STEGO CS 060 Berührsichere Enclosure heater PTC 100CO 120-240V AC/DC;STG.06010.0-00;STEGO;06010.0-00;;;1;pcs;Enclosure heater;;;CS 060 100W;Heater;230V AC;;;;;;;;;;4251823467488
-STEGO CS 060 Berührsichere Enclosure heater PTC 150CO 120-240V AC/DC;STG.06020.0-00;STEGO;06020.0-00;;;1;pcs;Enclosure heater;;;CS 060 150W;Heater;230V AC;;;;;;;;;;4251823467570
-STEGO CSF 060 Enclosure heater PTC 50CO with integriertem Fix-Thermostat (+15/+5°C);STG.06001.0-00;STEGO;06001.0-00;;;1;pcs;Enclosure heater;;;CSF 060 50W;Heater;230V AC;;;;;;;;;;4251823467457
-STEGO CSF 060 Enclosure heater PTC 100CO with integriertem Fix-Thermostat (+15/+5°C);STG.06011.0-00;STEGO;06011.0-00;;;1;pcs;Enclosure heater;;;CSF 060 100W;Heater;230V AC;;;;;;;;;;4251823467549
-STEGO HGL 046 Kompakt-Fan heater 250CO with fan 230V AC;STG.04640.0-00;STEGO;04640.0-00;;;1;pcs;Enclosure heater;;;HGL 046 250W;Heater;230V AC;;;;;;;;;;4251823465231
-STEGO CR 027 Enclosure-Fan heater PTC 475-550CO with fan and Thermostat 230V AC;STG.02700.0-00;STEGO;02700.0-00;;;1;pcs;Enclosure heater;;;CR 027 550W;Heater;230V AC;;;;;;;;;;4251823459896
+STEGO HG 140 PTC enclosure heater PTC 15W 120-240V AC/DC;STG.14000.0-00;STEGO;14000.0-00;;;1;pcs;Enclosure heater;;;HG 140 15W;Heater;230V AC;;;;;;;;;;4251823472154
+STEGO HG 140 PTC enclosure heater PTC 30W 120-240V AC/DC;STG.14001.0-00;STEGO;14001.0-00;;;1;pcs;Enclosure heater;;;HG 140 30W;Heater;230V AC;;;;;;;;;;4251823472161
+STEGO HG 140 PTC enclosure heater PTC 45W 120-240V AC/DC;STG.14003.0-00;STEGO;14003.0-00;;;1;pcs;Enclosure heater;;;HG 140 45W;Heater;230V AC;;;;;;;;;;4251823472321
+STEGO HG 140 PTC enclosure heater PTC 60W 120-240V AC/DC;STG.14005.0-00;STEGO;14005.0-00;;;1;pcs;Enclosure heater;;;HG 140 60W;Heater;230V AC;;;;;;;;;;4251823472369
+STEGO HG 140 PTC enclosure heater PTC 75W 120-240V AC/DC;STG.14006.0-00;STEGO;14006.0-00;;;1;pcs;Enclosure heater;;;HG 140 75W;Heater;230V AC;;;;;;;;;;4251823472437
+STEGO HG 140 PTC enclosure heater PTC 100W 120-240V AC/DC;STG.14007.0-00;STEGO;14007.0-00;;;1;pcs;Enclosure heater;;;HG 140 100W;Heater;230V AC;;;;;;;;;;4251823472383
+STEGO HG 140 PTC enclosure heater PTC 150W 120-240V AC/DC;STG.14008.0-00;STEGO;14008.0-00;;;1;pcs;Enclosure heater;;;HG 140 150W;Heater;230V AC;;;;;;;;;;4251823472420
+STEGO CS 060 Berührsichere Enclosure heater PTC 50W 120-240V AC/DC;STG.06000.0-00;STEGO;06000.0-00;;;1;pcs;Enclosure heater;;;CS 060 50W;Heater;230V AC;;;;;;;;;;4251823467280
+STEGO CS 060 Berührsichere Enclosure heater PTC 100W 120-240V AC/DC;STG.06010.0-00;STEGO;06010.0-00;;;1;pcs;Enclosure heater;;;CS 060 100W;Heater;230V AC;;;;;;;;;;4251823467488
+STEGO CS 060 Berührsichere Enclosure heater PTC 150W 120-240V AC/DC;STG.06020.0-00;STEGO;06020.0-00;;;1;pcs;Enclosure heater;;;CS 060 150W;Heater;230V AC;;;;;;;;;;4251823467570
+STEGO CSF 060 Enclosure heater PTC 50W with integriertem Fix-Thermostat (+15/+5°C);STG.06001.0-00;STEGO;06001.0-00;;;1;pcs;Enclosure heater;;;CSF 060 50W;Heater;230V AC;;;;;;;;;;4251823467457
+STEGO CSF 060 Enclosure heater PTC 100W with integriertem Fix-Thermostat (+15/+5°C);STG.06011.0-00;STEGO;06011.0-00;;;1;pcs;Enclosure heater;;;CSF 060 100W;Heater;230V AC;;;;;;;;;;4251823467549
+STEGO HGL 046 Kompakt-Fan heater 250W with fan 230V AC;STG.04640.0-00;STEGO;04640.0-00;;;1;pcs;Enclosure heater;;;HGL 046 250W;Heater;230V AC;;;;;;;;;;4251823465231
+STEGO CR 027 Enclosure-Fan heater PTC 475-550W with fan and Thermostat 230V AC;STG.02700.0-00;STEGO;02700.0-00;;;1;pcs;Enclosure heater;;;CR 027 550W;Heater;230V AC;;;;;;;;;;4251823459896
 STEGO Filter fan Plus FPI 018 size 1 19 m³/h 230V AC Ausschnitt 92x92mm;STEGO.01870.0-30;STEGO;01870.0-30;;;1;pcs;Filter fan;;;FPI 018 Gr.1;Climate Control;230V AC;;;;;;;;;;4251823453849
 STEGO Filter fan Plus FPI 018 size 2 52 m³/h 230V AC Ausschnitt 124x124mm;STEGO.01871.0-30;STEGO;01871.0-30;;;1;pcs;Filter fan;;;FPI 018 Gr.2;Climate Control;230V AC;;;;;;;;;;4251823454013
 STEGO Filter fan Plus FPI 018 size 3 170 m³/h 230V AC Ausschnitt 176x176mm;STEGO.01872.0-30;STEGO;01872.0-30;;;1;pcs;Filter fan;;;FPI 018 Gr.3;Climate Control;230V AC;;;;;;;;;;4251823454082

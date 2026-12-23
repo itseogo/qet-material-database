@@ -1,11 +1,11 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-PULS DIMENSION CS5.241 Power supply 1-phase 24V DC 5A 120CO;PULS.CS5.241;PULS;CS5.241;;;1;pcs;Power supply;;;CS5.241;Voltage source and generator;24V DC;5A;;;32;124;117;;;;0875404000822
-PULS DIMENSION CS10.241 Power supply 1-phase 24V DC 10A 240CO;PULS.CS10.241;PULS;CS10.241;;;1;pcs;Power supply;;;CS10.241;Voltage source and generator;24V DC;10A;;;60;124;117;;;;0875404000808
-PULS DIMENSION CP5.241 Power supply 1-phase 24V DC 5A 120CO;PULS.CP5.241;PULS;CP5.241;;;1;pcs;Power supply;;;CP5.241;Voltage source and generator;24V DC;5A;;;32;124;102;;;;0875404002819
-PULS DIMENSION CP10.241 Power supply 1-phase 24V DC 10A 240CO;PULS.CP10.241;PULS;CP10.241;;;1;pcs;Power supply;;;CP10.241;Voltage source and generator;24V DC;10A;;;39;124;117;;;;0875404002369
-PULS DIMENSION CP20.241 Power supply 1-phase 24V DC 20A 480CO;PULS.CP20.241;PULS;CP20.241;;;1;pcs;Power supply;;;CP20.241;Voltage source and generator;24V DC;20A;;;48;124;127;;;;0875404002543
-PULS DIMENSION QS10.241 Power supply 1-phase 24V DC 10A 240CO;PULS.QS10.241;PULS;QS10.241;;;1;pcs;Power supply;;;QS10.241;Voltage source and generator;24V DC;10A;;;60;124;117;;;;0875404000167
-PULS DIMENSION QS20.241 Power supply 1-phase 24V DC 20A 480CO;PULS.QS20.241;PULS;QS20.241;;;1;pcs;Power supply;;;QS20.241;Voltage source and generator;24V DC;20A;;;82;124;127;;;;0875404001201
-PULS DIMENSION QT20.241 Power supply 3-phase 24V DC 20A 480CO;PULS.QT20.241;PULS;QT20.241;;;1;pcs;Power supply;;;QT20.241;Voltage source and generator;24V DC;20A;;;65;124;127;;;;0875404000211
-PULS DIMENSION QT40.241 Power supply 3-phase 24V DC 40A 960CO;PULS.QT40.241;PULS;QT40.241;;;1;pcs;Power supply;;;QT40.241;Voltage source and generator;24V DC;40A;;;110;124;127;;;;0875404001461
+PULS DIMENSION CS5.241 Power supply 1-phase 24V DC 5A 120W;PULS.CS5.241;PULS;CS5.241;;;1;pcs;Power supply;;;CS5.241;Voltage source and generator;24V DC;5A;;;32;124;117;;;;0875404000822
+PULS DIMENSION CS10.241 Power supply 1-phase 24V DC 10A 240W;PULS.CS10.241;PULS;CS10.241;;;1;pcs;Power supply;;;CS10.241;Voltage source and generator;24V DC;10A;;;60;124;117;;;;0875404000808
+PULS DIMENSION CP5.241 Power supply 1-phase 24V DC 5A 120W;PULS.CP5.241;PULS;CP5.241;;;1;pcs;Power supply;;;CP5.241;Voltage source and generator;24V DC;5A;;;32;124;102;;;;0875404002819
+PULS DIMENSION CP10.241 Power supply 1-phase 24V DC 10A 240W;PULS.CP10.241;PULS;CP10.241;;;1;pcs;Power supply;;;CP10.241;Voltage source and generator;24V DC;10A;;;39;124;117;;;;0875404002369
+PULS DIMENSION CP20.241 Power supply 1-phase 24V DC 20A 480W;PULS.CP20.241;PULS;CP20.241;;;1;pcs;Power supply;;;CP20.241;Voltage source and generator;24V DC;20A;;;48;124;127;;;;0875404002543
+PULS DIMENSION QS10.241 Power supply 1-phase 24V DC 10A 240W;PULS.QS10.241;PULS;QS10.241;;;1;pcs;Power supply;;;QS10.241;Voltage source and generator;24V DC;10A;;;60;124;117;;;;0875404000167
+PULS DIMENSION QS20.241 Power supply 1-phase 24V DC 20A 480W;PULS.QS20.241;PULS;QS20.241;;;1;pcs;Power supply;;;QS20.241;Voltage source and generator;24V DC;20A;;;82;124;127;;;;0875404001201
+PULS DIMENSION QT20.241 Power supply 3-phase 24V DC 20A 480W;PULS.QT20.241;PULS;QT20.241;;;1;pcs;Power supply;;;QT20.241;Voltage source and generator;24V DC;20A;;;65;124;127;;;;0875404000211
+PULS DIMENSION QT40.241 Power supply 3-phase 24V DC 40A 960W;PULS.QT40.241;PULS;QT40.241;;;1;pcs;Power supply;;;QT40.241;Voltage source and generator;24V DC;40A;;;110;124;127;;;;0875404001461

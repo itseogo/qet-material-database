@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T16:49:41Z",
-  "commit": "cda4044",
+  "database_updated": "2026-12-23T17:20:09Z",
+  "commit": "5f94b60",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "c0f29f35fd2d9216480135d1cec0914346a3c686c90527b10e346b23183ad6b0",
+  "all_sha256": "b507bed89675c215870bc0d6b29f0cca1eee0f62a798718d2026552098da7736",
   "manufacturers": [
     {
       "id": "abb",
@@ -99,6 +99,14 @@
       "items": 28,
       "updated": "2026-12-23T16:15:50Z",
       "sha256": "a8e7bc21fc81ca0880789c79dad7f0d121d0991431732be5cf6c48e6899596cd"
+    },
+    {
+      "id": "dotlux_gmbh",
+      "name": "DOTLUX GmbH",
+      "file": "manufacturers_de/dotlux_gmbh.csv",
+      "items": 56,
+      "updated": "2026-12-23T17:20:09Z",
+      "sha256": "8d7eeabe957978741b860e863838229d73de367b99da1c336cc9e5a599560751"
     },
     {
       "id": "eaton",
@@ -417,7 +425,7 @@
       "name": "Pilz GmbH & Co. KG",
       "file": "manufacturers_de/pilz_gmbh_co_kg.csv",
       "items": 18,
-      "updated": "2026-12-23T16:49:41Z",
+      "updated": "2026-12-23T16:53:34Z",
       "sha256": "d19dc0fa41c24df4247e9e2c2f5f556acf1517197e5ac1d0cea545efd3623757"
     },
     {

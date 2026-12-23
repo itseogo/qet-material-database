@@ -1,7 +1,7 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-ELMEKO PK 50 Peltier cooling unit 50CO 24V DC IP66/67;ELM.40P05570;ELMEKO;40 P05 570;;;1;pcs;Peltier cooling unit;;;PK 50;Climate Control;24V DC;;;;;;;;;;4251218600018
-ELMEKO PK 100 Peltier cooling unit 100CO 24V DC IP66/67;ELM.40P10570;ELMEKO;40 P10 570;;;1;pcs;Peltier cooling unit;;;PK 100;Climate Control;24V DC;;;;;;;;;;4251218600032
+ELMEKO PK 50 Peltier cooling unit 50W 24V DC IP66/67;ELM.40P05570;ELMEKO;40 P05 570;;;1;pcs;Peltier cooling unit;;;PK 50;Climate Control;24V DC;;;;;;;;;;4251218600018
+ELMEKO PK 100 Peltier cooling unit 100W 24V DC IP66/67;ELM.40P10570;ELMEKO;40 P10 570;;;1;pcs;Peltier cooling unit;;;PK 100;Climate Control;24V DC;;;;;;;;;;4251218600032
 ELMEKO LV 100 Filter fan 230V AC Ausschnitt 92x92mm;ELM.10115150;ELMEKO;10 115 150;;;1;pcs;Filter fan;;;LV 100;Climate Control;230V AC;;;;105;105;;;;;4251218600575
 ELMEKO LV 200 Filter fan 230V AC Ausschnitt 116x116mm;ELM.10253150;ELMEKO;10 253 150;;;1;pcs;Filter fan;;;LV 200;Climate Control;230V AC;;;;;;;;;;4251218600605
 ELMEKO LV 300 Filter fan 115 m³/h 230V AC Ausschnitt 177x177mm;ELM.10335150;ELMEKO;10 335 150;;;1;pcs;Filter fan;;;LV 300;Climate Control;230V AC;;;;;;;;;;4251218600612
@@ -27,7 +27,7 @@ Rittal Blue e+ Wall-mounted cooling unit SK 3186.930 2,0kW;RIT.3186930;Rittal;31
 Rittal Blue e+ Wall-mounted cooling unit SK 3187.930 2,6kW;RIT.3187930;Rittal;3187.930;;;1;pcs;Cooling unit;;;SK 3187.930;Climate Control;230/400V AC;;;;450;1600;294;;;;4028177708068
 Rittal Blue e+ Wall-mounted cooling unit SK 3188.940 4,0kW;RIT.3188940;Rittal;3188.940;;;1;pcs;Cooling unit;;;SK 3188.940;Climate Control;400V AC;;;;450;1600;393;;;;4028177709591
 Rittal Blue e+ Wall-mounted cooling unit SK 3189.940 5,5kW;RIT.3189940;Rittal;3189.940;;;1;pcs;Cooling unit;;;SK 3189.940;Climate Control;400V AC;;;;450;1600;393;;;;4028177708075
-Rittal Blue e+ Wall-mounted cooling unit SK 3185.530 1,6kW Edelstahl;RIT.3185530;Rittal;3185.530;;;1;pcs;Cooling unit;;;SK 3185.530;Climate Control;230/400V AC;;;;400;950;310;;;;4028177934658
+Rittal Blue e+ Wall-mounted cooling unit SK 3185.530 1,6kW stainless steel;RIT.3185530;Rittal;3185.530;;;1;pcs;Cooling unit;;;SK 3185.530;Climate Control;230/400V AC;;;;400;950;310;;;;4028177934658
 Rittal Blue e+ Wall-mounted cooling unit SK 3186.935 2,0kW Chemie-version;RIT.3186935;Rittal;3186.935;;;1;pcs;Cooling unit;;;SK 3186.935;Climate Control;230/400V AC;;;;450;1600;294;;;;4028177935570
 Rittal TopTherm Filter fan SK 3237.100 20/25 m³/h 230V AC IP54;RIT.3237100;Rittal;3237.100;;;1;pcs;Filter fan;;;SK 3237.100;Climate Control;230V AC;;;;;;;;;;4028177637580
 Rittal TopTherm Filter fan SK 3238.100 55/66 m³/h 230V AC IP54;RIT.3238100;Rittal;3238.100;;;1;pcs;Filter fan;;;SK 3238.100;Climate Control;230V AC;;;;;;;;;;4028177651692

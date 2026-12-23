@@ -1,12 +1,12 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Fuhrmeister FH-AM0 Enclosure heater PTC 15CO lüfterlos 110-250V AC/DC;FHM.13.AXM0.0015.1215;Fuhrmeister;13.AXM0.0015.1215;;;1;pcs;Enclosure heater;;;FH-AM0 15W;Heater;230V AC;;;;;;;;;;
-Fuhrmeister FH-AM0 Enclosure heater PTC 50CO lüfterlos 120-240V AC/DC;FHM.13.AXM0.0050.1115;Fuhrmeister;13.AXM0.0050.1115;;;1;pcs;Enclosure heater;;;FH-AM0 50W;Heater;230V AC;;;;;;;;;;
-Fuhrmeister FH-AM0 Enclosure heater PTC 100CO lüfterlos 120-240V AC/DC;FHM.13.AXM0.0100.1115;Fuhrmeister;13.AXM0.0100.1115;;;1;pcs;Enclosure heater;;;FH-AM0 100W;Heater;230V AC;;;;;;;;;;
-Fuhrmeister FH-AT0 Enclosure heater PTC 25CO with touch protection 110-250V AC/DC;FHM.13.AXT0.0025.1115;Fuhrmeister;13.AXT0.0025.1115;;;1;pcs;Enclosure heater;;;FH-AT0 25W;Heater;230V AC;;;;;;;;;;
-Fuhrmeister FH-AT0 Enclosure heater PTC 50CO with touch protection 120-240V AC/DC;FHM.13.AXT0.0050.1115;Fuhrmeister;13.AXT0.0050.1115;;;1;pcs;Enclosure heater;;;FH-AT0 50W;Heater;230V AC;;;;;;;;;;
-Fuhrmeister FH-AL0 Enclosure-Fan heater PTC 150CO with fan 230V AC;FHM.13.AXL0.0150.1101;Fuhrmeister;13.AXL0.0150.1101;;;1;pcs;Enclosure heater;;;FH-AL0 150W;Heater;230V AC;;;;;;;;;;
-Fuhrmeister FH-AL0 Enclosure-Fan heater PTC 300CO with fan 230V AC;FHM.13.AXL0.0300.1101;Fuhrmeister;13.AXL0.0300.1101;;;1;pcs;Enclosure heater;;;FH-AL0 300W;Heater;230V AC;;;;;;;;;;
+Fuhrmeister FH-AM0 Enclosure heater PTC 15W fanless 110-250V AC/DC;FHM.13.AXM0.0015.1215;Fuhrmeister;13.AXM0.0015.1215;;;1;pcs;Enclosure heater;;;FH-AM0 15W;Heater;230V AC;;;;;;;;;;
+Fuhrmeister FH-AM0 Enclosure heater PTC 50W fanless 120-240V AC/DC;FHM.13.AXM0.0050.1115;Fuhrmeister;13.AXM0.0050.1115;;;1;pcs;Enclosure heater;;;FH-AM0 50W;Heater;230V AC;;;;;;;;;;
+Fuhrmeister FH-AM0 Enclosure heater PTC 100W fanless 120-240V AC/DC;FHM.13.AXM0.0100.1115;Fuhrmeister;13.AXM0.0100.1115;;;1;pcs;Enclosure heater;;;FH-AM0 100W;Heater;230V AC;;;;;;;;;;
+Fuhrmeister FH-AT0 Enclosure heater PTC 25W with touch protection 110-250V AC/DC;FHM.13.AXT0.0025.1115;Fuhrmeister;13.AXT0.0025.1115;;;1;pcs;Enclosure heater;;;FH-AT0 25W;Heater;230V AC;;;;;;;;;;
+Fuhrmeister FH-AT0 Enclosure heater PTC 50W with touch protection 120-240V AC/DC;FHM.13.AXT0.0050.1115;Fuhrmeister;13.AXT0.0050.1115;;;1;pcs;Enclosure heater;;;FH-AT0 50W;Heater;230V AC;;;;;;;;;;
+Fuhrmeister FH-AL0 Enclosure-Fan heater PTC 150W with fan 230V AC;FHM.13.AXL0.0150.1101;Fuhrmeister;13.AXL0.0150.1101;;;1;pcs;Enclosure heater;;;FH-AL0 150W;Heater;230V AC;;;;;;;;;;
+Fuhrmeister FH-AL0 Enclosure-Fan heater PTC 300W with fan 230V AC;FHM.13.AXL0.0300.1101;Fuhrmeister;13.AXL0.0300.1101;;;1;pcs;Enclosure heater;;;FH-AL0 300W;Heater;230V AC;;;;;;;;;;
 Fuhrmeister FC-IND-F001 Filter fan 10/12 m³/h 230V AC IP54 RAL 7035;FUH.20.INDX.F001.0101;Fuhrmeister;20.INDX.F001.0101;;;1;pcs;Filter fan;;;FC-IND-F001;Climate Control;230V AC;;;;112;112;70;;;;
 Fuhrmeister FC-IND-F002 Filter fan 20 m³/h 230V AC IP54 RAL 7035;FUH.20.INDX.F002.0101;Fuhrmeister;20.INDX.F002.0101;;;1;pcs;Filter fan;;;FC-IND-F002;Climate Control;230V AC;;;;112;112;57;;;;
 Fuhrmeister FC-IND-F004 Filter fan 44/46 m³/h 230V AC IP54 RAL 7035;FUH.20.INDX.F004.0101;Fuhrmeister;20.INDX.F004.0101;;;1;pcs;Filter fan;;;FC-IND-F004;Climate Control;230V AC;;;;150;150;71;;;;

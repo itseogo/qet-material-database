@@ -617,6 +617,18 @@ DESC_REPLACEMENTS: list[tuple[str, str]] = [
     ("Potentialabgriff", "Power tap"),
     ("Brücker isoliert", "Insulated jumper"),
     ("Wasser/Abwasser", "Water/Wastewater"),
+    ("LED-Sanierungsleuchte", "LED retrofit luminaire"),
+    ("LED-Rettungsleuchte", "LED escape luminaire"),
+    ("LED-Stehleuchte", "LED floor-standing luminaire"),
+    ("LED-Deckenleuchte", "LED ceiling luminaire"),
+    ("LED-Leuchte", "LED luminaire"),
+    ("Treiber", "driver"),
+    ("Piktogrammen", "pictograms"),
+    ("Selbsttest", "self-test"),
+    ("Betrieb", "operation"),
+    ("inkl.", "incl."),
+    ("lüfterlos", "fanless"),
+    ("Edelstahl", "stainless steel"),
     ("Sicherheitsrelais", "safety relay"),
     ("Sicherheitsschalter", "safety switch"),
     ("Schutztürsystem", "safety door system"),
@@ -661,7 +673,8 @@ _COMPILED_PATTERNS: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"\b(\d+)S\+(\d+)Ö\b"), r"\1NO+\2NC"),
     (re.compile(r"\b(\d+)S\b"), r"\1NO"),
     (re.compile(r"\b(\d+)Ö\b"), r"\1NC"),
-    (re.compile(r"\b(\d+)W\b"), r"\1CO"),
+    # Changeover contact count ("1W", "2W" ...), but never wattages like "18W" or "7.2W"
+    (re.compile(r"(?<![\d.,])\b([1-4])W\b"), r"\1CO"),
 ]
 
 for de, en in DESC_REPLACEMENTS:
