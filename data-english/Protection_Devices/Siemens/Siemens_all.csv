@@ -26,10 +26,10 @@ Siemens SENTRON 5SV6016-6MC20 AFDD/MCB 5SV6 COM 1P+N B20 6kA 1 mod. wireless;SIE
 Siemens SENTRON 5SV6016-7MC16 AFDD/MCB 5SV6 COM 1P+N C16 6kA 1 mod. wireless;SIE.5SV6016-7MC16;Siemens;5SV6016-7MC16;;;1;pcs;AFDD/MCB combination COM;;;5SV6016-7MC16;Protection devices;230V AC;16A;;;18;90;70;;;;
 Siemens SENTRON Powercenter 1000 Datentransceiver for 5SV6 COM / 5ST3 COM;SIE.7KN1110-0MC00;Siemens;7KN1110-0MC00;;;1;pcs;Data transceiver COM;;;Powercenter 1000;Protection devices;24V DC;;;;18;90;70;;;;
 Siemens SENTRON Powercenter 1100 Datentransceiver for 5SV6 COM / 5ST3 COM;SIE.7KN1111-0MC00;Siemens;7KN1111-0MC00;;;1;pcs;Data transceiver COM;;;Powercenter 1100;Protection devices;24V DC;;;;18;90;70;;;;
-Siemens DIAZED Fuse base DII E27 1-pole 25A 500V molded plastic Box terminal;SIE.5SF1060;Siemens;5SF1060;;;1;pcs;DIAZED fuse base;;;5SF1060;Protection devices;500V AC;25A;;;;;;;;;
-Siemens DIAZED Fuse base DII E27 3-pole 25A 500V molded plastic Box terminal;SIE.5SF5068;Siemens;5SF5068;;;1;pcs;DIAZED fuse base;;;5SF5068;Protection devices;500V AC;25A;;;;;;;;;
-Siemens DIAZED Fuse base DIII E33 1-pole 63A 500V molded plastic Box terminal;SIE.5SF1260;Siemens;5SF1260;;;1;pcs;DIAZED fuse base;;;5SF1260;Protection devices;500V AC;63A;;;;;;;;;
-Siemens DIAZED Fuse base DIII E33 3-pole 63A 500V molded plastic Box terminal;SIE.5SF5268;Siemens;5SF5268;;;1;pcs;DIAZED fuse base;;;5SF5268;Protection devices;500V AC;63A;;;;;;;;;
+Siemens DIAZED Fuse base DII E27 1-pole 25A 500V molded plastic frame clamp;SIE.5SF1060;Siemens;5SF1060;;;1;pcs;DIAZED fuse base;;;5SF1060;Protection devices;500V AC;25A;;;;;;;;;
+Siemens DIAZED Fuse base DII E27 3-pole 25A 500V molded plastic frame clamp;SIE.5SF5068;Siemens;5SF5068;;;1;pcs;DIAZED fuse base;;;5SF5068;Protection devices;500V AC;25A;;;;;;;;;
+Siemens DIAZED Fuse base DIII E33 1-pole 63A 500V molded plastic frame clamp;SIE.5SF1260;Siemens;5SF1260;;;1;pcs;DIAZED fuse base;;;5SF1260;Protection devices;500V AC;63A;;;;;;;;;
+Siemens DIAZED Fuse base DIII E33 3-pole 63A 500V molded plastic frame clamp;SIE.5SF5268;Siemens;5SF5268;;;1;pcs;DIAZED fuse base;;;5SF5268;Protection devices;500V AC;63A;;;;;;;;;
 Siemens DIAZED Screw cap DII E27 molded plastic with test hole 500V;SIE.5SH1221;Siemens;5SH1221;;;1;pcs;DIAZED screw cap;;;5SH1221;Protection devices;500V AC;25A;;;;;;;;;
 Siemens DIAZED Screw cap DIII E33 molded plastic with test hole 500V;SIE.5SH1231;Siemens;5SH1231;;;1;pcs;DIAZED screw cap;;;5SH1231;Protection devices;500V AC;63A;;;;;;;;;
 Siemens DIAZED DII Fuse link gG 2A pink 500V AC;SIE.5SB211;Siemens;5SB211;;;1;pcs;DIAZED fuse link;;;5SB211;Protection devices;500V AC;2A;;;;;;;;;
@@ -133,10 +133,10 @@ Siemens SENTRON 3VA9988-0AA12 Auxiliary switch AUX HQ Standard 1 Slot 240V AC 6A
 Siemens SENTRON 3VA9988-0AA13 Auxiliary switch AUX HQ electronic-grade 1 Slot 24V for 3VA1/3VA2;SIE.3VA9988-0AA13;Siemens;3VA9988-0AA13;;;1;pcs;Auxiliary switch;;;3VA9988-0AA13;Protection devices;24V DC;1A;;;7;;;;;;
 Siemens SENTRON 3VA9988-0AA11 Auxiliary switch AUX HP Standard 2 Slots 600V AC 10A for 3VA1/3VA2;SIE.3VA9988-0AA11;Siemens;3VA9988-0AA11;;;1;pcs;Auxiliary switch;;;3VA9988-0AA11;Protection devices;600V AC;10A;;;14;;;;;;
 Siemens SENTRON 3VA9988-0AA22 Leading auxiliary switch LCS HQ Standard 20ms for 3VA1/3VA2;SIE.3VA9988-0AA22;Siemens;3VA9988-0AA22;;;1;pcs;Auxiliary switch;;;3VA9988-0AA22;Protection devices;240V AC;6A;;;7;;;;;;
-Siemens SENTRON 3VA9988-0AB12 Trip alarm switch TAS HQ Standard for 3VA1/3VA2;SIE.3VA9988-0AB12;Siemens;3VA9988-0AB12;;;1;pcs;Trip alarm switch;;;3VA9988-0AB12;Protection devices;240V AC;6A;;;7;;;;;;
-Siemens SENTRON 3VA9988-0AB13 Trip alarm switch TAS HQ electronic-grade 24V for 3VA1/3VA2;SIE.3VA9988-0AB13;Siemens;3VA9988-0AB13;;;1;pcs;Trip alarm switch;;;3VA9988-0AB13;Protection devices;24V DC;1A;;;7;;;;;;
-Siemens SENTRON 3VA9988-0AB32 Short-circuit alarm switch SAS HQ Standard for 3VA11;SIE.3VA9988-0AB32;Siemens;3VA9988-0AB32;;;1;pcs;Short-circuit alarm switch;;;3VA9988-0AB32;Protection devices;240V AC;6A;;;7;;;;;;
-Siemens SENTRON 3VA9988-0AB22 Trip alarm switch EAS HQ Standard for 3VA2;SIE.3VA9988-0AB22;Siemens;3VA9988-0AB22;;;1;pcs;Trip alarm switch;;;3VA9988-0AB22;Protection devices;240V AC;6A;;;7;;;;;;
+Siemens SENTRON 3VA9988-0AB12 Ausgelöst-signalling switch TAS HQ Standard for 3VA1/3VA2;SIE.3VA9988-0AB12;Siemens;3VA9988-0AB12;;;1;pcs;Trip alarm switch;;;3VA9988-0AB12;Protection devices;240V AC;6A;;;7;;;;;;
+Siemens SENTRON 3VA9988-0AB13 Ausgelöst-signalling switch TAS HQ electronic-grade 24V for 3VA1/3VA2;SIE.3VA9988-0AB13;Siemens;3VA9988-0AB13;;;1;pcs;Trip alarm switch;;;3VA9988-0AB13;Protection devices;24V DC;1A;;;7;;;;;;
+Siemens SENTRON 3VA9988-0AB32 Kurzschluss-signalling switch SAS HQ Standard for 3VA11;SIE.3VA9988-0AB32;Siemens;3VA9988-0AB32;;;1;pcs;Short-circuit alarm switch;;;3VA9988-0AB32;Protection devices;240V AC;6A;;;7;;;;;;
+Siemens SENTRON 3VA9988-0AB22 Schutzauslösung-signalling switch EAS HQ Standard for 3VA2;SIE.3VA9988-0AB22;Siemens;3VA9988-0AB22;;;1;pcs;Trip alarm switch;;;3VA9988-0AB22;Protection devices;240V AC;6A;;;7;;;;;;
 Siemens SENTRON 3VA9988-0BL30 Shunt trip STL 24V AC / 24-30V DC for 3VA1/3VA2;SIE.3VA9988-0BL30;Siemens;3VA9988-0BL30;;;1;pcs;Shunt trip;;;3VA9988-0BL30;Protection devices;24V AC/DC;;;;;;;;;;
 Siemens SENTRON 3VA9988-0BL32 Shunt trip STL 110-127V AC/DC for 3VA1/3VA2;SIE.3VA9988-0BL32;Siemens;3VA9988-0BL32;;;1;pcs;Shunt trip;;;3VA9988-0BL32;Protection devices;110V AC/DC;;;;;;;;;;
 Siemens SENTRON 3VA9988-0BL33 Shunt trip STL 208-277V AC / 220-250V DC for 3VA1/3VA2;SIE.3VA9988-0BL33;Siemens;3VA9988-0BL33;;;1;pcs;Shunt trip;;;3VA9988-0BL33;Protection devices;230V AC;;;;;;;;;;
@@ -168,12 +168,12 @@ Siemens SENTRON 3VA9267-0HA10 Motor operator MO320 24-60V DC for 3VA20/3VA21/3VA
 Siemens SENTRON 3VA9267-0HA20 Motor operator MO320 110-230V AC / 110-250V DC for 3VA20/3VA21/3VA22;SIE.3VA9267-0HA20;Siemens;3VA9267-0HA20;;;1;pcs;Motor operator;;;3VA9267-0HA20;Protection devices;230V AC;;;;;;;;;;
 Siemens SENTRON 3VA9467-0HA10 Motor operator MO320 24-60V DC for 3VA13/3VA14/3VA23/3VA24;SIE.3VA9467-0HA10;Siemens;3VA9467-0HA10;;;1;pcs;Motor operator;;;3VA9467-0HA10;Protection devices;24V DC;;;;;;;;;;
 Siemens SENTRON 3VA9467-0HA20 Motor operator MO320 110-230V AC / 110-250V DC for 3VA13/3VA14/3VA23/3VA24;SIE.3VA9467-0HA20;Siemens;3VA9467-0HA20;;;1;pcs;Motor operator;;;3VA9467-0HA20;Protection devices;230V AC;;;;;;;;;;
-Siemens SENTRON 3VA9153-0JA11 Box terminal TS1.1 3 pcs 1,5-70mm² for 3VA10/3VA11;SIE.3VA9153-0JA11;Siemens;3VA9153-0JA11;;;1;pcs;MCCB accessory;;;3VA9153-0JA11;Protection devices;;;;;;;;;;;
-Siemens SENTRON 3VA9154-0JA11 Box terminal TS1.1 4 pcs 1,5-70mm² for 3VA10/3VA11;SIE.3VA9154-0JA11;Siemens;3VA9154-0JA11;;;1;pcs;MCCB accessory;;;3VA9154-0JA11;Protection devices;;;;;;;;;;;
-Siemens SENTRON 3VA9253-0JA11 Box terminal TS1.2 3 pcs 6-120mm² for 3VA12;SIE.3VA9253-0JA11;Siemens;3VA9253-0JA11;;;1;pcs;MCCB accessory;;;3VA9253-0JA11;Protection devices;;;;;;;;;;;
-Siemens SENTRON 3VA9254-0JA11 Box terminal TS1.2 4 pcs 6-120mm² for 3VA12;SIE.3VA9254-0JA11;Siemens;3VA9254-0JA11;;;1;pcs;MCCB accessory;;;3VA9254-0JA11;Protection devices;;;;;;;;;;;
-Siemens SENTRON 3VA9483-0JA13 Box terminal TS1.5 3 pcs 35-300mm² for 3VA13/3VA14/3VA23/3VA24;SIE.3VA9483-0JA13;Siemens;3VA9483-0JA13;;;1;pcs;MCCB accessory;;;3VA9483-0JA13;Protection devices;;;;;;;;;;;
-Siemens SENTRON 3VA9484-0JA13 Box terminal TS1.5 4 pcs 35-300mm² for 3VA13/3VA14/3VA23/3VA24;SIE.3VA9484-0JA13;Siemens;3VA9484-0JA13;;;1;pcs;MCCB accessory;;;3VA9484-0JA13;Protection devices;;;;;;;;;;;
+Siemens SENTRON 3VA9153-0JA11 frame clamp TS1.1 3 pcs 1,5-70mm² for 3VA10/3VA11;SIE.3VA9153-0JA11;Siemens;3VA9153-0JA11;;;1;pcs;MCCB accessory;;;3VA9153-0JA11;Protection devices;;;;;;;;;;;
+Siemens SENTRON 3VA9154-0JA11 frame clamp TS1.1 4 pcs 1,5-70mm² for 3VA10/3VA11;SIE.3VA9154-0JA11;Siemens;3VA9154-0JA11;;;1;pcs;MCCB accessory;;;3VA9154-0JA11;Protection devices;;;;;;;;;;;
+Siemens SENTRON 3VA9253-0JA11 frame clamp TS1.2 3 pcs 6-120mm² for 3VA12;SIE.3VA9253-0JA11;Siemens;3VA9253-0JA11;;;1;pcs;MCCB accessory;;;3VA9253-0JA11;Protection devices;;;;;;;;;;;
+Siemens SENTRON 3VA9254-0JA11 frame clamp TS1.2 4 pcs 6-120mm² for 3VA12;SIE.3VA9254-0JA11;Siemens;3VA9254-0JA11;;;1;pcs;MCCB accessory;;;3VA9254-0JA11;Protection devices;;;;;;;;;;;
+Siemens SENTRON 3VA9483-0JA13 frame clamp TS1.5 3 pcs 35-300mm² for 3VA13/3VA14/3VA23/3VA24;SIE.3VA9483-0JA13;Siemens;3VA9483-0JA13;;;1;pcs;MCCB accessory;;;3VA9483-0JA13;Protection devices;;;;;;;;;;;
+Siemens SENTRON 3VA9484-0JA13 frame clamp TS1.5 4 pcs 35-300mm² for 3VA13/3VA14/3VA23/3VA24;SIE.3VA9484-0JA13;Siemens;3VA9484-0JA13;;;1;pcs;MCCB accessory;;;3VA9484-0JA13;Protection devices;;;;;;;;;;;
 Siemens SENTRON 3VA9111-0WD30 Terminal cover short 3-pole for 3VA10/3VA11;SIE.3VA9111-0WD30;Siemens;3VA9111-0WD30;;;1;pcs;MCCB accessory;;;3VA9111-0WD30;Protection devices;;;;;;;;;;;
 Siemens SENTRON 3VA9111-0WD40 Terminal cover short 4-pole for 3VA10/3VA11;SIE.3VA9111-0WD40;Siemens;3VA9111-0WD40;;;1;pcs;MCCB accessory;;;3VA9111-0WD40;Protection devices;;;;;;;;;;;
 Siemens SENTRON 3VA9211-0WD30 Terminal cover short 3-pole for 3VA12;SIE.3VA9211-0WD30;Siemens;3VA9211-0WD30;;;1;pcs;MCCB accessory;;;3VA9211-0WD30;Protection devices;;;;;;;;;;;
@@ -315,7 +315,7 @@ Siemens SENTRON 5SH5527 Reducer D01 for MINIZED D02 / Busbar fuse switch-disconn
 Siemens SENTRON 5SH5525 Auxiliary switch 1CO 0,5 mod. for Busbar fuse switch-disconnector 5SG7230;SIE.5SH5525;Siemens;5SH5525;;;1;pcs;Auxiliary switch;;;5SH5525;Protection devices;230V AC;;;;9;;;;;;
 Siemens SENTRON 5SH5526 Side module 0,5 mod. for Busbar fuse switch-disconnector 5SG7230;SIE.5SH5526;Siemens;5SH5526;;;1;pcs;Switch-disconnector accessory;;;5SH5526;Protection devices;;;;;9;;;;;;
 Siemens SENTRON 5SH5533 Side module 0,5 mod. for Busbar fuse switch-disconnector 5SG7234;SIE.5SH5533;Siemens;5SH5533;;;1;pcs;Switch-disconnector accessory;;;5SH5533;Protection devices;;;;;9;;;;;;
-Siemens SENTRON 5TT3170 Electronic fuse monitor 3AC 380-415V 230V 4A;SIE.5TT3170;Siemens;5TT3170;;;1;pcs;Fuse monitor;;;5TT3170;Protection devices;400V AC;4A;;;;;;;;;
+Siemens SENTRON 5TT3170 Elektronische fuse monitoring 3AC 380-415V 230V 4A;SIE.5TT3170;Siemens;5TT3170;;;1;pcs;Fuse monitor;;;5TT3170;Protection devices;400V AC;4A;;;;;;;;;
 Siemens SENTRON 5SH4116 NEOZED Screw cap D01 molded plastic with test hole;SIE.5SH4116;Siemens;5SH4116;;;1;pcs;NEOZED screw cap;;;5SH4116;Protection devices;400V AC;16A;;;;;;;;;
 Siemens SENTRON 5SH4163 NEOZED Screw cap D02 molded plastic with test hole;SIE.5SH4163;Siemens;5SH4163;;;1;pcs;NEOZED screw cap;;;5SH4163;Protection devices;400V AC;63A;;;;;;;;;
 Motor starter protector 3RV2 S00, 1,1-1,6A, screw terminal;SIE.3RV2011-1AA10;Siemens;3RV2011-1AA10;;Siemens;1;pcs;;;;3RV2011-1AA10;Protection devices;690 V;1,6 A;;;45;97;97;;;;4011209712416
@@ -468,14 +468,14 @@ Siemens SENTRON 3KC9820-4 Trim frame for 3KC8 ATSE (250-630A);SIE.3KC9820-4;Siem
 Siemens SENTRON 3KC9000-8EL10 Transfer control device 3KC ATC3100;SIE.3KC9000-8EL10;Siemens;3KC9000-8EL10;;;1;pcs;Transfer control device;;;3KC ATC3100;Protection devices;400V AC;;;;;;;;;;
 Siemens SENTRON 3KC9000-8TL40 Transfer control device 3KC ATC6300 LCD;SIE.3KC9000-8TL40;Siemens;3KC9000-8TL40;;;1;pcs;Transfer control device;;;3KC ATC6300;Protection devices;480V AC;;;;;;;;;;
 Siemens SENTRON 3KC9000-8TL50 Transfer control device 3KC ATC6500 LCD RS485;SIE.3KC9000-8TL50;Siemens;3KC9000-8TL50;;;1;pcs;Transfer control device;;;3KC ATC6500;Protection devices;600V AC;;;;;;;;;;
-Siemens SENTRON 3NP1 NH-Fuse switch-disconnector NH00 3-pole 160A Mounting plate;SIE.3NP1133-1CA10;Siemens;3NP1133-1CA10;;;1;pcs;NH fuse switch-disconnector;;;3NP1133-1CA10;Protection devices;690V AC;160A;;;105.8;210;116;;;;4011209700239
-Siemens SENTRON 3NP1 NH-Fuse switch-disconnector NH1 3-pole 250A Mounting plate;SIE.3NP1143-1DA10;Siemens;3NP1143-1DA10;;;1;pcs;NH fuse switch-disconnector;;;3NP1143-1DA10;Protection devices;690V AC;250A;;;183.7;306;140;;;;4011209761377
-Siemens SENTRON 3NP1 NH-Fuse switch-disconnector NH2 3-pole 400A Mounting plate;SIE.3NP1153-1DA10;Siemens;3NP1153-1DA10;;;1;pcs;NH fuse switch-disconnector;;;3NP1153-1DA10;Protection devices;690V AC;400A;;;209.4;306;150;;;;4011209765528
-Siemens SENTRON 3NP1 NH-Fuse switch-disconnector NH3 3-pole 630A Mounting plate;SIE.3NP1163-1DA10;Siemens;3NP1163-1DA10;;;1;pcs;NH fuse switch-disconnector;;;3NP1163-1DA10;Protection devices;690V AC;630A;;;249.4;306;150;;;;4011209765689
-Siemens SENTRON 3NP1 NH-Fuse switch-disconnector NH00 3-pole 160A 60mm busbar;SIE.3NP1133-1BC10;Siemens;3NP1133-1BC10;;;1;pcs;NH fuse switch-disconnector;;;3NP1133-1BC10;Protection devices;690V AC;160A;;;105.8;210;127;;;;4011209700284
-Siemens SENTRON 3NP1 NH-Fuse switch-disconnector NH1 3-pole 250A 60mm busbar;SIE.3NP1143-1BC10;Siemens;3NP1143-1BC10;;;1;pcs;NH fuse switch-disconnector;;;3NP1143-1BC10;Protection devices;690V AC;250A;;;183.7;306;150;;;;4011209761452
-Siemens SENTRON 3NP1 NH-Fuse switch-disconnector NH2 3-pole 400A 60mm busbar;SIE.3NP1153-1BC10;Siemens;3NP1153-1BC10;;;1;pcs;NH fuse switch-disconnector;;;3NP1153-1BC10;Protection devices;690V AC;400A;;;209.4;306;160;;;;4011209765603
-Siemens SENTRON 3NP1 NH-Fuse switch-disconnector NH3 3-pole 630A 60mm busbar;SIE.3NP1163-1BC10;Siemens;3NP1163-1BC10;;;1;pcs;NH fuse switch-disconnector;;;3NP1163-1BC10;Protection devices;690V AC;630A;;;249.4;306;160;;;;4011209765764
+Siemens SENTRON 3NP1 NH fuse switch-disconnector NH00 3-pole 160A Mounting plate;SIE.3NP1133-1CA10;Siemens;3NP1133-1CA10;;;1;pcs;NH fuse switch-disconnector;;;3NP1133-1CA10;Protection devices;690V AC;160A;;;105.8;210;116;;;;4011209700239
+Siemens SENTRON 3NP1 NH fuse switch-disconnector NH1 3-pole 250A Mounting plate;SIE.3NP1143-1DA10;Siemens;3NP1143-1DA10;;;1;pcs;NH fuse switch-disconnector;;;3NP1143-1DA10;Protection devices;690V AC;250A;;;183.7;306;140;;;;4011209761377
+Siemens SENTRON 3NP1 NH fuse switch-disconnector NH2 3-pole 400A Mounting plate;SIE.3NP1153-1DA10;Siemens;3NP1153-1DA10;;;1;pcs;NH fuse switch-disconnector;;;3NP1153-1DA10;Protection devices;690V AC;400A;;;209.4;306;150;;;;4011209765528
+Siemens SENTRON 3NP1 NH fuse switch-disconnector NH3 3-pole 630A Mounting plate;SIE.3NP1163-1DA10;Siemens;3NP1163-1DA10;;;1;pcs;NH fuse switch-disconnector;;;3NP1163-1DA10;Protection devices;690V AC;630A;;;249.4;306;150;;;;4011209765689
+Siemens SENTRON 3NP1 NH fuse switch-disconnector NH00 3-pole 160A 60mm busbar;SIE.3NP1133-1BC10;Siemens;3NP1133-1BC10;;;1;pcs;NH fuse switch-disconnector;;;3NP1133-1BC10;Protection devices;690V AC;160A;;;105.8;210;127;;;;4011209700284
+Siemens SENTRON 3NP1 NH fuse switch-disconnector NH1 3-pole 250A 60mm busbar;SIE.3NP1143-1BC10;Siemens;3NP1143-1BC10;;;1;pcs;NH fuse switch-disconnector;;;3NP1143-1BC10;Protection devices;690V AC;250A;;;183.7;306;150;;;;4011209761452
+Siemens SENTRON 3NP1 NH fuse switch-disconnector NH2 3-pole 400A 60mm busbar;SIE.3NP1153-1BC10;Siemens;3NP1153-1BC10;;;1;pcs;NH fuse switch-disconnector;;;3NP1153-1BC10;Protection devices;690V AC;400A;;;209.4;306;160;;;;4011209765603
+Siemens SENTRON 3NP1 NH fuse switch-disconnector NH3 3-pole 630A 60mm busbar;SIE.3NP1163-1BC10;Siemens;3NP1163-1BC10;;;1;pcs;NH fuse switch-disconnector;;;3NP1163-1BC10;Protection devices;690V AC;630A;;;249.4;306;160;;;;4011209765764
 Siemens SENTRON 3NA3805 NH fuse link NH000 gG 16A 500V AC;SIE.3NA3805;Siemens;3NA3805;;;1;pcs;NH fuse link;;;3NA3805;Protection devices;500V AC;16A;;;;;;;;;4001869056883
 Siemens SENTRON 3NA3810 NH fuse link NH000 gG 25A 500V AC;SIE.3NA3810;Siemens;3NA3810;;;1;pcs;NH fuse link;;;3NA3810;Protection devices;500V AC;25A;;;;;;;;;4001869056968
 Siemens SENTRON 3NA3814 NH fuse link NH000 gG 35A 500V AC;SIE.3NA3814;Siemens;3NA3814;;;1;pcs;NH fuse link;;;3NA3814;Protection devices;500V AC;35A;;;;;;;;;4001869057033
@@ -499,8 +499,8 @@ Siemens SITOP PSE200U 3A selectivity module 4-channel 24V DC 0,5-3A Sammelmeldek
 Siemens SITOP PSE200U 10A selectivity module 4-channel 24V DC 3-10A Sammelmeldekontakt;SIE.6EP1961-2BA21;Siemens;6EP1961-2BA21;;;1;pcs;Electronic circuit breaker;;;SITOP PSE200U 4x10A;Protection devices;24V DC;10A;;;;;;;;;4025515152668
 Siemens SITOP PSE200U 3A selectivity module 4-channel 24V DC 0,5-3A Einzelkanalmeldung;SIE.6EP1961-2BA31;Siemens;6EP1961-2BA31;;;1;pcs;Electronic circuit breaker;;;SITOP PSE200U 4x3A EK;Protection devices;24V DC;3A;;;;;;;;;4025515153399
 Siemens SITOP PSE200U 10A selectivity module 4-channel 24V DC 3-10A Einzelkanalmeldung;SIE.6EP1961-2BA41;Siemens;6EP1961-2BA41;;;1;pcs;Electronic circuit breaker;;;SITOP PSE200U 4x10A EK;Protection devices;24V DC;10A;;;;;;;;;4025515153405
-Siemens SITOP SEL1200 5A selectivity module 8-channel 24V DC 1-5A schaltend;SIE.6EP4437-7FB00-3DX0;Siemens;6EP4437-7FB00-3DX0;;;1;pcs;Electronic circuit breaker;;;SITOP SEL1200 8x5A;Protection devices;24V DC;5A;;;;;;;;;4025515155423
-Siemens SITOP SEL1200 10A selectivity module 8-channel 24V DC 2-10A schaltend;SIE.6EP4438-7FB00-3DX0;Siemens;6EP4438-7FB00-3DX0;;;1;pcs;Electronic circuit breaker;;;SITOP SEL1200 8x10A;Protection devices;24V DC;10A;;;;;;;;;4025515155270
+Siemens SITOP SEL1200 5A selectivity module 8-channel 24V DC 1-5A switching;SIE.6EP4437-7FB00-3DX0;Siemens;6EP4437-7FB00-3DX0;;;1;pcs;Electronic circuit breaker;;;SITOP SEL1200 8x5A;Protection devices;24V DC;5A;;;;;;;;;4025515155423
+Siemens SITOP SEL1200 10A selectivity module 8-channel 24V DC 2-10A switching;SIE.6EP4438-7FB00-3DX0;Siemens;6EP4438-7FB00-3DX0;;;1;pcs;Electronic circuit breaker;;;SITOP SEL1200 8x10A;Protection devices;24V DC;10A;;;;;;;;;4025515155270
 Siemens SITOP SEL1400 5A selectivity module 8-channel 24V DC 1-5A begrenzend;SIE.6EP4437-7EB00-3DX0;Siemens;6EP4437-7EB00-3DX0;;;1;pcs;Electronic circuit breaker;;;SITOP SEL1400 8x5A;Protection devices;24V DC;5A;;;;;;;;;4025515155430
 Siemens SITOP SEL1400 10A selectivity module 8-channel 24V DC 2-10A begrenzend;SIE.6EP4438-7EB00-3DX0;Siemens;6EP4438-7EB00-3DX0;;;1;pcs;Electronic circuit breaker;;;SITOP SEL1400 8x10A;Protection devices;24V DC;10A;;;;;;;;;4025515155294
 Siemens SENTRON 5SP3 Selective main circuit breaker SHU E25 1-pole 25A 25kA 40mm busbar;SIE.5SP3725-2;Siemens;5SP3725-2;;;1;pcs;Selective main circuit breaker (SLS);;;5SP3725-2;Protection devices;230/400V AC;25A;;;27;151.3;89.5;;;;4001869315027

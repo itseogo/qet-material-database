@@ -94,7 +94,7 @@ VEGA VEGAPOINT 21 Kapazitiver Grenzstandschalter IO-Link Hygiene;VEGA.PNT21;VEGA
 VEGA VEGASWING 51 Vibrationsgrenzschalter for Flüssigkeiten;VEGA.PSW51;VEGA;PSW51;;;1;pcs;Point level switch;;;VEGASWING 51;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
 VEGA VEGAMET 841 Auswert- and Anzeigegerät 4-20mA HART Feldgehäuse;VEGA.MET841;VEGA;MET841;;;1;pcs;Evaluation unit;;;VEGAMET 841;Measuring instruments, testing equipment;230V AC;;;;;;;;;;
 VEGA VEGAWELL 52 Hydrostatischer Hängedruckmessumformer Pegelsonde 4-20mA Keramikmesszelle;VEGA.WL52;VEGA;WL52;;;1;pcs;Level sensor;;;VEGAWELL 52;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
-VEGA VEGABOX 03 Druckausgleichs- and Klemmengehäuse with Belüftungsfilter for VEGAWELL;VEGA.BOX03;VEGA;BOX03;;;1;pcs;Pressure compensation box;;;VEGABOX 03;Measuring instruments, testing equipment;;;;;;;;;;;
+VEGA VEGABOX 03 Druckausgleichs- and terminal housing with Belüftungsfilter for VEGAWELL;VEGA.BOX03;VEGA;BOX03;;;1;pcs;Pressure compensation box;;;VEGABOX 03;Measuring instruments, testing equipment;;;;;;;;;;;
 WAGO 855-305/100-201 Plug-on current transformer 100/5A 2.5VA Kl.1;WAGO.855-305/100-201;Wago;855-305/100-201;;;1;pcs;Current transformer;;;855-305 100/5A;Measuring instruments, testing equipment;;100A;;;;;;;;;4050821749332
 WAGO 855-305/250-501 Plug-on current transformer 250/5A 5VA Kl.1;WAGO.855-305/250-501;Wago;855-305/250-501;;;1;pcs;Current transformer;;;855-305 250/5A;Measuring instruments, testing equipment;;250A;;;;;;;;;4050821749363
 WAGO 855-305/400-1001 Plug-on current transformer 400/5A 10VA Kl.1;WAGO.855-305/400-1001;Wago;855-305/400-1001;;;1;pcs;Current transformer;;;855-305 400/5A;Measuring instruments, testing equipment;;400A;;;;;;;;;4050821749387
@@ -109,6 +109,6 @@ WAGO 879-3040 Energy meter Wandleranschluss 1A/5A MID Modbus/M-Bus 2xS0 (2PU CT)
 WAGO 879-3001 Energy meter Direktanschluss 65A MID/METAS Modbus/M-Bus (4PU);WAGO.879-3001;Wago;879-3001;;;1;pcs;Energy meter;;;879-3001;Measuring instruments, testing equipment;230/400V AC;65A;;;;;;;;;4066966439137
 WAGO 879-3021 Energy meter Direktanschluss 65A MID/METAS Modbus/M-Bus (4PS);WAGO.879-3021;Wago;879-3021;;;1;pcs;Energy meter;;;879-3021;Measuring instruments, testing equipment;230/400V AC;65A;;;;;;;;;4066966438680
 ZIEHL STWA1 Durchsteck-Current transformer to 100A with 1m Anschlussleitung;ZHL.S225201;ZIEHL;S225201;;;1;pcs;Current transformer;;;STWA1;Measuring instruments, testing equipment;;100A;;;;;;;;;
-ZIEHL STWA1H Current transformer for Hutschienenmontage with LED-Anzeige;ZHL.S225506;ZIEHL;S225506;;;1;pcs;Current transformer;;;STWA1H;Measuring instruments, testing equipment;;;;;;;;;;;4016138437621
+ZIEHL STWA1H Current transformer for Hutschienenmontage with LED-indication;ZHL.S225506;ZIEHL;S225506;;;1;pcs;Current transformer;;;STWA1H;Measuring instruments, testing equipment;;;;;;;;;;;4016138437621
 ZIEHL STWA1AH Elektronik-Current transformer 0-15A AC Ausgang 0-20mA;ZHL.S225579;ZIEHL;S225579;;;1;pcs;Current transformer;;;STWA1AH;Measuring instruments, testing equipment;;15A;;;;;;;;;4016138437645
 ZIEHL STWA2AH Elektronik-Current transformer Analogausgang 0-20mA;ZHL.S225580;ZIEHL;S225580;;;1;pcs;Current transformer;;;STWA2AH;Measuring instruments, testing equipment;;;;;;;;;;;4016138437669
