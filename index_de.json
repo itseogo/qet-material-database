@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T18:11:19Z",
-  "commit": "b4f7de1",
+  "database_updated": "2026-12-23T19:37:33Z",
+  "commit": "6d004b4",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "c0e52ce09ac9de3dd5688896a919a65719769902365762fe702541f6b337c639",
+  "all_sha256": "369c52bc44d37e92c09745aff1dd7c26ac6c894b14c1e5f3ffcf66eb5df5566d",
   "manufacturers": [
     {
       "id": "abb",
@@ -621,6 +621,14 @@
       "sha256": "db01d214872a2133bf80e63ec1061aa99afb5128c6397082f3e10fc911fa02ed"
     },
     {
+      "id": "wieland_electric_gmbh",
+      "name": "Wieland Electric GmbH",
+      "file": "manufacturers_de/wieland_electric_gmbh.csv",
+      "items": 479,
+      "updated": "2026-12-23T19:37:33Z",
+      "sha256": "fd84eda09a7056893397a3ddbe105e997feea390c49029cc0f5583ca1b4a6b34"
+    },
+    {
       "id": "wiska",
       "name": "WISKA",
       "file": "manufacturers_de/wiska.csv",
@@ -633,7 +641,7 @@
       "name": "Wöhner GmbH & Co. KG",
       "file": "manufacturers_de/woehner_gmbh_co_kg.csv",
       "items": 356,
-      "updated": "2026-12-23T18:11:19Z",
+      "updated": "2026-12-23T18:11:56Z",
       "sha256": "b937d8dd860acdc3853d6eac232b0da17b3f6534214e0185b39ede01f6716fa6"
     },
     {

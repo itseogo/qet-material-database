@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 4,150 items, English default):**
+> **Direct download – complete database (all 4,629 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (81 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (82 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -149,7 +149,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Telegärtner** | [`Telegaertner_all.csv`](data-english/Cables/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0.5 m – 10.0 m, pre-assembled) |
 | **Balluff** | [`Balluff_all.csv`](data-english/Cables/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC M12/M8 sensor/actuator cordsets: socket straight & 90° angled, open end, M12–M12 & M12–M8 double-ended, 0.6–5 m, 4 A) |
 
-#### `data-english/Terminals/` (406 items)
+#### `data-english/Terminals/` (885 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/Terminals/ABB/ABB_all.csv) | `Hauptleitungsabzweigklemmen_ZHK_ZKH` (Striebel & John ZKH5 25/16 mm² & ZHK355 35/25 mm² 5-pole main line branch terminals) |
@@ -160,6 +160,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Siemens** | [`Siemens_all.csv`](data-english/Terminals/Siemens/Siemens_all.csv) | `ALPHA_FIX_8WH1_Schraubklemmen` (screw 2.5–16 mm², grey/blue/PE), `ALPHA_FIX_8WH2_Federzugklemmen` (spring-loaded 2.5–16 mm²), `ALPHA_FIX_8WH6_PushIn_Klemmen` (Push-in iPo 2.5–16 mm²) |
 | **Wago** | [`Wago_all.csv`](data-english/Terminals/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grey/blue/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (end plates, jumpers, end stops), `COMPACT_221_2273_Verbindungsklemmen` (221 lever splicing connectors 4/6 mm² & inline, 2273 push-wire connectors & mounting carriers), `POWER_CAGE_CLAMP_285_Hochstromklemmen` (Series 285 high-current terminals 35/50/95/185 mm² grey/blue/PE, jumpers & power taps) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/Terminals/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, beige/blue/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
+| **Wieland** | [`Wieland_all.csv`](data-english/Terminals/Wieland/Wieland_all.csv) | `selos_WTPN_PushIn_Klemmen` (147: WTPN 1.5–6 push-in terminal blocks – feed-through, PE, multi-level, fuse, knife & cutting clamp, sensor, motor connection terminals, 0.5–76 A, 24–1000 V), `selos_WTN_Schraub_Klemmen` (203: WTN screw terminal blocks – feed-through, PE, multi-level, fuse, disconnect, plug-in & initiator terminals, 0.5–415 A), `Europa_Reihenklemmen` (74: Europa terminal strips 2–20-pole, 1.5 mm², 17.5–57 A, 400/500 V), `Sonderklemmen_WRTN_WST_WKIF_WAK` (55: WRTN high-current terminals 76–415 A, WST shield connection terminals, WKIF installation & neutral disconnect terminals, WAK serial terminals) |
 
 #### `data-english/KNX/` (66 items)
 | Manufacturer | Combined file | Individual series |
@@ -327,7 +328,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 4.150 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 4.629 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -343,7 +344,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 81 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 82 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -477,7 +478,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Telegärtner** | [`Telegaertner_all.csv`](data-german/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0,5 m – 10,0 m, fertig konfektioniert) |
 | **Balluff** | [`Balluff_all.csv`](data-german/Kabel/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC Sensor-/Aktor-Leitungen M12/M8: Buchse gerade & gewinkelt 90 Grad, offenes Ende, M12–M12 & M12–M8 beidseitig, 0,6–5 m, 4 A) |
 
-#### `data-german/Klemmen/` (406 Artikel)
+#### `data-german/Klemmen/` (885 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/Klemmen/ABB/ABB_all.csv) | `Hauptleitungsabzweigklemmen_ZHK_ZKH` (Striebel & John ZKH5 25/16 mm² & ZHK355 35/25 mm² 5-polige Hauptleitungsabzweigklemmen) |
@@ -488,6 +489,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Siemens** | [`Siemens_all.csv`](data-german/Klemmen/Siemens/Siemens_all.csv) | `ALPHA_FIX_8WH1_Schraubklemmen` (Schraub 2,5–16 mm², grau/blau/PE), `ALPHA_FIX_8WH2_Federzugklemmen` (Federzug 2,5–16 mm²), `ALPHA_FIX_8WH6_PushIn_Klemmen` (Push-in iPo 2,5–16 mm²) |
 | **Wago** | [`Wago_all.csv`](data-german/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grau/blau/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (Abschlussplatten, Kammbrücker, Endklammern), `COMPACT_221_2273_Verbindungsklemmen` (221 Hebelklemmen 4/6 mm² & Durchgangsverbinder, 2273 Dosenklemmen & Befestigungsadapter), `POWER_CAGE_CLAMP_285_Hochstromklemmen` (Serie 285 Hochstromklemmen 35/50/95/185 mm² grau/blau/PE, Brücker & Potentialabgriffe) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/Klemmen/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, dunkelbeige/blau/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
+| **Wieland** | [`Wieland_all.csv`](data-german/Klemmen/Wieland/Wieland_all.csv) | `selos_WTPN_PushIn_Klemmen` (147: WTPN 1.5–6 Push-in-Reihenklemmen – Durchgangs-, Schutzleiter-, Mehrstock-, Sicherungs-, Messer- & Schneidklemm-, Sensor-, Motoranschlussklemmen, 0,5–76 A, 24–1000 V), `selos_WTN_Schraub_Klemmen` (203: WTN Schraub-Reihenklemmen – Durchgangs-, Schutzleiter-, Mehrstock-, Sicherungs-, Trenn-, Steck- & Initiatorklemmen, 0,5–415 A), `Europa_Reihenklemmen` (74: Europa-Reihenklemmen 2–20-polig, 1,5 mm², 17,5–57 A, 400/500 V), `Sonderklemmen_WRTN_WST_WKIF_WAK` (55: WRTN Hochstromklemmen 76–415 A, WST Schirmanschlussklemmen, WKIF Installations- & Neutralleiter-Trennklemmen, WAK Reihenklemmen) |
 
 #### `data-german/KNX/` (66 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
