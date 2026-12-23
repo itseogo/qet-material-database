@@ -15,6 +15,8 @@ Generates (English — default):
 Generates (German — optional):
   - data-german/<Category>/<Manufacturer>/<Manufacturer>_all.csv
   - data-german/<Category>/<Category>_all.csv
+  - manufacturers_de/<id>.csv (per-manufacturer combined German CSV for online catalog)
+  - index_de.json (online catalog manifest for German catalog)
   - qet_material_list_de.csv
 
 Also validates column counts (24 columns, including GTIN), GTIN-8/12/13/14 check digits,
@@ -37,6 +39,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data-german"
 EN_DIR = REPO_ROOT / "data-english"
 MFR_DIR = REPO_ROOT / "manufacturers"
+MFR_DIR_DE = REPO_ROOT / "manufacturers_de"
 
 HEADER_LINES_DE = [
     "Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN",
@@ -211,10 +214,15 @@ def main() -> int:
         shutil.rmtree(MFR_DIR)
     MFR_DIR.mkdir(parents=True, exist_ok=True)
 
+    if MFR_DIR_DE.exists():
+        shutil.rmtree(MFR_DIR_DE)
+    MFR_DIR_DE.mkdir(parents=True, exist_ok=True)
+
     all_rows_de: list[str] = []
     all_rows_en: list[str] = []
     seen_global: dict[str, Path] = {}
     mfr_rows_by_id: dict[str, list[str]] = defaultdict(list)
+    mfr_rows_by_id_de: dict[str, list[str]] = defaultdict(list)
     mfr_display_name: dict[str, str] = {}
     mfr_source_files: dict[str, list[Path]] = defaultdict(list)
 
@@ -260,6 +268,7 @@ def main() -> int:
                     mfr_name = cols[2].strip() or mfr_dir.name.replace("_", " ")
                     mfr_id = slugify_manufacturer(mfr_name)
                     mfr_rows_by_id[mfr_id].append(row_en)
+                    mfr_rows_by_id_de[mfr_id].append(row)
                     mfr_display_name.setdefault(mfr_id, mfr_name)
                     if csv_file not in mfr_source_files[mfr_id]:
                         mfr_source_files[mfr_id].append(csv_file)
@@ -281,11 +290,13 @@ def main() -> int:
             all_rows_en.extend(cat_rows_en)
 
     all_csv_path = REPO_ROOT / "qet_material_list.csv"
+    all_csv_de_path = REPO_ROOT / "qet_material_list_de.csv"
     write_csv(all_csv_path, all_rows_en, HEADER_LINES_EN)
-    write_csv(REPO_ROOT / "qet_material_list_de.csv", all_rows_de, HEADER_LINES_DE)
+    write_csv(all_csv_de_path, all_rows_de, HEADER_LINES_DE)
 
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     manufacturers_index: list[dict[str, object]] = []
+    manufacturers_index_de: list[dict[str, object]] = []
     for mfr_id in sorted(mfr_rows_by_id.keys(), key=lambda k: mfr_display_name[k].casefold()):
         rows = mfr_rows_by_id[mfr_id]
         mfr_csv = MFR_DIR / f"{mfr_id}.csv"
@@ -303,13 +314,29 @@ def main() -> int:
             }
         )
 
+        rows_de = mfr_rows_by_id_de[mfr_id]
+        mfr_csv_de = MFR_DIR_DE / f"{mfr_id}.csv"
+        write_csv(mfr_csv_de, rows_de, HEADER_LINES_DE)
+        sha256_de = hashlib.sha256(mfr_csv_de.read_bytes()).hexdigest()
+        manufacturers_index_de.append(
+            {
+                "id": mfr_id,
+                "name": mfr_display_name[mfr_id],
+                "file": f"manufacturers_de/{mfr_id}.csv",
+                "items": len(rows_de),
+                "updated": updated,
+                "sha256": sha256_de,
+            }
+        )
+
     db_updated = max(
         (str(entry["updated"]) for entry in manufacturers_index),
         default=now_utc,
     )
+    commit_short = git_short_commit()
     index_payload = {
         "database_updated": db_updated,
-        "commit": git_short_commit(),
+        "commit": commit_short,
         "all_csv": "qet_material_list.csv",
         "all_sha256": hashlib.sha256(all_csv_path.read_bytes()).hexdigest(),
         "manufacturers": manufacturers_index,
@@ -319,8 +346,20 @@ def main() -> int:
         encoding="utf-8",
     )
 
+    index_payload_de = {
+        "database_updated": db_updated,
+        "commit": commit_short,
+        "all_csv": "qet_material_list_de.csv",
+        "all_sha256": hashlib.sha256(all_csv_de_path.read_bytes()).hexdigest(),
+        "manufacturers": manufacturers_index_de,
+    }
+    (REPO_ROOT / "index_de.json").write_text(
+        json.dumps(index_payload_de, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+
     print(
-        f"Built combined EN (default) + DE (optional) lists + index.json successfully: "
+        f"Built combined EN (default) + DE (optional) lists + index.json + index_de.json successfully: "
         f"{len(all_rows_en)} total items across {len(manufacturers_index)} manufacturers."
     )
     return 0

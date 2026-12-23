@@ -1,0 +1,35 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+STEGO HG 140 Halbleiterheizung PTC 15W 120-240V AC/DC;STG.14000.0-00;STEGO;14000.0-00;;;1;stk;Schrankheizung;;;HG 140 15W;Heizung;230V AC;;;;;;;;;;4251823472154
+STEGO HG 140 Halbleiterheizung PTC 30W 120-240V AC/DC;STG.14001.0-00;STEGO;14001.0-00;;;1;stk;Schrankheizung;;;HG 140 30W;Heizung;230V AC;;;;;;;;;;4251823472161
+STEGO HG 140 Halbleiterheizung PTC 45W 120-240V AC/DC;STG.14003.0-00;STEGO;14003.0-00;;;1;stk;Schrankheizung;;;HG 140 45W;Heizung;230V AC;;;;;;;;;;4251823472321
+STEGO HG 140 Halbleiterheizung PTC 60W 120-240V AC/DC;STG.14005.0-00;STEGO;14005.0-00;;;1;stk;Schrankheizung;;;HG 140 60W;Heizung;230V AC;;;;;;;;;;4251823472369
+STEGO HG 140 Halbleiterheizung PTC 75W 120-240V AC/DC;STG.14006.0-00;STEGO;14006.0-00;;;1;stk;Schrankheizung;;;HG 140 75W;Heizung;230V AC;;;;;;;;;;4251823472437
+STEGO HG 140 Halbleiterheizung PTC 100W 120-240V AC/DC;STG.14007.0-00;STEGO;14007.0-00;;;1;stk;Schrankheizung;;;HG 140 100W;Heizung;230V AC;;;;;;;;;;4251823472383
+STEGO HG 140 Halbleiterheizung PTC 150W 120-240V AC/DC;STG.14008.0-00;STEGO;14008.0-00;;;1;stk;Schrankheizung;;;HG 140 150W;Heizung;230V AC;;;;;;;;;;4251823472420
+STEGO CS 060 Berührsichere Schaltschrankheizung PTC 50W 120-240V AC/DC;STG.06000.0-00;STEGO;06000.0-00;;;1;stk;Schrankheizung;;;CS 060 50W;Heizung;230V AC;;;;;;;;;;4251823467280
+STEGO CS 060 Berührsichere Schaltschrankheizung PTC 100W 120-240V AC/DC;STG.06010.0-00;STEGO;06010.0-00;;;1;stk;Schrankheizung;;;CS 060 100W;Heizung;230V AC;;;;;;;;;;4251823467488
+STEGO CS 060 Berührsichere Schaltschrankheizung PTC 150W 120-240V AC/DC;STG.06020.0-00;STEGO;06020.0-00;;;1;stk;Schrankheizung;;;CS 060 150W;Heizung;230V AC;;;;;;;;;;4251823467570
+STEGO CSF 060 Schaltschrankheizung PTC 50W mit integriertem Fix-Thermostat (+15/+5°C);STG.06001.0-00;STEGO;06001.0-00;;;1;stk;Schrankheizung;;;CSF 060 50W;Heizung;230V AC;;;;;;;;;;4251823467457
+STEGO CSF 060 Schaltschrankheizung PTC 100W mit integriertem Fix-Thermostat (+15/+5°C);STG.06011.0-00;STEGO;06011.0-00;;;1;stk;Schrankheizung;;;CSF 060 100W;Heizung;230V AC;;;;;;;;;;4251823467549
+STEGO HGL 046 Kompakt-Heizgebläse 250W mit Lüfter 230V AC;STG.04640.0-00;STEGO;04640.0-00;;;1;stk;Schrankheizung;;;HGL 046 250W;Heizung;230V AC;;;;;;;;;;4251823465231
+STEGO CR 027 Schaltschrank-Heizgebläse PTC 475-550W mit Lüfter und Thermostat 230V AC;STG.02700.0-00;STEGO;02700.0-00;;;1;stk;Schrankheizung;;;CR 027 550W;Heizung;230V AC;;;;;;;;;;4251823459896
+STEGO Filterlüfter Plus FPI 018 Größe 1 19 m³/h 230V AC Ausschnitt 92x92mm;STEGO.01870.0-30;STEGO;01870.0-30;;;1;stk;Filterlüfter;;;FPI 018 Gr.1;Klimatisierung;230V AC;;;;;;;;;;4251823453849
+STEGO Filterlüfter Plus FPI 018 Größe 2 52 m³/h 230V AC Ausschnitt 124x124mm;STEGO.01871.0-30;STEGO;01871.0-30;;;1;stk;Filterlüfter;;;FPI 018 Gr.2;Klimatisierung;230V AC;;;;;;;;;;4251823454013
+STEGO Filterlüfter Plus FPI 018 Größe 3 170 m³/h 230V AC Ausschnitt 176x176mm;STEGO.01872.0-30;STEGO;01872.0-30;;;1;stk;Filterlüfter;;;FPI 018 Gr.3;Klimatisierung;230V AC;;;;;;;;;;4251823454082
+STEGO Filterlüfter Plus FPI 018 Größe 4 305 m³/h 230V AC Ausschnitt 223x223mm;STEGO.01873.0-30;STEGO;01873.0-30;;;1;stk;Filterlüfter;;;FPI 018 Gr.4;Klimatisierung;230V AC;;;;;;;;;;4251823454280
+STEGO Filterlüfter Plus FPI 018 Größe 5 433 m³/h 230V AC Ausschnitt 291x291mm;STEGO.01874.0-30;STEGO;01874.0-30;;;1;stk;Filterlüfter;;;FPI 018 Gr.5;Klimatisierung;230V AC;;;;;;;;;;4251823454310
+STEGO Austrittsfilter FPI 118 Größe 1 mit Klappentechnologie Ausschnitt 92x92mm;STEGO.11870.0-00;STEGO;11870.0-00;;;1;stk;Austrittsfilter;;;FPI 118 Gr.1;Klimatisierung;;;;;;;;;;;4251823469734
+STEGO Austrittsfilter FPI 118 Größe 2 mit Klappentechnologie Ausschnitt 124x124mm;STEGO.11871.0-00;STEGO;11871.0-00;;;1;stk;Austrittsfilter;;;FPI 118 Gr.2;Klimatisierung;;;;;;;;;;;4251823469741
+STEGO Austrittsfilter FPI 118 Größe 3 mit Klappentechnologie Ausschnitt 176x176mm;STEGO.11872.0-00;STEGO;11872.0-00;;;1;stk;Austrittsfilter;;;FPI 118 Gr.3;Klimatisierung;;;;;;;;;;;4251823469758
+STEGO Austrittsfilter FPI 118 Größe 4 mit Klappentechnologie Ausschnitt 223x223mm;STEGO.11873.0-00;STEGO;11873.0-00;;;1;stk;Austrittsfilter;;;FPI 118 Gr.4;Klimatisierung;;;;;257;257;;;;;4251823469765
+STEGO Austrittsfilter FPI 118 Größe 5 mit Klappentechnologie Ausschnitt 291x291mm;STEGO.11874.0-00;STEGO;11874.0-00;;;1;stk;Austrittsfilter;;;FPI 118 Gr.5;Klimatisierung;;;;;322;322;;;;;4251823469772
+STEGO KTO 011 Klein-Thermostat Öffner (NC) 0..+60°C für Heizungen;STG.01140.0-00;STEGO;01140.0-00;;;1;stk;Thermostat;;;KTO 011;Sensorik, Schalter und Taster;250V AC;10A;;;;;;;;;4251823447695
+STEGO KTO 011 Klein-Thermostat Öffner (NC) -10..+50°C für Heizungen;STG.01142.0-00;STEGO;01142.0-00;;;1;stk;Thermostat;;;KTO 011;Sensorik, Schalter und Taster;250V AC;10A;;;;;;;;;4251823448050
+STEGO KTO 011 Klein-Thermostat Öffner (NC) +20..+80°C für Heizungen;STG.01159.0-00;STEGO;01159.0-00;;;1;stk;Thermostat;;;KTO 011;Sensorik, Schalter und Taster;250V AC;10A;;;;;;;;;4251823448197
+STEGO KTS 011 Klein-Thermostat Schließer (NO) 0..+60°C für Lüfter;STG.01141.0-00;STEGO;01141.0-00;;;1;stk;Thermostat;;;KTS 011;Sensorik, Schalter und Taster;250V AC;10A;;;;;;;;;4251823447725
+STEGO KTS 011 Klein-Thermostat Schließer (NO) -10..+50°C für Lüfter;STG.01143.0-00;STEGO;01143.0-00;;;1;stk;Thermostat;;;KTS 011;Sensorik, Schalter und Taster;250V AC;10A;;;;;;;;;0653958388951
+STEGO KTS 011 Klein-Thermostat Schließer (NO) +20..+80°C für Lüfter;STG.01158.0-00;STEGO;01158.0-00;;;1;stk;Thermostat;;;KTS 011;Sensorik, Schalter und Taster;250V AC;10A;;;;;;;;;
+STEGO ZR 011 Zwillings-Thermostat Öffner+Schließer (NC+NO) je 0..+60°C Heizen/Kühlen;STG.01172.0-00;STEGO;01172.0-00;;;1;stk;Doppelthermostat;;;ZR 011;Sensorik, Schalter und Taster;250V AC;10A;;;;;;;;;4251823448937
+STEGO ZR 011 Zwillings-Thermostat NC -10..+50°C / NO +20..+80°C Heizen/Kühlen;STG.01170.0-00;STEGO;01170.0-00;;;1;stk;Doppelthermostat;;;ZR 011;Sensorik, Schalter und Taster;250V AC;10A;;;;;;;;;4251823448876
+STEGO ETF 012 Elektronischer Hygrotherm 0..+60°C 50-90% rF mit externem Fühler;STG.01231.0-00;STEGO;01231.0-00;;;1;stk;Hygrotherm;;;ETF 012;Sensorik, Schalter und Taster;100-240V AC;8A;;;;;;;;;4251823449750

@@ -1,0 +1,169 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Helukabel A-2Y(L)2Y St III Bd 2x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34100;Helukabel;34100;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,6;Kabel;;;;;8,5;;;;4;VDE 0816;4060892261084
+Helukabel A-2Y(L)2Y St III Bd 4x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34101;Helukabel;34101;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,6;Kabel;;;;;10,5;;;;8;VDE 0816;4060892261091
+Helukabel A-2Y(L)2Y St III Bd 6x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34102;Helukabel;34102;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,6;Kabel;;;;;11,5;;;;12;VDE 0816;4060892261107
+Helukabel A-2Y(L)2Y St III Bd 10x2x0,6 Fernmelde-Außenkabel Erdkabel;HELU.34103;Helukabel;34103;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,6;Kabel;;;;;13,0;;;;20;VDE 0816;4060892261114
+Helukabel A-2Y(L)2Y St III Bd 2x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34130;Helukabel;34130;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 2x2x0,8;Kabel;;;;;9,5;;;;4;VDE 0816;4060892261244
+Helukabel A-2Y(L)2Y St III Bd 4x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34131;Helukabel;34131;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 4x2x0,8;Kabel;;;;;12,0;;;;8;VDE 0816;4060892261251
+Helukabel A-2Y(L)2Y St III Bd 6x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34132;Helukabel;34132;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 6x2x0,8;Kabel;;;;;13,5;;;;12;VDE 0816;4060892261268
+Helukabel A-2Y(L)2Y St III Bd 10x2x0,8 Fernmelde-Außenkabel Erdkabel;HELU.34133;Helukabel;34133;;;1;m;Fernmeldekabel;;;A-2Y(L)2Y 10x2x0,8;Kabel;;;;;15,5;;;;20;VDE 0816;
+HELUKAT 1200-7A Cat.7A Simplex 4x2xAWG23 S/FTP;HELU.803380;Helukabel;803380;;;1;m;;;;Cat.7A Simplex;Kabel;;;;;7,5;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4060892313967
+H07RN-F 2x1;HELU.37019;Helukabel;37019;;;1;m;;;;;Kabel;450/750V;;;;7,9;;;;2;BN,BU;4060892164088
+H07RN-F 2x1,5;HELU.37020;Helukabel;37020;;;1;m;;;;;Kabel;450/750V;;;;10,0;;;;2;BN,BU;4060892164095
+H07RN-F 2x2,5;HELU.37021;Helukabel;37021;;;1;m;;;;;Kabel;450/750V;;;;11,8;;;;2;BN,BU;4060892164101
+H07RN-F 3G1,5;HELU.37028;Helukabel;37028;;;1;m;;;;;Kabel;450/750V;;;;11,0;;;;3;BN,BU,GNYE;4060892164170
+H07RN-F 3G2,5;HELU.37029;Helukabel;37029;;;1;m;;;;;Kabel;450/750V;;;;13,0;;;;3;BN,BU,GNYE;4060892164187
+H07RN-F 5G1,5;HELU.37061;Helukabel;37061;;;1;m;;;;;Kabel;450/750V;;;;13,0;;;;5;BN,BK,GY,BU,GNYE;4060892164507
+H07RN-F 5G2,5;HELU.37062;Helukabel;37062;;;1;m;;;;;Kabel;450/750V;;;;15,2;;;;5;BN,BK,GY,BU,GNYE;4060892164514
+H07RN-F 5G4;HELU.37063;Helukabel;37063;;;1;m;;;;;Kabel;450/750V;;;;18,0;;;;5;BN,BK,GY,BU,GNYE;4060892164521
+H07RN-F 5G6;HELU.37064;Helukabel;37064;;;1;m;;;;;Kabel;450/750V;;;;20,0;;;;5;BN,BK,GY,BU,GNYE;4060892164538
+H07RN-F 5G10;HELU.37065;Helukabel;37065;;;1;m;;;;;Kabel;450/750V;;;;22,3;;;;5;BN,BK,GY,BU,GNYE;4060892164545
+H07RN-F 5G16;HELU.37066;Helukabel;37066;;;1;m;;;;;Kabel;450/750V;;;;26,9;;;;5;BN,BK,GY,BU,GNYE;4060892164552
+H07RN-F 5G25;HELU.37067;Helukabel;37067;;;1;m;;;;;Kabel;450/750V;;;;32,5;;;;5;BN,BK,GY,BU,GNYE;4060892164569
+H07RN-F 7G2,5;HELU.37079;Helukabel;37079;;;1;m;;;;;Kabel;450/750V;;;;17,0;;;;7;1,2,3,4,5,6,GNYE;4060892164583
+H07RN-F 1x35;HELU.37008;Helukabel;37008;;;1;m;;;;;Kabel;450/750V;;;;14,6;;;;1;BK;4060892163975
+H07RN-F 1x50;HELU.37009;Helukabel;37009;;;1;m;;;;;Kabel;450/750V;;;;16,8;;;;1;BK;4060892163982
+H07RN-F 1x70;HELU.37010;Helukabel;37010;;;1;m;;;;;Kabel;450/750V;;;;18,9;;;;1;BK;4060892163999
+H07RN-F 1x95;HELU.37011;Helukabel;37011;;;1;m;;;;;Kabel;450/750V;;;;21,1;;;;1;BK;4060892164002
+H07RN-F 1x120;HELU.37012;Helukabel;37012;;;1;m;;;;;Kabel;450/750V;;;;23,1;;;;1;BK;4060892164019
+H07RN-F 1x150;HELU.37013;Helukabel;37013;;;1;m;;;;;Kabel;450/750V;;;;25,6;;;;1;BK;4060892164026
+H07RN-F 1x185;HELU.37014;Helukabel;37014;;;1;m;;;;;Kabel;450/750V;;;;27,9;;;;1;BK;4060892164033
+H07RN-F 1x240;HELU.37015;Helukabel;37015;;;1;m;;;;;Kabel;450/750V;;;;31,0;;;;1;BK;4060892164040
+H07RN-F 1x300;HELU.37016;Helukabel;37016;;;1;m;;;;;Kabel;450/750V;;;;34,5;;;;1;BK;
+H07RN-F 4G35;HELU.37052;Helukabel;37052;;;1;m;;;;;Kabel;450/750V;;;;35,0;;;;4;BN,BK,GY,GNYE;4060892164408
+H07RN-F 4G50;HELU.37053;Helukabel;37053;;;1;m;;;;;Kabel;450/750V;;;;40,5;;;;4;BN,BK,GY,GNYE;
+Helukabel J-Y(St)Y Lg 2x2x0,6 Fernmelde-Installationsleitung grau;HELU.33001;Helukabel;33001;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 2x2x0,6;Kabel;;;;;5,0;;;;4;RD,BU,WH,YE;
+Helukabel J-Y(St)Y Lg 2x2x0,8 Fernmelde-Installationsleitung grau;HELU.33018;Helukabel;33018;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 2x2x0,8;Kabel;;;;;6,0;;;;4;RD,BU,WH,YE;
+Helukabel J-Y(St)Y Lg 4x2x0,8 Fernmelde-Installationsleitung grau;HELU.33020;Helukabel;33020;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 4x2x0,8;Kabel;;;;;8,5;;;;8;VDE 0815;
+Helukabel J-Y(St)Y Lg 6x2x0,8 Fernmelde-Installationsleitung grau;HELU.33022;Helukabel;33022;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 6x2x0,8;Kabel;;;;;10,0;;;;12;VDE 0815;
+Helukabel J-Y(St)Y Lg 10x2x0,8 Fernmelde-Installationsleitung grau;HELU.33024;Helukabel;33024;;;1;m;Fernmeldeleitung;;;J-Y(St)Y 10x2x0,8;Kabel;;;;;12,0;;;;20;VDE 0815;
+OZ-500 2x0,5;HELU.10001;Helukabel;10001;;;1;m;;;;;Kabel;300/500V;;;;4,8;;;;2;1,2;4060892001192
+OZ-500 2x0,75;HELU.10030;Helukabel;10030;;;1;m;;;;;Kabel;300/500V;;;;5,4;;;;2;1,2;4060892001482
+OZ-500 2x1;HELU.10060;Helukabel;10060;;;1;m;;;;;Kabel;300/500V;;;;5,7;;;;2;1,2;4060892001789
+OZ-500 2x1,5;HELU.10090;Helukabel;10090;;;1;m;;;;;Kabel;300/500V;;;;6,3;;;;2;1,2;4060892002083
+OZ-500 2x2,5;HELU.10120;Helukabel;10120;;;1;m;;;;;Kabel;300/500V;;;;7,5;;;;2;1,2;4060892002380
+OZ-500 2x4;HELU.10140;Helukabel;10140;;;1;m;;;;;Kabel;300/500V;;;;9,2;;;;2;1,2;4060892002588
+JZ-500 3G0,5;HELU.10002;Helukabel;10002;;;1;m;;;;;Kabel;300/500V;;;;5,1;;;;3;1,2,GNYE;4060892001208
+JZ-500 3G0,75;HELU.10031;Helukabel;10031;;;1;m;;;;;Kabel;300/500V;;;;5,7;;;;3;1,2,GNYE;4060892001499
+JZ-500 3G1;HELU.10061;Helukabel;10061;;;1;m;;;;;Kabel;300/500V;;;;6,0;;;;3;1,2,GNYE;4060892001796
+JZ-500 3G1,5;HELU.10091;Helukabel;10091;;;1;m;;;;;Kabel;300/500V;;;;6,7;;;;3;1,2,GNYE;4060892002090
+JZ-500 3G2,5;HELU.10121;Helukabel;10121;;;1;m;;;;;Kabel;300/500V;;;;8,1;;;;3;1,2,GNYE;4060892002397
+JZ-500 3G4;HELU.10141;Helukabel;10141;;;1;m;;;;;Kabel;300/500V;;;;9,9;;;;3;1,2,GNYE;4060892002595
+JZ-500 3G6;HELU.10147;Helukabel;10147;;;1;m;;;;;Kabel;300/500V;;;;11,7;;;;3;1,2,GNYE;4060892002656
+JZ-500 3G10;HELU.10151;Helukabel;10151;;;1;m;;;;;Kabel;300/500V;;;;14,6;;;;3;1,2,GNYE;4060892002694
+JZ-500 3G16;HELU.10155;Helukabel;10155;;;1;m;;;;;Kabel;300/500V;;;;17,4;;;;3;1,2,GNYE;4060892002731
+JZ-500 5G0,5;HELU.10006;Helukabel;10006;;;1;m;;;;;Kabel;300/500V;;;;6,2;;;;5;1,2,3,4,GNYE;4060892001246
+JZ-500 5G0,75;HELU.10035;Helukabel;10035;;;1;m;;;;;Kabel;300/500V;;;;6,7;;;;5;1,2,3,4,GNYE;4060892001536
+JZ-500 5G1;HELU.10065;Helukabel;10065;;;1;m;;;;;Kabel;300/500V;;;;7,1;;;;5;1,2,3,4,GNYE;4060892001833
+JZ-500 5G1,5;HELU.10095;Helukabel;10095;;;1;m;;;;;Kabel;300/500V;;;;8,1;;;;5;1,2,3,4,GNYE;4060892002137
+JZ-500 5G2,5;HELU.10125;Helukabel;10125;;;1;m;;;;;Kabel;300/500V;;;;10,0;;;;5;1,2,3,4,GNYE;4060892002434
+JZ-500 5G4;HELU.10143;Helukabel;10143;;;1;m;;;;;Kabel;300/500V;;;;12,1;;;;5;1,2,3,4,GNYE;4060892002618
+JZ-500 5G6;HELU.10149;Helukabel;10149;;;1;m;;;;;Kabel;300/500V;;;;14,5;;;;5;1,2,3,4,GNYE;4060892002670
+JZ-500 5G10;HELU.10153;Helukabel;10153;;;1;m;;;;;Kabel;300/500V;;;;18,1;;;;5;1,2,3,4,GNYE;4060892002717
+JZ-500 5G16;HELU.10156;Helukabel;10156;;;1;m;;;;;Kabel;300/500V;;;;21,2;;;;5;1,2,3,4,GNYE;4060892002748
+JZ-500 5G25;HELU.10159;Helukabel;10159;;;1;m;;;;;Kabel;300/500V;;;;26,4;;;;5;1,2,3,4,GNYE;4060892002779
+JZ-500 5G35;HELU.10162;Helukabel;10162;;;1;m;;;;;Kabel;300/500V;;;;29,6;;;;5;1,2,3,4,GNYE;4060892002809
+JZ-500 5G50;HELU.10188;Helukabel;10188;;;1;m;;;;;Kabel;300/500V;;;;35,2;;;;5;1,2,3,4,GNYE;4060892003059
+JZ-500 7G0,5;HELU.10009;Helukabel;10009;;;1;m;;;;;Kabel;300/500V;;;;6,7;;;;7;1,2,3,4,5,6,GNYE;4060892001277
+JZ-500 7G0,75;HELU.10038;Helukabel;10038;;;1;m;;;;;Kabel;300/500V;;;;7,3;;;;7;1,2,3,4,5,6,GNYE;4060892001567
+JZ-500 7G1;HELU.10068;Helukabel;10068;;;1;m;;;;;Kabel;300/500V;;;;8,0;;;;7;1,2,3,4,5,6,GNYE;4060892001864
+JZ-500 7G1,5;HELU.10098;Helukabel;10098;;;1;m;;;;;Kabel;300/500V;;;;8,9;;;;7;1,2,3,4,5,6,GNYE;4060892002168
+JZ-500 7G2,5;HELU.10127;Helukabel;10127;;;1;m;;;;;Kabel;300/500V;;;;11,1;;;;7;1,2,3,4,5,6,GNYE;4060892002458
+JZ-500 7G4;HELU.10144;Helukabel;10144;;;1;m;;;;;Kabel;300/500V;;;;13,4;;;;7;1,2,3,4,5,6,GNYE;4060892002625
+JZ-500 7G6;HELU.10150;Helukabel;10150;;;1;m;;;;;Kabel;300/500V;;;;16,0;;;;7;1,2,3,4,5,6,GNYE;4060892002687
+JZ-500 10G0,5;HELU.10012;Helukabel;10012;;;1;m;;;;;Kabel;300/500V;;;;8,6;;;;10;1,2,3,4,5,6,7,8,9,GNYE;4060892001307
+JZ-500 10G0,75;HELU.10042;Helukabel;10042;;;1;m;;;;;Kabel;300/500V;;;;9,6;;;;10;1,2,3,4,5,6,7,8,9,GNYE;4060892001604
+JZ-500 10G1;HELU.10180;Helukabel;10180;;;1;m;;;;;Kabel;300/500V;;;;10,2;;;;10;1,2,3,4,5,6,7,8,9,GNYE;4060892002977
+JZ-500 10G1,5;HELU.10181;Helukabel;10181;;;1;m;;;;;Kabel;300/500V;;;;11,6;;;;10;1,2,3,4,5,6,7,8,9,GNYE;4060892002984
+JZ-500 12G0,5;HELU.10013;Helukabel;10013;;;1;m;;;;;Kabel;300/500V;;;;8,9;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4060892001314
+JZ-500 12G0,75;HELU.10043;Helukabel;10043;;;1;m;;;;;Kabel;300/500V;;;;9,9;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4060892001611
+JZ-500 12G1;HELU.10072;Helukabel;10072;;;1;m;;;;;Kabel;300/500V;;;;10,5;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4060892001901
+JZ-500 12G1,5;HELU.10103;Helukabel;10103;;;1;m;;;;;Kabel;300/500V;;;;12,0;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4060892002212
+JZ-500 12G2,5;HELU.10130;Helukabel;10130;;;1;m;;;;;Kabel;300/500V;;;;14,8;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4060892002489
+JZ-500 16G0,5;HELU.10183;Helukabel;10183;;;1;m;;;;;Kabel;300/500V;;;;10,0;;;;16;1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,GNYE;4060892003004
+JZ-500 16G0,75;HELU.10049;Helukabel;10049;;;1;m;;;;;Kabel;300/500V;;;;11,2;;;;16;1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,GNYE;4060892001673
+JZ-500 16G1;HELU.10075;Helukabel;10075;;;1;m;;;;;Kabel;300/500V;;;;11,8;;;;16;1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,GNYE;4060892001932
+JZ-500 16G1,5;HELU.10106;Helukabel;10106;;;1;m;;;;;Kabel;300/500V;;;;13,4;;;;16;1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,GNYE;4060892002243
+Helukabel E-BUS / KNX-Busleitung 2x2x0,8 PVC;HELU.81081;Helukabel;81081;;;1;m;KNX-Busleitung;;;E-BUS KNX 2x2x0,8 PVC;Kabel;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;4060892315473
+Helukabel E-BUS / KNX-Busleitung 2x2x0,8 FRNC halogenfrei;HELU.80826;Helukabel;80826;;;1;m;KNX-Busleitung;;;E-BUS KNX 2x2x0,8 FRNC;Kabel;30V DC;;;;6,6;;;;4;RD,BK,WH,YE;4060892315459
+Helukabel E-BUS / KNX-Busleitung 2x2x0,8 PE Erdverlegung schwarz;HELU.802800;Helukabel;802800;;;1;m;KNX-Busleitung;;;E-BUS KNX 2x2x0,8 PE;Kabel;30V DC;;;;6,8;;;;4;RD,BK,WH,YE;4060892315497
+TRONIC-CY (LiYCY) 2x0,25;HELU.20029;Helukabel;20029;;;1;m;;;;;Kabel;500V;;;;4,5;;;;2;WH,BN;4060892088452
+TRONIC-CY (LiYCY) 4x0,25;HELU.20031;Helukabel;20031;;;1;m;;;;;Kabel;500V;;;;5,0;;;;4;WH,BN,GN,YE;4060892088476
+TRONIC-CY (LiYCY) 6x0,25;HELU.20033;Helukabel;20033;;;1;m;;;;;Kabel;500V;;;;6,0;;;;6;WH,BN,GN,YE,GY,PK;4060892088490
+TRONIC-CY (LiYCY) 2x0,5;HELU.16002;Helukabel;16002;;;1;m;;;;;Kabel;500V;;;;5,6;;;;2;WH,BN;4060892087318
+TRONIC-CY (LiYCY) 3x0,5;HELU.16003;Helukabel;16003;;;1;m;;;;;Kabel;500V;;;;5,9;;;;3;WH,BN,GN;4060892087325
+TRONIC-CY (LiYCY) 4x0,5;HELU.16004;Helukabel;16004;;;1;m;;;;;Kabel;500V;;;;6,3;;;;4;WH,BN,GN,YE;4060892087332
+TRONIC-CY (LiYCY) 5x0,5;HELU.16005;Helukabel;16005;;;1;m;;;;;Kabel;500V;;;;7,0;;;;5;WH,BN,GN,YE,GY;4060892087349
+TRONIC-CY (LiYCY) 7x0,5;HELU.16007;Helukabel;16007;;;1;m;;;;;Kabel;500V;;;;7,6;;;;7;WH,BN,GN,YE,GY,PK,BU;4060892087363
+TRONIC-CY (LiYCY) 12x0,5;HELU.16010;Helukabel;16010;;;1;m;;;;;Kabel;500V;;;;9,6;;;;12;WH,BN,GN,YE,GY,PK,BU,RD,BK,VT,GYPK,RDBU;4060892087394
+TRONIC-CY (LiYCY) 2x0,75;HELU.16026;Helukabel;16026;;;1;m;;;;;Kabel;500V;;;;6,0;;;;2;WH,BN;4060892087554
+TRONIC-CY (LiYCY) 4x0,75;HELU.16028;Helukabel;16028;;;1;m;;;;;Kabel;500V;;;;7,0;;;;4;WH,BN,GN,YE;4060892087578
+NSGAFÖU 1,8/3kV 1x1,5 kurzschlussfest;HEL.38501;Helukabel;38501;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x1,5;Kabel;1,8/3kV;;;;7,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x2,5 kurzschlussfest;HEL.38502;Helukabel;38502;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x2,5;Kabel;1,8/3kV;;;;7,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x4 kurzschlussfest;HEL.38503;Helukabel;38503;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x4;Kabel;1,8/3kV;;;;9,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x6 kurzschlussfest;HEL.38504;Helukabel;38504;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x6;Kabel;1,8/3kV;;;;9,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x10 kurzschlussfest;HEL.38505;Helukabel;38505;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x10;Kabel;1,8/3kV;;;;11,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x16 kurzschlussfest;HEL.38506;Helukabel;38506;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x16;Kabel;1,8/3kV;;;;13,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x25 kurzschlussfest;HEL.38507;Helukabel;38507;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x25;Kabel;1,8/3kV;;;;15,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x35 kurzschlussfest;HEL.38508;Helukabel;38508;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x35;Kabel;1,8/3kV;;;;16,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x50 kurzschlussfest;HEL.38509;Helukabel;38509;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x50;Kabel;1,8/3kV;;;;18,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x70 kurzschlussfest;HEL.38510;Helukabel;38510;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x70;Kabel;1,8/3kV;;;;20,5;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x95 kurzschlussfest;HEL.38511;Helukabel;38511;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x95;Kabel;1,8/3kV;;;;24,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x120 kurzschlussfest;HEL.38513;Helukabel;38513;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x120;Kabel;1,8/3kV;;;;26,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x150 kurzschlussfest;HEL.38514;Helukabel;38514;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x150;Kabel;1,8/3kV;;;;28,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x185 kurzschlussfest;HEL.38512;Helukabel;38512;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x185;Kabel;1,8/3kV;;;;31,0;;;;1;BK;
+NSGAFÖU 1,8/3kV 1x240 kurzschlussfest;HEL.38515;Helukabel;38515;;;1;m;Kurzschlussfeste Leitung;;;NSGAFÖU 1x240;Kabel;1,8/3kV;;;;34,5;;;;1;BK;
+NYM-J 3x1,5;HELU.39056;Helukabel;39056;;;1;m;;;;;Kabel;300/500V;;;;8,9;;;;3;BN,BU,GNYE;4060892259449
+NYM-J 3x2,5;HELU.39057;Helukabel;39057;;;1;m;;;;;Kabel;300/500V;;;;10,1;;;;3;BN,BU,GNYE;4060892259456
+NYM-J 5x1,5;HELU.39066;Helukabel;39066;;;1;m;;;;;Kabel;300/500V;;;;10,3;;;;5;BN,BK,GY,BU,GNYE;4060892259548
+NYM-J 5x2,5;HELU.39067;Helukabel;39067;;;1;m;;;;;Kabel;300/500V;;;;12,0;;;;5;BN,BK,GY,BU,GNYE;4060892259555
+NYM-J 5x4;HELU.39068;Helukabel;39068;;;1;m;;;;;Kabel;300/500V;;;;13,8;;;;5;BN,BK,GY,BU,GNYE;4060892259562
+NYM-J 5x6;HELU.39069;Helukabel;39069;;;1;m;;;;;Kabel;300/500V;;;;15,8;;;;5;BN,BK,GY,BU,GNYE;4060892259579
+NYM-J 5x10;HELU.39070;Helukabel;39070;;;1;m;;;;;Kabel;300/500V;;;;19,2;;;;5;BN,BK,GY,BU,GNYE;4060892259586
+NYM-J 5x16;HELU.39071;Helukabel;39071;;;1;m;;;;;Kabel;300/500V;;;;23,4;;;;5;BN,BK,GY,BU,GNYE;4060892259593
+NYM-J 5x25;HELU.39073;Helukabel;39073;;;1;m;;;;;Kabel;300/500V;;;;28,7;;;;5;BN,BK,GY,BU,GNYE;4060892259616
+NYM-J 7x1,5;HELU.39072;Helukabel;39072;;;1;m;;;;;Kabel;300/500V;;;;11,5;;;;7;1,2,3,4,5,6,GNYE;4060892259609
+NYY-J 3x1,5;HELU.32023;Helukabel;32023;;;1;m;;;;;Kabel;0,6/1kV;;;;11,5;;;;3;BN,BU,GNYE;4060892263217
+NYY-J 3x2,5;HELU.32024;Helukabel;32024;;;1;m;;;;;Kabel;0,6/1kV;;;;12,5;;;;3;BN,BU,GNYE;4060892263224
+NYY-J 5x1,5;HELU.32059;Helukabel;32059;;;1;m;;;;;Kabel;0,6/1kV;;;;13,5;;;;5;BN,BK,GY,BU,GNYE;4060892263576
+NYY-J 5x2,5;HELU.32060;Helukabel;32060;;;1;m;;;;;Kabel;0,6/1kV;;;;14,8;;;;5;BN,BK,GY,BU,GNYE;4060892263583
+NYY-J 5x4;HELU.32061;Helukabel;32061;;;1;m;;;;;Kabel;0,6/1kV;;;;16,0;;;;5;BN,BK,GY,BU,GNYE;4060892263590
+NYY-J 5x6;HELU.32062;Helukabel;32062;;;1;m;;;;;Kabel;0,6/1kV;;;;18,2;;;;5;BN,BK,GY,BU,GNYE;4060892263606
+NYY-J 5x10;HELU.32063;Helukabel;32063;;;1;m;;;;;Kabel;0,6/1kV;;;;20,5;;;;5;BN,BK,GY,BU,GNYE;4060892263613
+NYY-J 5x16;HELU.32064;Helukabel;32064;;;1;m;;;;;Kabel;0,6/1kV;;;;23,5;;;;5;BN,BK,GY,BU,GNYE;4060892263620
+NYY-J 5x25;HELU.32065;Helukabel;32065;;;1;m;;;;;Kabel;0,6/1kV;;;;28,0;;;;5;BN,BK,GY,BU,GNYE;4060892263637
+NYY-J 7x1,5;HELU.32066;Helukabel;32066;;;1;m;;;;;Kabel;0,6/1kV;;;;15,0;;;;7;1,2,3,4,5,6,GNYE;4060892263644
+NYY-J 12x1,5;HELU.32068;Helukabel;32068;;;1;m;;;;;Kabel;0,6/1kV;;;;19,0;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4060892263668
+Y-CY-OZ 2x0,5;HELU.16200;Helukabel;16200;;;1;m;;;;;Kabel;300/500V;;;;7,0;;;;2;1,2;4060892025297
+Y-CY-OZ 2x0,75;HELU.16223;Helukabel;16223;;;1;m;;;;;Kabel;300/500V;;;;7,4;;;;2;1,2;4060892025303
+Y-CY-OZ 2x1;HELU.16248;Helukabel;16248;;;1;m;;;;;Kabel;300/500V;;;;7,9;;;;2;1,2;4060892025310
+Y-CY-OZ 2x2,5;HELU.16293;Helukabel;16293;;;1;m;;;;;Kabel;300/500V;;;;9,8;;;;2;1,2;4060892025334
+Y-CY-JZ 3G0,5;HELU.16201;Helukabel;16201;;;1;m;;;;;Kabel;300/500V;;;;7,3;;;;3;1,2,GNYE;4060892023453
+Y-CY-JZ 3G0,75;HELU.16224;Helukabel;16224;;;1;m;;;;;Kabel;300/500V;;;;7,9;;;;3;1,2,GNYE;4060892023675
+Y-CY-JZ 3G1;HELU.16249;Helukabel;16249;;;1;m;;;;;Kabel;300/500V;;;;8,2;;;;3;1,2,GNYE;4060892023903
+Y-CY-JZ 3G1,5;HELU.16272;Helukabel;16272;;;1;m;;;;;Kabel;300/500V;;;;8,9;;;;3;1,2,GNYE;4060892024122
+Y-CY-JZ 3G2,5;HELU.16294;Helukabel;16294;;;1;m;;;;;Kabel;300/500V;;;;10,3;;;;3;1,2,GNYE;4060892024337
+Y-CY-JZ 5G0,5;HELU.16203;Helukabel;16203;;;1;m;;;;;Kabel;300/500V;;;;8,3;;;;5;1,2,3,4,GNYE;4060892023477
+Y-CY-JZ 5G0,75;HELU.16226;Helukabel;16226;;;1;m;;;;;Kabel;300/500V;;;;8,9;;;;5;1,2,3,4,GNYE;4060892023699
+Y-CY-JZ 5G1;HELU.16251;Helukabel;16251;;;1;m;;;;;Kabel;300/500V;;;;9,5;;;;5;1,2,3,4,GNYE;4060892023927
+Y-CY-JZ 5G1,5;HELU.16274;Helukabel;16274;;;1;m;;;;;Kabel;300/500V;;;;10,3;;;;5;1,2,3,4,GNYE;4060892024146
+Y-CY-JZ 5G2,5;HELU.16296;Helukabel;16296;;;1;m;;;;;Kabel;300/500V;;;;12,6;;;;5;1,2,3,4,GNYE;4060892024351
+Y-CY-JZ 5G4;HELU.16302;Helukabel;16302;;;1;m;;;;;Kabel;300/500V;;;;14,7;;;;5;1,2,3,4,GNYE;4060892024405
+Y-CY-JZ 5G6;HELU.16307;Helukabel;16307;;;1;m;;;;;Kabel;300/500V;;;;17,3;;;;5;1,2,3,4,GNYE;4060892024443
+Y-CY-JZ 5G10;HELU.16312;Helukabel;16312;;;1;m;;;;;Kabel;300/500V;;;;21,3;;;;5;1,2,3,4,GNYE;4060892024481
+Y-CY-JZ 5G16;HELU.16314;Helukabel;16314;;;1;m;;;;;Kabel;300/500V;;;;24,4;;;;5;1,2,3,4,GNYE;4060892024504
+Y-CY-JZ 5G25;HELU.16462;Helukabel;16462;;;1;m;;;;;Kabel;300/500V;;;;30,0;;;;5;1,2,3,4,GNYE;4060892024610
+Y-CY-JZ 7G0,5;HELU.16205;Helukabel;16205;;;1;m;;;;;Kabel;300/500V;;;;8,9;;;;7;1,2,3,4,5,6,GNYE;4060892023491
+Y-CY-JZ 7G1,5;HELU.16275;Helukabel;16275;;;1;m;;;;;Kabel;300/500V;;;;11,3;;;;7;1,2,3,4,5,6,GNYE;4060892024153
+Y-CY-JZ 7G2,5;HELU.16297;Helukabel;16297;;;1;m;;;;;Kabel;300/500V;;;;13,9;;;;7;1,2,3,4,5,6,GNYE;4060892024368
+Y-CY-JZ 12G0,5;HELU.16208;Helukabel;16208;;;1;m;;;;;Kabel;300/500V;;;;11,3;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4060892023521
+Y-CY-JZ 12G1,5;HELU.16278;Helukabel;16278;;;1;m;;;;;Kabel;300/500V;;;;14,8;;;;12;1,2,3,4,5,6,7,8,9,10,11,GNYE;4060892024184
+Helukabel HELUTOP HT-PA Kabelverschraubung M12x1,5 Polyamid lichtgrau RAL 7035 IP68 (Ø 3,0-6,5mm);HEL.93908;Helukabel;93908;;;1;stk;Kabelverschraubung;Ø 3,0-6,5mm;;HT-PA M12;Kabeleinführung;;;;;;;;;;;
+Helukabel HELUTOP HT-PA Kabelverschraubung M16x1,5 Polyamid lichtgrau RAL 7035 IP68 (Ø 4,0-8,0mm);HEL.93909;Helukabel;93909;;;1;stk;Kabelverschraubung;Ø 4,0-8,0mm;;HT-PA M16;Kabeleinführung;;;;;;;;;;;
+Helukabel HELUTOP HT-PA Kabelverschraubung M20x1,5 Polyamid lichtgrau RAL 7035 IP68 (Ø 6,0-12,0mm);HEL.93910;Helukabel;93910;;;1;stk;Kabelverschraubung;Ø 6,0-12,0mm;;HT-PA M20;Kabeleinführung;;;;;;;;;;;
+Helukabel HELUTOP HT-PA Kabelverschraubung M25x1,5 Polyamid lichtgrau RAL 7035 IP68 (Ø 11,0-17,0mm);HEL.93911;Helukabel;93911;;;1;stk;Kabelverschraubung;Ø 11,0-17,0mm;;HT-PA M25;Kabeleinführung;;;;;;;;;;;
+Helukabel HELUTOP HT-PA Kabelverschraubung M32x1,5 Polyamid lichtgrau RAL 7035 IP68 (Ø 15,0-21,0mm);HEL.93912;Helukabel;93912;;;1;stk;Kabelverschraubung;Ø 15,0-21,0mm;;HT-PA M32;Kabeleinführung;;;;;;;;;;;
+Helukabel HELUTOP HT-PA Kabelverschraubung M40x1,5 Polyamid lichtgrau RAL 7035 IP68 (Ø 18,0-28,0mm);HEL.93913;Helukabel;93913;;;1;stk;Kabelverschraubung;Ø 18,0-28,0mm;;HT-PA M40;Kabeleinführung;;;;;;;;;;;
+Helukabel HELUTOP HT-PA Kabelverschraubung M50x1,5 Polyamid lichtgrau RAL 7035 IP68 (Ø 30,0-38,0mm);HEL.93914;Helukabel;93914;;;1;stk;Kabelverschraubung;Ø 30,0-38,0mm;;HT-PA M50;Kabeleinführung;;;;;;;;;;;
+Helukabel HELUTOP HT-PA Kabelverschraubung M63x1,5 Polyamid lichtgrau RAL 7035 IP68 (Ø 34,0-44,0mm);HEL.93915;Helukabel;93915;;;1;stk;Kabelverschraubung;Ø 34,0-44,0mm;;HT-PA M63;Kabeleinführung;;;;;;;;;;;

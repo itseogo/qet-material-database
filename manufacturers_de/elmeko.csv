@@ -1,0 +1,19 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+ELMEKO PK 50 Peltier-Kühlgerät 50W 24V DC IP66/67;ELM.40P05570;ELMEKO;40 P05 570;;;1;stk;Peltier-Kühlgerät;;;PK 50;Klimatisierung;24V DC;;;;;;;;;;4251218600018
+ELMEKO PK 100 Peltier-Kühlgerät 100W 24V DC IP66/67;ELM.40P10570;ELMEKO;40 P10 570;;;1;stk;Peltier-Kühlgerät;;;PK 100;Klimatisierung;24V DC;;;;;;;;;;4251218600032
+ELMEKO LV 100 Filterlüfter 230V AC Ausschnitt 92x92mm;ELM.10115150;ELMEKO;10 115 150;;;1;stk;Filterlüfter;;;LV 100;Klimatisierung;230V AC;;;;105;105;;;;;4251218600575
+ELMEKO LV 200 Filterlüfter 230V AC Ausschnitt 116x116mm;ELM.10253150;ELMEKO;10 253 150;;;1;stk;Filterlüfter;;;LV 200;Klimatisierung;230V AC;;;;;;;;;;4251218600605
+ELMEKO LV 300 Filterlüfter 115 m³/h 230V AC Ausschnitt 177x177mm;ELM.10335150;ELMEKO;10 335 150;;;1;stk;Filterlüfter;;;LV 300;Klimatisierung;230V AC;;;;;;;;;;4251218600612
+ELMEKO LV 410 Filterlüfter 230V AC Ausschnitt 223x223mm;ELM.10435150;ELMEKO;10 435 150;;;1;stk;Filterlüfter;;;LV 410;Klimatisierung;230V AC;;;;;;;;;;
+ELMEKO GV 100 Austrittsfilter für LV 100 Ausschnitt 92x92mm RAL 7035;ELM.11115050;ELMEKO;11 115 050;;;1;stk;Austrittsfilter;;;GV 100;Klimatisierung;;;;;105;105;;;;;4251218600704
+ELMEKO GV 200 Austrittsfilter für LV 200 Ausschnitt 116x116mm RAL 7035;ELM.11235050;ELMEKO;11 235 050;;;1;stk;Austrittsfilter;;;GV 200;Klimatisierung;;;;;130;130;;;;;
+ELMEKO GV 300 Austrittsfilter für LV 300 Ausschnitt 177x177mm RAL 7035;ELM.11335050;ELMEKO;11 335 050;;;1;stk;Austrittsfilter;;;GV 300;Klimatisierung;;;;;204;204;;;;;
+ELMEKO GV 400/500 Austrittsfilter für LV 400/410/500 Ausschnitt 223x223mm RAL 7035;ELM.11435050;ELMEKO;11 435 050;;;1;stk;Austrittsfilter;;;GV 400/500;Klimatisierung;;;;;250;250;;;;;
+ELMEKO LMX-360 LED-Schaltschrankleuchte 11W 1400lm 100-240V AC mit Schuko-Steckdose;ELM.72360100;ELMEKO;72 360 100;;;1;stk;Schrankleuchte;;;LMX-360;Leuchte;230V AC;;;;;;;;;;4251218606270
+ELMEKO LMX-360-B LED-Schaltschrankleuchte 11W 1400lm 100-240V AC mit Schuko-Steckdose und Bewegungsmelder;ELM.7236010B;ELMEKO;72 360 10B;;;1;stk;Schrankleuchte;;;LMX-360-B;Leuchte;230V AC;;;;;;;;;;4251218606263
+ELMEKO LLX-400-S LED-Schaltschrankleuchte 13W 1200lm 230V AC mit Schalter;ELM.7240X1S;ELMEKO;72 40X 1S;;;1;stk;Schrankleuchte;;;LLX-400-S;Leuchte;230V AC;;;;;;;;;;4251218603897
+ELMEKO LLX-400-B LED-Schaltschrankleuchte 13W 1200lm 230V AC mit Bewegungsmelder;ELM.7240X1B;ELMEKO;72 40X 1B;;;1;stk;Schrankleuchte;;;LLX-400-B;Leuchte;230V AC;;;;;;;;;;4251218603873
+ELMEKO LLX-800-BW LED-Schaltschrankleuchte 23W 4000lm 100-240V AC mit Bewegungsmelder;ELM.7280X7BW;ELMEKO;72 80X 7BW;;;1;stk;Schrankleuchte;;;LLX-800-BW;Leuchte;230V AC;;;;;;;;;;4251218604061
+ELMEKO LEX-350-T LED-Schaltschrankleuchte 6W 700lm 24-265V AC/DC mit Multifunktionstaste;ELM.7235TP50;ELMEKO;72 35T P50;;;1;stk;Schrankleuchte;;;LEX-350-T;Leuchte;24-265V AC/DC;;;;;;;;;;4251218601664
+ELMEKO LEX-350-BT LED-Schaltschrankleuchte 6W 700lm 24-265V AC/DC mit Bewegungsmelder;ELM.7235BP50;ELMEKO;72 35B P50;;;1;stk;Schrankleuchte;;;LEX-350-BT;Leuchte;24-265V AC/DC;;;;;;;;;;4251218601671

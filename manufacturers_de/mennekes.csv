@@ -1,0 +1,21 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Mennekes AMTRON Compact 2.0 11 C2 Wallbox 11kW 5m Typ 2 Kabel;MEN.1321101205;Mennekes;1321101205;;;1;stk;Wallbox;;;AMTRON Compact 2.0 11 C2;Elektromobilität;400V AC;16A;;;;;;;;;4015394296225
+Mennekes AMTRON Charge Control 11 C2 Wallbox 11kW 7,5m Typ 2 Kabel RFID LAN Zähler;MEN.1349201;Mennekes;1349201;;;1;stk;Wallbox;;;AMTRON Charge Control 11 C2;Elektromobilität;400V AC;16A;;;;;;;;;4015394294870
+Mennekes AMTRON 4You 110 11 C2 Wallbox 11kW 7,5m Typ 2 Kabel schwarz;MEN.1311201205BK;Mennekes;1311201205BK;;;1;stk;Wallbox;;;AMTRON 4You 110 11 C2;Elektromobilität;400V AC;16A;;;;;;;;;4015394301998
+SCHUKO-Stecker 16A, 230V, IP44, Schraubanschluss;MEN.10841;Mennekes;10841;;Mennekes;1;stk;;;;10841;Stecker;230 V;16 A;;;;;;;;;4015394165781
+SCHUKO-Kupplung 16A, 230V, IP44, orange, Schraubanschluss;MEN.10842;Mennekes;10842;;Mennekes;1;stk;;;;10842;Stecker;230 V;16 A;;;;;;;;;4015394035602
+SCHUKO-Kupplung 16A, 230V, IP44, blau, Schraubanschluss;MEN.10843;Mennekes;10843;;Mennekes;1;stk;;;;10843;Stecker;230 V;16 A;;;;;;;;;4015394035626
+SCHUKO-Kupplung 16A, 230V, IP44, rot, Schraubanschluss;MEN.10844;Mennekes;10844;;Mennekes;1;stk;;;;10844;Stecker;230 V;16 A;;;;;;;;;4015394142980
+CEE-Stecker AM-TOP 16A, 5p, 400V, 6h, IP44, Schraubanschluss;MEN.13;Mennekes;13;;Mennekes;1;stk;;;;AM-TOP 13;Stecker;400 V;16 A;;;;;;;;;
+CEE-Stecker PowerTOP Xtra 16A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.13510;Mennekes;13510;;Mennekes;1;stk;;;;PowerTOP Xtra 13510;Stecker;400 V;16 A;;;;;;;;;4015394289319
+CEE-Kupplung PowerTOP Xtra 16A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.14510;Mennekes;14510;;Mennekes;1;stk;;;;PowerTOP Xtra 14510;Stecker;400 V;16 A;;;;;;;;;4015394289357
+CEE-Stecker PowerTOP Xtra S 16A, 5p, 400V, 6h, IP54, schraublos (SafeCONTACT);MEN.13522;Mennekes;13522;;Mennekes;1;stk;;;;PowerTOP Xtra S 13522;Stecker;400 V;16 A;;;;;;;;;4015394289197
+CEE-Kupplung PowerTOP Xtra S 16A, 5p, 400V, 6h, IP54, schraublos (SafeCONTACT);MEN.14522;Mennekes;14522;;Mennekes;1;stk;;;;PowerTOP Xtra S 14522;Stecker;400 V;16 A;;;;;;;;;4015394289333
+CEE-Stecker AM-TOP 32A, 5p, 400V, 6h, IP44, Schraubanschluss;MEN.14;Mennekes;14;;Mennekes;1;stk;;;;AM-TOP 14;Stecker;400 V;32 A;;;;;;;;;
+CEE-Stecker PowerTOP Xtra 32A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.13520;Mennekes;13520;;Mennekes;1;stk;;;;PowerTOP Xtra 13520;Stecker;400 V;32 A;;;;;;;;;4015394289326
+CEE-Kupplung PowerTOP Xtra 32A, 5p, 400V, 6h, IP54, Schraubanschluss (ErgoCONTACT);MEN.14520;Mennekes;14520;;Mennekes;1;stk;;;;PowerTOP Xtra 14520;Stecker;400 V;32 A;;;;;;;;;4015394289364
+CEE-Stecker PowerTOP Xtra R 63A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.13211;Mennekes;13211;;Mennekes;1;stk;;;;PowerTOP Xtra R 13211;Stecker;400 V;63 A;;;;;;;;;4015394238812
+CEE-Kupplung PowerTOP Xtra R 63A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.14211;Mennekes;14211;;Mennekes;1;stk;;;;PowerTOP Xtra R 14211;Stecker;400 V;63 A;;;;;;;;;4015394238416
+CEE-Stecker PowerTOP Xtra 125A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.13225;Mennekes;13225;;Mennekes;1;stk;;;;PowerTOP Xtra 13225;Stecker;400 V;125 A;;;;;;;;;4015394240808
+CEE-Kupplung PowerTOP Xtra 125A, 5p, 400V, 6h, IP67, Schraubanschluss;MEN.14225;Mennekes;14225;;Mennekes;1;stk;;;;PowerTOP Xtra 14225;Stecker;400 V;125 A;;;;;;;;;4015394240815

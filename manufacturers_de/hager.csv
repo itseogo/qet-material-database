@@ -1,0 +1,126 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Hager ZY3N2LS Bestückungspaket Spannungsversorgung APZ/RfZ Bauhöhe 1100mm mit LS 6A im NAR;HAG.ZY3N2LS;Hager;ZY3N2LS;;;1;stk;Bestückungspaket APZ;;;ZY3N2LS;Allgemeine;230V AC;6A;;;;;;;;;3250613806583
+Hager ZY3N1LS Bestückungspaket Spannungsversorgung RfZ Bauhöhe 1100mm mit LS 6A im NAR;HAG.ZY3N1LS;Hager;ZY3N1LS;;;1;stk;Bestückungspaket APZ;;;ZY3N1LS;Allgemeine;230V AC;6A;;;;;;;;;3250613806552
+Hager ZY5N2LS Bestückungspaket Spannungsversorgung APZ/RfZ Bauhöhe 1400mm mit LS 6A im NAR;HAG.ZY5N2LS;Hager;ZY5N2LS;;;1;stk;Bestückungspaket APZ;;;ZY5N2LS;Allgemeine;230V AC;6A;;;;;;;;;3250613806651
+Hager ZZ45ZP6 RJ45-Buchse Cat.6A geschirmt für RfZ/APZ;HAG.ZZ45ZP6;Hager;ZZ45ZP6;;;1;stk;Zubehör APZ;;;ZZ45ZP6;Allgemeine;;;;;;;;;;;3250617851312
+Hager ZZ45DS500 Isolierschlauch für Datenleitung 500mm für RJ45-Module APZ/RfZ;HAG.ZZ45DS500;Hager;ZZ45DS500;;;1;stk;Zubehör APZ;;;ZZ45DS500;Allgemeine;;;;;;;;;;;3250617851343
+Hager ZY14AEHZ Bestückungspaket §14a EnWG für eHZ-Zählerplatz mit RfZ;HAG.ZY14AEHZ;Hager;ZY14AEHZ;;;1;stk;Bestückungspaket §14a EnWG;;;ZY14AEHZ;Allgemeine;230V AC;;;;;;;;;;3250610144473
+Hager ZY14A3P Bestückungspaket §14a EnWG für 3-Punkt-Zählerplatz;HAG.ZY14A3P;Hager;ZY14A3P;;;1;stk;Bestückungspaket §14a EnWG;;;ZY14A3P;Allgemeine;230V AC;;;;;;;;;;3250610144480
+Hager ZY1255LM Bestückungspaket Lastmanagement Wandler-Set 125/5A mit Zubehör;HAG.ZY1255LM;Hager;ZY1255LM;;;1;stk;Lastmanagement Wandler-Set;;;ZY1255LM;Allgemeine;230/400V AC;125A;;;;;;;;;3250617626972
+Hager ZY2505LM Bestückungspaket Lastmanagement Wandler-Set 250/5A mit Zubehör;HAG.ZY2505LM;Hager;ZY2505LM;;;1;stk;Lastmanagement Wandler-Set;;;ZY2505LM;Allgemeine;230/400V AC;250A;;;;;;;;;3250617626989
+Hager ZY4005LM Bestückungspaket Lastmanagement Wandler-Set 400/5A mit Zubehör;HAG.ZY4005LM;Hager;ZY4005LM;;;1;stk;Lastmanagement Wandler-Set;;;ZY4005LM;Allgemeine;230/400V AC;400A;;;;;;;;;3250617626996
+Hager XEM470 Energiemanagement Controller flow;HAG.XEM470;Hager;XEM470;;;1;stk;Energiemanager;;;XEM470;Allgemeine;230V AC;;;;;;;;;;
+Hager XEM510 Lastmanager für Ladestationen lokal bis 10 Ladepunkte;HAG.XEM510;Hager;XEM510;;;1;stk;Lastmanager;;;XEM510;Allgemeine;230V AC;;;;;;;;;;3250615600639
+Hager EC370 Energiezähler 3-phasig Wandlermessung 50-6000A;HAG.EC370;Hager;EC370;;;1;stk;Energiezähler;;;EC370;Allgemeine;230/400V AC;5A;;;;;;;;;3250612233700
+Hager witty one Wallbox 11kW 6,5m Typ 2 Kabel DC 6mA IP55;HAG.XVR111C;Hager;XVR111C;;;1;stk;Wallbox;;;witty one 11kW Kabel;Elektromobilität;400V AC;16A;;;;;;;;;3250610103470
+Hager witty one Wallbox 11kW Typ 2S Steckdose DC 6mA IP55;HAG.XVR111S;Hager;XVR111S;;;1;stk;Wallbox;;;witty one 11kW Steckdose;Elektromobilität;400V AC;16A;;;;;;;;;3250610103487
+Hager witty solar Wallbox 22kW Typ 2 Steckdose RFID Modbus TCP DC 6mA IP55;HAG.XEV1K22T2S;Hager;XEV1K22T2S;;;1;stk;Wallbox;;;witty solar 22kW;Elektromobilität;400V AC;32A;;;;;;;;;3250610010198
+Hager witty share Wallbox 22kW Typ 2 Steckdose OCPP RFID MID-Zähler IP55;HAG.XEV1R22T2ER;Hager;XEV1R22T2ER;;;1;stk;Wallbox;;;witty share 22kW;Elektromobilität;400V AC;32A;;;;;;;;;3250610010068
+Hager witty pro Wallbox 22kW Typ 2 Kabel OCPP Lastmanagement MID-Zähler;HAG.XVL122CLM;Hager;XVL122CLM;;;1;stk;Wallbox;;;witty pro 22kW Kabel;Elektromobilität;400V AC;32A;;;;;;;;;3250610094822
+Hager witty pro Wallbox 22kW Typ 2S Steckdose OCPP Lastmanagement MID-Zähler;HAG.XVL122SLM;Hager;XVL122SLM;;;1;stk;Wallbox;;;witty pro 22kW Steckdose;Elektromobilität;400V AC;32A;;;;;;;;;3250610087855
+Hager witty+ solar Wallbox 22kW Typ 2 Kabel MID-Zähler flow EMC;HAG.XVL122CFL;Hager;XVL122CFL;;;1;stk;Wallbox;;;witty+ solar 22kW;Elektromobilität;400V AC;32A;;;;;;;;;3250610087862
+Hager KH25C Hauptleitungsabzweigklemme univers Z 5-polig 2x25/2x16mm² 80A fingersicher;HAG.KH25C;Hager;KH25C;;;1;stk;Hauptleitungsabzweigklemme;;;KH25C;Klemmen;400V AC;80A;;;;;;;;;3250613780203
+Hager KJ01A Messingschienen-Verteilerblock 2-polig 90A Hutschiene;HAG.KJ01A;Hager;KJ01A;;;1;stk;Verteilerblock;;;KJ01A;Klemmen;400V AC;90A;;;;;;;;;3250613800208
+Hager KJ01B Messingschienen-Verteilerblock 4-polig 80A Hutschiene;HAG.KJ01B;Hager;KJ01B;;;1;stk;Verteilerblock;;;KJ01B;Klemmen;400V AC;80A;;;;;;;;;3250613800215
+Hager KJ01C Messingschienen-Verteilerblock 4-polig 125A Hutschiene;HAG.KJ01C;Hager;KJ01C;;;1;stk;Verteilerblock;;;KJ01C;Klemmen;400V AC;125A;;;;;;;;;3250613800222
+Hager KJ01D Messingschienen-Verteilerblock 4-polig 160A Hutschiene;HAG.KJ01D;Hager;KJ01D;;;1;stk;Verteilerblock;;;KJ01D;Klemmen;400V AC;160A;;;;;;;;;3250613800253
+Hager mini gamma GD102N Aufputz-Miniverteiler 1-reihig 2 PLE IP30;HAG.GD102N;Hager;GD102N;;;1;stk;Miniverteiler;;;GD102N;Mechanik;;;;;;;;;;;3250612843152
+Hager mini gamma GD104N Aufputz-Miniverteiler 1-reihig 4 PLE inkl. PE/N-Klemme IP30;HAG.GD104N;Hager;GD104N;;;1;stk;Miniverteiler;;;GD104N;Mechanik;;;;;;;;;;;3250612843169
+Hager mini gamma GD106N Aufputz-Miniverteiler 1-reihig 6 PLE inkl. PE/N-Klemme IP30;HAG.GD106N;Hager;GD106N;;;1;stk;Miniverteiler;;;GD106N;Mechanik;;;;;;;;;;;3250612843176
+Hager mini gamma GD108N Aufputz-Miniverteiler 1-reihig 8 PLE inkl. PE/N-Klemme IP30;HAG.GD108N;Hager;GD108N;;;1;stk;Miniverteiler;;;GD108N;Mechanik;;;;;;;;;;;3250612843275
+Hager mini gamma GD110N Aufputz-Miniverteiler 1-reihig 10 PLE inkl. PE/N-Klemme IP30;HAG.GD110N;Hager;GD110N;;;1;stk;Miniverteiler;;;GD110N;Mechanik;;;;;;;;;;;3250612843190
+Hager vector VE103L Aufputz-Feuchtraum-Kleinverteiler 1-reihig 3 PLE transparente Tür IP65;HAG.VE103L;Hager;VE103L;;;1;stk;Kleinverteiler;;;VE103L;Mechanik;;;;;111;175;93;;;;3250616451100
+Hager vector VE106L Aufputz-Feuchtraum-Kleinverteiler 1-reihig 6 PLE transparente Tür IP65;HAG.VE106L;Hager;VE106L;;;1;stk;Kleinverteiler;;;VE106L;Mechanik;;;;;165;190;113;;;;3250616452107
+Hager vector VE110L Aufputz-Feuchtraum-Kleinverteiler 1-reihig 10 PLE transparente Tür IP65;HAG.VE110L;Hager;VE110L;;;1;stk;Kleinverteiler;;;VE110L;Mechanik;;;;;237;210;114;;;;3250616453104
+Hager vector VE112L Aufputz-Feuchtraum-Kleinverteiler 1-reihig 12 PLE transparente Tür IP65;HAG.VE112L;Hager;VE112L;;;1;stk;Kleinverteiler;;;VE112L;Mechanik;;;;;310;302;151;;;;3250616454101
+Hager vector VE212L Aufputz-Feuchtraum-Kleinverteiler 2-reihig 24 PLE transparente Tür IP65;HAG.VE212L;Hager;VE212L;;;1;stk;Kleinverteiler;;;VE212L;Mechanik;;;;;310;427;151;;;;3250616455108
+Hager vector VE312L Aufputz-Feuchtraum-Kleinverteiler 3-reihig 36 PLE transparente Tür IP65;HAG.VE312L;Hager;VE312L;;;1;stk;Kleinverteiler;;;VE312L;Mechanik;;;;;310;552;151;;;;3250616456105
+Hager univers Z Zählerschrank Leerschrank 1-feldrig 1100x300x205mm IP44 SKII;HAG.ZB31S;Hager;ZB31S;;;1;stk;Zählerschrank;;;ZB31S;Mechanik;;;;;300;1100;205;;;;3250617620253
+Hager univers Z Zählerschrank Leerschrank 2-feldrig 1100x550x205mm IP44 SKII;HAG.ZB32S;Hager;ZB32S;;;1;stk;Zählerschrank;;;ZB32S;Mechanik;;;;;550;1100;205;;;;3250617620260
+Hager univers Z Zählerschrank Leerschrank 3-feldrig 1100x800x205mm IP44 SKII;HAG.ZB33S;Hager;ZB33S;;;1;stk;Zählerschrank;;;ZB33S;Mechanik;;;;;800;1100;205;;;;3250617620277
+Hager univers Z Zählerschrank Leerschrank 4-feldrig 1100x1050x205mm IP44 SKII;HAG.ZB34S;Hager;ZB34S;;;1;stk;Zählerschrank;;;ZB34S;Mechanik;;;;;1050;1100;205;;;;3250617620284
+Hager univers Z Zählerschrank Leerschrank 5-feldrig 1100x1300x205mm IP44 SKII;HAG.ZB35S;Hager;ZB35S;;;1;stk;Zählerschrank;;;ZB35S;Mechanik;;;;;1300;1100;205;;;;3250617620291
+Hager univers Z Zählerschrank Leerschrank 1-feldrig 1400x300x205mm IP44 SKII;HAG.ZB51S;Hager;ZB51S;;;1;stk;Zählerschrank;;;ZB51S;Mechanik;;;;;300;1400;205;;;;3250617620352
+Hager univers Z Zählerschrank Leerschrank 2-feldrig 1400x550x205mm IP44 SKII;HAG.ZB52S;Hager;ZB52S;;;1;stk;Zählerschrank;;;ZB52S;Mechanik;;;;;550;1400;205;;;;3250617620369
+Hager univers Z Zählerschrank Leerschrank 3-feldrig 1400x800x205mm IP44 SKII;HAG.ZB53S;Hager;ZB53S;;;1;stk;Zählerschrank;;;ZB53S;Mechanik;;;;;800;1400;205;;;;3250617620376
+Hager univers Z Zählerschrank Leerschrank 4-feldrig 1400x1050x205mm IP44 SKII;HAG.ZB54S;Hager;ZB54S;;;1;stk;Zählerschrank;;;ZB54S;Mechanik;;;;;1050;1400;205;;;;3250617620383
+Hager univers Z Zählerschrank Leerschrank 5-feldrig 1400x1300x205mm IP44 SKII;HAG.ZB55S;Hager;ZB55S;;;1;stk;Zählerschrank;;;ZB55S;Mechanik;;;;;1300;1400;205;;;;3250617620390
+Hager Volta Unterputz-Kleinverteiler 1-reihig 12PLE IP30 mit Tür;HAG.VU12NC;Hager;VU12NC;;;1;stk;Kleinverteiler UP;;;VU12NC;Mechanik;;;;;348;356;94.5;;;;3250616614239
+Hager Volta Unterputz-Kleinverteiler 2-reihig 24PLE IP30 mit Tür;HAG.VU24NC;Hager;VU24NC;;;1;stk;Kleinverteiler UP;;;VU24NC;Mechanik;;;;;348;505.5;94.5;;;;3250616614314
+Hager Volta Unterputz-Kleinverteiler 3-reihig 36PLE IP30 mit Tür;HAG.VU36NC;Hager;VU36NC;;;1;stk;Kleinverteiler UP;;;VU36NC;Mechanik;;;;;348;630.5;94.5;;;;3250616614420
+Hager Volta Unterputz-Kleinverteiler 4-reihig 48PLE IP30 mit Tür;HAG.VU48NC;Hager;VU48NC;;;1;stk;Kleinverteiler UP;;;VU48NC;Mechanik;;;;;348;755.5;94.5;;;;3250616614550
+Hager Volta Unterputz-Kleinverteiler 5-reihig 60PLE IP30 mit Tür;HAG.VU60NC;Hager;VU60NC;;;1;stk;Kleinverteiler UP;;;VU60NC;Mechanik;;;;;348;880.5;94.5;;;;3250616615700
+Hager Volta Aufputz-Kleinverteiler 1-reihig 12PLE IP30;HAG.VA12CN;Hager;VA12CN;;;1;stk;Kleinverteiler AP;;;VA12CN;Mechanik;;;;;305;245;96.5;;;;3250616411234
+Hager Volta Aufputz-Kleinverteiler 2-reihig 24PLE IP30;HAG.VA24CN;Hager;VA24CN;;;1;stk;Kleinverteiler AP;;;VA24CN;Mechanik;;;;;305;370;96.5;;;;3250616411241
+Hager Volta Aufputz-Kleinverteiler 3-reihig 36PLE IP30;HAG.VA36CN;Hager;VA36CN;;;1;stk;Kleinverteiler AP;;;VA36CN;Mechanik;;;;;305;515;96.5;;;;3250616411258
+Hager Volta Aufputz-Kleinverteiler 4-reihig 48PLE IP30;HAG.VA48CN;Hager;VA48CN;;;1;stk;Kleinverteiler AP;;;VA48CN;Mechanik;;;;;305;640;96.5;;;;3250616411265
+Hager CDS240D FI-Schutzschalter Typ A 2-polig 40A 30mA QuickConnect;HAG.CDS240D;Hager;CDS240D;;;1;stk;FI-Schalter;;;CDS240D;Schutzeinrichtungen;230V AC;40A;;;35;83;70;;;;3250611610830
+Hager CDS440D FI-Schutzschalter Typ A 4-polig 40A 30mA QuickConnect;HAG.CDS440D;Hager;CDS440D;;;1;stk;FI-Schalter;;;CDS440D;Schutzeinrichtungen;400V AC;40A;;;70;83;70;;;;3250611610861
+Hager CDS463D FI-Schutzschalter Typ A 4-polig 63A 30mA QuickConnect;HAG.CDS463D;Hager;CDS463D;;;1;stk;FI-Schalter;;;CDS463D;Schutzeinrichtungen;400V AC;63A;;;70;83;70;;;;3250611610878
+Hager CDA440D FI-Schutzschalter Typ A 4-polig 40A 30mA Schraubklemme;HAG.CDA440D;Hager;CDA440D;;;1;stk;FI-Schalter;;;CDA440D;Schutzeinrichtungen;400V AC;40A;;;70;83;70;;;;3250611610076
+Hager CDA463D FI-Schutzschalter Typ A 4-polig 63A 30mA Schraubklemme;HAG.CDA463D;Hager;CDA463D;;;1;stk;FI-Schalter;;;CDA463D;Schutzeinrichtungen;400V AC;63A;;;70;83;70;;;;3250611610083
+Hager CFA440D FI-Schutzschalter Typ A 4-polig 40A 300mA;HAG.CFA440D;Hager;CFA440D;;;1;stk;FI-Schalter;;;CFA440D;Schutzeinrichtungen;400V AC;40A;;;70;83;70;;;;3250611610199
+Hager CFA463D FI-Schutzschalter Typ A 4-polig 63A 300mA;HAG.CFA463D;Hager;CFA463D;;;1;stk;FI-Schalter;;;CFA463D;Schutzeinrichtungen;400V AC;63A;;;70;83;70;;;;3250611610205
+Hager ADS910D FI/LS-Schalter Typ A 1P+N B10 30mA 6kA QuickConnect;HAG.ADS910D;Hager;ADS910D;;;1;stk;FI/LS-Schalter;;;ADS910D;Schutzeinrichtungen;230V AC;10A;;;35;94;68;;;;3250611068129
+Hager ADS916D FI/LS-Schalter Typ A 1P+N B16 30mA 6kA QuickConnect;HAG.ADS916D;Hager;ADS916D;;;1;stk;FI/LS-Schalter;;;ADS916D;Schutzeinrichtungen;230V AC;16A;;;35;94;68;;;;3250611068143
+Hager ADS966D FI/LS-Schalter Typ A 1P+N C16 30mA 6kA QuickConnect;HAG.ADS966D;Hager;ADS966D;;;1;stk;FI/LS-Schalter;;;ADS966D;Schutzeinrichtungen;230V AC;16A;;;35;94;68;;;;3250611068228
+Hager ADA916D FI/LS-Schalter Typ A 1P+N B16 30mA 6kA;HAG.ADA916D;Hager;ADA916D;;;1;stk;FI/LS-Schalter;;;ADA916D;Schutzeinrichtungen;230V AC;16A;;;35;94;68;;;;3250611010647
+Hager ADA966D FI/LS-Schalter Typ A 1P+N C16 30mA 6kA;HAG.ADA966D;Hager;ADA966D;;;1;stk;FI/LS-Schalter;;;ADA966D;Schutzeinrichtungen;230V AC;16A;;;35;94;68;;;;3250611010739
+Hager SH363N Hauptschalter Kompaktschalter REG 3-polig 63A 2,5TE;HAG.SH363N;Hager;SH363N;;;1;stk;Hauptschalter REG;;;SH363N;Schutzeinrichtungen;400V AC;63A;;;43.75;77;65;;;;3250615589989
+Hager SBN332 Lasttrennschalter Ausschalter REG 3-polig 32A 2TE;HAG.SBN332;Hager;SBN332;;;1;stk;Hauptschalter REG;;;SBN332;Schutzeinrichtungen;400V AC;32A;;;35;83;68;;;;3250615510143
+Hager SBN363 Lasttrennschalter Ausschalter REG 3-polig 63A 3TE;HAG.SBN363;Hager;SBN363;;;1;stk;Hauptschalter REG;;;SBN363;Schutzeinrichtungen;400V AC;63A;;;52.5;83;68;;;;3250615510228
+Hager SBN380 Lasttrennschalter Ausschalter REG 3-polig 80A 3TE;HAG.SBN380;Hager;SBN380;;;1;stk;Hauptschalter REG;;;SBN380;Schutzeinrichtungen;400V AC;80A;;;52.5;83;68;;;;3250615510266
+Hager SBN390 Lasttrennschalter Ausschalter REG 3-polig 100A 3TE;HAG.SBN390;Hager;SBN390;;;1;stk;Hauptschalter REG;;;SBN390;Schutzeinrichtungen;400V AC;100A;;;52.5;83;68;;;;3250615510303
+Hager SBN399 Lasttrennschalter Ausschalter REG 3-polig 125A 3TE;HAG.SBN399;Hager;SBN399;;;1;stk;Hauptschalter REG;;;SBN399;Schutzeinrichtungen;400V AC;125A;;;52.5;83;68;;;;3250615510341
+Hager SBN463 Lasttrennschalter Ausschalter REG 4-polig 63A 4TE;HAG.SBN463;Hager;SBN463;;;1;stk;Hauptschalter REG;;;SBN463;Schutzeinrichtungen;400V AC;63A;;;70;83;69;;;;3250615510235
+Hager SBN499 Lasttrennschalter Ausschalter REG 4-polig 125A 4TE;HAG.SBN499;Hager;SBN499;;;1;stk;Hauptschalter REG;;;SBN499;Schutzeinrichtungen;400V AC;125A;;;70;83;69;;;;3250615510037
+Hager h3 x160 Kompaktleistungsschalter 3-polig 100A 18kA;HAG.HDA100Z;Hager;HDA100Z;;;1;stk;Leistungsschalter;;;HDA100Z;Schutzeinrichtungen;400V AC;100A;;;75;130;68;;;;3250613136123
+Hager h3 x160 Kompaktleistungsschalter 3-polig 160A 18kA;HAG.HDA160Z;Hager;HDA160Z;;;1;stk;Leistungsschalter;;;HDA160Z;Schutzeinrichtungen;400V AC;160A;;;75;130;68;;;;3250613136147
+Hager h3 x250 Kompaktleistungsschalter 3-polig 250A 40kA;HAG.HNA250H;Hager;HNA250H;;;1;stk;Leistungsschalter;;;HNA250H;Schutzeinrichtungen;400V AC;250A;;;105;165;68;;;;
+Leitungsschutzschalter MBS106, 6A, 1p, B, 6kA, QuickConnect;HAG.MBS106;Hager;MBS106;;Hager;1;stk;;;;MBS106;Schutzeinrichtungen;230/400 V;6 A;;;17,5;83;70;;;;3250614314704
+Leitungsschutzschalter MBS110, 10A, 1p, B, 6kA, QuickConnect;HAG.MBS110;Hager;MBS110;;Hager;1;stk;;;;MBS110;Schutzeinrichtungen;230/400 V;10 A;;;17,5;83;70;;;;3250614314711
+Leitungsschutzschalter MBS113, 13A, 1p, B, 6kA, QuickConnect;HAG.MBS113;Hager;MBS113;;Hager;1;stk;;;;MBS113;Schutzeinrichtungen;230/400 V;13 A;;;17,5;83;70;;;;3250614314728
+Leitungsschutzschalter MBS116, 16A, 1p, B, 6kA, QuickConnect;HAG.MBS116;Hager;MBS116;;Hager;1;stk;;;;MBS116;Schutzeinrichtungen;230/400 V;16 A;;;17,5;83;70;;;;3250614314735
+Leitungsschutzschalter MBS120, 20A, 1p, B, 6kA, QuickConnect;HAG.MBS120;Hager;MBS120;;Hager;1;stk;;;;MBS120;Schutzeinrichtungen;230/400 V;20 A;;;17,5;83;70;;;;3250614314742
+Leitungsschutzschalter MBS125, 25A, 1p, B, 6kA, QuickConnect;HAG.MBS125;Hager;MBS125;;Hager;1;stk;;;;MBS125;Schutzeinrichtungen;230/400 V;25 A;;;17,5;83;70;;;;3250614314759
+Leitungsschutzschalter MBS132, 32A, 1p, B, 6kA, QuickConnect;HAG.MBS132;Hager;MBS132;;Hager;1;stk;;;;MBS132;Schutzeinrichtungen;230/400 V;32 A;;;17,5;83;70;;;;3250614314766
+Leitungsschutzschalter MCS106, 6A, 1p, C, 6kA, QuickConnect;HAG.MCS106;Hager;MCS106;;Hager;1;stk;;;;MCS106;Schutzeinrichtungen;230/400 V;6 A;;;17,5;83;70;;;;3250614315152
+Leitungsschutzschalter MCS110, 10A, 1p, C, 6kA, QuickConnect;HAG.MCS110;Hager;MCS110;;Hager;1;stk;;;;MCS110;Schutzeinrichtungen;230/400 V;10 A;;;17,5;83;70;;;;3250614315169
+Leitungsschutzschalter MCS116, 16A, 1p, C, 6kA, QuickConnect;HAG.MCS116;Hager;MCS116;;Hager;1;stk;;;;MCS116;Schutzeinrichtungen;230/400 V;16 A;;;17,5;83;70;;;;3250614315183
+Leitungsschutzschalter MCS120, 20A, 1p, C, 6kA, QuickConnect;HAG.MCS120;Hager;MCS120;;Hager;1;stk;;;;MCS120;Schutzeinrichtungen;230/400 V;20 A;;;17,5;83;70;;;;3250614315190
+Leitungsschutzschalter MCS125, 25A, 1p, C, 6kA, QuickConnect;HAG.MCS125;Hager;MCS125;;Hager;1;stk;;;;MCS125;Schutzeinrichtungen;230/400 V;25 A;;;17,5;83;70;;;;3250614315206
+Leitungsschutzschalter MCS132, 32A, 1p, C, 6kA, QuickConnect;HAG.MCS132;Hager;MCS132;;Hager;1;stk;;;;MCS132;Schutzeinrichtungen;230/400 V;32 A;;;17,5;83;70;;;;3250614315213
+Leitungsschutzschalter MBS316, 16A, 3p, B, 6kA, QuickConnect;HAG.MBS316;Hager;MBS316;;Hager;1;stk;;;;MBS316;Schutzeinrichtungen;400 V;16 A;;;52,5;83;70;;;;3250614314889
+Leitungsschutzschalter MBS320, 20A, 3p, B, 6kA, QuickConnect;HAG.MBS320;Hager;MBS320;;Hager;1;stk;;;;MBS320;Schutzeinrichtungen;400 V;20 A;;;52,5;83;70;;;;3250614314896
+Leitungsschutzschalter MBS325, 25A, 3p, B, 6kA, QuickConnect;HAG.MBS325;Hager;MBS325;;Hager;1;stk;;;;MBS325;Schutzeinrichtungen;400 V;25 A;;;52,5;83;70;;;;3250614314902
+Leitungsschutzschalter MBS332, 32A, 3p, B, 6kA, QuickConnect;HAG.MBS332;Hager;MBS332;;Hager;1;stk;;;;MBS332;Schutzeinrichtungen;400 V;32 A;;;52,5;83;70;;;;3250614314919
+Leitungsschutzschalter MCS310, 10A, 3p, C, 6kA, QuickConnect;HAG.MCS310;Hager;MCS310;;Hager;1;stk;;;;MCS310;Schutzeinrichtungen;400 V;10 A;;;52,5;83;70;;;;3250614315312
+Leitungsschutzschalter MCS316, 16A, 3p, C, 6kA, QuickConnect;HAG.MCS316;Hager;MCS316;;Hager;1;stk;;;;MCS316;Schutzeinrichtungen;400 V;16 A;;;52,5;83;70;;;;3250614315336
+Leitungsschutzschalter MCS320, 20A, 3p, C, 6kA, QuickConnect;HAG.MCS320;Hager;MCS320;;Hager;1;stk;;;;MCS320;Schutzeinrichtungen;400 V;20 A;;;52,5;83;70;;;;3250614315343
+Leitungsschutzschalter MCS325, 25A, 3p, C, 6kA, QuickConnect;HAG.MCS325;Hager;MCS325;;Hager;1;stk;;;;MCS325;Schutzeinrichtungen;400 V;25 A;;;52,5;83;70;;;;3250614315350
+Leitungsschutzschalter MCS332, 32A, 3p, C, 6kA, QuickConnect;HAG.MCS332;Hager;MCS332;;Hager;1;stk;;;;MCS332;Schutzeinrichtungen;400 V;32 A;;;52,5;83;70;;;;3250614315367
+Leitungsschutzschalter MCS340, 40A, 3p, C, 6kA, QuickConnect;HAG.MCS340;Hager;MCS340;;Hager;1;stk;;;;MCS340;Schutzeinrichtungen;400 V;40 A;;;52,5;83;70;;;;3250614315374
+Leitungsschutzschalter MCS350, 50A, 3p, C, 6kA, QuickConnect;HAG.MCS350;Hager;MCS350;;Hager;1;stk;;;;MCS350;Schutzeinrichtungen;400 V;50 A;;;52,5;83;70;;;;3250614315381
+Leitungsschutzschalter MCS363, 63A, 3p, C, 6kA, QuickConnect;HAG.MCS363;Hager;MCS363;;Hager;1;stk;;;;MCS363;Schutzeinrichtungen;400 V;63 A;;;52,5;83;70;;;;3250614315398
+Hager LT0050 NH-Sicherungslasttrennschalter NH000 3-polig 100A Hutschiene;HAG.LT0050;Hager;LT0050;;;1;stk;NH-Lasttrennschalter;;;LT0050;Schutzeinrichtungen;690V AC;100A;;;89;150;85;;;;3250614200595
+Hager LT050 NH-Sicherungslasttrennschalter NH00 3-polig 160A Hutschiene/Montageplatte;HAG.LT050;Hager;LT050;;;1;stk;NH-Lasttrennschalter;;;LT050;Schutzeinrichtungen;690V AC;160A;;;106;194;92;;;;3250614200502
+Hager LT058 NH-Sicherungslasttrennschalter NH00 3-polig 160A 60mm Sammelschiene;HAG.LT058;Hager;LT058;;;1;stk;NH-Lasttrennschalter;;;LT058;Schutzeinrichtungen;690V AC;160A;;;106;194;110;;;;3250614200588
+Hager LT150 NH-Sicherungslasttrennschalter NH1 3-polig 250A Montageplatte M10;HAG.LT150;Hager;LT150;;;1;stk;NH-Lasttrennschalter;;;LT150;Schutzeinrichtungen;690V AC;250A;;;184;298;120;;;;3250614201509
+Hager LT153 NH-Sicherungslasttrennschalter NH1 3-polig 250A 60mm Sammelschiene;HAG.LT153;Hager;LT153;;;1;stk;NH-Lasttrennschalter;;;LT153;Schutzeinrichtungen;690V AC;250A;;;184;298;135;;;;3250614201530
+Hager LT250 NH-Sicherungslasttrennschalter NH2 3-polig 400A Montageplatte M10;HAG.LT250;Hager;LT250;;;1;stk;NH-Lasttrennschalter;;;LT250;Schutzeinrichtungen;690V AC;400A;;;210;298;130;;;;3250614202506
+Hager LT253 NH-Sicherungslasttrennschalter NH2 3-polig 400A 60mm Sammelschiene;HAG.LT253;Hager;LT253;;;1;stk;NH-Lasttrennschalter;;;LT253;Schutzeinrichtungen;690V AC;400A;;;210;298;145;;;;3250614202537
+Hager LT350 NH-Sicherungslasttrennschalter NH3 3-polig 630A Montageplatte M10;HAG.LT350;Hager;LT350;;;1;stk;NH-Lasttrennschalter;;;LT350;Schutzeinrichtungen;690V AC;630A;;;250;298;140;;;;3250614203503
+Hager L71M D02 Sicherungslasttrennschalter REG 1-polig 63A Hutschiene;HAG.L71M;Hager;L71M;;;1;stk;D02-Lasttrennschalter;;;L71M;Schutzeinrichtungen;230V AC;63A;;;27;88;70;;;;3250610740569
+Hager L73M D02 Sicherungslasttrennschalter REG 3-polig 63A Hutschiene;HAG.L73M;Hager;L73M;;;1;stk;D02-Lasttrennschalter;;;L73M;Schutzeinrichtungen;400V AC;63A;;;81;88;70;;;;3250610740583
+Hager LD043 D02 Neozed Sicherungssockel REG 1-polig 63A Hutschiene;HAG.LD043;Hager;LD043;;;1;stk;D02-Sicherungssockel;;;LD043;Schutzeinrichtungen;230V AC;63A;;;27;80;65;;;;3250614040030
+Hager LD046 D02 Neozed Sicherungssockel REG 3-polig 63A Hutschiene;HAG.LD046;Hager;LD046;;;1;stk;D02-Sicherungssockel;;;LD046;Schutzeinrichtungen;400V AC;63A;;;81;80;65;;;;3250614040047
+Hager LE1863 Neozed D02 Sicherungseinsatz gG 63A 400V AC;HAG.LE1863;Hager;LE1863;;;1;stk;D02-Sicherungseinsatz;;;LE1863;Schutzeinrichtungen;400V AC;63A;;;;;;;;;3250614124099
+SLS-Schalter HTS325E, 25A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS325E;Hager;HTS325E;;Hager;1;stk;;;;HTS325E;Schutzeinrichtungen;400 V;25 A;;;81;154;113;;;;3250613303112
+SLS-Schalter HTS335E, 35A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS335E;Hager;HTS335E;;Hager;1;stk;;;;HTS335E;Schutzeinrichtungen;400 V;35 A;;;81;154;113;;;;3250613303136
+SLS-Schalter HTS340E, 40A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS340E;Hager;HTS340E;;Hager;1;stk;;;;HTS340E;Schutzeinrichtungen;400 V;40 A;;;81;154;113;;;;3250613303143
+SLS-Schalter HTS350E, 50A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS350E;Hager;HTS350E;;Hager;1;stk;;;;HTS350E;Schutzeinrichtungen;400 V;50 A;;;81;154;113;;;;3250613303150
+SLS-Schalter HTS363E, 63A, 3p, E, 25kA, 40mm Sammelschiene;HAG.HTS363E;Hager;HTS363E;;Hager;1;stk;;;;HTS363E;Schutzeinrichtungen;400 V;63 A;;;81;154;113;;;;3250613303167
+SLS-Schalter HTN335E, 35A, 3p, E, 25kA, Hutschiene;HAG.HTN335E;Hager;HTN335E;;Hager;1;stk;;;;HTN335E;Schutzeinrichtungen;400 V;35 A;;;81;110;92;;;;3250613303334
+SLS-Schalter HTN350E, 50A, 3p, E, 25kA, Hutschiene;HAG.HTN350E;Hager;HTN350E;;Hager;1;stk;;;;HTN350E;Schutzeinrichtungen;400 V;50 A;;;81;110;92;;;;3250613303358
+SLS-Schalter HTN363E, 63A, 3p, E, 25kA, Hutschiene;HAG.HTN363E;Hager;HTN363E;;Hager;1;stk;;;;HTN363E;Schutzeinrichtungen;400 V;63 A;;;81;110;92;;;;3250613303365

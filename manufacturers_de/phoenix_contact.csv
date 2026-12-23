@@ -1,0 +1,167 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+2-Leiter-Durchgangsklemme PT 1,5/S, 1,5 mm², grau;PXC.3208100;Phoenix Contact;3208100;;Phoenix Contact;1;stk;;;;PT 1,5/S;Klemmen;500 V;17,5 A;;;3,5;45;32;;;;4046356564410
+2-Leiter-Durchgangsklemme PT 1,5/S BU, 1,5 mm², blau;PXC.3208126;Phoenix Contact;3208126;;Phoenix Contact;1;stk;;;;PT 1,5/S BU;Klemmen;500 V;17,5 A;;;3,5;45;32;;;;4046356564427
+2-Leiter-Schutzleiterklemme PT 1,5/S-PE, 1,5 mm², grün-gelb;PXC.3208139;Phoenix Contact;3208139;;Phoenix Contact;1;stk;;;;PT 1,5/S-PE;Klemmen;;;;;3,5;45;32;;;;4046356564434
+3-Leiter-Durchgangsklemme PT 1,5/S-TWIN, 1,5 mm², grau;PXC.3208155;Phoenix Contact;3208155;;Phoenix Contact;1;stk;;;;PT 1,5/S-TWIN;Klemmen;500 V;17,5 A;;;3,5;54;32;;;;4046356564342
+3-Leiter-Durchgangsklemme PT 1,5/S-TWIN BU, 1,5 mm², blau;PXC.3208168;Phoenix Contact;3208168;;Phoenix Contact;1;stk;;;;PT 1,5/S-TWIN BU;Klemmen;500 V;17,5 A;;;3,5;54;32;;;;4046356564335
+3-Leiter-Schutzleiterklemme PT 1,5/S-TWIN-PE, 1,5 mm², grün-gelb;PXC.3208171;Phoenix Contact;3208171;;Phoenix Contact;1;stk;;;;PT 1,5/S-TWIN-PE;Klemmen;;;;;3,5;54;32;;;;4046356564359
+4-Leiter-Durchgangsklemme PT 1,5/S-QUATTRO, 1,5 mm², grau;PXC.3208197;Phoenix Contact;3208197;;Phoenix Contact;1;stk;;;;PT 1,5/S-QUATTRO;Klemmen;500 V;17,5 A;;;3,5;63,2;32;;;;4046356564328
+4-Leiter-Durchgangsklemme PT 1,5/S-QUATTRO BU, 1,5 mm², blau;PXC.3208208;Phoenix Contact;3208208;;Phoenix Contact;1;stk;;;;PT 1,5/S-QUATTRO BU;Klemmen;500 V;17,5 A;;;3,5;63,2;32;;;;4046356564311
+4-Leiter-Schutzleiterklemme PT 1,5/S-QUATTRO-PE, 1,5 mm², grün-gelb;PXC.3208333;Phoenix Contact;3208333;;Phoenix Contact;1;stk;;;;PT 1,5/S-QUATTRO-PE;Klemmen;;;;;3,5;63,2;32;;;;4046356564304
+2-Leiter-Durchgangsklemme PT 2,5, 2,5 mm², grau;PXC.3209510;Phoenix Contact;3209510;;Phoenix Contact;1;stk;;;;PT 2,5;Klemmen;800 V;24 A;;;5,2;48,6;36,5;;;;4046356329781
+2-Leiter-Durchgangsklemme PT 2,5 BU, 2,5 mm², blau;PXC.3209523;Phoenix Contact;3209523;;Phoenix Contact;1;stk;;;;PT 2,5 BU;Klemmen;800 V;24 A;;;5,2;48,6;36,5;;;;4046356329798
+2-Leiter-Schutzleiterklemme PT 2,5-PE, 2,5 mm², grün-gelb;PXC.3209536;Phoenix Contact;3209536;;Phoenix Contact;1;stk;;;;PT 2,5-PE;Klemmen;;;;;5,2;48,6;36,5;;;;4046356329804
+3-Leiter-Durchgangsklemme PT 2,5-TWIN, 2,5 mm², grau;PXC.3209549;Phoenix Contact;3209549;;Phoenix Contact;1;stk;;;;PT 2,5-TWIN;Klemmen;800 V;24 A;;;5,2;60,5;36,5;;;;4046356329811
+3-Leiter-Durchgangsklemme PT 2,5-TWIN BU, 2,5 mm², blau;PXC.3209552;Phoenix Contact;3209552;;Phoenix Contact;1;stk;;;;PT 2,5-TWIN BU;Klemmen;800 V;24 A;;;5,2;60,5;36,5;;;;4046356329828
+3-Leiter-Schutzleiterklemme PT 2,5-TWIN-PE, 2,5 mm², grün-gelb;PXC.3209565;Phoenix Contact;3209565;;Phoenix Contact;1;stk;;;;PT 2,5-TWIN-PE;Klemmen;;;;;5,2;60,5;36,5;;;;4046356329835
+4-Leiter-Durchgangsklemme PT 2,5-QUATTRO, 2,5 mm², grau;PXC.3209578;Phoenix Contact;3209578;;Phoenix Contact;1;stk;;;;PT 2,5-QUATTRO;Klemmen;800 V;24 A;;;5,2;72,2;36,5;;;;4046356329859
+4-Leiter-Durchgangsklemme PT 2,5-QUATTRO BU, 2,5 mm², blau;PXC.3209581;Phoenix Contact;3209581;;Phoenix Contact;1;stk;;;;PT 2,5-QUATTRO BU;Klemmen;800 V;24 A;;;5,2;72,2;36,5;;;;4046356329866
+4-Leiter-Schutzleiterklemme PT 2,5-QUATTRO-PE, 2,5 mm², grün-gelb;PXC.3209594;Phoenix Contact;3209594;;Phoenix Contact;1;stk;;;;PT 2,5-QUATTRO-PE;Klemmen;;;;;5,2;72,2;36,5;;;;4046356329842
+2-Leiter-Durchgangsklemme PT 4, 4 mm², grau;PXC.3211757;Phoenix Contact;3211757;;Phoenix Contact;1;stk;;;;PT 4;Klemmen;800 V;32 A;;;6,2;56;36,5;;;;4046356482592
+2-Leiter-Durchgangsklemme PT 4 BU, 4 mm², blau;PXC.3211760;Phoenix Contact;3211760;;Phoenix Contact;1;stk;;;;PT 4 BU;Klemmen;800 V;32 A;;;6,2;56;36,5;;;;4046356482608
+2-Leiter-Schutzleiterklemme PT 4-PE, 4 mm², grün-gelb;PXC.3211766;Phoenix Contact;3211766;;Phoenix Contact;1;stk;;;;PT 4-PE;Klemmen;;;;;6,2;56;36,5;;;;4046356482615
+3-Leiter-Durchgangsklemme PT 4-TWIN, 4 mm², grau;PXC.3211771;Phoenix Contact;3211771;;Phoenix Contact;1;stk;;;;PT 4-TWIN;Klemmen;800 V;32 A;;;6,2;66,5;36,5;;;;4046356482639
+3-Leiter-Durchgangsklemme PT 4-TWIN BU, 4 mm², blau;PXC.3211775;Phoenix Contact;3211775;;Phoenix Contact;1;stk;;;;PT 4-TWIN BU;Klemmen;800 V;32 A;;;6,2;66,5;36,5;;;;4046356482646
+3-Leiter-Schutzleiterklemme PT 4-TWIN-PE, 4 mm², grün-gelb;PXC.3211780;Phoenix Contact;3211780;;Phoenix Contact;1;stk;;;;PT 4-TWIN-PE;Klemmen;;;;;6,2;66,5;36,5;;;;4046356482622
+4-Leiter-Durchgangsklemme PT 4-QUATTRO, 4 mm², grau;PXC.3211797;Phoenix Contact;3211797;;Phoenix Contact;1;stk;;;;PT 4-QUATTRO;Klemmen;800 V;32 A;;;6,2;77;36,5;;;;4046356482660
+4-Leiter-Durchgangsklemme PT 4-QUATTRO BU, 4 mm², blau;PXC.3211802;Phoenix Contact;3211802;;Phoenix Contact;1;stk;;;;PT 4-QUATTRO BU;Klemmen;800 V;32 A;;;6,2;77;36,5;;;;4046356482677
+4-Leiter-Schutzleiterklemme PT 4-QUATTRO-PE, 4 mm², grün-gelb;PXC.3211809;Phoenix Contact;3211809;;Phoenix Contact;1;stk;;;;PT 4-QUATTRO-PE;Klemmen;;;;;6,2;77;36,5;;;;4046356482653
+2-Leiter-Durchgangsklemme PT 6, 6 mm², grau;PXC.3211813;Phoenix Contact;3211813;;Phoenix Contact;1;stk;;;;PT 6;Klemmen;1000 V;41 A;;;8,2;57,7;43,5;;;;4046356494656
+2-Leiter-Durchgangsklemme PT 6 BU, 6 mm², blau;PXC.3211819;Phoenix Contact;3211819;;Phoenix Contact;1;stk;;;;PT 6 BU;Klemmen;1000 V;41 A;;;8,2;57,7;43,5;;;;4046356494663
+2-Leiter-Schutzleiterklemme PT 6-PE, 6 mm², grün-gelb;PXC.3211822;Phoenix Contact;3211822;;Phoenix Contact;1;stk;;;;PT 6-PE;Klemmen;;;;;8,2;57,7;43,5;;;;4046356494779
+3-Leiter-Durchgangsklemme PT 6-TWIN, 6 mm², grau;PXC.3211929;Phoenix Contact;3211929;;Phoenix Contact;1;stk;;;;PT 6-TWIN;Klemmen;1000 V;41 A;;;8,2;74,2;43,5;;;;4046356495950
+3-Leiter-Durchgangsklemme PT 6-TWIN BU, 6 mm², blau;PXC.3211485;Phoenix Contact;3211485;;Phoenix Contact;1;stk;;;;PT 6-TWIN BU;Klemmen;1000 V;41 A;;;8,2;74,2;43,5;;;;4046356495967
+3-Leiter-Schutzleiterklemme PT 6-TWIN-PE, 6 mm², grün-gelb;PXC.3211498;Phoenix Contact;3211498;;Phoenix Contact;1;stk;;;;PT 6-TWIN-PE;Klemmen;;;;;8,2;74,2;43,5;;;;4046356496070
+2-Leiter-Durchgangsklemme PT 10, 10 mm², grau;PXC.3212120;Phoenix Contact;3212120;;Phoenix Contact;1;stk;;;;PT 10;Klemmen;1000 V;57 A;;;10,2;67,7;50,5;;;;4046356494816
+2-Leiter-Durchgangsklemme PT 10 BU, 10 mm², blau;PXC.3212123;Phoenix Contact;3212123;;Phoenix Contact;1;stk;;;;PT 10 BU;Klemmen;1000 V;57 A;;;10,2;67,7;50,5;;;;4046356494809
+2-Leiter-Schutzleiterklemme PT 10-PE, 10 mm², grün-gelb;PXC.3212131;Phoenix Contact;3212131;;Phoenix Contact;1;stk;;;;PT 10-PE;Klemmen;;;;;10,2;67,7;50,5;;;;4046356494793
+2-Leiter-Durchgangsklemme PT 16 N, 16 mm², grau;PXC.3212138;Phoenix Contact;3212138;;Phoenix Contact;1;stk;;;;PT 16 N;Klemmen;1000 V;76 A;;;12,2;75,4;52,6;;;;4046356494823
+2-Leiter-Durchgangsklemme PT 16 N BU, 16 mm², blau;PXC.3212142;Phoenix Contact;3212142;;Phoenix Contact;1;stk;;;;PT 16 N BU;Klemmen;1000 V;76 A;;;12,2;75,4;52,6;;;;4046356494830
+2-Leiter-Schutzleiterklemme PT 16 N-PE, 16 mm², grün-gelb;PXC.3212147;Phoenix Contact;3212147;;Phoenix Contact;1;stk;;;;PT 16 N-PE;Klemmen;;;;;12,2;75,4;52,6;;;;4046356494847
+Doppelstock-Durchgangsklemme PTTB 2,5, 2,5 mm², grau;PXC.3210567;Phoenix Contact;3210567;;Phoenix Contact;1;stk;;;;PTTB 2,5;Klemmen;500 V;22 A;;;5,2;68;47,5;;;;4046356418980
+Doppelstock-Durchgangsklemme PTTB 2,5 BU, 2,5 mm², blau;PXC.3210570;Phoenix Contact;3210570;;Phoenix Contact;1;stk;;;;PTTB 2,5 BU;Klemmen;500 V;22 A;;;5,2;68;47,5;;;;4046356418997
+Doppelstock-Schutzleiterklemme PTTB 2,5-PE, 2,5 mm², grün-gelb;PXC.3210596;Phoenix Contact;3210596;;Phoenix Contact;1;stk;;;;PTTB 2,5-PE;Klemmen;;;;;5,2;68;47,5;;;;4046356419017
+Dreistock-Durchgangsklemme PT 2,5-3L, 2,5 mm², grau;PXC.3210499;Phoenix Contact;3210499;;Phoenix Contact;1;stk;;;;PT 2,5-3L;Klemmen;500 V;20 A;;;5,2;102;58;;;;4046356422574
+Dreistock-Schutzleiterklemme PT 2,5-3PE, 2,5 mm², grün-gelb;PXC.3210525;Phoenix Contact;3210525;;Phoenix Contact;1;stk;;;;PT 2,5-3PE;Klemmen;;;;;5,2;102;58;;;;4046356422604
+2-Leiter-Sicherungsklemme für G-Sicherung 5x20 mm PT 4-HESI (5X20), 4 mm², schwarz;PXC.3211861;Phoenix Contact;3211861;;Phoenix Contact;1;stk;;;;PT 4-HESI (5X20);Klemmen;500 V;6,3 A;;;6,2;56;62,5;;;;4046356482516
+2-Leiter-Sicherungsklemme für Flachsicherungen PT 4-FSI/F, 4 mm², schwarz;PXC.3208943;Phoenix Contact;3208943;;Phoenix Contact;1;stk;;;;PT 4-FSI/F;Klemmen;400 V;30 A;;;6,2;56;36,5;;;;4046356498777
+2-Leiter-Trennklemme (steckbare Trennzone) PT 2,5-TG, 2,5 mm², grau;PXC.3210185;Phoenix Contact;3210185;;Phoenix Contact;1;stk;;;;PT 2,5-TG;Klemmen;400 V;20 A;;;5,2;62;36,5;;;;4046356333566
+2-Leiter-Messertrennklemme PT 2,5-MT, 2,5 mm², grau;PXC.3210156;Phoenix Contact;3210156;;Phoenix Contact;1;stk;;;;PT 2,5-MT;Klemmen;400 V;20 A;;;5,2;62;36,5;;;;4046356333597
+3-Leiter-Messertrennklemme PT 2,5-TWIN-MT, 2,5 mm², grau;PXC.3210169;Phoenix Contact;3210169;;Phoenix Contact;1;stk;;;;PT 2,5-TWIN-MT;Klemmen;400 V;20 A;;;5,2;74;36,5;;;;4046356333603
+4-Leiter-Messertrennklemme PT 2,5-QUATTRO-MT, 2,5 mm², grau;PXC.3210172;Phoenix Contact;3210172;;Phoenix Contact;1;stk;;;;PT 2,5-QUATTRO-MT;Klemmen;400 V;20 A;;;5,2;84;36,5;;;;4046356333610
+2-Leiter-Messertrennklemme PT 4-MT, 4 mm², grau;PXC.3211933;Phoenix Contact;3211933;;Phoenix Contact;1;stk;;;;PT 4-MT;Klemmen;500 V;20 A;;;6,2;61,5;36,5;;;;4046356482554
+2-Leiter-Messertrennklemme PT 6-MT, 6 mm², grau;PXC.3212160;Phoenix Contact;3212160;;Phoenix Contact;1;stk;;;;PT 6-MT;Klemmen;500 V;30 A;;;8,2;74,1;43,5;;;;4055626390598
+Abschlussdeckel D-PT 1,5/S (2-Leiter), 2,2 mm, grau;PXC.3208142;Phoenix Contact;3208142;;Phoenix Contact;1;stk;;;;D-PT 1,5/S;Klemmen;;;;;2,2;45;24,3;;;;4046356564397
+Abschlussdeckel D-ST 2,5 (für PT 2,5, 2-Leiter), 2,2 mm, grau;PXC.3030417;Phoenix Contact;3030417;;Phoenix Contact;1;stk;;;;D-ST 2,5;Klemmen;;;;;2,2;48,6;29,1;;;;4017918188047
+Abschlussdeckel D-ST 2,5-TWIN (für PT 2,5-TWIN, 3-Leiter), 2,2 mm, grau;PXC.3030488;Phoenix Contact;3030488;;Phoenix Contact;1;stk;;;;D-ST 2,5-TWIN;Klemmen;;;;;2,2;60,5;29,1;;;;4017918187996
+Abschlussdeckel D-ST 2,5-QUATTRO (für PT 2,5-QUATTRO, 4-Leiter), 2,2 mm, grau;PXC.3030514;Phoenix Contact;3030514;;Phoenix Contact;1;stk;;;;D-ST 2,5-QUATTRO;Klemmen;;;;;2,2;72,2;29,1;;;;4017918187972
+Abschlussdeckel D-ST 4 (für PT 4, 2-Leiter), 2,2 mm, grau;PXC.3030420;Phoenix Contact;3030420;;Phoenix Contact;1;stk;;;;D-ST 4;Klemmen;;;;;2,2;56;29,1;;;;4017918188030
+Abschlussdeckel D-PT 6 (2-Leiter), 2,2 mm, grau;PXC.3212044;Phoenix Contact;3212044;;Phoenix Contact;1;stk;;;;D-PT 6;Klemmen;;;;;2,2;57,7;36;;;;4046356494786
+Abschlussdeckel D-PT 10 (2-Leiter), 2,2 mm, grau;PXC.3212057;Phoenix Contact;3212057;;Phoenix Contact;1;stk;;;;D-PT 10;Klemmen;;;;;2,2;67,7;42,6;;;;4046356703772
+Abschlussdeckel D-PT 16 N (2-Leiter), 2,2 mm, grau;PXC.3212060;Phoenix Contact;3212060;;Phoenix Contact;1;stk;;;;D-PT 16 N;Klemmen;;;;;2,2;75,4;44,6;;;;4046356494854
+Abschlussdeckel D-PTTB 2,5 (für Doppelstockklemmen), 2,2 mm, grau;PXC.3211634;Phoenix Contact;3211634;;Phoenix Contact;1;stk;;;;D-PTTB 2,5;Klemmen;;;;;2,2;68;39,6;;;;4046356428378
+Abschlussdeckel D-PTI/3 (für Installationsetagenklemmen), 2,2 mm, grau;PXC.3213975;Phoenix Contact;3213975;;Phoenix Contact;1;stk;;;;D-PTI/3;Klemmen;;;;;2,2;101;48,2;;;;4046356609838
+Steckbrücke 2-polig FBS 2-3,5 (Raster 3,5 mm), rot;PXC.3213014;Phoenix Contact;3213014;;Phoenix Contact;1;stk;;;;FBS 2-3,5;Klemmen;500 V;17,5 A;;;;;;;;;4046356549219
+Steckbrücke 2-polig FBS 2-5 (Raster 5,2 mm), rot;PXC.3030161;Phoenix Contact;3030161;;Phoenix Contact;1;stk;;;;FBS 2-5;Klemmen;800 V;24 A;;;;;;;;;4017918188511
+Steckbrücke 3-polig FBS 3-5 (Raster 5,2 mm), rot;PXC.3030174;Phoenix Contact;3030174;;Phoenix Contact;1;stk;;;;FBS 3-5;Klemmen;800 V;24 A;;;;;;;;;4017918188528
+Steckbrücke 4-polig FBS 4-5 (Raster 5,2 mm), rot;PXC.3030187;Phoenix Contact;3030187;;Phoenix Contact;1;stk;;;;FBS 4-5;Klemmen;800 V;24 A;;;;;;;;;4017918193829
+Steckbrücke 5-polig FBS 5-5 (Raster 5,2 mm), rot;PXC.3030190;Phoenix Contact;3030190;;Phoenix Contact;1;stk;;;;FBS 5-5;Klemmen;800 V;24 A;;;;;;;;;4017918188535
+Steckbrücke 10-polig FBS 10-5 (Raster 5,2 mm), rot;PXC.3030213;Phoenix Contact;3030213;;Phoenix Contact;1;stk;;;;FBS 10-5;Klemmen;800 V;24 A;;;;;;;;;4017918188542
+Steckbrücke 2-polig FBS 2-6 (Raster 6,2 mm), rot;PXC.3030336;Phoenix Contact;3030336;;Phoenix Contact;1;stk;;;;FBS 2-6;Klemmen;800 V;32 A;;;;;;;;;4017918188818
+Steckbrücke 3-polig FBS 3-6 (Raster 6,2 mm), rot;PXC.3030242;Phoenix Contact;3030242;;Phoenix Contact;1;stk;;;;FBS 3-6;Klemmen;800 V;32 A;;;;;;;;;4017918188566
+Steckbrücke 5-polig FBS 5-6 (Raster 6,2 mm), rot;PXC.3030349;Phoenix Contact;3030349;;Phoenix Contact;1;stk;;;;FBS 5-6;Klemmen;800 V;32 A;;;;;;;;;4017918188801
+Steckbrücke 10-polig FBS 10-6 (Raster 6,2 mm), rot;PXC.3030271;Phoenix Contact;3030271;;Phoenix Contact;1;stk;;;;FBS 10-6;Klemmen;800 V;32 A;;;;;;;;;4017918188580
+Steckbrücke 2-polig FBS 2-8 (Raster 8,2 mm), rot;PXC.3030284;Phoenix Contact;3030284;;Phoenix Contact;1;stk;;;;FBS 2-8;Klemmen;1000 V;41 A;;;;;;;;;4017918188603
+Steckbrücke 2-polig FBS 2-10 (Raster 10,2 mm), rot;PXC.3005947;Phoenix Contact;3005947;;Phoenix Contact;1;stk;;;;FBS 2-10;Klemmen;1000 V;57 A;;;;;;;;;4017918168759
+Steckbrücke 2-polig FBS 2-12 (Raster 12,2 mm), rot;PXC.3005950;Phoenix Contact;3005950;;Phoenix Contact;1;stk;;;;FBS 2-12;Klemmen;1000 V;76 A;;;;;;;;;4017918168742
+Schnellmontage-Endhalter CLIPFIX 35-5 für NS 35, 5,15 mm breit, grau;PXC.3022276;Phoenix Contact;3022276;;Phoenix Contact;1;stk;;;;CLIPFIX 35-5;Klemmen;;;;;5,15;48,6;32,4;;;;4017918194154
+Schnellmontage-Endhalter CLIPFIX 35 für NS 35, 9,5 mm breit, grau;PXC.3022218;Phoenix Contact;3022218;;Phoenix Contact;1;stk;;;;CLIPFIX 35;Klemmen;;;;;9,5;48,6;35,3;;;;4017918156541
+Phoenix Contact PTFIX 6X10/S GN Verteilerblock Push-in 6x10mm² grün;PXC.1082391;Phoenix Contact;1082391;;;1;stk;Verteilerblock;;;PTFIX 6X10/S GN;Klemmen;450V;57A;;;;;;;;;4055626812571
+Phoenix Contact PTFIX 6X10/S BU Verteilerblock Push-in 6x10mm² blau;PXC.1082388;Phoenix Contact;1082388;;;1;stk;Verteilerblock;;;PTFIX 6X10/S BU;Klemmen;450V;57A;;;;;;;;;4055626813967
+Phoenix Contact PTFIX 6X10/S RD Verteilerblock Push-in 6x10mm² rot;PXC.1082389;Phoenix Contact;1082389;;;1;stk;Verteilerblock;;;PTFIX 6X10/S RD;Klemmen;450V;57A;;;;;;;;;4055626812663
+Phoenix Contact PTFIX 6X10/S YE Verteilerblock Push-in 6x10mm² gelb;PXC.1082390;Phoenix Contact;1082390;;;1;stk;Verteilerblock;;;PTFIX 6X10/S YE;Klemmen;450V;57A;;;;;;;;;
+Phoenix Contact PTFIX 6X10/S BN Verteilerblock Push-in 6x10mm² braun;PXC.1082392;Phoenix Contact;1082392;;;1;stk;Verteilerblock;;;PTFIX 6X10/S BN;Klemmen;450V;57A;;;;;;;;;
+Phoenix Contact PTFIX 6X10/S WH Verteilerblock Push-in 6x10mm² weiß;PXC.1082393;Phoenix Contact;1082393;;;1;stk;Verteilerblock;;;PTFIX 6X10/S WH;Klemmen;450V;57A;;;;;;;;;
+Phoenix Contact PTFIX-NS35 Tragschienenadapter für PTFIX Verteilerblöcke auf NS 35/15;PXC.3274054;Phoenix Contact;3274054;;;1;stk;Zubehör Klemmen;;;PTFIX-NS35;Klemmen;;;;;;;;;;;4055626377162
+Phoenix Contact PTFIX 18X2,5-NS35-FE Verteilerblock Push-in 18x2,5mm² Funktionserde Hutschiene;PXC.3273064;Phoenix Contact;3273064;;;1;stk;Verteilerblock;;;PTFIX 18X2,5-NS35-FE;Klemmen;690V;24A;;;;;;;;;4055626390888
+Phoenix Contact PTFIX 6/6X2,5-NS35 GY Verteilerblock Push-in 1x6mm² + 6x2,5mm² grau Hutschiene;PXC.3273066;Phoenix Contact;3273066;;;1;stk;Verteilerblock;;;PTFIX 6/6X2,5-NS35 GY;Klemmen;690V;24A;;;;;;;;;4055626390895
+Phoenix Contact PTFIX 6/6X2,5-NS35 BU Verteilerblock Push-in 1x6mm² + 6x2,5mm² blau Hutschiene;PXC.3273068;Phoenix Contact;3273068;;;1;stk;Verteilerblock;;;PTFIX 6/6X2,5-NS35 BU;Klemmen;690V;24A;;;;;;;;;4055626390901
+Phoenix Contact PTFIX 6/6X2,5-NS35 RD Verteilerblock Push-in 1x6mm² + 6x2,5mm² rot Hutschiene;PXC.3273070;Phoenix Contact;3273070;;;1;stk;Verteilerblock;;;PTFIX 6/6X2,5-NS35 RD;Klemmen;690V;24A;;;;;;;;;4055626390918
+Phoenix Contact PTFIX 12X2,5-NS35A BN Verteilerblock Push-in 12x2,5mm² braun Hutschiene;PXC.3273164;Phoenix Contact;3273164;;;1;stk;Verteilerblock;;;PTFIX 12X2,5-NS35A BN;Klemmen;690V;24A;;;;;;;;;4055626391403
+Phoenix Contact PTFIX 12X2,5-NS35A WH Verteilerblock Push-in 12x2,5mm² weiß Hutschiene;PXC.3273166;Phoenix Contact;3273166;;;1;stk;Verteilerblock;;;PTFIX 12X2,5-NS35A WH;Klemmen;690V;24A;;;;;;;;;4055626391434
+Phoenix Contact PTFIX 12X2,5-NS35A BK Verteilerblock Push-in 12x2,5mm² schwarz Hutschiene;PXC.3273168;Phoenix Contact;3273168;;;1;stk;Verteilerblock;;;PTFIX 12X2,5-NS35A BK;Klemmen;690V;24A;;;;;;;;;4055626391458
+PE/L/NT Installationsetagenklemme mit N-Trennschlitten PTI 2,5-PE/L/NT, 2,5 mm², grau;PXC.3213946;Phoenix Contact;3213946;;Phoenix Contact;1;stk;;;;PTI 2,5-PE/L/NT;Klemmen;400 V;24 A;;;5,2;101;50,5;;;;4046356609661
+PE/L/L Installationsetagenklemme PTI 2,5-PE/L/L, 2,5 mm², grau;PXC.3213949;Phoenix Contact;3213949;;Phoenix Contact;1;stk;;;;PTI 2,5-PE/L/L;Klemmen;400 V;24 A;;;5,2;101;50,5;;;;4046356609630
+PE/L/N Installationsetagenklemme PTI 2,5-PE/L/N, 2,5 mm², grau;PXC.3213950;Phoenix Contact;3213950;;Phoenix Contact;1;stk;;;;PTI 2,5-PE/L/N;Klemmen;400 V;24 A;;;5,2;101;50,5;;;;4046356609623
+L/L Installationsetagenklemme PTI 2,5-L/L, 2,5 mm², grau;PXC.3213953;Phoenix Contact;3213953;;Phoenix Contact;1;stk;;;;PTI 2,5-L/L;Klemmen;400 V;24 A;;;5,2;101;50,5;;;;4046356609586
+L/N Installationsetagenklemme PTI 2,5-L/N, 2,5 mm², grau;PXC.3213954;Phoenix Contact;3213954;;Phoenix Contact;1;stk;;;;PTI 2,5-L/N;Klemmen;400 V;24 A;;;5,2;101;50,5;;;;4046356609593
+PE/L/NT Installationsetagenklemme mit N-Trennschlitten PTI 4-PE/L/NT, 4 mm², grau;PXC.3214047;Phoenix Contact;3214047;;Phoenix Contact;1;stk;;;;PTI 4-PE/L/NT;Klemmen;400 V;32 A;;;6,2;114;50,5;;;;4046356817776
+PE/L/N Installationsetagenklemme PTI 4-PE/L/N, 4 mm², grau;PXC.3214049;Phoenix Contact;3214049;;Phoenix Contact;1;stk;;;;PTI 4-PE/L/N;Klemmen;400 V;32 A;;;6,2;114;50,5;;;;4046356817790
+Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, ohne Handbedienung;PXC.2903334;Phoenix Contact;2903334;;Phoenix Contact;1;stk;;;;RIF-1-RPT-LDP-24DC/2X21;Relais, Schütze;24 V DC;8 A;;;16;93;75;;;;4046356732277
+Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, ohne Handbedienung;PXC.2903331;Phoenix Contact;2903331;;Phoenix Contact;1;stk;;;;RIF-1-RPT-LV-230AC/2X21;Relais, Schütze;230 V AC;8 A;;;16;93;75;;;;4046356732307
+Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903315;Phoenix Contact;2903315;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LDP-24DC/2X21;Relais, Schütze;24 V DC;10 A;;;31;96;75;;;;4046356732178
+Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903310;Phoenix Contact;2903310;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/2X21;Relais, Schütze;230 V AC;10 A;;;31;96;75;;;;4046356732529
+Koppelrelais RIFLINE 4 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903308;Phoenix Contact;2903308;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LDP-24DC/4X21;Relais, Schütze;24 V DC;6 A;;;31;96;75;;;;4046356732161
+Koppelrelais RIFLINE 4 Wechsler, 230V AC, Push-in, mit Handbedienung (Prüftaste);PXC.2903304;Phoenix Contact;2903304;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LV-230AC/4X21;Relais, Schütze;230 V AC;6 A;;;31;96;75;;;;4046356732536
+Phoenix Contact CBMC E4 24DC/1-4A NO Elektronischer Schutzschalter 4-kanalig 24V DC 1-4A einstellbar;PXC.2906031;Phoenix Contact;2906031;;;1;stk;Elektronische Sicherung;;;CBMC E4 24DC/1-4A NO;Schutzeinrichtungen;24V DC;4A;;;;;;;;;4055626149349
+Phoenix Contact CBMC E4 24DC/1-10A NO Elektronischer Schutzschalter 4-kanalig 24V DC 1-10A einstellbar;PXC.2906032;Phoenix Contact;2906032;;;1;stk;Elektronische Sicherung;;;CBMC E4 24DC/1-10A NO;Schutzeinrichtungen;24V DC;10A;;;;;;;;;4055626149356
+Phoenix Contact CBM E4 24DC/0.5-10A NO-R Elektronischer Schutzschalter 4-kanalig 24V DC 0,5-10A aktive Strombegrenzung;PXC.2905743;Phoenix Contact;2905743;;;1;stk;Elektronische Sicherung;;;CBM E4 24DC/0.5-10A NO-R;Schutzeinrichtungen;24V DC;10A;;;;;;;;;4046356992350
+Phoenix Contact CBM E8 24DC/0.5-10A NO-R Elektronischer Schutzschalter 8-kanalig 24V DC 0,5-10A aktive Strombegrenzung;PXC.2905744;Phoenix Contact;2905744;;;1;stk;Elektronische Sicherung;;;CBM E8 24DC/0.5-10A NO-R;Schutzeinrichtungen;24V DC;10A;;;;;;;;;4046356992367
+Phoenix Contact FLT-SEC-P-T1-3S-350/25-FM Kombiableiter Typ 1+2 TN-S/TT 3+1 25kA mit Fernmeldekontakt;PXC.2905421;Phoenix Contact;2905421;;;1;stk;Überspannungsschutz;;;FLT-SEC-P-T1-3S-350/25-FM;Schutzeinrichtungen;230/400V AC;;;;;;;;;;4046356950114
+Phoenix Contact VAL-SEC-T2-3S-350-FM Überspannungsableiter Typ 2 TN-S/TT 3+1 350V mit Fernmeldekontakt;PXC.2905340;Phoenix Contact;2905340;;;1;stk;Überspannungsschutz;;;VAL-SEC-T2-3S-350-FM;Schutzeinrichtungen;230/400V AC;;;;;;;;;;4046356948173
+Phoenix Contact VAL-SEC-T2-3C-350-FM Überspannungsableiter Typ 2 TN-C 3-polig 350V mit Fernmeldekontakt;PXC.2905339;Phoenix Contact;2905339;;;1;stk;Überspannungsschutz;;;VAL-SEC-T2-3C-350-FM;Schutzeinrichtungen;230/400V AC;;;;;;;;;;4046356948050
+Phoenix Contact PLT-SEC-T3-230-FM-UT Geräteschutz Typ 3 230V AC/DC Schraubanschluss mit Fernmeldekontakt;PXC.2907919;Phoenix Contact;2907919;;;1;stk;Überspannungsschutz;;;PLT-SEC-T3-230-FM-UT;Schutzeinrichtungen;230V AC/DC;;;;;;;;;;4055626257457
+Phoenix Contact QUINT4-PS/1AC/24DC/2.5/SC Netzteil 1-phasig 24V DC 2,5A 60W;PXC.2904598;Phoenix Contact;2904598;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/2.5/SC;Spannungsquelle und Generator;24V DC;2,5A;;;32;99;90;;;;4055626156040
+Phoenix Contact QUINT4-PS/1AC/24DC/5 Netzteil 1-phasig 24V DC 5A 120W;PXC.2904600;Phoenix Contact;2904600;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/5;Spannungsquelle und Generator;24V DC;5A;;;36;130;125;;;;4046356985321
+Phoenix Contact QUINT4-PS/1AC/24DC/10 Netzteil 1-phasig 24V DC 10A 240W;PXC.2904601;Phoenix Contact;2904601;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/10;Spannungsquelle und Generator;24V DC;10A;;;50;130;125;;;;4046356985338
+Phoenix Contact QUINT4-PS/1AC/24DC/20 Netzteil 1-phasig 24V DC 20A 480W;PXC.2904602;Phoenix Contact;2904602;;;1;stk;Netzteil;;;QUINT4-PS/1AC/24DC/20;Spannungsquelle und Generator;24V DC;20A;;;70;130;125;;;;4046356985352
+Phoenix Contact QUINT4-PS/3AC/24DC/20 Netzteil 3-phasig 24V DC 20A 480W;PXC.2904622;Phoenix Contact;2904622;;;1;stk;Netzteil;;;QUINT4-PS/3AC/24DC/20;Spannungsquelle und Generator;24V DC;20A;;;70;130;125;;;;4046356986885
+Phoenix Contact QUINT4-PS/3AC/24DC/40 Netzteil 3-phasig 24V DC 40A 960W;PXC.2904623;Phoenix Contact;2904623;;;1;stk;Netzteil;;;QUINT4-PS/3AC/24DC/40;Spannungsquelle und Generator;24V DC;40A;;;120;130;125;;;;4055626356105
+Phoenix Contact TRIO-PS-2G/1AC/24DC/3/C2LPS Netzteil 1-phasig 24V DC 3A Push-in;PXC.2903147;Phoenix Contact;2903147;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/3/C2LPS;Spannungsquelle und Generator;24V DC;3A;;;30;130;115;;;;4046356959445
+Phoenix Contact TRIO-PS-2G/1AC/24DC/5 Netzteil 1-phasig 24V DC 5A 120W Push-in;PXC.2903148;Phoenix Contact;2903148;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/5;Spannungsquelle und Generator;24V DC;5A;;;35;130;115;;;;4046356960847
+Phoenix Contact TRIO-PS-2G/1AC/24DC/10 Netzteil 1-phasig 24V DC 10A 240W Push-in;PXC.2903149;Phoenix Contact;2903149;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/10;Spannungsquelle und Generator;24V DC;10A;;;42;130;160;;;;4046356960854
+Phoenix Contact TRIO-PS-2G/1AC/24DC/20 Netzteil 1-phasig 24V DC 20A 480W Push-in;PXC.2903151;Phoenix Contact;2903151;;;1;stk;Netzteil;;;TRIO-PS-2G/1AC/24DC/20;Spannungsquelle und Generator;24V DC;20A;;;68;130;160;;;;4046356960939
+Phoenix Contact QUINT4-UPS/24DC/24DC/5 DC-USV mit IQ Technology 24V DC 5A;PXC.2906990;Phoenix Contact;2906990;;;1;stk;USV;;;QUINT4-UPS/24DC/24DC/5;Spannungsquelle und Generator;24V DC;5A;;;;;;;;;4055626171227
+Phoenix Contact QUINT4-UPS/24DC/24DC/10 DC-USV mit IQ Technology 24V DC 10A;PXC.2907066;Phoenix Contact;2907066;;;1;stk;USV;;;QUINT4-UPS/24DC/24DC/10;Spannungsquelle und Generator;24V DC;10A;;;;;;;;;4055626171203
+Phoenix Contact QUINT4-UPS/24DC/24DC/20 DC-USV mit IQ Technology 24V DC 20A;PXC.2907071;Phoenix Contact;2907071;;;1;stk;USV;;;QUINT4-UPS/24DC/24DC/20;Spannungsquelle und Generator;24V DC;20A;;;;;;;;;4055626171272
+Phoenix Contact QUINT4-UPS/24DC/24DC/20/USB DC-USV mit IQ Technology & USB 24V DC 20A;PXC.2907072;Phoenix Contact;2907072;;;1;stk;USV;;;QUINT4-UPS/24DC/24DC/20/USB;Spannungsquelle und Generator;24V DC;20A;;;;;;;;;4055626171289
+Phoenix Contact QUINT4-UPS/24DC/24DC/40 DC-USV mit IQ Technology 24V DC 40A;PXC.2907077;Phoenix Contact;2907077;;;1;stk;USV;;;QUINT4-UPS/24DC/24DC/40;Spannungsquelle und Generator;24V DC;40A;;;;;;;;;4055626170053
+Phoenix Contact TRIO-UPS-2G/1AC/24DC/5 DC-USV mit integriertem Netzteil 24V DC 5A;PXC.2907160;Phoenix Contact;2907160;;;1;stk;USV;;;TRIO-UPS-2G/1AC/24DC/5;Spannungsquelle und Generator;24V DC;5A;;;;;;;;;4055626166575
+Phoenix Contact TRIO-UPS-2G/1AC/24DC/10 DC-USV mit integriertem Netzteil 24V DC 10A;PXC.2907161;Phoenix Contact;2907161;;;1;stk;USV;;;TRIO-UPS-2G/1AC/24DC/10;Spannungsquelle und Generator;24V DC;10A;;;;;;;;;4055626166582
+Phoenix Contact TRIO-UPS-2G/1AC/24DC/20 DC-USV mit integriertem Netzteil 24V DC 20A;PXC.1105556;Phoenix Contact;1105556;;;1;stk;USV;;;TRIO-UPS-2G/1AC/24DC/20;Spannungsquelle und Generator;24V DC;20A;;;;;;;;;4055626988900
+Phoenix Contact QUINT4-UPS/1AC/1AC/500VA/USB AC-USV 120/230V AC 500VA mit USB;PXC.1067327;Phoenix Contact;1067327;;;1;stk;AC-USV;;;QUINT4-UPS/1AC/1AC/500VA/USB;Spannungsquelle und Generator;230V AC;;;;;;;;;;4055626736082
+Phoenix Contact UPS-BAT/PB/24DC/1.2AH Batteriemodul Blei-AGM 24V DC 1.2Ah;PXC.1274520;Phoenix Contact;1274520;;;1;stk;Batteriemodul;;;UPS-BAT/PB/24DC/1.2AH;Spannungsquelle und Generator;24V DC;;;;;;;;;;4063151466640
+Phoenix Contact UPS-BAT/PB/24DC/4AH Batteriemodul Blei-AGM 24V DC 4Ah;PXC.1274117;Phoenix Contact;1274117;;;1;stk;Batteriemodul;;;UPS-BAT/PB/24DC/4AH;Spannungsquelle und Generator;24V DC;;;;;;;;;;4063151466619
+Phoenix Contact UPS-BAT/PB/24DC/7AH Batteriemodul Blei-AGM 24V DC 7Ah;PXC.1274118;Phoenix Contact;1274118;;;1;stk;Batteriemodul;;;UPS-BAT/PB/24DC/7AH;Spannungsquelle und Generator;24V DC;;;;;;;;;;4063151466428
+Phoenix Contact UPS-BAT/PB/24DC/12AH Batteriemodul Blei-AGM 24V DC 12Ah;PXC.1274119;Phoenix Contact;1274119;;;1;stk;Batteriemodul;;;UPS-BAT/PB/24DC/12AH;Spannungsquelle und Generator;24V DC;;;;;;;;;;4063151466510
+Phoenix Contact UPS-BAT/PB/24DC/20AH Batteriemodul Blei-AGM 24V DC 20Ah;PXC.1348516;Phoenix Contact;1348516;;;1;stk;Batteriemodul;;;UPS-BAT/PB/24DC/20AH;Spannungsquelle und Generator;24V DC;;;;;;;;;;4063151665951
+Phoenix Contact UPS-BAT/PB/24DC/40AH Batteriemodul Blei-AGM 24V DC 40Ah;PXC.1354641;Phoenix Contact;1354641;;;1;stk;Batteriemodul;;;UPS-BAT/PB/24DC/40AH;Spannungsquelle und Generator;24V DC;;;;;;;;;;4063151686215
+Phoenix Contact UPS-BAT/LI/24DC/64WH Batteriemodul Lithium-Ionen LiFePO4 24V DC 64Wh;PXC.1460921;Phoenix Contact;1460921;;;1;stk;Batteriemodul;;;UPS-BAT/LI/24DC/64WH;Spannungsquelle und Generator;24V DC;;;;;;;;;;4063151851361
+Phoenix Contact UPS-BAT/LI/24DC/128WH Batteriemodul Lithium-Ionen LiFePO4 24V DC 128Wh;PXC.1396415;Phoenix Contact;1396415;;;1;stk;Batteriemodul;;;UPS-BAT/LI/24DC/128WH;Spannungsquelle und Generator;24V DC;;;;;;;;;;4063151780043
+Phoenix Contact UPS-BAT/LI/24DC/189WH Batteriemodul Lithium-Ionen LiFePO4 24V DC 189Wh;PXC.1460922;Phoenix Contact;1460922;;;1;stk;Batteriemodul;;;UPS-BAT/LI/24DC/189WH;Spannungsquelle und Generator;24V DC;;;;;;;;;;4063151851743
+Phoenix Contact UPS-BAT/LI/24DC/284WH Batteriemodul Lithium-Ionen LiFePO4 24V DC 284Wh;PXC.1460923;Phoenix Contact;1460923;;;1;stk;Batteriemodul;;;UPS-BAT/LI/24DC/284WH;Spannungsquelle und Generator;24V DC;;;;;;;;;;4063151852061
+Phoenix Contact UPS-BAT/LI/24DC/716WH Batteriemodul Lithium-Ionen LiFePO4 24V DC 716Wh;PXC.1584577;Phoenix Contact;1584577;;;1;stk;Batteriemodul;;;UPS-BAT/LI/24DC/716WH;Spannungsquelle und Generator;24V DC;;;;;;;;;;4067923077690
+Phoenix Contact FL SWITCH 1005N Unmanaged Industrial Switch 5x RJ45;PXC.1085039;Phoenix Contact;1085039;;;1;stk;Ethernet-Switch;;;FL SWITCH 1005N;SPS;24V DC;;;;22.5;117;84;;;;4055626834320
+Phoenix Contact FL SWITCH 1008N Unmanaged Industrial Switch 8x RJ45;PXC.1085256;Phoenix Contact;1085256;;;1;stk;Ethernet-Switch;;;FL SWITCH 1008N;SPS;24V DC;;;;22.5;140.4;92.4;;;;4055626833590
+Phoenix Contact FL SWITCH 1016N Unmanaged Industrial Switch 16x RJ45;PXC.1085255;Phoenix Contact;1085255;;;1;stk;Ethernet-Switch;;;FL SWITCH 1016N;SPS;24V DC;;;;40;140.4;92.4;;;;4055626835037
+Phoenix Contact FL SWITCH 2005 Managed Industrial Switch 5x RJ45 PROFINET;PXC.2702323;Phoenix Contact;2702323;;;1;stk;Ethernet-Switch;;;FL SWITCH 2005;SPS;24V DC;;;;45;130;119;;;;4055626128344
+Phoenix Contact FL SWITCH 2008 Managed Industrial Switch 8x RJ45 PROFINET;PXC.2702324;Phoenix Contact;2702324;;;1;stk;Ethernet-Switch;;;FL SWITCH 2008;SPS;24V DC;;;;45;130;119;;;;4055626128917
+Phoenix Contact AXC F 2152 PLCnext Control Steuerung PROFINET;PXC.2404267;Phoenix Contact;2404267;;;1;stk;SPS CPU;;;AXC F 2152;SPS;24V DC;;;;45;126.1;75;;;;4055626356280
+Phoenix Contact AXC F 3152 PLCnext Control Steuerung High-End PROFINET;PXC.1069208;Phoenix Contact;1069208;;;1;stk;SPS CPU;;;AXC F 3152;SPS;24V DC;;;;100;126.9;75;;;;4055626741192
+Phoenix Contact AXL F BK PN Axioline F Buskoppler PROFINET;PXC.2701815;Phoenix Contact;2701815;;;1;stk;Feldbuskoppler;;;AXL F BK PN;SPS;24V DC;;;;45;126.5;74.3;;;;4046356845601
+Phoenix Contact AXL F DI16/1 1H Axioline F Digitaleingangsmodul 16x 24V DC;PXC.2688310;Phoenix Contact;2688310;;;1;stk;SPS Eingangsmodul;;;AXL F DI16/1 1H;SPS;24V DC;;;;35;126.1;54;;;;4046356606455
+Phoenix Contact AXL F DI16/4 2F Axioline F Digitaleingangsmodul 16x 24V DC 4-Leiter;PXC.2688022;Phoenix Contact;2688022;;;1;stk;SPS Eingangsmodul;;;AXL F DI16/4 2F;SPS;24V DC;;;;53.6;129.9;54;;;;4046356501606
+Phoenix Contact AXL F DO16/1 1H Axioline F Digitalausgangsmodul 16x 24V DC;PXC.2688349;Phoenix Contact;2688349;;;1;stk;SPS Ausgangsmodul;;;AXL F DO16/1 1H;SPS;24V DC;;;;35;126.1;54;;;;4046356606530
+Phoenix Contact AXL F DO16/3 2F Axioline F Digitalausgangsmodul 16x 24V DC 3-Leiter;PXC.2688048;Phoenix Contact;2688048;;;1;stk;SPS Ausgangsmodul;;;AXL F DO16/3 2F;SPS;24V DC;;;;53.6;129.9;54;;;;4046356501583
+Phoenix Contact AXL F AI8 1F Axioline F Analogeingangsmodul 8x U/I;PXC.2688064;Phoenix Contact;2688064;;;1;stk;SPS Analogmodul;;;AXL F AI8 1F;SPS;24V DC;;;;53.6;126.1;54;;;;4046356501460
+Phoenix Contact AXL F AO8 1F Axioline F Analogausgangsmodul 8x U/I;PXC.2688080;Phoenix Contact;2688080;;;1;stk;SPS Analogmodul;;;AXL F AO8 1F;SPS;24V DC;;;;53.6;126.1;54;;;;4046356501446
+Phoenix Contact AXL F RTD4 1H Axioline F Temperaturmodul 4x RTD;PXC.2688556;Phoenix Contact;2688556;;;1;stk;SPS Temperaturmodul;;;AXL F RTD4 1H;SPS;24V DC;;;;35;126.1;54;;;;4046356744201
+3-Wege-Trennverstärker MINI Analog Pro, konfigurierbar (mA/V), Push-in, 6,2mm;PXC.2902040;Phoenix Contact;2902040;;Phoenix Contact;1;stk;;;;MINI MCR-2-UI-UI-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356652063
+3-Wege-Trennverstärker MINI Analog Pro, konfigurierbar (mA/V), Schraub, 6,2mm;PXC.2902037;Phoenix Contact;2902037;;Phoenix Contact;1;stk;;;;MINI MCR-2-UI-UI;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356649728
+3-Wege-Trennverstärker MINI Analog Pro, 0/4-20mA -> 0/4-20mA, Push-in, 6,2mm;PXC.2901999;Phoenix Contact;2901999;;Phoenix Contact;1;stk;;;;MINI MCR-2-I-I-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356649506
+3-Wege-Speisetrenner MINI Analog Pro, 4-20mA HART, Push-in, 6,2mm;PXC.2902015;Phoenix Contact;2902015;;Phoenix Contact;1;stk;;;;MINI MCR-2-RPSS-I-I-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356649544
+Passivtrenner 1-kanalig MINI Analog Pro, 4-20mA schleifengespeist, Push-in, 6,2mm;PXC.2901995;Phoenix Contact;2901995;;Phoenix Contact;1;stk;;;;MINI MCR-2-I-I-ILP-PT;Umformer;;;;;6,2;109,8;119,2;;;;4046356649261
+Temperaturmessumformer RTD MINI Analog Pro, Pt100/2-3-4-Leiter, Push-in, 6,2mm;PXC.2902052;Phoenix Contact;2902052;;Phoenix Contact;1;stk;;;;MINI MCR-2-RTD-UI-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356652094
+Thermoelement-Messumformer TC MINI Analog Pro, Push-in, 6,2mm;PXC.2905249;Phoenix Contact;2905249;;Phoenix Contact;1;stk;;;;MINI MCR-2-TC-UI-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356937313
+4-Wege-Universal-Trennverstärker mit Schaltausgang MINI Analog Pro, Push-in, 6,2mm;PXC.2902028;Phoenix Contact;2902028;;Phoenix Contact;1;stk;;;;MINI MCR-2-UNI-UI-UIRO-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356649698
