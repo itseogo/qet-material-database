@@ -16,6 +16,8 @@ Open, modular parts and cable database in native **QElectroTech** CSV format (`;
 
 ### Online Material Catalog URLs (QElectroTech)
 
+This database is currently available in **English** and **German** (additional languages may be added in the future — community contributions are welcome).
+
 In QElectroTech's **Online Material Catalog** dialog, click the settings icon (gear/sliders) at the top right and enter one of the following **Data source URL (`index.json`)** links, then click **Apply**:
 
 | Edition | Data source URL (`index.json`) |
@@ -317,6 +319,8 @@ Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-For
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
 
 ### Online-Materialkatalog-URLs (QElectroTech)
+
+Diese Datenbank ist aktuell auf **Englisch** und **Deutsch** verfügbar (weitere Sprachen können in Zukunft hinzukommen – Beiträge aus der Community sind willkommen).
 
 Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellungs-Symbol klicken, eine der folgenden **Data source URL (`index.json`)**-Adressen eintragen und mit **Apply** bestätigen:
 
