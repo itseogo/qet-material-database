@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T17:20:09Z",
-  "commit": "5f94b60",
+  "database_updated": "2026-12-23T17:36:28Z",
+  "commit": "5d04c23",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "b507bed89675c215870bc0d6b29f0cca1eee0f62a798718d2026552098da7736",
+  "all_sha256": "6697018497bcc3c490310f19af024b35140f9dbcb6a807dba4b304067ecce051",
   "manufacturers": [
     {
       "id": "abb",
@@ -105,7 +105,7 @@
       "name": "DOTLUX GmbH",
       "file": "manufacturers_de/dotlux_gmbh.csv",
       "items": 56,
-      "updated": "2026-12-23T17:20:09Z",
+      "updated": "2026-12-23T17:20:36Z",
       "sha256": "8d7eeabe957978741b860e863838229d73de367b99da1c336cc9e5a599560751"
     },
     {
@@ -147,6 +147,14 @@
       "items": 36,
       "updated": "2026-12-23T16:25:12Z",
       "sha256": "69b29a160cef91d83aa5224319f363737d2ff2189b8eb75f62a256ea71d7b444"
+    },
+    {
+      "id": "f_tronic_gmbh",
+      "name": "f-tronic GmbH",
+      "file": "manufacturers_de/f_tronic_gmbh.csv",
+      "items": 146,
+      "updated": "2026-12-23T17:36:28Z",
+      "sha256": "d65cb46dcf8f74f58efdd6c12d9347091c6413362134684f891f475d66613d61"
     },
     {
       "id": "faber_kabel",

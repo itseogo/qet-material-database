@@ -105,6 +105,12 @@ FUNCTION_TO_EN: dict[str, str] = {
     "Kleinverteiler": "Small distribution board",
     "Kleinverteiler AP": "Surface-mount distribution board",
     "Kleinverteiler UP": "Flush-mount distribution board",
+    "Kleinverteiler Hohlwand": "Hollow-wall distribution board",
+    "Kleinverteiler Hohlwand/UP": "Flush-mount/hollow-wall distribution board",
+    "Kommunikationsverteiler": "Communication distribution board",
+    "Feuchtraumverteiler": "Damp-proof distribution board",
+    "Verteilerschrank": "Distribution cabinet",
+    "Feldverteiler": "Field distribution board",
     "Klemmenkasten": "Terminal box",
     "KNX Binäreingang": "KNX binary input",
     "KNX Dimmaktor": "KNX dimming actuator",
@@ -359,6 +365,11 @@ DESC_REPLACEMENTS: list[tuple[str, str]] = [
     ("Schaltschrankleuchte", "Enclosure light"),
     ("Schaltschrank", "Enclosure"),
     ("Zählerschrank", "Meter cabinet"),
+    ("Feuchtraum-Kleinverteiler", "Damp-proof small distribution board"),
+    ("Kommunikationsverteiler", "Communication distribution board"),
+    ("Feuchtraumverteiler", "Damp-proof distribution board"),
+    ("Verteilerschrank", "Distribution cabinet"),
+    ("Feldverteiler", "Field distribution board"),
     ("Kleinverteiler", "Small distribution board"),
     ("Wandverteiler", "Wall-mounted cabinet"),
     ("Standschrank", "Floor-standing cabinet"),
@@ -636,6 +647,14 @@ DESC_REPLACEMENTS: list[tuple[str, str]] = [
     ("Automatischer Neustart", "automatic restart"),
     ("Federkraftklemme", "spring-cage terminal"),
     ("Schraubklemmen", "screw terminals"),
+    ("Schraubklemme", "screw terminal"),
+    ("Steckklemme", "push-in terminal"),
+    ("Reihenklemmen", "terminal blocks"),
+    ("Belüftungssystem", "ventilation system"),
+    ("Traggerüst", "support frame"),
+    ("Anwendung", "application"),
+    ("Stahltür", "steel door"),
+    ("Kunststofftür", "plastic door"),
     ("magnetischer", "magnetic"),
     ("Erweiterungsmodul", "expansion module"),
     ("LAN-Anschluss", "LAN port"),
@@ -673,8 +692,9 @@ _COMPILED_PATTERNS: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"\b(\d+)S\+(\d+)Ö\b"), r"\1NO+\2NC"),
     (re.compile(r"\b(\d+)S\b"), r"\1NO"),
     (re.compile(r"\b(\d+)Ö\b"), r"\1NC"),
-    # Changeover contact count ("1W", "2W" ...), but never wattages like "18W" or "7.2W"
-    (re.compile(r"(?<![\d.,])\b([1-4])W\b"), r"\1CO"),
+    # Changeover contact count ("1W", "2W" ...), but never wattages like "18W"/"7.2W"
+    # and never model codes like "Jumbo60-3W"
+    (re.compile(r"(?<![\d.,\-])\b([1-4])W\b"), r"\1CO"),
 ]
 
 for de, en in DESC_REPLACEMENTS:
