@@ -600,6 +600,7 @@ DESC_REPLACEMENTS: list[tuple[str, str]] = [
     ("Kunststoff", "plastic"),
     ("Buchse", "socket"),
     ("Stecker", "plug"),
+    ("Wasser/Abwasser", "Water/Wastewater"),
     ("auf", "to"),
 ]
 

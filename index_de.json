@@ -1,8 +1,8 @@
 {
   "database_updated": "2026-12-22T18:40:57Z",
-  "commit": "9c7026e",
+  "commit": "6a31596",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "c163a1edd81d8a47d64c60c6d32762713b970b57d75aba6aaedd27af90e10a35",
+  "all_sha256": "70e148f046c8811a8e6a3c963e7c003d8bfdd08addf4cc87b73b3c3ffaa34afd",
   "manufacturers": [
     {
       "id": "abb",
@@ -72,9 +72,9 @@
       "id": "danfoss",
       "name": "Danfoss",
       "file": "manufacturers_de/danfoss.csv",
-      "items": 11,
+      "items": 26,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "6e5136d9b21383c2226251aaac3ff3e74f76ee61c6da7cd34a89fd3527e33953"
+      "sha256": "70b85b1bfd2ce4b1cc6449f20e44a8fcecabe666931988dd74e0639bcb60e46c"
     },
     {
       "id": "dehn",
