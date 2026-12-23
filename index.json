@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T22:35:22Z",
-  "commit": "347f2d1",
+  "database_updated": "2026-12-23T22:37:11Z",
+  "commit": "b4ac7f4",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "07361f524bbc8553ccbdc204d17f46b7aa24541552337ea45c58d0f7e7499ba3",
+  "all_sha256": "7fd9e63e9b8c9576674612cdfdcbdaf45699ad05c24d81648e615a9233841840",
   "manufacturers": [
     {
       "id": "abb",
@@ -81,7 +81,7 @@
       "name": "Chr. Mayr GmbH + Co. KG",
       "file": "manufacturers/chr_mayr_gmbh_co_kg.csv",
       "items": 3,
-      "updated": "2026-12-23T22:35:22Z",
+      "updated": "2026-12-23T22:37:11Z",
       "sha256": "033e7d54de45de3e0192f2df848d386e6aafd8ff153ea92bc52770e4a7583f02"
     },
     {
@@ -280,9 +280,9 @@
       "id": "ifm_electronic",
       "name": "ifm electronic",
       "file": "manufacturers/ifm_electronic.csv",
-      "items": 28,
+      "items": 29,
       "updated": "2026-12-22T18:39:04Z",
-      "sha256": "55fa2953198900d9856b519a2bbb0b7a05ad130c9474acdbe40a5de4740e3ab0"
+      "sha256": "caa50680906a160ac3ef86f849c575960e2aa1f7371c9c117a29d138eb3e2d78"
     },
     {
       "id": "indexa_gmbh",

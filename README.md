@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 5,179 items, English default):**
+> **Direct download – complete database (all 5,180 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -193,10 +193,11 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Rittal** | [`Rittal_all.csv`](data-english/Heater/Rittal/Rittal_all.csv) | `SK_Schaltschrankheizungen` (SK 3105.310–370 10–150 W without fan & SK 3105.380–400 250–800 W with fan) |
 | **STEGO** | [`STEGO_all.csv`](data-english/Heater/STEGO/STEGO_all.csv) | `STEGO_Schaltschrankheizungen` (HG 140 15–150 W, CS 060 / CSF 060 touch-safe 50–150 W, HGL 046 250 W & CR 027 550 W fan heaters) |
 
-#### `data-english/Light/` (106 items)
+#### `data-english/Light/` (107 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **DOTLUX** | [`DOTLUX_all.csv`](data-english/Light/DOTLUX/DOTLUX_all.csv) | `LED_Wand_Deckenleuchten_LUNA` (LUNA / LUNAbasic / LUNAsensor / LUNAexit / LUNApioneer / LUNAsilver Ø260–490 mm 12–36 W IP40–IP64), `LED_Einbauleuchten_Downlights` (CIRCLEvario 20–35 W, CIRCLEmini-flat 6 W, UNISIZE 10–22 W, DISCugr Ø400–1000 mm 40–90 W), `LED_Sanierungsleuchten_QUICK-FIXac` (500–1410 mm 10–24 W 4000 K & meat 2800 K), `LED_Stehleuchte_INFINITY` (100 W 13,600 lm), `LED_Rettungsleuchte_EXIT` (3 W 6000 K IP65 with 4 pictograms) |
+| **ifm** | [`ifm_all.csv`](data-english/Light/ifm/ifm_all.csv) | `LED_Signalisierung` (DV1152 RGBW LED strip 500 mm, 24 V DC, 360 mA, IP68, IO-Link) |
 | **ELMEKO** | [`ELMEKO_all.csv`](data-english/Light/ELMEKO/ELMEKO_all.csv) | `ELMEKO_LED_Schrankleuchten` (LMX-360, LLX-400/800, LEX-350 LED enclosure lights) |
 | **icotek** | [`icotek_all.csv`](data-english/Light/icotek/icotek_all.csv) | `ALLIOLiGHT_Schrankleuchten` (ALLIO 24 V/230 V & ALU-LINE LED enclosure lights) |
 | **R. STAHL** | [`R_Stahl_all.csv`](data-english/Light/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 Zone 1/21 LED linear luminaires & EXLUX 6009 emergency luminaires), `EXLUX_6402_6050_6036_LED` (EXLUX 6402 Zone 2/22 LED wall/ceiling luminaires, 6036 tubular & 6050 universal LED luminaires) |
@@ -526,10 +527,11 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Rittal** | [`Rittal_all.csv`](data-german/Heizung/Rittal/Rittal_all.csv) | `SK_Schaltschrankheizungen` (SK 3105.310–370 10–150 W ohne Lüfter & SK 3105.380–400 250–800 W mit Lüfter) |
 | **STEGO** | [`STEGO_all.csv`](data-german/Heizung/STEGO/STEGO_all.csv) | `STEGO_Schaltschrankheizungen` (HG 140 15–150 W, CS 060 / CSF 060 berührsicher 50–150 W, HGL 046 250 W & CR 027 550 W Heizgebläse) |
 
-#### `data-german/Leuchte/` (106 Artikel)
+#### `data-german/Leuchte/` (107 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **DOTLUX** | [`DOTLUX_all.csv`](data-german/Leuchte/DOTLUX/DOTLUX_all.csv) | `LED_Wand_Deckenleuchten_LUNA` (LUNA / LUNAbasic / LUNAsensor / LUNAexit / LUNApioneer / LUNAsilver Ø260–490 mm 12–36 W IP40–IP64), `LED_Einbauleuchten_Downlights` (CIRCLEvario 20–35 W, CIRCLEmini-flat 6 W, UNISIZE 10–22 W, DISCugr Ø400–1000 mm 40–90 W), `LED_Sanierungsleuchten_QUICK-FIXac` (500–1410 mm 10–24 W 4000 K & meat 2800 K), `LED_Stehleuchte_INFINITY` (100 W 13.600 lm), `LED_Rettungsleuchte_EXIT` (3 W 6000 K IP65 mit 4 Piktogrammen) |
+| **ifm** | [`ifm_all.csv`](data-german/Leuchte/ifm/ifm_all.csv) | `LED_Signalisierung` (DV1152 RGBW LED-Streifen 500 mm, 24 V DC, 360 mA, IP68, IO-Link) |
 | **ELMEKO** | [`ELMEKO_all.csv`](data-german/Leuchte/ELMEKO/ELMEKO_all.csv) | `ELMEKO_LED_Schrankleuchten` (LMX-360, LLX-400/800, LEX-350 LED-Schaltschrankleuchten) |
 | **icotek** | [`icotek_all.csv`](data-german/Leuchte/icotek/icotek_all.csv) | `ALLIOLiGHT_Schrankleuchten` (ALLIO 24 V/230 V & ALU-LINE LED-Schaltschrankleuchten) |
 | **R. STAHL** | [`R_Stahl_all.csv`](data-german/Leuchte/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 ATEX Zone 1/21 LED-Langfeldleuchten & EXLUX 6009 Notleuchten), `EXLUX_6402_6050_6036_LED` (EXLUX 6402 Zone 2/22 LED-Wand-/Deckenleuchten, 6036 Rohrleuchten & 6050 Universalstrahler) |
