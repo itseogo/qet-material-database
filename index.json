@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T21:39:01Z",
-  "commit": "f4017c6",
+  "database_updated": "2026-12-23T22:35:22Z",
+  "commit": "347f2d1",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "61bf826ba41f23e7286215f309724f573c4fba00187362fdab852e9816bf37b8",
+  "all_sha256": "07361f524bbc8553ccbdc204d17f46b7aa24541552337ea45c58d0f7e7499ba3",
   "manufacturers": [
     {
       "id": "abb",
@@ -75,6 +75,14 @@
       "items": 9,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "5672b4d5de4f7c93a4bf59ca93b7cf23a9fb9ec5dde08da0e3d348cdb6e287d1"
+    },
+    {
+      "id": "chr_mayr_gmbh_co_kg",
+      "name": "Chr. Mayr GmbH + Co. KG",
+      "file": "manufacturers/chr_mayr_gmbh_co_kg.csv",
+      "items": 3,
+      "updated": "2026-12-23T22:35:22Z",
+      "sha256": "033e7d54de45de3e0192f2df848d386e6aafd8ff153ea92bc52770e4a7583f02"
     },
     {
       "id": "danfoss",
@@ -345,7 +353,7 @@
       "name": "Leuze electronic GmbH + Co. KG",
       "file": "manufacturers/leuze_electronic_gmbh_co_kg.csv",
       "items": 495,
-      "updated": "2026-12-23T21:39:01Z",
+      "updated": "2026-12-23T21:41:01Z",
       "sha256": "0c8a6833633b9000ad44b4538f273bb4e423c8da920bd8a5a32f8cbefa26b2ab"
     },
     {
