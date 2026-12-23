@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T16:23:01Z",
-  "commit": "d882bb2",
+  "database_updated": "2026-12-23T16:37:32Z",
+  "commit": "24bf2b6",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "9572f11f9efdbb7f42afa273d167773d3eb775c2c40046478e23b86cf424bc05",
+  "all_sha256": "54462c9e5ea6ef63cf88eec9697c802ccdb74c580943345fd50e1c7158700b1b",
   "manufacturers": [
     {
       "id": "abb",
@@ -137,7 +137,7 @@
       "name": "ESKA Erich Schweizer GmbH",
       "file": "manufacturers_de/eska_erich_schweizer_gmbh.csv",
       "items": 36,
-      "updated": "2026-12-23T16:23:01Z",
+      "updated": "2026-12-23T16:25:12Z",
       "sha256": "69b29a160cef91d83aa5224319f363737d2ff2189b8eb75f62a256ea71d7b444"
     },
     {
@@ -155,6 +155,14 @@
       "items": 27,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "d2b9aac7fa99e1dba2dbde697f48917aaf6d42616a9c4390da46112bfb6f2149"
+    },
+    {
+      "id": "fritz_gmbh",
+      "name": "FRITZ! GmbH",
+      "file": "manufacturers_de/fritz_gmbh.csv",
+      "items": 16,
+      "updated": "2026-12-23T16:37:32Z",
+      "sha256": "58e335474bce7d7badc8208e3a857b45692ef60f24be18288c06bf9370dcd411"
     },
     {
       "id": "fronius",
