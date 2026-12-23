@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T19:49:45Z",
-  "commit": "f673975",
+  "database_updated": "2026-12-23T20:07:49Z",
+  "commit": "1c64182",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "a3c3c9b5f0f469bb53142053d153f6591ac211754c8df1e76c7b5acb5439fe28",
+  "all_sha256": "048620cfccf893679f28398977657afb03c321da47f3a9a77bcb0c636bcec76d",
   "manufacturers": [
     {
       "id": "abb",
@@ -229,6 +229,14 @@
       "sha256": "c1df2d6f7dde724bd0df782ac3871d49a379b7a1256174042a4f2fb7ce2aad3e"
     },
     {
+      "id": "helios_ventilatoren_gmbh_co_kg",
+      "name": "Helios Ventilatoren GmbH + Co KG",
+      "file": "manufacturers_de/helios_ventilatoren_gmbh_co_kg.csv",
+      "items": 42,
+      "updated": "2026-12-23T20:07:49Z",
+      "sha256": "c3a8ff7c7e3a43bdb5c33a553fa4c741c9e22f478c91b5525c0e63869db5ecea"
+    },
+    {
       "id": "helukabel",
       "name": "Helukabel",
       "file": "manufacturers_de/helukabel.csv",
@@ -273,7 +281,7 @@
       "name": "Indexa GmbH",
       "file": "manufacturers_de/indexa_gmbh.csv",
       "items": 10,
-      "updated": "2026-12-23T19:49:45Z",
+      "updated": "2026-12-23T19:52:23Z",
       "sha256": "dbde9c0f1b4a88f87bf3e39be231eb5b62cefd73cf8a910d20be9c82633c9543"
     },
     {

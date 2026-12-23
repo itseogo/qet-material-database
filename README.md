@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 4,639 items, English default):**
+> **Direct download – complete database (all 4,681 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (83 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (84 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -175,11 +175,12 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Theben** | [`Theben_all.csv`](data-english/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec coupler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Zennio** | [`Zennio_all.csv`](data-english/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
 
-#### `data-english/Climate_Control/` (51 items)
+#### `data-english/Climate_Control/` (93 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ELMEKO** | [`ELMEKO_all.csv`](data-english/Climate_Control/ELMEKO/ELMEKO_all.csv) | `LV_Filterluefter_PK_Kuehlgeraete` (PK 50/100 Peltier cooling units 24 V DC, LV 100–410 filter fans & GV 100–400 exhaust filters) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-english/Climate_Control/Fuhrmeister/Fuhrmeister_all.csv) | `FC-IND_Filterluefter` (Series D FC-IND filter fans 230 V AC / 24 V DC & exhaust filters F112–F325 IP54) |
+| **Helios** | [`Helios_all.csv`](data-english/Climate_Control/Helios/Helios_all.csv) | `Kleinraumventilatoren_MiniVent_M1` (16: MiniVent M1/100, M1/120, M1/150 two-stage small room fans incl. F, N/C, P and black variants, 9/5–4.5/8 W, 90–260 m³/h, IP45), `Kleinraumventilatoren_Wand_Decke_Fenster` (10: GX 225/300, GX EC 150, HR 90 KE/KEZ, HV 200/4 R, HV 250/4 R, HVR 150/2 E/RE, HVR 150/4 E, 30–125 W, 95–1650 m³/h, IP44–IP54), `Rohreinschubventilatoren` (4: REW 90 K, REW 150/2, REW 200/2, REW 200/4), `Aussenwandventilatoren` (4: AV 100/125/150/200), `Deckenventilatoren` (4: DVW 90/140, DVAM 130, DVAW 130), `Heizluefter` (4: STH 3/5/9 T/15 T fan heaters 3–15 kW, 230/400 V AC) |
 | **Rittal** | [`Rittal_all.csv`](data-english/Climate_Control/Rittal/Rittal_all.csv) | `TopTherm_Filterluefter` (SK 3237.100–3244.100 filter fans & SK 3237.200–3243.200 exhaust filters), `Blue_e_Plus_Kuehlgeraete` (SK 3185–3189 Blue e+ wall-mounted cooling units 1.6–5.5 kW) |
 | **STEGO** | [`STEGO_all.csv`](data-english/Climate_Control/STEGO/STEGO_all.csv) | `FPI_018_Filterluefter` (FPI 018 Filter Fan Plus sizes 1–5 230 V AC & FPI 118 exhaust filters sizes 1–5) |
 
@@ -329,7 +330,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 4.639 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 4.681 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -345,7 +346,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 83 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 84 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -505,11 +506,12 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Theben** | [`Theben_all.csv`](data-german/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec Koppler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Zennio** | [`Zennio_all.csv`](data-german/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
 
-#### `data-german/Klimatisierung/` (51 Artikel)
+#### `data-german/Klimatisierung/` (93 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ELMEKO** | [`ELMEKO_all.csv`](data-german/Klimatisierung/ELMEKO/ELMEKO_all.csv) | `LV_Filterluefter_PK_Kuehlgeraete` (PK 50/100 Peltier-Kühlgeräte 24 V DC, LV 100–410 Filterlüfter & GV 100–400 Austrittsfilter) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-german/Klimatisierung/Fuhrmeister/Fuhrmeister_all.csv) | `FC-IND_Filterluefter` (Serie D FC-IND Filterlüfter 230 V AC / 24 V DC & Austrittsfilter F112–F325 IP54) |
+| **Helios** | [`Helios_all.csv`](data-german/Klimatisierung/Helios/Helios_all.csv) | `Kleinraumventilatoren_MiniVent_M1` (16: MiniVent M1/100, M1/120, M1/150 zweistufige Kleinraumventilatoren inkl. F-, N/C-, P- und black-Varianten, 9/5–4,5/8 W, 90–260 m³/h, IP45), `Kleinraumventilatoren_Wand_Decke_Fenster` (10: GX 225/300, GX EC 150, HR 90 KE/KEZ, HV 200/4 R, HV 250/4 R, HVR 150/2 E/RE, HVR 150/4 E, 30–125 W, 95–1650 m³/h, IP44–IP54), `Rohreinschubventilatoren` (4: REW 90 K, REW 150/2, REW 200/2, REW 200/4), `Aussenwandventilatoren` (4: AV 100/125/150/200), `Deckenventilatoren` (4: DVW 90/140, DVAM 130, DVAW 130), `Heizluefter` (4: STH 3/5/9 T/15 T Heizlüfter 3–15 kW, 230/400 V AC) |
 | **Rittal** | [`Rittal_all.csv`](data-german/Klimatisierung/Rittal/Rittal_all.csv) | `TopTherm_Filterluefter` (SK 3237.100–3244.100 Filterlüfter & SK 3237.200–3243.200 Austrittsfilter), `Blue_e_Plus_Kuehlgeraete` (SK 3185–3189 Blue e+ Wandanbau-Kühlgeräte 1,6–5,5 kW) |
 | **STEGO** | [`STEGO_all.csv`](data-german/Klimatisierung/STEGO/STEGO_all.csv) | `FPI_018_Filterluefter` (FPI 018 Filterlüfter Plus Gr. 1–5 230 V AC & FPI 118 Austrittsfilter Gr. 1–5) |
 

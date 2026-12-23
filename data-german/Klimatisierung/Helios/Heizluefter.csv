@@ -1,0 +1,6 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Heizlüfter STH 15 T, 400V AC, 15000 W, 1300 m³/h, IPX4, DN 315 mm;HELIOS.02523;Helios Ventilatoren GmbH + Co KG;02523;;Helios;1;stk;Heizlüfter;;;STH 15 T;Klimatisierung;400V AC;21,7 A;;;;;;;;;
+Heizlüfter STH 3, 230V AC, 3000 W, 400 m³/h, IPX4;HELIOS.02520;Helios Ventilatoren GmbH + Co KG;02520;;Helios;1;stk;Heizlüfter;;;STH 3;Klimatisierung;230V AC;13,5 A;;;;;;;;;
+Heizlüfter STH 5, 400V AC, 5000 W, 400 m³/h, IPX4;HELIOS.02521;Helios Ventilatoren GmbH + Co KG;02521;;Helios;1;stk;Heizlüfter;;;STH 5;Klimatisierung;400V AC;7,5 A;;;;;;;;;
+Heizlüfter STH 9 T, 400V AC, 9000 W, 700 m³/h, IPX4, DN 315 mm;HELIOS.02522;Helios Ventilatoren GmbH + Co KG;02522;;Helios;1;stk;Heizlüfter;;;STH 9 T;Klimatisierung;400V AC;13,5 A;;;;;;;;;
