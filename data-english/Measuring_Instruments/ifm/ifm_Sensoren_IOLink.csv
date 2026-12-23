@@ -1,7 +1,7 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-ifm IFS204 Induktiver Sensor M12 short Sn=4mm PNP NO;IFM.IFS204;ifm electronic;IFS204;;;1;pcs;Inductive sensor;;;IFS204;Measuring instruments, testing equipment;10-30V DC;;;;;;;;;;4021179086790
-ifm IGS204 Induktiver Sensor M18 Sn=8mm PNP NO;IFM.IGS204;ifm electronic;IGS204;;;1;pcs;Inductive sensor;;;IGS204;Measuring instruments, testing equipment;10-30V DC;;;;;;;;;;4021179102049
+ifm IFS204 Inductive sensor M12 short Sn=4mm PNP NO;IFM.IFS204;ifm electronic;IFS204;;;1;pcs;Inductive sensor;;;IFS204;Measuring instruments, testing equipment;10-30V DC;;;;;;;;;;4021179086790
+ifm IGS204 Inductive sensor M18 Sn=8mm PNP NO;IFM.IGS204;ifm electronic;IGS204;;;1;pcs;Inductive sensor;;;IGS204;Measuring instruments, testing equipment;10-30V DC;;;;;;;;;;4021179102049
 ifm PN7094 Elektronischer Drucksensor -1..10 bar Display 2x Schaltausgang IO-Link;IFM.PN7094;ifm electronic;PN7094;;;1;pcs;Pressure sensor;;;PN7094;Measuring instruments, testing equipment;18-30V DC;;;;;;;;;;4021179188876
 ifm PN2094 Elektronischer Drucksensor -1..10 bar Display Analog + IO-Link;IFM.PN2094;ifm electronic;PN2094;;;1;pcs;Pressure sensor;;;PN2094;Measuring instruments, testing equipment;18-30V DC;;;;;;;;;;4021179289061
 ifm TN2511 Elektronischer Temperatursensor -50..150°C Pt1000 Display IO-Link;IFM.TN2511;ifm electronic;TN2511;;;1;pcs;Temperature sensor;;;TN2511;Measuring instruments, testing equipment;18-32V DC;;;;;;;;;;4021179294263

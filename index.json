@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T15:49:30Z",
-  "commit": "bd973ef",
+  "database_updated": "2026-12-23T16:00:19Z",
+  "commit": "1c03ebf",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "c37660cfe3ee512b0afd7ce3038addb53824baa8333a56fe1701ab256fd7c671",
+  "all_sha256": "81762f33ca3f2dff1651cfd68b51039107cdc0a3c859a2faaef8706bc417377f",
   "manufacturers": [
     {
       "id": "abb",
@@ -43,6 +43,14 @@
       "items": 12,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "dfc3fa4469994ac75cd2fdb88ba57dc5810362d3dbc969ebf3aaba81d2e96963"
+    },
+    {
+      "id": "balluff_gmbh",
+      "name": "Balluff GmbH",
+      "file": "manufacturers/balluff_gmbh.csv",
+      "items": 20,
+      "updated": "2026-12-23T16:00:19Z",
+      "sha256": "c8183787d7b7a9920217bfdedd3a65a70af456f90a151ee82d2f40ae17ada72a"
     },
     {
       "id": "bals",
@@ -218,7 +226,7 @@
       "file": "manufacturers/ifm_electronic.csv",
       "items": 28,
       "updated": "2026-12-22T18:39:04Z",
-      "sha256": "a17a5c1193955c32108bd14b1df4b3bbf9af26b2c6e23893610f777cfd57eca5"
+      "sha256": "55fa2953198900d9856b519a2bbb0b7a05ad130c9474acdbe40a5de4740e3ab0"
     },
     {
       "id": "janitza",
@@ -370,7 +378,7 @@
       "file": "manufacturers/pepperl_fuchs.csv",
       "items": 25,
       "updated": "2026-12-22T18:39:04Z",
-      "sha256": "70141caab63be008e95386744e097358d00abca64cfd38ca32429d5370aab200"
+      "sha256": "3587d40723bc108198a48053effc2c95638904404204d834052a794885f689f1"
     },
     {
       "id": "phoenix_contact",
@@ -425,7 +433,7 @@
       "name": "Rutenbeck",
       "file": "manufacturers/rutenbeck.csv",
       "items": 36,
-      "updated": "2026-12-23T15:49:30Z",
+      "updated": "2026-12-23T15:50:35Z",
       "sha256": "b6b66546674ecfe8edfe96d1c23b58501f0871ce28c80360ae193c35e37ecfb5"
     },
     {

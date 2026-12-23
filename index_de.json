@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T15:49:30Z",
-  "commit": "bd973ef",
+  "database_updated": "2026-12-23T16:00:19Z",
+  "commit": "1c03ebf",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "af111b1d289328b00c29775f91a760c368dec6ab5cdcbb254358bc90bbf55376",
+  "all_sha256": "3d75b85202280a7a0a217e4c652a4b0eddb310ce8410bf065885bbd9fa54c91f",
   "manufacturers": [
     {
       "id": "abb",
@@ -43,6 +43,14 @@
       "items": 12,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "54cb0364e46a57a20b26692e60f87edf84cc9c6213c2d146119aca0fc8087c52"
+    },
+    {
+      "id": "balluff_gmbh",
+      "name": "Balluff GmbH",
+      "file": "manufacturers_de/balluff_gmbh.csv",
+      "items": 20,
+      "updated": "2026-12-23T16:00:19Z",
+      "sha256": "ab1469f5af8be07338557d508d47ccea65b6092bcdf46f6c2a11491e48251fbe"
     },
     {
       "id": "bals",
@@ -425,7 +433,7 @@
       "name": "Rutenbeck",
       "file": "manufacturers_de/rutenbeck.csv",
       "items": 36,
-      "updated": "2026-12-23T15:49:30Z",
+      "updated": "2026-12-23T15:50:35Z",
       "sha256": "41cf5b65d7656388295de1cccf550de50baabee7535dfc771bd37e7ae08c1ff1"
     },
     {
