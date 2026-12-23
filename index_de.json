@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T16:37:32Z",
-  "commit": "24bf2b6",
+  "database_updated": "2026-12-23T16:49:41Z",
+  "commit": "cda4044",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "54462c9e5ea6ef63cf88eec9697c802ccdb74c580943345fd50e1c7158700b1b",
+  "all_sha256": "c0f29f35fd2d9216480135d1cec0914346a3c686c90527b10e346b23183ad6b0",
   "manufacturers": [
     {
       "id": "abb",
@@ -161,7 +161,7 @@
       "name": "FRITZ! GmbH",
       "file": "manufacturers_de/fritz_gmbh.csv",
       "items": 16,
-      "updated": "2026-12-23T16:37:32Z",
+      "updated": "2026-12-23T16:39:50Z",
       "sha256": "58e335474bce7d7badc8208e3a857b45692ef60f24be18288c06bf9370dcd411"
     },
     {
@@ -411,6 +411,14 @@
       "items": 165,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "38ce6f9cda291e1cde3a716ceb8cd8017fcd4348eb11f3cf0beaeddceee75963"
+    },
+    {
+      "id": "pilz_gmbh_co_kg",
+      "name": "Pilz GmbH & Co. KG",
+      "file": "manufacturers_de/pilz_gmbh_co_kg.csv",
+      "items": 18,
+      "updated": "2026-12-23T16:49:41Z",
+      "sha256": "d19dc0fa41c24df4247e9e2c2f5f556acf1517197e5ac1d0cea545efd3623757"
     },
     {
       "id": "pollmann",

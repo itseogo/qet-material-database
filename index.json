@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T16:37:32Z",
-  "commit": "24bf2b6",
+  "database_updated": "2026-12-23T16:49:41Z",
+  "commit": "cda4044",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "d230d4a34a75181b27421eb8af1f23b3ba6c228762c8e9e9f89092d7c09164fc",
+  "all_sha256": "b702bfeb6085c4ca6621d38f687c76f69cd62c82fbdb507d8b05375c7bffa07d",
   "manufacturers": [
     {
       "id": "abb",
@@ -34,7 +34,7 @@
       "file": "manufacturers/adamczewski.csv",
       "items": 6,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "b610a3cd5022e71b2d843535113f4b8bb81a8292e703c932964993e0156eccf6"
+      "sha256": "e57bf4e2158b0372049ea3e51bf06a09b6e298c87f93c6d3003b67e96dbd2e31"
     },
     {
       "id": "b_r",
@@ -161,7 +161,7 @@
       "name": "FRITZ! GmbH",
       "file": "manufacturers/fritz_gmbh.csv",
       "items": 16,
-      "updated": "2026-12-23T16:37:32Z",
+      "updated": "2026-12-23T16:39:50Z",
       "sha256": "d9d3418fd668e149b0024de21805004d132cd9aaae788a3769352af909bcae6c"
     },
     {
@@ -413,6 +413,14 @@
       "sha256": "3be75e0960963e3a9ce798c24e32ed3f75b1b4e343fc8055bb8ec28ba3dc7e87"
     },
     {
+      "id": "pilz_gmbh_co_kg",
+      "name": "Pilz GmbH & Co. KG",
+      "file": "manufacturers/pilz_gmbh_co_kg.csv",
+      "items": 18,
+      "updated": "2026-12-23T16:49:41Z",
+      "sha256": "8c85a3f7c0ac4f831e987bfb6df3e5bd36184bf49924df3679fa98b243b91c49"
+    },
+    {
       "id": "pollmann",
       "name": "Pollmann",
       "file": "manufacturers/pollmann.csv",
@@ -498,7 +506,7 @@
       "file": "manufacturers/siemens.csv",
       "items": 946,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "a25d9286f9ae9a8cf5567be2a3bbb2d0b018a27d04ce462cbb3dfe9de9b354f6"
+      "sha256": "04aa10e5457c2ce8cf6cfca0ae8735565fcba811e71a4ab7c04577a02683a387"
     },
     {
       "id": "sma",
@@ -514,7 +522,7 @@
       "file": "manufacturers/spelsberg.csv",
       "items": 15,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "24495485c911af34743543c7eaac43e17f33bcf937ebe01485165a1e906867fc"
+      "sha256": "611983e52dcc3799fc85d8e4ef8c998f650410ac509dcaed7b5ba5e778f021d8"
     },
     {
       "id": "stego",
@@ -546,7 +554,7 @@
       "file": "manufacturers/theben.csv",
       "items": 20,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "59da3daad0dd7c6a1e69f064a323acac30dc26107828fb039786ff78d92a7b51"
+      "sha256": "cd6346202c3382262aef79116aff0a60460314ab9fe5d12d8b2fd9822724bb79"
     },
     {
       "id": "tinkerforge",

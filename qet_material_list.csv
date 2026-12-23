@@ -1257,8 +1257,8 @@ Theben JMG 4 T KNX Blind actuator 4-way MIX2 base module REG;THB.4930250;Theben;
 Theben DMG 2 T KNX Universal-Dimming actuator 2-way 400CO MIX2 base module REG;THB.4930270;Theben;4930270;;;1;pcs;KNX dimming actuator;;;DMG 2 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490006
 Theben HMG 4 T KNX Heating actuator 4-way Triac MIX2 base module REG;THB.4930240;Theben;4930240;;;1;pcs;KNX heating actuator;;;HMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490129
 Theben RM 8 T KNX Schalt-/Blind actuator 8-way FIX1 REG;THB.4940200;Theben;4940200;;;1;pcs;KNX switch actuator;;;RM 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468490839
-Theben RME 8 S KNX Switch actuator-Erweiterungsmodul 8-way MIX2 REG;THB.4930225;Theben;4930225;;;1;pcs;KNX switch actuator;;;RME 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493076
-Theben JME 4 T KNX Blind actuator-Erweiterungsmodul 4-way MIX2 REG;THB.4930255;Theben;4930255;;;1;pcs;KNX blind actuator;;;JME 4 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490075
+Theben RME 8 S KNX Switch actuator-expansion module 8-way MIX2 REG;THB.4930225;Theben;4930225;;;1;pcs;KNX switch actuator;;;RME 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493076
+Theben JME 4 T KNX Blind actuator-expansion module 4-way MIX2 REG;THB.4930255;Theben;4930255;;;1;pcs;KNX blind actuator;;;JME 4 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490075
 Theben thePrema P360 KNX UP Presence detector quadratisch white;THB.2079000;Theben;2079000;;;1;pcs;KNX presence detector;;;thePrema P360 KNX;KNX;30V DC;;;;110;110;47;;;;7612748004450
 Theben theRonda P360 KNX UP Presence detector rund white;THB.2089000;Theben;2089000;;;1;pcs;KNX presence detector;;;theRonda P360 KNX;KNX;30V DC;;;;110;110;47;;;;7612748005433
 Theben TA 4.1 KNX Tasterschnittstelle Binary input 4-way UP;THB.4969274;Theben;4969274;;;1;pcs;KNX binary input;;;TA 4.1 KNX;KNX;30V DC;;;;44;44;16;;;;4003468492109
@@ -1477,9 +1477,9 @@ Spelsberg Abox 040 AB-4² Verbindungsdose 4mm² with Steckklemmen IP65;SPB.80442
 Spelsberg Abox 060-L Verbindungsdose 6mm² grey leer IP65;SPB.80640001;Spelsberg;80640001;;;1;pcs;Junction box;;;Abox 060-L;Mechanics;;;;;110;110;67;;;;4013902660902
 Spelsberg Abox 060 AB-6² Verbindungsdose 6mm² with Hochklemmen IP65;SPB.80642101;Spelsberg;80642101;;;1;pcs;Junction box;;;Abox 060 AB-6²;Mechanics;;;;;110;110;67;;;;4013902660810
 Spelsberg Abox 100-L Verbindungsdose 10mm² grey leer IP65;SPB.81040001;Spelsberg;81040001;;;1;pcs;Junction box;;;Abox 100-L;Mechanics;;;;;140;140;79;;;;4013902660544
-Spelsberg Abox 100-10² Verbindungsdose 10mm² with Schraubklemmen IP65;SPB.81042001;Spelsberg;81042001;;;1;pcs;Junction box;;;Abox 100-10²;Mechanics;;;;;140;140;79;;;;4013902660483
+Spelsberg Abox 100-10² Verbindungsdose 10mm² with screw terminals IP65;SPB.81042001;Spelsberg;81042001;;;1;pcs;Junction box;;;Abox 100-10²;Mechanics;;;;;140;140;79;;;;4013902660483
 Spelsberg Abox 160-L Verbindungsdose 16mm² grey leer IP65;SPB.81640001;Spelsberg;81640001;;;1;pcs;Junction box;;;Abox 160-L;Mechanics;;;;;180;180;91;;;;4013902660391
-Spelsberg Abox 160-16² Verbindungsdose 16mm² with Schraubklemmen IP65;SPB.81642001;Spelsberg;81642001;;;1;pcs;Junction box;;;Abox 160-16²;Mechanics;;;;;180;180;91;;;;4013902660360
+Spelsberg Abox 160-16² Verbindungsdose 16mm² with screw terminals IP65;SPB.81642001;Spelsberg;81642001;;;1;pcs;Junction box;;;Abox 160-16²;Mechanics;;;;;180;180;91;;;;4013902660360
 Spelsberg TK PC 99-6-m Industrie-Empty enclosure Polycarbonat grey IP66 94x94x57mm;SPB.12740301;Spelsberg;12740301;;;1;pcs;Terminal box;;;TK PC 99-6-m;Mechanics;;;;;94;94;57;;;;4013902861620
 Spelsberg TK PC 1309-6-m Industrie-Empty enclosure Polycarbonat grey IP66 130x94x57mm;SPB.12740901;Spelsberg;12740901;;;1;pcs;Terminal box;;;TK PC 1309-6-m;Mechanics;;;;;130;94;57;;;;4013902861668
 Spelsberg TK PC 1811-9-m Industrie-Empty enclosure Polycarbonat grey IP66 180x110x90mm;SPB.12740601;Spelsberg;12740601;;;1;pcs;Terminal box;;;TK PC 1811-9-m;Mechanics;;;;;180;110;90;;;;4013902861729
@@ -1781,6 +1781,16 @@ Coupling relay RIFLINE 2 CO, 24V DC, Push-in, with manual override (test button)
 Coupling relay RIFLINE 2 CO, 230V AC, Push-in, with manual override (test button);PXC.2903310;Phoenix Contact;2903310;;Phoenix Contact;1;pcs;;;;RIF-2-RPT-LV-230AC/2X21;Relays, contactors;230 V AC;10 A;;;31;96;75;;;;4046356732529
 Coupling relay RIFLINE 4 CO, 24V DC, Push-in, with manual override (test button);PXC.2903308;Phoenix Contact;2903308;;Phoenix Contact;1;pcs;;;;RIF-2-RPT-LDP-24DC/4X21;Relays, contactors;24 V DC;6 A;;;31;96;75;;;;4046356732161
 Coupling relay RIFLINE 4 CO, 230V AC, Push-in, with manual override (test button);PXC.2903304;Phoenix Contact;2903304;;Phoenix Contact;1;pcs;;;;RIF-2-RPT-LV-230AC/4X21;Relays, contactors;230 V AC;6 A;;;31;96;75;;;;4046356732536
+Pilz PNOZ s3 safety relay 24 V DC, 2 NO, screw terminals;PILZ.750103;Pilz GmbH & Co. KG;750103;;;1;pcs;safety relay;;;PNOZ s3 24VDC 2 n/o;Relays, contactors;24 V DC;;;;17,5;98;120;;;;4046548025682
+Pilz PNOZ s4 safety relay 24 V DC, 3 NO and 1 NC, screw terminals;PILZ.750104;Pilz GmbH & Co. KG;750104;;;1;pcs;safety relay;;;PNOZ s4 24VDC 3 n/o 1 n/c;Relays, contactors;24 V DC;;;;22,5;98;120;;;;4046548025675
+Pilz PNOZ s4.1 safety relay 24 V DC, 3 NO and 1 NC, automatic restart, screw terminals;PILZ.750124;Pilz GmbH & Co. KG;750124;;;1;pcs;safety relay;;;PNOZ s4.1 24VDC 3 n/o 1 n/c;Relays, contactors;24 V DC;;;;22,5;98;120;;;;4046548054217
+Pilz PNOZ s4 safety relay 48-240 V AC/DC, 3 NO and 1 NC, screw terminals;PILZ.750134;Pilz GmbH & Co. KG;750134;;;1;pcs;safety relay;;;PNOZ s4 48-240VACDC 3 n/o 1 n/c;Relays, contactors;48-240 V AC/DC;;;;22,5;98;120;;;;4046548025606
+Pilz PNOZ s4.1 safety relay 48-240 V AC/DC, 3 NO and 1 NC, screw terminals;PILZ.750154;Pilz GmbH & Co. KG;750154;;;1;pcs;safety relay;;;PNOZ s4.1 48-240VACDC 3 n/o 1 n/c;Relays, contactors;48-240 V AC/DC;;;;22,5;98;120;;;;4046548054224
+Pilz PNOZ s4 C safety relay 24 V DC, 3 NO and 1 NC, spring-cage terminal;PILZ.751104;Pilz GmbH & Co. KG;751104;;;1;pcs;safety relay;;;PNOZ s4 C 24VDC 3 n/o 1 n/c;Relays, contactors;24 V DC;;;;22,5;100;120;;;;4046548025545
+Pilz PNOZ s4 C safety relay 48-240 V AC/DC, 3 NO and 1 NC, spring-cage terminal;PILZ.751134;Pilz GmbH & Co. KG;751134;;;1;pcs;safety relay;;;PNOZ s4 C 48-240VACDC 3 n/o 1 n/c;Relays, contactors;48-240 V AC/DC;;;;22,5;100;120;;;;4046548025477
+Pilz PNOZ s6 C safety relay 24 V DC, 3 NO and 1 NC, spring-cage terminal;PILZ.751106;Pilz GmbH & Co. KG;751106;;;1;pcs;safety relay;;;PNOZ s6 C 24VDC 3 n/o 1 n/c;Relays, contactors;24 V DC;;;;22,5;100;120;;;;4046548025521
+Pilz PNOZ X2.1 safety relay 24 V AC/DC, 2 NO, automatic restart, screw terminals;PILZ.774306;Pilz GmbH & Co. KG;774306;;;1;pcs;safety relay;;;PNOZ X2.1 24VAC/DC 2 n/o;Relays, contactors;24 V AC/DC;;;;22,5;87;121;;;;4046548011708
+Pilz PNOZ ms2p expansion module;PILZ.773810;Pilz GmbH & Co. KG;773810;;;1;pcs;safety relay;;;PNOZ ms2p;Relays, contactors;;;;;;;;;;;4046548012736
 Schneider Electric Acti9 iCT Installation contactor REG 25A 2NO 230V AC 1 mod.;SE.A9C20732;Schneider Electric;A9C20732;;;1;pcs;Installation contactor;;;A9C20732;Relays, contactors;230V AC;25A;;;18;81;60;;;;3606480088575
 Schneider Electric Acti9 iCT Installation contactor REG 25A 4NO 230V AC 2 mod.;SE.A9C20734;Schneider Electric;A9C20734;;;1;pcs;Installation contactor;;;A9C20734;Relays, contactors;230V AC;25A;;;36;81;60;;;;
 Schneider Electric Acti9 iCT Installation contactor REG 25A 4NO 230V AC 2 mod.;SE.A9C20834;Schneider Electric;A9C20834;;;1;pcs;Installation contactor;;;A9C20834;Relays, contactors;230V AC;25A;;;36;81;60;;;;3606480088599
@@ -2952,6 +2962,14 @@ Aufputz-SCHUKO-Socket 1-way WG 800, IP44, with Klappdeckel, grey;JUNG.820W;Jung;
 Aufputz-SCHUKO-Socket 2-way senkrecht WG 800, IP44, grey;JUNG.822W;Jung;822 W;;Jung;1;pcs;;;;822 W;Sensors, switches and pushbuttons;250 V;16 A;;;75;151;58;;;;4011377657908
 Aufputz-SCHUKO-Socket 2-way waagerecht WG 800, IP44, grey;JUNG.8220W;Jung;8220 W;;Jung;1;pcs;;;;8220 W;Sensors, switches and pushbuttons;250 V;16 A;;;151;75;58;;;;4011377658004
 Aufputz-Kombination Aus-/Wechselschalter + SCHUKO-Socket WG 800, senkrecht, IP44;JUNG.876W;Jung;876 W;;Jung;1;pcs;;;;876 W;Sensors, switches and pushbuttons;250 V;16 A;;;75;151;58;;;;4011377657700
+Pilz PSEN cs3.1p safety switch RFID IP6K9K;PILZ.541060;Pilz GmbH & Co. KG;541060;;;1;pcs;safety switch;;;PSEN cs3.1p;Sensors, switches and pushbuttons;;;;;;;;;;;4046548066999
+Pilz PSEN cs3.1p / PSEN cs3.1 safety switch RFID IP6K9K;PILZ.541010;Pilz GmbH & Co. KG;541010;;;1;pcs;safety switch;;;PSEN cs3.1p / PSEN cs3.1;Sensors, switches and pushbuttons;;;;;;;;;;;4046548067217
+Pilz PSEN cs3.1 M12/8-0,15m safety switch RFID IP6K9K;PILZ.541009;Pilz GmbH & Co. KG;541009;;;1;pcs;safety switch;;;PSEN cs3.1 M12/8-0,15m;Sensors, switches and pushbuttons;;;;;;;;;;;4046548065688
+Pilz PSEN 1.1p-20/8mm magnetic safety switch 24 V DC, 2 NO, IP65/IP67;PILZ.524120;Pilz GmbH & Co. KG;524120;;;1;pcs;safety switch;;;PSEN 1.1p-20;Sensors, switches and pushbuttons;24 V DC;;;;;;;;;;4046548003222
+Pilz PSEN 1.1p-20/8mm magnetic safety switch 24 V DC, 2 NO, IP65/IP67;PILZ.504220;Pilz GmbH & Co. KG;504220;;;1;pcs;safety switch;;;PSEN 1.1p-20;Sensors, switches and pushbuttons;24 V DC;;;;;;;;;;4046548003543
+Pilz PSEN ma1.1p-10/3mm magnetic safety switch 24 V DC, 2 NO, IP65/IP67;PILZ.506411;Pilz GmbH & Co. KG;506411;;;1;pcs;safety switch;;;PSEN ma1.1p-10;Sensors, switches and pushbuttons;24 V DC;;;;;;;;;;4046548066791
+Pilz PSEN 1.1a-20/8mm/5m magnetic safety switch;PILZ.524126;Pilz GmbH & Co. KG;524126;;;1;pcs;safety switch;;;PSEN 1.1a-20;Sensors, switches and pushbuttons;;;;;;;;;;;4046548026641
+Pilz PSEN ml b 1.1 safety door system 24 V DC, mechanical locking, IP67;PILZ.570400;Pilz GmbH & Co. KG;570400;;;1;pcs;safety switch;;;PSEN ml b 1.1;Sensors, switches and pushbuttons;24 V DC;;;;;;;;;;4046548081725
 Rittal SK 3110.000 Enclosure-Innentemperaturregler Thermostat CO +5..+55°C;RIT.3110000;Rittal;3110.000;;;1;pcs;Thermostat;;;SK 3110.000;Sensors, switches and pushbuttons;230V AC;10A;;;;;;;;;4028177036598
 Rittal SK 3118.000 Enclosure-Hygrostat 50-100% rF CO;RIT.3118000;Rittal;3118.000;;;1;pcs;Hygrostat;;;SK 3118.000;Sensors, switches and pushbuttons;230V AC;10A;;;;;;;;;4028177036734
 Rittal SK 3114.200 Digitale Enclosure-Temperaturanzeige and -regler +5..+55°C with NTC-Fühler;RIT.3114200;Rittal;3114.200;;;1;pcs;Thermostat;;;SK 3114.200;Sensors, switches and pushbuttons;230V AC;;;;;;;;;;4028177631434
@@ -3194,7 +3212,7 @@ Phoenix Contact AXL F AO8 1F Axioline F Analogausgangsmodul 8x U/I;PXC.2688080;P
 Phoenix Contact AXL F RTD4 1H Axioline F Temperaturmodul 4x RTD;PXC.2688556;Phoenix Contact;2688556;;;1;pcs;PLC temperature module;;;AXL F RTD4 1H;PLC;24V DC;;;;35;126.1;54;;;;4046356744201
 Siemens LOGO! 8 12/24RCE Logikmodul Display 8DI 4DO Relais Ethernet;SIE.6ED1052-1MD08-0BA2;Siemens;6ED1052-1MD08-0BA2;;;1;pcs;Logic module;;;LOGO! 12/24RCE;PLC;12/24V DC;;;;71.5;90;60;;;;4034106034474
 Siemens LOGO! 8 230RCE Logikmodul Display 8DI 4DO Relais Ethernet;SIE.6ED1052-1FB08-0BA2;Siemens;6ED1052-1FB08-0BA2;;;1;pcs;Logic module;;;LOGO! 230RCE;PLC;230V AC;;;;71.5;90;60;;;;4034106034436
-Siemens LOGO! DM8 12/24R Erweiterungsmodul 4DI 4DO Relais;SIE.6ED1055-1MB00-0BA2;Siemens;6ED1055-1MB00-0BA2;;;1;pcs;PLC expansion module;;;LOGO! DM8 12/24R;PLC;12/24V DC;;;;35.5;90;58;;;;4034106029456
+Siemens LOGO! DM8 12/24R expansion module 4DI 4DO Relais;SIE.6ED1055-1MB00-0BA2;Siemens;6ED1055-1MB00-0BA2;;;1;pcs;PLC expansion module;;;LOGO! DM8 12/24R;PLC;12/24V DC;;;;35.5;90;58;;;;4034106029456
 Siemens LOGO! AM2 analog input module 2AI 0-10V/0-20mA;SIE.6ED1055-1MA00-0BA2;Siemens;6ED1055-1MA00-0BA2;;;1;pcs;PLC expansion module;;;LOGO! AM2;PLC;12/24V DC;;;;35.5;90;58;;;;4034106029517
 Siemens SCALANCE XB005 Unmanaged Industrial Ethernet Switch 5x RJ45;SIE.6GK5005-0BA00-1AB2;Siemens;6GK5005-0BA00-1AB2;;;1;pcs;Ethernet switch;;;SCALANCE XB005;PLC;24V DC;;;;45;100;87;;;;4019169853903
 Siemens SCALANCE XB008 Unmanaged Industrial Ethernet Switch 8x RJ45;SIE.6GK5008-0BA10-1AB2;Siemens;6GK5008-0BA10-1AB2;;;1;pcs;Ethernet switch;;;SCALANCE XB008;PLC;24V DC;;;;45;100;87;;;;4047622598368
@@ -3439,9 +3457,9 @@ Siemens SITAS 4AM Steuer-/Isolation transformer 400VA 400V/230V AC IP00;SIE.4AM4
 Siemens SITAS 4AM Steuer-/Isolation transformer 500VA 400V/230V AC IP00;SIE.4AM5042-5AT10-0FA0;Siemens;4AM5042-5AT10-0FA0;;;1;pcs;Control transformer;;;4AM5042 500VA;Transformers;400V/230V AC;2.17A;;;;;;;;;
 Siemens SITAS 4AM Steuer-/Isolation transformer 1000VA 400V/230V AC IP00;SIE.4AM5742-5AT10-0FA0;Siemens;4AM5742-5AT10-0FA0;;;1;pcs;Control transformer;;;4AM5742 1000VA;Transformers;400V/230V AC;4.35A;;;;;;;;;4001869902036
 Vario-Isolation amplifier AD-TV 33 GL, Weitbereichsnetzteil, DIN rail;ADM.AD-TV33GL;Adamczewski;AD-TV 33 GL;;Adamczewski;1;pcs;;;;AD-TV 33 GL;Converters;20-253 V AC/DC;;;;;;;;;;
-Isolation amplifier AD-TV 300 GS, Normsignale (mA/V), Schraubklemmen;ADM.AD-TV300GS;Adamczewski;AD-TV 300 GS;;Adamczewski;1;pcs;;;;AD-TV 300 GS;Converters;20-253 V AC/DC;;;;;;;;;;
+Isolation amplifier AD-TV 300 GS, Normsignale (mA/V), screw terminals;ADM.AD-TV300GS;Adamczewski;AD-TV 300 GS;;Adamczewski;1;pcs;;;;AD-TV 300 GS;Converters;20-253 V AC/DC;;;;;;;;;;
 Speisetrennverstärker AD-STV 300 GS, 2-Draht-Transmitterspeisung;ADM.AD-STV300GS;Adamczewski;AD-STV 300 GS;;Adamczewski;1;pcs;;;;AD-STV 300 GS;Converters;20-253 V AC/DC;;;;;;;;;;
-Isolation amplifier bipolar/schnell AD-TV 810 GS, Schraubklemmen;ADM.AD-TV810GS;Adamczewski;AD-TV 810 GS;;Adamczewski;1;pcs;;;;AD-TV 810 GS;Converters;20-253 V AC/DC;;;;;;;;;;
+Isolation amplifier bipolar/schnell AD-TV 810 GS, screw terminals;ADM.AD-TV810GS;Adamczewski;AD-TV 810 GS;;Adamczewski;1;pcs;;;;AD-TV 810 GS;Converters;20-253 V AC/DC;;;;;;;;;;
 Messwertumformer AD-MV 110 GS, Potentiometer/Widerstand;ADM.AD-MV110GS;Adamczewski;AD-MV 110 GS;;Adamczewski;1;pcs;;;;AD-MV 110 GS;Converters;20-253 V AC/DC;;;;;;;;;;
 Temperatur-Messwertumformer AD-MV 500 GL, Pt100/Thermoelement;ADM.AD-MV500GL;Adamczewski;AD-MV 500 GL;;Adamczewski;1;pcs;;;;AD-MV 500 GL;Converters;20-253 V AC/DC;;;;;;;;;;
 Danfoss VLT AQUA Drive FC 202 Frequency inverter 0,37kW 3-phase 380-480V AC IP20 size A2;DAN.FC-202PK37T4E20;Danfoss;FC-202PK37T4E20;;;1;pcs;Frequency inverter (VFD);Water/Wastewater, Normal Overload 110%;;FC 202 0,37kW 3~;Converters;400V AC;1,3A;;;90;268;205;;;;
