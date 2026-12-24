@@ -5535,6 +5535,35 @@ Weidmüller PRO ECO 72W 24V 3A Power supply 1-phase;WDM.1469470000;Weidmüller;1
 Weidmüller PRO ECO 120W 24V 5A Power supply 1-phase;WDM.1469480000;Weidmüller;1469480000;;;1;pcs;Power supply;;;PRO ECO 120W 24V 5A;Voltage source and generator;24V DC;5A;;;40;125;100;;;;4050118275476
 Weidmüller PRO ECO 240W 24V 10A Power supply 1-phase;WDM.1469490000;Weidmüller;1469490000;;;1;pcs;Power supply;;;PRO ECO 240W 24V 10A;Voltage source and generator;24V DC;10A;;;60;125;100;;;;4050118275599
 Weidmüller PRO ECO 480W 24V 20A Power supply 1-phase;WDM.1469510000;Weidmüller;1469510000;;;1;pcs;Power supply;;;PRO ECO 480W 24V 20A;Voltage source and generator;24V DC;20A;;;100;125;120;;;;4050118275483
+Beckhoff EK1814, EtherCAT coupler, 4 digital inputs, 4 digital outputs, 24 V DC;BECKHOFF.EK1814;Beckhoff Automation;EK1814;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1814;PLC;24 V DC;;;;;;;;;;
+Beckhoff EK1818, EtherCAT coupler, 8 digital inputs, 4 digital outputs, 24 V DC;BECKHOFF.EK1818;Beckhoff Automation;EK1818;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1818;PLC;;;;;;;;;;;
+Beckhoff EK1828, EtherCAT coupler, 4 digital inputs, 8 digital outputs, 24 V DC;BECKHOFF.EK1828;Beckhoff Automation;EK1828;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1828;PLC;;;;;;;;;;;
+Beckhoff EK1914, EtherCAT coupler, 6 digital inputs, 6 digital outputs, 24 V DC;BECKHOFF.EK1914;Beckhoff Automation;EK1914;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1914;PLC;;;;;;;;;;;
+Beckhoff EL1008, EtherCAT terminal, 8-channel digital input, 24 V DC, 3 ms;BECKHOFF.EL1008;Beckhoff Automation;EL1008;;Beckhoff;1;pcs;EtherCAT terminal;;;EL1008;PLC;24 V DC;;;;;;;;;;
+Beckhoff EL1904, EtherCAT terminal, 4-channel digital input, 24 V DC, TwinSAFE;BECKHOFF.EL1904;Beckhoff Automation;EL1904;;Beckhoff;1;pcs;EtherCAT terminal;;;EL1904;PLC;;;;;;;;;;;
+Beckhoff EL2008, EtherCAT terminal, 8-channel digital output, 24 V DC, 0,5 A;BECKHOFF.EL2008;Beckhoff Automation;EL2008;;Beckhoff;1;pcs;EtherCAT terminal;;;EL2008;PLC;24 V DC;;;;;;;;;;
+Beckhoff EL2522, EtherCAT terminal, 2-Kanal-Pulse-Train-Ausgang, Inkr.-Enc.-Simulation, RS422, 50 mA;BECKHOFF.EL2522;Beckhoff Automation;EL2522;;Beckhoff;1;pcs;EtherCAT terminal;;;EL2522;PLC;;;;;;;;;;;
+Beckhoff EL2564-0010, EtherCAT terminal, 4-Kanal-LED output, 8…48 V DC, 3 A, RGBW, Common Cathode;BECKHOFF.EL2564-0010;Beckhoff Automation;EL2564-0010;;Beckhoff;1;pcs;EtherCAT terminal;;;EL2564-0010;PLC;;;;;;;;;;;
+Beckhoff EL2622, EtherCAT terminal, 2-Kanal-relay output, 230 V AC, 30 V DC, 5 A, without Powerkontakte;BECKHOFF.EL2622;Beckhoff Automation;EL2622;;Beckhoff;1;pcs;EtherCAT terminal;;;EL2622;PLC;;;;;;;;;;;
+Beckhoff EL2872, EtherCAT terminal, 16-channel digital output, 24 V DC, 0,5 A, Flachbandkabel;BECKHOFF.EL2872;Beckhoff Automation;EL2872;;Beckhoff;1;pcs;EtherCAT terminal;;;EL2872;PLC;;;;;;;;;;;
+Beckhoff EL2904, EtherCAT terminal, 4-channel digital output, 24 V DC, 0,5 A, TwinSAFE;BECKHOFF.EL2904;Beckhoff Automation;EL2904;;Beckhoff;1;pcs;EtherCAT terminal;;;EL2904;PLC;;;;;;;;;;;
+Beckhoff EL2911, EtherCAT terminal, 4-channel digital input + 1-channel digital output, 24 V DC, 10 A, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL2911;Beckhoff Automation;EL2911;;Beckhoff;1;pcs;EtherCAT terminal;;;EL2911;PLC;;;;;;;;;;;
+Beckhoff EL2912, EtherCAT terminal, 2-channel digital output, 24 V DC, 2 A, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL2912;Beckhoff Automation;EL2912;;Beckhoff;1;pcs;EtherCAT terminal;;;EL2912;PLC;;;;;;;;;;;
+Beckhoff EL4132, EtherCAT terminal, 2-channel analog output, Spannung, ±10 V, 16 Bit;BECKHOFF.EL4132;Beckhoff Automation;EL4132;;Beckhoff;1;pcs;EtherCAT terminal;;;EL4132;PLC;;;;;;;;;;;
+Beckhoff EL6021, EtherCAT terminal, 1-Kanal-communication interface, seriell, RS422/RS485;BECKHOFF.EL6021;Beckhoff Automation;EL6021;;Beckhoff;1;pcs;EtherCAT terminal;;;EL6021;PLC;;;;;;;;;;;
+Beckhoff EL6900, EtherCAT terminal, communication interface, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL6900;Beckhoff Automation;EL6900;;Beckhoff;1;pcs;EtherCAT terminal;;;EL6900;PLC;;;;;;;;;;;
+Beckhoff EL6910, EtherCAT terminal, communication interface, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL6910;Beckhoff Automation;EL6910;;Beckhoff;1;pcs;EtherCAT terminal;;;EL6910;PLC;;;;;;;;;;;
+Beckhoff EL6930, EtherCAT terminal, communication interface, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL6930;Beckhoff Automation;EL6930;;Beckhoff;1;pcs;EtherCAT terminal;;;EL6930;PLC;;;;;;;;;;;
+Beckhoff EL9012, EtherCAT terminal, end cap, Power- and E-Bus-Kontakte, grey;BECKHOFF.EL9012;Beckhoff Automation;EL9012;;Beckhoff;1;pcs;EtherCAT terminal;;;EL9012;PLC;;;;;;;;;;;
+Beckhoff EL9110, EtherCAT terminal, power feed, 24 V DC, 10 A, with Diagnose;BECKHOFF.EL9110;Beckhoff Automation;EL9110;;Beckhoff;1;pcs;EtherCAT terminal;;;EL9110;PLC;;;;;;;;;;;
+Beckhoff EL9184, EtherCAT terminal, potential distribution, 8 x 24 V DC, 8 x 0 V DC;BECKHOFF.EL9184;Beckhoff Automation;EL9184;;Beckhoff;1;pcs;EtherCAT terminal;;;EL9184;PLC;;;;;;;;;;;
+Beckhoff EL9410, EtherCAT terminal, Power supply zur E-Bus-Versorgung, 24 V DC, 2 A, with Diagnose;BECKHOFF.EL9410;Beckhoff Automation;EL9410;;Beckhoff;1;pcs;EtherCAT terminal;;;EL9410;PLC;24 V DC;;;;;;;;;;
+Beckhoff EP1008-0001, EtherCAT Box, 8-channel digital input, 24 V DC, 3 ms, M8;BECKHOFF.EP1008-0001;Beckhoff Automation;EP1008-0001;;Beckhoff;1;pcs;EtherCAT box;;;EP1008-0001;PLC;;;;;;;;;;;
+Beckhoff EP1008-0002, EtherCAT Box, 8-channel digital input, 24 V DC, 3 ms, M12;BECKHOFF.EP1008-0002;Beckhoff Automation;EP1008-0002;;Beckhoff;1;pcs;EtherCAT box;;;EP1008-0002;PLC;;;;;;;;;;;
+Beckhoff EP1918-0002, EtherCAT Box, 8-channel digital input, 24 V DC, M12, TwinSAFE, TwinSAFE Logic;BECKHOFF.EP1918-0002;Beckhoff Automation;EP1918-0002;;Beckhoff;1;pcs;EtherCAT box;;;EP1918-0002;PLC;;;;;;;;;;;
+Beckhoff EPP1008-0001, EtherCAT P-Box, 8-channel digital input, 24 V DC, 3 ms, M8;BECKHOFF.EPP1008-0001;Beckhoff Automation;EPP1008-0001;;Beckhoff;1;pcs;EtherCAT box;;;EPP1008-0001;PLC;24 V DC;;;;;;;;;;
+Beckhoff EPP1008-0002, EtherCAT P-Box, 8-channel digital input, 24 V DC, 3 ms, M12;BECKHOFF.EPP1008-0002;Beckhoff Automation;EPP1008-0002;;Beckhoff;1;pcs;EtherCAT box;;;EPP1008-0002;PLC;24 V DC;;;;;;;;;;
+Beckhoff EPP2339-0003, EtherCAT P-Box, 16-Kanal-Digital-Kombi, 24 V DC, 3 ms, 0,5 A, IP20-Plug;BECKHOFF.EPP2339-0003;Beckhoff Automation;EPP2339-0003;;Beckhoff;1;pcs;EtherCAT box;;;EPP2339-0003;PLC;;;;;;;;;;;
 B&R X20CP1584 X20 CPU Intel Atom Ethernet POWERLINK X2X;BR.X20CP1584;B&R;X20CP1584;;;1;pcs;PLC CPU;;;X20CP1584;PLC;24V DC;;;;150;99;85;;;;
 B&R X20CP1586 X20 CPU Intel Atom High-End Ethernet POWERLINK X2X;BR.X20CP1586;B&R;X20CP1586;;;1;pcs;PLC CPU;;;X20CP1586;PLC;24V DC;;;;150;99;85;;;;
 B&R X20CP0484 X20 Compact-S CPU ARM Ethernet POWERLINK X2X;BR.X20CP0484;B&R;X20CP0484;;;1;pcs;PLC CPU;;;X20CP0484;PLC;24V DC;;;;37.5;99;75;;;;

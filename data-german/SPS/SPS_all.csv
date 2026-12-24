@@ -1,5 +1,34 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Beckhoff EK1814, EtherCAT-Koppler, 4 digitale Eingänge, 4 digitale Ausgänge, 24 V DC;BECKHOFF.EK1814;Beckhoff Automation;EK1814;;Beckhoff;1;stk;EtherCAT-Koppler;;;EK1814;SPS;24 V DC;;;;;;;;;;
+Beckhoff EK1818, EtherCAT-Koppler, 8 digitale Eingänge, 4 digitale Ausgänge, 24 V DC;BECKHOFF.EK1818;Beckhoff Automation;EK1818;;Beckhoff;1;stk;EtherCAT-Koppler;;;EK1818;SPS;;;;;;;;;;;
+Beckhoff EK1828, EtherCAT-Koppler, 4 digitale Eingänge, 8 digitale Ausgänge, 24 V DC;BECKHOFF.EK1828;Beckhoff Automation;EK1828;;Beckhoff;1;stk;EtherCAT-Koppler;;;EK1828;SPS;;;;;;;;;;;
+Beckhoff EK1914, EtherCAT-Koppler, 6 digitale Eingänge, 6 digitale Ausgänge, 24 V DC;BECKHOFF.EK1914;Beckhoff Automation;EK1914;;Beckhoff;1;stk;EtherCAT-Koppler;;;EK1914;SPS;;;;;;;;;;;
+Beckhoff EL1008, EtherCAT-Klemme, 8-Kanal-Digital-Eingang, 24 V DC, 3 ms;BECKHOFF.EL1008;Beckhoff Automation;EL1008;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL1008;SPS;24 V DC;;;;;;;;;;
+Beckhoff EL1904, EtherCAT-Klemme, 4-Kanal-Digital-Eingang, 24 V DC, TwinSAFE;BECKHOFF.EL1904;Beckhoff Automation;EL1904;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL1904;SPS;;;;;;;;;;;
+Beckhoff EL2008, EtherCAT-Klemme, 8-Kanal-Digital-Ausgang, 24 V DC, 0,5 A;BECKHOFF.EL2008;Beckhoff Automation;EL2008;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL2008;SPS;24 V DC;;;;;;;;;;
+Beckhoff EL2522, EtherCAT-Klemme, 2-Kanal-Pulse-Train-Ausgang, Inkr.-Enc.-Simulation, RS422, 50 mA;BECKHOFF.EL2522;Beckhoff Automation;EL2522;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL2522;SPS;;;;;;;;;;;
+Beckhoff EL2564-0010, EtherCAT-Klemme, 4-Kanal-LED-Ausgang, 8…48 V DC, 3 A, RGBW, Common Cathode;BECKHOFF.EL2564-0010;Beckhoff Automation;EL2564-0010;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL2564-0010;SPS;;;;;;;;;;;
+Beckhoff EL2622, EtherCAT-Klemme, 2-Kanal-Relais-Ausgang, 230 V AC, 30 V DC, 5 A, ohne Powerkontakte;BECKHOFF.EL2622;Beckhoff Automation;EL2622;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL2622;SPS;;;;;;;;;;;
+Beckhoff EL2872, EtherCAT-Klemme, 16-Kanal-Digital-Ausgang, 24 V DC, 0,5 A, Flachbandkabel;BECKHOFF.EL2872;Beckhoff Automation;EL2872;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL2872;SPS;;;;;;;;;;;
+Beckhoff EL2904, EtherCAT-Klemme, 4-Kanal-Digital-Ausgang, 24 V DC, 0,5 A, TwinSAFE;BECKHOFF.EL2904;Beckhoff Automation;EL2904;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL2904;SPS;;;;;;;;;;;
+Beckhoff EL2911, EtherCAT-Klemme, 4-Kanal-Digital-Eingang + 1-Kanal-Digital-Ausgang, 24 V DC, 10 A, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL2911;Beckhoff Automation;EL2911;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL2911;SPS;;;;;;;;;;;
+Beckhoff EL2912, EtherCAT-Klemme, 2-Kanal-Digital-Ausgang, 24 V DC, 2 A, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL2912;Beckhoff Automation;EL2912;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL2912;SPS;;;;;;;;;;;
+Beckhoff EL4132, EtherCAT-Klemme, 2-Kanal-Analog-Ausgang, Spannung, ±10 V, 16 Bit;BECKHOFF.EL4132;Beckhoff Automation;EL4132;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL4132;SPS;;;;;;;;;;;
+Beckhoff EL6021, EtherCAT-Klemme, 1-Kanal-Kommunikations-Interface, seriell, RS422/RS485;BECKHOFF.EL6021;Beckhoff Automation;EL6021;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL6021;SPS;;;;;;;;;;;
+Beckhoff EL6900, EtherCAT-Klemme, Kommunikations-Interface, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL6900;Beckhoff Automation;EL6900;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL6900;SPS;;;;;;;;;;;
+Beckhoff EL6910, EtherCAT-Klemme, Kommunikations-Interface, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL6910;Beckhoff Automation;EL6910;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL6910;SPS;;;;;;;;;;;
+Beckhoff EL6930, EtherCAT-Klemme, Kommunikations-Interface, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL6930;Beckhoff Automation;EL6930;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL6930;SPS;;;;;;;;;;;
+Beckhoff EL9012, EtherCAT-Klemme, Endkappe, Power- und E-Bus-Kontakte, grau;BECKHOFF.EL9012;Beckhoff Automation;EL9012;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL9012;SPS;;;;;;;;;;;
+Beckhoff EL9110, EtherCAT-Klemme, Potenzialeinspeisung, 24 V DC, 10 A, mit Diagnose;BECKHOFF.EL9110;Beckhoff Automation;EL9110;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL9110;SPS;;;;;;;;;;;
+Beckhoff EL9184, EtherCAT-Klemme, Potenzialverteilung, 8 x 24 V DC, 8 x 0 V DC;BECKHOFF.EL9184;Beckhoff Automation;EL9184;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL9184;SPS;;;;;;;;;;;
+Beckhoff EL9410, EtherCAT-Klemme, Netzteil zur E-Bus-Versorgung, 24 V DC, 2 A, mit Diagnose;BECKHOFF.EL9410;Beckhoff Automation;EL9410;;Beckhoff;1;stk;EtherCAT-Klemme;;;EL9410;SPS;24 V DC;;;;;;;;;;
+Beckhoff EP1008-0001, EtherCAT Box, 8-Kanal-Digital-Eingang, 24 V DC, 3 ms, M8;BECKHOFF.EP1008-0001;Beckhoff Automation;EP1008-0001;;Beckhoff;1;stk;EtherCAT-Box;;;EP1008-0001;SPS;;;;;;;;;;;
+Beckhoff EP1008-0002, EtherCAT Box, 8-Kanal-Digital-Eingang, 24 V DC, 3 ms, M12;BECKHOFF.EP1008-0002;Beckhoff Automation;EP1008-0002;;Beckhoff;1;stk;EtherCAT-Box;;;EP1008-0002;SPS;;;;;;;;;;;
+Beckhoff EP1918-0002, EtherCAT Box, 8-Kanal-Digital-Eingang, 24 V DC, M12, TwinSAFE, TwinSAFE Logic;BECKHOFF.EP1918-0002;Beckhoff Automation;EP1918-0002;;Beckhoff;1;stk;EtherCAT-Box;;;EP1918-0002;SPS;;;;;;;;;;;
+Beckhoff EPP1008-0001, EtherCAT P-Box, 8-Kanal-Digital-Eingang, 24 V DC, 3 ms, M8;BECKHOFF.EPP1008-0001;Beckhoff Automation;EPP1008-0001;;Beckhoff;1;stk;EtherCAT-Box;;;EPP1008-0001;SPS;24 V DC;;;;;;;;;;
+Beckhoff EPP1008-0002, EtherCAT P-Box, 8-Kanal-Digital-Eingang, 24 V DC, 3 ms, M12;BECKHOFF.EPP1008-0002;Beckhoff Automation;EPP1008-0002;;Beckhoff;1;stk;EtherCAT-Box;;;EPP1008-0002;SPS;24 V DC;;;;;;;;;;
+Beckhoff EPP2339-0003, EtherCAT P-Box, 16-Kanal-Digital-Kombi, 24 V DC, 3 ms, 0,5 A, IP20-Stecker;BECKHOFF.EPP2339-0003;Beckhoff Automation;EPP2339-0003;;Beckhoff;1;stk;EtherCAT-Box;;;EPP2339-0003;SPS;;;;;;;;;;;
 B&R X20CP1584 X20 CPU Intel Atom Ethernet POWERLINK X2X;BR.X20CP1584;B&R;X20CP1584;;;1;stk;SPS CPU;;;X20CP1584;SPS;24V DC;;;;150;99;85;;;;
 B&R X20CP1586 X20 CPU Intel Atom High-End Ethernet POWERLINK X2X;BR.X20CP1586;B&R;X20CP1586;;;1;stk;SPS CPU;;;X20CP1586;SPS;24V DC;;;;150;99;85;;;;
 B&R X20CP0484 X20 Compact-S CPU ARM Ethernet POWERLINK X2X;BR.X20CP0484;B&R;X20CP0484;;;1;stk;SPS CPU;;;X20CP0484;SPS;24V DC;;;;37.5;99;75;;;;
