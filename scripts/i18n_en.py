@@ -18,6 +18,7 @@ FUNCTION_TO_EN: dict[str, str] = {
     "Austrittsfilter": "Exhaust filter",
     "Auswertgerät": "Evaluation unit",
     "Batteriemodul": "Battery module",
+    "Bedienpanel": "HMI panel",
     "Batteriespeicher": "Battery storage",
     "Batteriesteuerung": "Battery controller",
     "Befestigungsadapter": "Mounting adapter",
