@@ -6,6 +6,8 @@ import re
 
 FUNCTION_TO_EN: dict[str, str] = {
     "Abstandssensor": "Distance sensor",
+    "AS-i Digital-I/O-Modul": "AS-i digital I/O module",
+    "AS-i Eingangsmodul": "AS-i input module",
     "Abzweigdose": "Junction box",
     "AC-USV": "AC UPS",
     "Aderleitung": "Single-core wire",

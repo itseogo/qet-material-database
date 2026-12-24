@@ -1,0 +1,4 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Siemens SIMATIC AS-i IP67 K60, 2 A, M12;SIE.3RK1400-1DQ03-0AA3;Siemens;3RK1400-1DQ03-0AA3;;;1;stk;AS-i Digital-I/O-Modul;;;K60 4E/4A;SPS;;2 A;;;60;;;;;;
+Siemens SIMATIC AS-i IP67 K45, 200 mA, M12;SIE.3RK1200-0CQ20-0AA3;Siemens;3RK1200-0CQ20-0AA3;;;1;stk;AS-i Eingangsmodul;;;K45 4E;SPS;;200 mA;;;45;;;;;;
