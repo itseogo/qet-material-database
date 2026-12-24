@@ -1,16 +1,16 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-WAGO 221-412 COMPACT-Splicing connector 2-Leiter with Hebeln to 4mm² transparent;WAGO.221-412;Wago;221-412;;;1;pcs;Splicing connector;;;221-412;Terminals;450V;32A;;;;;;;;;4050821808435
-WAGO 221-413 COMPACT-Splicing connector 3-Leiter with Hebeln to 4mm² transparent;WAGO.221-413;Wago;221-413;;;1;pcs;Splicing connector;;;221-413;Terminals;450V;32A;;;;;;;;;4050821808442
-WAGO 221-415 COMPACT-Splicing connector 5-Leiter with Hebeln to 4mm² transparent;WAGO.221-415;Wago;221-415;;;1;pcs;Splicing connector;;;221-415;Terminals;450V;32A;;;;;;;;;4055143234658
-WAGO 221-612 COMPACT-Splicing connector 2-Leiter with Hebeln to 6mm² transparent;WAGO.221-612;Wago;221-612;;;1;pcs;Splicing connector;;;221-612;Terminals;450V;41A;;;;;;;;;4055143704168
-WAGO 221-613 COMPACT-Splicing connector 3-Leiter with Hebeln to 6mm² transparent;WAGO.221-613;Wago;221-613;;;1;pcs;Splicing connector;;;221-613;Terminals;450V;41A;;;;;;;;;4055143715416
-WAGO 221-615 COMPACT-Splicing connector 5-Leiter with Hebeln to 6mm² transparent;WAGO.221-615;Wago;221-615;;;1;pcs;Splicing connector;;;221-615;Terminals;450V;41A;;;;;;;;;4055143715478
-WAGO 221-2411 Durchgangsverbinder with Hebeln to 4mm² transparent;WAGO.221-2411;Wago;221-2411;;;1;pcs;Inline splicing connector;;;221-2411;Terminals;450V;32A;;;;;;;;;4055144049404
-WAGO 221-500 Befestigungsadapter for Series 221 (4mm²) DIN rail/Schraubmontage orange;WAGO.221-500;Wago;221-500;;;1;pcs;Mounting adapter;;;221-500;Terminals;;;;;;;;;;;4055143421942
-WAGO 2273-202 COMPACT-push-wire connector 2-Leiter 0.5-2.5mm² white/transparent;WAGO.2273-202;Wago;2273-202;;;1;pcs;Push-wire connector;;;2273-202;Terminals;450V;24A;;;;;;;;;4050821027843
-WAGO 2273-203 COMPACT-push-wire connector 3-Leiter 0.5-2.5mm² orange/transparent;WAGO.2273-203;Wago;2273-203;;;1;pcs;Push-wire connector;;;2273-203;Terminals;450V;24A;;;;;;;;;4050821027850
-WAGO 2273-204 COMPACT-push-wire connector 4-Leiter 0.5-2.5mm² red/transparent;WAGO.2273-204;Wago;2273-204;;;1;pcs;Push-wire connector;;;2273-204;Terminals;450V;24A;;;;;;;;;4050821027867
-WAGO 2273-205 COMPACT-push-wire connector 5-Leiter 0.5-2.5mm² yellow/transparent;WAGO.2273-205;Wago;2273-205;;;1;pcs;Push-wire connector;;;2273-205;Terminals;450V;24A;;;;;;;;;4050821027874
-WAGO 2273-208 COMPACT-push-wire connector 8-Leiter 0.5-2.5mm² hellgrau/transparent;WAGO.2273-208;Wago;2273-208;;;1;pcs;Push-wire connector;;;2273-208;Terminals;450V;24A;;;;;;;;;4050821027881
-WAGO 2273-500 Befestigungsadapter for Series 2273 DIN rail/Schraubmontage orange;WAGO.2273-500;Wago;2273-500;;;1;pcs;Mounting adapter;;;2273-500;Terminals;;;;;;;;;;;4050821101871
+WAGO 221-412 COMPACT-Splicing connector 2-Leiter with Hebeln to 4mm² transparent;WAGO.221-412;Wago;221-412;;;1;pcs;Splicing connector;;;221-412;Terminals;450V;32A;;;13,1;8,3;18,6;;;;4050821808435
+WAGO 221-413 COMPACT-Splicing connector 3-Leiter with Hebeln to 4mm² transparent;WAGO.221-413;Wago;221-413;;;1;pcs;Splicing connector;;;221-413;Terminals;450V;32A;;;18,8;8,4;18,6;;;;4050821808442
+WAGO 221-415 COMPACT-Splicing connector 5-Leiter with Hebeln to 4mm² transparent;WAGO.221-415;Wago;221-415;;;1;pcs;Splicing connector;;;221-415;Terminals;450V;32A;;;30;8,4;18,6;;;;4055143234658
+WAGO 221-612 COMPACT-Splicing connector 2-Leiter with Hebeln to 6mm² transparent;WAGO.221-612;Wago;221-612;;;1;pcs;Splicing connector;;;221-612;Terminals;450V;41A;;;16;10,1;21,1;;;;4055143704168
+WAGO 221-613 COMPACT-Splicing connector 3-Leiter with Hebeln to 6mm² transparent;WAGO.221-613;Wago;221-613;;;1;pcs;Splicing connector;;;221-613;Terminals;450V;41A;;;22,9;10,1;21,1;;;;4055143715416
+WAGO 221-615 COMPACT-Splicing connector 5-Leiter with Hebeln to 6mm² transparent;WAGO.221-615;Wago;221-615;;;1;pcs;Splicing connector;;;221-615;Terminals;450V;41A;;;36,7;10,1;21,1;;;;4055143715478
+WAGO 221-2411 Durchgangsverbinder with Hebeln to 4mm² transparent;WAGO.221-2411;Wago;221-2411;;;1;pcs;Inline splicing connector;;;221-2411;Terminals;450V;32A;;;8,1;8,9;35,5;;;;4055144049404
+WAGO 221-500 Befestigungsadapter for Series 221 (4mm²) DIN rail/Schraubmontage orange;WAGO.221-500;Wago;221-500;;;1;pcs;Mounting adapter;;;221-500;Terminals;;;;;17,5;77,6;25,5;;;;4055143421942
+WAGO 2273-202 COMPACT-push-wire connector 2-Leiter 0.5-2.5mm² white/transparent;WAGO.2273-202;Wago;2273-202;;;1;pcs;Push-wire connector;;;2273-202;Terminals;450V;24A;;;10;5,8;16,7;;;;4050821027843
+WAGO 2273-203 COMPACT-push-wire connector 3-Leiter 0.5-2.5mm² orange/transparent;WAGO.2273-203;Wago;2273-203;;;1;pcs;Push-wire connector;;;2273-203;Terminals;450V;24A;;;14;5,8;16,7;;;;4050821027850
+WAGO 2273-204 COMPACT-push-wire connector 4-Leiter 0.5-2.5mm² red/transparent;WAGO.2273-204;Wago;2273-204;;;1;pcs;Push-wire connector;;;2273-204;Terminals;450V;24A;;;18;5,8;16,7;;;;4050821027867
+WAGO 2273-205 COMPACT-push-wire connector 5-Leiter 0.5-2.5mm² yellow/transparent;WAGO.2273-205;Wago;2273-205;;;1;pcs;Push-wire connector;;;2273-205;Terminals;450V;24A;;;22;5,8;16,7;;;;4050821027874
+WAGO 2273-208 COMPACT-push-wire connector 8-Leiter 0.5-2.5mm² hellgrau/transparent;WAGO.2273-208;Wago;2273-208;;;1;pcs;Push-wire connector;;;2273-208;Terminals;450V;24A;;;18;10,4;16,7;;;;4050821027881
+WAGO 2273-500 Befestigungsadapter for Series 2273 DIN rail/Schraubmontage orange;WAGO.2273-500;Wago;2273-500;;;1;pcs;Mounting adapter;;;2273-500;Terminals;;;;;17,2;71;21,5;;;;4050821101871

@@ -95,9 +95,9 @@ VEGA VEGASWING 51 Vibrationsgrenzschalter für Flüssigkeiten;VEGA.PSW51;VEGA;PS
 VEGA VEGAMET 841 Auswert- und Anzeigegerät 4-20mA HART Feldgehäuse;VEGA.MET841;VEGA;MET841;;;1;stk;Auswertgerät;;;VEGAMET 841;Messgeräte, Prüfeinrichtungen;230V AC;;;;;;;;;;
 VEGA VEGAWELL 52 Hydrostatischer Hängedruckmessumformer Pegelsonde 4-20mA Keramikmesszelle;VEGA.WL52;VEGA;WL52;;;1;stk;Füllstandssensor;;;VEGAWELL 52;Messgeräte, Prüfeinrichtungen;24V DC;;;;;;;;;;
 VEGA VEGABOX 03 Druckausgleichs- und Klemmengehäuse mit Belüftungsfilter für VEGAWELL;VEGA.BOX03;VEGA;BOX03;;;1;stk;Druckausgleichsgehäuse;;;VEGABOX 03;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;
-Strommessumformer, Stromeingangssignal DC 140A, MODBUS RTU, Versorgungsspannung DC 24 V, 35 mm Baubreite;WAGO.789-621;Wago;789-621;;Wago;1;stk;;;;789-621;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4066966693911
-Strommessumformer, Stromeingangssignal DC 80A, MODBUS RTU, Versorgungsspannung DC 24 V;WAGO.789-620;Wago;789-620;;Wago;1;stk;;;;789-620;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4066966693935
-Strommessumformer, Stromeingangssignal: AC 50 A, MODBUS RTU, Versorgungsspannung DC 24 V, 35 mm Baubreite;WAGO.789-622;Wago;789-622;;Wago;1;stk;;;;789-622;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4066966693904
+Strommessumformer, Stromeingangssignal DC 140A, MODBUS RTU, Versorgungsspannung DC 24 V, 35 mm Baubreite;WAGO.789-621;Wago;789-621;;Wago;1;stk;;;;789-621;Messgeräte, Prüfeinrichtungen;;;;;35;90;55;;;;4066966693911
+Strommessumformer, Stromeingangssignal DC 80A, MODBUS RTU, Versorgungsspannung DC 24 V;WAGO.789-620;Wago;789-620;;Wago;1;stk;;;;789-620;Messgeräte, Prüfeinrichtungen;;;;;35;90;55;;;;4066966693935
+Strommessumformer, Stromeingangssignal: AC 50 A, MODBUS RTU, Versorgungsspannung DC 24 V, 35 mm Baubreite;WAGO.789-622;Wago;789-622;;Wago;1;stk;;;;789-622;Messgeräte, Prüfeinrichtungen;;;;;35;90;55;;;;4066966693904
 WAGO 855-305/100-201 Aufsteck-Stromwandler 100/5A 2.5VA Kl.1;WAGO.855-305/100-201;Wago;855-305/100-201;;;1;stk;Stromwandler;;;855-305 100/5A;Messgeräte, Prüfeinrichtungen;;100A;;;;;;;;;4050821749332
 WAGO 855-305/250-501 Aufsteck-Stromwandler 250/5A 5VA Kl.1;WAGO.855-305/250-501;Wago;855-305/250-501;;;1;stk;Stromwandler;;;855-305 250/5A;Messgeräte, Prüfeinrichtungen;;250A;;;;;;;;;4050821749363
 WAGO 855-305/400-1001 Aufsteck-Stromwandler 400/5A 10VA Kl.1;WAGO.855-305/400-1001;Wago;855-305/400-1001;;;1;stk;Stromwandler;;;855-305 400/5A;Messgeräte, Prüfeinrichtungen;;400A;;;;;;;;;4050821749387
@@ -106,11 +106,11 @@ WAGO 855-301/100-201 Aufsteck-Stromwandler 100/1A 2.5VA Kl.1;WAGO.855-301/100-20
 WAGO 855-301/250-501 Aufsteck-Stromwandler 250/1A 5VA Kl.1;WAGO.855-301/250-501;Wago;855-301/250-501;;;1;stk;Stromwandler;;;855-301 250/1A;Messgeräte, Prüfeinrichtungen;;250A;;;;;;;;;4050821616900
 WAGO 855-301/400-1001 Aufsteck-Stromwandler 400/1A 10VA Kl.1;WAGO.855-301/400-1001;Wago;855-301/400-1001;;;1;stk;Stromwandler;;;855-301 400/1A;Messgeräte, Prüfeinrichtungen;;400A;;;;;;;;;4050821616917
 WAGO 855-4001/100-001 Kabelumbau-Stromwandler teilbar 100/1A Kl.1;WAGO.855-4001/100-001;Wago;855-4001/100-001;;;1;stk;Kabelumbauwandler;;;855-4001 100/1A;Messgeräte, Prüfeinrichtungen;;100A;;;;;;;;;4050821880578
-WAGO 879-3000 Energiezähler Direktanschluss 65A MID Modbus/M-Bus 2xS0 (4PU);WAGO.879-3000;Wago;879-3000;;;1;stk;Energiezähler;;;879-3000;Messgeräte, Prüfeinrichtungen;230/400V AC;65A;;;;;;;;;4066966125405
-WAGO 879-3020 Energiezähler Direktanschluss 65A MID Modbus/M-Bus 2xS0 (4PS);WAGO.879-3020;Wago;879-3020;;;1;stk;Energiezähler;;;879-3020;Messgeräte, Prüfeinrichtungen;230/400V AC;65A;;;;;;;;;4066966125412
-WAGO 879-3040 Energiezähler Wandleranschluss 1A/5A MID Modbus/M-Bus 2xS0 (2PU CT);WAGO.879-3040;Wago;879-3040;;;1;stk;Energiezähler;;;879-3040;Messgeräte, Prüfeinrichtungen;230/400V AC;5A;;;;;;;;;4066966177299
-WAGO 879-3001 Energiezähler Direktanschluss 65A MID/METAS Modbus/M-Bus (4PU);WAGO.879-3001;Wago;879-3001;;;1;stk;Energiezähler;;;879-3001;Messgeräte, Prüfeinrichtungen;230/400V AC;65A;;;;;;;;;4066966439137
-WAGO 879-3021 Energiezähler Direktanschluss 65A MID/METAS Modbus/M-Bus (4PS);WAGO.879-3021;Wago;879-3021;;;1;stk;Energiezähler;;;879-3021;Messgeräte, Prüfeinrichtungen;230/400V AC;65A;;;;;;;;;4066966438680
+WAGO 879-3000 Energiezähler Direktanschluss 65A MID Modbus/M-Bus 2xS0 (4PU);WAGO.879-3000;Wago;879-3000;;;1;stk;Energiezähler;;;879-3000;Messgeräte, Prüfeinrichtungen;230/400V AC;65A;;;72;140;63;;;;4066966125405
+WAGO 879-3020 Energiezähler Direktanschluss 65A MID Modbus/M-Bus 2xS0 (4PS);WAGO.879-3020;Wago;879-3020;;;1;stk;Energiezähler;;;879-3020;Messgeräte, Prüfeinrichtungen;230/400V AC;65A;;;72;140;63;;;;4066966125412
+WAGO 879-3040 Energiezähler Wandleranschluss 1A/5A MID Modbus/M-Bus 2xS0 (2PU CT);WAGO.879-3040;Wago;879-3040;;;1;stk;Energiezähler;;;879-3040;Messgeräte, Prüfeinrichtungen;230/400V AC;5A;;;36;140;63;;;;4066966177299
+WAGO 879-3001 Energiezähler Direktanschluss 65A MID/METAS Modbus/M-Bus (4PU);WAGO.879-3001;Wago;879-3001;;;1;stk;Energiezähler;;;879-3001;Messgeräte, Prüfeinrichtungen;230/400V AC;65A;;;72;140;63;;;;4066966439137
+WAGO 879-3021 Energiezähler Direktanschluss 65A MID/METAS Modbus/M-Bus (4PS);WAGO.879-3021;Wago;879-3021;;;1;stk;Energiezähler;;;879-3021;Messgeräte, Prüfeinrichtungen;230/400V AC;65A;;;72;140;63;;;;4066966438680
 ZIEHL STWA1 Durchsteck-Stromwandler bis 100A mit 1m Anschlussleitung;ZHL.S225201;ZIEHL;S225201;;;1;stk;Stromwandler;;;STWA1;Messgeräte, Prüfeinrichtungen;;100A;;;;;;;;;
 ZIEHL STWA1H Stromwandler für Hutschienenmontage mit LED-Anzeige;ZHL.S225506;ZIEHL;S225506;;;1;stk;Stromwandler;;;STWA1H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4016138437621
 ZIEHL STWA1AH Elektronik-Stromwandler 0-15A AC Ausgang 0-20mA;ZHL.S225579;ZIEHL;S225579;;;1;stk;Stromwandler;;;STWA1AH;Messgeräte, Prüfeinrichtungen;;15A;;;;;;;;;4016138437645

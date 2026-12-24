@@ -9,23 +9,23 @@ description;designation;manufacturer;manufacturer_reference;machine_manufacturer
 16-Kanal-Digitaleingang, DC 24 V, 3 ms, Flachbandkabel;WAGO.750-1400;Wago;750-1400;;Wago;1;stk;;;;750-1400;SPS;;;;;12;100;74,1;;;;4045454880590
 16-Kanal-Digitaleingang, DC 24 V, 3 ms, Negativschaltend, Flachbandkabel;WAGO.750-1402;Wago;750-1402;;Wago;1;stk;;;;750-1402;SPS;;;;;12;100;74,1;;;;4045454898250
 16-Kanal-Digitaleingang, DC 24 V, 3 ms, Negativschaltend;WAGO.750-1407;Wago;750-1407;;Wago;1;stk;;;;750-1407;SPS;;;;;12;100;69;;;;4045454905583
-2 Pulsweitenausgänge, DC 24 V, 0,1 A, 250 Hz;WAGO.750-511;Wago;750-511;;Wago;1;stk;;;;750-511;SPS;;;;;;;;;;;4045454831585
-2 Pulsweitenausgänge, DC 24 V, 0,1 A, 250 Hz;WAGO.753-511;Wago;753-511;;Wago;1;stk;;;;753-511;SPS;;;;;;;;;;;4044918817394
-2-Kanal-Analogausgang, 0 … 20 mA;WAGO.750-552;Wago;750-552;;Wago;1;stk;;;;750-552;SPS;;;;;;;;;;;4045454393601
-2-Kanal-Analogausgang, 0 … 20 mA;WAGO.753-552;Wago;753-552;;Wago;1;stk;;;;753-552;SPS;;;;;;;;;;;4045454394585
-2-Kanal-Analogausgang, 4 … 20 mA;WAGO.750-554;Wago;750-554;;Wago;1;stk;;;;750-554;SPS;;;;;;;;;;;4045454393663
-2-Kanal-Analogausgang, 4 … 20 mA;WAGO.753-554;Wago;753-554;;Wago;1;stk;;;;753-554;SPS;;;;;;;;;;;4045454394592
-2-Kanal-Analogeingang, 0 … 20 mA, Differenzeingang;WAGO.750-452;Wago;750-452;;Wago;1;stk;;;;750-452;SPS;;;;;;;;;;;4045454484040
-2-Kanal-Analogeingang, 0 … 20 mA, Differenzeingang;WAGO.753-452;Wago;753-452;;Wago;1;stk;;;;753-452;SPS;;;;;;;;;;;4045454484118
-2-Kanal-Analogeingang, 0 … 20 mA, Single-Ended, 16 Bit;WAGO.750-472;Wago;750-472;;Wago;1;stk;;;;750-472;SPS;;;;;;;;;;;4045454393250
-2-Kanal-Analogeingang, 0 … 20 mA, Single-Ended, 16 Bit;WAGO.753-472;Wago;753-472;;Wago;1;stk;;;;753-472;SPS;;;;;;;;;;;4045454394516
-2-Kanal-Analogeingang, 4 … 20 mA, Differenzeingang;WAGO.750-454;Wago;750-454;;Wago;1;stk;;;;750-454;SPS;;;;;;;;;;;4045454483098
-2-Kanal-Analogeingang, 4 … 20 mA, Differenzeingang;WAGO.753-454;Wago;753-454;;Wago;1;stk;;;;753-454;SPS;;;;;;;;;;;4045454483289
-2-Kanal-Analogeingang, 4 … 20 mA, Single-Ended, 16 Bit;WAGO.750-474;Wago;750-474;;Wago;1;stk;;;;750-474;SPS;;;;;;;;;;;4045454393281
-2-Kanal-Analogeingang, 4 … 20 mA, Single-Ended, 16 Bit;WAGO.753-474;Wago;753-474;;Wago;1;stk;;;;753-474;SPS;;;;;;;;;;;4045454394523
-2-Kanal-Analogeingang, AC/DC 0 … 1 A, Differenzeingang;WAGO.750-475;Wago;750-475;;Wago;1;stk;;;;750-475;SPS;;;;;;;;;;;4045454439620
-2-Kanal-Analogeingang, DC 0 … 30 V, Differenzeingang;WAGO.750-483;Wago;750-483;;Wago;1;stk;;;;750-483;SPS;;;;;;;;;;;4045454478384
-2-Kanal-Analogeingang, Thermoelement K, Diagnose;WAGO.750-469;Wago;750-469;;Wago;1;stk;;;;750-469;SPS;;;;;;;;;;;4045454393083
+2 Pulsweitenausgänge, DC 24 V, 0,1 A, 250 Hz;WAGO.750-511;Wago;750-511;;Wago;1;stk;;;;750-511;SPS;;;;;12;100;69,8;;;;4045454831585
+2 Pulsweitenausgänge, DC 24 V, 0,1 A, 250 Hz;WAGO.753-511;Wago;753-511;;Wago;1;stk;;;;753-511;SPS;;;;;12;100;69,8;;;;4044918817394
+2-Kanal-Analogausgang, 0 … 20 mA;WAGO.750-552;Wago;750-552;;Wago;1;stk;;;;750-552;SPS;;;;;12;100;69,8;;;;4045454393601
+2-Kanal-Analogausgang, 0 … 20 mA;WAGO.753-552;Wago;753-552;;Wago;1;stk;;;;753-552;SPS;;;;;12;100;69,8;;;;4045454394585
+2-Kanal-Analogausgang, 4 … 20 mA;WAGO.750-554;Wago;750-554;;Wago;1;stk;;;;750-554;SPS;;;;;12;100;69,8;;;;4045454393663
+2-Kanal-Analogausgang, 4 … 20 mA;WAGO.753-554;Wago;753-554;;Wago;1;stk;;;;753-554;SPS;;;;;12;100;69,8;;;;4045454394592
+2-Kanal-Analogeingang, 0 … 20 mA, Differenzeingang;WAGO.750-452;Wago;750-452;;Wago;1;stk;;;;750-452;SPS;;;;;12;100;69,8;;;;4045454484040
+2-Kanal-Analogeingang, 0 … 20 mA, Differenzeingang;WAGO.753-452;Wago;753-452;;Wago;1;stk;;;;753-452;SPS;;;;;12;100;69,8;;;;4045454484118
+2-Kanal-Analogeingang, 0 … 20 mA, Single-Ended, 16 Bit;WAGO.750-472;Wago;750-472;;Wago;1;stk;;;;750-472;SPS;;;;;12;100;69,8;;;;4045454393250
+2-Kanal-Analogeingang, 0 … 20 mA, Single-Ended, 16 Bit;WAGO.753-472;Wago;753-472;;Wago;1;stk;;;;753-472;SPS;;;;;12;100;69,8;;;;4045454394516
+2-Kanal-Analogeingang, 4 … 20 mA, Differenzeingang;WAGO.750-454;Wago;750-454;;Wago;1;stk;;;;750-454;SPS;;;;;12;100;69,8;;;;4045454483098
+2-Kanal-Analogeingang, 4 … 20 mA, Differenzeingang;WAGO.753-454;Wago;753-454;;Wago;1;stk;;;;753-454;SPS;;;;;12;100;69,8;;;;4045454483289
+2-Kanal-Analogeingang, 4 … 20 mA, Single-Ended, 16 Bit;WAGO.750-474;Wago;750-474;;Wago;1;stk;;;;750-474;SPS;;;;;12;100;69,8;;;;4045454393281
+2-Kanal-Analogeingang, 4 … 20 mA, Single-Ended, 16 Bit;WAGO.753-474;Wago;753-474;;Wago;1;stk;;;;753-474;SPS;;;;;12;100;69,8;;;;4045454394523
+2-Kanal-Analogeingang, AC/DC 0 … 1 A, Differenzeingang;WAGO.750-475;Wago;750-475;;Wago;1;stk;;;;750-475;SPS;;;;;12;100;69,8;;;;4045454439620
+2-Kanal-Analogeingang, DC 0 … 30 V, Differenzeingang;WAGO.750-483;Wago;750-483;;Wago;1;stk;;;;750-483;SPS;;;;;12;100;69,8;;;;4045454478384
+2-Kanal-Analogeingang, Thermoelement K, Diagnose;WAGO.750-469;Wago;750-469;;Wago;1;stk;;;;750-469;SPS;;;;;12;100;69,8;;;;4045454393083
 2-Kanal-Digitalausgang, AC 230 V, 0,3 A, Solid State;WAGO.750-509;Wago;750-509;;Wago;1;stk;;;;750-509;SPS;;;;;12;100;69,8;;;;4045454393403
 2-Kanal-Digitalausgang, AC 230 V, 0,3 A, Solid State;WAGO.753-509;Wago;753-509;;Wago;1;stk;;;;753-509;SPS;;;;;12;100;69,8;;;;4045454394554
 2-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.750-501;Wago;750-501;;Wago;1;stk;;;;750-501;SPS;;;;;12;100;69,8;;;;4045454573171
@@ -47,27 +47,27 @@ description;designation;manufacturer;manufacturer_reference;machine_manufacturer
 2-Kanal-Relaisausgang, AC 250 V, 2,0 A, 2 Schließer;WAGO.753-512;Wago;753-512;;Wago;1;stk;;;;753-512;SPS;;;;;;;;;;;4045454429249
 2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 Schließer;WAGO.750-513;Wago;750-513;;Wago;1;stk;;;;750-513;SPS;;;;;;;;;;;4045454393434
 2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 Schließer;WAGO.753-513;Wago;753-513;;Wago;1;stk;;;;753-513;SPS;;;;;;;;;;;4050821404354
-2/4-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-464;Wago;750-464;;Wago;1;stk;;;;750-464;SPS;;;;;;;;;;;4045454976927
-3-Phasen-Leistungsmessung, AC 480 V 1 A;WAGO.750-493;Wago;750-493;;Wago;1;stk;;;;750-493;SPS;;;;;;;;;;;4055143374385
-3-Phasen-Leistungsmessung, AC 480 V 1 A;WAGO.750-494;Wago;750-494;;Wago;1;stk;;;;750-494;SPS;;;;;;;;;;;4050821548232
+2/4-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-464;Wago;750-464;;Wago;1;stk;;;;750-464;SPS;;;;;12;100;67,8;;;;4045454976927
+3-Phasen-Leistungsmessung, AC 480 V 1 A;WAGO.750-493;Wago;750-493;;Wago;1;stk;;;;750-493;SPS;;;;;12;100;67,8;;;;4055143374385
+3-Phasen-Leistungsmessung, AC 480 V 1 A;WAGO.750-494;Wago;750-494;;Wago;1;stk;;;;750-494;SPS;;;;;12;100;67,8;;;;4050821548232
 3-Phasen-Leistungsmessung, AC 690 V 1 A;WAGO.750-495;Wago;750-495;;Wago;1;stk;;;;750-495;SPS;;;;;24;100;67,8;;;;4050821548256
-4 Pulsweitenausgänge, DC 24 V, 0,2 A, 20 kHz, Einstellbar;WAGO.750-677;Wago;750-677;;Wago;1;stk;;;;750-677;SPS;;;;;;;;;;;4066966237146
-4-Kanal-Analogausgang, 0 … 20 mA;WAGO.750-553;Wago;750-553;;Wago;1;stk;;;;750-553;SPS;;;;;;;;;;;4045454668570
-4-Kanal-Analogausgang, 0 … 20 mA;WAGO.753-553;Wago;753-553;;Wago;1;stk;;;;753-553;SPS;;;;;;;;;;;4045454668587
-4-Kanal-Analogausgang, 4 … 20 mA;WAGO.753-555;Wago;753-555;;Wago;1;stk;;;;753-555;SPS;;;;;;;;;;;4045454643096
-4-Kanal-Analogausgang, DC 0 … 10 V;WAGO.750-559;Wago;750-559;;Wago;1;stk;;;;750-559;SPS;;;;;;;;;;;4045454490447
-4-Kanal-Analogausgang, DC 0 … 10 V;WAGO.753-559;Wago;753-559;;Wago;1;stk;;;;753-559;SPS;;;;;;;;;;;4045454490546
-4-Kanal-Analogausgang, DC ±10 V;WAGO.750-557;Wago;750-557;;Wago;1;stk;;;;750-557;SPS;;;;;;;;;;;4045454475437
-4-Kanal-Analogausgang, DC ±10 V;WAGO.753-557;Wago;753-557;;Wago;1;stk;;;;753-557;SPS;;;;;;;;;;;4045454475468
-4-Kanal-Analogausgang, Spannung / Strom;WAGO.750-564;Wago;750-564;;Wago;1;stk;;;;750-564;SPS;;;;;;;;;;;4055143933223
-4-Kanal-Analogeingang, 0 … 20 mA, Single-Ended;WAGO.750-453;Wago;750-453;;Wago;1;stk;;;;750-453;SPS;;;;;;;;;;;4045454481902
-4-Kanal-Analogeingang, DC 0 … 10 V, Single-Ended;WAGO.750-459;Wago;750-459;;Wago;1;stk;;;;750-459;SPS;;;;;;;;;;;4045454471507
-4-Kanal-Analogeingang, DC 0 … 10 V, Single-Ended;WAGO.750-468;Wago;750-468;;Wago;1;stk;;;;750-468;SPS;;;;;;;;;;;4045454393045
-4-Kanal-Analogeingang, DC ±10 V, Single-Ended;WAGO.750-457;Wago;750-457;;Wago;1;stk;;;;750-457;SPS;;;;;;;;;;;4045454485375
-4-Kanal-Analogeingang, Für Widerstandssensoren Pt100-/RTD;WAGO.750-460;Wago;750-460;;Wago;1;stk;;;;750-460;SPS;;;;;;;;;;;4045454848927
-4-Kanal-Analogeingang, Spannung / Strom, Differenzeingang, 16 Bit, Diagnose;WAGO.750-471;Wago;750-471;;Wago;1;stk;;;;750-471;SPS;;;;;;;;;;;4055143764520
-4-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-450;Wago;750-450;;Wago;1;stk;;;;750-450;SPS;;;;;;;;;;;4017332448635
-4-Kanal-Analogeingang, Widerstandssensoren/Thermoelemente/Widerstandsbrücken (DMS), 16 Bit, Diagnose, Eigensicher;WAGO.750-489;Wago;750-489;;Wago;1;stk;;;;750-489;SPS;;;;;;;;;;;4055143948029
+4 Pulsweitenausgänge, DC 24 V, 0,2 A, 20 kHz, Einstellbar;WAGO.750-677;Wago;750-677;;Wago;1;stk;;;;750-677;SPS;;;;;12;100;67,8;;;;4066966237146
+4-Kanal-Analogausgang, 0 … 20 mA;WAGO.750-553;Wago;750-553;;Wago;1;stk;;;;750-553;SPS;;;;;12;100;69,8;;;;4045454668570
+4-Kanal-Analogausgang, 0 … 20 mA;WAGO.753-553;Wago;753-553;;Wago;1;stk;;;;753-553;SPS;;;;;12;100;69,8;;;;4045454668587
+4-Kanal-Analogausgang, 4 … 20 mA;WAGO.753-555;Wago;753-555;;Wago;1;stk;;;;753-555;SPS;;;;;12;100;69,8;;;;4045454643096
+4-Kanal-Analogausgang, DC 0 … 10 V;WAGO.750-559;Wago;750-559;;Wago;1;stk;;;;750-559;SPS;;;;;12;100;69,8;;;;4045454490447
+4-Kanal-Analogausgang, DC 0 … 10 V;WAGO.753-559;Wago;753-559;;Wago;1;stk;;;;753-559;SPS;;;;;12;100;69,8;;;;4045454490546
+4-Kanal-Analogausgang, DC ±10 V;WAGO.750-557;Wago;750-557;;Wago;1;stk;;;;750-557;SPS;;;;;12;100;69,8;;;;4045454475437
+4-Kanal-Analogausgang, DC ±10 V;WAGO.753-557;Wago;753-557;;Wago;1;stk;;;;753-557;SPS;;;;;12;100;69,8;;;;4045454475468
+4-Kanal-Analogausgang, Spannung / Strom;WAGO.750-564;Wago;750-564;;Wago;1;stk;;;;750-564;SPS;;;;;12;100;69;;;;4055143933223
+4-Kanal-Analogeingang, 0 … 20 mA, Single-Ended;WAGO.750-453;Wago;750-453;;Wago;1;stk;;;;750-453;SPS;;;;;12;100;69,8;;;;4045454481902
+4-Kanal-Analogeingang, DC 0 … 10 V, Single-Ended;WAGO.750-459;Wago;750-459;;Wago;1;stk;;;;750-459;SPS;;;;;12;100;69,8;;;;4045454471507
+4-Kanal-Analogeingang, DC 0 … 10 V, Single-Ended;WAGO.750-468;Wago;750-468;;Wago;1;stk;;;;750-468;SPS;;;;;12;100;69,8;;;;4045454393045
+4-Kanal-Analogeingang, DC ±10 V, Single-Ended;WAGO.750-457;Wago;750-457;;Wago;1;stk;;;;750-457;SPS;;;;;12;100;69,8;;;;4045454485375
+4-Kanal-Analogeingang, Für Widerstandssensoren Pt100-/RTD;WAGO.750-460;Wago;750-460;;Wago;1;stk;;;;750-460;SPS;;;;;12;100;69,8;;;;4045454848927
+4-Kanal-Analogeingang, Spannung / Strom, Differenzeingang, 16 Bit, Diagnose;WAGO.750-471;Wago;750-471;;Wago;1;stk;;;;750-471;SPS;;;;;12;100;69,8;;;;4055143764520
+4-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-450;Wago;750-450;;Wago;1;stk;;;;750-450;SPS;;;;;12;100;69;;;;4017332448635
+4-Kanal-Analogeingang, Widerstandssensoren/Thermoelemente/Widerstandsbrücken (DMS), 16 Bit, Diagnose, Eigensicher;WAGO.750-489;Wago;750-489;;Wago;1;stk;;;;750-489;SPS;;;;;24;100;67,8;;;;4055143948029
 4-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.750-504;Wago;750-504;;Wago;1;stk;;;;750-504;SPS;;;;;12;100;69,8;;;;4045454582326
 4-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.753-504;Wago;753-504;;Wago;1;stk;;;;753-504;SPS;;;;;12;100;69,8;;;;4045454582364
 4-Kanal-Digitaleingang, DC 24 V, 0,2 ms, 2-Leiter-Anschluss;WAGO.750-433;Wago;750-433;;Wago;1;stk;;;;750-433;SPS;;;;;12;100;69,8;;;;4045454466183
@@ -83,12 +83,12 @@ description;designation;manufacturer;manufacturer_reference;machine_manufacturer
 4-Kanal-Digitaleingang, DC 24 V, 3 ms;WAGO.750-402;Wago;750-402;;Wago;1;stk;;;;750-402;SPS;;;;;12;100;69,8;;;;4045454392598
 4-Kanal-Digitaleingang, DC 24 V, 3 ms;WAGO.753-402;Wago;753-402;;Wago;1;stk;;;;753-402;SPS;;;;;12;100;69,8;;;;4045454394370
 4-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 4 Schließer;WAGO.750-515;Wago;750-515;;Wago;1;stk;;;;750-515;SPS;;;;;12;100;67,8;;;;4055143512831
-4-Port IO-Link-Master;WAGO.750-1657;Wago;750-1657;;Wago;1;stk;;;;750-1657;SPS;;;;;;;;;;;4066966426274
-8-Kanal-Analogausgang, DC 0 … 10 V/±10 V;WAGO.750-597;Wago;750-597;;Wago;1;stk;;;;750-597;SPS;;;;;;;;;;;4055143432146
-8-Kanal-Analogeingang, 0/4 … 20 mA, Single-Ended;WAGO.750-496;Wago;750-496;;Wago;1;stk;;;;750-496;SPS;;;;;;;;;;;4055143350365
-8-Kanal-Analogeingang, DC 0 … 10 V/±10 V, Single-Ended;WAGO.750-497;Wago;750-497;;Wago;1;stk;;;;750-497;SPS;;;;;;;;;;;4055143350389
-8-Kanal-Analogeingang, Thermoelement, Einstellbar;WAGO.750-498;Wago;750-498;;Wago;1;stk;;;;750-498;SPS;;;;;;;;;;;4055143944380
-8-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-451;Wago;750-451;;Wago;1;stk;;;;750-451;SPS;;;;;;;;;;;4017332258388
+4-Port IO-Link-Master;WAGO.750-1657;Wago;750-1657;;Wago;1;stk;;;;750-1657;SPS;;;;;12;100;69;;;;4066966426274
+8-Kanal-Analogausgang, DC 0 … 10 V/±10 V;WAGO.750-597;Wago;750-597;;Wago;1;stk;;;;750-597;SPS;;;;;12;100;69;;;;4055143432146
+8-Kanal-Analogeingang, 0/4 … 20 mA, Single-Ended;WAGO.750-496;Wago;750-496;;Wago;1;stk;;;;750-496;SPS;;;;;12;100;69;;;;4055143350365
+8-Kanal-Analogeingang, DC 0 … 10 V/±10 V, Single-Ended;WAGO.750-497;Wago;750-497;;Wago;1;stk;;;;750-497;SPS;;;;;12;100;69;;;;4055143350389
+8-Kanal-Analogeingang, Thermoelement, Einstellbar;WAGO.750-498;Wago;750-498;;Wago;1;stk;;;;750-498;SPS;;;;;12;100;69;;;;4055143944380
+8-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-451;Wago;750-451;;Wago;1;stk;;;;750-451;SPS;;;;;12;100;69;;;;4017332258388
 8-Kanal-Digitalausgang, DC 12 V, 1 A;WAGO.750-534;Wago;750-534;;Wago;1;stk;;;;750-534;SPS;;;;;12;100;67,8;;;;4045454754549
 8-Kanal-Digitalausgang, DC 24 V, 0,5 A, 2-Leiter-Anschluss;WAGO.750-1515;Wago;750-1515;;Wago;1;stk;;;;750-1515;SPS;;;;;12;100;69;;;;4050821085584
 8-Kanal-Digitalausgang, DC 24 V, 0,5 A, Diagnose;WAGO.750-537;Wago;750-537;;Wago;1;stk;;;;750-537;SPS;;;;;12;100;67,8;;;;4045454431853
@@ -106,14 +106,14 @@ description;designation;manufacturer;manufacturer_reference;machine_manufacturer
 8-Kanal-Digitaleingang, DC 5/12 V, 0,2 ms;WAGO.753-434;Wago;753-434;;Wago;1;stk;;;;753-434;SPS;;;;;12;100;69;;;;4050821041955
 8-Kanal-Digitaleingang, NAMUR, Eigensicher;WAGO.750-439;Wago;750-439;;Wago;1;stk;;;;750-439;SPS;;;;;24;100;67,8;;;;4050821623366
 8-Kanal-Digitaleingang, PTC;WAGO.750-1425;Wago;750-1425;;Wago;1;stk;;;;750-1425;SPS;;;;;12;100;69;;;;4050821880745
-AS-Interface-Master;WAGO.750-655;Wago;750-655;;Wago;1;stk;;;;750-655;SPS;;;;;;;;;;;4045454503024
-AS-Interface-Master;WAGO.753-655;Wago;753-655;;Wago;1;stk;;;;753-655;SPS;;;;;;;;;;;4045454641054
+AS-Interface-Master;WAGO.750-655;Wago;750-655;;Wago;1;stk;;;;750-655;SPS;;;;;12;100;67,8;;;;4045454503024
+AS-Interface-Master;WAGO.753-655;Wago;753-655;;Wago;1;stk;;;;753-655;SPS;;;;;12;100;69;;;;4045454641054
 Binäres Platzhaltermodul;WAGO.750-622;Wago;750-622;;Wago;1;stk;;;;750-622;SPS;;;;;12;100;69,8;;;;4045454721749
-CAN-Gateway;WAGO.750-658;Wago;750-658;;Wago;1;stk;;;;750-658;SPS;;;;;;;;;;;4050821642084
+CAN-Gateway;WAGO.750-658;Wago;750-658;;Wago;1;stk;;;;750-658;SPS;;;;;12;100;67,8;;;;4050821642084
 DALI-/DSI-Master;WAGO.750-641;Wago;750-641;;Wago;1;stk;;;;750-641;SPS;;;;;;;;;;;4045454394004
 DALI-Multi-Master-DC/DC-Converter;WAGO.753-620;Wago;753-620;;Wago;1;stk;;;;753-620;SPS;;;;;12;100;69,8;;;;4050821475729
-DALI-Multi-Master;WAGO.753-647;Wago;753-647;;Wago;1;stk;;;;753-647;SPS;;;;;;;;;;;4050821475712
-DC-Drive-Controller, DC 24 V, 5 A;WAGO.750-636;Wago;750-636;;Wago;1;stk;;;;750-636;SPS;;;;;;;;;;;4045454925307
+DALI-Multi-Master;WAGO.753-647;Wago;753-647;;Wago;1;stk;;;;753-647;SPS;;;;;12;100;69;;;;4050821475712
+DC-Drive-Controller, DC 24 V, 5 A;WAGO.750-636;Wago;750-636;;Wago;1;stk;;;;750-636;SPS;;;;;12;100;67,8;;;;4045454925307
 Distanzmodul;WAGO.750-616;Wago;750-616;;Wago;1;stk;;;;750-616;SPS;;;;;12;100;69,8;;;;4045454393908
 Distanzmodul;WAGO.750-621;Wago;750-621;;Wago;1;stk;;;;750-621;SPS;;;;;12;100;69,8;;;;4045454393946
 Endmodul zur Busverlängerung;WAGO.750-627;Wago;750-627;;Wago;1;stk;;;;750-627;SPS;;;;;24;100;69,8;;;;4045454901264
@@ -129,10 +129,10 @@ Feldbuskoppler Modbus TCP, 4. Generation;WAGO.750-362;Wago;750-362;;Wago;1;stk;;
 Feldbuskoppler PROFIBUS DP, 12 MBd, ECO;WAGO.750-343;Wago;750-343;;Wago;1;stk;;;;750-343;SPS;;;;;;;;;;;4045454422554
 Feldbuskoppler PROFIBUS DP, 2. Generation, 12 MBd;WAGO.750-333;Wago;750-333;;Wago;1;stk;;;;750-333;SPS;;;;;50,5;100;71,1;;;;4045454526856
 Feldbuskoppler PROFINET IO, 3. Generation, ECO Advanced;WAGO.750-377;Wago;750-377;;Wago;1;stk;;;;750-377;SPS;;;;;49,5;96,8;71,9;;;;4050821687443
-Funkempfänger EnOcean;WAGO.750-642;Wago;750-642;;Wago;1;stk;;;;750-642;SPS;;;;;;;;;;;4045454509583
+Funkempfänger EnOcean;WAGO.750-642;Wago;750-642;;Wago;1;stk;;;;750-642;SPS;;;;;24;100;72;;;;4045454509583
 IO-Link-Master;WAGO.750-657;Wago;750-657;;Wago;1;stk;;;;750-657;SPS;;;;;;;;;;;4045454989330
 KNX TP Secure Interface;WAGO.753-1646;Wago;753-1646;;Wago;1;stk;;;;753-1646;SPS;;;;;12;100;69;;;;4066966699210
-KNX/EIB/TP1-Schnittstelle;WAGO.753-646;Wago;753-646;;Wago;1;stk;;;;753-646;SPS;;;;;;;;;;;4045454778033
+KNX/EIB/TP1-Schnittstelle;WAGO.753-646;Wago;753-646;;Wago;1;stk;;;;753-646;SPS;;;;;12;100;69;;;;4045454778033
 Kopplermodul zur Busverlängerung;WAGO.750-628;Wago;750-628;;Wago;1;stk;;;;750-628;SPS;;;;;24;100;69,8;;;;4045454830991
 Netzteilfilter, DC 24 V;WAGO.750-626;Wago;750-626;;Wago;1;stk;;;;750-626;SPS;;;;;12;100;69,8;;;;4045454393977
 Potentialeinspeisung, AC 120 V, Sicherungshalter;WAGO.750-615;Wago;750-615;;Wago;1;stk;;;;750-615;SPS;;;;;12;100;69,8;;;;4045454605896
@@ -155,16 +155,16 @@ Potentialvervielfältigung, 8-fach 24 V;WAGO.750-603;Wago;750-603;;Wago;1;stk;;;
 Potentialvervielfältigung, 8-fach 24 V;WAGO.753-603;Wago;753-603;;Wago;1;stk;;;;753-603;SPS;;;;;12;100;69,8;;;;4050821867616
 Potentialvervielfältigung;WAGO.750-614;Wago;750-614;;Wago;1;stk;;;;750-614;SPS;;;;;12;100;69,8;;;;4045454393861
 Potentialvervielfältigung;WAGO.753-614;Wago;753-614;;Wago;1;stk;;;;753-614;SPS;;;;;12;100;69,8;;;;4045454394622
-Proportionalventilmodul;WAGO.750-632;Wago;750-632;;Wago;1;stk;;;;750-632;SPS;;;;;;;;;;;4050821782346
-SSI-Geber-Interface, 24 Bit, 125 kHz, Gray-Code;WAGO.750-630;Wago;750-630;;Wago;1;stk;;;;750-630;SPS;;;;;;;;;;;4045454879815
-Serielle Schnittstelle RS-232/485;WAGO.750-1652;Wago;750-1652;;Wago;1;stk;;;;750-1652;SPS;;;;;;;;;;;4066966371253
-Serielle Schnittstelle RS-232/485;WAGO.750-652;Wago;750-652;;Wago;1;stk;;;;750-652;SPS;;;;;;;;;;;4050821002949
-Serielle TTY-Schnittstelle, 9600 Baud, None, 8/1 Bits;WAGO.750-651;Wago;750-651;;Wago;1;stk;;;;750-651;SPS;;;;;;;;;;;4045454853006
-Steppercontroller, DC 24 V, 1,5 A;WAGO.750-671;Wago;750-671;;Wago;1;stk;;;;750-671;SPS;;;;;;;;;;;4045454853310
-Steppercontroller, DC 70 V, 7,5 A;WAGO.750-672;Wago;750-672;;Wago;1;stk;;;;750-672;SPS;;;;;;;;;;;4045454763701
-Steppercontroller, RS-422/DC 24 V, 20 mA;WAGO.750-670;Wago;750-670;;Wago;1;stk;;;;750-670;SPS;;;;;;;;;;;4045454539719
-Stepperservo, DC 70 V, 7,5 A, 6 Eingänge, 2 Ausgänge;WAGO.750-673;Wago;750-673;;Wago;1;stk;;;;750-673;SPS;;;;;;;;;;;4045454957193
+Proportionalventilmodul;WAGO.750-632;Wago;750-632;;Wago;1;stk;;;;750-632;SPS;;;;;12;100;69;;;;4050821782346
+SSI-Geber-Interface, 24 Bit, 125 kHz, Gray-Code;WAGO.750-630;Wago;750-630;;Wago;1;stk;;;;750-630;SPS;;;;;12;100;69,8;;;;4045454879815
+Serielle Schnittstelle RS-232/485;WAGO.750-1652;Wago;750-1652;;Wago;1;stk;;;;750-1652;SPS;;;;;12;100;67,8;;;;4066966371253
+Serielle Schnittstelle RS-232/485;WAGO.750-652;Wago;750-652;;Wago;1;stk;;;;750-652;SPS;;;;;12;100;67,8;;;;4050821002949
+Serielle TTY-Schnittstelle, 9600 Baud, None, 8/1 Bits;WAGO.750-651;Wago;750-651;;Wago;1;stk;;;;750-651;SPS;;;;;12;100;69,8;;;;4045454853006
+Steppercontroller, DC 24 V, 1,5 A;WAGO.750-671;Wago;750-671;;Wago;1;stk;;;;750-671;SPS;;;;;12;100;67,8;;;;4045454853310
+Steppercontroller, DC 70 V, 7,5 A;WAGO.750-672;Wago;750-672;;Wago;1;stk;;;;750-672;SPS;;;;;48;100;69,8;;;;4045454763701
+Steppercontroller, RS-422/DC 24 V, 20 mA;WAGO.750-670;Wago;750-670;;Wago;1;stk;;;;750-670;SPS;;;;;12;100;67,8;;;;4045454539719
+Stepperservo, DC 70 V, 7,5 A, 6 Eingänge, 2 Ausgänge;WAGO.750-673;Wago;750-673;;Wago;1;stk;;;;750-673;SPS;;;;;48;100;69,8;;;;4045454957193
 Systemeinspeisung, DC 24 V;WAGO.750-613;Wago;750-613;;Wago;1;stk;;;;750-613;SPS;;;;;12;100;69,8;;;;4045454393823
 Vor-/Rückwärtszähler, Eigensicher;WAGO.750-633;Wago;750-633;;Wago;1;stk;;;;750-633;SPS;;;;;24;100;67,8;;;;4050821386926
-Vor-/Rückwärtszähler;WAGO.750-404;Wago;750-404;;Wago;1;stk;;;;750-404;SPS;;;;;;;;;;;4045454429737
-Vor-/Rückwärtszähler;WAGO.753-404;Wago;753-404;;Wago;1;stk;;;;753-404;SPS;;;;;;;;;;;4045454430061
+Vor-/Rückwärtszähler;WAGO.750-404;Wago;750-404;;Wago;1;stk;;;;750-404;SPS;;;;;12;100;69,8;;;;4045454429737
+Vor-/Rückwärtszähler;WAGO.753-404;Wago;753-404;;Wago;1;stk;;;;753-404;SPS;;;;;12;100;69,8;;;;4045454430061
