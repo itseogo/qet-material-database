@@ -6,24 +6,24 @@ Controller CANopen, 128/64 KB Programm/RAM, D-Sub;WAGO.750-838;Wago;750-838;;Wag
 Controller CANopen, 128/64 KB Programm/RAM, MCS;WAGO.750-837;Wago;750-837;;Wago;1;pcs;;;;750-837;PLC;;;;;50,5;100;71,1;;;;4045454527105
 Controller ETHERNET, 1. Generation, ECO;WAGO.750-843;Wago;750-843;;Wago;1;pcs;;;;750-843;PLC;;;;;50,5;100;71,1;;;;4045454897888
 Controller ETHERNET, 1. Generation;WAGO.750-842;Wago;750-842;;Wago;1;pcs;;;;750-842;PLC;;;;;50,5;100;71,1;;;;4045454527198
-Controller ETHERNET, 3. Generation, Medienredundanz;WAGO.750-882;Wago;750-882;;Wago;1;pcs;;;;750-882;PLC;;;;;;;;;;;4050821174929
-Controller ETHERNET, 3. Generation, SD Card Slot, Medienredundanz;WAGO.750-885;Wago;750-885;;Wago;1;pcs;;;;750-885;PLC;;;;;;;;;;;4050821572206
-Controller ETHERNET, 3. Generation, SD Card Slot;WAGO.750-880;Wago;750-880;;Wago;1;pcs;;;;750-880;PLC;;;;;;;;;;;4050821134053
-Controller ETHERNET, 3. Generation;WAGO.750-881;Wago;750-881;;Wago;1;pcs;;;;750-881;PLC;;;;;;;;;;;4050821086826
+Controller ETHERNET, 3. Generation, Medienredundanz;WAGO.750-882;Wago;750-882;;Wago;1;pcs;;;;750-882;PLC;;;;;61,5;100;71,9;;;;4050821174929
+Controller ETHERNET, 3. Generation, SD Card Slot, Medienredundanz;WAGO.750-885;Wago;750-885;;Wago;1;pcs;;;;750-885;PLC;;;;;61,5;100;71,9;;;;4050821572206
+Controller ETHERNET, 3. Generation, SD Card Slot;WAGO.750-880;Wago;750-880;;Wago;1;pcs;;;;750-880;PLC;;;;;61,5;71,9;100;;;;4050821134053
+Controller ETHERNET, 3. Generation;WAGO.750-881;Wago;750-881;;Wago;1;pcs;;;;750-881;PLC;;;;;61,5;71,9;100;;;;4050821086826
 Controller EtherNet/IP, 4. Generation, 2 x ETHERNET, ECO;WAGO.750-823;Wago;750-823;;Wago;1;pcs;;;;750-823;PLC;;;;;49,5;96,8;71,9;;;;4055143889094
 Controller EtherNet/IP, 4. Generation, 2 x ETHERNET, SD-Karten-Steckplatz;WAGO.750-893;Wago;750-893;;Wago;1;pcs;;;;750-893;PLC;;;;;61,5;100;71,9;;;;4055143889179
 Controller KNX IP;WAGO.750-889;Wago;750-889;;Wago;1;pcs;;;;750-889;PLC;;;;;61,5;100;71,9;;;;4055143093330
 Controller Modbus TCP, 4. Generation, 2 x ETHERNET, ECO;WAGO.750-862;Wago;750-862;;Wago;1;pcs;;;;750-862;PLC;;;;;49,5;96,8;71,9;;;;4055143821308
 Controller Modbus TCP, 4. Generation, 2 x ETHERNET, SD-Karten-Steckplatz;WAGO.750-890;Wago;750-890;;Wago;1;pcs;;;;750-890;PLC;;;;;61,5;100;71,9;;;;4055143821407
 Controller Modbus TCP, 4. Generation, 2 x ETHERNET;WAGO.750-891;Wago;750-891;;Wago;1;pcs;;;;750-891;PLC;;;;;61,5;100;71,9;;;;4055143821513
-Controller PFC100, 2 x ETHERNET, ECO;WAGO.750-8100;Wago;750-8100;;Wago;1;pcs;;;;750-8100;PLC;;;;;;;;;;;4055143351805
-Controller PFC100, 2 x ETHERNET, RS-232/-485;WAGO.750-8102;Wago;750-8102;;Wago;1;pcs;;;;750-8102;PLC;;;;;;;;;;;4055143351829
-Controller PFC100, 2 x ETHERNET;WAGO.750-8101;Wago;750-8101;;Wago;1;pcs;;;;750-8101;PLC;;;;;;;;;;;4055143351843
+Controller PFC100, 2 x ETHERNET, ECO;WAGO.750-8100;Wago;750-8100;;Wago;1;pcs;;;;750-8100;PLC;;;;;49,5;96,8;71,9;;;;4055143351805
+Controller PFC100, 2 x ETHERNET, RS-232/-485;WAGO.750-8102;Wago;750-8102;;Wago;1;pcs;;;;750-8102;PLC;;;;;61,5;100;71,9;;;;4055143351829
+Controller PFC100, 2 x ETHERNET;WAGO.750-8101;Wago;750-8101;;Wago;1;pcs;;;;750-8101;PLC;;;;;61,5;100;71,9;;;;4055143351843
 Controller PFC100, 2. Generation, 2 x ETHERNET, ECO;WAGO.750-8110;Wago;750-8110;;Wago;1;pcs;;;;750-8110;PLC;;;;;49,5;96,8;71,9;;;;4066966459951
 Controller PFC100, 2. Generation, 2 x ETHERNET, RS-232/-485;WAGO.750-8112;Wago;750-8112;;Wago;1;pcs;;;;750-8112;PLC;;;;;61,5;100;71,9;;;;4066966461046
 Controller PFC100, 2. Generation, 2 x ETHERNET;WAGO.750-8111;Wago;750-8111;;Wago;1;pcs;;;;750-8111;PLC;;;;;61,5;100;71,9;;;;4066966460858
 Controller PFC200, 2 x ETHERNET, RS-232/-485, CAN, CANopen, PROFIBUS-Master;WAGO.750-8208;Wago;750-8208;;Wago;1;pcs;;;;750-8208;PLC;;;;;112;100;71,9;;;;4055143554220
-Controller PFC200, 2 x ETHERNET, RS-232/-485, Mobilfunkmodul;WAGO.750-8207;Wago;750-8207;;Wago;1;pcs;;;;750-8207;PLC;;;;;;;;;;;4055143349765
+Controller PFC200, 2 x ETHERNET, RS-232/-485, Mobilfunkmodul;WAGO.750-8207;Wago;750-8207;;Wago;1;pcs;;;;750-8207;PLC;;;;;102,5;100;71,9;;;;4055143349765
 Controller PFC200, 2. Generation, 2 x ETHERNET, 2 x 100Base-FX;WAGO.750-8211;Wago;750-8211;;Wago;1;pcs;;;;750-8211;PLC;;;;;78,6;100;71,9;;;;4066966100921
 Controller PFC200, 2. Generation, 2 x ETHERNET, CAN, CANopen;WAGO.750-8213;Wago;750-8213;;Wago;1;pcs;;;;750-8213;PLC;;;;;78,6;100;71,9;;;;4055143759687
 Controller PFC200, 2. Generation, 2 x ETHERNET, RS-232/-485, CAN, CANopen, PROFIBUS-Slave;WAGO.750-8216;Wago;750-8216;;Wago;1;pcs;;;;750-8216;PLC;;;;;112;100;71,9;;;;4055143759809

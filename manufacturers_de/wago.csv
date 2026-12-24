@@ -1,10 +1,10 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Bauteilmodul mit Diode, mit 8 Stück, Diode 1N4007, 2,50 mm²;WAGO.289-101;Wago;289-101;;Wago;1;stk;;;;289-101;Klemmen;;;;;42,5;;62,5;;;;4045454192747
-Bauteilmodul mit Diode, mit 8 Stück, Diode P600B, 2,50 mm²;WAGO.289-103;Wago;289-103;;Wago;1;stk;;;;289-103;Klemmen;;;;;42,5;;62,5;;;;4045454569372
+Bauteilmodul mit Diode, mit 8 Stück, Diode 1N4007, 2,50 mm²;WAGO.289-101;Wago;289-101;;Wago;1;stk;;;;289-101;Klemmen;;;;;42,5;32;62,5;;;;4045454192747
+Bauteilmodul mit Diode, mit 8 Stück, Diode P600B, 2,50 mm²;WAGO.289-103;Wago;289-103;;Wago;1;stk;;;;289-103;Klemmen;;;;;42,5;32;62,5;;;;4045454569372
 Bauteilmodul mit Widerstand, mit 1 Stück, Widerstand 9K1, 5 Watt, im Montagesockel;WAGO.289-128;Wago;289-128;;Wago;1;stk;;;;289-128;Klemmen;;;;;13;85;34;;;;4044918147620
-Bauteilmodul mit Widerstand, mit 8 Stück, Widerstand 2K7, 0,6 Watt, 2,50 mm²;WAGO.289-114;Wago;289-114;;Wago;1;stk;;;;289-114;Klemmen;;;;;42,5;;62,5;;;;4045454192938
-Leiterplatte zum Selbstbestücken, mit 8 Bestückungsplätzen, 2,50 mm²;WAGO.289-131;Wago;289-131;;Wago;1;stk;;;;289-131;Klemmen;;;;;42,5;;62,5;;;;4045454193065
+Bauteilmodul mit Widerstand, mit 8 Stück, Widerstand 2K7, 0,6 Watt, 2,50 mm²;WAGO.289-114;Wago;289-114;;Wago;1;stk;;;;289-114;Klemmen;;;;;42,5;32;62,5;;;;4045454192938
+Leiterplatte zum Selbstbestücken, mit 8 Bestückungsplätzen, 2,50 mm²;WAGO.289-131;Wago;289-131;;Wago;1;stk;;;;289-131;Klemmen;;;;;42,5;32;62,5;;;;4045454193065
 Schaltermodul, mit 2 poligem Ausschalter, Schaltspannung AC 250 V, Schaltstrom 16 A;WAGO.789-802;Wago;789-802;;Wago;1;stk;;;;789-802;Klemmen;;;;;17,5;90;55;;;;4050821274810
 Schaltermodul, mit Ausschalter, Schaltspannung AC 250 V, Schaltstrom 16 A;WAGO.789-801;Wago;789-801;;Wago;1;stk;;;;789-801;Klemmen;;;;;17,5;90;55;;;;4050821274742
 Schaltermodul, mit Austaster, Schaltspannung AC 250 V, Schaltstrom 16 A;WAGO.789-803;Wago;789-803;;Wago;1;stk;;;;789-803;Klemmen;;;;;17,5;90;55;;;;4050821274827
@@ -72,9 +72,9 @@ Potentialabgriff für Hochstromklemme Serie 285, 185 mm², grau;WAGO.285-1175;Wa
 2-Leiter-Durchgangsklemme, 10 mm², für Anwendungen Ex e II geeignet, seitliche und mittige Beschriftung, für Tragschiene 35 x 15 und 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², orange;WAGO.2010-1202;Wago;2010-1202;;Wago;1;stk;;;;2010-1202;Klemmen;;;;;10;67,8;43,5;;;;4017332076111
 2-Leiter-Durchgangsklemme, 16 mm², für Anwendungen Ex e II geeignet, seitliche und mittige Beschriftung, für Tragschiene 35 x 15 und 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², orange;WAGO.2016-1202;Wago;2016-1202;;Wago;1;stk;;;;2016-1202;Klemmen;;;;;12;69,8;43,5;;;;4017332076555
 2-Leiter-Durchgangsklemme, 185 mm², für Anwendungen Ex e II geeignet, seitliche Beschriftungsaufnahmen, nur auf Tragschiene 35 x 15, POWER CAGE CLAMP, 185,00 mm², lichtgrau;WAGO.285-1189;Wago;285-1189;;Wago;1;stk;;;;285-1189;Klemmen;;;;;32;130;116;;;;4055143067089
-2-Leiter-Durchgangsklemme, 185 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 185,00 mm², blau;WAGO.285-1164;Wago;285-1164;;Wago;1;stk;;;;285-1164;Klemmen;;;;;32;;170;;;;4055143424158
-2-Leiter-Durchgangsklemme, 185 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 185,00 mm², dunkelgrau-gelb;WAGO.285-1167;Wago;285-1167;;Wago;1;stk;;;;285-1167;Klemmen;;;;;32;;170;;;;4055143424134
-2-Leiter-Durchgangsklemme, 185 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 185,00 mm², grau;WAGO.285-1161;Wago;285-1161;;Wago;1;stk;;;;285-1161;Klemmen;;;;;32;;170;;;;4055143424141
+2-Leiter-Durchgangsklemme, 185 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 185,00 mm², blau;WAGO.285-1164;Wago;285-1164;;Wago;1;stk;;;;285-1164;Klemmen;;;;;32;123;170;;;;4055143424158
+2-Leiter-Durchgangsklemme, 185 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 185,00 mm², dunkelgrau-gelb;WAGO.285-1167;Wago;285-1167;;Wago;1;stk;;;;285-1167;Klemmen;;;;;32;123;170;;;;4055143424134
+2-Leiter-Durchgangsklemme, 185 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 185,00 mm², grau;WAGO.285-1161;Wago;285-1161;;Wago;1;stk;;;;285-1161;Klemmen;;;;;32;123;170;;;;4055143424141
 2-Leiter-Durchgangsklemme, 185 mm², seitliche Beschriftungsaufnahmen, nur auf Tragschiene 35 x 15, POWER CAGE CLAMP, 185,00 mm², dunkelgrau-gelb;WAGO.285-1181;Wago;285-1181;;Wago;1;stk;;;;285-1181;Klemmen;;;;;32;130;116;;;;4055143418508
 2-Leiter-Durchgangsklemme, 2,5 mm², für Anwendungen Ex e II geeignet, seitliche und mittige Beschriftung, für Tragschiene 35 x 15 und 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², gelb;WAGO.2002-1206;Wago;2002-1206;;Wago;1;stk;;;;2002-1206;Klemmen;;;;;5,2;48,5;39,5;;;;4044918081412
 2-Leiter-Durchgangsklemme, 2,5 mm², für Anwendungen Ex e II geeignet, seitliche und mittige Beschriftung, für Tragschiene 35 x 15 und 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2002-1202;Wago;2002-1202;;Wago;1;stk;;;;2002-1202;Klemmen;;;;;5,2;48,5;39,5;;;;4017332999182
@@ -88,16 +88,16 @@ Potentialabgriff für Hochstromklemme Serie 285, 185 mm², grau;WAGO.285-1175;Wa
 2-Leiter-Durchgangsklemme, 4 mm², für Anwendungen Ex e II geeignet, seitliche und mittige Beschriftung, für Tragschiene 35 x 15 und 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², schwarz;WAGO.2004-1205;Wago;2004-1205;;Wago;1;stk;;;;2004-1205;Klemmen;;;;;6,2;52,3;39,5;;;;4045454537449
 2-Leiter-Durchgangsklemme, 50 mm², für Anwendungen Ex e II geeignet, seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 50,00 mm², lichtgrau;WAGO.285-143;Wago;285-143;;Wago;1;stk;;;;285-143;Klemmen;;;;;20;94;87;;;;4066966619942
 2-Leiter-Durchgangsklemme, 50 mm², für Anwendungen Ex e II geeignet, seitliche Beschriftungsaufnahmen, nur auf Tragschiene 35 x 15, POWER CAGE CLAMP, 50,00 mm², lichtgrau;WAGO.285-950;Wago;285-950;;Wago;1;stk;;;;285-950;Klemmen;;;;;20;94;87;;;;4066966253139
-2-Leiter-Durchgangsklemme, 50 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 50,00 mm², blau;WAGO.285-144;Wago;285-144;;Wago;1;stk;;;;285-144;Klemmen;;;;;20;;130;;;;4066966253320
-2-Leiter-Durchgangsklemme, 50 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 50,00 mm², dunkelgrau-gelb;WAGO.285-147;Wago;285-147;;Wago;1;stk;;;;285-147;Klemmen;;;;;20;;130;;;;4066966253283
-2-Leiter-Durchgangsklemme, 50 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 50,00 mm², grau;WAGO.285-141;Wago;285-141;;Wago;1;stk;;;;285-141;Klemmen;;;;;20;;130;;;;4066966253405
+2-Leiter-Durchgangsklemme, 50 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 50,00 mm², blau;WAGO.285-144;Wago;285-144;;Wago;1;stk;;;;285-144;Klemmen;;;;;20;94;130;;;;4066966253320
+2-Leiter-Durchgangsklemme, 50 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 50,00 mm², dunkelgrau-gelb;WAGO.285-147;Wago;285-147;;Wago;1;stk;;;;285-147;Klemmen;;;;;20;94;130;;;;4066966253283
+2-Leiter-Durchgangsklemme, 50 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 50,00 mm², grau;WAGO.285-141;Wago;285-141;;Wago;1;stk;;;;285-141;Klemmen;;;;;20;94;130;;;;4066966253405
 2-Leiter-Durchgangsklemme, 50 mm², seitliche Beschriftungsaufnahmen, nur auf Tragschiene 35 x 15, POWER CAGE CLAMP, 50,00 mm², dunkelgrau-gelb;WAGO.285-151;Wago;285-151;;Wago;1;stk;;;;285-151;Klemmen;;;;;20;94;87;;;;4066966253146
 2-Leiter-Durchgangsklemme, 6 mm², für Anwendungen Ex e II geeignet, seitliche und mittige Beschriftung, für Tragschiene 35 x 15 und 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², orange;WAGO.2006-1202;Wago;2006-1202;;Wago;1;stk;;;;2006-1202;Klemmen;;;;;7,5;57,4;39,5;;;;4017332999663
 2-Leiter-Durchgangsklemme, 6 mm², für Anwendungen Ex e II geeignet, seitliche und mittige Beschriftung, für Tragschiene 35 x 15 und 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², schwarz;WAGO.2006-1205;Wago;2006-1205;;Wago;1;stk;;;;2006-1205;Klemmen;;;;;7,5;57,4;39,5;;;;4066966169829
 2-Leiter-Durchgangsklemme, 95 mm², für Anwendungen Ex e II geeignet, seitliche Beschriftungsaufnahmen, nur auf Tragschiene 35 x 15, POWER CAGE CLAMP, 95,00 mm², lichtgrau;WAGO.285-995;Wago;285-995;;Wago;1;stk;;;;285-995;Klemmen;;;;;25;107;101;;;;4055143254311
-2-Leiter-Durchgangsklemme, 95 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 95,00 mm², blau;WAGO.285-184;Wago;285-184;;Wago;1;stk;;;;285-184;Klemmen;;;;;25;;145;;;;4055143583947
-2-Leiter-Durchgangsklemme, 95 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 95,00 mm², dunkelgrau-gelb;WAGO.285-187;Wago;285-187;;Wago;1;stk;;;;285-187;Klemmen;;;;;25;;145;;;;4055143583954
-2-Leiter-Durchgangsklemme, 95 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 95,00 mm², grau;WAGO.285-181;Wago;285-181;;Wago;1;stk;;;;285-181;Klemmen;;;;;25;;145;;;;4055143583930
+2-Leiter-Durchgangsklemme, 95 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 95,00 mm², blau;WAGO.285-184;Wago;285-184;;Wago;1;stk;;;;285-184;Klemmen;;;;;25;108;145;;;;4055143583947
+2-Leiter-Durchgangsklemme, 95 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 95,00 mm², dunkelgrau-gelb;WAGO.285-187;Wago;285-187;;Wago;1;stk;;;;285-187;Klemmen;;;;;25;108;145;;;;4055143583954
+2-Leiter-Durchgangsklemme, 95 mm², seitliche Beschriftungsaufnahmen, mit Befestigungsflanschen, POWER CAGE CLAMP, 95,00 mm², grau;WAGO.285-181;Wago;285-181;;Wago;1;stk;;;;285-181;Klemmen;;;;;25;108;145;;;;4055143583930
 2-Leiter-Durchgangsklemme, 95 mm², seitliche Beschriftungsaufnahmen, nur auf Tragschiene 35 x 15, POWER CAGE CLAMP, 95,00 mm², dunkelgrau-gelb;WAGO.285-191;Wago;285-191;;Wago;1;stk;;;;285-191;Klemmen;;;;;25;107;101;;;;4055143500852
 2-Leiter-Durchgangsklemme, mit Drücker, 1 mm², mit Prüföffnung, für Anwendungen Ex i geeignet, seitliche und mittige Beschriftung, für Tragschiene 35 x 15 und 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², blau;WAGO.2200-1204;Wago;2200-1204;;Wago;1;stk;;;;2200-1204;Klemmen;;;;;3,5;48,5;39,5;;;;4055143691581
 2-Leiter-Durchgangsklemme, mit Drücker, 1 mm², mit Prüföffnung, seitliche und mittige Beschriftung, für Tragschiene 35 x 15 und 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², grau;WAGO.2200-1201;Wago;2200-1201;;Wago;1;stk;;;;2200-1201;Klemmen;;;;;3,5;48,5;39,5;;;;4055143691543
@@ -735,14 +735,14 @@ Stahltragschiene, 35 x 7,5 mm, 1 mm dick, 2 m lang, ungelocht, bandverzinkt, ent
 Strommessumformer, Stromeingangssignal DC 140A, MODBUS RTU, Versorgungsspannung DC 24 V, 35 mm Baubreite;WAGO.789-621;Wago;789-621;;Wago;1;stk;;;;789-621;Messgeräte, Prüfeinrichtungen;;;;;35;90;55;;;;4066966693911
 Strommessumformer, Stromeingangssignal DC 80A, MODBUS RTU, Versorgungsspannung DC 24 V;WAGO.789-620;Wago;789-620;;Wago;1;stk;;;;789-620;Messgeräte, Prüfeinrichtungen;;;;;35;90;55;;;;4066966693935
 Strommessumformer, Stromeingangssignal: AC 50 A, MODBUS RTU, Versorgungsspannung DC 24 V, 35 mm Baubreite;WAGO.789-622;Wago;789-622;;Wago;1;stk;;;;789-622;Messgeräte, Prüfeinrichtungen;;;;;35;90;55;;;;4066966693904
-WAGO 855-305/100-201 Aufsteck-Stromwandler 100/5A 2.5VA Kl.1;WAGO.855-305/100-201;Wago;855-305/100-201;;;1;stk;Stromwandler;;;855-305 100/5A;Messgeräte, Prüfeinrichtungen;;100A;;;;;;;;;4050821749332
-WAGO 855-305/250-501 Aufsteck-Stromwandler 250/5A 5VA Kl.1;WAGO.855-305/250-501;Wago;855-305/250-501;;;1;stk;Stromwandler;;;855-305 250/5A;Messgeräte, Prüfeinrichtungen;;250A;;;;;;;;;4050821749363
-WAGO 855-305/400-1001 Aufsteck-Stromwandler 400/5A 10VA Kl.1;WAGO.855-305/400-1001;Wago;855-305/400-1001;;;1;stk;Stromwandler;;;855-305 400/5A;Messgeräte, Prüfeinrichtungen;;400A;;;;;;;;;4050821749387
-WAGO 855-305/600-1001 Aufsteck-Stromwandler 600/5A 10VA Kl.1;WAGO.855-305/600-1001;Wago;855-305/600-1001;;;1;stk;Stromwandler;;;855-305 600/5A;Messgeräte, Prüfeinrichtungen;;600A;;;;;;;;;4050821749400
-WAGO 855-301/100-201 Aufsteck-Stromwandler 100/1A 2.5VA Kl.1;WAGO.855-301/100-201;Wago;855-301/100-201;;;1;stk;Stromwandler;;;855-301 100/1A;Messgeräte, Prüfeinrichtungen;;100A;;;;;;;;;4050821616870
-WAGO 855-301/250-501 Aufsteck-Stromwandler 250/1A 5VA Kl.1;WAGO.855-301/250-501;Wago;855-301/250-501;;;1;stk;Stromwandler;;;855-301 250/1A;Messgeräte, Prüfeinrichtungen;;250A;;;;;;;;;4050821616900
-WAGO 855-301/400-1001 Aufsteck-Stromwandler 400/1A 10VA Kl.1;WAGO.855-301/400-1001;Wago;855-301/400-1001;;;1;stk;Stromwandler;;;855-301 400/1A;Messgeräte, Prüfeinrichtungen;;400A;;;;;;;;;4050821616917
-WAGO 855-4001/100-001 Kabelumbau-Stromwandler teilbar 100/1A Kl.1;WAGO.855-4001/100-001;Wago;855-4001/100-001;;;1;stk;Kabelumbauwandler;;;855-4001 100/1A;Messgeräte, Prüfeinrichtungen;;100A;;;;;;;;;4050821880578
+WAGO 855-305/100-201 Aufsteck-Stromwandler 100/5A 2.5VA Kl.1;WAGO.855-305/100-201;Wago;855-305/100-201;;;1;stk;Stromwandler;;;855-305 100/5A;Messgeräte, Prüfeinrichtungen;;100A;;;60;105,25;52;;;;4050821749332
+WAGO 855-305/250-501 Aufsteck-Stromwandler 250/5A 5VA Kl.1;WAGO.855-305/250-501;Wago;855-305/250-501;;;1;stk;Stromwandler;;;855-305 250/5A;Messgeräte, Prüfeinrichtungen;;250A;;;60;80,9;52;;;;4050821749363
+WAGO 855-305/400-1001 Aufsteck-Stromwandler 400/5A 10VA Kl.1;WAGO.855-305/400-1001;Wago;855-305/400-1001;;;1;stk;Stromwandler;;;855-305 400/5A;Messgeräte, Prüfeinrichtungen;;400A;;;60;80,9;52;;;;4050821749387
+WAGO 855-305/600-1001 Aufsteck-Stromwandler 600/5A 10VA Kl.1;WAGO.855-305/600-1001;Wago;855-305/600-1001;;;1;stk;Stromwandler;;;855-305 600/5A;Messgeräte, Prüfeinrichtungen;;600A;;;60;80,9;52;;;;4050821749400
+WAGO 855-301/100-201 Aufsteck-Stromwandler 100/1A 2.5VA Kl.1;WAGO.855-301/100-201;Wago;855-301/100-201;;;1;stk;Stromwandler;;;855-301 100/1A;Messgeräte, Prüfeinrichtungen;;100A;;;60;80,9;52;;;;4050821616870
+WAGO 855-301/250-501 Aufsteck-Stromwandler 250/1A 5VA Kl.1;WAGO.855-301/250-501;Wago;855-301/250-501;;;1;stk;Stromwandler;;;855-301 250/1A;Messgeräte, Prüfeinrichtungen;;250A;;;60;80,9;52;;;;4050821616900
+WAGO 855-301/400-1001 Aufsteck-Stromwandler 400/1A 10VA Kl.1;WAGO.855-301/400-1001;Wago;855-301/400-1001;;;1;stk;Stromwandler;;;855-301 400/1A;Messgeräte, Prüfeinrichtungen;;400A;;;60;80,9;52;;;;4050821616917
+WAGO 855-4001/100-001 Kabelumbau-Stromwandler teilbar 100/1A Kl.1;WAGO.855-4001/100-001;Wago;855-4001/100-001;;;1;stk;Kabelumbauwandler;;;855-4001 100/1A;Messgeräte, Prüfeinrichtungen;;100A;;;57,2;67;49;;;;4050821880578
 WAGO 879-3000 Energiezähler Direktanschluss 65A MID Modbus/M-Bus 2xS0 (4PU);WAGO.879-3000;Wago;879-3000;;;1;stk;Energiezähler;;;879-3000;Messgeräte, Prüfeinrichtungen;230/400V AC;65A;;;72;140;63;;;;4066966125405
 WAGO 879-3020 Energiezähler Direktanschluss 65A MID Modbus/M-Bus 2xS0 (4PS);WAGO.879-3020;Wago;879-3020;;;1;stk;Energiezähler;;;879-3020;Messgeräte, Prüfeinrichtungen;230/400V AC;65A;;;72;140;63;;;;4066966125412
 WAGO 879-3040 Energiezähler Wandleranschluss 1A/5A MID Modbus/M-Bus 2xS0 (2PU CT);WAGO.879-3040;Wago;879-3040;;;1;stk;Energiezähler;;;879-3040;Messgeräte, Prüfeinrichtungen;230/400V AC;5A;;;36;140;63;;;;4066966177299
@@ -827,8 +827,8 @@ Koppelrelais Serie 858, 4 Wechsler, 230V AC, Push-in, mit Handbedienung;WAGO.858
 WAGO 787-1662 EPSITRON Elektronischer Schutzschalter 2-kanalig 24V DC 2-10A einstellbar;WAGO.787-1662;Wago;787-1662;;;1;stk;Elektronische Sicherung;;;787-1662;Schutzeinrichtungen;24V DC;10A;;;45;90;115,5;;;;4050821848349
 WAGO 787-1664 EPSITRON Elektronischer Schutzschalter 4-kanalig 24V DC 2-10A einstellbar;WAGO.787-1664;Wago;787-1664;;;1;stk;Elektronische Sicherung;;;787-1664;Schutzeinrichtungen;24V DC;10A;;;45;90;115,5;;;;4050821502609
 WAGO 787-1668 EPSITRON Elektronischer Schutzschalter 8-kanalig 24V DC 2-10A einstellbar;WAGO.787-1668;Wago;787-1668;;;1;stk;Elektronische Sicherung;;;787-1668;Schutzeinrichtungen;24V DC;10A;;;42;127;142,5;;;;4050821502593
-WAGO 787-2861/100-000 EPSITRON Elektronischer Schutzschalter 1-kanalig 24V DC 1A mit Meldekontakt;WAGO.787-2861-100-000;Wago;787-2861/100-000;;;1;stk;Elektronische Sicherung;;;787-2861/100-000;Schutzeinrichtungen;24V DC;1A;;;;;;;;;4066966241839
-WAGO 787-2861/200-000 EPSITRON Elektronischer Schutzschalter 1-kanalig 24V DC 2A mit Meldekontakt;WAGO.787-2861-200-000;Wago;787-2861/200-000;;;1;stk;Elektronische Sicherung;;;787-2861/200-000;Schutzeinrichtungen;24V DC;2A;;;;;;;;;4066966241846
+WAGO 787-2861/100-000 EPSITRON Elektronischer Schutzschalter 1-kanalig 24V DC 1A mit Meldekontakt;WAGO.787-2861-100-000;Wago;787-2861/100-000;;;1;stk;Elektronische Sicherung;;;787-2861/100-000;Schutzeinrichtungen;24V DC;1A;;;6;94;97,8;;;;4066966241839
+WAGO 787-2861/200-000 EPSITRON Elektronischer Schutzschalter 1-kanalig 24V DC 2A mit Meldekontakt;WAGO.787-2861-200-000;Wago;787-2861/200-000;;;1;stk;Elektronische Sicherung;;;787-2861/200-000;Schutzeinrichtungen;24V DC;2A;;;6;94;97,8;;;;4066966241846
 Elektronischer Schutzschalter, 4-kanalig, Eingangsspannung DC 24 V, einstellbar 1 … 10 A, Meldekontakt;WAGO.787-3664;Wago;787-3664;;Wago;1;stk;;;;787-3664;Schutzeinrichtungen;;;;;32;95;117,5;;;;4066966493764
 Elektronischer Schutzschalter, 8-kanalig, Eingangsspannung DC 24 V, einstellbar 1 … 10 A, Meldekontakt;WAGO.787-3668;Wago;787-3668;;Wago;1;stk;;;;787-3668;Schutzeinrichtungen;;;;;32;115;157,5;;;;4066966493870
 Überspannungsschutzmodul für Signaltechnik, Nennspannung DC 24 V, für 2 Signalpfade mit gemeinsamer Ableitung, für Versorgungsleitungen, 1-stufig, Baubreite 6 mm, 2,50 mm²;WAGO.792-802;Wago;792-802;;Wago;1;stk;;;;792-802;Schutzeinrichtungen;;;;;6;91;56;;;;4017332780759
@@ -899,24 +899,24 @@ Controller CANopen, 128/64 KB Programm/RAM, D-Sub;WAGO.750-838;Wago;750-838;;Wag
 Controller CANopen, 128/64 KB Programm/RAM, MCS;WAGO.750-837;Wago;750-837;;Wago;1;stk;;;;750-837;SPS;;;;;50,5;100;71,1;;;;4045454527105
 Controller ETHERNET, 1. Generation, ECO;WAGO.750-843;Wago;750-843;;Wago;1;stk;;;;750-843;SPS;;;;;50,5;100;71,1;;;;4045454897888
 Controller ETHERNET, 1. Generation;WAGO.750-842;Wago;750-842;;Wago;1;stk;;;;750-842;SPS;;;;;50,5;100;71,1;;;;4045454527198
-Controller ETHERNET, 3. Generation, Medienredundanz;WAGO.750-882;Wago;750-882;;Wago;1;stk;;;;750-882;SPS;;;;;;;;;;;4050821174929
-Controller ETHERNET, 3. Generation, SD Card Slot, Medienredundanz;WAGO.750-885;Wago;750-885;;Wago;1;stk;;;;750-885;SPS;;;;;;;;;;;4050821572206
-Controller ETHERNET, 3. Generation, SD Card Slot;WAGO.750-880;Wago;750-880;;Wago;1;stk;;;;750-880;SPS;;;;;;;;;;;4050821134053
-Controller ETHERNET, 3. Generation;WAGO.750-881;Wago;750-881;;Wago;1;stk;;;;750-881;SPS;;;;;;;;;;;4050821086826
+Controller ETHERNET, 3. Generation, Medienredundanz;WAGO.750-882;Wago;750-882;;Wago;1;stk;;;;750-882;SPS;;;;;61,5;100;71,9;;;;4050821174929
+Controller ETHERNET, 3. Generation, SD Card Slot, Medienredundanz;WAGO.750-885;Wago;750-885;;Wago;1;stk;;;;750-885;SPS;;;;;61,5;100;71,9;;;;4050821572206
+Controller ETHERNET, 3. Generation, SD Card Slot;WAGO.750-880;Wago;750-880;;Wago;1;stk;;;;750-880;SPS;;;;;61,5;71,9;100;;;;4050821134053
+Controller ETHERNET, 3. Generation;WAGO.750-881;Wago;750-881;;Wago;1;stk;;;;750-881;SPS;;;;;61,5;71,9;100;;;;4050821086826
 Controller EtherNet/IP, 4. Generation, 2 x ETHERNET, ECO;WAGO.750-823;Wago;750-823;;Wago;1;stk;;;;750-823;SPS;;;;;49,5;96,8;71,9;;;;4055143889094
 Controller EtherNet/IP, 4. Generation, 2 x ETHERNET, SD-Karten-Steckplatz;WAGO.750-893;Wago;750-893;;Wago;1;stk;;;;750-893;SPS;;;;;61,5;100;71,9;;;;4055143889179
 Controller KNX IP;WAGO.750-889;Wago;750-889;;Wago;1;stk;;;;750-889;SPS;;;;;61,5;100;71,9;;;;4055143093330
 Controller Modbus TCP, 4. Generation, 2 x ETHERNET, ECO;WAGO.750-862;Wago;750-862;;Wago;1;stk;;;;750-862;SPS;;;;;49,5;96,8;71,9;;;;4055143821308
 Controller Modbus TCP, 4. Generation, 2 x ETHERNET, SD-Karten-Steckplatz;WAGO.750-890;Wago;750-890;;Wago;1;stk;;;;750-890;SPS;;;;;61,5;100;71,9;;;;4055143821407
 Controller Modbus TCP, 4. Generation, 2 x ETHERNET;WAGO.750-891;Wago;750-891;;Wago;1;stk;;;;750-891;SPS;;;;;61,5;100;71,9;;;;4055143821513
-Controller PFC100, 2 x ETHERNET, ECO;WAGO.750-8100;Wago;750-8100;;Wago;1;stk;;;;750-8100;SPS;;;;;;;;;;;4055143351805
-Controller PFC100, 2 x ETHERNET, RS-232/-485;WAGO.750-8102;Wago;750-8102;;Wago;1;stk;;;;750-8102;SPS;;;;;;;;;;;4055143351829
-Controller PFC100, 2 x ETHERNET;WAGO.750-8101;Wago;750-8101;;Wago;1;stk;;;;750-8101;SPS;;;;;;;;;;;4055143351843
+Controller PFC100, 2 x ETHERNET, ECO;WAGO.750-8100;Wago;750-8100;;Wago;1;stk;;;;750-8100;SPS;;;;;49,5;96,8;71,9;;;;4055143351805
+Controller PFC100, 2 x ETHERNET, RS-232/-485;WAGO.750-8102;Wago;750-8102;;Wago;1;stk;;;;750-8102;SPS;;;;;61,5;100;71,9;;;;4055143351829
+Controller PFC100, 2 x ETHERNET;WAGO.750-8101;Wago;750-8101;;Wago;1;stk;;;;750-8101;SPS;;;;;61,5;100;71,9;;;;4055143351843
 Controller PFC100, 2. Generation, 2 x ETHERNET, ECO;WAGO.750-8110;Wago;750-8110;;Wago;1;stk;;;;750-8110;SPS;;;;;49,5;96,8;71,9;;;;4066966459951
 Controller PFC100, 2. Generation, 2 x ETHERNET, RS-232/-485;WAGO.750-8112;Wago;750-8112;;Wago;1;stk;;;;750-8112;SPS;;;;;61,5;100;71,9;;;;4066966461046
 Controller PFC100, 2. Generation, 2 x ETHERNET;WAGO.750-8111;Wago;750-8111;;Wago;1;stk;;;;750-8111;SPS;;;;;61,5;100;71,9;;;;4066966460858
 Controller PFC200, 2 x ETHERNET, RS-232/-485, CAN, CANopen, PROFIBUS-Master;WAGO.750-8208;Wago;750-8208;;Wago;1;stk;;;;750-8208;SPS;;;;;112;100;71,9;;;;4055143554220
-Controller PFC200, 2 x ETHERNET, RS-232/-485, Mobilfunkmodul;WAGO.750-8207;Wago;750-8207;;Wago;1;stk;;;;750-8207;SPS;;;;;;;;;;;4055143349765
+Controller PFC200, 2 x ETHERNET, RS-232/-485, Mobilfunkmodul;WAGO.750-8207;Wago;750-8207;;Wago;1;stk;;;;750-8207;SPS;;;;;102,5;100;71,9;;;;4055143349765
 Controller PFC200, 2. Generation, 2 x ETHERNET, 2 x 100Base-FX;WAGO.750-8211;Wago;750-8211;;Wago;1;stk;;;;750-8211;SPS;;;;;78,6;100;71,9;;;;4066966100921
 Controller PFC200, 2. Generation, 2 x ETHERNET, CAN, CANopen;WAGO.750-8213;Wago;750-8213;;Wago;1;stk;;;;750-8213;SPS;;;;;78,6;100;71,9;;;;4055143759687
 Controller PFC200, 2. Generation, 2 x ETHERNET, RS-232/-485, CAN, CANopen, PROFIBUS-Slave;WAGO.750-8216;Wago;750-8216;;Wago;1;stk;;;;750-8216;SPS;;;;;112;100;71,9;;;;4055143759809
@@ -929,7 +929,7 @@ Edge Computer, 2 x ETHERNET, 4 x USB, HDMI, DP, 4GB RAM, 64GB FLASH;WAGO.752-940
 Edge Computer, 2 x ETHERNET, 4 x USB, HDMI, DP, 8GB RAM, 64GB FLASH;WAGO.752-9401;Wago;752-9401;;Wago;1;stk;;;;752-9401;SPS;;;;;40;150;105;;;;4066966108262
 Edge Computer, 4 x ETHERNET, 4 x USB, HDMI, DP, 16GB RAM, 256GB FLASH;WAGO.752-9800;Wago;752-9800;;Wago;1;stk;;;;752-9800;SPS;;;;;45;200;140;;;;4066966169584
 Edge Controller 400, 3 x ETHERNET, ctrlX OS;WAGO.752-8400;Wago;752-8400;;Wago;1;stk;;;;752-8400;SPS;;;;;42;108,2;97,4;;;;4066966463057
-Industrial-ECO-Switch, 8 Ports 1000Base-T, schwarz;WAGO.852-1112;Wago;852-1112;;Wago;1;stk;;;;852-1112;SPS;;;;;;;;;;;4055143500180
+Industrial-ECO-Switch, 8 Ports 1000Base-T, schwarz;WAGO.852-1112;Wago;852-1112;;Wago;1;stk;;;;852-1112;SPS;;;;;46;116;110;;;;4055143500180
 Industrial-Managed-Switch, 6-Port 1000BASE-T, 2-Slot 1000BASE-SX/LX, MAC Security;WAGO.852-1328;Wago;852-1328;;Wago;1;stk;;;;852-1328;SPS;;;;;45,3;110;92;;;;4055143978415
 Industrial-Managed-Switch, 8 Ports 1000Base-T, MAC Security;WAGO.852-1322;Wago;852-1322;;Wago;1;stk;;;;852-1322;SPS;;;;;45,3;110;92;;;;4055143978163
 Industrial-Switch, 16 Ports 1000Base-T, Erweiterter Temperaturbereich, metallisch schwarz;WAGO.852-1106;Wago;852-1106;;Wago;1;stk;;;;852-1106;SPS;;;;;50;162;120;;;;4055143604659
@@ -986,10 +986,10 @@ WAGO 852-1305 Industrial Managed Switch 8x Gigabit RJ45 + 4x SFP;WAGO.852-1305;W
 2-Kanal-Relaisausgang, AC 125 V, 0,5 A, Potentialfrei, 2 Wechsler;WAGO.750-514;Wago;750-514;;Wago;1;stk;;;;750-514;SPS;;;;;12;100;69,8;;;;4045454393489
 2-Kanal-Relaisausgang, AC 250 V, 1 A, Potentialfrei, 2 Wechsler;WAGO.750-517;Wago;750-517;;Wago;1;stk;;;;750-517;SPS;;;;;12;100;67,8;;;;4045454393519
 2-Kanal-Relaisausgang, AC 250 V, 1 A, Potentialfrei, 2 Wechsler;WAGO.753-517;Wago;753-517;;Wago;1;stk;;;;753-517;SPS;;;;;12;100;69,8;;;;4045454394561
-2-Kanal-Relaisausgang, AC 250 V, 2,0 A, 2 Schließer;WAGO.750-512;Wago;750-512;;Wago;1;stk;;;;750-512;SPS;;;;;;;;;;;4045454428938
-2-Kanal-Relaisausgang, AC 250 V, 2,0 A, 2 Schließer;WAGO.753-512;Wago;753-512;;Wago;1;stk;;;;753-512;SPS;;;;;;;;;;;4045454429249
-2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 Schließer;WAGO.750-513;Wago;750-513;;Wago;1;stk;;;;750-513;SPS;;;;;;;;;;;4045454393434
-2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 Schließer;WAGO.753-513;Wago;753-513;;Wago;1;stk;;;;753-513;SPS;;;;;;;;;;;4050821404354
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, 2 Schließer;WAGO.750-512;Wago;750-512;;Wago;1;stk;;;;750-512;SPS;;;;;12;100;69,8;;;;4045454428938
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, 2 Schließer;WAGO.753-512;Wago;753-512;;Wago;1;stk;;;;753-512;SPS;;;;;12;100;69,8;;;;4045454429249
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 Schließer;WAGO.750-513;Wago;750-513;;Wago;1;stk;;;;750-513;SPS;;;;;12;100;69,8;;;;4045454393434
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 Schließer;WAGO.753-513;Wago;753-513;;Wago;1;stk;;;;753-513;SPS;;;;;12;100;69,8;;;;4050821404354
 2/4-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-464;Wago;750-464;;Wago;1;stk;;;;750-464;SPS;;;;;12;100;67,8;;;;4045454976927
 3-Phasen-Leistungsmessung, AC 480 V 1 A;WAGO.750-493;Wago;750-493;;Wago;1;stk;;;;750-493;SPS;;;;;12;100;67,8;;;;4055143374385
 3-Phasen-Leistungsmessung, AC 480 V 1 A;WAGO.750-494;Wago;750-494;;Wago;1;stk;;;;750-494;SPS;;;;;12;100;67,8;;;;4050821548232
@@ -1053,27 +1053,27 @@ AS-Interface-Master;WAGO.750-655;Wago;750-655;;Wago;1;stk;;;;750-655;SPS;;;;;12;
 AS-Interface-Master;WAGO.753-655;Wago;753-655;;Wago;1;stk;;;;753-655;SPS;;;;;12;100;69;;;;4045454641054
 Binäres Platzhaltermodul;WAGO.750-622;Wago;750-622;;Wago;1;stk;;;;750-622;SPS;;;;;12;100;69,8;;;;4045454721749
 CAN-Gateway;WAGO.750-658;Wago;750-658;;Wago;1;stk;;;;750-658;SPS;;;;;12;100;67,8;;;;4050821642084
-DALI-/DSI-Master;WAGO.750-641;Wago;750-641;;Wago;1;stk;;;;750-641;SPS;;;;;;;;;;;4045454394004
+DALI-/DSI-Master;WAGO.750-641;Wago;750-641;;Wago;1;stk;;;;750-641;SPS;;;;;12;100;69,8;;;;4045454394004
 DALI-Multi-Master-DC/DC-Converter;WAGO.753-620;Wago;753-620;;Wago;1;stk;;;;753-620;SPS;;;;;12;100;69,8;;;;4050821475729
 DALI-Multi-Master;WAGO.753-647;Wago;753-647;;Wago;1;stk;;;;753-647;SPS;;;;;12;100;69;;;;4050821475712
 DC-Drive-Controller, DC 24 V, 5 A;WAGO.750-636;Wago;750-636;;Wago;1;stk;;;;750-636;SPS;;;;;12;100;67,8;;;;4045454925307
 Distanzmodul;WAGO.750-616;Wago;750-616;;Wago;1;stk;;;;750-616;SPS;;;;;12;100;69,8;;;;4045454393908
 Distanzmodul;WAGO.750-621;Wago;750-621;;Wago;1;stk;;;;750-621;SPS;;;;;12;100;69,8;;;;4045454393946
 Endmodul zur Busverlängerung;WAGO.750-627;Wago;750-627;;Wago;1;stk;;;;750-627;SPS;;;;;24;100;69,8;;;;4045454901264
-Feldbuskoppler CANopen, D-Sub, ECO;WAGO.750-348;Wago;750-348;;Wago;1;stk;;;;750-348;SPS;;;;;;;;;;;4045454395964
+Feldbuskoppler CANopen, D-Sub, ECO;WAGO.750-348;Wago;750-348;;Wago;1;stk;;;;750-348;SPS;;;;;49,5;96,8;71,9;;;;4045454395964
 Feldbuskoppler CANopen, D-Sub;WAGO.750-338;Wago;750-338;;Wago;1;stk;;;;750-338;SPS;;;;;50,5;100;71,1;;;;4045454526948
-Feldbuskoppler CANopen, MCS, ECO;WAGO.750-347;Wago;750-347;;Wago;1;stk;;;;750-347;SPS;;;;;;;;;;;4045454406820
+Feldbuskoppler CANopen, MCS, ECO;WAGO.750-347;Wago;750-347;;Wago;1;stk;;;;750-347;SPS;;;;;49,5;96,8;71,9;;;;4045454406820
 Feldbuskoppler CANopen, MCS;WAGO.750-337;Wago;750-337;;Wago;1;stk;;;;750-337;SPS;;;;;50,5;100;71,1;;;;4045454526900
 Feldbuskoppler ETHERNET, 1. Generation;WAGO.750-342;Wago;750-342;;Wago;1;stk;;;;750-342;SPS;;;;;50,5;100;71,1;;;;4045454527006
 Feldbuskoppler EtherCAT;WAGO.750-354;Wago;750-354;;Wago;1;stk;;;;750-354;SPS;;;;;49,5;96,8;71,9;;;;4050821086819
 Feldbuskoppler EtherNet/IP, 4. Generation, DLR;WAGO.750-366;Wago;750-366;;Wago;1;stk;;;;750-366;SPS;;;;;62;100;71,9;;;;4066966108903
 Feldbuskoppler EtherNet/IP, 4. Generation, ECO;WAGO.750-363;Wago;750-363;;Wago;1;stk;;;;750-363;SPS;;;;;49,5;96,8;71,9;;;;4055143889827
 Feldbuskoppler Modbus TCP, 4. Generation;WAGO.750-362;Wago;750-362;;Wago;1;stk;;;;750-362;SPS;;;;;49,5;96,8;71,9;;;;4055143821421
-Feldbuskoppler PROFIBUS DP, 12 MBd, ECO;WAGO.750-343;Wago;750-343;;Wago;1;stk;;;;750-343;SPS;;;;;;;;;;;4045454422554
+Feldbuskoppler PROFIBUS DP, 12 MBd, ECO;WAGO.750-343;Wago;750-343;;Wago;1;stk;;;;750-343;SPS;;;;;49,5;96,8;71,9;;;;4045454422554
 Feldbuskoppler PROFIBUS DP, 2. Generation, 12 MBd;WAGO.750-333;Wago;750-333;;Wago;1;stk;;;;750-333;SPS;;;;;50,5;100;71,1;;;;4045454526856
 Feldbuskoppler PROFINET IO, 3. Generation, ECO Advanced;WAGO.750-377;Wago;750-377;;Wago;1;stk;;;;750-377;SPS;;;;;49,5;96,8;71,9;;;;4050821687443
 Funkempfänger EnOcean;WAGO.750-642;Wago;750-642;;Wago;1;stk;;;;750-642;SPS;;;;;24;100;72;;;;4045454509583
-IO-Link-Master;WAGO.750-657;Wago;750-657;;Wago;1;stk;;;;750-657;SPS;;;;;;;;;;;4045454989330
+IO-Link-Master;WAGO.750-657;Wago;750-657;;Wago;1;stk;;;;750-657;SPS;;;;;12;100;69;;;;4045454989330
 KNX TP Secure Interface;WAGO.753-1646;Wago;753-1646;;Wago;1;stk;;;;753-1646;SPS;;;;;12;100;69;;;;4066966699210
 KNX/EIB/TP1-Schnittstelle;WAGO.753-646;Wago;753-646;;Wago;1;stk;;;;753-646;SPS;;;;;12;100;69;;;;4045454778033
 Kopplermodul zur Busverlängerung;WAGO.750-628;Wago;750-628;;Wago;1;stk;;;;750-628;SPS;;;;;24;100;69,8;;;;4045454830991
@@ -1081,7 +1081,7 @@ Netzteilfilter, DC 24 V;WAGO.750-626;Wago;750-626;;Wago;1;stk;;;;750-626;SPS;;;;
 Potentialeinspeisung, AC 120 V, Sicherungshalter;WAGO.750-615;Wago;750-615;;Wago;1;stk;;;;750-615;SPS;;;;;12;100;69,8;;;;4045454605896
 Potentialeinspeisung, AC 230 V, Sicherungshalter, Diagnose;WAGO.750-611;Wago;750-611;;Wago;1;stk;;;;750-611;SPS;;;;;12;100;69,8;;;;4066966712896
 Potentialeinspeisung, AC 230 V, Sicherungshalter;WAGO.750-609;Wago;750-609;;Wago;1;stk;;;;750-609;SPS;;;;;12;100;69,8;;;;4045454509699
-Potentialeinspeisung, AC 24 V, Sicherungshalter;WAGO.750-617;Wago;750-617;;Wago;1;stk;;;;750-617;SPS;;;;;;;;;;;4050821215233
+Potentialeinspeisung, AC 24 V, Sicherungshalter;WAGO.750-617;Wago;750-617;;Wago;1;stk;;;;750-617;SPS;;;;;12;100;69,8;;;;4050821215233
 Potentialeinspeisung, AC/DC 0 … 230 V;WAGO.750-612;Wago;750-612;;Wago;1;stk;;;;750-612;SPS;;;;;12;100;69,8;;;;4045454393793
 Potentialeinspeisung, AC/DC 0 … 230 V;WAGO.753-612;Wago;753-612;;Wago;1;stk;;;;753-612;SPS;;;;;12;100;69,8;;;;4045454394615
 Potentialeinspeisung, DC 24 V, Diagnose, Eigensicher;WAGO.750-606;Wago;750-606;;Wago;1;stk;;;;750-606;SPS;;;;;48;100;70,9;;;;4045454961909

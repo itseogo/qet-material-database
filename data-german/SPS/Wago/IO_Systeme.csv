@@ -43,10 +43,10 @@ description;designation;manufacturer;manufacturer_reference;machine_manufacturer
 2-Kanal-Relaisausgang, AC 125 V, 0,5 A, Potentialfrei, 2 Wechsler;WAGO.750-514;Wago;750-514;;Wago;1;stk;;;;750-514;SPS;;;;;12;100;69,8;;;;4045454393489
 2-Kanal-Relaisausgang, AC 250 V, 1 A, Potentialfrei, 2 Wechsler;WAGO.750-517;Wago;750-517;;Wago;1;stk;;;;750-517;SPS;;;;;12;100;67,8;;;;4045454393519
 2-Kanal-Relaisausgang, AC 250 V, 1 A, Potentialfrei, 2 Wechsler;WAGO.753-517;Wago;753-517;;Wago;1;stk;;;;753-517;SPS;;;;;12;100;69,8;;;;4045454394561
-2-Kanal-Relaisausgang, AC 250 V, 2,0 A, 2 Schließer;WAGO.750-512;Wago;750-512;;Wago;1;stk;;;;750-512;SPS;;;;;;;;;;;4045454428938
-2-Kanal-Relaisausgang, AC 250 V, 2,0 A, 2 Schließer;WAGO.753-512;Wago;753-512;;Wago;1;stk;;;;753-512;SPS;;;;;;;;;;;4045454429249
-2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 Schließer;WAGO.750-513;Wago;750-513;;Wago;1;stk;;;;750-513;SPS;;;;;;;;;;;4045454393434
-2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 Schließer;WAGO.753-513;Wago;753-513;;Wago;1;stk;;;;753-513;SPS;;;;;;;;;;;4050821404354
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, 2 Schließer;WAGO.750-512;Wago;750-512;;Wago;1;stk;;;;750-512;SPS;;;;;12;100;69,8;;;;4045454428938
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, 2 Schließer;WAGO.753-512;Wago;753-512;;Wago;1;stk;;;;753-512;SPS;;;;;12;100;69,8;;;;4045454429249
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 Schließer;WAGO.750-513;Wago;750-513;;Wago;1;stk;;;;750-513;SPS;;;;;12;100;69,8;;;;4045454393434
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 Schließer;WAGO.753-513;Wago;753-513;;Wago;1;stk;;;;753-513;SPS;;;;;12;100;69,8;;;;4050821404354
 2/4-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-464;Wago;750-464;;Wago;1;stk;;;;750-464;SPS;;;;;12;100;67,8;;;;4045454976927
 3-Phasen-Leistungsmessung, AC 480 V 1 A;WAGO.750-493;Wago;750-493;;Wago;1;stk;;;;750-493;SPS;;;;;12;100;67,8;;;;4055143374385
 3-Phasen-Leistungsmessung, AC 480 V 1 A;WAGO.750-494;Wago;750-494;;Wago;1;stk;;;;750-494;SPS;;;;;12;100;67,8;;;;4050821548232
@@ -110,27 +110,27 @@ AS-Interface-Master;WAGO.750-655;Wago;750-655;;Wago;1;stk;;;;750-655;SPS;;;;;12;
 AS-Interface-Master;WAGO.753-655;Wago;753-655;;Wago;1;stk;;;;753-655;SPS;;;;;12;100;69;;;;4045454641054
 Binäres Platzhaltermodul;WAGO.750-622;Wago;750-622;;Wago;1;stk;;;;750-622;SPS;;;;;12;100;69,8;;;;4045454721749
 CAN-Gateway;WAGO.750-658;Wago;750-658;;Wago;1;stk;;;;750-658;SPS;;;;;12;100;67,8;;;;4050821642084
-DALI-/DSI-Master;WAGO.750-641;Wago;750-641;;Wago;1;stk;;;;750-641;SPS;;;;;;;;;;;4045454394004
+DALI-/DSI-Master;WAGO.750-641;Wago;750-641;;Wago;1;stk;;;;750-641;SPS;;;;;12;100;69,8;;;;4045454394004
 DALI-Multi-Master-DC/DC-Converter;WAGO.753-620;Wago;753-620;;Wago;1;stk;;;;753-620;SPS;;;;;12;100;69,8;;;;4050821475729
 DALI-Multi-Master;WAGO.753-647;Wago;753-647;;Wago;1;stk;;;;753-647;SPS;;;;;12;100;69;;;;4050821475712
 DC-Drive-Controller, DC 24 V, 5 A;WAGO.750-636;Wago;750-636;;Wago;1;stk;;;;750-636;SPS;;;;;12;100;67,8;;;;4045454925307
 Distanzmodul;WAGO.750-616;Wago;750-616;;Wago;1;stk;;;;750-616;SPS;;;;;12;100;69,8;;;;4045454393908
 Distanzmodul;WAGO.750-621;Wago;750-621;;Wago;1;stk;;;;750-621;SPS;;;;;12;100;69,8;;;;4045454393946
 Endmodul zur Busverlängerung;WAGO.750-627;Wago;750-627;;Wago;1;stk;;;;750-627;SPS;;;;;24;100;69,8;;;;4045454901264
-Feldbuskoppler CANopen, D-Sub, ECO;WAGO.750-348;Wago;750-348;;Wago;1;stk;;;;750-348;SPS;;;;;;;;;;;4045454395964
+Feldbuskoppler CANopen, D-Sub, ECO;WAGO.750-348;Wago;750-348;;Wago;1;stk;;;;750-348;SPS;;;;;49,5;96,8;71,9;;;;4045454395964
 Feldbuskoppler CANopen, D-Sub;WAGO.750-338;Wago;750-338;;Wago;1;stk;;;;750-338;SPS;;;;;50,5;100;71,1;;;;4045454526948
-Feldbuskoppler CANopen, MCS, ECO;WAGO.750-347;Wago;750-347;;Wago;1;stk;;;;750-347;SPS;;;;;;;;;;;4045454406820
+Feldbuskoppler CANopen, MCS, ECO;WAGO.750-347;Wago;750-347;;Wago;1;stk;;;;750-347;SPS;;;;;49,5;96,8;71,9;;;;4045454406820
 Feldbuskoppler CANopen, MCS;WAGO.750-337;Wago;750-337;;Wago;1;stk;;;;750-337;SPS;;;;;50,5;100;71,1;;;;4045454526900
 Feldbuskoppler ETHERNET, 1. Generation;WAGO.750-342;Wago;750-342;;Wago;1;stk;;;;750-342;SPS;;;;;50,5;100;71,1;;;;4045454527006
 Feldbuskoppler EtherCAT;WAGO.750-354;Wago;750-354;;Wago;1;stk;;;;750-354;SPS;;;;;49,5;96,8;71,9;;;;4050821086819
 Feldbuskoppler EtherNet/IP, 4. Generation, DLR;WAGO.750-366;Wago;750-366;;Wago;1;stk;;;;750-366;SPS;;;;;62;100;71,9;;;;4066966108903
 Feldbuskoppler EtherNet/IP, 4. Generation, ECO;WAGO.750-363;Wago;750-363;;Wago;1;stk;;;;750-363;SPS;;;;;49,5;96,8;71,9;;;;4055143889827
 Feldbuskoppler Modbus TCP, 4. Generation;WAGO.750-362;Wago;750-362;;Wago;1;stk;;;;750-362;SPS;;;;;49,5;96,8;71,9;;;;4055143821421
-Feldbuskoppler PROFIBUS DP, 12 MBd, ECO;WAGO.750-343;Wago;750-343;;Wago;1;stk;;;;750-343;SPS;;;;;;;;;;;4045454422554
+Feldbuskoppler PROFIBUS DP, 12 MBd, ECO;WAGO.750-343;Wago;750-343;;Wago;1;stk;;;;750-343;SPS;;;;;49,5;96,8;71,9;;;;4045454422554
 Feldbuskoppler PROFIBUS DP, 2. Generation, 12 MBd;WAGO.750-333;Wago;750-333;;Wago;1;stk;;;;750-333;SPS;;;;;50,5;100;71,1;;;;4045454526856
 Feldbuskoppler PROFINET IO, 3. Generation, ECO Advanced;WAGO.750-377;Wago;750-377;;Wago;1;stk;;;;750-377;SPS;;;;;49,5;96,8;71,9;;;;4050821687443
 Funkempfänger EnOcean;WAGO.750-642;Wago;750-642;;Wago;1;stk;;;;750-642;SPS;;;;;24;100;72;;;;4045454509583
-IO-Link-Master;WAGO.750-657;Wago;750-657;;Wago;1;stk;;;;750-657;SPS;;;;;;;;;;;4045454989330
+IO-Link-Master;WAGO.750-657;Wago;750-657;;Wago;1;stk;;;;750-657;SPS;;;;;12;100;69;;;;4045454989330
 KNX TP Secure Interface;WAGO.753-1646;Wago;753-1646;;Wago;1;stk;;;;753-1646;SPS;;;;;12;100;69;;;;4066966699210
 KNX/EIB/TP1-Schnittstelle;WAGO.753-646;Wago;753-646;;Wago;1;stk;;;;753-646;SPS;;;;;12;100;69;;;;4045454778033
 Kopplermodul zur Busverlängerung;WAGO.750-628;Wago;750-628;;Wago;1;stk;;;;750-628;SPS;;;;;24;100;69,8;;;;4045454830991
@@ -138,7 +138,7 @@ Netzteilfilter, DC 24 V;WAGO.750-626;Wago;750-626;;Wago;1;stk;;;;750-626;SPS;;;;
 Potentialeinspeisung, AC 120 V, Sicherungshalter;WAGO.750-615;Wago;750-615;;Wago;1;stk;;;;750-615;SPS;;;;;12;100;69,8;;;;4045454605896
 Potentialeinspeisung, AC 230 V, Sicherungshalter, Diagnose;WAGO.750-611;Wago;750-611;;Wago;1;stk;;;;750-611;SPS;;;;;12;100;69,8;;;;4066966712896
 Potentialeinspeisung, AC 230 V, Sicherungshalter;WAGO.750-609;Wago;750-609;;Wago;1;stk;;;;750-609;SPS;;;;;12;100;69,8;;;;4045454509699
-Potentialeinspeisung, AC 24 V, Sicherungshalter;WAGO.750-617;Wago;750-617;;Wago;1;stk;;;;750-617;SPS;;;;;;;;;;;4050821215233
+Potentialeinspeisung, AC 24 V, Sicherungshalter;WAGO.750-617;Wago;750-617;;Wago;1;stk;;;;750-617;SPS;;;;;12;100;69,8;;;;4050821215233
 Potentialeinspeisung, AC/DC 0 … 230 V;WAGO.750-612;Wago;750-612;;Wago;1;stk;;;;750-612;SPS;;;;;12;100;69,8;;;;4045454393793
 Potentialeinspeisung, AC/DC 0 … 230 V;WAGO.753-612;Wago;753-612;;Wago;1;stk;;;;753-612;SPS;;;;;12;100;69,8;;;;4045454394615
 Potentialeinspeisung, DC 24 V, Diagnose, Eigensicher;WAGO.750-606;Wago;750-606;;Wago;1;stk;;;;750-606;SPS;;;;;48;100;70,9;;;;4045454961909
