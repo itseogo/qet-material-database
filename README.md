@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 6,115 items, English default):**
+> **Direct download – complete database (all 6,153 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (89 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (90 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -269,7 +269,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](data-english/Voltage_Source_Generator/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1.25–20 A, 24 V DC), `Stromversorgungen` (51) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/Voltage_Source_Generator/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
-#### `data-english/Relays_Contactors/` (337 items)
+#### `data-english/Relays_Contactors/` (375 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/Relays_Contactors/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Installationsschuetze_ESB` (ESB20–ESB63 REG) |
@@ -281,6 +281,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-english/Relays_Contactors/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 CO & 4 CO, 24 V DC & 230 V AC, with & without manual test button) |
 | **Pilz** | [`Pilz_all.csv`](data-english/Relays_Contactors/Pilz/Pilz_all.csv) | `Sicherheitsrelais_PNOZ` (PNOZ s3/s4/s4.1/s4 C/s6 C 24 V DC & 48–240 V AC/DC, PNOZ X2.1 24 V AC/DC, PNOZ ms2p expansion module; 17.5/22.5 mm width) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-english/Relays_Contactors/Schneider_Electric/Schneider_Electric_all.csv) | `Schneider_Relais_Zeitrelais` (`Acti9 iTL`, `Zelio RE17/RE22`, `Harmony RXM`), `Schuetze_TeSys_Deca_LC1D` (LC1D09–LC1D65A, 4–30 kW AC-3), `Installationsschuetze_Acti9_iCT` (25/40/63 A REG) |
+| **Shelly** | [`Shelly_all.csv`](data-english/Relays_Contactors/Shelly/Shelly_all.csv) | `Shelly_WLAN_Aktoren` (38 Wi-Fi devices: Shelly 1 / 1PM / 1L / 2L / 2PM / Plus 1 / Plus 1PM / Plus 2PM relays, Dimmer / Dimmer 2 / DALI Dimmer / 0-10V dimmers, Shutter, RGBW2 & Plus RGBW PM, EM / EM Mini / PM Mini energy meters, i4 & Plus i4 inputs; Gen3/Gen4/Mini/Plus variants) |
 | **Siemens** | [`Siemens_all.csv`](data-english/Relays_Contactors/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, screw & spring-loaded), `Stern_Dreieck_3RA24` (SIRIUS 3RA24 star-delta combinations 5.5–90 kW, 3RA29 assembly kits & 3RA2816 function module), `Installationsschuetze_5TT5` (20–63 A REG) |
 | **Theben** | [`Theben_all.csv`](data-english/Relays_Contactors/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` staircase timers, `TR 610`/`612 top3` & `SELEKTA 170 top3` digital/astro time switches) |
 | **Wago** | [`Wago_all.csv`](data-english/Relays_Contactors/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Series 788 2 CO & Series 858 4 CO, 24 V & 230 V, with & without manual override), `Relais_und_Optokopplermodule` (70) |
@@ -352,7 +353,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 89 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 90 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -596,7 +597,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **KOSTAL** | [`KOSTAL_all.csv`](data-german/Photovoltaik/KOSTAL/KOSTAL_all.csv) | `PLENTICORE_PIKO_Wechselrichter` (PLENTICORE G3 S/M/L Hybrid & PIKO CI 30/50/100 Gewerbe-Wechselrichter) |
 | **SMA** | [`SMA_all.csv`](data-german/Photovoltaik/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 
-#### `data-german/Relais_Schuetze/` (337 Artikel)
+#### `data-german/Relais_Schuetze/` (375 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/Relais_Schuetze/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Installationsschuetze_ESB` (ESB20–ESB63 REG) |
@@ -608,6 +609,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/Relais_Schuetze/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 Wechsler & 4 Wechsler, 24 V DC & 230 V AC, mit & ohne Handbedienung/Prüftaste) |
 | **Pilz** | [`Pilz_all.csv`](data-german/Relais_Schuetze/Pilz/Pilz_all.csv) | `Sicherheitsrelais_PNOZ` (PNOZ s3/s4/s4.1/s4 C/s6 C 24 V DC & 48–240 V AC/DC, PNOZ X2.1 24 V AC/DC, PNOZ ms2p Erweiterungsmodul; Baubreite 17,5/22,5 mm) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-german/Relais_Schuetze/Schneider_Electric/Schneider_Electric_all.csv) | `Schneider_Relais_Zeitrelais` (`Acti9 iTL`, `Zelio RE17/RE22`, `Harmony RXM`), `Schuetze_TeSys_Deca_LC1D` (LC1D09–LC1D65A, 4–30 kW AC-3), `Installationsschuetze_Acti9_iCT` (25/40/63 A REG) |
+| **Shelly** | [`Shelly_all.csv`](data-german/Relais_Schuetze/Shelly/Shelly_all.csv) | `Shelly_WLAN_Aktoren` (38 WLAN-Geräte: Shelly 1 / 1PM / 1L / 2L / 2PM / Plus 1 / Plus 1PM / Plus 2PM Schaltaktoren, Dimmer / Dimmer 2 / DALI Dimmer / 0-10V-Dimmer, Shutter, RGBW2 & Plus RGBW PM, EM / EM Mini / PM Mini Energiezähler, i4 & Plus i4 Eingangsmodule; Gen3/Gen4/Mini/Plus-Varianten) |
 | **Siemens** | [`Siemens_all.csv`](data-german/Relais_Schuetze/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, Schraub & Federzug), `Stern_Dreieck_3RA24` (SIRIUS 3RA24 Stern-Dreieck-Kombinationen 5,5–90 kW, 3RA29 Bausätze & 3RA2816 Funktionsmodul), `Installationsschuetze_5TT5` (20–63 A REG) |
 | **Theben** | [`Theben_all.csv`](data-german/Relais_Schuetze/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` Treppenlicht, `TR 610`/`612 top3` & `SELEKTA 170 top3` Digital-/Astro-Zeitschaltuhren) |
 | **Wago** | [`Wago_all.csv`](data-german/Relais_Schuetze/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Serie 788 2 Wechsler & Serie 858 4 Wechsler, 24 V & 230 V, mit & ohne Handbedienung), `Relais_und_Optokopplermodule` (70) |
