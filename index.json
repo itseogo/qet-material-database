@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-24T05:19:13Z",
-  "commit": "9588afc",
+  "database_updated": "2026-12-24T05:21:11Z",
+  "commit": "461e86a",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "65d157a4cd227dfd73e407dfc5aa4a5976359212896a1ae0b7504f4bce233cc9",
+  "all_sha256": "3f04341bccb13a1a48ce5a296f0d4bd45810b82ac811e311b598d95930568b86",
   "manufacturers": [
     {
       "id": "abb",
@@ -65,7 +65,7 @@
       "name": "Beckhoff Automation",
       "file": "manufacturers/beckhoff_automation.csv",
       "items": 29,
-      "updated": "2026-12-24T05:19:13Z",
+      "updated": "2026-12-24T05:21:11Z",
       "sha256": "ab3d29aa58aeee806a885f86ac59b71d77d84996b74b0548dd6243c99dbd0f50"
     },
     {
@@ -576,9 +576,9 @@
       "id": "siemens",
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
-      "items": 958,
+      "items": 980,
       "updated": "2026-12-24T04:59:51Z",
-      "sha256": "83a3dfd5a11c745f6e2cf0a1d9dc48415adced1f16dd7de921997e5976800f0c"
+      "sha256": "ef3d9604f782416bb8cf03ad9d4ddc974366e23ecc6f6d8bcc1c1fb648c29cfc"
     },
     {
       "id": "sma",

@@ -202,6 +202,8 @@ FUNCTION_TO_EN: dict[str, str] = {
     "SPS CPU": "PLC CPU",
     "SPS E/A-Modul": "PLC I/O module",
     "SPS Eingangsmodul": "PLC input module",
+    "SPS Modul": "PLC module",
+    "Netzdrossel": "Line reactor",
     "SPS Temperaturmodul": "PLC temperature module",
     "SPS-Einspeisung": "PLC power feed module",
     "SPS-Erweiterung": "PLC expansion module",
