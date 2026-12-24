@@ -1,0 +1,6 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Edge Computer, 2 x ETHERNET, 4 x USB, HDMI, DP, 4GB RAM, 64GB FLASH;WAGO.752-9400;Wago;752-9400;;Wago;1;stk;;;;752-9400;SPS;;;;;;;;;;;4066966429251
+Edge Computer, 2 x ETHERNET, 4 x USB, HDMI, DP, 8GB RAM, 64GB FLASH;WAGO.752-9401;Wago;752-9401;;Wago;1;stk;;;;752-9401;SPS;;;;;;;;;;;4066966108262
+Edge Computer, 4 x ETHERNET, 4 x USB, HDMI, DP, 16GB RAM, 256GB FLASH;WAGO.752-9800;Wago;752-9800;;Wago;1;stk;;;;752-9800;SPS;;;;;;;;;;;4066966169584
+Edge Controller 400, 3 x ETHERNET, ctrlX OS;WAGO.752-8400;Wago;752-8400;;Wago;1;stk;;;;752-8400;SPS;;;;;;;;;;;4066966463057

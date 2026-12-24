@@ -918,6 +918,16 @@ Siemens ALPHA FIX 8WH6 PE ground terminal Push-in iPo 10mm² green/yellow;SIE.8W
 Siemens ALPHA FIX 8WH6 Feed-through terminal Push-in iPo 16mm² grey;SIE.8WH6000-0AK00;Siemens;8WH6000-0AK00;;;1;pcs;Feed-through terminal;;;8WH6 16mm²;Terminals;800V;76A;;;12.2;;;;;;4001869522234
 Siemens ALPHA FIX 8WH6 Feed-through terminal Push-in iPo 16mm² blue;SIE.8WH6000-0AK01;Siemens;8WH6000-0AK01;;;1;pcs;Neutral terminal;;;8WH6 16mm²;Terminals;800V;76A;;;12.2;;;;;;4001869522241
 Siemens ALPHA FIX 8WH6 PE ground terminal Push-in iPo 16mm² green/yellow;SIE.8WH6000-0CK07;Siemens;8WH6000-0CK07;;;1;pcs;PE ground terminal;;;8WH6 16mm² PE;Terminals;;;;;12.2;;;;;;4001869522258
+Bauteilmodul with Diode, with 8 pcs, Diode 1N4007, 2,50 mm²;WAGO.289-101;Wago;289-101;;Wago;1;pcs;;;;289-101;Terminals;;;;;;;;;;;4045454192747
+Bauteilmodul with Diode, with 8 pcs, Diode P600B, 2,50 mm²;WAGO.289-103;Wago;289-103;;Wago;1;pcs;;;;289-103;Terminals;;;;;;;;;;;4045454569372
+Bauteilmodul with Widerstand, with 1 pcs, Widerstand 9K1, 5 Watt, in Montagesockel;WAGO.289-128;Wago;289-128;;Wago;1;pcs;;;;289-128;Terminals;;;;;;;;;;;4044918147620
+Bauteilmodul with Widerstand, with 8 pcs, Widerstand 2K7, 0,6 Watt, 2,50 mm²;WAGO.289-114;Wago;289-114;;Wago;1;pcs;;;;289-114;Terminals;;;;;;;;;;;4045454192938
+Leiterplatte zum Selbstbestücken, with 8 Bestückungsplätzen, 2,50 mm²;WAGO.289-131;Wago;289-131;;Wago;1;pcs;;;;289-131;Terminals;;;;;;;;;;;4045454193065
+Schaltermodul, with 2 poligem switch, Schaltspannung AC 250 V, Schaltstrom 16 A;WAGO.789-802;Wago;789-802;;Wago;1;pcs;;;;789-802;Terminals;;;;;;;;;;;4050821274810
+Schaltermodul, with switch, Schaltspannung AC 250 V, Schaltstrom 16 A;WAGO.789-801;Wago;789-801;;Wago;1;pcs;;;;789-801;Terminals;;;;;;;;;;;4050821274742
+Schaltermodul, with Austaster, Schaltspannung AC 250 V, Schaltstrom 16 A;WAGO.789-803;Wago;789-803;;Wago;1;pcs;;;;789-803;Terminals;;;;;;;;;;;4050821274827
+Schaltermodul, with Taster rastend, Schaltspannung AC 250 V, Schaltstrom 16 A;WAGO.789-804;Wago;789-804;;Wago;1;pcs;;;;789-804;Terminals;;;;;;;;;;;4050821274834
+Schaltermodul, with Wechselschalter, Schaltspannung AC 250 V, Schaltstrom 10 A;WAGO.789-800;Wago;789-800;;Wago;1;pcs;;;;789-800;Terminals;;;;;;;;;;;4017332792554
 WAGO 221-412 COMPACT-Splicing connector 2-Leiter with Hebeln to 4mm² transparent;WAGO.221-412;Wago;221-412;;;1;pcs;Splicing connector;;;221-412;Terminals;450V;32A;;;;;;;;;4050821808435
 WAGO 221-413 COMPACT-Splicing connector 3-Leiter with Hebeln to 4mm² transparent;WAGO.221-413;Wago;221-413;;;1;pcs;Splicing connector;;;221-413;Terminals;450V;32A;;;;;;;;;4050821808442
 WAGO 221-415 COMPACT-Splicing connector 5-Leiter with Hebeln to 4mm² transparent;WAGO.221-415;Wago;221-415;;;1;pcs;Splicing connector;;;221-415;Terminals;450V;32A;;;;;;;;;4055143234658
@@ -952,6 +962,529 @@ Power tap for high-current terminal Series 285, 95 mm², grey;WAGO.285-407;Wago;
 2-conductor high-current ground terminal (PE) POWER CAGE CLAMP, 120 mm², green/yellow;WAGO.285-1187;Wago;285-1187;;Wago;1;pcs;PE ground terminal;DIN 35 x 15;;285-1187;Terminals;;;;;32;130;116;;;;
 Brücker isolated for high-current terminal Series 285, 185 mm², grey;WAGO.285-1171;Wago;285-1171;;Wago;1;pcs;Jumper;;;285-1171;Terminals;1000 V;309 A;;;;;;;;;
 Power tap for high-current terminal Series 285, 185 mm², grey;WAGO.285-1175;Wago;285-1175;;Wago;1;pcs;Power tap;;;285-1175;Terminals;1000 V;76 A;;;;;;;;;
+1-Leiter/1-Pin-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², blue;WAGO.2022-1204;Wago;2022-1204;;Wago;1;pcs;;;;2022-1204;Terminals;;;;;;;;;;;4050821145073
+1-Leiter/1-Pin-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2022-1201;Wago;2022-1201;;Wago;1;pcs;;;;2022-1201;Terminals;;;;;;;;;;;4050821145059
+1-Leiter/1-Pin-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2022-1202;Wago;2022-1202;;Wago;1;pcs;;;;2022-1202;Terminals;;;;;;;;;;;4050821145066
+1-Leiter/1-Pin-base terminal, for DIN rail 35 x 15 and 35 x 7,5, 4 mm², CAGE CLAMP®, 4,00 mm², grey;WAGO.769-176;Wago;769-176;;Wago;1;pcs;;;;769-176;Terminals;;;;;;;;;;;4045454871697
+1-Leiter/1-Pin-base terminal, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², blue;WAGO.2020-1204;Wago;2020-1204;;Wago;1;pcs;;;;2020-1204;Terminals;;;;;;;;;;;4050821145394
+1-Leiter/1-Pin-base terminal, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², grey;WAGO.2020-1201;Wago;2020-1201;;Wago;1;pcs;;;;2020-1201;Terminals;;;;;;;;;;;4050821145387
+1-Leiter/1-Pin-Doppelstock-base terminal, Durchgangs-/Feed-through terminal, 2,5 mm², L/L, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², grey;WAGO.870-101;Wago;870-101;;Wago;1;pcs;;;;870-101;Terminals;;;;;;;;;;;4045454004446
+1-Leiter/1-Pin-Doppelstock-base terminal, Durchgangs-/Feed-through terminal, 2,5 mm², L/N, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², grey;WAGO.870-103;Wago;870-103;;Wago;1;pcs;;;;870-103;Terminals;;;;;;;;;;;4045454004460
+1-Leiter/1-Pin-Doppelstock-base terminal, Durchgangs-/Feed-through terminal, 2,5 mm², N/L, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², grey;WAGO.870-102;Wago;870-102;;Wago;1;pcs;;;;870-102;Terminals;;;;;;;;;;;4045454004453
+1-Leiter/1-Pin-Doppelstock-base terminal, Durchgangs-/Feed-through terminal, 2,5 mm², N/N, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², blue;WAGO.870-104;Wago;870-104;;Wago;1;pcs;;;;870-104;Terminals;;;;;;;;;;;4045454004477
+1-Leiter/1-Pin-Doppelstock-base terminal, Durchgangs-/Feed-through terminal, L/L, without Beschriftungsträger, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², grey;WAGO.2020-2201;Wago;2020-2201;;Wago;1;pcs;;;;2020-2201;Terminals;;;;;;;;;;;4050821049456
+1-Leiter/1-Pin-Doppelstock-base terminal, Durchgangs-/Feed-through terminal, N/N, without Beschriftungsträger, for Anwendungen Ex i suitable, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², blue;WAGO.2020-2204;Wago;2020-2204;;Wago;1;pcs;;;;2020-2204;Terminals;;;;;;;;;;;4050821049487
+1-Leiter/1-Pin-Doppelstock-base terminal, Schutzleiter-/Feed-through terminal, 2,5 mm², PE/L, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², grey;WAGO.870-127;Wago;870-127;;Wago;1;pcs;;;;870-127;Terminals;;;;;;;;;;;4045454225360
+1-Leiter/1-Pin-Doppelstock-base terminal, Schutzleiter-/Feed-through terminal, 2,5 mm², PE/N, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², grey;WAGO.870-117;Wago;870-117;;Wago;1;pcs;;;;870-117;Terminals;;;;;;;;;;;4045454225353
+1-Leiter/1-Pin-PE-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.2022-1207;Wago;2022-1207;;Wago;1;pcs;;;;2022-1207;Terminals;;;;;;;;;;;4050821145097
+1-Leiter/1-Pin-PE-base terminal, 4 mm², for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 4,00 mm², green/yellow;WAGO.769-237;Wago;769-237;;Wago;1;pcs;;;;769-237;Terminals;;;;;;;;;;;4044918827843
+1-Leiter/1-Pin-PE-base terminal, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², green/yellow;WAGO.2020-1207;Wago;2020-1207;;Wago;1;pcs;;;;2020-1207;Terminals;;;;;;;;;;;4050821145400
+2-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², yellow;WAGO.2000-1206;Wago;2000-1206;;Wago;1;pcs;;;;2000-1206;Terminals;;;;;;;;;;;4045454966812
+2-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², orange;WAGO.2000-1202;Wago;2000-1202;;Wago;1;pcs;;;;2000-1202;Terminals;;;;;;;;;;;4045454966775
+2-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², red;WAGO.2000-1203;Wago;2000-1203;;Wago;1;pcs;;;;2000-1203;Terminals;;;;;;;;;;;4045454966782
+2-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², black;WAGO.2000-1205;Wago;2000-1205;;Wago;1;pcs;;;;2000-1205;Terminals;;;;;;;;;;;4045454966805
+2-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², yellow;WAGO.2001-1206;Wago;2001-1206;;Wago;1;pcs;;;;2001-1206;Terminals;;;;;;;;;;;4045454537388
+2-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², orange;WAGO.2001-1202;Wago;2001-1202;;Wago;1;pcs;;;;2001-1202;Terminals;;;;;;;;;;;4017332997300
+2-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², red;WAGO.2001-1203;Wago;2001-1203;;Wago;1;pcs;;;;2001-1203;Terminals;;;;;;;;;;;4045454537364
+2-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², black;WAGO.2001-1205;Wago;2001-1205;;Wago;1;pcs;;;;2001-1205;Terminals;;;;;;;;;;;4045454537371
+2-conductor feed-through terminal, 10 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², orange;WAGO.2010-1202;Wago;2010-1202;;Wago;1;pcs;;;;2010-1202;Terminals;;;;;;;;;;;4017332076111
+2-conductor feed-through terminal, 16 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², orange;WAGO.2016-1202;Wago;2016-1202;;Wago;1;pcs;;;;2016-1202;Terminals;;;;;;;;;;;4017332076555
+2-conductor feed-through terminal, 185 mm², for Anwendungen Ex e II suitable, seitliche Beschriftungsaufnahmen, nur on DIN rail 35 x 15, POWER CAGE CLAMP, 185,00 mm², light grey;WAGO.285-1189;Wago;285-1189;;Wago;1;pcs;;;;285-1189;Terminals;;;;;;;;;;;4055143067089
+2-conductor feed-through terminal, 185 mm², seitliche Beschriftungsaufnahmen, with Befestigungsflanschen, POWER CAGE CLAMP, 185,00 mm², blue;WAGO.285-1164;Wago;285-1164;;Wago;1;pcs;;;;285-1164;Terminals;;;;;;;;;;;4055143424158
+2-conductor feed-through terminal, 185 mm², seitliche Beschriftungsaufnahmen, with Befestigungsflanschen, POWER CAGE CLAMP, 185,00 mm², dunkelgrau-yellow;WAGO.285-1167;Wago;285-1167;;Wago;1;pcs;;;;285-1167;Terminals;;;;;;;;;;;4055143424134
+2-conductor feed-through terminal, 185 mm², seitliche Beschriftungsaufnahmen, with Befestigungsflanschen, POWER CAGE CLAMP, 185,00 mm², grey;WAGO.285-1161;Wago;285-1161;;Wago;1;pcs;;;;285-1161;Terminals;;;;;;;;;;;4055143424141
+2-conductor feed-through terminal, 185 mm², seitliche Beschriftungsaufnahmen, nur on DIN rail 35 x 15, POWER CAGE CLAMP, 185,00 mm², dunkelgrau-yellow;WAGO.285-1181;Wago;285-1181;;Wago;1;pcs;;;;285-1181;Terminals;;;;;;;;;;;4055143418508
+2-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², yellow;WAGO.2002-1206;Wago;2002-1206;;Wago;1;pcs;;;;2002-1206;Terminals;;;;;;;;;;;4044918081412
+2-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2002-1202;Wago;2002-1202;;Wago;1;pcs;;;;2002-1202;Terminals;;;;;;;;;;;4017332999182
+2-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², red;WAGO.2002-1203;Wago;2002-1203;;Wago;1;pcs;;;;2002-1203;Terminals;;;;;;;;;;;4044918081375
+2-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², black;WAGO.2002-1205;Wago;2002-1205;;Wago;1;pcs;;;;2002-1205;Terminals;;;;;;;;;;;4044918081399
+2-conductor feed-through terminal, 35 mm², for Anwendungen Ex e II suitable, seitliche Beschriftungsaufnahmen, nur on DIN rail 35 x 15, POWER CAGE CLAMP, 35,00 mm², light grey;WAGO.285-935;Wago;285-935;;Wago;1;pcs;;;;285-935;Terminals;;;;;;;;;;;4066966253085
+2-conductor feed-through terminal, 35 mm², seitliche Beschriftungsaufnahmen, nur on DIN rail 35 x 15, POWER CAGE CLAMP, 35,00 mm², dunkelgrau-yellow;WAGO.285-131;Wago;285-131;;Wago;1;pcs;;;;285-131;Terminals;;;;;;;;;;;4066966248265
+2-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², yellow;WAGO.2004-1206;Wago;2004-1206;;Wago;1;pcs;;;;2004-1206;Terminals;;;;;;;;;;;4045454537456
+2-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², orange;WAGO.2004-1202;Wago;2004-1202;;Wago;1;pcs;;;;2004-1202;Terminals;;;;;;;;;;;4017332010986
+2-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², red;WAGO.2004-1203;Wago;2004-1203;;Wago;1;pcs;;;;2004-1203;Terminals;;;;;;;;;;;4045454290641
+2-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², black;WAGO.2004-1205;Wago;2004-1205;;Wago;1;pcs;;;;2004-1205;Terminals;;;;;;;;;;;4045454537449
+2-conductor feed-through terminal, 50 mm², for Anwendungen Ex e II suitable, seitliche Beschriftungsaufnahmen, with Befestigungsflanschen, POWER CAGE CLAMP, 50,00 mm², light grey;WAGO.285-143;Wago;285-143;;Wago;1;pcs;;;;285-143;Terminals;;;;;;;;;;;4066966619942
+2-conductor feed-through terminal, 50 mm², for Anwendungen Ex e II suitable, seitliche Beschriftungsaufnahmen, nur on DIN rail 35 x 15, POWER CAGE CLAMP, 50,00 mm², light grey;WAGO.285-950;Wago;285-950;;Wago;1;pcs;;;;285-950;Terminals;;;;;;;;;;;4066966253139
+2-conductor feed-through terminal, 50 mm², seitliche Beschriftungsaufnahmen, with Befestigungsflanschen, POWER CAGE CLAMP, 50,00 mm², blue;WAGO.285-144;Wago;285-144;;Wago;1;pcs;;;;285-144;Terminals;;;;;;;;;;;4066966253320
+2-conductor feed-through terminal, 50 mm², seitliche Beschriftungsaufnahmen, with Befestigungsflanschen, POWER CAGE CLAMP, 50,00 mm², dunkelgrau-yellow;WAGO.285-147;Wago;285-147;;Wago;1;pcs;;;;285-147;Terminals;;;;;;;;;;;4066966253283
+2-conductor feed-through terminal, 50 mm², seitliche Beschriftungsaufnahmen, with Befestigungsflanschen, POWER CAGE CLAMP, 50,00 mm², grey;WAGO.285-141;Wago;285-141;;Wago;1;pcs;;;;285-141;Terminals;;;;;;;;;;;4066966253405
+2-conductor feed-through terminal, 50 mm², seitliche Beschriftungsaufnahmen, nur on DIN rail 35 x 15, POWER CAGE CLAMP, 50,00 mm², dunkelgrau-yellow;WAGO.285-151;Wago;285-151;;Wago;1;pcs;;;;285-151;Terminals;;;;;;;;;;;4066966253146
+2-conductor feed-through terminal, 6 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², orange;WAGO.2006-1202;Wago;2006-1202;;Wago;1;pcs;;;;2006-1202;Terminals;;;;;;;;;;;4017332999663
+2-conductor feed-through terminal, 6 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², black;WAGO.2006-1205;Wago;2006-1205;;Wago;1;pcs;;;;2006-1205;Terminals;;;;;;;;;;;4066966169829
+2-conductor feed-through terminal, 95 mm², for Anwendungen Ex e II suitable, seitliche Beschriftungsaufnahmen, nur on DIN rail 35 x 15, POWER CAGE CLAMP, 95,00 mm², light grey;WAGO.285-995;Wago;285-995;;Wago;1;pcs;;;;285-995;Terminals;;;;;;;;;;;4055143254311
+2-conductor feed-through terminal, 95 mm², seitliche Beschriftungsaufnahmen, with Befestigungsflanschen, POWER CAGE CLAMP, 95,00 mm², blue;WAGO.285-184;Wago;285-184;;Wago;1;pcs;;;;285-184;Terminals;;;;;;;;;;;4055143583947
+2-conductor feed-through terminal, 95 mm², seitliche Beschriftungsaufnahmen, with Befestigungsflanschen, POWER CAGE CLAMP, 95,00 mm², dunkelgrau-yellow;WAGO.285-187;Wago;285-187;;Wago;1;pcs;;;;285-187;Terminals;;;;;;;;;;;4055143583954
+2-conductor feed-through terminal, 95 mm², seitliche Beschriftungsaufnahmen, with Befestigungsflanschen, POWER CAGE CLAMP, 95,00 mm², grey;WAGO.285-181;Wago;285-181;;Wago;1;pcs;;;;285-181;Terminals;;;;;;;;;;;4055143583930
+2-conductor feed-through terminal, 95 mm², seitliche Beschriftungsaufnahmen, nur on DIN rail 35 x 15, POWER CAGE CLAMP, 95,00 mm², dunkelgrau-yellow;WAGO.285-191;Wago;285-191;;Wago;1;pcs;;;;285-191;Terminals;;;;;;;;;;;4055143500852
+2-conductor feed-through terminal, with Drücker, 1 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², blue;WAGO.2200-1204;Wago;2200-1204;;Wago;1;pcs;;;;2200-1204;Terminals;;;;;;;;;;;4055143691581
+2-conductor feed-through terminal, with Drücker, 1 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², grey;WAGO.2200-1201;Wago;2200-1201;;Wago;1;pcs;;;;2200-1201;Terminals;;;;;;;;;;;4055143691543
+2-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², yellow;WAGO.2201-1206;Wago;2201-1206;;Wago;1;pcs;;;;2201-1206;Terminals;;;;;;;;;;;4066966411034
+2-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², grey;WAGO.2201-1201;Wago;2201-1201;;Wago;1;pcs;;;;2201-1201;Terminals;;;;;;;;;;;4055143848954
+2-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², orange;WAGO.2201-1202;Wago;2201-1202;;Wago;1;pcs;;;;2201-1202;Terminals;;;;;;;;;;;4066966410969
+2-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², red;WAGO.2201-1203;Wago;2201-1203;;Wago;1;pcs;;;;2201-1203;Terminals;;;;;;;;;;;4066966410877
+2-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², black;WAGO.2201-1205;Wago;2201-1205;;Wago;1;pcs;;;;2201-1205;Terminals;;;;;;;;;;;4066966410792
+2-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², blue;WAGO.2201-1204;Wago;2201-1204;;Wago;1;pcs;;;;2201-1204;Terminals;;;;;;;;;;;4055143849029
+2-conductor feed-through terminal, with Drücker, 10 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², blue;WAGO.2210-1204;Wago;2210-1204;;Wago;1;pcs;;;;2210-1204;Terminals;;;;;;;;;;;4055143736077
+2-conductor feed-through terminal, with Drücker, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², grey;WAGO.2210-1201;Wago;2210-1201;;Wago;1;pcs;;;;2210-1201;Terminals;;;;;;;;;;;4055143735698
+2-conductor feed-through terminal, with Drücker, 16 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², blue;WAGO.2216-1204;Wago;2216-1204;;Wago;1;pcs;;;;2216-1204;Terminals;;;;;;;;;;;4055143732734
+2-conductor feed-through terminal, with Drücker, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², grey;WAGO.2216-1201;Wago;2216-1201;;Wago;1;pcs;;;;2216-1201;Terminals;;;;;;;;;;;4055143732727
+2-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², yellow;WAGO.2202-1206;Wago;2202-1206;;Wago;1;pcs;;;;2202-1206;Terminals;;;;;;;;;;;4066966267372
+2-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2202-1201;Wago;2202-1201;;Wago;1;pcs;;;;2202-1201;Terminals;;;;;;;;;;;4055143848497
+2-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2202-1202;Wago;2202-1202;;Wago;1;pcs;;;;2202-1202;Terminals;;;;;;;;;;;4066966267525
+2-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², red;WAGO.2202-1203;Wago;2202-1203;;Wago;1;pcs;;;;2202-1203;Terminals;;;;;;;;;;;4055143848657
+2-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², black;WAGO.2202-1205;Wago;2202-1205;;Wago;1;pcs;;;;2202-1205;Terminals;;;;;;;;;;;4055143848664
+2-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², blue;WAGO.2202-1204;Wago;2202-1204;;Wago;1;pcs;;;;2202-1204;Terminals;;;;;;;;;;;4055143848534
+2-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², yellow;WAGO.2204-1206;Wago;2204-1206;;Wago;1;pcs;;;;2204-1206;Terminals;;;;;;;;;;;4066966268270
+2-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², grey;WAGO.2204-1201;Wago;2204-1201;;Wago;1;pcs;;;;2204-1201;Terminals;;;;;;;;;;;4055143847087
+2-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², orange;WAGO.2204-1202;Wago;2204-1202;;Wago;1;pcs;;;;2204-1202;Terminals;;;;;;;;;;;4066966268423
+2-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², red;WAGO.2204-1203;Wago;2204-1203;;Wago;1;pcs;;;;2204-1203;Terminals;;;;;;;;;;;4066966267792
+2-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², black;WAGO.2204-1205;Wago;2204-1205;;Wago;1;pcs;;;;2204-1205;Terminals;;;;;;;;;;;4066966268508
+2-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², blue;WAGO.2204-1204;Wago;2204-1204;;Wago;1;pcs;;;;2204-1204;Terminals;;;;;;;;;;;4055143847155
+2-conductor feed-through terminal, with Drücker, 6 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², grey;WAGO.2206-1201;Wago;2206-1201;;Wago;1;pcs;;;;2206-1201;Terminals;;;;;;;;;;;4055143846615
+2-conductor feed-through terminal, with Drücker, 6 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², black;WAGO.2206-1205;Wago;2206-1205;;Wago;1;pcs;;;;2206-1205;Terminals;;;;;;;;;;;4066966335491
+2-conductor feed-through terminal, with Drücker, 6 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², blue;WAGO.2206-1204;Wago;2206-1204;;Wago;1;pcs;;;;2206-1204;Terminals;;;;;;;;;;;4055143846639
+2-conductor feed-through terminal, with Hebel and Drücker, 10 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², blue;WAGO.2110-5204;Wago;2110-5204;;Wago;1;pcs;;;;2110-5204;Terminals;;;;;;;;;;;4055143865418
+2-conductor feed-through terminal, with Hebel and Drücker, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², grey;WAGO.2110-5201;Wago;2110-5201;;Wago;1;pcs;;;;2110-5201;Terminals;;;;;;;;;;;4055143865203
+2-conductor feed-through terminal, with Hebel and Drücker, 16 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², blue;WAGO.2116-5204;Wago;2116-5204;;Wago;1;pcs;;;;2116-5204;Terminals;;;;;;;;;;;4055143754484
+2-conductor feed-through terminal, with Hebel and Drücker, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², grey;WAGO.2116-5201;Wago;2116-5201;;Wago;1;pcs;;;;2116-5201;Terminals;;;;;;;;;;;4055143754507
+2-conductor feed-through terminal, with Hebel and Drücker, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², orange;WAGO.2116-5202;Wago;2116-5202;;Wago;1;pcs;;;;2116-5202;Terminals;;;;;;;;;;;4066966869750
+2-conductor feed-through terminal, with Hebel and Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², blue;WAGO.2102-5204;Wago;2102-5204;;Wago;1;pcs;;;;2102-5204;Terminals;;;;;;;;;;;4055143741866
+2-conductor feed-through terminal, with Hebel and Drücker, 2,5 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2102-5201;Wago;2102-5201;;Wago;1;pcs;;;;2102-5201;Terminals;;;;;;;;;;;4055143741842
+2-conductor feed-through terminal, with Hebel and Drücker, 2,5 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2102-5202;Wago;2102-5202;;Wago;1;pcs;;;;2102-5202;Terminals;;;;;;;;;;;4066966834857
+2-conductor feed-through terminal, with Hebel and Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², blue;WAGO.2104-5204;Wago;2104-5204;;Wago;1;pcs;;;;2104-5204;Terminals;;;;;;;;;;;4055143992534
+2-conductor feed-through terminal, with Hebel and Drücker, 4 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², grey;WAGO.2104-5201;Wago;2104-5201;;Wago;1;pcs;;;;2104-5201;Terminals;;;;;;;;;;;4055143992619
+2-conductor feed-through terminal, with Hebel and Drücker, 6 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², blue;WAGO.2106-5204;Wago;2106-5204;;Wago;1;pcs;;;;2106-5204;Terminals;;;;;;;;;;;4055143742467
+2-conductor feed-through terminal, with Hebel and Drücker, 6 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², grey;WAGO.2106-5201;Wago;2106-5201;;Wago;1;pcs;;;;2106-5201;Terminals;;;;;;;;;;;4055143742450
+2-conductor feed-through terminal, with Hebel and Drücker, 6 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², orange;WAGO.2106-5202;Wago;2106-5202;;Wago;1;pcs;;;;2106-5202;Terminals;;;;;;;;;;;4066966868012
+2-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 10 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², blue;WAGO.2110-1204;Wago;2110-1204;;Wago;1;pcs;;;;2110-1204;Terminals;;;;;;;;;;;4055143865319
+2-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², grey;WAGO.2110-1201;Wago;2110-1201;;Wago;1;pcs;;;;2110-1201;Terminals;;;;;;;;;;;4055143865180
+2-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 16 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², blue;WAGO.2116-1204;Wago;2116-1204;;Wago;1;pcs;;;;2116-1204;Terminals;;;;;;;;;;;4055143754439
+2-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², grey;WAGO.2116-1201;Wago;2116-1201;;Wago;1;pcs;;;;2116-1201;Terminals;;;;;;;;;;;4055143754422
+2-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 2,5 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², blue;WAGO.2102-1204;Wago;2102-1204;;Wago;1;pcs;;;;2102-1204;Terminals;;;;;;;;;;;4055143741743
+2-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 2,5 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2102-1201;Wago;2102-1201;;Wago;1;pcs;;;;2102-1201;Terminals;;;;;;;;;;;4055143741729
+2-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 4 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², blue;WAGO.2104-1204;Wago;2104-1204;;Wago;1;pcs;;;;2104-1204;Terminals;;;;;;;;;;;4055143992435
+2-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 4 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², grey;WAGO.2104-1201;Wago;2104-1201;;Wago;1;pcs;;;;2104-1201;Terminals;;;;;;;;;;;4055143992282
+2-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 6 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², blue;WAGO.2106-1204;Wago;2106-1204;;Wago;1;pcs;;;;2106-1204;Terminals;;;;;;;;;;;4055143742023
+2-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 6 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², grey;WAGO.2106-1201;Wago;2106-1201;;Wago;1;pcs;;;;2106-1201;Terminals;;;;;;;;;;;4055143742016
+2-Leiter-Schirmleiterklemme, 1,5 mm², seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², white;WAGO.2001-1208;Wago;2001-1208;;Wago;1;pcs;;;;2001-1208;Terminals;;;;;;;;;;;4055143448208
+2-Leiter-Schirmleiterklemme, 2,5 mm², seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², white;WAGO.2002-1208;Wago;2002-1208;;Wago;1;pcs;;;;2002-1208;Terminals;;;;;;;;;;;4055143242028
+2-conductor PE ground terminal, with Drücker, 1 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², green/yellow;WAGO.2200-1207;Wago;2200-1207;;Wago;1;pcs;;;;2200-1207;Terminals;;;;;;;;;;;4055143691604
+2-conductor PE ground terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², green/yellow;WAGO.2201-1207;Wago;2201-1207;;Wago;1;pcs;;;;2201-1207;Terminals;;;;;;;;;;;4055143848947
+2-conductor PE ground terminal, with Drücker, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², green/yellow;WAGO.2210-1207;Wago;2210-1207;;Wago;1;pcs;;;;2210-1207;Terminals;;;;;;;;;;;4055143736084
+2-conductor PE ground terminal, with Drücker, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², green/yellow;WAGO.2216-1207;Wago;2216-1207;;Wago;1;pcs;;;;2216-1207;Terminals;;;;;;;;;;;4055143732765
+2-conductor PE ground terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.2202-1207;Wago;2202-1207;;Wago;1;pcs;;;;2202-1207;Terminals;;;;;;;;;;;4055143848541
+2-conductor PE ground terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², green/yellow;WAGO.2204-1207;Wago;2204-1207;;Wago;1;pcs;;;;2204-1207;Terminals;;;;;;;;;;;4055143847094
+2-conductor PE ground terminal, with Drücker, 6 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², green/yellow;WAGO.2206-1207;Wago;2206-1207;;Wago;1;pcs;;;;2206-1207;Terminals;;;;;;;;;;;4055143846721
+2-conductor PE ground terminal, with Hebel and Drücker, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², green/yellow;WAGO.2110-5207;Wago;2110-5207;;Wago;1;pcs;;;;2110-5207;Terminals;;;;;;;;;;;4055143904469
+2-conductor PE ground terminal, with Hebel and Drücker, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², green/yellow;WAGO.2116-5207;Wago;2116-5207;;Wago;1;pcs;;;;2116-5207;Terminals;;;;;;;;;;;4055143754453
+2-conductor PE ground terminal, with Hebel and Drücker, 2,5 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.2102-5207;Wago;2102-5207;;Wago;1;pcs;;;;2102-5207;Terminals;;;;;;;;;;;4055143741903
+2-conductor PE ground terminal, with Hebel and Drücker, 4 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², green/yellow;WAGO.2104-5207;Wago;2104-5207;;Wago;1;pcs;;;;2104-5207;Terminals;;;;;;;;;;;4055143992398
+2-conductor PE ground terminal, with Hebel and Drücker, 6 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², green/yellow;WAGO.2106-5207;Wago;2106-5207;;Wago;1;pcs;;;;2106-5207;Terminals;;;;;;;;;;;4055143742474
+2-conductor PE ground terminal, with Hebel and Push-in CAGE CLAMP®, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², green/yellow;WAGO.2110-1207;Wago;2110-1207;;Wago;1;pcs;;;;2110-1207;Terminals;;;;;;;;;;;4055143904391
+2-conductor PE ground terminal, with Hebel and Push-in CAGE CLAMP®, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², green/yellow;WAGO.2116-1207;Wago;2116-1207;;Wago;1;pcs;;;;2116-1207;Terminals;;;;;;;;;;;4055143754446
+2-conductor PE ground terminal, with Hebel and Push-in CAGE CLAMP®, 2,5 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.2102-1207;Wago;2102-1207;;Wago;1;pcs;;;;2102-1207;Terminals;;;;;;;;;;;4055143741767
+2-conductor PE ground terminal, with Hebel and Push-in CAGE CLAMP®, 4 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², green/yellow;WAGO.2104-1207;Wago;2104-1207;;Wago;1;pcs;;;;2104-1207;Terminals;;;;;;;;;;;4055143992510
+2-conductor PE ground terminal, with Hebel and Push-in CAGE CLAMP®, 6 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², green/yellow;WAGO.2106-1207;Wago;2106-1207;;Wago;1;pcs;;;;2106-1207;Terminals;;;;;;;;;;;4055143742030
+2-Leiter/1-Pin-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², blue;WAGO.2022-1304;Wago;2022-1304;;Wago;1;pcs;;;;2022-1304;Terminals;;;;;;;;;;;4050821145134
+2-Leiter/1-Pin-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2022-1301;Wago;2022-1301;;Wago;1;pcs;;;;2022-1301;Terminals;;;;;;;;;;;4050821145127
+2-Leiter/1-Pin-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2022-1302;Wago;2022-1302;;Wago;1;pcs;;;;2022-1302;Terminals;;;;;;;;;;;4050821830535
+2-Leiter/1-Pin-base terminal, 4 mm², for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 4,00 mm², grey;WAGO.769-251;Wago;769-251;;Wago;1;pcs;;;;769-251;Terminals;;;;;;;;;;;4044918554770
+2-Leiter/1-Pin-base terminal, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², blue;WAGO.2020-1304;Wago;2020-1304;;Wago;1;pcs;;;;2020-1304;Terminals;;;;;;;;;;;4055143278829
+2-Leiter/1-Pin-base terminal, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², grey;WAGO.2020-1301;Wago;2020-1301;;Wago;1;pcs;;;;2020-1301;Terminals;;;;;;;;;;;4055143288125
+2-Leiter/1-Pin-Doppelstock-base terminal, 2-Leiter/1-Pin-Feed-through terminal, 2,5 mm², L/L, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², grey;WAGO.870-1131;Wago;870-1131;;Wago;1;pcs;;;;870-1131;Terminals;;;;;;;;;;;4055143343251
+2-Leiter/1-Pin-PE-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.2022-1307;Wago;2022-1307;;Wago;1;pcs;;;;2022-1307;Terminals;;;;;;;;;;;4050821145165
+2-Leiter/1-Pin-PE-base terminal, 4 mm², for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 4,00 mm², green/yellow;WAGO.769-257;Wago;769-257;;Wago;1;pcs;;;;769-257;Terminals;;;;;;;;;;;4044918827867
+2-Leiter/1-Pin-PE-base terminal, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², green/yellow;WAGO.2020-1307;Wago;2020-1307;;Wago;1;pcs;;;;2020-1307;Terminals;;;;;;;;;;;4055143288118
+2-Leiter/2-Pin-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², blue;WAGO.2022-1404;Wago;2022-1404;;Wago;1;pcs;;;;2022-1404;Terminals;;;;;;;;;;;4050821145233
+2-Leiter/2-Pin-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2022-1401;Wago;2022-1401;;Wago;1;pcs;;;;2022-1401;Terminals;;;;;;;;;;;4050821145226
+2-Leiter/2-Pin-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2022-1402;Wago;2022-1402;;Wago;1;pcs;;;;2022-1402;Terminals;;;;;;;;;;;4055143050029
+2-Leiter/2-Pin-base terminal, for DIN rail 35 x 15 and 35 x 7,5, 4 mm², CAGE CLAMP®, 4,00 mm², grey;WAGO.769-171;Wago;769-171;;Wago;1;pcs;;;;769-171;Terminals;;;;;;;;;;;4045454871673
+2-Leiter/2-Pin-base terminal, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², grey;WAGO.2020-1401;Wago;2020-1401;;Wago;1;pcs;;;;2020-1401;Terminals;;;;;;;;;;;4050821145301
+2-Leiter/2-Pin-Doppelstock-base terminal, 2-Leiter/2-Pin-Feed-through terminal, 2,5 mm², L, intern gebrückt, Leitereinführung violet bedruckt, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², grey;WAGO.870-108;Wago;870-108;;Wago;1;pcs;;;;870-108;Terminals;;;;;;;;;;;4045454137823
+2-Leiter/2-Pin-Doppelstock-base terminal, 2-Leiter/2-Pin-Feed-through terminal, 2,5 mm², N, intern gebrückt, Leitereinführung violet bedruckt, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², blue;WAGO.870-109;Wago;870-109;;Wago;1;pcs;;;;870-109;Terminals;;;;;;;;;;;4045454117962
+2-Leiter/2-Pin-Doppelstock-base terminal, 2-Leiter/2-Pin-Feed-through terminal, L/L, intern gebrückt, Leitereinführung violet bedruckt, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², grey;WAGO.2020-2208;Wago;2020-2208;;Wago;1;pcs;;;;2020-2208;Terminals;;;;;;;;;;;4050821049531
+2-Leiter/2-Pin-Doppelstock-base terminal, 2-Leiter/2-Pin-Feed-through terminal, N, intern gebrückt, Leitereinführung violet bedruckt, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², blue;WAGO.2020-2209;Wago;2020-2209;;Wago;1;pcs;;;;2020-2209;Terminals;;;;;;;;;;;4050821049548
+2-Leiter/2-Pin-Doppelstock-base terminal, 2-Leiter/2-Pin-PE ground terminal, 2,5 mm², PE, intern gebrückt, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.870-107;Wago;870-107;;Wago;1;pcs;;;;870-107;Terminals;;;;;;;;;;;4045454225346
+2-Leiter/2-Pin-Doppelstock-base terminal, 2-Leiter/2-Pin-PE ground terminal, PE, intern gebrückt, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², green/yellow;WAGO.2020-2207;Wago;2020-2207;;Wago;1;pcs;;;;2020-2207;Terminals;;;;;;;;;;;4050821049517
+2-Leiter/2-Pin-PE-base terminal, 2,5 mm², for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.2022-1407;Wago;2022-1407;;Wago;1;pcs;;;;2022-1407;Terminals;;;;;;;;;;;4050821145240
+2-Leiter/2-Pin-PE-base terminal, 4 mm², for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 4,00 mm², green/yellow;WAGO.769-217;Wago;769-217;;Wago;1;pcs;;;;769-217;Terminals;;;;;;;;;;;4044918827799
+2-Leiter/2-Pin-PE-base terminal, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², green/yellow;WAGO.2020-1407;Wago;2020-1407;;Wago;1;pcs;;;;2020-1407;Terminals;;;;;;;;;;;4050821145295
+2-Pin-base terminal, for DIN rail 35 x 15 and 35 x 7,5, grey;WAGO.769-156;Wago;769-156;;Wago;1;pcs;;;;769-156;Terminals;;;;;;;;;;;4044918391672
+2-Pin-PE-base terminal, for DIN rail 35 x 15 and 35 x 7,5, green/yellow;WAGO.769-227;Wago;769-227;;Wago;1;pcs;;;;769-227;Terminals;;;;;;;;;;;4044918827829
+3-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², yellow;WAGO.2000-1306;Wago;2000-1306;;Wago;1;pcs;;;;2000-1306;Terminals;;;;;;;;;;;4045454966898
+3-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², orange;WAGO.2000-1302;Wago;2000-1302;;Wago;1;pcs;;;;2000-1302;Terminals;;;;;;;;;;;4045454966850
+3-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², red;WAGO.2000-1303;Wago;2000-1303;;Wago;1;pcs;;;;2000-1303;Terminals;;;;;;;;;;;4045454966867
+3-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², black;WAGO.2000-1305;Wago;2000-1305;;Wago;1;pcs;;;;2000-1305;Terminals;;;;;;;;;;;4045454966881
+3-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², yellow;WAGO.2001-1306;Wago;2001-1306;;Wago;1;pcs;;;;2001-1306;Terminals;;;;;;;;;;;4045454537401
+3-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², orange;WAGO.2001-1302;Wago;2001-1302;;Wago;1;pcs;;;;2001-1302;Terminals;;;;;;;;;;;4017332998642
+3-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², red;WAGO.2001-1303;Wago;2001-1303;;Wago;1;pcs;;;;2001-1303;Terminals;;;;;;;;;;;4045454397487
+3-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², black;WAGO.2001-1305;Wago;2001-1305;;Wago;1;pcs;;;;2001-1305;Terminals;;;;;;;;;;;4045454537395
+3-conductor feed-through terminal, 10 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², orange;WAGO.2010-1302;Wago;2010-1302;;Wago;1;pcs;;;;2010-1302;Terminals;;;;;;;;;;;4017332076197
+3-conductor feed-through terminal, 16 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², orange;WAGO.2016-1302;Wago;2016-1302;;Wago;1;pcs;;;;2016-1302;Terminals;;;;;;;;;;;4017332076722
+3-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², yellow;WAGO.2002-1306;Wago;2002-1306;;Wago;1;pcs;;;;2002-1306;Terminals;;;;;;;;;;;4044918081535
+3-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2002-1302;Wago;2002-1302;;Wago;1;pcs;;;;2002-1302;Terminals;;;;;;;;;;;4017332999267
+3-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², red;WAGO.2002-1303;Wago;2002-1303;;Wago;1;pcs;;;;2002-1303;Terminals;;;;;;;;;;;4044918081498
+3-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², black;WAGO.2002-1305;Wago;2002-1305;;Wago;1;pcs;;;;2002-1305;Terminals;;;;;;;;;;;4044918081511
+3-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², yellow;WAGO.2004-1306;Wago;2004-1306;;Wago;1;pcs;;;;2004-1306;Terminals;;;;;;;;;;;4045454537487
+3-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², orange;WAGO.2004-1302;Wago;2004-1302;;Wago;1;pcs;;;;2004-1302;Terminals;;;;;;;;;;;4017332071536
+3-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², red;WAGO.2004-1303;Wago;2004-1303;;Wago;1;pcs;;;;2004-1303;Terminals;;;;;;;;;;;4045454537463
+3-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², black;WAGO.2004-1305;Wago;2004-1305;;Wago;1;pcs;;;;2004-1305;Terminals;;;;;;;;;;;4045454537470
+3-conductor feed-through terminal, 6 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², orange;WAGO.2006-1302;Wago;2006-1302;;Wago;1;pcs;;;;2006-1302;Terminals;;;;;;;;;;;4017332999700
+3-conductor feed-through terminal, 6 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², black;WAGO.2006-1305;Wago;2006-1305;;Wago;1;pcs;;;;2006-1305;Terminals;;;;;;;;;;;4055143824316
+3-conductor feed-through terminal, with Drücker, 1 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², blue;WAGO.2200-1304;Wago;2200-1304;;Wago;1;pcs;;;;2200-1304;Terminals;;;;;;;;;;;4055143691628
+3-conductor feed-through terminal, with Drücker, 1 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², grey;WAGO.2200-1301;Wago;2200-1301;;Wago;1;pcs;;;;2200-1301;Terminals;;;;;;;;;;;4055143691611
+3-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², yellow;WAGO.2201-1306;Wago;2201-1306;;Wago;1;pcs;;;;2201-1306;Terminals;;;;;;;;;;;4066966413946
+3-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², grey;WAGO.2201-1301;Wago;2201-1301;;Wago;1;pcs;;;;2201-1301;Terminals;;;;;;;;;;;4055143848923
+3-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², orange;WAGO.2201-1302;Wago;2201-1302;;Wago;1;pcs;;;;2201-1302;Terminals;;;;;;;;;;;4055143919036
+3-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², red;WAGO.2201-1303;Wago;2201-1303;;Wago;1;pcs;;;;2201-1303;Terminals;;;;;;;;;;;4066966413861
+3-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², black;WAGO.2201-1305;Wago;2201-1305;;Wago;1;pcs;;;;2201-1305;Terminals;;;;;;;;;;;4066966413779
+3-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², blue;WAGO.2201-1304;Wago;2201-1304;;Wago;1;pcs;;;;2201-1304;Terminals;;;;;;;;;;;4055143849012
+3-conductor feed-through terminal, with Drücker, 10 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², blue;WAGO.2210-1304;Wago;2210-1304;;Wago;1;pcs;;;;2210-1304;Terminals;;;;;;;;;;;4055143736121
+3-conductor feed-through terminal, with Drücker, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², grey;WAGO.2210-1301;Wago;2210-1301;;Wago;1;pcs;;;;2210-1301;Terminals;;;;;;;;;;;4055143736114
+3-conductor feed-through terminal, with Drücker, 16 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², blue;WAGO.2216-1304;Wago;2216-1304;;Wago;1;pcs;;;;2216-1304;Terminals;;;;;;;;;;;4055143732796
+3-conductor feed-through terminal, with Drücker, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², grey;WAGO.2216-1301;Wago;2216-1301;;Wago;1;pcs;;;;2216-1301;Terminals;;;;;;;;;;;4055143732789
+3-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2202-1301;Wago;2202-1301;;Wago;1;pcs;;;;2202-1301;Terminals;;;;;;;;;;;4055143848503
+3-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², blue;WAGO.2202-1304;Wago;2202-1304;;Wago;1;pcs;;;;2202-1304;Terminals;;;;;;;;;;;4055143848558
+3-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², yellow;WAGO.2202-1306;Wago;2202-1306;;Wago;1;pcs;;;;2202-1306;Terminals;;;;;;;;;;;4055143999618
+3-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2202-1302;Wago;2202-1302;;Wago;1;pcs;;;;2202-1302;Terminals;;;;;;;;;;;4055143999625
+3-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², red;WAGO.2202-1303;Wago;2202-1303;;Wago;1;pcs;;;;2202-1303;Terminals;;;;;;;;;;;4055143999106
+3-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², black;WAGO.2202-1305;Wago;2202-1305;;Wago;1;pcs;;;;2202-1305;Terminals;;;;;;;;;;;4055143999717
+3-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², yellow;WAGO.2204-1306;Wago;2204-1306;;Wago;1;pcs;;;;2204-1306;Terminals;;;;;;;;;;;4066966268478
+3-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², grey;WAGO.2204-1301;Wago;2204-1301;;Wago;1;pcs;;;;2204-1301;Terminals;;;;;;;;;;;4055143847193
+3-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², orange;WAGO.2204-1302;Wago;2204-1302;;Wago;1;pcs;;;;2204-1302;Terminals;;;;;;;;;;;4066966268072
+3-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², red;WAGO.2204-1303;Wago;2204-1303;;Wago;1;pcs;;;;2204-1303;Terminals;;;;;;;;;;;4066966267785
+3-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², black;WAGO.2204-1305;Wago;2204-1305;;Wago;1;pcs;;;;2204-1305;Terminals;;;;;;;;;;;4066966268263
+3-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², blue;WAGO.2204-1304;Wago;2204-1304;;Wago;1;pcs;;;;2204-1304;Terminals;;;;;;;;;;;4055143711418
+3-conductor feed-through terminal, with Drücker, 6 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², grey;WAGO.2206-1301;Wago;2206-1301;;Wago;1;pcs;;;;2206-1301;Terminals;;;;;;;;;;;4055143846646
+3-conductor feed-through terminal, with Drücker, 6 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², black;WAGO.2206-1305;Wago;2206-1305;;Wago;1;pcs;;;;2206-1305;Terminals;;;;;;;;;;;4066966335187
+3-conductor feed-through terminal, with Drücker, 6 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², blue;WAGO.2206-1304;Wago;2206-1304;;Wago;1;pcs;;;;2206-1304;Terminals;;;;;;;;;;;4055143846769
+3-conductor feed-through terminal, with Hebel and Drücker, 10 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², blue;WAGO.2110-5304;Wago;2110-5304;;Wago;1;pcs;;;;2110-5304;Terminals;;;;;;;;;;;4055143865357
+3-conductor feed-through terminal, with Hebel and Drücker, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², grey;WAGO.2110-5301;Wago;2110-5301;;Wago;1;pcs;;;;2110-5301;Terminals;;;;;;;;;;;4055143865340
+3-conductor feed-through terminal, with Hebel and Drücker, 16 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², blue;WAGO.2116-5304;Wago;2116-5304;;Wago;1;pcs;;;;2116-5304;Terminals;;;;;;;;;;;4055143746151
+3-conductor feed-through terminal, with Hebel and Drücker, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², grey;WAGO.2116-5301;Wago;2116-5301;;Wago;1;pcs;;;;2116-5301;Terminals;;;;;;;;;;;4055143746144
+3-conductor feed-through terminal, with Hebel and Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², blue;WAGO.2102-5304;Wago;2102-5304;;Wago;1;pcs;;;;2102-5304;Terminals;;;;;;;;;;;4055143741989
+3-conductor feed-through terminal, with Hebel and Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2102-5302;Wago;2102-5302;;Wago;1;pcs;;;;2102-5302;Terminals;;;;;;;;;;;4066966071924
+3-conductor feed-through terminal, with Hebel and Drücker, 2,5 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2102-5301;Wago;2102-5301;;Wago;1;pcs;;;;2102-5301;Terminals;;;;;;;;;;;4055143741927
+3-conductor feed-through terminal, with Hebel and Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², blue;WAGO.2104-5304;Wago;2104-5304;;Wago;1;pcs;;;;2104-5304;Terminals;;;;;;;;;;;4055143992558
+3-conductor feed-through terminal, with Hebel and Drücker, 4 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², grey;WAGO.2104-5301;Wago;2104-5301;;Wago;1;pcs;;;;2104-5301;Terminals;;;;;;;;;;;4055143992541
+3-conductor feed-through terminal, with Hebel and Drücker, 6 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², blue;WAGO.2106-5304;Wago;2106-5304;;Wago;1;pcs;;;;2106-5304;Terminals;;;;;;;;;;;4055143742498
+3-conductor feed-through terminal, with Hebel and Drücker, 6 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², grey;WAGO.2106-5301;Wago;2106-5301;;Wago;1;pcs;;;;2106-5301;Terminals;;;;;;;;;;;4055143742481
+3-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 10 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², blue;WAGO.2110-1304;Wago;2110-1304;;Wago;1;pcs;;;;2110-1304;Terminals;;;;;;;;;;;4055143865197
+3-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², grey;WAGO.2110-1301;Wago;2110-1301;;Wago;1;pcs;;;;2110-1301;Terminals;;;;;;;;;;;4055143865326
+3-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 16 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², blue;WAGO.2116-1304;Wago;2116-1304;;Wago;1;pcs;;;;2116-1304;Terminals;;;;;;;;;;;4055143746120
+3-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², grey;WAGO.2116-1301;Wago;2116-1301;;Wago;1;pcs;;;;2116-1301;Terminals;;;;;;;;;;;4055143746045
+3-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 2,5 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², blue;WAGO.2102-1304;Wago;2102-1304;;Wago;1;pcs;;;;2102-1304;Terminals;;;;;;;;;;;4055143741804
+3-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 2,5 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2102-1301;Wago;2102-1301;;Wago;1;pcs;;;;2102-1301;Terminals;;;;;;;;;;;4055143741798
+3-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 4 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², blue;WAGO.2104-1304;Wago;2104-1304;;Wago;1;pcs;;;;2104-1304;Terminals;;;;;;;;;;;4055143992299
+3-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 4 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², grey;WAGO.2104-1301;Wago;2104-1301;;Wago;1;pcs;;;;2104-1301;Terminals;;;;;;;;;;;4055143992442
+3-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 6 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², blue;WAGO.2106-1304;Wago;2106-1304;;Wago;1;pcs;;;;2106-1304;Terminals;;;;;;;;;;;4055143742061
+3-conductor feed-through terminal, with Hebel and Push-in CAGE CLAMP®, 6 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², grey;WAGO.2106-1301;Wago;2106-1301;;Wago;1;pcs;;;;2106-1301;Terminals;;;;;;;;;;;4055143742054
+3-Leiter-Schirmleiterklemme, 1,5 mm², seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², white;WAGO.2001-1308;Wago;2001-1308;;Wago;1;pcs;;;;2001-1308;Terminals;;;;;;;;;;;4055143448222
+3-Leiter-Schirmleiterklemme, 2,5 mm², seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², white;WAGO.2002-1308;Wago;2002-1308;;Wago;1;pcs;;;;2002-1308;Terminals;;;;;;;;;;;4055143243919
+3-conductor PE ground terminal, with Drücker, 1 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², green/yellow;WAGO.2200-1307;Wago;2200-1307;;Wago;1;pcs;;;;2200-1307;Terminals;;;;;;;;;;;4055143692007
+3-conductor PE ground terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², green/yellow;WAGO.2201-1307;Wago;2201-1307;;Wago;1;pcs;;;;2201-1307;Terminals;;;;;;;;;;;4055143848916
+3-conductor PE ground terminal, with Drücker, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², green/yellow;WAGO.2210-1307;Wago;2210-1307;;Wago;1;pcs;;;;2210-1307;Terminals;;;;;;;;;;;4055143736138
+3-conductor PE ground terminal, with Drücker, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², green/yellow;WAGO.2216-1307;Wago;2216-1307;;Wago;1;pcs;;;;2216-1307;Terminals;;;;;;;;;;;4055143732802
+3-conductor PE ground terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.2202-1307;Wago;2202-1307;;Wago;1;pcs;;;;2202-1307;Terminals;;;;;;;;;;;4055143848626
+3-conductor PE ground terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², green/yellow;WAGO.2204-1307;Wago;2204-1307;;Wago;1;pcs;;;;2204-1307;Terminals;;;;;;;;;;;4055143847216
+3-conductor PE ground terminal, with Drücker, 6 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², green/yellow;WAGO.2206-1307;Wago;2206-1307;;Wago;1;pcs;;;;2206-1307;Terminals;;;;;;;;;;;4055143846783
+3-conductor PE ground terminal, with Hebel and Drücker, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², green/yellow;WAGO.2110-5307;Wago;2110-5307;;Wago;1;pcs;;;;2110-5307;Terminals;;;;;;;;;;;4055143904452
+3-conductor PE ground terminal, with Hebel and Drücker, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², green/yellow;WAGO.2116-5307;Wago;2116-5307;;Wago;1;pcs;;;;2116-5307;Terminals;;;;;;;;;;;4055143746168
+3-conductor PE ground terminal, with Hebel and Drücker, 2,5 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.2102-5307;Wago;2102-5307;;Wago;1;pcs;;;;2102-5307;Terminals;;;;;;;;;;;4055143742009
+3-conductor PE ground terminal, with Hebel and Drücker, 4 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², green/yellow;WAGO.2104-5307;Wago;2104-5307;;Wago;1;pcs;;;;2104-5307;Terminals;;;;;;;;;;;4055143992565
+3-conductor PE ground terminal, with Hebel and Drücker, 6 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², green/yellow;WAGO.2106-5307;Wago;2106-5307;;Wago;1;pcs;;;;2106-5307;Terminals;;;;;;;;;;;4055143742504
+3-conductor PE ground terminal, with Hebel and Push-in CAGE CLAMP®, 10 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 10,00 mm², green/yellow;WAGO.2110-1307;Wago;2110-1307;;Wago;1;pcs;;;;2110-1307;Terminals;;;;;;;;;;;4055143904476
+3-conductor PE ground terminal, with Hebel and Push-in CAGE CLAMP®, 16 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², green/yellow;WAGO.2116-1307;Wago;2116-1307;;Wago;1;pcs;;;;2116-1307;Terminals;;;;;;;;;;;4055143746137
+3-conductor PE ground terminal, with Hebel and Push-in CAGE CLAMP®, 2,5 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.2102-1307;Wago;2102-1307;;Wago;1;pcs;;;;2102-1307;Terminals;;;;;;;;;;;4055143741811
+3-conductor PE ground terminal, with Hebel and Push-in CAGE CLAMP®, 4 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², green/yellow;WAGO.2104-1307;Wago;2104-1307;;Wago;1;pcs;;;;2104-1307;Terminals;;;;;;;;;;;4055143992305
+3-conductor PE ground terminal, with Hebel and Push-in CAGE CLAMP®, 6 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², green/yellow;WAGO.2106-1307;Wago;2106-1307;;Wago;1;pcs;;;;2106-1307;Terminals;;;;;;;;;;;4055143742221
+4-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², yellow;WAGO.2000-1406;Wago;2000-1406;;Wago;1;pcs;;;;2000-1406;Terminals;;;;;;;;;;;4045454966973
+4-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², orange;WAGO.2000-1402;Wago;2000-1402;;Wago;1;pcs;;;;2000-1402;Terminals;;;;;;;;;;;4045454966935
+4-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², red;WAGO.2000-1403;Wago;2000-1403;;Wago;1;pcs;;;;2000-1403;Terminals;;;;;;;;;;;4045454966942
+4-conductor feed-through terminal, 1 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², black;WAGO.2000-1405;Wago;2000-1405;;Wago;1;pcs;;;;2000-1405;Terminals;;;;;;;;;;;4045454966966
+4-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², yellow;WAGO.2001-1406;Wago;2001-1406;;Wago;1;pcs;;;;2001-1406;Terminals;;;;;;;;;;;4045454537432
+4-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², orange;WAGO.2001-1402;Wago;2001-1402;;Wago;1;pcs;;;;2001-1402;Terminals;;;;;;;;;;;4017332998680
+4-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², red;WAGO.2001-1403;Wago;2001-1403;;Wago;1;pcs;;;;2001-1403;Terminals;;;;;;;;;;;4045454537418
+4-conductor feed-through terminal, 1,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², black;WAGO.2001-1405;Wago;2001-1405;;Wago;1;pcs;;;;2001-1405;Terminals;;;;;;;;;;;4045454537425
+4-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², yellow;WAGO.2002-1406;Wago;2002-1406;;Wago;1;pcs;;;;2002-1406;Terminals;;;;;;;;;;;4044918081573
+4-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2002-1402;Wago;2002-1402;;Wago;1;pcs;;;;2002-1402;Terminals;;;;;;;;;;;4017332999298
+4-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², red;WAGO.2002-1403;Wago;2002-1403;;Wago;1;pcs;;;;2002-1403;Terminals;;;;;;;;;;;4044918081559
+4-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², black;WAGO.2002-1405;Wago;2002-1405;;Wago;1;pcs;;;;2002-1405;Terminals;;;;;;;;;;;4044918081566
+4-conductor feed-through terminal, 2,5 mm², for Anwendungen Ex i suitable, mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², blue;WAGO.280-834;Wago;280-834;;Wago;1;pcs;;;;280-834;Terminals;;;;;;;;;;;4044918311427
+4-conductor feed-through terminal, 2,5 mm², mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², yellow;WAGO.280-832;Wago;280-832;;Wago;1;pcs;;;;280-832;Terminals;;;;;;;;;;;4044918311250
+4-conductor feed-through terminal, 2,5 mm², mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², grey;WAGO.280-833;Wago;280-833;;Wago;1;pcs;;;;280-833;Terminals;;;;;;;;;;;4044918311328
+4-conductor feed-through terminal, 2,5 mm², mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², orange;WAGO.280-835;Wago;280-835;;Wago;1;pcs;;;;280-835;Terminals;;;;;;;;;;;4044918311441
+4-conductor feed-through terminal, 2,5 mm², mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², red;WAGO.280-830;Wago;280-830;;Wago;1;pcs;;;;280-830;Terminals;;;;;;;;;;;4044918311205
+4-conductor feed-through terminal, 2,5 mm², mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², black;WAGO.280-831;Wago;280-831;;Wago;1;pcs;;;;280-831;Terminals;;;;;;;;;;;4044918311229
+4-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², yellow;WAGO.2004-1406;Wago;2004-1406;;Wago;1;pcs;;;;2004-1406;Terminals;;;;;;;;;;;4045454537517
+4-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², orange;WAGO.2004-1402;Wago;2004-1402;;Wago;1;pcs;;;;2004-1402;Terminals;;;;;;;;;;;4017332071802
+4-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², red;WAGO.2004-1403;Wago;2004-1403;;Wago;1;pcs;;;;2004-1403;Terminals;;;;;;;;;;;4045454537494
+4-conductor feed-through terminal, 4 mm², for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², black;WAGO.2004-1405;Wago;2004-1405;;Wago;1;pcs;;;;2004-1405;Terminals;;;;;;;;;;;4045454537500
+4-conductor feed-through terminal, with Drücker, 1 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², blue;WAGO.2200-1404;Wago;2200-1404;;Wago;1;pcs;;;;2200-1404;Terminals;;;;;;;;;;;4055143691635
+4-conductor feed-through terminal, with Drücker, 1 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², grey;WAGO.2200-1401;Wago;2200-1401;;Wago;1;pcs;;;;2200-1401;Terminals;;;;;;;;;;;4055143691734
+4-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², yellow;WAGO.2201-1406;Wago;2201-1406;;Wago;1;pcs;;;;2201-1406;Terminals;;;;;;;;;;;4066966410891
+4-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², grey;WAGO.2201-1401;Wago;2201-1401;;Wago;1;pcs;;;;2201-1401;Terminals;;;;;;;;;;;4055143848800
+4-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², orange;WAGO.2201-1402;Wago;2201-1402;;Wago;1;pcs;;;;2201-1402;Terminals;;;;;;;;;;;4066966410976
+4-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², red;WAGO.2201-1403;Wago;2201-1403;;Wago;1;pcs;;;;2201-1403;Terminals;;;;;;;;;;;4066966411041
+4-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², black;WAGO.2201-1405;Wago;2201-1405;;Wago;1;pcs;;;;2201-1405;Terminals;;;;;;;;;;;4066966410983
+4-conductor feed-through terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², blue;WAGO.2201-1404;Wago;2201-1404;;Wago;1;pcs;;;;2201-1404;Terminals;;;;;;;;;;;4055143848909
+4-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², yellow;WAGO.2202-1406;Wago;2202-1406;;Wago;1;pcs;;;;2202-1406;Terminals;;;;;;;;;;;4066966266443
+4-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², orange;WAGO.2202-1402;Wago;2202-1402;;Wago;1;pcs;;;;2202-1402;Terminals;;;;;;;;;;;4066966267532
+4-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², red;WAGO.2202-1403;Wago;2202-1403;;Wago;1;pcs;;;;2202-1403;Terminals;;;;;;;;;;;4055143852074
+4-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², black;WAGO.2202-1405;Wago;2202-1405;;Wago;1;pcs;;;;2202-1405;Terminals;;;;;;;;;;;4055143852081
+4-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², blue;WAGO.2202-1404;Wago;2202-1404;;Wago;1;pcs;;;;2202-1404;Terminals;;;;;;;;;;;4055143713894
+4-conductor feed-through terminal, with Drücker, 2,5 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2202-1401;Wago;2202-1401;;Wago;1;pcs;;;;2202-1401;Terminals;;;;;;;;;;;4055143713870
+4-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², yellow;WAGO.2204-1406;Wago;2204-1406;;Wago;1;pcs;;;;2204-1406;Terminals;;;;;;;;;;;4066966268089
+4-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², grey;WAGO.2204-1401;Wago;2204-1401;;Wago;1;pcs;;;;2204-1401;Terminals;;;;;;;;;;;4055143847322
+4-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², orange;WAGO.2204-1402;Wago;2204-1402;;Wago;1;pcs;;;;2204-1402;Terminals;;;;;;;;;;;4066966268447
+4-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², red;WAGO.2204-1403;Wago;2204-1403;;Wago;1;pcs;;;;2204-1403;Terminals;;;;;;;;;;;4066966268287
+4-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², black;WAGO.2204-1405;Wago;2204-1405;;Wago;1;pcs;;;;2204-1405;Terminals;;;;;;;;;;;4066966268096
+4-conductor feed-through terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², blue;WAGO.2204-1404;Wago;2204-1404;;Wago;1;pcs;;;;2204-1404;Terminals;;;;;;;;;;;4055143847339
+4-Leiter-Schirmleiterklemme, 1,5 mm², seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², white;WAGO.2001-1408;Wago;2001-1408;;Wago;1;pcs;;;;2001-1408;Terminals;;;;;;;;;;;4045454719487
+4-Leiter-Schirmleiterklemme, 2,5 mm², seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², white;WAGO.2002-1408;Wago;2002-1408;;Wago;1;pcs;;;;2002-1408;Terminals;;;;;;;;;;;4045454719494
+4-Leiter-Schirmleiterklemme, 4 mm², seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², white;WAGO.2004-1408;Wago;2004-1408;;Wago;1;pcs;;;;2004-1408;Terminals;;;;;;;;;;;4045454719500
+4-Leiter-Schirmleiterklemme, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², white;WAGO.2202-1408;Wago;2202-1408;;Wago;1;pcs;;;;2202-1408;Terminals;;;;;;;;;;;4066966922646
+4-conductor PE ground terminal, 2,5 mm², mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.280-837;Wago;280-837;;Wago;1;pcs;;;;280-837;Terminals;;;;;;;;;;;4045454100155
+4-conductor PE ground terminal, with Drücker, 1 mm², with Prüföffnung, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,00 mm², green/yellow;WAGO.2200-1407;Wago;2200-1407;;Wago;1;pcs;;;;2200-1407;Terminals;;;;;;;;;;;4055143692014
+4-conductor PE ground terminal, with Drücker, 1,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 1,50 mm², green/yellow;WAGO.2201-1407;Wago;2201-1407;;Wago;1;pcs;;;;2201-1407;Terminals;;;;;;;;;;;4055143848688
+4-conductor PE ground terminal, with Drücker, 2,5 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.2202-1407;Wago;2202-1407;;Wago;1;pcs;;;;2202-1407;Terminals;;;;;;;;;;;4055143848565
+4-conductor PE ground terminal, with Drücker, 4 mm², with Prüföffnung, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 4,00 mm², green/yellow;WAGO.2204-1407;Wago;2204-1407;;Wago;1;pcs;;;;2204-1407;Terminals;;;;;;;;;;;4055143847346
+Abschluss- and Zwischenplatte, 0,7 mm dick, grey;WAGO.2000-1391;Wago;2000-1391;;Wago;1;pcs;;;;2000-1391;Terminals;;;;;;;;;;;4045454711320
+Abschluss- and Zwischenplatte, 0,7 mm dick, grey;WAGO.2000-1491;Wago;2000-1491;;Wago;1;pcs;;;;2000-1491;Terminals;;;;;;;;;;;4045454714253
+Abschluss- and Zwischenplatte, 0,7 mm dick, orange;WAGO.2000-1292;Wago;2000-1292;;Wago;1;pcs;;;;2000-1292;Terminals;;;;;;;;;;;4045454711351
+Abschluss- and Zwischenplatte, 0,7 mm dick, orange;WAGO.2000-1392;Wago;2000-1392;;Wago;1;pcs;;;;2000-1392;Terminals;;;;;;;;;;;4045454711337
+Abschluss- and Zwischenplatte, 0,7 mm dick, orange;WAGO.2000-1492;Wago;2000-1492;;Wago;1;pcs;;;;2000-1492;Terminals;;;;;;;;;;;4045454714260
+Abschluss- and Zwischenplatte, 0,8 mm dick, for 3-Leiter-Klemmen, grey;WAGO.2102-1391;Wago;2102-1391;;Wago;1;pcs;;;;2102-1391;Terminals;;;;;;;;;;;4055143745369
+Abschluss- and Zwischenplatte, 0,8 mm dick, for 3-Leiter-Klemmen, orange;WAGO.2102-1392;Wago;2102-1392;;Wago;1;pcs;;;;2102-1392;Terminals;;;;;;;;;;;4055143745376
+Abschluss- and Zwischenplatte, 0,8 mm dick, grey;WAGO.2102-1291;Wago;2102-1291;;Wago;1;pcs;;;;2102-1291;Terminals;;;;;;;;;;;4055143745345
+Abschluss- and Zwischenplatte, 0,8 mm dick, orange;WAGO.2002-1292;Wago;2002-1292;;Wago;1;pcs;;;;2002-1292;Terminals;;;;;;;;;;;4055143234207
+Abschluss- and Zwischenplatte, 0,8 mm dick, orange;WAGO.2002-1392;Wago;2002-1392;;Wago;1;pcs;;;;2002-1392;Terminals;;;;;;;;;;;4055143234221
+Abschluss- and Zwischenplatte, 0,8 mm dick, orange;WAGO.2002-1492;Wago;2002-1492;;Wago;1;pcs;;;;2002-1492;Terminals;;;;;;;;;;;4055143234245
+Abschluss- and Zwischenplatte, 0,8 mm dick, orange;WAGO.2003-6692;Wago;2003-6692;;Wago;1;pcs;;;;2003-6692;Terminals;;;;;;;;;;;4050821322108
+Abschluss- and Zwischenplatte, 0,8 mm dick, orange;WAGO.2102-1292;Wago;2102-1292;;Wago;1;pcs;;;;2102-1292;Terminals;;;;;;;;;;;4055143745352
+Abschluss- and Zwischenplatte, 1 mm dick, for 3-Leiter-Klemmen, grey;WAGO.2104-1391;Wago;2104-1391;;Wago;1;pcs;;;;2104-1391;Terminals;;;;;;;;;;;4055143975391
+Abschluss- and Zwischenplatte, 1 mm dick, for 3-Leiter-Klemmen, grey;WAGO.2106-1391;Wago;2106-1391;;Wago;1;pcs;;;;2106-1391;Terminals;;;;;;;;;;;4055143745406
+Abschluss- and Zwischenplatte, 1 mm dick, for 3-Leiter-Klemmen, grey;WAGO.2110-1391;Wago;2110-1391;;Wago;1;pcs;;;;2110-1391;Terminals;;;;;;;;;;;4055143867504
+Abschluss- and Zwischenplatte, 1 mm dick, for 3-Leiter-Klemmen, grey;WAGO.2116-1391;Wago;2116-1391;;Wago;1;pcs;;;;2116-1391;Terminals;;;;;;;;;;;4055143747561
+Abschluss- and Zwischenplatte, 1 mm dick, for 3-Leiter-Klemmen, orange;WAGO.2104-1392;Wago;2104-1392;;Wago;1;pcs;;;;2104-1392;Terminals;;;;;;;;;;;4055143975407
+Abschluss- and Zwischenplatte, 1 mm dick, for 3-Leiter-Klemmen, orange;WAGO.2106-1392;Wago;2106-1392;;Wago;1;pcs;;;;2106-1392;Terminals;;;;;;;;;;;4055143745413
+Abschluss- and Zwischenplatte, 1 mm dick, for 3-Leiter-Klemmen, orange;WAGO.2110-1392;Wago;2110-1392;;Wago;1;pcs;;;;2110-1392;Terminals;;;;;;;;;;;4055143867726
+Abschluss- and Zwischenplatte, 1 mm dick, for 3-Leiter-Klemmen, orange;WAGO.2116-1392;Wago;2116-1392;;Wago;1;pcs;;;;2116-1392;Terminals;;;;;;;;;;;4055143747578
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.2020-1291;Wago;2020-1291;;Wago;1;pcs;;;;2020-1291;Terminals;;;;;;;;;;;4045454861544
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.2020-1391;Wago;2020-1391;;Wago;1;pcs;;;;2020-1391;Terminals;;;;;;;;;;;4055143280839
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.2020-1491;Wago;2020-1491;;Wago;1;pcs;;;;2020-1491;Terminals;;;;;;;;;;;4045454861889
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.2020-2291;Wago;2020-2291;;Wago;1;pcs;;;;2020-2291;Terminals;;;;;;;;;;;4050821049654
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.2022-1291;Wago;2022-1291;;Wago;1;pcs;;;;2022-1291;Terminals;;;;;;;;;;;4045454706449
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.2022-1391;Wago;2022-1391;;Wago;1;pcs;;;;2022-1391;Terminals;;;;;;;;;;;4045454913786
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.2022-1491;Wago;2022-1491;;Wago;1;pcs;;;;2022-1491;Terminals;;;;;;;;;;;4045454913809
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.2104-1291;Wago;2104-1291;;Wago;1;pcs;;;;2104-1291;Terminals;;;;;;;;;;;4055143975452
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.2106-1291;Wago;2106-1291;;Wago;1;pcs;;;;2106-1291;Terminals;;;;;;;;;;;4055143745383
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.2110-1291;Wago;2110-1291;;Wago;1;pcs;;;;2110-1291;Terminals;;;;;;;;;;;4055143867665
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.2116-1291;Wago;2116-1291;;Wago;1;pcs;;;;2116-1291;Terminals;;;;;;;;;;;4055143747547
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.870-1148;Wago;870-1148;;Wago;1;pcs;;;;870-1148;Terminals;;;;;;;;;;;4055143332682
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.870-118;Wago;870-118;;Wago;1;pcs;;;;870-118;Terminals;;;;;;;;;;;4017332575676
+Abschluss- and Zwischenplatte, 1 mm dick, nur for den Einsatz with Sicherungssteckern, orange;WAGO.2003-6693;Wago;2003-6693;;Wago;1;pcs;;;;2003-6693;Terminals;;;;;;;;;;;4050821793489
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2003-6694;Wago;2003-6694;;Wago;1;pcs;;;;2003-6694;Terminals;;;;;;;;;;;4055143509800
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2004-1292;Wago;2004-1292;;Wago;1;pcs;;;;2004-1292;Terminals;;;;;;;;;;;4017332071383
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2004-1392;Wago;2004-1392;;Wago;1;pcs;;;;2004-1392;Terminals;;;;;;;;;;;4044918451826
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2004-1492;Wago;2004-1492;;Wago;1;pcs;;;;2004-1492;Terminals;;;;;;;;;;;4044918390880
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2010-1292;Wago;2010-1292;;Wago;1;pcs;;;;2010-1292;Terminals;;;;;;;;;;;4044918271745
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2010-1392;Wago;2010-1392;;Wago;1;pcs;;;;2010-1392;Terminals;;;;;;;;;;;4044918271769
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2016-1292;Wago;2016-1292;;Wago;1;pcs;;;;2016-1292;Terminals;;;;;;;;;;;4044918121828
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2016-1392;Wago;2016-1392;;Wago;1;pcs;;;;2016-1392;Terminals;;;;;;;;;;;4044918121842
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2020-1292;Wago;2020-1292;;Wago;1;pcs;;;;2020-1292;Terminals;;;;;;;;;;;4045454861551
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2020-1392;Wago;2020-1392;;Wago;1;pcs;;;;2020-1392;Terminals;;;;;;;;;;;4055143280822
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2020-1492;Wago;2020-1492;;Wago;1;pcs;;;;2020-1492;Terminals;;;;;;;;;;;4045454861902
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2020-2292;Wago;2020-2292;;Wago;1;pcs;;;;2020-2292;Terminals;;;;;;;;;;;4050821049661
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2022-1292;Wago;2022-1292;;Wago;1;pcs;;;;2022-1292;Terminals;;;;;;;;;;;4045454706456
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2022-1392;Wago;2022-1392;;Wago;1;pcs;;;;2022-1392;Terminals;;;;;;;;;;;4045454913793
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2022-1492;Wago;2022-1492;;Wago;1;pcs;;;;2022-1492;Terminals;;;;;;;;;;;4045454913816
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2104-1292;Wago;2104-1292;;Wago;1;pcs;;;;2104-1292;Terminals;;;;;;;;;;;4055143975384
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2106-1292;Wago;2106-1292;;Wago;1;pcs;;;;2106-1292;Terminals;;;;;;;;;;;4055143745390
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2110-1292;Wago;2110-1292;;Wago;1;pcs;;;;2110-1292;Terminals;;;;;;;;;;;4055143867672
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.2116-1292;Wago;2116-1292;;Wago;1;pcs;;;;2116-1292;Terminals;;;;;;;;;;;4055143747554
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.870-1149;Wago;870-1149;;Wago;1;pcs;;;;870-1149;Terminals;;;;;;;;;;;4055143332699
+Abschluss- and Zwischenplatte, 1 mm dick, orange;WAGO.870-119;Wago;870-119;;Wago;1;pcs;;;;870-119;Terminals;;;;;;;;;;;4017332546478
+Abschluss- and Zwischenplatte, 1,1 mm dick, grey;WAGO.769-303;Wago;769-303;;Wago;1;pcs;;;;769-303;Terminals;;;;;;;;;;;4017332327459
+Abschluss- and Zwischenplatte, 1,1 mm dick, grey;WAGO.769-305;Wago;769-305;;Wago;1;pcs;;;;769-305;Terminals;;;;;;;;;;;4017332373562
+Abschluss- and Zwischenplatte, 1,1 mm dick, grey;WAGO.769-307;Wago;769-307;;Wago;1;pcs;;;;769-307;Terminals;;;;;;;;;;;4017332529037
+Abschluss- and Zwischenplatte, 1,1 mm dick, grey;WAGO.769-320;Wago;769-320;;Wago;1;pcs;;;;769-320;Terminals;;;;;;;;;;;4044918689946
+Abschluss- and Zwischenplatte, 1,1 mm dick, orange;WAGO.769-304;Wago;769-304;;Wago;1;pcs;;;;769-304;Terminals;;;;;;;;;;;4017332327466
+Abschluss- and Zwischenplatte, 1,1 mm dick, orange;WAGO.769-306;Wago;769-306;;Wago;1;pcs;;;;769-306;Terminals;;;;;;;;;;;4017332601597
+Abschluss- and Zwischenplatte, 1,1 mm dick, orange;WAGO.769-308;Wago;769-308;;Wago;1;pcs;;;;769-308;Terminals;;;;;;;;;;;4017332373623
+Abschluss- and Zwischenplatte, 1,1 mm dick, orange;WAGO.769-321;Wago;769-321;;Wago;1;pcs;;;;769-321;Terminals;;;;;;;;;;;4044918689977
+Abschluss- and Zwischenplatte, 2,5 mm dick, grey;WAGO.280-314;Wago;280-314;;Wago;1;pcs;;;;280-314;Terminals;;;;;;;;;;;4017332292245
+Abschluss- and Zwischenplatte, 2,5 mm dick, orange;WAGO.280-315;Wago;280-315;;Wago;1;pcs;;;;280-315;Terminals;;;;;;;;;;;4017332270458
+Brücker, 10-way, isolated, light grey;WAGO.2000-410;Wago;2000-410;;Wago;1;pcs;;;;2000-410;Terminals;;;;;;;;;;;4055143697057
+Brücker, 10-way, isolated, light grey;WAGO.2001-410;Wago;2001-410;;Wago;1;pcs;;;;2001-410;Terminals;;;;;;;;;;;4055143699440
+Brücker, 3-way, isolated, light grey;WAGO.2000-403;Wago;2000-403;;Wago;1;pcs;;;;2000-403;Terminals;;;;;;;;;;;4055143692465
+Brücker, 3-way, isolated, light grey;WAGO.2001-403;Wago;2001-403;;Wago;1;pcs;;;;2001-403;Terminals;;;;;;;;;;;4055143698436
+Brücker, 4-way, isolated, light grey;WAGO.2000-404;Wago;2000-404;;Wago;1;pcs;;;;2000-404;Terminals;;;;;;;;;;;4055143695589
+Brücker, 4-way, isolated, light grey;WAGO.2001-404;Wago;2001-404;;Wago;1;pcs;;;;2001-404;Terminals;;;;;;;;;;;4055143698450
+Brücker, 4-way, isolated, light grey;WAGO.2006-404;Wago;2006-404;;Wago;1;pcs;;;;2006-404;Terminals;;;;;;;;;;;4055143701419
+Brücker, 4-way, isolated, light grey;WAGO.2010-404;Wago;2010-404;;Wago;1;pcs;;;;2010-404;Terminals;;;;;;;;;;;4055143701976
+Brücker, 4-way, isolated, light grey;WAGO.2016-404;Wago;2016-404;;Wago;1;pcs;;;;2016-404;Terminals;;;;;;;;;;;4055143702119
+Brücker, 5-way, isolated, light grey;WAGO.2000-405;Wago;2000-405;;Wago;1;pcs;;;;2000-405;Terminals;;;;;;;;;;;4055143695633
+Brücker, 5-way, isolated, light grey;WAGO.2001-405;Wago;2001-405;;Wago;1;pcs;;;;2001-405;Terminals;;;;;;;;;;;4055143698474
+Brücker, 6-way, isolated, light grey;WAGO.2000-406;Wago;2000-406;;Wago;1;pcs;;;;2000-406;Terminals;;;;;;;;;;;4055143695718
+Brücker, 6-way, isolated, light grey;WAGO.2001-406;Wago;2001-406;;Wago;1;pcs;;;;2001-406;Terminals;;;;;;;;;;;4055143699112
+Brücker, 6-way, isolated, light grey;WAGO.2002-406;Wago;2002-406;;Wago;1;pcs;;;;2002-406;Terminals;;;;;;;;;;;4055143687423
+Brücker, 6-way, isolated, light grey;WAGO.2004-406;Wago;2004-406;;Wago;1;pcs;;;;2004-406;Terminals;;;;;;;;;;;4055143700177
+Brücker, 7-way, isolated, light grey;WAGO.2000-407;Wago;2000-407;;Wago;1;pcs;;;;2000-407;Terminals;;;;;;;;;;;4055143696562
+Brücker, 7-way, isolated, light grey;WAGO.2001-407;Wago;2001-407;;Wago;1;pcs;;;;2001-407;Terminals;;;;;;;;;;;4055143699266
+Brücker, 7-way, isolated, light grey;WAGO.2002-407;Wago;2002-407;;Wago;1;pcs;;;;2002-407;Terminals;;;;;;;;;;;4055143687850
+Brücker, 7-way, isolated, light grey;WAGO.2004-407;Wago;2004-407;;Wago;1;pcs;;;;2004-407;Terminals;;;;;;;;;;;4055143700214
+Brücker, 8-way, isolated, light grey;WAGO.2000-408;Wago;2000-408;;Wago;1;pcs;;;;2000-408;Terminals;;;;;;;;;;;4055143696968
+Brücker, 8-way, isolated, light grey;WAGO.2001-408;Wago;2001-408;;Wago;1;pcs;;;;2001-408;Terminals;;;;;;;;;;;4055143699334
+Brücker, 8-way, isolated, light grey;WAGO.2002-408;Wago;2002-408;;Wago;1;pcs;;;;2002-408;Terminals;;;;;;;;;;;4055143690300
+Brücker, 8-way, isolated, light grey;WAGO.2004-408;Wago;2004-408;;Wago;1;pcs;;;;2004-408;Terminals;;;;;;;;;;;4055143700498
+Brücker, 9-way, isolated, light grey;WAGO.2000-409;Wago;2000-409;;Wago;1;pcs;;;;2000-409;Terminals;;;;;;;;;;;4055143696982
+Brücker, 9-way, isolated, light grey;WAGO.2001-409;Wago;2001-409;;Wago;1;pcs;;;;2001-409;Terminals;;;;;;;;;;;4055143699372
+Brücker, 9-way, isolated, light grey;WAGO.2002-409;Wago;2002-409;;Wago;1;pcs;;;;2002-409;Terminals;;;;;;;;;;;4055143690379
+Brücker, 9-way, isolated, light grey;WAGO.2004-409;Wago;2004-409;;Wago;1;pcs;;;;2004-409;Terminals;;;;;;;;;;;4055143700597
+Brücker, isolated, gelbgrün;WAGO.280-422;Wago;280-422;;Wago;1;pcs;;;;280-422;Terminals;;;;;;;;;;;4066966530865
+Brücker, isolated, grey;WAGO.280-402;Wago;280-402;;Wago;1;pcs;;;;280-402;Terminals;;;;;;;;;;;4066966530421
+Brücker, isolated, grey;WAGO.280-409;Wago;280-409;;Wago;1;pcs;;;;280-409;Terminals;;;;;;;;;;;4044918293792
+Brücker, von 1 on 10, isolated, light grey;WAGO.2000-440;Wago;2000-440;;Wago;1;pcs;;;;2000-440;Terminals;;;;;;;;;;;4055143697996
+Brücker, von 1 on 10, isolated, light grey;WAGO.2001-440;Wago;2001-440;;Wago;1;pcs;;;;2001-440;Terminals;;;;;;;;;;;4055143699723
+Brücker, von 1 on 10, isolated, light grey;WAGO.2002-440;Wago;2002-440;;Wago;1;pcs;;;;2002-440;Terminals;;;;;;;;;;;4055143691987
+Brücker, von 1 on 10, isolated, light grey;WAGO.2004-440;Wago;2004-440;;Wago;1;pcs;;;;2004-440;Terminals;;;;;;;;;;;4055143701211
+Brücker, von 1 on 3, isolated, light grey;WAGO.2000-433;Wago;2000-433;;Wago;1;pcs;;;;2000-433;Terminals;;;;;;;;;;;4055143697071
+Brücker, von 1 on 3, isolated, light grey;WAGO.2001-433;Wago;2001-433;;Wago;1;pcs;;;;2001-433;Terminals;;;;;;;;;;;4055143699488
+Brücker, von 1 on 3, isolated, light grey;WAGO.2002-433;Wago;2002-433;;Wago;1;pcs;;;;2002-433;Terminals;;;;;;;;;;;4055143690973
+Brücker, von 1 on 3, isolated, light grey;WAGO.2004-433;Wago;2004-433;;Wago;1;pcs;;;;2004-433;Terminals;;;;;;;;;;;4055143700689
+Brücker, von 1 on 3, isolated, light grey;WAGO.2006-433;Wago;2006-433;;Wago;1;pcs;;;;2006-433;Terminals;;;;;;;;;;;4055143701495
+Brücker, von 1 on 3, isolated, light grey;WAGO.2010-433;Wago;2010-433;;Wago;1;pcs;;;;2010-433;Terminals;;;;;;;;;;;4055143702010
+Brücker, von 1 on 3, isolated, light grey;WAGO.2016-433;Wago;2016-433;;Wago;1;pcs;;;;2016-433;Terminals;;;;;;;;;;;4055143702362
+Brücker, von 1 on 4, isolated, light grey;WAGO.2000-434;Wago;2000-434;;Wago;1;pcs;;;;2000-434;Terminals;;;;;;;;;;;4055143697118
+Brücker, von 1 on 4, isolated, light grey;WAGO.2001-434;Wago;2001-434;;Wago;1;pcs;;;;2001-434;Terminals;;;;;;;;;;;4055143699518
+Brücker, von 1 on 4, isolated, light grey;WAGO.2002-434;Wago;2002-434;;Wago;1;pcs;;;;2002-434;Terminals;;;;;;;;;;;4055143690997
+Brücker, von 1 on 4, isolated, light grey;WAGO.2004-434;Wago;2004-434;;Wago;1;pcs;;;;2004-434;Terminals;;;;;;;;;;;4055143700702
+Brücker, von 1 on 4, isolated, light grey;WAGO.2006-434;Wago;2006-434;;Wago;1;pcs;;;;2006-434;Terminals;;;;;;;;;;;4055143701518
+Brücker, von 1 on 4, isolated, light grey;WAGO.2010-434;Wago;2010-434;;Wago;1;pcs;;;;2010-434;Terminals;;;;;;;;;;;4055143702034
+Brücker, von 1 on 4, isolated, light grey;WAGO.2016-434;Wago;2016-434;;Wago;1;pcs;;;;2016-434;Terminals;;;;;;;;;;;4055143702423
+Brücker, von 1 on 5, isolated, light grey;WAGO.2000-435;Wago;2000-435;;Wago;1;pcs;;;;2000-435;Terminals;;;;;;;;;;;4055143697255
+Brücker, von 1 on 5, isolated, light grey;WAGO.2001-435;Wago;2001-435;;Wago;1;pcs;;;;2001-435;Terminals;;;;;;;;;;;4055143699600
+Brücker, von 1 on 5, isolated, light grey;WAGO.2002-435;Wago;2002-435;;Wago;1;pcs;;;;2002-435;Terminals;;;;;;;;;;;4055143691567
+Brücker, von 1 on 5, isolated, light grey;WAGO.2004-435;Wago;2004-435;;Wago;1;pcs;;;;2004-435;Terminals;;;;;;;;;;;4055143700726
+Brücker, von 1 on 5, isolated, light grey;WAGO.2006-435;Wago;2006-435;;Wago;1;pcs;;;;2006-435;Terminals;;;;;;;;;;;4055143701532
+Brücker, von 1 on 5, isolated, light grey;WAGO.2010-435;Wago;2010-435;;Wago;1;pcs;;;;2010-435;Terminals;;;;;;;;;;;4055143702058
+Brücker, von 1 on 5, isolated, light grey;WAGO.2016-435;Wago;2016-435;;Wago;1;pcs;;;;2016-435;Terminals;;;;;;;;;;;4055143702447
+Brücker, von 1 on 6, isolated, light grey;WAGO.2000-436;Wago;2000-436;;Wago;1;pcs;;;;2000-436;Terminals;;;;;;;;;;;4055143697293
+Brücker, von 1 on 6, isolated, light grey;WAGO.2001-436;Wago;2001-436;;Wago;1;pcs;;;;2001-436;Terminals;;;;;;;;;;;4055143699648
+Brücker, von 1 on 6, isolated, light grey;WAGO.2002-436;Wago;2002-436;;Wago;1;pcs;;;;2002-436;Terminals;;;;;;;;;;;4055143691642
+Brücker, von 1 on 6, isolated, light grey;WAGO.2004-436;Wago;2004-436;;Wago;1;pcs;;;;2004-436;Terminals;;;;;;;;;;;4055143700740
+Brücker, von 1 on 7, isolated, light grey;WAGO.2000-437;Wago;2000-437;;Wago;1;pcs;;;;2000-437;Terminals;;;;;;;;;;;4055143697774
+Brücker, von 1 on 7, isolated, light grey;WAGO.2001-437;Wago;2001-437;;Wago;1;pcs;;;;2001-437;Terminals;;;;;;;;;;;4055143699662
+Brücker, von 1 on 7, isolated, light grey;WAGO.2002-437;Wago;2002-437;;Wago;1;pcs;;;;2002-437;Terminals;;;;;;;;;;;4055143691659
+Brücker, von 1 on 7, isolated, light grey;WAGO.2004-437;Wago;2004-437;;Wago;1;pcs;;;;2004-437;Terminals;;;;;;;;;;;4055143700764
+Brücker, von 1 on 8, isolated, light grey;WAGO.2000-438;Wago;2000-438;;Wago;1;pcs;;;;2000-438;Terminals;;;;;;;;;;;4055143697811
+Brücker, von 1 on 8, isolated, light grey;WAGO.2001-438;Wago;2001-438;;Wago;1;pcs;;;;2001-438;Terminals;;;;;;;;;;;4055143699686
+Brücker, von 1 on 8, isolated, light grey;WAGO.2002-438;Wago;2002-438;;Wago;1;pcs;;;;2002-438;Terminals;;;;;;;;;;;4055143691666
+Brücker, von 1 on 8, isolated, light grey;WAGO.2004-438;Wago;2004-438;;Wago;1;pcs;;;;2004-438;Terminals;;;;;;;;;;;4055143701174
+Brücker, von 1 on 9, isolated, light grey;WAGO.2000-439;Wago;2000-439;;Wago;1;pcs;;;;2000-439;Terminals;;;;;;;;;;;4055143697934
+Brücker, von 1 on 9, isolated, light grey;WAGO.2001-439;Wago;2001-439;;Wago;1;pcs;;;;2001-439;Terminals;;;;;;;;;;;4055143699709
+Brücker, von 1 on 9, isolated, light grey;WAGO.2002-439;Wago;2002-439;;Wago;1;pcs;;;;2002-439;Terminals;;;;;;;;;;;4055143691673
+Brücker, von 1 on 9, isolated, light grey;WAGO.2004-439;Wago;2004-439;;Wago;1;pcs;;;;2004-439;Terminals;;;;;;;;;;;4055143701198
+Doppelstockklemme, 4-conductor PE ground terminal, 2,5 mm², PE, without Beschriftungsträger, intern gebrückt, for DIN rail 35 x 15 and 35 x 7,5, CAGE CLAMP®, 2,50 mm², green/yellow;WAGO.870-1137;Wago;870-1137;;Wago;1;pcs;;;;870-1137;Terminals;;;;;;;;;;;4055143343268
+Doppelstockklemme, Durchgangs-/Feed-through terminal, L/L, for DIN rail 35 x 15 and 35 x 7,5, 2,5 mm², CAGE CLAMP®, 2,50 mm², grey;WAGO.870-501;Wago;870-501;;Wago;1;pcs;;;;870-501;Terminals;;;;;;;;;;;4044918630863
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², base terminal without Trennmesser, L/L/PE, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6662;Wago;2003-6662;;Wago;1;pcs;;;;2003-6662;Terminals;;;;;;;;;;;4055143987219
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², base terminal without Trennmesser, L/N/PE, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6661;Wago;2003-6661;;Wago;1;pcs;;;;2003-6661;Terminals;;;;;;;;;;;4055143665483
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², base terminal without Trennmesser, P1/P2/PE, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6660;Wago;2003-6660;;Wago;1;pcs;;;;2003-6660;Terminals;;;;;;;;;;;4055143053501
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², base terminal without Trennmesser, P2/P1/PE, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6643;Wago;2003-6643;;Wago;1;pcs;;;;2003-6643;Terminals;;;;;;;;;;;4050821464525
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², L, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6650;Wago;2003-6650;;Wago;1;pcs;;;;2003-6650;Terminals;;;;;;;;;;;4050821322085
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², L, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-7650;Wago;2003-7650;;Wago;1;pcs;;;;2003-7650;Terminals;;;;;;;;;;;4045454735944
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², L/L, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6642;Wago;2003-6642;;Wago;1;pcs;;;;2003-6642;Terminals;;;;;;;;;;;4050821322047
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², L/L/PE, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6645;Wago;2003-6645;;Wago;1;pcs;;;;2003-6645;Terminals;;;;;;;;;;;4050821322054
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², N, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6651;Wago;2003-6651;;Wago;1;pcs;;;;2003-6651;Terminals;;;;;;;;;;;4050821322092
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², N, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-7651;Wago;2003-7651;;Wago;1;pcs;;;;2003-7651;Terminals;;;;;;;;;;;4045454735951
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², N/L, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6649;Wago;2003-6649;;Wago;1;pcs;;;;2003-6649;Terminals;;;;;;;;;;;4050821322078
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², N/L/PE, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6646;Wago;2003-6646;;Wago;1;pcs;;;;2003-6646;Terminals;;;;;;;;;;;4050821322061
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², with N-Trennschlitten, LT/L, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-7659;Wago;2003-7659;;Wago;1;pcs;;;;2003-7659;Terminals;;;;;;;;;;;4045454792749
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², with N-Trennschlitten, NT/L, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-7640;Wago;2003-7640;;Wago;1;pcs;;;;2003-7640;Terminals;;;;;;;;;;;4045454792695
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², with schwenkbarem Trennmesser, LTi/L/PE, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6644;Wago;2003-6644;;Wago;1;pcs;;;;2003-6644;Terminals;;;;;;;;;;;4050821654292
+Multi-level installation terminal, with Betätigungsöffnung, 2,5 mm², with schwenkbarem Trennmesser, NTi/L/PE, Push-in CAGE CLAMP®, 2,50 mm², grey;WAGO.2003-6641;Wago;2003-6641;;Wago;1;pcs;;;;2003-6641;Terminals;;;;;;;;;;;4050821322030
+Schachtelbrücker, von 1 on 2, isolated, grey;WAGO.780-452;Wago;780-452;;Wago;1;pcs;;;;780-452;Terminals;;;;;;;;;;;4044918270830
+Schachtelbrücker, von 1 on 3, isolated, grey;WAGO.780-453;Wago;780-453;;Wago;1;pcs;;;;780-453;Terminals;;;;;;;;;;;4044918270878
+Schachtelbrücker, von 1 on 4, isolated, grey;WAGO.780-454;Wago;780-454;;Wago;1;pcs;;;;780-454;Terminals;;;;;;;;;;;4044918270922
+Schachtelbrücker, von 1 on 5, isolated, grey;WAGO.780-455;Wago;780-455;;Wago;1;pcs;;;;780-455;Terminals;;;;;;;;;;;4044918270977
+Schachtelbrücker, von 1 on 6, isolated, grey;WAGO.780-456;Wago;780-456;;Wago;1;pcs;;;;780-456;Terminals;;;;;;;;;;;4044918271028
+Schachtelbrücker, von 1 on 7, isolated, grey;WAGO.780-457;Wago;780-457;;Wago;1;pcs;;;;780-457;Terminals;;;;;;;;;;;4044918271073
+Schachtelbrücker, von 1 on 8, isolated, grey;WAGO.780-458;Wago;780-458;;Wago;1;pcs;;;;780-458;Terminals;;;;;;;;;;;4044918271097
+Verteilerklemme, with Betätigungsöffnung, 1 x 16 mm² / 6 x 4 mm², with integrierter End plate, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², grey;WAGO.2016-8031;Wago;2016-8031;;Wago;1;pcs;;;;2016-8031;Terminals;;;;;;;;;;;4066966661934
+Verteilerklemme, with Betätigungsöffnung, 1 x 16 mm² / 6 x 4 mm², with integrierter End plate, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², orange;WAGO.2016-8032;Wago;2016-8032;;Wago;1;pcs;;;;2016-8032;Terminals;;;;;;;;;;;4066966661927
+Verteilerklemme, with Betätigungsöffnung, 1 x 16 mm² / 6 x 4 mm², with integrierter End plate, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², black;WAGO.2016-8035;Wago;2016-8035;;Wago;1;pcs;;;;2016-8035;Terminals;;;;;;;;;;;4066966661910
+Verteilerklemme, with Betätigungsöffnung, 1 x 16 mm² / 6 x 4 mm², with integrierter End plate, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², blue;WAGO.2016-8034;Wago;2016-8034;;Wago;1;pcs;;;;2016-8034;Terminals;;;;;;;;;;;4066966661903
+Verteilerklemme, with Betätigungsöffnung, 1 x 6 mm² / 6 x 1,5 mm², with integrierter End plate, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², blue;WAGO.2006-8034;Wago;2006-8034;;Wago;1;pcs;;;;2006-8034;Terminals;;;;;;;;;;;4066966185775
+Verteilerklemme, with Betätigungsöffnung, 1 x 6 mm² / 6 x 1,5 mm², with integrierter End plate, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², grey;WAGO.2006-8031;Wago;2006-8031;;Wago;1;pcs;;;;2006-8031;Terminals;;;;;;;;;;;4066966185751
+Verteilerklemme, with Betätigungsöffnung, 1 x 6 mm² / 6 x 1,5 mm², with integrierter End plate, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², red;WAGO.2006-8033;Wago;2006-8033;;Wago;1;pcs;;;;2006-8033;Terminals;;;;;;;;;;;4066966185768
+Verteilerklemme, with Betätigungsöffnung, 1 x 6 mm² / 6 x 1,5 mm², with integrierter End plate, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², black;WAGO.2006-8035;Wago;2006-8035;;Wago;1;pcs;;;;2006-8035;Terminals;;;;;;;;;;;4066966185782
+Verteilerklemme, with Drücker, 1 x 16 mm² / 6 x 4 mm², with integrierter End plate, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², grey;WAGO.2216-8031;Wago;2216-8031;;Wago;1;pcs;;;;2216-8031;Terminals;;;;;;;;;;;4066966661545
+Verteilerklemme, with Drücker, 1 x 16 mm² / 6 x 4 mm², with integrierter End plate, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², orange;WAGO.2216-8032;Wago;2216-8032;;Wago;1;pcs;;;;2216-8032;Terminals;;;;;;;;;;;4066966661538
+Verteilerklemme, with Drücker, 1 x 16 mm² / 6 x 4 mm², with integrierter End plate, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², black;WAGO.2216-8035;Wago;2216-8035;;Wago;1;pcs;;;;2216-8035;Terminals;;;;;;;;;;;4066966661699
+Verteilerklemme, with Drücker, 1 x 16 mm² / 6 x 4 mm², with integrierter End plate, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 16,00 mm², blue;WAGO.2216-8034;Wago;2216-8034;;Wago;1;pcs;;;;2216-8034;Terminals;;;;;;;;;;;4066966661743
+Verteilerklemme, with Drücker, 1 x 6 mm² / 6 x 1,5 mm², with integrierter End plate, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², grey;WAGO.2206-8031;Wago;2206-8031;;Wago;1;pcs;;;;2206-8031;Terminals;;;;;;;;;;;4066966185805
+Verteilerklemme, with Drücker, 1 x 6 mm² / 6 x 1,5 mm², with integrierter End plate, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², red;WAGO.2206-8033;Wago;2206-8033;;Wago;1;pcs;;;;2206-8033;Terminals;;;;;;;;;;;4066966185812
+Verteilerklemme, with Drücker, 1 x 6 mm² / 6 x 1,5 mm², with integrierter End plate, for Anwendungen Ex e II suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², black;WAGO.2206-8035;Wago;2206-8035;;Wago;1;pcs;;;;2206-8035;Terminals;;;;;;;;;;;4066966185836
+Verteilerklemme, with Drücker, 1 x 6 mm² / 6 x 1,5 mm², with integrierter End plate, for Anwendungen Ex e II u. Ex i suitable, seitliche and mittige Beschriftung, for DIN rail 35 x 15 and 35 x 7,5, Push-in CAGE CLAMP®, 6,00 mm², blue;WAGO.2206-8034;Wago;2206-8034;;Wago;1;pcs;;;;2206-8034;Terminals;;;;;;;;;;;4066966185829
+1-Leiter-Stiftleiste, CAGE CLAMP®, 2,5 mm², Rastermaß 5 mm, 11-pole, grey;WAGO.231-611;Wago;231-611;;Wago;1;pcs;;;;231-611;Terminals;;;;;;;;;;;4044918258227
+1-Leiter-Stiftleiste, CAGE CLAMP®, 2,5 mm², Rastermaß 5 mm, 12-pole, grey;WAGO.231-612;Wago;231-612;;Wago;1;pcs;;;;231-612;Terminals;;;;;;;;;;;4044918258302
+1-Leiter-Stiftleiste, CAGE CLAMP®, 2,5 mm², Rastermaß 5 mm, 2-pole, grey;WAGO.231-602;Wago;231-602;;Wago;1;pcs;;;;231-602;Terminals;;;;;;;;;;;4044918256407
+1-Leiter-Stiftleiste, CAGE CLAMP®, 2,5 mm², Rastermaß 5 mm, 3-pole, grey;WAGO.231-603;Wago;231-603;;Wago;1;pcs;;;;231-603;Terminals;;;;;;;;;;;4044918256605
+1-Leiter-Stiftleiste, CAGE CLAMP®, 2,5 mm², Rastermaß 5 mm, 4-pole, grey;WAGO.231-604;Wago;231-604;;Wago;1;pcs;;;;231-604;Terminals;;;;;;;;;;;4044918256896
+1-Leiter-Stiftleiste, CAGE CLAMP®, 2,5 mm², Rastermaß 5,08 mm, 2-pole, orange;WAGO.231-632;Wago;231-632;;Wago;1;pcs;;;;231-632;Terminals;;;;;;;;;;;4044918259484
+1-Leiter-Stiftleiste, CAGE CLAMP®, 2,5 mm², Rastermaß 5,08 mm, 3-pole, orange;WAGO.231-633;Wago;231-633;;Wago;1;pcs;;;;231-633;Terminals;;;;;;;;;;;4044918259668
+1-Leiter-Stiftleiste, CAGE CLAMP®, 2,5 mm², Rastermaß 5,08 mm, 4-pole, orange;WAGO.231-634;Wago;231-634;;Wago;1;pcs;;;;231-634;Terminals;;;;;;;;;;;4044918259811
+Snap-In-socket, 2-pole, Kod. A, 1,50 mm², black;WAGO.890-702;Wago;890-702;;Wago;1;pcs;;;;890-702;Terminals;;;;;;;;;;;4045454233396
+Snap-In-socket, 2-pole, Kod. A, 1,50 mm², white;WAGO.890-722;Wago;890-722;;Wago;1;pcs;;;;890-722;Terminals;;;;;;;;;;;4045454233495
+Snap-In-socket, 2-pole, Kod. B, 1,50 mm², grey;WAGO.890-742;Wago;890-742;;Wago;1;pcs;;;;890-742;Terminals;;;;;;;;;;;4055143428200
+Snap-In-socket, 2-pole, Kod. B, 1,50 mm², hellgrün;WAGO.890-762;Wago;890-762;;Wago;1;pcs;;;;890-762;Terminals;;;;;;;;;;;4055143428170
+Snap-In-socket, 2-pole, Kod. B, 1,50 mm², pink;WAGO.890-782;Wago;890-782;;Wago;1;pcs;;;;890-782;Terminals;;;;;;;;;;;4055143428118
+Snap-In-socket, 2-pole, Kod. I, 1,50 mm², blue;WAGO.890-2102;Wago;890-2102;;Wago;1;pcs;;;;890-2102;Terminals;;;;;;;;;;;4045454548155
+Snap-In-socket, 3-pole, Kod. A, 1,50 mm², black;WAGO.890-703;Wago;890-703;;Wago;1;pcs;;;;890-703;Terminals;;;;;;;;;;;4045454233419
+Snap-In-socket, 3-pole, Kod. A, 1,50 mm², white;WAGO.890-723;Wago;890-723;;Wago;1;pcs;;;;890-723;Terminals;;;;;;;;;;;4045454233501
+Snap-In-socket, 3-pole, Kod. A, black;WAGO.770-703;Wago;770-703;;Wago;1;pcs;;;;770-703;Terminals;;;;;;;;;;;4044918252560
+Snap-In-socket, 3-pole, Kod. A, white;WAGO.770-723;Wago;770-723;;Wago;1;pcs;;;;770-723;Terminals;;;;;;;;;;;4044918252638
+Snap-In-socket, 3-pole, Kod. B, 1,50 mm², grey;WAGO.890-743;Wago;890-743;;Wago;1;pcs;;;;890-743;Terminals;;;;;;;;;;;4055143427838
+Snap-In-socket, 3-pole, Kod. B, 1,50 mm², hellgrün;WAGO.890-763;Wago;890-763;;Wago;1;pcs;;;;890-763;Terminals;;;;;;;;;;;4055143427807
+Snap-In-socket, 3-pole, Kod. B, 1,50 mm², pink;WAGO.890-783;Wago;890-783;;Wago;1;pcs;;;;890-783;Terminals;;;;;;;;;;;4055143427746
+Snap-In-socket, 3-pole, Kod. B, grey;WAGO.770-743;Wago;770-743;;Wago;1;pcs;;;;770-743;Terminals;;;;;;;;;;;4044918252676
+Snap-In-socket, 3-pole, Kod. B, hellgrün;WAGO.770-763;Wago;770-763;;Wago;1;pcs;;;;770-763;Terminals;;;;;;;;;;;4050821458173
+Snap-In-socket, 3-pole, Kod. P, 4,00 mm², red;WAGO.770-2303;Wago;770-2303;;Wago;1;pcs;;;;770-2303;Terminals;;;;;;;;;;;4045454435059
+Snap-In-socket, 5-pole, Kod. A, 4,00 mm², black;WAGO.770-705;Wago;770-705;;Wago;1;pcs;;;;770-705;Terminals;;;;;;;;;;;4055143594110
+Snap-In-socket, 5-pole, Kod. A, 4,00 mm², white;WAGO.770-725;Wago;770-725;;Wago;1;pcs;;;;770-725;Terminals;;;;;;;;;;;4055143594127
+Snap-In-socket, 5-pole, Kod. B, 4,00 mm², grey;WAGO.770-745;Wago;770-745;;Wago;1;pcs;;;;770-745;Terminals;;;;;;;;;;;4055143594189
+Snap-In-socket, 5-pole, Kod. B, 4,00 mm², hellgrün;WAGO.770-765;Wago;770-765;;Wago;1;pcs;;;;770-765;Terminals;;;;;;;;;;;4055143594370
+Snap-In-socket, 5-pole, Kod. B, 4,00 mm², pink;WAGO.770-785;Wago;770-785;;Wago;1;pcs;;;;770-785;Terminals;;;;;;;;;;;4055143594400
+Snap-In-socket, 5-pole, Kod. I, 4,00 mm², blue;WAGO.770-2105;Wago;770-2105;;Wago;1;pcs;;;;770-2105;Terminals;;;;;;;;;;;4055143594806
+Snap-In-socket, 5-pole, Kod. P, 4,00 mm², red;WAGO.770-2305;Wago;770-2305;;Wago;1;pcs;;;;770-2305;Terminals;;;;;;;;;;;4055143594813
+Snap-In-socket, 5-pole, Kod. Q, 4,00 mm², green;WAGO.770-2325;Wago;770-2325;;Wago;1;pcs;;;;770-2325;Terminals;;;;;;;;;;;4055143594820
+Snap-In-Plug, 2-pole, Kod. A, 1,50 mm², black;WAGO.890-712;Wago;890-712;;Wago;1;pcs;;;;890-712;Terminals;;;;;;;;;;;4045454233457
+Snap-In-Plug, 2-pole, Kod. A, 1,50 mm², white;WAGO.890-732;Wago;890-732;;Wago;1;pcs;;;;890-732;Terminals;;;;;;;;;;;4045454233532
+Snap-In-Plug, 2-pole, Kod. B, 1,50 mm², grey;WAGO.890-752;Wago;890-752;;Wago;1;pcs;;;;890-752;Terminals;;;;;;;;;;;4055143428132
+Snap-In-Plug, 2-pole, Kod. B, 1,50 mm², hellgrün;WAGO.890-772;Wago;890-772;;Wago;1;pcs;;;;890-772;Terminals;;;;;;;;;;;4055143428194
+Snap-In-Plug, 2-pole, Kod. B, 1,50 mm², pink;WAGO.890-792;Wago;890-792;;Wago;1;pcs;;;;890-792;Terminals;;;;;;;;;;;4055143428101
+Snap-In-Plug, 2-pole, Kod. I, 1,50 mm², blue;WAGO.890-2112;Wago;890-2112;;Wago;1;pcs;;;;890-2112;Terminals;;;;;;;;;;;4045454548162
+Snap-In-Plug, 3-pole, Kod. A, 1,50 mm², black;WAGO.890-713;Wago;890-713;;Wago;1;pcs;;;;890-713;Terminals;;;;;;;;;;;4045454233464
+Snap-In-Plug, 3-pole, Kod. A, 1,50 mm², white;WAGO.890-733;Wago;890-733;;Wago;1;pcs;;;;890-733;Terminals;;;;;;;;;;;4045454233549
+Snap-In-Plug, 3-pole, Kod. A, black;WAGO.770-713;Wago;770-713;;Wago;1;pcs;;;;770-713;Terminals;;;;;;;;;;;4044918254199
+Snap-In-Plug, 3-pole, Kod. A, white;WAGO.770-733;Wago;770-733;;Wago;1;pcs;;;;770-733;Terminals;;;;;;;;;;;4044918254229
+Snap-In-Plug, 3-pole, Kod. B, 1,50 mm², grey;WAGO.890-753;Wago;890-753;;Wago;1;pcs;;;;890-753;Terminals;;;;;;;;;;;4055143427852
+Snap-In-Plug, 3-pole, Kod. B, 1,50 mm², hellgrün;WAGO.890-773;Wago;890-773;;Wago;1;pcs;;;;890-773;Terminals;;;;;;;;;;;4055143427845
+Snap-In-Plug, 3-pole, Kod. B, 1,50 mm², pink;WAGO.890-793;Wago;890-793;;Wago;1;pcs;;;;890-793;Terminals;;;;;;;;;;;4055143427777
+Snap-In-Plug, 3-pole, Kod. B, grey;WAGO.770-753;Wago;770-753;;Wago;1;pcs;;;;770-753;Terminals;;;;;;;;;;;4044918253994
+Snap-In-Plug, 3-pole, Kod. B, hellgrün;WAGO.770-773;Wago;770-773;;Wago;1;pcs;;;;770-773;Terminals;;;;;;;;;;;4050821458180
+Snap-In-Plug, 3-pole, Kod. B, pink;WAGO.770-793;Wago;770-793;;Wago;1;pcs;;;;770-793;Terminals;;;;;;;;;;;4050821458210
+Snap-In-Plug, 3-pole, Kod. P, red;WAGO.770-2313;Wago;770-2313;;Wago;1;pcs;;;;770-2313;Terminals;;;;;;;;;;;4045454396886
+Snap-In-Plug, 5-pole, Kod. A, 4,00 mm², black;WAGO.770-715;Wago;770-715;;Wago;1;pcs;;;;770-715;Terminals;;;;;;;;;;;4055143375870
+Snap-In-Plug, 5-pole, Kod. A, 4,00 mm², white;WAGO.770-735;Wago;770-735;;Wago;1;pcs;;;;770-735;Terminals;;;;;;;;;;;4055143375917
+Snap-In-Plug, 5-pole, Kod. B, 4,00 mm², grey;WAGO.770-755;Wago;770-755;;Wago;1;pcs;;;;770-755;Terminals;;;;;;;;;;;4055143594356
+Snap-In-Plug, 5-pole, Kod. B, 4,00 mm², hellgrün;WAGO.770-775;Wago;770-775;;Wago;1;pcs;;;;770-775;Terminals;;;;;;;;;;;4055143594387
+Snap-In-Plug, 5-pole, Kod. B, 4,00 mm², pink;WAGO.770-795;Wago;770-795;;Wago;1;pcs;;;;770-795;Terminals;;;;;;;;;;;4055143594783
+Snap-In-Plug, 5-pole, Kod. I, 4,00 mm², blue;WAGO.770-2115;Wago;770-2115;;Wago;1;pcs;;;;770-2115;Terminals;;;;;;;;;;;4055143375887
+Snap-In-Plug, 5-pole, Kod. P, 4,00 mm², red;WAGO.770-2315;Wago;770-2315;;Wago;1;pcs;;;;770-2315;Terminals;;;;;;;;;;;4055143375894
+Snap-In-Plug, 5-pole, Kod. Q, 4,00 mm², green;WAGO.770-2335;Wago;770-2335;;Wago;1;pcs;;;;770-2335;Terminals;;;;;;;;;;;4055143375900
 2-conductor feed-through terminal, 1 mm², grey;WAGO.2000-1201;Wago;2000-1201;;Wago;1;pcs;;;;2000-1201;Terminals;800 V;13,5 A;;;3,5;48,5;39,5;;;;4045454966768
 2-conductor feed-through terminal, 1 mm², blue;WAGO.2000-1204;Wago;2000-1204;;Wago;1;pcs;;;;2000-1204;Terminals;800 V;13,5 A;;;3,5;48,5;39,5;;;;4045454966799
 2-conductor PE ground terminal (PE), 1 mm², green/yellow;WAGO.2000-1207;Wago;2000-1207;;Wago;1;pcs;;;;2000-1207;Terminals;;;;;3,5;48,5;39,5;;;;4045454966829
@@ -1081,6 +1614,42 @@ Jumper bar 3-way, Series 2016 (16 mm²), isolated, light grey;WAGO.2016-403;Wago
 Jumper bar 5-way, Series 2016 (16 mm²), isolated, light grey;WAGO.2016-405;Wago;2016-405;;Wago;1;pcs;;;;2016-405;Terminals;800 V;76 A;;;;;;;;;4055143702195
 Schraubenlose End stop for DIN rail DIN 35, 6 mm wide, grey;WAGO.249-116;Wago;249-116;;Wago;1;pcs;;;;249-116;Terminals;;;;;6;35;30,5;;;;4017332270823
 Schraubenlose End stop for DIN rail DIN 35, 10 mm wide, grey;WAGO.249-117;Wago;249-117;;Wago;1;pcs;;;;249-117;Terminals;;;;;10;35;30,5;;;;4017332270830
+Sensor-Aktor-module, 8-Kanal-Digitalausgang, 2-Leiter-connection, in Montagesockel, 2,50 mm²;WAGO.289-667;Wago;289-667;;Wago;1;pcs;;;;289-667;Terminals;;;;;;;;;;;4045454193331
+Sensor-Aktor-module, 8-Kanal-Digitalausgang, 2-Leiter-connection, with Funktionserde, in Montagesockel, 2,50 mm²;WAGO.289-671;Wago;289-671;;Wago;1;pcs;;;;289-671;Terminals;;;;;;;;;;;4045454193348
+Sensor-Aktor-module, 8-Kanal-Digitaleingang, 3-Leiter-connection, in Montagesockel, 2,50 mm²;WAGO.289-664;Wago;289-664;;Wago;1;pcs;;;;289-664;Terminals;;;;;;;;;;;4045454193294
+Sensor-Aktor-module, 8-Kanal-Digitaleingang, 3-Leiter-connection/plusschaltend, Statusanzeige red, in Montagesockel, 2,50 mm²;WAGO.289-665;Wago;289-665;;Wago;1;pcs;;;;289-665;Terminals;;;;;;;;;;;4045454368357
+Übergabemodul, RJ-45, Leiterplattenklemmen, 2-row, Cat. 5, in Montagesockel, with Schirmanschluss, with Schirmklemmbügel, 1,50 mm²;WAGO.289-175;Wago;289-175;;Wago;1;pcs;;;;289-175;Terminals;;;;;;;;;;;4045454317522
+Übergabemodul, RJ-45, Leiterplattenklemmen, Cat. 5, in Montagesockel, with Schirmanschluss, 1,50 mm²;WAGO.289-174;Wago;289-174;;Wago;1;pcs;;;;289-174;Terminals;;;;;;;;;;;4045454317492
+Übergabemodul, RJ-45, RJ-45, Cat. 5, in Montagesockel;WAGO.289-172;Wago;289-172;;Wago;1;pcs;;;;289-172;Terminals;;;;;;;;;;;4045454317478
+Übergabemodul, RJ-45, with Leistungskontakten cross-over, RJ-45, Cat. 5, in Montagesockel;WAGO.289-177;Wago;289-177;;Wago;1;pcs;;;;289-177;Terminals;;;;;;;;;;;4045454326135
+Übergabemodul, RJ-45, with Leistungskontakten, Leiterplattenklemmen, 2-row, Cat. 5, in Montagesockel, with Schirmanschluss, with Schirmklemmbügel, 1,50 mm²;WAGO.289-179;Wago;289-179;;Wago;1;pcs;;;;289-179;Terminals;;;;;;;;;;;4045454326197
+Übergabemodul, RJ-45, with Leistungskontakten, Leiterplattenklemmen, Cat. 5, in Montagesockel, with Schirmanschluss, with Schirmklemmbügel, 1,50 mm²;WAGO.289-178;Wago;289-178;;Wago;1;pcs;;;;289-178;Terminals;;;;;;;;;;;4045454326142
+Übergabemodul, RJ-45, with Leistungskontakten, Leiterplattenklemmen, Cat. 5;WAGO.289-196;Wago;289-196;;Wago;1;pcs;;;;289-196;Terminals;;;;;;;;;;;4055143572637
+Übergabemodul, RJ-45, with Leistungskontakten, RJ-45, Cat. 5, in Montagesockel;WAGO.289-176;Wago;289-176;;Wago;1;pcs;;;;289-176;Terminals;;;;;;;;;;;4045454326128
+Übergabemodul, Sub-Min-D, Buchsenleiste, 9-pole, Doppelstock-Leiterplattenklemmen, in Montagesockel, with Lötstützpunkt, 2,50 mm²;WAGO.289-725;Wago;289-725;;Wago;1;pcs;;;;289-725;Terminals;;;;;;;;;;;4045454371227
+Übergabemodul, Sub-Min-D, Buchsenleiste, 9-pole, Gegenstecker with Lötanschluss, Steckrichtung vertikal, Leiterplattenklemmen, 2-row, in Montagesockel, 2,50 mm²;WAGO.289-555;Wago;289-555;;Wago;1;pcs;;;;289-555;Terminals;;;;;;;;;;;4045454371180
+Übergabemodul, Sub-Min-D, Buchsenleiste, 9-pole, Gegenstecker with Lötanschluss, Steckrichtung vertikal, Leiterplattenklemmen, 2-row, in Montagesockel, 2,50 mm²;WAGO.289-575;Wago;289-575;;Wago;1;pcs;;;;289-575;Terminals;;;;;;;;;;;4045454371210
+Übergabemodul, Sub-Min-D, Stiftleiste, 9-pole, Doppelstock-Leiterplattenklemmen, in Montagesockel, with Lötstützpunkt, 2,50 mm²;WAGO.289-720;Wago;289-720;;Wago;1;pcs;;;;289-720;Terminals;;;;;;;;;;;4045454367176
+Übergabemodul, Sub-Min-D, Stiftleiste, 9-pole, Gegenstecker with Lötanschluss, Steckrichtung vertikal, Leiterplattenklemmen, 2-row, in Montagesockel, 2,50 mm²;WAGO.289-545;Wago;289-545;;Wago;1;pcs;;;;289-545;Terminals;;;;;;;;;;;4045454413804
+Übergabemodul, Sub-Min-D, Stiftleiste, 9-pole, Gegenstecker with Lötanschluss, Steckrichtung vertikal, Leiterplattenklemmen, 2-row, in Montagesockel, with Schirmanschluss, 2,50 mm²;WAGO.289-585;Wago;289-585;;Wago;1;pcs;;;;289-585;Terminals;;;;;;;;;;;4045454367152
+Abdeckprofil, Type 1, passend zu Abdeckprofilträger Type 1, 1 m long, transparent;WAGO.709-153;Wago;709-153;;Wago;1;pcs;;;;709-153;Terminals;;;;;;;;;;;4017332361446
+Abdeckprofil, Type 3, passend zu Abdeckprofilträger Type 3, 1 m long, transparent;WAGO.709-156;Wago;709-156;;Wago;1;pcs;;;;709-156;Terminals;;;;;;;;;;;4055143428590
+Abdeckprofilträger, Type 1, incl. Fixier- and Verriegelungsschrauben and Rändelmutter, passend zu terminal blocks Serien 279 to 282, 880, passend zu Mini-terminal blocks Series 264, passend zu Initiatoren- and Aktorenklemmen Series 270, grey;WAGO.709-167;Wago;709-167;;Wago;1;pcs;;;;709-167;Terminals;;;;;;;;;;;4045454261078
+Abdeckprofilträger, Type 3, incl. Fixier- and Verriegelungsschrauben and Rändelmutter, passend zu terminal blocks Serien 279 to 282, 880, passend zu Mini-terminal blocks Series 264, passend zu Initiatoren- and Aktorenklemmen Series 270, grey;WAGO.709-169;Wago;709-169;;Wago;1;pcs;;;;709-169;Terminals;;;;;;;;;;;4055143428583
+Kupfertragschiene, 35 x 15 mm, 2,3 mm dick, 2 m long, ungelocht, entsprechend EN 60715, kupferfarben;WAGO.210-198;Wago;210-198;;Wago;1;pcs;;;;210-198;Terminals;;;;;;;;;;;4017332277167
+Enclosure-Socket, zur Tragschienen- and Schraubmontage, for Plug Type E, CEE 7/5, gängig in FR, BE, PL, with LED-Statusanzeige, with Push-in CAGE CLAMP®-Doppelanschluss, light grey;WAGO.709-571;Wago;709-571;;Wago;1;pcs;;;;709-571;Terminals;;;;;;;;;;;4066966629439
+Enclosure-Socket, zur Tragschienen- and Schraubmontage, for Plug Type E, CEE 7/5, gängig in FR, BE, PL, with LED-Statusanzeige, with Push-in CAGE CLAMP®-Doppelanschluss, red;WAGO.709-573;Wago;709-573;;Wago;1;pcs;;;;709-573;Terminals;;;;;;;;;;;4066966629514
+Enclosure-Socket, zur Tragschienen- and Schraubmontage, for Plug Type E, CEE 7/5, gängig in FR, BE, PL, with LED-Statusanzeige, with Push-in CAGE CLAMP®-Doppelanschluss, signalgelb;WAGO.709-572;Wago;709-572;;Wago;1;pcs;;;;709-572;Terminals;;;;;;;;;;;4066966629507
+Enclosure-Socket, zur Tragschienen- and Schraubmontage, for Plug Type F, CEE 7/4 (SCHUKO®), gängig in DE, NL, AT, with LED-Statusanzeige, with Push-in CAGE CLAMP®-Doppelanschluss, light grey;WAGO.709-581;Wago;709-581;;Wago;1;pcs;;;;709-581;Terminals;;;;;;;;;;;4055143721295
+Enclosure-Socket, zur Tragschienen- and Schraubmontage, for Plug Type F, CEE 7/4 (SCHUKO®), gängig in DE, NL, AT, with LED-Statusanzeige, with Push-in CAGE CLAMP®-Doppelanschluss, orange;WAGO.709-584;Wago;709-584;;Wago;1;pcs;;;;709-584;Terminals;;;;;;;;;;;4066966393330
+Enclosure-Socket, zur Tragschienen- and Schraubmontage, for Plug Type F, CEE 7/4 (SCHUKO®), gängig in DE, NL, AT, with LED-Statusanzeige, with Push-in CAGE CLAMP®-Doppelanschluss, red;WAGO.709-583;Wago;709-583;;Wago;1;pcs;;;;709-583;Terminals;;;;;;;;;;;4055143718301
+Enclosure-Socket, zur Tragschienen- and Schraubmontage, for Plug Type F, CEE 7/4 (SCHUKO®), gängig in DE, NL, AT, with LED-Statusanzeige, with Push-in CAGE CLAMP®-Doppelanschluss, signalgelb;WAGO.709-582;Wago;709-582;;Wago;1;pcs;;;;709-582;Terminals;;;;;;;;;;;4055143718325
+Schraubenlose End stop, 14 mm wide, for DIN rail 35 x 15 and 35 x 7,5, grey;WAGO.249-197;Wago;249-197;;Wago;1;pcs;;;;249-197;Terminals;;;;;;;;;;;4050821517535
+Schraubenlose End stop, 6 mm wide, with WMB beschriftbar, grey;WAGO.249-101;Wago;249-101;;Wago;1;pcs;;;;249-101;Terminals;;;;;;;;;;;4050821427766
+Stahltragschiene, 15 x 5,5 mm, 1 mm dick, 2 m long, gelocht, entsprechend EN 60715, silberfarben;WAGO.210-111;Wago;210-111;;Wago;1;pcs;;;;210-111;Terminals;;;;;;;;;;;4017332272247
+Stahltragschiene, 15 x 5,5 mm, 1 mm dick, 2 m long, ungelocht, entsprechend EN 60715, silberfarben;WAGO.210-295;Wago;210-295;;Wago;1;pcs;;;;210-295;Terminals;;;;;;;;;;;4017332272254
+Stahltragschiene, 35 x 7,5 mm, 1 mm dick, 2 m long, gelocht, bandverzinkt, entsprechend EN 60715, silberfarben;WAGO.210-504;Wago;210-504;;Wago;1;pcs;;;;210-504;Terminals;;;;;;;;;;;4017332667586
+Stahltragschiene, 35 x 7,5 mm, 1 mm dick, 2 m long, ungelocht, bandverzinkt, entsprechend EN 60715, silberfarben;WAGO.210-505;Wago;210-505;;Wago;1;pcs;;;;210-505;Terminals;;;;;;;;;;;4017332667593
 2-conductor feed-through terminal A2C 1.5, 1,5 mm², dark beige;WDM.1552790000;Weidmüller;1552790000;;Weidmüller;1;pcs;;;;A2C 1.5;Terminals;500 V;17,5 A;;;3,5;55;33,5;;;;4050118359879
 2-conductor feed-through terminal A2C 1.5 BL, 1,5 mm², blue;WDM.1552820000;Weidmüller;1552820000;;Weidmüller;1;pcs;;;;A2C 1.5 BL;Terminals;500 V;17,5 A;;;3,5;55;33,5;;;;4050118359732
 2-conductor PE ground terminal A2C 1.5 PE, 1,5 mm², green/yellow;WDM.1552680000;Weidmüller;1552680000;;Weidmüller;1;pcs;;;;A2C 1.5 PE;Terminals;;;;;3,5;55;33,5;;;;4050118359862
@@ -2310,6 +2879,9 @@ VEGA VEGASWING 51 Vibrationsgrenzschalter for Flüssigkeiten;VEGA.PSW51;VEGA;PSW
 VEGA VEGAMET 841 Auswert- and Anzeigegerät 4-20mA HART Feldgehäuse;VEGA.MET841;VEGA;MET841;;;1;pcs;Evaluation unit;;;VEGAMET 841;Measuring instruments, testing equipment;230V AC;;;;;;;;;;
 VEGA VEGAWELL 52 Hydrostatischer Hängedruckmessumformer Pegelsonde 4-20mA Keramikmesszelle;VEGA.WL52;VEGA;WL52;;;1;pcs;Level sensor;;;VEGAWELL 52;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
 VEGA VEGABOX 03 Druckausgleichs- and terminal housing with Belüftungsfilter for VEGAWELL;VEGA.BOX03;VEGA;BOX03;;;1;pcs;Pressure compensation box;;;VEGABOX 03;Measuring instruments, testing equipment;;;;;;;;;;;
+Strommessumformer, Stromeingangssignal DC 140A, MODBUS RTU, Versorgungsspannung DC 24 V, 35 mm Baubreite;WAGO.789-621;Wago;789-621;;Wago;1;pcs;;;;789-621;Measuring instruments, testing equipment;;;;;;;;;;;4066966693911
+Strommessumformer, Stromeingangssignal DC 80A, MODBUS RTU, Versorgungsspannung DC 24 V;WAGO.789-620;Wago;789-620;;Wago;1;pcs;;;;789-620;Measuring instruments, testing equipment;;;;;;;;;;;4066966693935
+Strommessumformer, Stromeingangssignal: AC 50 A, MODBUS RTU, Versorgungsspannung DC 24 V, 35 mm Baubreite;WAGO.789-622;Wago;789-622;;Wago;1;pcs;;;;789-622;Measuring instruments, testing equipment;;;;;;;;;;;4066966693904
 WAGO 855-305/100-201 Plug-on current transformer 100/5A 2.5VA Kl.1;WAGO.855-305/100-201;Wago;855-305/100-201;;;1;pcs;Current transformer;;;855-305 100/5A;Measuring instruments, testing equipment;;100A;;;;;;;;;4050821749332
 WAGO 855-305/250-501 Plug-on current transformer 250/5A 5VA Kl.1;WAGO.855-305/250-501;Wago;855-305/250-501;;;1;pcs;Current transformer;;;855-305 250/5A;Measuring instruments, testing equipment;;250A;;;;;;;;;4050821749363
 WAGO 855-305/400-1001 Plug-on current transformer 400/5A 10VA Kl.1;WAGO.855-305/400-1001;Wago;855-305/400-1001;;;1;pcs;Current transformer;;;855-305 400/5A;Measuring instruments, testing equipment;;400A;;;;;;;;;4050821749387
@@ -2651,6 +3223,76 @@ Theben ELPA 6 Treppenlicht-timer switch Multifunktion 1 mod. REG;THB.0060002;The
 Theben TR 610 top3 Digitale Time switch 1-Kanal Wochenprogramm 2 mod. REG;THB.6100130;Theben;6100130;;;1;pcs;Time switch;;;TR 610 top3;Relays, contactors;230V AC;16A;;;35;90;65.5;;;;4003468610299
 Theben TR 612 top3 Digitale Time switch 2-Kanal Wochenprogramm 2 mod. REG;THB.6120130;Theben;6120130;;;1;pcs;Time switch;;;TR 612 top3;Relays, contactors;230V AC;16A;;;35;90;65.5;;;;4003468610305
 Theben SELEKTA 170 top3 Digitale Astro-Time switch 1-Kanal 2 mod. REG;THB.1700130;Theben;1700130;;;1;pcs;Astro time switch;;;SELEKTA 170 top3;Relays, contactors;230V AC;16A;;;35;90;65.5;;;;4003468170120
+Abschluss- and Zwischenplatte, 1 mm dick, grey;WAGO.859-525;Wago;859-525;;Wago;1;pcs;;;;859-525;Relays, contactors;;;;;;;;;;;4017332611695
+Brücker, for Brückungsschacht, 10-way, isolated, light grey;WAGO.859-410;Wago;859-410;;Wago;1;pcs;;;;859-410;Relays, contactors;;;;;;;;;;;4066966271904
+Brücker, for Brückungsschacht, 2-way, isolated, light grey;WAGO.859-402;Wago;859-402;;Wago;1;pcs;;;;859-402;Relays, contactors;;;;;;;;;;;4066966274165
+Brücker, for Brückungsschacht, 3-way, isolated, light grey;WAGO.859-403;Wago;859-403;;Wago;1;pcs;;;;859-403;Relays, contactors;;;;;;;;;;;4066966272352
+Brücker, for Brückungsschacht, 4-way, isolated, light grey;WAGO.859-404;Wago;859-404;;Wago;1;pcs;;;;859-404;Relays, contactors;;;;;;;;;;;4066966271300
+Brücker, for Brückungsschacht, 5-way, isolated, light grey;WAGO.859-405;Wago;859-405;;Wago;1;pcs;;;;859-405;Relays, contactors;;;;;;;;;;;4066966270969
+Brücker, for Brückungsschacht, 6-way, isolated, light grey;WAGO.859-406;Wago;859-406;;Wago;1;pcs;;;;859-406;Relays, contactors;;;;;;;;;;;4066966271072
+Brücker, for Brückungsschacht, 7-way, isolated, light grey;WAGO.859-407;Wago;859-407;;Wago;1;pcs;;;;859-407;Relays, contactors;;;;;;;;;;;4066966274097
+Brücker, for Brückungsschacht, 8-way, isolated, light grey;WAGO.859-408;Wago;859-408;;Wago;1;pcs;;;;859-408;Relays, contactors;;;;;;;;;;;4066966272536
+Brücker, for Brückungsschacht, 9-way, isolated, light grey;WAGO.859-409;Wago;859-409;;Wago;1;pcs;;;;859-409;Relays, contactors;;;;;;;;;;;4066966274028
+Optokopplermodul, 2-way, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 31,2 V, Grenzdauerstrom 3 A, 2-Leiter-connection, Statusanzeige yellow, 6 mm Baubreite, light grey;WAGO.857-1430;Wago;857-1430;;Wago;1;pcs;;;;857-1430;Relays, contactors;;;;;;;;;;;4066966389999
+Optokopplermodul, 2-way, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-connection, Statusanzeige yellow, 6 mm Baubreite, light grey;WAGO.857-1494;Wago;857-1494;;Wago;1;pcs;;;;857-1494;Relays, contactors;;;;;;;;;;;4066966390100
+Optokopplermodul, 2-way, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,5 A, 2 CO, Statusanzeige yellow, 6 mm Baubreite, light grey;WAGO.857-1432;Wago;857-1432;;Wago;1;pcs;;;;857-1432;Relays, contactors;;;;;;;;;;;4066966389852
+Optokopplermodul, Eingangsnennspannung DC 12 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-connection, Bahn, Statusanzeige red, 6 mm Baubreite, grey;WAGO.859-798;Wago;859-798;;Wago;1;pcs;;;;859-798;Relays, contactors;;;;;;;;;;;4055143606431
+Optokopplermodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 0,1 A, 2-Leiter-connection, Bahn, Frequenz 10 kHz, Statusanzeige red, 6 mm Baubreite, grey;WAGO.859-796;Wago;859-796;;Wago;1;pcs;;;;859-796;Relays, contactors;;;;;;;;;;;4055143606479
+Optokopplermodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-connection, Bahn, Statusanzeige red, 6 mm Baubreite, grey;WAGO.859-791;Wago;859-791;;Wago;1;pcs;;;;859-791;Relays, contactors;;;;;;;;;;;4055143606240
+Optokopplermodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-connection, Bahn, Statusanzeige red, 6 mm Baubreite, grey;WAGO.859-794;Wago;859-794;;Wago;1;pcs;;;;859-794;Relays, contactors;;;;;;;;;;;4066966779240
+Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich AC 24 … 260 V, Grenzdauerstrom 0,5 A, 2-Leiter-connection, nulldurchgangsschaltend, Statusanzeige red, 6 mm Baubreite, grey;WAGO.859-902;Wago;859-902;;Wago;1;pcs;;;;859-902;Relays, contactors;;;;;;;;;;;4066966854923
+Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 0,1 A, 2-Leiter-connection, Bahn, Frequenz 10 kHz, Statusanzeige red, 6 mm Baubreite, grey;WAGO.859-795;Wago;859-795;;Wago;1;pcs;;;;859-795;Relays, contactors;;;;;;;;;;;4055143606462
+Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 5 A, 2-Leiter-connection, Statusanzeige red, 6 mm Baubreite, grey;WAGO.859-738;Wago;859-738;;Wago;1;pcs;;;;859-738;Relays, contactors;;;;;;;;;;;4055143605359
+Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich DC 3 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-connection, Bahn, Statusanzeige red, 6 mm Baubreite, grey;WAGO.859-793;Wago;859-793;;Wago;1;pcs;;;;859-793;Relays, contactors;;;;;;;;;;;4066966423549
+Relaismodul, Eingangsnennspannung AC 115 V, 1 CO, Grenzdauerstrom 16 A, Statusanzeige red, 15 mm Baubreite, 2,50 mm², grey;WAGO.788-507;Wago;788-507;;Wago;1;pcs;;;;788-507;Relays, contactors;;;;;;;;;;;4045454389505
+Relaismodul, Eingangsnennspannung AC 230 V, 1 CO, Grenzdauerstrom 16 A, Statusanzeige red, 15 mm Baubreite, 2,50 mm², grey;WAGO.788-508;Wago;788-508;;Wago;1;pcs;;;;788-508;Relays, contactors;;;;;;;;;;;4055143192347
+Relaismodul, Eingangsnennspannung AC 230 V, 4 CO, Grenzdauerstrom 5 A, with Goldkontakten, with manual override, Statusanzeige red, 31 mm Baubreite, 1,50 mm²;WAGO.858-518;Wago;858-518;;Wago;1;pcs;;;;858-518;Relays, contactors;;;;;;;;;;;4055143568210
+Relaismodul, Eingangsnennspannung AC 24 V, 1 CO, Grenzdauerstrom 16 A, Statusanzeige red, 15 mm Baubreite, 2,50 mm², grey;WAGO.788-506;Wago;788-506;;Wago;1;pcs;;;;788-506;Relays, contactors;;;;;;;;;;;4045454424121
+Relaismodul, Eingangsnennspannung AC/DC 115 V, 1 CO, Grenzdauerstrom 6 A, Statusanzeige yellow, 6 mm Baubreite, 2,50 mm², grey;WAGO.857-357;Wago;857-357;;Wago;1;pcs;;;;857-357;Relays, contactors;;;;;;;;;;;4055143656467
+Relaismodul, Eingangsnennspannung AC/DC 115 V, 1 CO, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-357;Wago;859-357;;Wago;1;pcs;;;;859-357;Relays, contactors;;;;;;;;;;;4055143604147
+Relaismodul, Eingangsnennspannung AC/DC 12 V, 1 CO, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-353;Wago;859-353;;Wago;1;pcs;;;;859-353;Relays, contactors;;;;;;;;;;;4055143603874
+Relaismodul, Eingangsnennspannung AC/DC 230 V, 1 CO, Grenzdauerstrom 6 A, Statusanzeige yellow, 6 mm Baubreite, grey;WAGO.857-358;Wago;857-358;;Wago;1;pcs;;;;857-358;Relays, contactors;;;;;;;;;;;4045454471576
+Relaismodul, Eingangsnennspannung AC/DC 230 V, 1 CO, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-358;Wago;859-358;;Wago;1;pcs;;;;859-358;Relays, contactors;;;;;;;;;;;4055143604161
+Relaismodul, Eingangsnennspannung AC/DC 24 V … 230 V, 1 CO, Grenzdauerstrom 6 A, Statusanzeige yellow, 6 mm Baubreite;WAGO.857-359;Wago;857-359;;Wago;1;pcs;;;;857-359;Relays, contactors;;;;;;;;;;;4050821856689
+Relaismodul, Eingangsnennspannung AC/DC 24 V, 1 CO, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-354;Wago;859-354;;Wago;1;pcs;;;;859-354;Relays, contactors;;;;;;;;;;;4055143603980
+Relaismodul, Eingangsnennspannung AC/DC 24 V, 4 NO, Grenzdauerstrom 4 A, Statusanzeige red, 18 mm Baubreite, 2,50 mm², grey;WAGO.789-552;Wago;789-552;;Wago;1;pcs;;;;789-552;Relays, contactors;;;;;;;;;;;4017332929738
+Relaismodul, Eingangsnennspannung AC/DC 48 V, 1 CO, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-355;Wago;859-355;;Wago;1;pcs;;;;859-355;Relays, contactors;;;;;;;;;;;4055143604123
+Relaismodul, Eingangsnennspannung DC 110 V, 1 CO, Grenzdauerstrom 16 A, Statusanzeige red, 15 mm Baubreite, 2,50 mm², grey;WAGO.788-307;Wago;788-307;;Wago;1;pcs;;;;788-307;Relays, contactors;;;;;;;;;;;4045454520663
+Relaismodul, Eingangsnennspannung DC 110 V, 1 CO, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-307;Wago;859-307;;Wago;1;pcs;;;;859-307;Relays, contactors;;;;;;;;;;;4055143603089
+Relaismodul, Eingangsnennspannung DC 110 V, 4 CO, Grenzdauerstrom 6 A, with manual override, Statusanzeige red, 31 mm Baubreite, 1,50 mm²;WAGO.858-392;Wago;858-392;;Wago;1;pcs;;;;858-392;Relays, contactors;;;;;;;;;;;4055143568357
+Relaismodul, Eingangsnennspannung DC 12 V, 1 CO, Grenzdauerstrom 16 A, Statusanzeige red, 15 mm Baubreite, 2,50 mm², grey;WAGO.788-303;Wago;788-303;;Wago;1;pcs;;;;788-303;Relays, contactors;;;;;;;;;;;4055143184106
+Relaismodul, Eingangsnennspannung DC 12 V, 1 CO, Grenzdauerstrom 6 A, Statusanzeige yellow, 6 mm Baubreite, 2,50 mm², grey;WAGO.857-303;Wago;857-303;;Wago;1;pcs;;;;857-303;Relays, contactors;;;;;;;;;;;4055143135207
+Relaismodul, Eingangsnennspannung DC 12 V, 1 CO, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-303;Wago;859-303;;Wago;1;pcs;;;;859-303;Relays, contactors;;;;;;;;;;;4055143602600
+Relaismodul, Eingangsnennspannung DC 220 V, 1 CO, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-308;Wago;859-308;;Wago;1;pcs;;;;859-308;Relays, contactors;;;;;;;;;;;4055143603102
+Relaismodul, Eingangsnennspannung DC 220 V, 4 CO, Grenzdauerstrom 6 A, with manual override, Statusanzeige red, 31 mm Baubreite, 1,50 mm², grey;WAGO.858-391;Wago;858-391;;Wago;1;pcs;;;;858-391;Relays, contactors;;;;;;;;;;;4055143568234
+Relaismodul, Eingangsnennspannung DC 24 V, 1 CO, Grenzdauerstrom 16 A, Statusanzeige red, 15 mm Baubreite, 2,50 mm², grey;WAGO.788-304;Wago;788-304;;Wago;1;pcs;;;;788-304;Relays, contactors;;;;;;;;;;;4055143184113
+Relaismodul, Eingangsnennspannung DC 24 V, 1 CO, Grenzdauerstrom 16 A, with manual override, Bahn, Statusanzeige red, 15 mm Baubreite;WAGO.788-391;Wago;788-391;;Wago;1;pcs;;;;788-391;Relays, contactors;;;;;;;;;;;4050821128731
+Relaismodul, Eingangsnennspannung DC 24 V, 1 CO, Grenzdauerstrom 6 A, Statusanzeige yellow, 6 mm Baubreite, grey;WAGO.857-304;Wago;857-304;;Wago;1;pcs;;;;857-304;Relays, contactors;;;;;;;;;;;4050821797807
+Relaismodul, Eingangsnennspannung DC 24 V, 1 CO, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-304;Wago;859-304;;Wago;1;pcs;;;;859-304;Relays, contactors;;;;;;;;;;;4055143606769
+Relaismodul, Eingangsnennspannung DC 24 V, 1 CO, with Goldkontakten, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-314;Wago;859-314;;Wago;1;pcs;;;;859-314;Relays, contactors;;;;;;;;;;;4055143603508
+Relaismodul, Eingangsnennspannung DC 24 V, 4 CO, Grenzdauerstrom 5 A, with Goldkontakten, with manual override, Statusanzeige red, 31 mm Baubreite, 1,50 mm²;WAGO.858-314;Wago;858-314;;Wago;1;pcs;;;;858-314;Relays, contactors;;;;;;;;;;;4055143567893
+Relaismodul, Eingangsnennspannung DC 24 V, 4 CO, Grenzdauerstrom 6 A, with manual override, Statusanzeige red, 31 mm Baubreite, 1,50 mm²;WAGO.858-390;Wago;858-390;;Wago;1;pcs;;;;858-390;Relays, contactors;;;;;;;;;;;4055143567695
+Relaismodul, Eingangsnennspannung DC 48 V, 1 CO, Grenzdauerstrom 16 A, Statusanzeige red, 15 mm Baubreite, 2,50 mm², grey;WAGO.788-305;Wago;788-305;;Wago;1;pcs;;;;788-305;Relays, contactors;;;;;;;;;;;4045454550356
+Relaismodul, Eingangsnennspannung DC 48 V, 1 CO, Grenzdauerstrom 6 A, Statusanzeige yellow, 6 mm Baubreite;WAGO.857-305;Wago;857-305;;Wago;1;pcs;;;;857-305;Relays, contactors;;;;;;;;;;;4045454482442
+Relaismodul, Eingangsnennspannung DC 48 V, 1 CO, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-305;Wago;859-305;;Wago;1;pcs;;;;859-305;Relays, contactors;;;;;;;;;;;4055143602662
+Relaismodul, Eingangsnennspannung DC 5 V, 1 CO, Statusanzeige red, 6 mm Baubreite, 2,50 mm², grey;WAGO.859-302;Wago;859-302;;Wago;1;pcs;;;;859-302;Relays, contactors;;;;;;;;;;;4055143602587
+Relaismodul, Eingangsnennspannung DC 5 V, 1 CO, with Goldkontakten, Statusanzeige red, 6 mm Baubreite;WAGO.859-312;Wago;859-312;;Wago;1;pcs;;;;859-312;Relays, contactors;;;;;;;;;;;4066966423815
+Relaismodul, Eingangsnennspannung DC 60 V, 1 CO, Grenzdauerstrom 16 A, Statusanzeige red, 15 mm Baubreite, 2,50 mm², grey;WAGO.788-306;Wago;788-306;;Wago;1;pcs;;;;788-306;Relays, contactors;;;;;;;;;;;4045454550363
+Solid-State-Relaismodul, Eingangsnennspannung AC/DC 115 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 2 A, 2-Leiter-connection, nulldurchgangsschaltend, Statusanzeige yellow, 6 mm Baubreite, grey;WAGO.857-717;Wago;857-717;;Wago;1;pcs;;;;857-717;Relays, contactors;;;;;;;;;;;4045454835538
+Solid-State-Relaismodul, Eingangsnennspannung AC/DC 115 V, Ausgangsspannungsbereich DC 0 … 30 V, Grenzdauerstrom 3 A, 2-Leiter-connection, Statusanzeige yellow, 6 mm Baubreite, grey;WAGO.857-727;Wago;857-727;;Wago;1;pcs;;;;857-727;Relays, contactors;;;;;;;;;;;4045454835569
+Solid-State-Relaismodul, Eingangsnennspannung AC/DC 230 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 2 A, 2-Leiter-connection, nulldurchgangsschaltend, Statusanzeige yellow, 6 mm Baubreite, grey;WAGO.857-718;Wago;857-718;;Wago;1;pcs;;;;857-718;Relays, contactors;;;;;;;;;;;4045454835521
+Solid-State-Relaismodul, Eingangsnennspannung AC/DC 230 V, Ausgangsspannungsbereich DC 0 … 30 V, Grenzdauerstrom 3 A, 2-Leiter-connection, Statusanzeige yellow, 6 mm Baubreite, grey;WAGO.857-728;Wago;857-728;;Wago;1;pcs;;;;857-728;Relays, contactors;;;;;;;;;;;4045454835484
+Solid-State-Relaismodul, Eingangsnennspannung AC/DC 24 V, Ausgangsspannungsbereich AC 24 … 230 V, Grenzdauerstrom 4 A, 2-Leiter-connection, nulldurchgangsschaltend, Statusanzeige red, 15 mm Baubreite, grey;WAGO.788-721;Wago;788-721;;Wago;1;pcs;;;;788-721;Relays, contactors;;;;;;;;;;;4045454945961
+Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 1 A, 2-Leiter-connection, nulldurchgangsschaltend, Statusanzeige red, 15 mm Baubreite, grey;WAGO.788-720;Wago;788-720;;Wago;1;pcs;;;;788-720;Relays, contactors;;;;;;;;;;;4045454743888
+Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 2 A, 2-Leiter-connection, nulldurchgangsschaltend, Statusanzeige yellow, 6 mm Baubreite, grey;WAGO.857-714;Wago;857-714;;Wago;1;pcs;;;;857-714;Relays, contactors;;;;;;;;;;;4045454835545
+Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 0 … 24 V, Grenzdauerstrom 3 A, 2-Leiter-connection, Statusanzeige yellow, 6 mm Baubreite, grey;WAGO.857-724;Wago;857-724;;Wago;1;pcs;;;;857-724;Relays, contactors;;;;;;;;;;;4045454835552
+Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 0 … 30 V, Grenzdauerstrom 8 A, 6 mm Baubreite, grey;WAGO.857-734;Wago;857-734;;Wago;1;pcs;;;;857-734;Relays, contactors;;;;;;;;;;;4055143851176
+Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 5 A, 2-Leiter-connection, Statusanzeige red, 15 mm Baubreite, grey;WAGO.788-701;Wago;788-701;;Wago;1;pcs;;;;788-701;Relays, contactors;;;;;;;;;;;4045454743871
+Stromstoßschaltermodul, Eingangsnennspannung AC 230 V, 1 NO, Grenzdauerstrom 16 A, Statusanzeige red, 18 mm Baubreite, 2,50 mm², grey;WAGO.789-570;Wago;789-570;;Wago;1;pcs;;;;789-570;Relays, contactors;;;;;;;;;;;4017332790222
+Stromstoßschaltermodul, Eingangsnennspannung DC 24 V, 1 NO, Grenzdauerstrom 16 A, Statusanzeige red, 18 mm Baubreite, 2,50 mm², grey;WAGO.789-571;Wago;789-571;;Wago;1;pcs;;;;789-571;Relays, contactors;;;;;;;;;;;4045454572655
+Zeitrelaismodul, Eingangsnennspannung DC 24 V, Grenzdauerstrom 6 A, Bahn, Multifunktion, Statusanzeige yellow, 6 mm Baubreite, grey;WAGO.857-604;Wago;857-604;;Wago;1;pcs;;;;857-604;Relays, contactors;;;;;;;;;;;4050821565673
+Zeitrelaismodul, Eingangsnennspannung DC 24 V, Grenzdauerstrom 6 A, Bahn, Multifunktion/Multizeit, Statusanzeige yellow, 6 mm Baubreite;WAGO.857-640;Wago;857-640;;Wago;1;pcs;;;;857-640;Relays, contactors;;;;;;;;;;;4050821565703
+Zeitrelaismodul, Eingangsnennspannung DC 24 V, Grenzdauerstrom 6 A, Bahn, Multifunktion/Multizeit, Statusanzeige yellow, 6 mm Baubreite;WAGO.857-642;Wago;857-642;;Wago;1;pcs;;;;857-642;Relays, contactors;;;;;;;;;;;4050821565710
 Coupling relay Series 788, 2 CO, 24V DC, Push-in, without manual override;WAGO.788-312;Wago;788-312;;Wago;1;pcs;;;;788-312;Relays, contactors;24 V DC;8 A;;;15;86;54;;;;4055143184137
 Coupling relay Series 788, 2 CO, 230V AC, Push-in, without manual override;WAGO.788-516;Wago;788-516;;Wago;1;pcs;;;;788-516;Relays, contactors;230 V AC;8 A;;;15;86;54;;;;4055143192378
 Coupling relay Series 788, 2 CO, 24V AC, Push-in, with manual override;WAGO.788-546;Wago;788-546;;Wago;1;pcs;;;;788-546;Relays, contactors;24 V AC;8 A;;;15;86;54;;;;4050821226826
@@ -3655,6 +4297,9 @@ WAGO 787-1664 EPSITRON Elektronischer circuit breaker 4-channel 24V DC 2-10A ein
 WAGO 787-1668 EPSITRON Elektronischer circuit breaker 8-channel 24V DC 2-10A einstellbar;WAGO.787-1668;Wago;787-1668;;;1;pcs;Electronic circuit breaker;;;787-1668;Protection devices;24V DC;10A;;;;;;;;;4050821502593
 WAGO 787-2861/100-000 EPSITRON Elektronischer circuit breaker 1-channel 24V DC 1A with Meldekontakt;WAGO.787-2861-100-000;Wago;787-2861/100-000;;;1;pcs;Electronic circuit breaker;;;787-2861/100-000;Protection devices;24V DC;1A;;;;;;;;;4066966241839
 WAGO 787-2861/200-000 EPSITRON Elektronischer circuit breaker 1-channel 24V DC 2A with Meldekontakt;WAGO.787-2861-200-000;Wago;787-2861/200-000;;;1;pcs;Electronic circuit breaker;;;787-2861/200-000;Protection devices;24V DC;2A;;;;;;;;;4066966241846
+Elektronischer circuit breaker, 4-channel, Eingangsspannung DC 24 V, einstellbar 1 … 10 A, Meldekontakt;WAGO.787-3664;Wago;787-3664;;Wago;1;pcs;;;;787-3664;Protection devices;;;;;;;;;;;4066966493764
+Elektronischer circuit breaker, 8-channel, Eingangsspannung DC 24 V, einstellbar 1 … 10 A, Meldekontakt;WAGO.787-3668;Wago;787-3668;;Wago;1;pcs;;;;787-3668;Protection devices;;;;;;;;;;;4066966493870
+Überspannungsschutzmodul for Signaltechnik, Nennspannung DC 24 V, for 2 Signalpfade with gemeinsamer Ableitung, for Versorgungsleitungen, 1-stufig, Baubreite 6 mm, 2,50 mm²;WAGO.792-802;Wago;792-802;;Wago;1;pcs;;;;792-802;Protection devices;;;;;;;;;;;4017332780759
 Wöhner 60Classic D0 busbar fuse switch-disconnector for D01 and D02-fuses 63 A / 3P connection at bottom 3-pole / 1-pole switching;WOEHNER.31158000;Wöhner GmbH & Co. KG;31158000;;;1;pcs;Busbar fuse switch-disconnector;;;31158;Protection devices;;63A;;;27;220;100;;;;4021267311582
 Wöhner 60Classic busbar fuse switch-disconnector for fuses 10x38 IEC 60269-2 32 A / 3P connection at bottom 3-pole / 1-pole switching;WOEHNER.31232000;Wöhner GmbH & Co. KG;31232000;;;1;pcs;Busbar fuse switch-disconnector;;;31232;Protection devices;;32A;;;27;220;100;;;;4021267312329
 Wöhner Panel switch-disconnector for D0 fuses to 63 A 1P operator-independent switching (spring-trip mechanism) for DIN rail;WOEHNER.31307000A;Wöhner GmbH & Co. KG;31307000A;;;1;pcs;D0 fuse switch-disconnector;;;31307;Protection devices;;63A;;;27;90;70;;;;4021267313074
@@ -4752,6 +5397,57 @@ WAGO Eco 2 Power supply 1-phase 24V DC 1,25A 30W;WAGO.2687-2142;Wago;2687-2142;;
 WAGO Eco 2 Power supply 1-phase 24V DC 5A 120W;WAGO.2687-2144;Wago;2687-2144;;;1;pcs;Power supply;;;2687-2144;Voltage source and generator;24V DC;5A;;;38;130;130;;;;4066966401080
 WAGO Eco 2 Power supply 1-phase 24V DC 10A 240W;WAGO.2687-2146;Wago;2687-2146;;;1;pcs;Power supply;;;2687-2146;Voltage source and generator;24V DC;10A;;;50;130;130;;;;4066966342451
 WAGO Eco 2 Power supply 1-phase 24V DC 20A 480W;WAGO.2687-2147;Wago;2687-2147;;;1;pcs;Power supply;;;2687-2147;Voltage source and generator;24V DC;20A;;;70;130;130;;;;4066966433074
+DC-DC converter, Compact, Eingangsspannung DC 110 V, Ausgangsspannung DC 24 V, Ausgangsstrom 2 A;WAGO.787-1014;Wago;787-1014;;Wago;1;pcs;;;;787-1014;Voltage source and generator;;;;;;;;;;;4050821819714
+DC-DC converter, Eingangsspannung DC 24 V, Ausgangsspannung DC 10 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2802;Wago;787-2802;;Wago;1;pcs;;;;787-2802;Voltage source and generator;;;;;;;;;;;4055143407069
+DC-DC converter, Eingangsspannung DC 24 V, Ausgangsspannung DC 12 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2805;Wago;787-2805;;Wago;1;pcs;;;;787-2805;Voltage source and generator;;;;;;;;;;;4055143407045
+DC-DC converter, Eingangsspannung DC 24 V, Ausgangsspannung DC 12 V, Ausgangsstrom 4 A, Galvanisch getrennt;WAGO.787-1650;Wago;787-1650;;Wago;1;pcs;;;;787-1650;Voltage source and generator;;;;;;;;;;;4055143737593
+DC-DC converter, Eingangsspannung DC 24 V, Ausgangsspannung DC 5 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2801;Wago;787-2801;;Wago;1;pcs;;;;787-2801;Voltage source and generator;;;;;;;;;;;4055143407052
+DC-DC converter, Eingangsspannung DC 24 V, Ausgangsspannung einstellbar DC 5 V/ 10 V/ 12 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2810;Wago;787-2810;;Wago;1;pcs;;;;787-2810;Voltage source and generator;;;;;;;;;;;4055143440745
+DC-DC converter, Eingangsspannung DC 48 V, Ausgangsspannung DC 24 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2803;Wago;787-2803;;Wago;1;pcs;;;;787-2803;Voltage source and generator;;;;;;;;;;;4055143454308
+Displaymodul;WAGO.2789-9090;Wago;2789-9090;;Wago;1;pcs;;;;2789-9090;Voltage source and generator;;;;;;;;;;;4066966723540
+Kommunikationsmodul, EtherNet/IP, MQTT Pub/Sub, kommunikationsfähig;WAGO.2789-9023;Wago;2789-9023;;Wago;1;pcs;;;;2789-9023;Voltage source and generator;;;;;;;;;;;4066966333367
+Kommunikationsmodul, IO-Link, kommunikationsfähig;WAGO.2789-9080;Wago;2789-9080;;Wago;1;pcs;;;;2789-9080;Voltage source and generator;;;;;;;;;;;4055143905701
+Kommunikationsmodul, MODBUS RTU, RJ45, kommunikationsfähig;WAGO.2789-9015;Wago;2789-9015;;Wago;1;pcs;;;;2789-9015;Voltage source and generator;;;;;;;;;;;4066966073966
+Kommunikationsmodul, MODBUS TCP, kommunikationsfähig;WAGO.2789-9052;Wago;2789-9052;;Wago;1;pcs;;;;2789-9052;Voltage source and generator;;;;;;;;;;;4066966419481
+Primär getaktete Stromversorgung, 1-phase, Ausgangsspannung DC 22 V, Ausgangsstrom 1 A;WAGO.787-914;Wago;787-914;;Wago;1;pcs;;;;787-914;Voltage source and generator;;;;;;;;;;;4055143576239
+Primär getaktete Stromversorgung, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 1 A;WAGO.787-2852;Wago;787-2852;;Wago;1;pcs;;;;787-2852;Voltage source and generator;;;;;;;;;;;4055143295529
+Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 12 V, Ausgangsstrom 2,5 A, DC-OK LED;WAGO.787-1201;Wago;787-1201;;Wago;1;pcs;;;;787-1201;Voltage source and generator;;;;;;;;;;;4055143863308
+Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 12 V, Ausgangsstrom 5 A, DC-OK LED;WAGO.787-1211;Wago;787-1211;;Wago;1;pcs;;;;787-1211;Voltage source and generator;;;;;;;;;;;4055143804226
+Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 12 V, Ausgangsstrom 8 A, DC-OK LED;WAGO.787-1221;Wago;787-1221;;Wago;1;pcs;;;;787-1221;Voltage source and generator;;;;;;;;;;;4055143863360
+Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 0,5 A, DC-OK LED;WAGO.787-1200;Wago;787-1200;;Wago;1;pcs;;;;787-1200;Voltage source and generator;;;;;;;;;;;4055143812184
+Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 1,3 A, DC-OK LED;WAGO.787-1202;Wago;787-1202;;Wago;1;pcs;;;;787-1202;Voltage source and generator;;;;;;;;;;;4055143907866
+Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 1,3 A;WAGO.787-1002;Wago;787-1002;;Wago;1;pcs;;;;787-1002;Voltage source and generator;;;;;;;;;;;4050821298229
+Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 2,5 A, DC-OK LED;WAGO.787-1212;Wago;787-1212;;Wago;1;pcs;;;;787-1212;Voltage source and generator;;;;;;;;;;;4055143908016
+Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 4 A;WAGO.787-1022;Wago;787-1022;;Wago;1;pcs;;;;787-1022;Voltage source and generator;;;;;;;;;;;4050821297581
+Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 4,2 A, DC-OK LED;WAGO.787-1216;Wago;787-1216;;Wago;1;pcs;;;;787-1216;Voltage source and generator;;;;;;;;;;;4055143907804
+Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 6 A, DC-OK LED;WAGO.787-1226;Wago;787-1226;;Wago;1;pcs;;;;787-1226;Voltage source and generator;;;;;;;;;;;4055143415040
+Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 5 V, Ausgangsstrom 5,5 A, DC-OK-Signal;WAGO.787-1020;Wago;787-1020;;Wago;1;pcs;;;;787-1020;Voltage source and generator;;;;;;;;;;;4055143098816
+Primär getaktete Stromversorgung, Eco, 1-phase, Ausgangsspannung DC 12 V, Ausgangsstrom 2 A, DC-OK LED;WAGO.787-1701;Wago;787-1701;;Wago;1;pcs;;;;787-1701;Voltage source and generator;;;;;;;;;;;4055143656023
+Primär getaktete Stromversorgung, Eco, 1-phase, Ausgangsspannung DC 12 V, Ausgangsstrom 4 A, DC-OK LED;WAGO.787-1711;Wago;787-1711;;Wago;1;pcs;;;;787-1711;Voltage source and generator;;;;;;;;;;;4055143656030
+Primär getaktete Stromversorgung, Eco, 1-phase, Ausgangsspannung DC 12 V, Ausgangsstrom 8 A, DC-OK LED;WAGO.787-1721;Wago;787-1721;;Wago;1;pcs;;;;787-1721;Voltage source and generator;;;;;;;;;;;4055143656047
+Primär getaktete Stromversorgung, Eco, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 1,25 A, DC-OK LED;WAGO.787-1702;Wago;787-1702;;Wago;1;pcs;;;;787-1702;Voltage source and generator;;;;;;;;;;;4055143372459
+Primär getaktete Stromversorgung, Eco, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 10 A, DC-OK LED;WAGO.787-1732;Wago;787-1732;;Wago;1;pcs;;;;787-1732;Voltage source and generator;;;;;;;;;;;4055143375221
+Primär getaktete Stromversorgung, Eco, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 2,5 A, DC-OK LED;WAGO.787-1712;Wago;787-1712;;Wago;1;pcs;;;;787-1712;Voltage source and generator;;;;;;;;;;;4055143372466
+Primär getaktete Stromversorgung, Eco, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 5 A, DC-OK LED;WAGO.787-1722;Wago;787-1722;;Wago;1;pcs;;;;787-1722;Voltage source and generator;;;;;;;;;;;4055143372442
+Redundanzmodul, Eingangsspannung 2 x DC 24 V, Eingangsstrom 2 x 20 A, Ausgangsspannung DC 24 V, Ausgangsstrom 40 A, kommunikationsfähig, 10,00 mm²;WAGO.787-885;Wago;787-885;;Wago;1;pcs;;;;787-885;Voltage source and generator;;;;;;;;;;;4045454909802
+Redundanzmodul, Eingangsspannung 2 x DC 24 V, Eingangsstrom 2 x 20 A, Ausgangsspannung DC 24 V, Ausgangsstrom 40 A;WAGO.787-1685;Wago;787-1685;;Wago;1;pcs;;;;787-1685;Voltage source and generator;;;;;;;;;;;4055143534529
+Redundanzmodul, Eingangsspannung 2 x DC 48 V, Eingangsstrom 2 x 20 A, Ausgangsspannung DC 48 V, Ausgangsstrom 40 A, kommunikationsfähig, 10,00 mm²;WAGO.787-886;Wago;787-886;;Wago;1;pcs;;;;787-886;Voltage source and generator;;;;;;;;;;;4050821262725
+Redundanzmodul, Eingangsspannung 2 x DC 9 … 54 V, Eingangsstrom 2 x 12,5 A, Ausgangsspannung DC 9 … 54 V, Ausgangsstrom 25 A;WAGO.787-783;Wago;787-783;;Wago;1;pcs;;;;787-783;Voltage source and generator;;;;;;;;;;;4055143036290
+Redundanzmodul, Eingangsspannung 2 x DC 9 … 54 V, Eingangsstrom 2 x 40 A, Ausgangsspannung DC 9 … 54 V, Ausgangsstrom 76 A;WAGO.787-785;Wago;787-785;;Wago;1;pcs;;;;787-785;Voltage source and generator;;;;;;;;;;;4055143036306
+Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 18 V, Ausgangsstrom 1,25 A, DC-OK LED;WAGO.787-2857;Wago;787-2857;;Wago;1;pcs;;;;787-2857;Voltage source and generator;;;;;;;;;;;4066966241730
+Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 1,25 A;WAGO.787-2850;Wago;787-2850;;Wago;1;pcs;;;;787-2850;Voltage source and generator;;;;;;;;;;;4066966307894
+Stromversorgung, Eco 2, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 2,5 A, DC-OK LED;WAGO.2687-2143;Wago;2687-2143;;Wago;1;pcs;;;;2687-2143;Voltage source and generator;;;;;;;;;;;4066966480061
+Stromversorgung, Eco, 3-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 20 A, DC-OK-Kontakt;WAGO.787-2742;Wago;787-2742;;Wago;1;pcs;;;;787-2742;Voltage source and generator;;;;;;;;;;;4055143588973
+Stromversorgung, Eco, 3-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 40 A, DC-OK-Kontakt;WAGO.787-2744;Wago;787-2744;;Wago;1;pcs;;;;787-2744;Voltage source and generator;;;;;;;;;;;4055143588980
+Stromversorgung, Pro 2, 1-phase, Ausgangsspannung DC 12 V, Ausgangsstrom 10 A, TopBoost + PowerBoost, kommunikationsfähig;WAGO.2787-2134;Wago;2787-2134;;Wago;1;pcs;;;;2787-2134;Voltage source and generator;;;;;;;;;;;4066966121322
+Stromversorgung, Pro 2, 1-phase, Ausgangsspannung DC 12 V, Ausgangsstrom 15 A, TopBoost + PowerBoost, kommunikationsfähig;WAGO.2787-2135;Wago;2787-2135;;Wago;1;pcs;;;;2787-2135;Voltage source and generator;;;;;;;;;;;4066966121377
+Stromversorgung, Pro 2, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 40 A, TopBoost + PowerBoost, kommunikationsfähig, Eingangsnennspannung AC 200 … 240 V;WAGO.2787-2448;Wago;2787-2448;;Wago;1;pcs;;;;2787-2448;Voltage source and generator;;;;;;;;;;;4055143878296
+Stromversorgung, Pro 2, 1-phase, Ausgangsspannung DC 48 V, Ausgangsstrom 10 A, TopBoost + PowerBoost, kommunikationsfähig;WAGO.2787-2157;Wago;2787-2157;;Wago;1;pcs;;;;2787-2157;Voltage source and generator;;;;;;;;;;;4066966121391
+Stromversorgung, Pro 2, 1-phase, Ausgangsspannung DC 48 V, Ausgangsstrom 2,5 A, TopBoost + PowerBoost, kommunikationsfähig;WAGO.2787-2154;Wago;2787-2154;;Wago;1;pcs;;;;2787-2154;Voltage source and generator;;;;;;;;;;;4066966121384
+Stromversorgung, Pro 2, 3-phase, Ausgangsspannung DC 48 V, Ausgangsstrom 10 A, TopBoost + PowerBoost, kommunikationsfähig;WAGO.2787-2357;Wago;2787-2357;;Wago;1;pcs;;;;2787-2357;Voltage source and generator;;;;;;;;;;;4066966155877
+Stromversorgung, Pro 2, 3-phase, Ausgangsspannung DC 48 V, Ausgangsstrom 20 A, TopBoost + PowerBoost, kommunikationsfähig;WAGO.2787-2358;Wago;2787-2358;;Wago;1;pcs;;;;2787-2358;Voltage source and generator;;;;;;;;;;;4066966155891
+Transformatorstromversorgung, Eingangsspannung AC 230 V, Ausgangsspannung AC 12- 24 V, Ausgangsleistung 40 VA;WAGO.787-974;Wago;787-974;;Wago;1;pcs;;;;787-974;Voltage source and generator;;;;;;;;;;;4055143487382
+Transformatorstromversorgung, Eingangsspannung AC 230 V, Ausgangsspannung AC 12- 24 V, Ausgangsleistung 63 VA;WAGO.787-976;Wago;787-976;;Wago;1;pcs;;;;787-976;Voltage source and generator;;;;;;;;;;;4055143487399
 Weidmüller PRO TOP1 120W 24V 5A Power supply 1-phase;WDM.2466870000;Weidmüller;2466870000;;;1;pcs;Power supply;;;PRO TOP1 120W 24V 5A;Voltage source and generator;24V DC;5A;;;35;130;125;;;;4050118481457
 Weidmüller PRO TOP1 240W 24V 10A Power supply 1-phase;WDM.2466880000;Weidmüller;2466880000;;;1;pcs;Power supply;;;PRO TOP1 240W 24V 10A;Voltage source and generator;24V DC;10A;;;39;130;125;;;;4050118481464
 Weidmüller PRO TOP1 480W 24V 20A Power supply 1-phase;WDM.2466890000;Weidmüller;2466890000;;;1;pcs;Power supply;;;PRO TOP1 480W 24V 20A;Voltage source and generator;24V DC;20A;;;68;130;125;;;;4050118481471
@@ -4825,10 +5521,224 @@ Siemens SIMATIC S7-1500 DQ 16x24VDC/0,5A HF Digitalausgabemodul;SIE.6ES7522-1BH0
 Siemens SIMATIC S7-1500 DQ 32x24VDC/0,5A HF Digitalausgabemodul;SIE.6ES7522-1BL01-0AB0;Siemens;6ES7522-1BL01-0AB0;;;1;pcs;PLC output module;;;DQ 32x24VDC/0.5A HF;PLC;24V DC;;;;35;147;129;;;;4047623405924
 Siemens SIMATIC S7-1500 AI 8xU/I/RTD/TC ST Analogeingabemodul;SIE.6ES7531-7KF00-0AB0;Siemens;6ES7531-7KF00-0AB0;;;1;pcs;PLC analog module;;;AI 8xU/I/RTD/TC ST;PLC;24V DC;;;;35;147;129;;;;4025515079514
 TRENDnet TI-G80 Unmanaged Industrial Ethernet Switch 8x Gigabit RJ45, IP50, -40...+75 °C, 12-56 V DC, 143x104x36mm;TRENDNET.TI-G80;TRENDnet;TI-G80;;;1;pcs;Ethernet switch;DIN-Rail, redundante Stromversorgung, Alarmrelais 1 A 24 V DC, max. 3,36 W bei 48 V DC, 528 g;;TI-G80;PLC;12-56V DC;;;;104;143;36;;;;
+Basic Controller 100, 2 x ETHERNET, ECO;WAGO.750-8000;Wago;750-8000;;Wago;1;pcs;;;;750-8000;PLC;;;;;;;;;;;4066966361636
+Basic Controller 100, 2 x ETHERNET;WAGO.750-8001;Wago;750-8001;;Wago;1;pcs;;;;750-8001;PLC;;;;;;;;;;;4066966361902
+Controller CANopen, 128/64 KB Programm/RAM, D-Sub;WAGO.750-838;Wago;750-838;;Wago;1;pcs;;;;750-838;PLC;;;;;;;;;;;4045454527136
+Controller CANopen, 128/64 KB Programm/RAM, MCS;WAGO.750-837;Wago;750-837;;Wago;1;pcs;;;;750-837;PLC;;;;;;;;;;;4045454527105
+Controller ETHERNET, 1. Generation, ECO;WAGO.750-843;Wago;750-843;;Wago;1;pcs;;;;750-843;PLC;;;;;;;;;;;4045454897888
+Controller ETHERNET, 1. Generation;WAGO.750-842;Wago;750-842;;Wago;1;pcs;;;;750-842;PLC;;;;;;;;;;;4045454527198
+Controller ETHERNET, 3. Generation, Medienredundanz;WAGO.750-882;Wago;750-882;;Wago;1;pcs;;;;750-882;PLC;;;;;;;;;;;4050821174929
+Controller ETHERNET, 3. Generation, SD Card Slot, Medienredundanz;WAGO.750-885;Wago;750-885;;Wago;1;pcs;;;;750-885;PLC;;;;;;;;;;;4050821572206
+Controller ETHERNET, 3. Generation, SD Card Slot;WAGO.750-880;Wago;750-880;;Wago;1;pcs;;;;750-880;PLC;;;;;;;;;;;4050821134053
+Controller ETHERNET, 3. Generation;WAGO.750-881;Wago;750-881;;Wago;1;pcs;;;;750-881;PLC;;;;;;;;;;;4050821086826
+Controller EtherNet/IP, 4. Generation, 2 x ETHERNET, ECO;WAGO.750-823;Wago;750-823;;Wago;1;pcs;;;;750-823;PLC;;;;;;;;;;;4055143889094
+Controller EtherNet/IP, 4. Generation, 2 x ETHERNET, SD-Karten-Steckplatz;WAGO.750-893;Wago;750-893;;Wago;1;pcs;;;;750-893;PLC;;;;;;;;;;;4055143889179
+Controller KNX IP;WAGO.750-889;Wago;750-889;;Wago;1;pcs;;;;750-889;PLC;;;;;;;;;;;4055143093330
+Controller Modbus TCP, 4. Generation, 2 x ETHERNET, ECO;WAGO.750-862;Wago;750-862;;Wago;1;pcs;;;;750-862;PLC;;;;;;;;;;;4055143821308
+Controller Modbus TCP, 4. Generation, 2 x ETHERNET, SD-Karten-Steckplatz;WAGO.750-890;Wago;750-890;;Wago;1;pcs;;;;750-890;PLC;;;;;;;;;;;4055143821407
+Controller Modbus TCP, 4. Generation, 2 x ETHERNET;WAGO.750-891;Wago;750-891;;Wago;1;pcs;;;;750-891;PLC;;;;;;;;;;;4055143821513
+Controller PFC100, 2 x ETHERNET, ECO;WAGO.750-8100;Wago;750-8100;;Wago;1;pcs;;;;750-8100;PLC;;;;;;;;;;;4055143351805
+Controller PFC100, 2 x ETHERNET, RS-232/-485;WAGO.750-8102;Wago;750-8102;;Wago;1;pcs;;;;750-8102;PLC;;;;;;;;;;;4055143351829
+Controller PFC100, 2 x ETHERNET;WAGO.750-8101;Wago;750-8101;;Wago;1;pcs;;;;750-8101;PLC;;;;;;;;;;;4055143351843
+Controller PFC100, 2. Generation, 2 x ETHERNET, ECO;WAGO.750-8110;Wago;750-8110;;Wago;1;pcs;;;;750-8110;PLC;;;;;;;;;;;4066966459951
+Controller PFC100, 2. Generation, 2 x ETHERNET, RS-232/-485;WAGO.750-8112;Wago;750-8112;;Wago;1;pcs;;;;750-8112;PLC;;;;;;;;;;;4066966461046
+Controller PFC100, 2. Generation, 2 x ETHERNET;WAGO.750-8111;Wago;750-8111;;Wago;1;pcs;;;;750-8111;PLC;;;;;;;;;;;4066966460858
+Controller PFC200, 2 x ETHERNET, RS-232/-485, CAN, CANopen, PROFIBUS-Master;WAGO.750-8208;Wago;750-8208;;Wago;1;pcs;;;;750-8208;PLC;;;;;;;;;;;4055143554220
+Controller PFC200, 2 x ETHERNET, RS-232/-485, Mobilfunkmodul;WAGO.750-8207;Wago;750-8207;;Wago;1;pcs;;;;750-8207;PLC;;;;;;;;;;;4055143349765
+Controller PFC200, 2. Generation, 2 x ETHERNET, 2 x 100Base-FX;WAGO.750-8211;Wago;750-8211;;Wago;1;pcs;;;;750-8211;PLC;;;;;;;;;;;4066966100921
+Controller PFC200, 2. Generation, 2 x ETHERNET, CAN, CANopen;WAGO.750-8213;Wago;750-8213;;Wago;1;pcs;;;;750-8213;PLC;;;;;;;;;;;4055143759687
+Controller PFC200, 2. Generation, 2 x ETHERNET, RS-232/-485, CAN, CANopen, PROFIBUS-Slave;WAGO.750-8216;Wago;750-8216;;Wago;1;pcs;;;;750-8216;PLC;;;;;;;;;;;4055143759809
+Controller PFC200, 2. Generation, 2 x ETHERNET, RS-232/-485, CAN, CANopen;WAGO.750-8214;Wago;750-8214;;Wago;1;pcs;;;;750-8214;PLC;;;;;;;;;;;4055143759762
+Controller PFC200, 2. Generation, 2 x ETHERNET, RS-232/-485, Mobilfunkmodul 4G, EU-Variante;WAGO.750-8217;Wago;750-8217;;Wago;1;pcs;;;;750-8217;PLC;;;;;;;;;;;4055143984324
+Controller PFC200, 2. Generation, 4 x ETHERNET, CAN, CANopen, USB-A;WAGO.750-8215;Wago;750-8215;;Wago;1;pcs;;;;750-8215;PLC;;;;;;;;;;;4055143852883
+Controller PFC300, 2 x ETHERNET, RS-485;WAGO.750-8302;Wago;750-8302;;Wago;1;pcs;;;;750-8302;PLC;;;;;;;;;;;4066966650594
+Controller PROFIBUS-Slave;WAGO.750-833;Wago;750-833;;Wago;1;pcs;;;;750-833;PLC;;;;;;;;;;;4045454527075
+Edge Computer, 2 x ETHERNET, 4 x USB, HDMI, DP, 4GB RAM, 64GB FLASH;WAGO.752-9400;Wago;752-9400;;Wago;1;pcs;;;;752-9400;PLC;;;;;;;;;;;4066966429251
+Edge Computer, 2 x ETHERNET, 4 x USB, HDMI, DP, 8GB RAM, 64GB FLASH;WAGO.752-9401;Wago;752-9401;;Wago;1;pcs;;;;752-9401;PLC;;;;;;;;;;;4066966108262
+Edge Computer, 4 x ETHERNET, 4 x USB, HDMI, DP, 16GB RAM, 256GB FLASH;WAGO.752-9800;Wago;752-9800;;Wago;1;pcs;;;;752-9800;PLC;;;;;;;;;;;4066966169584
+Edge Controller 400, 3 x ETHERNET, ctrlX OS;WAGO.752-8400;Wago;752-8400;;Wago;1;pcs;;;;752-8400;PLC;;;;;;;;;;;4066966463057
+Industrial-ECO-Switch, 8 Ports 1000Base-T, black;WAGO.852-1112;Wago;852-1112;;Wago;1;pcs;;;;852-1112;PLC;;;;;;;;;;;4055143500180
+Industrial-Managed-Switch, 6-Port 1000BASE-T, 2-Slot 1000BASE-SX/LX, MAC Security;WAGO.852-1328;Wago;852-1328;;Wago;1;pcs;;;;852-1328;PLC;;;;;;;;;;;4055143978415
+Industrial-Managed-Switch, 8 Ports 1000Base-T, MAC Security;WAGO.852-1322;Wago;852-1322;;Wago;1;pcs;;;;852-1322;PLC;;;;;;;;;;;4055143978163
+Industrial-Switch, 16 Ports 1000Base-T, Erweiterter Temperaturbereich, metallisch black;WAGO.852-1106;Wago;852-1106;;Wago;1;pcs;;;;852-1106;PLC;;;;;;;;;;;4055143604659
+Industrial-Switch, 5 Ports 100Base-TX, black;WAGO.852-101;Wago;852-101;;Wago;1;pcs;;;;852-101;PLC;;;;;;;;;;;4045454665937
+Industrial-Switch, 8 Ports 100Base-TX, 2 Slots 100Base-FX, black;WAGO.852-103;Wago;852-103;;Wago;1;pcs;;;;852-103;PLC;;;;;;;;;;;4045454665951
+Industrial-Switch, 8 Ports 100Base-TX, black;WAGO.852-102;Wago;852-102;;Wago;1;pcs;;;;852-102;PLC;;;;;;;;;;;4045454665944
+Lean-Managed-Switch, 16 Ports 1000Base-T;WAGO.852-1816;Wago;852-1816;;Wago;1;pcs;;;;852-1816;PLC;;;;;;;;;;;4066966072969
+Lean-Managed-Switch, 8 Ports 1000Base-T, 2-Slot 1000BASE-SX/LX;WAGO.852-1813;Wago;852-1813;;Wago;1;pcs;;;;852-1813;PLC;;;;;;;;;;;4066966072983
+Lean-Managed-Switch, 8 Ports 1000Base-T;WAGO.852-1812;Wago;852-1812;;Wago;1;pcs;;;;852-1812;PLC;;;;;;;;;;;4066966073003
 WAGO 852-111 Industrial ECO Switch 5-Port 100BASE-TX;WAGO.852-111;Wago;852-111;;;1;pcs;Ethernet switch;;;852-111;PLC;24V DC;;;;23.4;73.8;109.2;;;;4045454847593
 WAGO 852-112 Industrial ECO Switch 8-Port 100BASE-TX;WAGO.852-112;Wago;852-112;;;1;pcs;Ethernet switch;;;852-112;PLC;24V DC;;;;109.2;73.8;24;;;;4045454847586
 WAGO 852-1102 Industrial Switch 8-Port 1000BASE-T Gigabit;WAGO.852-1102;Wago;852-1102;;;1;pcs;Ethernet switch;;;852-1102;PLC;24V DC;;;;50;116;105;;;;4055143500173
 WAGO 852-1305 Industrial Managed Switch 8x Gigabit RJ45 + 4x SFP;WAGO.852-1305;Wago;852-1305;;;1;pcs;Ethernet switch;;;852-1305;PLC;24V DC;;;;50;162;120;;;;4055143327169
+1-Kanal-Digitaleingang, NAMUR, Eigensicher;WAGO.750-435;Wago;750-435;;Wago;1;pcs;;;;750-435;PLC;;;;;;;;;;;4045454725532
+1-Kanal-Relaisausgang, AC 250 V, 16 A, Potentialfrei, 1 NO;WAGO.750-523;Wago;750-523;;Wago;1;pcs;;;;750-523;PLC;;;;;;;;;;;4045454495428
+16-Kanal-Digitalausgang, DC 24 V, 0,5 A, Flachbandkabel;WAGO.750-1500;Wago;750-1500;;Wago;1;pcs;;;;750-1500;PLC;;;;;;;;;;;4045454898267
+16-Kanal-Digitalausgang, DC 24 V, 0,5 A, Negativschaltend, Flachbandkabel;WAGO.750-1501;Wago;750-1501;;Wago;1;pcs;;;;750-1501;PLC;;;;;;;;;;;4045454898274
+16-Kanal-Digitalausgang, DC 24 V, 0,5 A, Negativschaltend;WAGO.750-1505;Wago;750-1505;;Wago;1;pcs;;;;750-1505;PLC;;;;;;;;;;;4045454905552
+16-Kanal-Digitaleingang, DC 24 V, 0,2 ms;WAGO.750-1406;Wago;750-1406;;Wago;1;pcs;;;;750-1406;PLC;;;;;;;;;;;4050821107958
+16-Kanal-Digitaleingang, DC 24 V, 3 ms, Flachbandkabel;WAGO.750-1400;Wago;750-1400;;Wago;1;pcs;;;;750-1400;PLC;;;;;;;;;;;4045454880590
+16-Kanal-Digitaleingang, DC 24 V, 3 ms, Negativschaltend, Flachbandkabel;WAGO.750-1402;Wago;750-1402;;Wago;1;pcs;;;;750-1402;PLC;;;;;;;;;;;4045454898250
+16-Kanal-Digitaleingang, DC 24 V, 3 ms, Negativschaltend;WAGO.750-1407;Wago;750-1407;;Wago;1;pcs;;;;750-1407;PLC;;;;;;;;;;;4045454905583
+2 Pulsweitenausgänge, DC 24 V, 0,1 A, 250 Hz;WAGO.750-511;Wago;750-511;;Wago;1;pcs;;;;750-511;PLC;;;;;;;;;;;4045454831585
+2 Pulsweitenausgänge, DC 24 V, 0,1 A, 250 Hz;WAGO.753-511;Wago;753-511;;Wago;1;pcs;;;;753-511;PLC;;;;;;;;;;;4044918817394
+2-Kanal-Analogausgang, 0 … 20 mA;WAGO.750-552;Wago;750-552;;Wago;1;pcs;;;;750-552;PLC;;;;;;;;;;;4045454393601
+2-Kanal-Analogausgang, 0 … 20 mA;WAGO.753-552;Wago;753-552;;Wago;1;pcs;;;;753-552;PLC;;;;;;;;;;;4045454394585
+2-Kanal-Analogausgang, 4 … 20 mA;WAGO.750-554;Wago;750-554;;Wago;1;pcs;;;;750-554;PLC;;;;;;;;;;;4045454393663
+2-Kanal-Analogausgang, 4 … 20 mA;WAGO.753-554;Wago;753-554;;Wago;1;pcs;;;;753-554;PLC;;;;;;;;;;;4045454394592
+2-Kanal-Analogeingang, 0 … 20 mA, Differenzeingang;WAGO.750-452;Wago;750-452;;Wago;1;pcs;;;;750-452;PLC;;;;;;;;;;;4045454484040
+2-Kanal-Analogeingang, 0 … 20 mA, Differenzeingang;WAGO.753-452;Wago;753-452;;Wago;1;pcs;;;;753-452;PLC;;;;;;;;;;;4045454484118
+2-Kanal-Analogeingang, 0 … 20 mA, Single-Ended, 16 Bit;WAGO.750-472;Wago;750-472;;Wago;1;pcs;;;;750-472;PLC;;;;;;;;;;;4045454393250
+2-Kanal-Analogeingang, 0 … 20 mA, Single-Ended, 16 Bit;WAGO.753-472;Wago;753-472;;Wago;1;pcs;;;;753-472;PLC;;;;;;;;;;;4045454394516
+2-Kanal-Analogeingang, 4 … 20 mA, Differenzeingang;WAGO.750-454;Wago;750-454;;Wago;1;pcs;;;;750-454;PLC;;;;;;;;;;;4045454483098
+2-Kanal-Analogeingang, 4 … 20 mA, Differenzeingang;WAGO.753-454;Wago;753-454;;Wago;1;pcs;;;;753-454;PLC;;;;;;;;;;;4045454483289
+2-Kanal-Analogeingang, 4 … 20 mA, Single-Ended, 16 Bit;WAGO.750-474;Wago;750-474;;Wago;1;pcs;;;;750-474;PLC;;;;;;;;;;;4045454393281
+2-Kanal-Analogeingang, 4 … 20 mA, Single-Ended, 16 Bit;WAGO.753-474;Wago;753-474;;Wago;1;pcs;;;;753-474;PLC;;;;;;;;;;;4045454394523
+2-Kanal-Analogeingang, AC/DC 0 … 1 A, Differenzeingang;WAGO.750-475;Wago;750-475;;Wago;1;pcs;;;;750-475;PLC;;;;;;;;;;;4045454439620
+2-Kanal-Analogeingang, DC 0 … 30 V, Differenzeingang;WAGO.750-483;Wago;750-483;;Wago;1;pcs;;;;750-483;PLC;;;;;;;;;;;4045454478384
+2-Kanal-Analogeingang, Thermoelement K, Diagnose;WAGO.750-469;Wago;750-469;;Wago;1;pcs;;;;750-469;PLC;;;;;;;;;;;4045454393083
+2-Kanal-Digitalausgang, AC 230 V, 0,3 A, Solid State;WAGO.750-509;Wago;750-509;;Wago;1;pcs;;;;750-509;PLC;;;;;;;;;;;4045454393403
+2-Kanal-Digitalausgang, AC 230 V, 0,3 A, Solid State;WAGO.753-509;Wago;753-509;;Wago;1;pcs;;;;753-509;PLC;;;;;;;;;;;4045454394554
+2-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.750-501;Wago;750-501;;Wago;1;pcs;;;;750-501;PLC;;;;;;;;;;;4045454573171
+2-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.753-501;Wago;753-501;;Wago;1;pcs;;;;753-501;PLC;;;;;;;;;;;4045454802615
+2-Kanal-Digitalausgang, DC 24 V, 2,0 A;WAGO.750-502;Wago;750-502;;Wago;1;pcs;;;;750-502;PLC;;;;;;;;;;;4045454586652
+2-Kanal-Digitalausgang, DC 24 V, Eigensicher;WAGO.750-535;Wago;750-535;;Wago;1;pcs;;;;750-535;PLC;;;;;;;;;;;4045454725563
+2-Kanal-Digitaleingang, AC 230 V;WAGO.750-405;Wago;750-405;;Wago;1;pcs;;;;750-405;PLC;;;;;;;;;;;4045454392703
+2-Kanal-Digitaleingang, DC 24 V, 0,2 ms, Nährungsinitiator;WAGO.750-411;Wago;750-411;;Wago;1;pcs;;;;750-411;PLC;;;;;;;;;;;4045454392789
+2-Kanal-Digitaleingang, DC 24 V, 0,2 ms;WAGO.750-401;Wago;750-401;;Wago;1;pcs;;;;750-401;PLC;;;;;;;;;;;4045454392574
+2-Kanal-Digitaleingang, DC 24 V, 0,2 ms;WAGO.753-401;Wago;753-401;;Wago;1;pcs;;;;753-401;PLC;;;;;;;;;;;4045454394363
+2-Kanal-Digitaleingang, DC 24 V, 3 ms, Nährungsinitiator;WAGO.750-410;Wago;750-410;;Wago;1;pcs;;;;750-410;PLC;;;;;;;;;;;4045454493943
+2-Kanal-Digitaleingang, DC 24 V, 3 ms;WAGO.750-400;Wago;750-400;;Wago;1;pcs;;;;750-400;PLC;;;;;;;;;;;4045454424251
+2-Kanal-Digitaleingang, DC 24 V, 3 ms;WAGO.753-400;Wago;753-400;;Wago;1;pcs;;;;753-400;PLC;;;;;;;;;;;4045454424312
+2-Kanal-Digitaleingang, NAMUR, Eigensicher;WAGO.750-438;Wago;750-438;;Wago;1;pcs;;;;750-438;PLC;;;;;;;;;;;4045454725525
+2-Kanal-Relaisausgang, AC 125 V, 0,5 A, Potentialfrei, 2 CO;WAGO.750-514;Wago;750-514;;Wago;1;pcs;;;;750-514;PLC;;;;;;;;;;;4045454393489
+2-Kanal-Relaisausgang, AC 250 V, 1 A, Potentialfrei, 2 CO;WAGO.750-517;Wago;750-517;;Wago;1;pcs;;;;750-517;PLC;;;;;;;;;;;4045454393519
+2-Kanal-Relaisausgang, AC 250 V, 1 A, Potentialfrei, 2 CO;WAGO.753-517;Wago;753-517;;Wago;1;pcs;;;;753-517;PLC;;;;;;;;;;;4045454394561
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, 2 NO;WAGO.750-512;Wago;750-512;;Wago;1;pcs;;;;750-512;PLC;;;;;;;;;;;4045454428938
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, 2 NO;WAGO.753-512;Wago;753-512;;Wago;1;pcs;;;;753-512;PLC;;;;;;;;;;;4045454429249
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 NO;WAGO.750-513;Wago;750-513;;Wago;1;pcs;;;;750-513;PLC;;;;;;;;;;;4045454393434
+2-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 2 NO;WAGO.753-513;Wago;753-513;;Wago;1;pcs;;;;753-513;PLC;;;;;;;;;;;4050821404354
+2/4-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-464;Wago;750-464;;Wago;1;pcs;;;;750-464;PLC;;;;;;;;;;;4045454976927
+3-Phasen-Leistungsmessung, AC 480 V 1 A;WAGO.750-493;Wago;750-493;;Wago;1;pcs;;;;750-493;PLC;;;;;;;;;;;4055143374385
+3-Phasen-Leistungsmessung, AC 480 V 1 A;WAGO.750-494;Wago;750-494;;Wago;1;pcs;;;;750-494;PLC;;;;;;;;;;;4050821548232
+3-Phasen-Leistungsmessung, AC 690 V 1 A;WAGO.750-495;Wago;750-495;;Wago;1;pcs;;;;750-495;PLC;;;;;;;;;;;4050821548256
+4 Pulsweitenausgänge, DC 24 V, 0,2 A, 20 kHz, Einstellbar;WAGO.750-677;Wago;750-677;;Wago;1;pcs;;;;750-677;PLC;;;;;;;;;;;4066966237146
+4-Kanal-Analogausgang, 0 … 20 mA;WAGO.750-553;Wago;750-553;;Wago;1;pcs;;;;750-553;PLC;;;;;;;;;;;4045454668570
+4-Kanal-Analogausgang, 0 … 20 mA;WAGO.753-553;Wago;753-553;;Wago;1;pcs;;;;753-553;PLC;;;;;;;;;;;4045454668587
+4-Kanal-Analogausgang, 4 … 20 mA;WAGO.753-555;Wago;753-555;;Wago;1;pcs;;;;753-555;PLC;;;;;;;;;;;4045454643096
+4-Kanal-Analogausgang, DC 0 … 10 V;WAGO.750-559;Wago;750-559;;Wago;1;pcs;;;;750-559;PLC;;;;;;;;;;;4045454490447
+4-Kanal-Analogausgang, DC 0 … 10 V;WAGO.753-559;Wago;753-559;;Wago;1;pcs;;;;753-559;PLC;;;;;;;;;;;4045454490546
+4-Kanal-Analogausgang, DC ±10 V;WAGO.750-557;Wago;750-557;;Wago;1;pcs;;;;750-557;PLC;;;;;;;;;;;4045454475437
+4-Kanal-Analogausgang, DC ±10 V;WAGO.753-557;Wago;753-557;;Wago;1;pcs;;;;753-557;PLC;;;;;;;;;;;4045454475468
+4-Kanal-Analogausgang, Spannung / Strom;WAGO.750-564;Wago;750-564;;Wago;1;pcs;;;;750-564;PLC;;;;;;;;;;;4055143933223
+4-Kanal-Analogeingang, 0 … 20 mA, Single-Ended;WAGO.750-453;Wago;750-453;;Wago;1;pcs;;;;750-453;PLC;;;;;;;;;;;4045454481902
+4-Kanal-Analogeingang, DC 0 … 10 V, Single-Ended;WAGO.750-459;Wago;750-459;;Wago;1;pcs;;;;750-459;PLC;;;;;;;;;;;4045454471507
+4-Kanal-Analogeingang, DC 0 … 10 V, Single-Ended;WAGO.750-468;Wago;750-468;;Wago;1;pcs;;;;750-468;PLC;;;;;;;;;;;4045454393045
+4-Kanal-Analogeingang, DC ±10 V, Single-Ended;WAGO.750-457;Wago;750-457;;Wago;1;pcs;;;;750-457;PLC;;;;;;;;;;;4045454485375
+4-Kanal-Analogeingang, Für Widerstandssensoren Pt100-/RTD;WAGO.750-460;Wago;750-460;;Wago;1;pcs;;;;750-460;PLC;;;;;;;;;;;4045454848927
+4-Kanal-Analogeingang, Spannung / Strom, Differenzeingang, 16 Bit, Diagnose;WAGO.750-471;Wago;750-471;;Wago;1;pcs;;;;750-471;PLC;;;;;;;;;;;4055143764520
+4-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-450;Wago;750-450;;Wago;1;pcs;;;;750-450;PLC;;;;;;;;;;;4017332448635
+4-Kanal-Analogeingang, Widerstandssensoren/Thermoelemente/Widerstandsbrücken (DMS), 16 Bit, Diagnose, Eigensicher;WAGO.750-489;Wago;750-489;;Wago;1;pcs;;;;750-489;PLC;;;;;;;;;;;4055143948029
+4-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.750-504;Wago;750-504;;Wago;1;pcs;;;;750-504;PLC;;;;;;;;;;;4045454582326
+4-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.753-504;Wago;753-504;;Wago;1;pcs;;;;753-504;PLC;;;;;;;;;;;4045454582364
+4-Kanal-Digitaleingang, DC 24 V, 0,2 ms, 2-Leiter-connection;WAGO.750-433;Wago;750-433;;Wago;1;pcs;;;;750-433;PLC;;;;;;;;;;;4045454466183
+4-Kanal-Digitaleingang, DC 24 V, 0,2 ms, 2-Leiter-connection;WAGO.753-433;Wago;753-433;;Wago;1;pcs;;;;753-433;PLC;;;;;;;;;;;4045454485450
+4-Kanal-Digitaleingang, DC 24 V, 0,2 ms, 3-Leiter-connection;WAGO.750-1421;Wago;750-1421;;Wago;1;pcs;;;;750-1421;PLC;;;;;;;;;;;4050821085607
+4-Kanal-Digitaleingang, DC 24 V, 0,2 ms, Negativschaltend, 3-Leiter-connection;WAGO.750-1423;Wago;750-1423;;Wago;1;pcs;;;;750-1423;PLC;;;;;;;;;;;4050821131403
+4-Kanal-Digitaleingang, DC 24 V, 0,2 ms;WAGO.750-403;Wago;750-403;;Wago;1;pcs;;;;750-403;PLC;;;;;;;;;;;4045454424732
+4-Kanal-Digitaleingang, DC 24 V, 0,2 ms;WAGO.753-403;Wago;753-403;;Wago;1;pcs;;;;753-403;PLC;;;;;;;;;;;4045454424756
+4-Kanal-Digitaleingang, DC 24 V, 3 ms, 2-Leiter-connection;WAGO.750-432;Wago;750-432;;Wago;1;pcs;;;;750-432;PLC;;;;;;;;;;;4045454476151
+4-Kanal-Digitaleingang, DC 24 V, 3 ms, 2-Leiter-connection;WAGO.753-432;Wago;753-432;;Wago;1;pcs;;;;753-432;PLC;;;;;;;;;;;4045454495633
+4-Kanal-Digitaleingang, DC 24 V, 3 ms, 3-Leiter-connection;WAGO.750-1420;Wago;750-1420;;Wago;1;pcs;;;;750-1420;PLC;;;;;;;;;;;4050821085614
+4-Kanal-Digitaleingang, DC 24 V, 3 ms, Negativschaltend, 3-Leiter-connection;WAGO.750-1422;Wago;750-1422;;Wago;1;pcs;;;;750-1422;PLC;;;;;;;;;;;4050821085591
+4-Kanal-Digitaleingang, DC 24 V, 3 ms;WAGO.750-402;Wago;750-402;;Wago;1;pcs;;;;750-402;PLC;;;;;;;;;;;4045454392598
+4-Kanal-Digitaleingang, DC 24 V, 3 ms;WAGO.753-402;Wago;753-402;;Wago;1;pcs;;;;753-402;PLC;;;;;;;;;;;4045454394370
+4-Kanal-Relaisausgang, AC 250 V, 2,0 A, Potentialfrei, 4 NO;WAGO.750-515;Wago;750-515;;Wago;1;pcs;;;;750-515;PLC;;;;;;;;;;;4055143512831
+4-Port IO-Link-Master;WAGO.750-1657;Wago;750-1657;;Wago;1;pcs;;;;750-1657;PLC;;;;;;;;;;;4066966426274
+8-Kanal-Analogausgang, DC 0 … 10 V/±10 V;WAGO.750-597;Wago;750-597;;Wago;1;pcs;;;;750-597;PLC;;;;;;;;;;;4055143432146
+8-Kanal-Analogeingang, 0/4 … 20 mA, Single-Ended;WAGO.750-496;Wago;750-496;;Wago;1;pcs;;;;750-496;PLC;;;;;;;;;;;4055143350365
+8-Kanal-Analogeingang, DC 0 … 10 V/±10 V, Single-Ended;WAGO.750-497;Wago;750-497;;Wago;1;pcs;;;;750-497;PLC;;;;;;;;;;;4055143350389
+8-Kanal-Analogeingang, Thermoelement, Einstellbar;WAGO.750-498;Wago;750-498;;Wago;1;pcs;;;;750-498;PLC;;;;;;;;;;;4055143944380
+8-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-451;Wago;750-451;;Wago;1;pcs;;;;750-451;PLC;;;;;;;;;;;4017332258388
+8-Kanal-Digitalausgang, DC 12 V, 1 A;WAGO.750-534;Wago;750-534;;Wago;1;pcs;;;;750-534;PLC;;;;;;;;;;;4045454754549
+8-Kanal-Digitalausgang, DC 24 V, 0,5 A, 2-Leiter-connection;WAGO.750-1515;Wago;750-1515;;Wago;1;pcs;;;;750-1515;PLC;;;;;;;;;;;4050821085584
+8-Kanal-Digitalausgang, DC 24 V, 0,5 A, Diagnose;WAGO.750-537;Wago;750-537;;Wago;1;pcs;;;;750-537;PLC;;;;;;;;;;;4045454431853
+8-Kanal-Digitalausgang, DC 24 V, 0,5 A, Negativschaltend, 2-Leiter-connection;WAGO.750-1516;Wago;750-1516;;Wago;1;pcs;;;;750-1516;PLC;;;;;;;;;;;4050821085652
+8-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.753-530;Wago;753-530;;Wago;1;pcs;;;;753-530;PLC;;;;;;;;;;;4045454686956
+8-Kanal-Digitalein-/-ausgang, DC 24 V, 0,5 A, Flachbandkabel;WAGO.750-1502;Wago;750-1502;;Wago;1;pcs;;;;750-1502;PLC;;;;;;;;;;;4045454898281
+8-Kanal-Digitalein-/-ausgang, DC 24 V, 0,5 A;WAGO.750-1506;Wago;750-1506;;Wago;1;pcs;;;;750-1506;PLC;;;;;;;;;;;4045454905545
+8-Kanal-Digitaleingang, DC 24 V, 0,2 ms, 2-Leiter-connection;WAGO.750-1416;Wago;750-1416;;Wago;1;pcs;;;;750-1416;PLC;;;;;;;;;;;4050821085638
+8-Kanal-Digitaleingang, DC 24 V, 0,2 ms, Negativschaltend, 2-Leiter-connection;WAGO.750-1418;Wago;750-1418;;Wago;1;pcs;;;;750-1418;PLC;;;;;;;;;;;4050821131410
+8-Kanal-Digitaleingang, DC 24 V, 0,2 ms;WAGO.750-431;Wago;750-431;;Wago;1;pcs;;;;750-431;PLC;;;;;;;;;;;4045454392857
+8-Kanal-Digitaleingang, DC 24 V, 0,2 ms;WAGO.753-431;Wago;753-431;;Wago;1;pcs;;;;753-431;PLC;;;;;;;;;;;4045454394448
+8-Kanal-Digitaleingang, DC 24 V, 3 ms, 2-Leiter-connection;WAGO.750-1415;Wago;750-1415;;Wago;1;pcs;;;;750-1415;PLC;;;;;;;;;;;4050821085621
+8-Kanal-Digitaleingang, DC 24 V, 3 ms, Negativschaltend, 2-Leiter-connection;WAGO.750-1417;Wago;750-1417;;Wago;1;pcs;;;;750-1417;PLC;;;;;;;;;;;4050821085645
+8-Kanal-Digitaleingang, DC 24 V, 3 ms;WAGO.753-430;Wago;753-430;;Wago;1;pcs;;;;753-430;PLC;;;;;;;;;;;4045454394431
+8-Kanal-Digitaleingang, DC 5/12 V, 0,2 ms;WAGO.753-434;Wago;753-434;;Wago;1;pcs;;;;753-434;PLC;;;;;;;;;;;4050821041955
+8-Kanal-Digitaleingang, NAMUR, Eigensicher;WAGO.750-439;Wago;750-439;;Wago;1;pcs;;;;750-439;PLC;;;;;;;;;;;4050821623366
+8-Kanal-Digitaleingang, PTC;WAGO.750-1425;Wago;750-1425;;Wago;1;pcs;;;;750-1425;PLC;;;;;;;;;;;4050821880745
+AS-Interface-Master;WAGO.750-655;Wago;750-655;;Wago;1;pcs;;;;750-655;PLC;;;;;;;;;;;4045454503024
+AS-Interface-Master;WAGO.753-655;Wago;753-655;;Wago;1;pcs;;;;753-655;PLC;;;;;;;;;;;4045454641054
+Binäres Platzhaltermodul;WAGO.750-622;Wago;750-622;;Wago;1;pcs;;;;750-622;PLC;;;;;;;;;;;4045454721749
+CAN-Gateway;WAGO.750-658;Wago;750-658;;Wago;1;pcs;;;;750-658;PLC;;;;;;;;;;;4050821642084
+DALI-/DSI-Master;WAGO.750-641;Wago;750-641;;Wago;1;pcs;;;;750-641;PLC;;;;;;;;;;;4045454394004
+DALI-Multi-Master-DC/DC-Converter;WAGO.753-620;Wago;753-620;;Wago;1;pcs;;;;753-620;PLC;;;;;;;;;;;4050821475729
+DALI-Multi-Master;WAGO.753-647;Wago;753-647;;Wago;1;pcs;;;;753-647;PLC;;;;;;;;;;;4050821475712
+DC-Drive-Controller, DC 24 V, 5 A;WAGO.750-636;Wago;750-636;;Wago;1;pcs;;;;750-636;PLC;;;;;;;;;;;4045454925307
+Distanzmodul;WAGO.750-616;Wago;750-616;;Wago;1;pcs;;;;750-616;PLC;;;;;;;;;;;4045454393908
+Distanzmodul;WAGO.750-621;Wago;750-621;;Wago;1;pcs;;;;750-621;PLC;;;;;;;;;;;4045454393946
+Endmodul zur Busverlängerung;WAGO.750-627;Wago;750-627;;Wago;1;pcs;;;;750-627;PLC;;;;;;;;;;;4045454901264
+Feldbuskoppler CANopen, D-Sub, ECO;WAGO.750-348;Wago;750-348;;Wago;1;pcs;;;;750-348;PLC;;;;;;;;;;;4045454395964
+Feldbuskoppler CANopen, D-Sub;WAGO.750-338;Wago;750-338;;Wago;1;pcs;;;;750-338;PLC;;;;;;;;;;;4045454526948
+Feldbuskoppler CANopen, MCS, ECO;WAGO.750-347;Wago;750-347;;Wago;1;pcs;;;;750-347;PLC;;;;;;;;;;;4045454406820
+Feldbuskoppler CANopen, MCS;WAGO.750-337;Wago;750-337;;Wago;1;pcs;;;;750-337;PLC;;;;;;;;;;;4045454526900
+Feldbuskoppler ETHERNET, 1. Generation;WAGO.750-342;Wago;750-342;;Wago;1;pcs;;;;750-342;PLC;;;;;;;;;;;4045454527006
+Feldbuskoppler EtherCAT;WAGO.750-354;Wago;750-354;;Wago;1;pcs;;;;750-354;PLC;;;;;;;;;;;4050821086819
+Feldbuskoppler EtherNet/IP, 4. Generation, DLR;WAGO.750-366;Wago;750-366;;Wago;1;pcs;;;;750-366;PLC;;;;;;;;;;;4066966108903
+Feldbuskoppler EtherNet/IP, 4. Generation, ECO;WAGO.750-363;Wago;750-363;;Wago;1;pcs;;;;750-363;PLC;;;;;;;;;;;4055143889827
+Feldbuskoppler Modbus TCP, 4. Generation;WAGO.750-362;Wago;750-362;;Wago;1;pcs;;;;750-362;PLC;;;;;;;;;;;4055143821421
+Feldbuskoppler PROFIBUS DP, 12 MBd, ECO;WAGO.750-343;Wago;750-343;;Wago;1;pcs;;;;750-343;PLC;;;;;;;;;;;4045454422554
+Feldbuskoppler PROFIBUS DP, 2. Generation, 12 MBd;WAGO.750-333;Wago;750-333;;Wago;1;pcs;;;;750-333;PLC;;;;;;;;;;;4045454526856
+Feldbuskoppler PROFINET IO, 3. Generation, ECO Advanced;WAGO.750-377;Wago;750-377;;Wago;1;pcs;;;;750-377;PLC;;;;;;;;;;;4050821687443
+Funkempfänger EnOcean;WAGO.750-642;Wago;750-642;;Wago;1;pcs;;;;750-642;PLC;;;;;;;;;;;4045454509583
+IO-Link-Master;WAGO.750-657;Wago;750-657;;Wago;1;pcs;;;;750-657;PLC;;;;;;;;;;;4045454989330
+KNX TP Secure Interface;WAGO.753-1646;Wago;753-1646;;Wago;1;pcs;;;;753-1646;PLC;;;;;;;;;;;4066966699210
+KNX/EIB/TP1-Schnittstelle;WAGO.753-646;Wago;753-646;;Wago;1;pcs;;;;753-646;PLC;;;;;;;;;;;4045454778033
+Kopplermodul zur Busverlängerung;WAGO.750-628;Wago;750-628;;Wago;1;pcs;;;;750-628;PLC;;;;;;;;;;;4045454830991
+Netzteilfilter, DC 24 V;WAGO.750-626;Wago;750-626;;Wago;1;pcs;;;;750-626;PLC;;;;;;;;;;;4045454393977
+Potentialeinspeisung, AC 120 V, Sicherungshalter;WAGO.750-615;Wago;750-615;;Wago;1;pcs;;;;750-615;PLC;;;;;;;;;;;4045454605896
+Potentialeinspeisung, AC 230 V, Sicherungshalter, Diagnose;WAGO.750-611;Wago;750-611;;Wago;1;pcs;;;;750-611;PLC;;;;;;;;;;;4066966712896
+Potentialeinspeisung, AC 230 V, Sicherungshalter;WAGO.750-609;Wago;750-609;;Wago;1;pcs;;;;750-609;PLC;;;;;;;;;;;4045454509699
+Potentialeinspeisung, AC 24 V, Sicherungshalter;WAGO.750-617;Wago;750-617;;Wago;1;pcs;;;;750-617;PLC;;;;;;;;;;;4050821215233
+Potentialeinspeisung, AC/DC 0 … 230 V;WAGO.750-612;Wago;750-612;;Wago;1;pcs;;;;750-612;PLC;;;;;;;;;;;4045454393793
+Potentialeinspeisung, AC/DC 0 … 230 V;WAGO.753-612;Wago;753-612;;Wago;1;pcs;;;;753-612;PLC;;;;;;;;;;;4045454394615
+Potentialeinspeisung, DC 24 V, Diagnose, Eigensicher;WAGO.750-606;Wago;750-606;;Wago;1;pcs;;;;750-606;PLC;;;;;;;;;;;4045454961909
+Potentialeinspeisung, DC 24 V, Sicherungshalter, Diagnose;WAGO.750-610;Wago;750-610;;Wago;1;pcs;;;;750-610;PLC;;;;;;;;;;;4045454396145
+Potentialeinspeisung, DC 24 V, Sicherungshalter;WAGO.750-601;Wago;750-601;;Wago;1;pcs;;;;750-601;PLC;;;;;;;;;;;4045454415297
+Potentialeinspeisung, DC 24 V/5 V … 15 V;WAGO.750-623;Wago;750-623;;Wago;1;pcs;;;;750-623;PLC;;;;;;;;;;;4017332395793
+Potentialeinspeisung, DC 24 V;WAGO.753-602;Wago;753-602;;Wago;1;pcs;;;;753-602;PLC;;;;;;;;;;;4045454394608
+Potentialvervielfältigung, 16-way 0 V;WAGO.750-1606;Wago;750-1606;;Wago;1;pcs;;;;750-1606;PLC;;;;;;;;;;;4050821085676
+Potentialvervielfältigung, 16-way 24 V;WAGO.750-1605;Wago;750-1605;;Wago;1;pcs;;;;750-1605;PLC;;;;;;;;;;;4050821085669
+Potentialvervielfältigung, 8-way 0 V;WAGO.750-604;Wago;750-604;;Wago;1;pcs;;;;750-604;PLC;;;;;;;;;;;4045454619220
+Potentialvervielfältigung, 8-way 0 V;WAGO.753-604;Wago;753-604;;Wago;1;pcs;;;;753-604;PLC;;;;;;;;;;;4050821867678
+Potentialvervielfältigung, 8-way 24 V/ 8-way 0 V;WAGO.750-1607;Wago;750-1607;;Wago;1;pcs;;;;750-1607;PLC;;;;;;;;;;;4050821085683
+Potentialvervielfältigung, 8-way 24 V;WAGO.750-603;Wago;750-603;;Wago;1;pcs;;;;750-603;PLC;;;;;;;;;;;4045454619206
+Potentialvervielfältigung, 8-way 24 V;WAGO.753-603;Wago;753-603;;Wago;1;pcs;;;;753-603;PLC;;;;;;;;;;;4050821867616
+Potentialvervielfältigung;WAGO.750-614;Wago;750-614;;Wago;1;pcs;;;;750-614;PLC;;;;;;;;;;;4045454393861
+Potentialvervielfältigung;WAGO.753-614;Wago;753-614;;Wago;1;pcs;;;;753-614;PLC;;;;;;;;;;;4045454394622
+Proportionalventilmodul;WAGO.750-632;Wago;750-632;;Wago;1;pcs;;;;750-632;PLC;;;;;;;;;;;4050821782346
+SSI-Geber-Interface, 24 Bit, 125 kHz, Gray-Code;WAGO.750-630;Wago;750-630;;Wago;1;pcs;;;;750-630;PLC;;;;;;;;;;;4045454879815
+Serielle Schnittstelle RS-232/485;WAGO.750-1652;Wago;750-1652;;Wago;1;pcs;;;;750-1652;PLC;;;;;;;;;;;4066966371253
+Serielle Schnittstelle RS-232/485;WAGO.750-652;Wago;750-652;;Wago;1;pcs;;;;750-652;PLC;;;;;;;;;;;4050821002949
+Serielle TTY-Schnittstelle, 9600 Baud, None, 8/1 Bits;WAGO.750-651;Wago;750-651;;Wago;1;pcs;;;;750-651;PLC;;;;;;;;;;;4045454853006
+Steppercontroller, DC 24 V, 1,5 A;WAGO.750-671;Wago;750-671;;Wago;1;pcs;;;;750-671;PLC;;;;;;;;;;;4045454853310
+Steppercontroller, DC 70 V, 7,5 A;WAGO.750-672;Wago;750-672;;Wago;1;pcs;;;;750-672;PLC;;;;;;;;;;;4045454763701
+Steppercontroller, RS-422/DC 24 V, 20 mA;WAGO.750-670;Wago;750-670;;Wago;1;pcs;;;;750-670;PLC;;;;;;;;;;;4045454539719
+Stepperservo, DC 70 V, 7,5 A, 6 Eingänge, 2 Ausgänge;WAGO.750-673;Wago;750-673;;Wago;1;pcs;;;;750-673;PLC;;;;;;;;;;;4045454957193
+Systemeinspeisung, DC 24 V;WAGO.750-613;Wago;750-613;;Wago;1;pcs;;;;750-613;PLC;;;;;;;;;;;4045454393823
+Vor-/Rückwärtszähler, Eigensicher;WAGO.750-633;Wago;750-633;;Wago;1;pcs;;;;750-633;PLC;;;;;;;;;;;4050821386926
+Vor-/Rückwärtszähler;WAGO.750-404;Wago;750-404;;Wago;1;pcs;;;;750-404;PLC;;;;;;;;;;;4045454429737
+Vor-/Rückwärtszähler;WAGO.753-404;Wago;753-404;;Wago;1;pcs;;;;753-404;PLC;;;;;;;;;;;4045454430061
 WAGO 750-8212 Controller PFC200 G2 2x Ethernet RS-232/485;WAGO.750-8212;Wago;750-8212;;;1;pcs;PLC CPU;;;750-8212;PLC;24V DC;;;;71.5;100;71.9;;;;4055143758789
 WAGO 750-8210 Controller PFC200 G2 4x Ethernet;WAGO.750-8210;Wago;750-8210;;;1;pcs;PLC CPU;;;750-8210;PLC;24V DC;;;;71.5;100;71.9;;;;4055143981378
 WAGO 751-9301 Compact Controller 100 8DI 4DO 2AI 2AO 2PT1000 REG;WAGO.751-9301;Wago;751-9301;;;1;pcs;PLC CPU;;;751-9301;PLC;24V DC;;;;108;90;55;;;;4066966192865
@@ -5183,3 +6093,25 @@ Frequenzmessumformer JUMPFLEX 857-500, NAMUR/NPN/PNP, 24V DC, 6mm;WAGO.857-500;W
 Strommessumformer JUMPFLEX 857-550, AC/DC-Strom, 24V DC, 6mm;WAGO.857-550;Wago;857-550;;Wago;1;pcs;;;;857-550;Converters;24 V DC;;;;6;94;97,8;;;;4050821226734
 Temperaturmessumformer RTD JUMPFLEX 857-800, Pt100/Pt1000, 24V DC, 6mm;WAGO.857-800;Wago;857-800;;Wago;1;pcs;;;;857-800;Converters;24 V DC;;;;6;94;97,8;;;;4045454470128
 Temperaturmessumformer Thermoelement JUMPFLEX 857-810, Type J/K, 24V DC, 6mm;WAGO.857-810;Wago;857-810;;Wago;1;pcs;;;;857-810;Converters;24 V DC;;;;6;94;97,8;;;;4045454470135
+Einspeise- and Feed-through terminal;WAGO.857-979;Wago;857-979;;Wago;1;pcs;;;;857-979;Converters;;;;;;;;;;;4050821088189
+Grenzwertschalter, Analogwerte, 1 CO, Digitalausgang, Konfiguration per Software, Versorgungsspannung DC 24 V, 6 mm Baubreite, 2,50 mm²;WAGO.857-531;Wago;857-531;;Wago;1;pcs;;;;857-531;Converters;;;;;;;;;;;4066966662375
+Grenzwertschalter, RTD-Sensoren, 1 NO, Digitalausgang, Konfiguration per Software, Versorgungsspannung DC 24 V, 12,5 mm Baubreite;WAGO.2857-533;Wago;2857-533;;Wago;1;pcs;;;;2857-533;Converters;;;;;;;;;;;4050821676973
+Grenzwertschalter, Thermoelemente, 1 NO, Digitalausgang, Konfiguration per Software, Versorgungsspannung DC 24 V, 12,5 mm Baubreite;WAGO.2857-534;Wago;2857-534;;Wago;1;pcs;;;;2857-534;Converters;;;;;;;;;;;4055143242318
+Strommessumformer, Stromeingangssignal, Strom- and Spannungsausgangssignal, Digital- and Relaisausgang, Konfiguration per Software, Versorgungsspannung DC 24 V, 22,5 mm Baubreite;WAGO.2857-550;Wago;2857-550;;Wago;1;pcs;;;;2857-550;Converters;;;;;;;;;;;4050821676997
+Temperaturmessumformer for KTY-Sensoren, Strom- and Spannungsausgangssignal, Konfiguration per DIP Schalter, Versorgungsspannung DC 24 V, 6 mm Baubreite, light grey;WAGO.857-820;Wago;857-820;;Wago;1;pcs;;;;857-820;Converters;;;;;;;;;;;4050821053002
+Temperaturmessumformer for Ni-Sensoren, Strom- and Spannungsausgangssignal, Konfiguration per Software, Versorgungsspannung DC 24 V, 6 mm Baubreite, light grey;WAGO.857-818;Wago;857-818;;Wago;1;pcs;;;;857-818;Converters;;;;;;;;;;;4050821099789
+Temperaturmessumformer for RTD-Sensoren, Strom- and Spannungsausgangssignal, Konfiguration per Software, Versorgungsspannung DC 24 V, 6 mm Baubreite, light grey;WAGO.857-801;Wago;857-801;;Wago;1;pcs;;;;857-801;Converters;;;;;;;;;;;4045454502713
+Temperaturmessumformer for RTD-Sensoren, Strom- and Spannungsausgangssignal, Versorgungsspannung DC 24 V, 6 mm Baubreite;WAGO.857-808;Wago;857-808;;Wago;1;pcs;;;;857-808;Converters;;;;;;;;;;;4050821468929
+Temperaturmessumformer for Thermoelemente, Strom- and Spannungsausgangssignal, Konfiguration per Software, Versorgungsspannung DC 24 V, 6 mm Baubreite, light grey;WAGO.857-811;Wago;857-811;;Wago;1;pcs;;;;857-811;Converters;;;;;;;;;;;4045454502751
+Temperaturmessumformer, Strom- and Spannungsausgangssignal, Konfiguration per Software, Versorgungsspannung DC 24 V;WAGO.2857-535;Wago;2857-535;;Wago;1;pcs;;;;2857-535;Converters;;;;;;;;;;;4055143655507
+Temperaturmessumformer, for Thermoelemente, Strom- and Spannungsausgangssignal, Konfiguration per DIP Schalter, Versorgungsspannung DC 24 V, 6 mm Baubreite;WAGO.857-812;Wago;857-812;;Wago;1;pcs;;;;857-812;Converters;;;;;;;;;;;4050821255291
+Isolation amplifier, Spannungseingangssignal, Spannungsausgangssignal, Versorgungsspannung DC 24 V, 6 mm Baubreite, 2,50 mm²;WAGO.857-412;Wago;857-412;;Wago;1;pcs;;;;857-412;Converters;;;;;;;;;;;4045454471309
+Isolation amplifier, Spannungseingangssignal, Stromausgangssignal, Versorgungsspannung DC 24 V, 6 mm Baubreite, 2,50 mm²;WAGO.857-413;Wago;857-413;;Wago;1;pcs;;;;857-413;Converters;;;;;;;;;;;4045454609870
+Isolation amplifier, Spannungseingangssignal, Stromausgangssignal, Versorgungsspannung DC 24 V, 6 mm Baubreite, 2,50 mm²;WAGO.857-414;Wago;857-414;;Wago;1;pcs;;;;857-414;Converters;;;;;;;;;;;4045454609863
+Isolation amplifier, Strom- and Spannungseingangssignal, Strom- and Spannungsausgangssignal, Digitalausgang, Versorgungsspannung DC 24 V, 6 mm Baubreite, 2,50 mm²;WAGO.857-401;Wago;857-401;;Wago;1;pcs;;;;857-401;Converters;;;;;;;;;;;4045454828509
+Isolation amplifier, Strom- and Spannungseingangssignal, Versorgungsspannung DC 24 V, 6 mm Baubreite;WAGO.857-424;Wago;857-424;;Wago;1;pcs;;;;857-424;Converters;;;;;;;;;;;4055143595476
+Isolation amplifier, Strom- and Spannungseingangssignal, bipolares Strom- and Spannungsausgangssignal, Konfiguration per DIP Schalter, Versorgungsspannung DC 24 V, 6 mm Baubreite, 2,50 mm²;WAGO.857-403;Wago;857-403;;Wago;1;pcs;;;;857-403;Converters;;;;;;;;;;;4066966111668
+Isolation amplifier, Stromeingangssignal, Spannungsausgangssignal, Versorgungsspannung DC 24 V, 6 mm Baubreite, 2,50 mm²;WAGO.857-415;Wago;857-415;;Wago;1;pcs;;;;857-415;Converters;;;;;;;;;;;4045454609856
+Isolation amplifier, Stromeingangssignal, Spannungsausgangssignal, Versorgungsspannung DC 24 V, 6 mm Baubreite, 2,50 mm²;WAGO.857-416;Wago;857-416;;Wago;1;pcs;;;;857-416;Converters;;;;;;;;;;;4045454609849
+Isolation amplifier, Stromeingangssignal, Stromausgangssignal, Versorgungsspannung DC 24 V, 6 mm Baubreite, 2,50 mm²;WAGO.857-411;Wago;857-411;;Wago;1;pcs;;;;857-411;Converters;;;;;;;;;;;4045454471224
+Isolation amplifier, bipolares Strom- and Spannungseingangssignal, bipolares Strom- and Spannungsausgangssignal, Digitalausgang, Versorgungsspannung DC 24 V, 12,5 mm Baubreite;WAGO.2857-401;Wago;2857-401;;Wago;1;pcs;;;;2857-401;Converters;;;;;;;;;;;4050821676966

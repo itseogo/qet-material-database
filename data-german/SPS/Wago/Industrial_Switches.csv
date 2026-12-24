@@ -1,0 +1,12 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Industrial-ECO-Switch, 8 Ports 1000Base-T, schwarz;WAGO.852-1112;Wago;852-1112;;Wago;1;stk;;;;852-1112;SPS;;;;;;;;;;;4055143500180
+Industrial-Managed-Switch, 6-Port 1000BASE-T, 2-Slot 1000BASE-SX/LX, MAC Security;WAGO.852-1328;Wago;852-1328;;Wago;1;stk;;;;852-1328;SPS;;;;;;;;;;;4055143978415
+Industrial-Managed-Switch, 8 Ports 1000Base-T, MAC Security;WAGO.852-1322;Wago;852-1322;;Wago;1;stk;;;;852-1322;SPS;;;;;;;;;;;4055143978163
+Industrial-Switch, 16 Ports 1000Base-T, Erweiterter Temperaturbereich, metallisch schwarz;WAGO.852-1106;Wago;852-1106;;Wago;1;stk;;;;852-1106;SPS;;;;;;;;;;;4055143604659
+Industrial-Switch, 5 Ports 100Base-TX, schwarz;WAGO.852-101;Wago;852-101;;Wago;1;stk;;;;852-101;SPS;;;;;;;;;;;4045454665937
+Industrial-Switch, 8 Ports 100Base-TX, 2 Slots 100Base-FX, schwarz;WAGO.852-103;Wago;852-103;;Wago;1;stk;;;;852-103;SPS;;;;;;;;;;;4045454665951
+Industrial-Switch, 8 Ports 100Base-TX, schwarz;WAGO.852-102;Wago;852-102;;Wago;1;stk;;;;852-102;SPS;;;;;;;;;;;4045454665944
+Lean-Managed-Switch, 16 Ports 1000Base-T;WAGO.852-1816;Wago;852-1816;;Wago;1;stk;;;;852-1816;SPS;;;;;;;;;;;4066966072969
+Lean-Managed-Switch, 8 Ports 1000Base-T, 2-Slot 1000BASE-SX/LX;WAGO.852-1813;Wago;852-1813;;Wago;1;stk;;;;852-1813;SPS;;;;;;;;;;;4066966072983
+Lean-Managed-Switch, 8 Ports 1000Base-T;WAGO.852-1812;Wago;852-1812;;Wago;1;stk;;;;852-1812;SPS;;;;;;;;;;;4066966073003

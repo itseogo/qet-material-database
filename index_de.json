@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T23:50:59Z",
-  "commit": "df8c0d7",
+  "database_updated": "2026-12-23T23:51:13Z",
+  "commit": "b4ddd24",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "ae0f7dc25e6ec0161ef4fadd179ee5a22d943329fcd2373c39ab7dcba44dce63",
+  "all_sha256": "285062b2a6bfa00106e076c09747e71bd1c014b6268fac1cc6cbccf7152bf6ef",
   "manufacturers": [
     {
       "id": "abb",
@@ -65,7 +65,7 @@
       "name": "Brainboxes",
       "file": "manufacturers_de/brainboxes.csv",
       "items": 1,
-      "updated": "2026-12-23T23:50:59Z",
+      "updated": "2026-12-23T23:51:13Z",
       "sha256": "53a85178337f3deb4a6d64f66cdb37996e52315fd9bbac5e470b6749e74fa17a"
     },
     {
@@ -656,9 +656,9 @@
       "id": "wago",
       "name": "Wago",
       "file": "manufacturers_de/wago.csv",
-      "items": 223,
+      "items": 1155,
       "updated": "2026-12-23T14:33:08Z",
-      "sha256": "fbae4b182b1c58547ae5d789580227835f114c6c4d1347be7471d44c4a931651"
+      "sha256": "52264afc9e04a127a5392a9dd62973e477fd9760a8fca1116c97e52995118e06"
     },
     {
       "id": "walther_werke",
