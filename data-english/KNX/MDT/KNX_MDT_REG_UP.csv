@@ -38,3 +38,12 @@ MDT STC-1280.01 KNX bus power supply 1280mA 6 mod. REG;MDT.STC-1280.01;MDT;STC-1
 MDT STR-0640.01 KNX bus power supply 640mA 6 mod. REG;MDT.STR-0640.01;MDT;STR-0640.01;;;1;pcs;KNX power supply;;;STR-0640.01;KNX;230V AC;0,64A;;;108;90;65;;;;
 MDT STV-0160.02 KNX bus power supply 160mA 2 mod. REG;MDT.STV-0160.02;MDT;STV-0160.02;;;1;pcs;KNX power supply;;;STV-0160.02;KNX;230V AC;0,16A;;;36;90;65;;;;
 MDT STV-0320.02 KNX bus power supply 320mA 2 mod. REG;MDT.STV-0320.02;MDT;STV-0320.02;;;1;pcs;KNX power supply;;;STV-0320.02;KNX;230V AC;0,32A;;;36;90;65;;;;
+MDT AMI-0416.02 KNX Switch actuator 4-way 16A 4 mod. REG with current measurement;MDT.AMI-0416.02;MDT;AMI-0416.02;;;1;pcs;KNX switch actuator;;;AMI-0416.02;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AMI-0816.02 KNX Switch actuator 8-way 16A 8 mod. REG with current measurement;MDT.AMI-0816.02;MDT;AMI-0816.02;;;1;pcs;KNX switch actuator;;;AMI-0816.02;KNX;230V AC;16A;;;144;90;65;;;;
+MDT AMI-1216.02 KNX Switch actuator 12-way 16A 12 mod. REG with current measurement;MDT.AMI-1216.02;MDT;AMI-1216.02;;;1;pcs;KNX switch actuator;;;AMI-1216.02;KNX;230V AC;16A;;;216;90;65;;;;
+MDT AMS-0416.02 KNX Switch actuator 4-way 16A 4 mod. REG with current measurement;MDT.AMS-0416.02;MDT;AMS-0416.02;;;1;pcs;KNX switch actuator;;;AMS-0416.02;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AMS-0816.02 KNX Switch actuator 8-way 16A 8 mod. REG with current measurement;MDT.AMS-0816.02;MDT;AMS-0816.02;;;1;pcs;KNX switch actuator;;;AMS-0816.02;KNX;230V AC;16A;;;144;90;65;;;;
+MDT AMS-1216.02 KNX Switch actuator 12-way 16A 12 mod. REG with current measurement;MDT.AMS-1216.02;MDT;AMS-1216.02;;;1;pcs;KNX switch actuator;;;AMS-1216.02;KNX;230V AC;16A;;;216;90;65;;;;
+MDT AZI-0316.01 KNX Switch actuator 3-way 16A 4 mod. REG with active power measurement;MDT.AZI-0316.01;MDT;AZI-0316.01;;;1;pcs;KNX switch actuator;;;AZI-0316.01;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AZI-0616.01 KNX Switch actuator 6-way 16A 8 mod. REG with active power measurement;MDT.AZI-0616.01;MDT;AZI-0616.01;;;1;pcs;KNX switch actuator;;;AZI-0616.01;KNX;230V AC;16A;;;144;90;65;;;;
+MDT SCN-LOG1.02 KNX logic module 2 mod. REG;MDT.SCN-LOG1.02;MDT;SCN-LOG1.02;;;1;pcs;KNX system device;;;SCN-LOG1.02;KNX;30V DC;;;;36;90;65;;;;

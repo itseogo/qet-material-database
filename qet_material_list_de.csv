@@ -2362,6 +2362,15 @@ MDT STC-1280.01 KNX Busspannungsversorgung 1280mA 6TE REG;MDT.STC-1280.01;MDT;ST
 MDT STR-0640.01 KNX Busspannungsversorgung 640mA 6TE REG;MDT.STR-0640.01;MDT;STR-0640.01;;;1;stk;KNX Spannungsversorgung;;;STR-0640.01;KNX;230V AC;0,64A;;;108;90;65;;;;
 MDT STV-0160.02 KNX Busspannungsversorgung 160mA 2TE REG;MDT.STV-0160.02;MDT;STV-0160.02;;;1;stk;KNX Spannungsversorgung;;;STV-0160.02;KNX;230V AC;0,16A;;;36;90;65;;;;
 MDT STV-0320.02 KNX Busspannungsversorgung 320mA 2TE REG;MDT.STV-0320.02;MDT;STV-0320.02;;;1;stk;KNX Spannungsversorgung;;;STV-0320.02;KNX;230V AC;0,32A;;;36;90;65;;;;
+MDT AMI-0416.02 KNX Schaltaktor 4-fach 16A 4TE REG mit Strommessung;MDT.AMI-0416.02;MDT;AMI-0416.02;;;1;stk;KNX Schaltaktor;;;AMI-0416.02;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AMI-0816.02 KNX Schaltaktor 8-fach 16A 8TE REG mit Strommessung;MDT.AMI-0816.02;MDT;AMI-0816.02;;;1;stk;KNX Schaltaktor;;;AMI-0816.02;KNX;230V AC;16A;;;144;90;65;;;;
+MDT AMI-1216.02 KNX Schaltaktor 12-fach 16A 12TE REG mit Strommessung;MDT.AMI-1216.02;MDT;AMI-1216.02;;;1;stk;KNX Schaltaktor;;;AMI-1216.02;KNX;230V AC;16A;;;216;90;65;;;;
+MDT AMS-0416.02 KNX Schaltaktor 4-fach 16A 4TE REG mit Strommessung;MDT.AMS-0416.02;MDT;AMS-0416.02;;;1;stk;KNX Schaltaktor;;;AMS-0416.02;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AMS-0816.02 KNX Schaltaktor 8-fach 16A 8TE REG mit Strommessung;MDT.AMS-0816.02;MDT;AMS-0816.02;;;1;stk;KNX Schaltaktor;;;AMS-0816.02;KNX;230V AC;16A;;;144;90;65;;;;
+MDT AMS-1216.02 KNX Schaltaktor 12-fach 16A 12TE REG mit Strommessung;MDT.AMS-1216.02;MDT;AMS-1216.02;;;1;stk;KNX Schaltaktor;;;AMS-1216.02;KNX;230V AC;16A;;;216;90;65;;;;
+MDT AZI-0316.01 KNX Schaltaktor 3-fach 16A 4TE REG mit Wirkleistungsmessung;MDT.AZI-0316.01;MDT;AZI-0316.01;;;1;stk;KNX Schaltaktor;;;AZI-0316.01;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AZI-0616.01 KNX Schaltaktor 6-fach 16A 8TE REG mit Wirkleistungsmessung;MDT.AZI-0616.01;MDT;AZI-0616.01;;;1;stk;KNX Schaltaktor;;;AZI-0616.01;KNX;230V AC;16A;;;144;90;65;;;;
+MDT SCN-LOG1.02 KNX Logikmodul 2TE REG;MDT.SCN-LOG1.02;MDT;SCN-LOG1.02;;;1;stk;KNX Systemgerät;;;SCN-LOG1.02;KNX;30V DC;;;;36;90;65;;;;
 Siemens GAMMA N 125/22 KNX Spannungsversorgung 640mA 4TE REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;stk;KNX Spannungsversorgung;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;4001869435527
 Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2TE REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;stk;KNX IP-Schnittstelle;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;4047625006235
 Siemens GAMMA N 512/12 KNX Schaltaktor REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;stk;KNX Schaltaktor;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;;

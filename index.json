@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-24T03:47:11Z",
-  "commit": "1217e4d",
+  "database_updated": "2026-12-24T04:00:05Z",
+  "commit": "1a91ad3",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "694e4568fb3e94a87328e46eb050d262d60721a4de68228d1a420f3b2cb50d11",
+  "all_sha256": "42218678504a363f3c9b9218a6cc37910eaa18198539d09a1dcf0c1fcfb9da79",
   "manufacturers": [
     {
       "id": "abb",
@@ -368,9 +368,9 @@
       "id": "mdt",
       "name": "MDT",
       "file": "manufacturers/mdt.csv",
-      "items": 38,
-      "updated": "2026-12-22T17:16:38Z",
-      "sha256": "994e7eee6b4b4418015d9ecec96f8d46d515d4c71619ad01e97355a0d7f6ded8"
+      "items": 47,
+      "updated": "2026-12-24T04:00:05Z",
+      "sha256": "2b3d7b8f16b79f0864f8bd94faf137ba60e8381ca2cbc7e26f5b4c180551a711"
     },
     {
       "id": "mean_well",
@@ -570,7 +570,7 @@
       "file": "manufacturers/siemens.csv",
       "items": 946,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "ce23d622a639fbaf63b5c136ed416495e0feef2fa58a5e7236458d8271ae6d0e"
+      "sha256": "212524c11a599de5a0db3c538787870a80fe804100636652902f830714bbea62"
     },
     {
       "id": "sma",
@@ -618,7 +618,7 @@
       "file": "manufacturers/theben.csv",
       "items": 20,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "2ae96ce7690970621f3ce5fd1c6cbf33e69eace766b94b212aff30e8f277437b"
+      "sha256": "c67401b8295afddba462dc2263735fd61eeb338fdb3084433b0961fcdb7d9626"
     },
     {
       "id": "tinkerforge",

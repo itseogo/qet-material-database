@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-24T03:47:11Z",
-  "commit": "1217e4d",
+  "database_updated": "2026-12-24T04:00:05Z",
+  "commit": "1a91ad3",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "c3719148077768bca7ceb0c5ead73bf8a971f550c73bfa7683b77fa8101a8188",
+  "all_sha256": "1f3876998ed7c276384d3212c75ca128dd75841a6a6df449c6afed40f1ee38db",
   "manufacturers": [
     {
       "id": "abb",
@@ -368,9 +368,9 @@
       "id": "mdt",
       "name": "MDT",
       "file": "manufacturers_de/mdt.csv",
-      "items": 38,
-      "updated": "2026-12-22T17:16:38Z",
-      "sha256": "8d0305a6099ca7b5c27d3b7453037bafba8bdc20f410dcb493474a4709638f1f"
+      "items": 47,
+      "updated": "2026-12-24T04:00:05Z",
+      "sha256": "24009111bcdf103d6f245dc326acf720c422af9226db73f9fde00aed4a9866ef"
     },
     {
       "id": "mean_well",

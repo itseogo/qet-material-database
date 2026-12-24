@@ -2362,6 +2362,15 @@ MDT STC-1280.01 KNX bus power supply 1280mA 6 mod. REG;MDT.STC-1280.01;MDT;STC-1
 MDT STR-0640.01 KNX bus power supply 640mA 6 mod. REG;MDT.STR-0640.01;MDT;STR-0640.01;;;1;pcs;KNX power supply;;;STR-0640.01;KNX;230V AC;0,64A;;;108;90;65;;;;
 MDT STV-0160.02 KNX bus power supply 160mA 2 mod. REG;MDT.STV-0160.02;MDT;STV-0160.02;;;1;pcs;KNX power supply;;;STV-0160.02;KNX;230V AC;0,16A;;;36;90;65;;;;
 MDT STV-0320.02 KNX bus power supply 320mA 2 mod. REG;MDT.STV-0320.02;MDT;STV-0320.02;;;1;pcs;KNX power supply;;;STV-0320.02;KNX;230V AC;0,32A;;;36;90;65;;;;
+MDT AMI-0416.02 KNX Switch actuator 4-way 16A 4 mod. REG with current measurement;MDT.AMI-0416.02;MDT;AMI-0416.02;;;1;pcs;KNX switch actuator;;;AMI-0416.02;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AMI-0816.02 KNX Switch actuator 8-way 16A 8 mod. REG with current measurement;MDT.AMI-0816.02;MDT;AMI-0816.02;;;1;pcs;KNX switch actuator;;;AMI-0816.02;KNX;230V AC;16A;;;144;90;65;;;;
+MDT AMI-1216.02 KNX Switch actuator 12-way 16A 12 mod. REG with current measurement;MDT.AMI-1216.02;MDT;AMI-1216.02;;;1;pcs;KNX switch actuator;;;AMI-1216.02;KNX;230V AC;16A;;;216;90;65;;;;
+MDT AMS-0416.02 KNX Switch actuator 4-way 16A 4 mod. REG with current measurement;MDT.AMS-0416.02;MDT;AMS-0416.02;;;1;pcs;KNX switch actuator;;;AMS-0416.02;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AMS-0816.02 KNX Switch actuator 8-way 16A 8 mod. REG with current measurement;MDT.AMS-0816.02;MDT;AMS-0816.02;;;1;pcs;KNX switch actuator;;;AMS-0816.02;KNX;230V AC;16A;;;144;90;65;;;;
+MDT AMS-1216.02 KNX Switch actuator 12-way 16A 12 mod. REG with current measurement;MDT.AMS-1216.02;MDT;AMS-1216.02;;;1;pcs;KNX switch actuator;;;AMS-1216.02;KNX;230V AC;16A;;;216;90;65;;;;
+MDT AZI-0316.01 KNX Switch actuator 3-way 16A 4 mod. REG with active power measurement;MDT.AZI-0316.01;MDT;AZI-0316.01;;;1;pcs;KNX switch actuator;;;AZI-0316.01;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AZI-0616.01 KNX Switch actuator 6-way 16A 8 mod. REG with active power measurement;MDT.AZI-0616.01;MDT;AZI-0616.01;;;1;pcs;KNX switch actuator;;;AZI-0616.01;KNX;230V AC;16A;;;144;90;65;;;;
+MDT SCN-LOG1.02 KNX logic module 2 mod. REG;MDT.SCN-LOG1.02;MDT;SCN-LOG1.02;;;1;pcs;KNX system device;;;SCN-LOG1.02;KNX;30V DC;;;;36;90;65;;;;
 Siemens GAMMA N 125/22 KNX Power supply 640mA 4 mod. REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;pcs;KNX power supply;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;4001869435527
 Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2 mod. REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;pcs;KNX IP interface;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;4047625006235
 Siemens GAMMA N 512/12 KNX Switch actuator REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;pcs;KNX switch actuator;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;;
@@ -2371,7 +2380,7 @@ Theben PS 640 mA T KNX Power supply 640mA 4 mod. REG;THB.9070958;Theben;9070958;
 Theben Sec KNX line coupler Data Secure 2 mod. REG;THB.9080048;Theben;9080048;;;1;pcs;KNX line coupler;;;Sec KNX;KNX;30V DC;;;;36;90;65;;;;4003468906255
 Theben RMG 8 S KNX Switch actuator 8-way 16A MIX2 base module REG;THB.4930220;Theben;4930220;;;1;pcs;KNX switch actuator;;;RMG 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493069
 Theben RMG 8 T KNX Schalt-/Blind actuator 8-way MIX2 base module REG;THB.4930200;Theben;4930200;;;1;pcs;KNX switch actuator;;;RMG 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468490815
-Theben RMG 4 I KNX Switch actuator 4-way Strommessung MIX2 base module REG;THB.4930210;Theben;4930210;;;1;pcs;KNX switch actuator;;;RMG 4 I KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493083
+Theben RMG 4 I KNX Switch actuator 4-way current measurement MIX2 base module REG;THB.4930210;Theben;4930210;;;1;pcs;KNX switch actuator;;;RMG 4 I KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493083
 Theben JMG 4 T KNX Blind actuator 4-way MIX2 base module REG;THB.4930250;Theben;4930250;;;1;pcs;KNX blind actuator;;;JMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490051
 Theben DMG 2 T KNX Universal-Dimming actuator 2-way 400W MIX2 base module REG;THB.4930270;Theben;4930270;;;1;pcs;KNX dimming actuator;;;DMG 2 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490006
 Theben HMG 4 T KNX Heating actuator 4-way Triac MIX2 base module REG;THB.4930240;Theben;4930240;;;1;pcs;KNX heating actuator;;;HMG 4 T KNX;KNX;230V AC;;;;72;90;65;;;;4003468490129
@@ -5559,8 +5568,8 @@ Phoenix Contact AXL F DO16/3 2F Axioline F digital output module 16x 24V DC 3-Le
 Phoenix Contact AXL F AI8 1F Axioline F analog input module 8x U/I;PXC.2688064;Phoenix Contact;2688064;;;1;pcs;PLC analog module;;;AXL F AI8 1F;PLC;24V DC;;;;53.6;126.1;54;;;;4046356501460
 Phoenix Contact AXL F AO8 1F Axioline F Analogausgangsmodul 8x U/I;PXC.2688080;Phoenix Contact;2688080;;;1;pcs;PLC analog module;;;AXL F AO8 1F;PLC;24V DC;;;;53.6;126.1;54;;;;4046356501446
 Phoenix Contact AXL F RTD4 1H Axioline F Temperaturmodul 4x RTD;PXC.2688556;Phoenix Contact;2688556;;;1;pcs;PLC temperature module;;;AXL F RTD4 1H;PLC;24V DC;;;;35;126.1;54;;;;4046356744201
-Siemens LOGO! 8 12/24RCE Logikmodul Display 8DI 4DO Relais Ethernet;SIE.6ED1052-1MD08-0BA2;Siemens;6ED1052-1MD08-0BA2;;;1;pcs;Logic module;;;LOGO! 12/24RCE;PLC;12/24V DC;;;;71.5;90;60;;;;4034106034474
-Siemens LOGO! 8 230RCE Logikmodul Display 8DI 4DO Relais Ethernet;SIE.6ED1052-1FB08-0BA2;Siemens;6ED1052-1FB08-0BA2;;;1;pcs;Logic module;;;LOGO! 230RCE;PLC;230V AC;;;;71.5;90;60;;;;4034106034436
+Siemens LOGO! 8 12/24RCE logic module Display 8DI 4DO Relais Ethernet;SIE.6ED1052-1MD08-0BA2;Siemens;6ED1052-1MD08-0BA2;;;1;pcs;Logic module;;;LOGO! 12/24RCE;PLC;12/24V DC;;;;71.5;90;60;;;;4034106034474
+Siemens LOGO! 8 230RCE logic module Display 8DI 4DO Relais Ethernet;SIE.6ED1052-1FB08-0BA2;Siemens;6ED1052-1FB08-0BA2;;;1;pcs;Logic module;;;LOGO! 230RCE;PLC;230V AC;;;;71.5;90;60;;;;4034106034436
 Siemens LOGO! DM8 12/24R expansion module 4DI 4DO Relais;SIE.6ED1055-1MB00-0BA2;Siemens;6ED1055-1MB00-0BA2;;;1;pcs;PLC expansion module;;;LOGO! DM8 12/24R;PLC;12/24V DC;;;;35.5;90;58;;;;4034106029456
 Siemens LOGO! AM2 analog input module 2AI 0-10V/0-20mA;SIE.6ED1055-1MA00-0BA2;Siemens;6ED1055-1MA00-0BA2;;;1;pcs;PLC expansion module;;;LOGO! AM2;PLC;12/24V DC;;;;35.5;90;58;;;;4034106029517
 Siemens SCALANCE XB005 Unmanaged Industrial Ethernet Switch 5x RJ45;SIE.6GK5005-0BA00-1AB2;Siemens;6GK5005-0BA00-1AB2;;;1;pcs;Ethernet switch;;;SCALANCE XB005;PLC;24V DC;;;;45;100;87;;;;4019169853903
