@@ -1,15 +1,15 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Abschluss- und Zwischenplatte, 1 mm dick, grau;WAGO.859-525;Wago;859-525;;Wago;1;stk;;;;859-525;Relais, Schütze;;;;;1;;90.4;;;;4017332611695
-Brücker, für Brückungsschacht, 10-fach, isoliert, lichtgrau;WAGO.859-410;Wago;859-410;;Wago;1;stk;;;;859-410;Relais, Schütze;;;;;58;21,5;2.5;;;;4066966271904
-Brücker, für Brückungsschacht, 2-fach, isoliert, lichtgrau;WAGO.859-402;Wago;859-402;;Wago;1;stk;;;;859-402;Relais, Schütze;;;;;10;21,5;2.5;;;;4066966274165
-Brücker, für Brückungsschacht, 3-fach, isoliert, lichtgrau;WAGO.859-403;Wago;859-403;;Wago;1;stk;;;;859-403;Relais, Schütze;;;;;16;21,5;2.5;;;;4066966272352
-Brücker, für Brückungsschacht, 4-fach, isoliert, lichtgrau;WAGO.859-404;Wago;859-404;;Wago;1;stk;;;;859-404;Relais, Schütze;;;;;22;21,5;2.5;;;;4066966271300
-Brücker, für Brückungsschacht, 5-fach, isoliert, lichtgrau;WAGO.859-405;Wago;859-405;;Wago;1;stk;;;;859-405;Relais, Schütze;;;;;28;21,5;2.5;;;;4066966270969
-Brücker, für Brückungsschacht, 6-fach, isoliert, lichtgrau;WAGO.859-406;Wago;859-406;;Wago;1;stk;;;;859-406;Relais, Schütze;;;;;34;21,5;2.5;;;;4066966271072
-Brücker, für Brückungsschacht, 7-fach, isoliert, lichtgrau;WAGO.859-407;Wago;859-407;;Wago;1;stk;;;;859-407;Relais, Schütze;;;;;40;21,5;2.5;;;;4066966274097
-Brücker, für Brückungsschacht, 8-fach, isoliert, lichtgrau;WAGO.859-408;Wago;859-408;;Wago;1;stk;;;;859-408;Relais, Schütze;;;;;46;21,5;2.5;;;;4066966272536
-Brücker, für Brückungsschacht, 9-fach, isoliert, lichtgrau;WAGO.859-409;Wago;859-409;;Wago;1;stk;;;;859-409;Relais, Schütze;;;;;52;21,5;2.5;;;;4066966274028
+Abschluss- und Zwischenplatte, 1 mm dick, grau;WAGO.859-525;Wago;859-525;;Wago;1;stk;;;;859-525;Relais, Schütze;;;;;1;;90,4;;;;4017332611695
+Brücker, für Brückungsschacht, 10-fach, isoliert, lichtgrau;WAGO.859-410;Wago;859-410;;Wago;1;stk;;;;859-410;Relais, Schütze;;;;;58;21,5;2,5;;;;4066966271904
+Brücker, für Brückungsschacht, 2-fach, isoliert, lichtgrau;WAGO.859-402;Wago;859-402;;Wago;1;stk;;;;859-402;Relais, Schütze;;;;;10;21,5;2,5;;;;4066966274165
+Brücker, für Brückungsschacht, 3-fach, isoliert, lichtgrau;WAGO.859-403;Wago;859-403;;Wago;1;stk;;;;859-403;Relais, Schütze;;;;;16;21,5;2,5;;;;4066966272352
+Brücker, für Brückungsschacht, 4-fach, isoliert, lichtgrau;WAGO.859-404;Wago;859-404;;Wago;1;stk;;;;859-404;Relais, Schütze;;;;;22;21,5;2,5;;;;4066966271300
+Brücker, für Brückungsschacht, 5-fach, isoliert, lichtgrau;WAGO.859-405;Wago;859-405;;Wago;1;stk;;;;859-405;Relais, Schütze;;;;;28;21,5;2,5;;;;4066966270969
+Brücker, für Brückungsschacht, 6-fach, isoliert, lichtgrau;WAGO.859-406;Wago;859-406;;Wago;1;stk;;;;859-406;Relais, Schütze;;;;;34;21,5;2,5;;;;4066966271072
+Brücker, für Brückungsschacht, 7-fach, isoliert, lichtgrau;WAGO.859-407;Wago;859-407;;Wago;1;stk;;;;859-407;Relais, Schütze;;;;;40;21,5;2,5;;;;4066966274097
+Brücker, für Brückungsschacht, 8-fach, isoliert, lichtgrau;WAGO.859-408;Wago;859-408;;Wago;1;stk;;;;859-408;Relais, Schütze;;;;;46;21,5;2,5;;;;4066966272536
+Brücker, für Brückungsschacht, 9-fach, isoliert, lichtgrau;WAGO.859-409;Wago;859-409;;Wago;1;stk;;;;859-409;Relais, Schütze;;;;;52;21,5;2,5;;;;4066966274028
 Optokopplermodul, 2-fach, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 31,2 V, Grenzdauerstrom 3 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, lichtgrau;WAGO.857-1430;Wago;857-1430;;Wago;1;stk;;;;857-1430;Relais, Schütze;;;;;6;94;97,8;;;;4066966389999
 Optokopplermodul, 2-fach, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, lichtgrau;WAGO.857-1494;Wago;857-1494;;Wago;1;stk;;;;857-1494;Relais, Schütze;;;;;6;94;97,8;;;;4066966390100
 Optokopplermodul, 2-fach, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,5 A, 2 Wechsler, Statusanzeige gelb, 6 mm Baubreite, lichtgrau;WAGO.857-1432;Wago;857-1432;;Wago;1;stk;;;;857-1432;Relais, Schütze;;;;;6;94;97,8;;;;4066966389852

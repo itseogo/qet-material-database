@@ -1,15 +1,15 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-WAGO 750-8212 Controller PFC200 G2 2x Ethernet RS-232/485;WAGO.750-8212;Wago;750-8212;;;1;pcs;PLC CPU;;;750-8212;PLC;24V DC;;;;71.5;100;71.9;;;;4055143758789
-WAGO 750-8210 Controller PFC200 G2 4x Ethernet;WAGO.750-8210;Wago;750-8210;;;1;pcs;PLC CPU;;;750-8210;PLC;24V DC;;;;71.5;100;71.9;;;;4055143981378
+WAGO 750-8212 Controller PFC200 G2 2x Ethernet RS-232/485;WAGO.750-8212;Wago;750-8212;;;1;pcs;PLC CPU;;;750-8212;PLC;24V DC;;;;71,5;100;71,9;;;;4055143758789
+WAGO 750-8210 Controller PFC200 G2 4x Ethernet;WAGO.750-8210;Wago;750-8210;;;1;pcs;PLC CPU;;;750-8210;PLC;24V DC;;;;71,5;100;71,9;;;;4055143981378
 WAGO 751-9301 Compact Controller 100 8DI 4DO 2AI 2AO 2PT1000 REG;WAGO.751-9301;Wago;751-9301;;;1;pcs;PLC CPU;;;751-9301;PLC;24V DC;;;;108;90;55;;;;4066966192865
 WAGO 750-375 Feldbuskoppler PROFINET IO Advanced G3;WAGO.750-375;Wago;750-375;;;1;pcs;Fieldbus coupler;;;750-375;PLC;24V DC;;;;62;100;65;;;;4050821687436
-WAGO 750-430 8-Kanal Digitaleingangsklemme 24V DC 3ms;WAGO.750-430;Wago;750-430;;;1;pcs;PLC input module;;;750-430;PLC;24V DC;;;;12;100;67.8;;;;4045454392802
+WAGO 750-430 8-Kanal Digitaleingangsklemme 24V DC 3ms;WAGO.750-430;Wago;750-430;;;1;pcs;PLC input module;;;750-430;PLC;24V DC;;;;12;100;67,8;;;;4045454392802
 WAGO 750-1405 16-Kanal Digitaleingangsklemme 24V DC 3ms;WAGO.750-1405;Wago;750-1405;;;1;pcs;PLC input module;;;750-1405;PLC;24V DC;;;;12;100;69;;;;4045454905590
-WAGO 750-530 8-Kanal Digitalausgangsklemme 24V DC 0,5A;WAGO.750-530;Wago;750-530;;;1;pcs;PLC output module;;;750-530;PLC;24V DC;;;;12;100;67.8;;;;4045454686901
+WAGO 750-530 8-Kanal Digitalausgangsklemme 24V DC 0,5A;WAGO.750-530;Wago;750-530;;;1;pcs;PLC output module;;;750-530;PLC;24V DC;;;;12;100;67,8;;;;4045454686901
 WAGO 750-1504 16-Kanal Digitalausgangsklemme 24V DC 0,5A;WAGO.750-1504;Wago;750-1504;;;1;pcs;PLC output module;;;750-1504;PLC;24V DC;;;;12;100;69;;;;4045454905576
-WAGO 750-455 4-Kanal Analogeingangsklemme 4-20mA;WAGO.750-455;Wago;750-455;;;1;pcs;PLC analog module;;;750-455;PLC;24V DC;;;;12;100;69.8;;;;4045454439606
-WAGO 750-555 4-Kanal Analogausgangsklemme 4-20mA;WAGO.750-555;Wago;750-555;;;1;pcs;PLC analog module;;;750-555;PLC;24V DC;;;;12;100;69.8;;;;4045454643089
-WAGO 750-461 2-Kanal Analogeingangsklemme RTD Pt100;WAGO.750-461;Wago;750-461;;;1;pcs;PLC temperature module;;;750-461;PLC;24V DC;;;;12;100;69.8;;;;4045454486679
-WAGO 750-602 Potenzialeinspeiseklemme 24V DC;WAGO.750-602;Wago;750-602;;;1;pcs;PLC power feed module;;;750-602;PLC;24V DC;;;;12;100;69.8;;;;4045454393731
-WAGO 750-600 Endklemme Bus-Endmodul;WAGO.750-600;Wago;750-600;;;1;pcs;PLC accessory;;;750-600;PLC;24V DC;;;;12;100;69.8;;;;4045454073985
+WAGO 750-455 4-Kanal Analogeingangsklemme 4-20mA;WAGO.750-455;Wago;750-455;;;1;pcs;PLC analog module;;;750-455;PLC;24V DC;;;;12;100;69,8;;;;4045454439606
+WAGO 750-555 4-Kanal Analogausgangsklemme 4-20mA;WAGO.750-555;Wago;750-555;;;1;pcs;PLC analog module;;;750-555;PLC;24V DC;;;;12;100;69,8;;;;4045454643089
+WAGO 750-461 2-Kanal Analogeingangsklemme RTD Pt100;WAGO.750-461;Wago;750-461;;;1;pcs;PLC temperature module;;;750-461;PLC;24V DC;;;;12;100;69,8;;;;4045454486679
+WAGO 750-602 Potenzialeinspeiseklemme 24V DC;WAGO.750-602;Wago;750-602;;;1;pcs;PLC power feed module;;;750-602;PLC;24V DC;;;;12;100;69,8;;;;4045454393731
+WAGO 750-600 Endklemme Bus-Endmodul;WAGO.750-600;Wago;750-600;;;1;pcs;PLC accessory;;;750-600;PLC;24V DC;;;;12;100;69,8;;;;4045454073985
