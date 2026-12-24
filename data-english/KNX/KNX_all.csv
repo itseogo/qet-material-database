@@ -22,7 +22,7 @@ Jung IPR 300 SREG KNX IP-Router Secure 2 mod. REG;JUNG.IPR300SREG;Jung;IPR 300 S
 Jung 2308.16 REGHM KNX Switch actuator 8-way 16A manual override REG;JUNG.2308.16REGHM;Jung;2308.16 REGHM;;;1;pcs;KNX switch actuator;;;2308.16 REGHM;KNX;230V AC;16A;;;144;90;70;;;;4011377020924
 Jung 2504 REGHE KNX Blind actuator 4-way 230V AC 4 mod. REG;JUNG.2504REGHE;Jung;2504 REGHE;;;1;pcs;KNX blind actuator;;;2504 REGHE;KNX;230V AC;;;;72;90;70;;;;4011377020955
 Jung 3904 REGHE KNX LED-Universal-Dimming actuator 4-way REG;JUNG.3904REGHE;Jung;3904 REGHE;;;1;pcs;KNX dimming actuator;;;3904 REGHE;KNX;230V AC;;;;72;90;70;;;;4011377117020
-MDT STV-0640.02 KNX Busspannungsversorgung 640mA 4 mod. REG;MDT.STV-0640.02;MDT;STV-0640.02;;;1;pcs;KNX power supply;;;STV-0640.02;KNX;230V AC;0,64A;;;72;90;65;;;;4251916100070
+MDT STV-0640.02 KNX bus power supply 640mA 4 mod. REG;MDT.STV-0640.02;MDT;STV-0640.02;;;1;pcs;KNX power supply;;;STV-0640.02;KNX;230V AC;0,64A;;;72;90;65;;;;4251916100070
 MDT SCN-IP000.03 KNX IP Interface Secure 2 mod. REG;MDT.SCN-IP000.03;MDT;SCN-IP000.03;;;1;pcs;KNX IP interface;;;SCN-IP000.03;KNX;30V DC;;;;36;90;65;;;;4251916100100
 MDT AKI-0816.03 KNX Switch actuator 8-way 16A 8 mod. REG;MDT.AKI-0816.03;MDT;AKI-0816.03;;;1;pcs;KNX switch actuator;;;AKI-0816.03;KNX;230V AC;16A;;;144;90;65;;;;
 MDT AKS-1216.03 KNX Switch actuator 12-way 16A 8 mod. REG;MDT.AKS-1216.03;MDT;AKS-1216.03;;;1;pcs;KNX switch actuator;;;AKS-1216.03;KNX;230V AC;16A;;;144;90;65;;;;4251916130350
@@ -31,13 +31,42 @@ MDT AKD-0401.02 KNX Universal-Dimming actuator 4-way 6 mod. REG;MDT.AKD-0401.02;
 MDT AKH-0800.03 KNX Heating actuator 8-way 4 mod. REG;MDT.AKH-0800.03;MDT;AKH-0800.03;;;1;pcs;KNX heating actuator;;;AKH-0800.03;KNX;230V AC;;;;72;90;65;;;;4251916130152
 MDT BE-08000.02 KNX Binary input 8-way potentialfrei 4 mod. REG;MDT.BE-08000.02;MDT;BE-08000.02;;;1;pcs;KNX binary input;;;BE-08000.02;KNX;30V DC;;;;72;90;65;;;;4251916110079
 MDT BE-GT2TW.02 KNX Glastaster II Smart white with Temperatursensor UP;MDT.BE-GT2TW.02;MDT;BE-GT2TW.02;;;1;pcs;KNX pushbutton sensor;;;BE-GT2TW.02;KNX;30V DC;;;;92;92;28;;;;4251916112240
+MDT AIO-0210V.01 KNX analog actuator 2-way 2 mod. UP;MDT.AIO-0210V.01;MDT;AIO-0210V.01;;;1;pcs;KNX analog actuator;;;AIO-0210V.01;KNX;;;;;;;;;;;
+MDT AIO-0410V.01 KNX analog actuator 4-way 2 mod. REG;MDT.AIO-0410V.01;MDT;AIO-0410V.01;;;1;pcs;KNX analog actuator;;;AIO-0410V.01;KNX;;;;;36;90;65;;;;
+MDT AKI-0416.04 KNX Switch actuator 4-way 16A 4 mod. REG;MDT.AKI-0416.04;MDT;AKI-0416.04;;;1;pcs;KNX switch actuator;;;AKI-0416.04;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AKI-0816.04 KNX Switch actuator 8-way 16A 8 mod. REG;MDT.AKI-0816.04;MDT;AKI-0816.04;;;1;pcs;KNX switch actuator;;;AKI-0816.04;KNX;230V AC;16A;;;144;90;65;;;;
+MDT AKI-1216.04 KNX Switch actuator 12-way 16A 12 mod. REG;MDT.AKI-1216.04;MDT;AKI-1216.04;;;1;pcs;KNX switch actuator;;;AKI-1216.04;KNX;230V AC;16A;;;216;90;65;;;;
+MDT AKK-0216.03 KNX Switch actuator 2-way 16A 2 mod. REG;MDT.AKK-0216.03;MDT;AKK-0216.03;;;1;pcs;KNX switch actuator;;;AKK-0216.03;KNX;230V AC;16A;;;36;90;65;;;;
+MDT AKK-0416.03 KNX Switch actuator 4-way 16A 2 mod. REG;MDT.AKK-0416.03;MDT;AKK-0416.03;;;1;pcs;KNX switch actuator;;;AKK-0416.03;KNX;230V AC;16A;;;36;90;65;;;;
+MDT AKK-04FC.03 KNX Switch actuator Fan Coil REG;MDT.AKK-04FC.03;MDT;AKK-04FC.03;;;1;pcs;KNX switch actuator;;;AKK-04FC.03;KNX;230V AC;;;;;;;;;;
+MDT AKK-0816.03 KNX Switch actuator 8-way 16A 4 mod. REG;MDT.AKK-0816.03;MDT;AKK-0816.03;;;1;pcs;KNX switch actuator;;;AKK-0816.03;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AKK-1616.03 KNX Switch actuator 16-way 16A 8 mod. REG;MDT.AKK-1616.03;MDT;AKK-1616.03;;;1;pcs;KNX switch actuator;;;AKK-1616.03;KNX;230V AC;16A;;;144;90;65;;;;
+MDT AKK-2416.03 KNX Switch actuator 24-way 16A 12 mod. REG;MDT.AKK-2416.03;MDT;AKK-2416.03;;;1;pcs;KNX switch actuator;;;AKK-2416.03;KNX;230V AC;16A;;;216;90;65;;;;
+MDT AKS-0410.03 KNX Switch actuator 4-way 10A 4 mod. REG;MDT.AKS-0410.03;MDT;AKS-0410.03;;;1;pcs;KNX switch actuator;;;AKS-0410.03;KNX;230V AC;10A;;;72;90;65;;;;
+MDT AKS-0416.03 KNX Switch actuator 4-way 16A 4 mod. REG;MDT.AKS-0416.03;MDT;AKS-0416.03;;;1;pcs;KNX switch actuator;;;AKS-0416.03;KNX;230V AC;16A;;;72;90;65;;;;
+MDT AKS-0810.03 KNX Switch actuator 8-way 10A 6 mod. REG;MDT.AKS-0810.03;MDT;AKS-0810.03;;;1;pcs;KNX switch actuator;;;AKS-0810.03;KNX;230V AC;10A;;;108;90;65;;;;
+MDT AKS-0816.03 KNX Switch actuator 8-way 16A 6 mod. REG;MDT.AKS-0816.03;MDT;AKS-0816.03;;;1;pcs;KNX switch actuator;;;AKS-0816.03;KNX;230V AC;16A;;;108;90;65;;;;
+MDT AKS-1210.03 KNX Switch actuator 12-way 10A 8 mod. REG;MDT.AKS-1210.03;MDT;AKS-1210.03;;;1;pcs;KNX switch actuator;;;AKS-1210.03;KNX;230V AC;10A;;;144;90;65;;;;
+MDT AKS-1616.03 KNX Switch actuator 16-way 16A 8 mod. REG;MDT.AKS-1616.03;MDT;AKS-1616.03;;;1;pcs;KNX switch actuator;;;AKS-1616.03;KNX;230V AC;16A;;;144;90;65;;;;
+MDT AKS-2016.03 KNX Switch actuator 20-way 16A 12 mod. REG;MDT.AKS-2016.03;MDT;AKS-2016.03;;;1;pcs;KNX switch actuator;;;AKS-2016.03;KNX;230V AC;16A;;;216;90;65;;;;
+MDT AKS-2416.03 KNX Switch actuator 24-way 16A 12 mod. REG;MDT.AKS-2416.03;MDT;AKS-2416.03;;;1;pcs;KNX switch actuator;;;AKS-2416.03;KNX;230V AC;16A;;;216;90;65;;;;
+MDT SCN-IP100.03 KNX IP Router 2 mod. REG;MDT.SCN-IP100.03;MDT;SCN-IP100.03;;;1;pcs;KNX IP router;;;SCN-IP100.03;KNX;30V DC;;;;36;90;65;;;;
+MDT SCN-LK001.03 KNX line coupler 2 mod. REG;MDT.SCN-LK001.03;MDT;SCN-LK001.03;;;1;pcs;KNX line coupler;;;SCN-LK001.03;KNX;30V DC;;;;36;90;65;;;;
+MDT SCN-SAFE.01 KNX safety module 2 mod. REG;MDT.SCN-SAFE.01;MDT;SCN-SAFE.01;;;1;pcs;KNX system device;;;SCN-SAFE.01;KNX;30V DC;;;;36;90;65;;;;
+MDT SCN-USBR.02 KNX USB Interface 2 mod. REG;MDT.SCN-USBR.02;MDT;SCN-USBR.02;;;1;pcs;KNX system device;;;SCN-USBR.02;KNX;30V DC;;;;36;90;65;;;;
+MDT STC-0640.01 KNX bus power supply 640mA 4 mod. REG;MDT.STC-0640.01;MDT;STC-0640.01;;;1;pcs;KNX power supply;;;STC-0640.01;KNX;230V AC;0,64A;;;72;90;65;;;;
+MDT STC-0960.01 KNX bus power supply 960mA 6 mod. REG;MDT.STC-0960.01;MDT;STC-0960.01;;;1;pcs;KNX power supply;;;STC-0960.01;KNX;230V AC;0,96A;;;108;90;65;;;;
+MDT STC-1280.01 KNX bus power supply 1280mA 6 mod. REG;MDT.STC-1280.01;MDT;STC-1280.01;;;1;pcs;KNX power supply;;;STC-1280.01;KNX;230V AC;1,28A;;;108;90;65;;;;
+MDT STR-0640.01 KNX bus power supply 640mA 6 mod. REG;MDT.STR-0640.01;MDT;STR-0640.01;;;1;pcs;KNX power supply;;;STR-0640.01;KNX;230V AC;0,64A;;;108;90;65;;;;
+MDT STV-0160.02 KNX bus power supply 160mA 2 mod. REG;MDT.STV-0160.02;MDT;STV-0160.02;;;1;pcs;KNX power supply;;;STV-0160.02;KNX;230V AC;0,16A;;;36;90;65;;;;
+MDT STV-0320.02 KNX bus power supply 320mA 2 mod. REG;MDT.STV-0320.02;MDT;STV-0320.02;;;1;pcs;KNX power supply;;;STV-0320.02;KNX;230V AC;0,32A;;;36;90;65;;;;
 Siemens GAMMA N 125/22 KNX Power supply 640mA 4 mod. REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;pcs;KNX power supply;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;4001869435527
 Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2 mod. REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;pcs;KNX IP interface;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;4047625006235
 Siemens GAMMA N 512/12 KNX Switch actuator REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;pcs;KNX switch actuator;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;;
 Siemens GAMMA N 523/02 KNX Blind actuator REG;SIE.5WG1523-1AB02;Siemens;5WG1523-1AB02;;;1;pcs;KNX blind actuator;;;N 523/02;KNX;230V AC;;;;72;90;60;;;;4001869304632
 Siemens GAMMA N 562/02 KNX Heating actuator REG;SIE.5WG1562-1AB02;Siemens;5WG1562-1AB02;;;1;pcs;KNX heating actuator;;;N 562/02;KNX;230V AC;;;;72;90;60;;;;
 Theben PS 640 mA T KNX Power supply 640mA 4 mod. REG;THB.9070958;Theben;9070958;;;1;pcs;KNX power supply;;;PS 640 mA T KNX;KNX;230V AC;0,64A;;;72;90;65;;;;4003468902295
-Theben Sec KNX Linienkoppler Data Secure 2 mod. REG;THB.9080048;Theben;9080048;;;1;pcs;KNX line coupler;;;Sec KNX;KNX;30V DC;;;;36;90;65;;;;4003468906255
+Theben Sec KNX line coupler Data Secure 2 mod. REG;THB.9080048;Theben;9080048;;;1;pcs;KNX line coupler;;;Sec KNX;KNX;30V DC;;;;36;90;65;;;;4003468906255
 Theben RMG 8 S KNX Switch actuator 8-way 16A MIX2 base module REG;THB.4930220;Theben;4930220;;;1;pcs;KNX switch actuator;;;RMG 8 S KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493069
 Theben RMG 8 T KNX Schalt-/Blind actuator 8-way MIX2 base module REG;THB.4930200;Theben;4930200;;;1;pcs;KNX switch actuator;;;RMG 8 T KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468490815
 Theben RMG 4 I KNX Switch actuator 4-way Strommessung MIX2 base module REG;THB.4930210;Theben;4930210;;;1;pcs;KNX switch actuator;;;RMG 4 I KNX;KNX;230V AC;16A;;;72;90;65;;;;4003468493083

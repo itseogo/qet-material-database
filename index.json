@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-24T03:46:42Z",
-  "commit": "d4e27a3",
+  "database_updated": "2026-12-24T03:47:11Z",
+  "commit": "1217e4d",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "b49e90136d7f4baa7472eb98c194f4e741817af2c299027fdaee17ee68477040",
+  "all_sha256": "694e4568fb3e94a87328e46eb050d262d60721a4de68228d1a420f3b2cb50d11",
   "manufacturers": [
     {
       "id": "abb",
@@ -368,9 +368,9 @@
       "id": "mdt",
       "name": "MDT",
       "file": "manufacturers/mdt.csv",
-      "items": 9,
+      "items": 38,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "99d5033d38377937914378663b05e1220e580fbec6c1c3f061e92a89b401d0d4"
+      "sha256": "994e7eee6b4b4418015d9ecec96f8d46d515d4c71619ad01e97355a0d7f6ded8"
     },
     {
       "id": "mean_well",
@@ -561,7 +561,7 @@
       "name": "Shelly",
       "file": "manufacturers/shelly.csv",
       "items": 38,
-      "updated": "2026-12-24T03:46:42Z",
+      "updated": "2026-12-24T03:47:11Z",
       "sha256": "049d511a3735462e44797a99b439c1e880f050780719bf95d094b17004633710"
     },
     {
@@ -618,7 +618,7 @@
       "file": "manufacturers/theben.csv",
       "items": 20,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "4bc7ae420deb1df071abb38f12ccc18e9ab20774368a89fe1f0afd3b86d0dd55"
+      "sha256": "2ae96ce7690970621f3ce5fd1c6cbf33e69eace766b94b212aff30e8f277437b"
     },
     {
       "id": "tinkerforge",
