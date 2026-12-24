@@ -19,9 +19,9 @@ Controller Modbus TCP, 4. Generation, 2 x ETHERNET;WAGO.750-891;Wago;750-891;;Wa
 Controller PFC100, 2 x ETHERNET, ECO;WAGO.750-8100;Wago;750-8100;;Wago;1;stk;;;;750-8100;SPS;;;;;;;;;;;4055143351805
 Controller PFC100, 2 x ETHERNET, RS-232/-485;WAGO.750-8102;Wago;750-8102;;Wago;1;stk;;;;750-8102;SPS;;;;;;;;;;;4055143351829
 Controller PFC100, 2 x ETHERNET;WAGO.750-8101;Wago;750-8101;;Wago;1;stk;;;;750-8101;SPS;;;;;;;;;;;4055143351843
-Controller PFC100, 2. Generation, 2 x ETHERNET, ECO;WAGO.750-8110;Wago;750-8110;;Wago;1;stk;;;;750-8110;SPS;;;;;;;;;;;4066966459951
-Controller PFC100, 2. Generation, 2 x ETHERNET, RS-232/-485;WAGO.750-8112;Wago;750-8112;;Wago;1;stk;;;;750-8112;SPS;;;;;;;;;;;4066966461046
-Controller PFC100, 2. Generation, 2 x ETHERNET;WAGO.750-8111;Wago;750-8111;;Wago;1;stk;;;;750-8111;SPS;;;;;;;;;;;4066966460858
+Controller PFC100, 2. Generation, 2 x ETHERNET, ECO;WAGO.750-8110;Wago;750-8110;;Wago;1;stk;;;;750-8110;SPS;;;;;49,5;96,8;71,9;;;;4066966459951
+Controller PFC100, 2. Generation, 2 x ETHERNET, RS-232/-485;WAGO.750-8112;Wago;750-8112;;Wago;1;stk;;;;750-8112;SPS;;;;;61,5;100;71,9;;;;4066966461046
+Controller PFC100, 2. Generation, 2 x ETHERNET;WAGO.750-8111;Wago;750-8111;;Wago;1;stk;;;;750-8111;SPS;;;;;61,5;100;71,9;;;;4066966460858
 Controller PFC200, 2 x ETHERNET, RS-232/-485, CAN, CANopen, PROFIBUS-Master;WAGO.750-8208;Wago;750-8208;;Wago;1;stk;;;;750-8208;SPS;;;;;;;;;;;4055143554220
 Controller PFC200, 2 x ETHERNET, RS-232/-485, Mobilfunkmodul;WAGO.750-8207;Wago;750-8207;;Wago;1;stk;;;;750-8207;SPS;;;;;;;;;;;4055143349765
 Controller PFC200, 2. Generation, 2 x ETHERNET, 2 x 100Base-FX;WAGO.750-8211;Wago;750-8211;;Wago;1;stk;;;;750-8211;SPS;;;;;;;;;;;4066966100921
@@ -30,5 +30,5 @@ Controller PFC200, 2. Generation, 2 x ETHERNET, RS-232/-485, CAN, CANopen, PROFI
 Controller PFC200, 2. Generation, 2 x ETHERNET, RS-232/-485, CAN, CANopen;WAGO.750-8214;Wago;750-8214;;Wago;1;stk;;;;750-8214;SPS;;;;;;;;;;;4055143759762
 Controller PFC200, 2. Generation, 2 x ETHERNET, RS-232/-485, Mobilfunkmodul 4G, EU-Variante;WAGO.750-8217;Wago;750-8217;;Wago;1;stk;;;;750-8217;SPS;;;;;;;;;;;4055143984324
 Controller PFC200, 2. Generation, 4 x ETHERNET, CAN, CANopen, USB-A;WAGO.750-8215;Wago;750-8215;;Wago;1;stk;;;;750-8215;SPS;;;;;;;;;;;4055143852883
-Controller PFC300, 2 x ETHERNET, RS-485;WAGO.750-8302;Wago;750-8302;;Wago;1;stk;;;;750-8302;SPS;;;;;;;;;;;4066966650594
+Controller PFC300, 2 x ETHERNET, RS-485;WAGO.750-8302;Wago;750-8302;;Wago;1;stk;;;;750-8302;SPS;;;;;78,6;100;71,9;;;;4066966650594
 Controller PROFIBUS-Slave;WAGO.750-833;Wago;750-833;;Wago;1;stk;;;;750-833;SPS;;;;;;;;;;;4045454527075

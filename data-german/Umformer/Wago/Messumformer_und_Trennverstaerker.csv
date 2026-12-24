@@ -1,6 +1,6 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Einspeise- und Durchgangsklemme;WAGO.857-979;Wago;857-979;;Wago;1;stk;;;;857-979;Umformer;;;;;;;;;;;4050821088189
+Einspeise- und Durchgangsklemme;WAGO.857-979;Wago;857-979;;Wago;1;stk;;;;857-979;Umformer;;;;;6;94;;;;;4050821088189
 Grenzwertschalter, Analogwerte, 1 Wechsler, Digitalausgang, Konfiguration per Software, Versorgungsspannung DC 24 V, 6 mm Baubreite, 2,50 mm²;WAGO.857-531;Wago;857-531;;Wago;1;stk;;;;857-531;Umformer;;;;;;;;;;;4066966662375
 Grenzwertschalter, RTD-Sensoren, 1 Schließer, Digitalausgang, Konfiguration per Software, Versorgungsspannung DC 24 V, 12,5 mm Baubreite;WAGO.2857-533;Wago;2857-533;;Wago;1;stk;;;;2857-533;Umformer;;;;;;;;;;;4050821676973
 Grenzwertschalter, Thermoelemente, 1 Schließer, Digitalausgang, Konfiguration per Software, Versorgungsspannung DC 24 V, 12,5 mm Baubreite;WAGO.2857-534;Wago;2857-534;;Wago;1;stk;;;;2857-534;Umformer;;;;;;;;;;;4055143242318

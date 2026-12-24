@@ -17,13 +17,13 @@ DC-DC-Wandler, Eingangsspannung DC 24 V, Ausgangsspannung DC 12 V, Ausgangsstrom
 DC-DC-Wandler, Eingangsspannung DC 24 V, Ausgangsspannung DC 5 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2801;Wago;787-2801;;Wago;1;stk;;;;787-2801;Spannungsquelle und Generator;;;;;;;;;;;4055143407052
 DC-DC-Wandler, Eingangsspannung DC 24 V, Ausgangsspannung einstellbar DC 5 V/ 10 V/ 12 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2810;Wago;787-2810;;Wago;1;stk;;;;787-2810;Spannungsquelle und Generator;;;;;;;;;;;4055143440745
 DC-DC-Wandler, Eingangsspannung DC 48 V, Ausgangsspannung DC 24 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2803;Wago;787-2803;;Wago;1;stk;;;;787-2803;Spannungsquelle und Generator;;;;;;;;;;;4055143454308
-Displaymodul;WAGO.2789-9090;Wago;2789-9090;;Wago;1;stk;;;;2789-9090;Spannungsquelle und Generator;;;;;;;;;;;4066966723540
+Displaymodul;WAGO.2789-9090;Wago;2789-9090;;Wago;1;stk;;;;2789-9090;Spannungsquelle und Generator;;;;;35;80;20;;;;4066966723540
 Kommunikationsmodul, EtherNet/IP, MQTT Pub/Sub, kommunikationsfähig;WAGO.2789-9023;Wago;2789-9023;;Wago;1;stk;;;;2789-9023;Spannungsquelle und Generator;;;;;;;;;;;4066966333367
 Kommunikationsmodul, IO-Link, kommunikationsfähig;WAGO.2789-9080;Wago;2789-9080;;Wago;1;stk;;;;2789-9080;Spannungsquelle und Generator;;;;;;;;;;;4055143905701
 Kommunikationsmodul, MODBUS RTU, RJ45, kommunikationsfähig;WAGO.2789-9015;Wago;2789-9015;;Wago;1;stk;;;;2789-9015;Spannungsquelle und Generator;;;;;;;;;;;4066966073966
 Kommunikationsmodul, MODBUS TCP, kommunikationsfähig;WAGO.2789-9052;Wago;2789-9052;;Wago;1;stk;;;;2789-9052;Spannungsquelle und Generator;;;;;;;;;;;4066966419481
-Primär getaktete Stromversorgung, 1-phasig, Ausgangsspannung DC 22 V, Ausgangsstrom 1 A;WAGO.787-914;Wago;787-914;;Wago;1;stk;;;;787-914;Spannungsquelle und Generator;;;;;;;;;;;4055143576239
-Primär getaktete Stromversorgung, 1-phasig, Ausgangsspannung DC 24 V, Ausgangsstrom 1 A;WAGO.787-2852;Wago;787-2852;;Wago;1;stk;;;;787-2852;Spannungsquelle und Generator;;;;;;;;;;;4055143295529
+Primär getaktete Stromversorgung, 1-phasig, Ausgangsspannung DC 22 V, Ausgangsstrom 1 A;WAGO.787-914;Wago;787-914;;Wago;1;stk;;;;787-914;Spannungsquelle und Generator;;;;;45;138;35;;;;4055143576239
+Primär getaktete Stromversorgung, 1-phasig, Ausgangsspannung DC 24 V, Ausgangsstrom 1 A;WAGO.787-2852;Wago;787-2852;;Wago;1;stk;;;;787-2852;Spannungsquelle und Generator;;;;;;105;;;;;4055143295529
 Primär getaktete Stromversorgung, Compact, 1-phasig, Ausgangsspannung DC 12 V, Ausgangsstrom 2,5 A, DC-OK LED;WAGO.787-1201;Wago;787-1201;;Wago;1;stk;;;;787-1201;Spannungsquelle und Generator;;;;;;;;;;;4055143863308
 Primär getaktete Stromversorgung, Compact, 1-phasig, Ausgangsspannung DC 12 V, Ausgangsstrom 5 A, DC-OK LED;WAGO.787-1211;Wago;787-1211;;Wago;1;stk;;;;787-1211;Spannungsquelle und Generator;;;;;;;;;;;4055143804226
 Primär getaktete Stromversorgung, Compact, 1-phasig, Ausgangsspannung DC 12 V, Ausgangsstrom 8 A, DC-OK LED;WAGO.787-1221;Wago;787-1221;;Wago;1;stk;;;;787-1221;Spannungsquelle und Generator;;;;;;;;;;;4055143863360
@@ -59,5 +59,5 @@ Stromversorgung, Pro 2, 1-phasig, Ausgangsspannung DC 48 V, Ausgangsstrom 10 A, 
 Stromversorgung, Pro 2, 1-phasig, Ausgangsspannung DC 48 V, Ausgangsstrom 2,5 A, TopBoost + PowerBoost, kommunikationsfähig;WAGO.2787-2154;Wago;2787-2154;;Wago;1;stk;;;;2787-2154;Spannungsquelle und Generator;;;;;;;;;;;4066966121384
 Stromversorgung, Pro 2, 3-phasig, Ausgangsspannung DC 48 V, Ausgangsstrom 10 A, TopBoost + PowerBoost, kommunikationsfähig;WAGO.2787-2357;Wago;2787-2357;;Wago;1;stk;;;;2787-2357;Spannungsquelle und Generator;;;;;;;;;;;4066966155877
 Stromversorgung, Pro 2, 3-phasig, Ausgangsspannung DC 48 V, Ausgangsstrom 20 A, TopBoost + PowerBoost, kommunikationsfähig;WAGO.2787-2358;Wago;2787-2358;;Wago;1;stk;;;;2787-2358;Spannungsquelle und Generator;;;;;;;;;;;4066966155891
-Transformatorstromversorgung, Eingangsspannung AC 230 V, Ausgangsspannung AC 12- 24 V, Ausgangsleistung 40 VA;WAGO.787-974;Wago;787-974;;Wago;1;stk;;;;787-974;Spannungsquelle und Generator;;;;;;;;;;;4055143487382
-Transformatorstromversorgung, Eingangsspannung AC 230 V, Ausgangsspannung AC 12- 24 V, Ausgangsleistung 63 VA;WAGO.787-976;Wago;787-976;;Wago;1;stk;;;;787-976;Spannungsquelle und Generator;;;;;;;;;;;4055143487399
+Transformatorstromversorgung, Eingangsspannung AC 230 V, Ausgangsspannung AC 12- 24 V, Ausgangsleistung 40 VA;WAGO.787-974;Wago;787-974;;Wago;1;stk;;;;787-974;Spannungsquelle und Generator;;;;;126;90;;;;;4055143487382
+Transformatorstromversorgung, Eingangsspannung AC 230 V, Ausgangsspannung AC 12- 24 V, Ausgangsleistung 63 VA;WAGO.787-976;Wago;787-976;;Wago;1;stk;;;;787-976;Spannungsquelle und Generator;;;;;144;90;;;;;4055143487399

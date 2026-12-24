@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-23T23:51:13Z",
-  "commit": "b4ddd24",
+  "database_updated": "2026-12-24T00:10:51Z",
+  "commit": "5e06c00",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "285062b2a6bfa00106e076c09747e71bd1c014b6268fac1cc6cbccf7152bf6ef",
+  "all_sha256": "2a99e7dcaad06d42aa6066d930a8d5fc3a920eb7c7f917315c887438d9eafe7b",
   "manufacturers": [
     {
       "id": "abb",
@@ -657,8 +657,8 @@
       "name": "Wago",
       "file": "manufacturers_de/wago.csv",
       "items": 1155,
-      "updated": "2026-12-23T14:33:08Z",
-      "sha256": "52264afc9e04a127a5392a9dd62973e477fd9760a8fca1116c97e52995118e06"
+      "updated": "2026-12-24T00:10:51Z",
+      "sha256": "b144ddc8c6df87acfcb78407ee72d6407d17766dea0c54787e7e25c31349f77e"
     },
     {
       "id": "walther_werke",
