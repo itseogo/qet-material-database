@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 6,286 items, English default):**
+> **Direct download – complete database (all 6,314 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -123,6 +123,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | :--- | :--- | :--- |
 | **Adamczewski** | [`Adamczewski_all.csv`](data-english/Converters/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
 | **Danfoss** | [`Danfoss_all.csv`](data-english/Converters/Danfoss/Danfoss_all.csv) | `VLT_Micro_Drive_FC51` (VLT Micro Drive FC 51 VFDs 0.37–1.5 kW 1~ 230 V & 0.37–7.5 kW 3~ 400 V), `VLT_AQUA_Drive_FC202` (VLT AQUA Drive FC 202 VFDs 0.37–30 kW 3~ 380–480 V IP20 frames A2–B4) |
+| **Endress+Hauser** | [`Endress_Hauser_all.csv`](data-english/Converters/Endress_Hauser/Endress_Hauser_all.csv) | `RN22_RN42_Speisetrenner` (RN22 1-/2-channel & RN42 wide-range active barriers / power supply isolators 4–20 mA HART, standard & Ex i) |
 | **Chr. Mayr** | [`Mayr_all.csv`](data-english/Converters/Mayr/Mayr_all.csv) | `ROBA_Schaltmodule` (ROBA switch 017.110.2 & ROBA multiswitch 019.100.2 fast-switching rectifiers 100–500 V AC 1.5/2 A IP65/IP20, ROBA switch 24V 018.100.2 DC module 24 V DC 5 A IP00) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-english/Converters/Phoenix_Contact/Phoenix_Contact_all.csv) | `MINI_Analog_Pro_Trennverstaerker` (`MINI MCR-2` isolation amps, passive isolators, RTD/TC) |
 | **PR electronics** | [`PR_electronics_all.csv`](data-english/Converters/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
@@ -215,6 +216,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **ifm electronic** | [`ifm_all.csv`](data-english/Measuring_Instruments/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |
 | **Janitza** | [`Janitza_all.csv`](data-english/Measuring_Instruments/Janitza/Janitza_all.csv) | `Janitza_Stromwandler` (ASK/CTB plug-on & KUW1/2/4 split-core current transformers 100–600/5 A), `Janitza_UMG_Energiezaehler` (UMG 103-CBM, UMG 604E-PRO, UMG 96RM-E, UMG 96-PA/-MID+, UMG 96-PQ-L & UMG 801) |
 | **NZR** | [`NZR_all.csv`](data-english/Measuring_Instruments/NZR/NZR_all.csv) | `NZR_ENZR_Stromwandler` (ENZR 3010 MessEV calibrated 100/250/400/5 A current transformers) |
+| **Endress+Hauser** | [`Endress_Hauser_all.csv`](data-english/Measuring_Instruments/Endress_Hauser/Endress_Hauser_all.csv) | `Druck_Fuellstand_Cerabar_Micropilot` (Cerabar PMC21/PMP21/PMC51B/PMP51B pressure, Deltapilot FMB50, Waterpilot FMX21, Micropilot FMR10/10B/20/60B/62B radar), `Analyse_Sauerstoff_NH4_Liquiline` (Oxymax COS61D/51D/81E O2, ISEmax CAS40D & CA80AM NH4+, Liquiline CM442/444/448/442R/444R/CM82 transmitters) |
 | **Oppermann Regelgeräte** | [`Oppermann_all.csv`](data-english/Measuring_Instruments/Oppermann/Oppermann_all.csv) | `Oppermann_HLK_Sensoren_KRM` (PT1000 duct/strap-on/outdoor sensors & KRM-X duct smoke detectors) |
 | **Pepperl+Fuchs** | [`Pepperl_Fuchs_all.csv`](data-english/Measuring_Instruments/Pepperl_Fuchs/Pepperl_Fuchs_all.csv) | `Pepperl_Fuchs_Sensoren_K-System` (NBB/NBN inductive, UC500 ultrasonic, KFD2 Ex i barriers) |
 | **VEGA** | [`VEGA_all.csv`](data-english/Measuring_Instruments/VEGA/VEGA_all.csv) | `VEGA_Fuellstand_Druck` (VEGAPULS C 11–23, VEGABAR 28/38, VEGAPOINT 21, VEGASWING 51, VEGAMET 841, VEGAWELL 52, VEGABOX 03) |
@@ -340,7 +342,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 6.286 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 6.314 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -469,6 +471,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | :--- | :--- | :--- |
 | **Adamczewski** | [`Adamczewski_all.csv`](data-german/Umformer/Adamczewski/Adamczewski_all.csv) | `Adamczewski_Trennverstaerker` (`AD-TV`, `AD-STV`, `AD-MV`) |
 | **Danfoss** | [`Danfoss_all.csv`](data-german/Umformer/Danfoss/Danfoss_all.csv) | `VLT_Micro_Drive_FC51` (VLT Micro Drive FC 51 Frequenzumrichter 0,37–1,5 kW 1~ 230 V & 0,37–7,5 kW 3~ 400 V), `VLT_AQUA_Drive_FC202` (VLT AQUA Drive FC 202 Frequenzumrichter 0,37–30 kW 3~ 380–480 V IP20 Baugrößen A2–B4) |
+| **Endress+Hauser** | [`Endress_Hauser_all.csv`](data-german/Umformer/Endress_Hauser/Endress_Hauser_all.csv) | `RN22_RN42_Speisetrenner` (RN22 1-/2-Kanal & RN42 Weitbereich Speisetrenner / Aktive Barrieren 4–20 mA HART, Standard & Ex i) |
 | **Chr. Mayr** | [`Mayr_all.csv`](data-german/Umformer/Mayr/Mayr_all.csv) | `ROBA_Schaltmodule` (ROBA switch 017.110.2 & ROBA multiswitch 019.100.2 Schnellschaltgleichrichter 100–500 V AC 1,5/2 A IP65/IP20, ROBA switch 24V 018.100.2 Gleichstrommodul 24 V DC 5 A IP00) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/Umformer/Phoenix_Contact/Phoenix_Contact_all.csv) | `MINI_Analog_Pro_Trennverstaerker` (`MINI MCR-2` Trennverstärker, Passivtrenner, RTD/TC) |
 | **PR electronics** | [`PR_electronics_all.csv`](data-german/Umformer/PR_electronics/PR_electronics_all.csv) | `PR_3000_4000_Trennverstaerker` (`3103`–`3114` & `4104`–`4131`) |
@@ -577,6 +580,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **ifm electronic** | [`ifm_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |
 | **Janitza** | [`Janitza_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Janitza/Janitza_all.csv) | `Janitza_Stromwandler` (ASK/CTB Aufsteck- & KUW1/2/4 Kabelumbau-Stromwandler 100–600/5 A), `Janitza_UMG_Energiezaehler` (UMG 103-CBM, UMG 604E-PRO, UMG 96RM-E, UMG 96-PA/-MID+, UMG 96-PQ-L & UMG 801) |
 | **NZR** | [`NZR_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/NZR/NZR_all.csv) | `NZR_ENZR_Stromwandler` (ENZR 3010 MessEV geeicht 100/250/400/5 A Aufsteck-Stromwandler) |
+| **Endress+Hauser** | [`Endress_Hauser_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Endress_Hauser/Endress_Hauser_all.csv) | `Druck_Fuellstand_Cerabar_Micropilot` (Cerabar PMC21/PMP21/PMC51B/PMP51B Druck, Deltapilot FMB50, Waterpilot FMX21, Micropilot FMR10/10B/20/60B/62B Radar), `Analyse_Sauerstoff_NH4_Liquiline` (Oxymax COS61D/51D/81E O2, ISEmax CAS40D & CA80AM NH4+, Liquiline CM442/444/448/442R/444R/CM82 Controller) |
 | **Oppermann Regelgeräte** | [`Oppermann_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Oppermann/Oppermann_all.csv) | `Oppermann_HLK_Sensoren_KRM` (PT1000 Kanal-/Anlege-/Außenfühler & KRM-X Kanalrauchmelder) |
 | **Pepperl+Fuchs** | [`Pepperl_Fuchs_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Pepperl_Fuchs/Pepperl_Fuchs_all.csv) | `Pepperl_Fuchs_Sensoren_K-System` (NBB/NBN Induktiv, UC500 Ultraschall, KFD2 Ex-i-Trennbarrieren) |
 | **VEGA** | [`VEGA_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/VEGA/VEGA_all.csv) | `VEGA_Fuellstand_Druck` (VEGAPULS C 11–23, VEGABAR 28/38, VEGAPOINT 21, VEGASWING 51, VEGAMET 841, VEGAWELL 52, VEGABOX 03) |

@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-25T14:48:18Z",
-  "commit": "f421351",
+  "database_updated": "2026-12-25T14:51:26Z",
+  "commit": "6d85cc9",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "0740975c09d197acb837c50fb9555ce30e6b64258d33f366212b18f45b030b6a",
+  "all_sha256": "e30840d18d62a756866ce54f0c454ba3ac7758bc4a2d264df4e140a8bbaf8617",
   "manufacturers": [
     {
       "id": "abb",
@@ -163,6 +163,14 @@
       "items": 3,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "cf9230933860b3eaf2fd8941a00281f3d2c13bda96e407e23e7f69beeaa19a26"
+    },
+    {
+      "id": "endress_hauser",
+      "name": "Endress+Hauser",
+      "file": "manufacturers_de/endress_hauser.csv",
+      "items": 28,
+      "updated": "2026-12-25T14:51:26Z",
+      "sha256": "4e4bf9d4eea615a3bdbfd7bfa05bd2c476ff58c6f3dfa37fdd67a42c941dcd52"
     },
     {
       "id": "eska_erich_schweizer_gmbh",
@@ -649,7 +657,7 @@
       "name": "Ubiquiti",
       "file": "manufacturers_de/ubiquiti.csv",
       "items": 32,
-      "updated": "2026-12-25T14:48:18Z",
+      "updated": "2026-12-25T14:49:00Z",
       "sha256": "dfb32253e695c81e994d61322ccf9f40189ef8b1ca3bf1e32699f9a6dd8649fd"
     },
     {

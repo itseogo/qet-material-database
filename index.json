@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-25T14:48:18Z",
-  "commit": "f421351",
+  "database_updated": "2026-12-25T14:51:26Z",
+  "commit": "6d85cc9",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "8182b23a455e372a22e1f4c0ecafb212e8af89b6b76faf3385912b3cd87b5873",
+  "all_sha256": "3b9828079906cb7c32955dba584e4839489ea53dc7a0eb40fa7804fdc3483a11",
   "manufacturers": [
     {
       "id": "abb",
@@ -163,6 +163,14 @@
       "items": 3,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "12f7d51df72e8b79f567c301e228753eb4bb89de6fe7e3d48a5b4d32d4a80c45"
+    },
+    {
+      "id": "endress_hauser",
+      "name": "Endress+Hauser",
+      "file": "manufacturers/endress_hauser.csv",
+      "items": 28,
+      "updated": "2026-12-25T14:51:26Z",
+      "sha256": "0cb173bb955d5e934e4cc1b506764fd19b469336b7586dab46dbeecf6caa4d26"
     },
     {
       "id": "eska_erich_schweizer_gmbh",
@@ -649,7 +657,7 @@
       "name": "Ubiquiti",
       "file": "manufacturers/ubiquiti.csv",
       "items": 32,
-      "updated": "2026-12-25T14:48:18Z",
+      "updated": "2026-12-25T14:49:00Z",
       "sha256": "9b2e6664b8db8fdf6d6f3a57b5e54c8c0157419f1a9a1020e825fb36fc7f2247"
     },
     {
@@ -658,7 +666,7 @@
       "file": "manufacturers/vega.csv",
       "items": 13,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "1a232a2bfaf4620536aab1713c9c45a5e60f3507363def974ffc66fea8ec3663"
+      "sha256": "9d2317d7cee346b1bda6379765b62eaed0ebfcfd6ec330689e584c1b8293a6e7"
     },
     {
       "id": "victron_energy_b_v",
