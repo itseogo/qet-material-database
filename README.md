@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 6,232 items, English default):**
+> **Direct download – complete database (all 6,286 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -257,6 +257,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-english/PLC/Phoenix_Contact/Phoenix_Contact_all.csv) | `PLCnext_Axioline_F` (AXC F 2152/3152, AXL F BK PN, DI/DO/AI/AO/RTD), `FL_SWITCH` (FL SWITCH 1005N/1008N/1016N unmanaged & 2005/2008 managed) |
 | **Siemens** | [`Siemens_all.csv`](data-english/PLC/Siemens/Siemens_all.csv) | `LOGO_8` (12/24RCE, 230RCE, DM8, AM2), `SIMATIC_S7-1200` (CPU 1211C–1217C, SM1221/1222/1223/1231/1234, PM 1207), `SIMATIC_S7-1500` (CPU 1511–1515, DI/DQ/AI), `SIMATIC_ET200SP` (IM155-6 PN, DI/DQ/AI, BaseUnits), `SIMATIC_HMI_Basic_Panels` (KTP700 Basic color PN), `SCALANCE_Switches` (XB005/XB008/XC208, CSM 1277), `AS_Interface_3RK1` (AS-i IP67 I/O modules: K60 4I/4O 2 A, K45 4I) |
 | **Trendnet** | [`Trendnet_all.csv`](data-english/PLC/Trendnet/Trendnet_all.csv) | `Industrie_Switches` (TI-G80 unmanaged industrial Gigabit DIN-rail switch, 8x RJ45, IP50, 12–56 V DC) |
+| **Ubiquiti** | [`Ubiquiti_all.csv`](data-english/PLC/Ubiquiti/Ubiquiti_all.csv) | `UniFi_Switches` (USW-Flex-Mini, USW-Flex, USW-Lite-8/16-PoE, USW-24/48-PoE, USW-Pro-24/48-PoE, USW-Aggregation), `UniFi_Access_Points` (U6+, U6-Pro, U6-LR, U6-Mesh, U6-IW, U7-Pro, U7-Pro-Max, U7-Outdoor), `UniFi_Gateways_CloudKey` (UCG-Ultra, UCG-Max, UXG-Lite, UDM-Pro, UDM-SE, UDM-Pro-Max, UCK-G2-PLUS), `UniFi_SFP_Module` (1G/10G LC Duplex/Simplex SFP/SFP+, RJ45 copper & DAC cables) |
 | **Wago** | [`Wago_all.csv`](data-english/PLC/Wago/Wago_all.csv) | `WAGO_IO_750_PFC200` (PFC200 750-8212/8210, CC100 751-9301, 750-375 PN, DI/DO/AI/AO/RTD), `Industrial_Switches_852` (852-111/112 ECO, 852-1102 Gigabit, 852-1305 Managed), `IO_Systeme` (168), `Controller` (32), `Industrial_Switches` (10), `Edge_Devices` (4) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/PLC/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (UC20-WL2000-AC, UR20-FBC-PN-IRT-V2, DI/DO/AI/AO/RTD & UR20-PF-I) |
 
@@ -339,7 +340,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 5.179 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 6.286 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -441,6 +442,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/SPS/Phoenix_Contact/Phoenix_Contact_all.csv) | `PLCnext_Axioline_F` (AXC F 2152/3152, AXL F BK PN, DI/DO/AI/AO/RTD), `FL_SWITCH` (FL SWITCH 1005N/1008N/1016N Unmanaged & 2005/2008 Managed) |
 | **Siemens** | [`Siemens_all.csv`](data-german/SPS/Siemens/Siemens_all.csv) | `LOGO_8` (12/24RCE, 230RCE, DM8, AM2), `SIMATIC_S7-1200` (CPU 1211C–1217C, SM1221/1222/1223/1231/1234, PM 1207), `SIMATIC_S7-1500` (CPU 1511–1515, DI/DQ/AI), `SIMATIC_ET200SP` (IM155-6 PN, DI/DQ/AI, BaseUnits), `SIMATIC_HMI_Basic_Panels` (KTP700 Basic color PN), `SCALANCE_Switches` (XB005/XB008/XC208, CSM 1277), `AS_Interface_3RK1` (AS-i IP67 E/A-Module: K60 4E/4A 2 A, K45 4E) |
 | **Trendnet** | [`Trendnet_all.csv`](data-german/SPS/Trendnet/Trendnet_all.csv) | `Industrie_Switches` (TI-G80 unmanaged Industrial Gigabit DIN-Rail-Switch, 8x RJ45, IP50, 12–56 V DC) |
+| **Ubiquiti** | [`Ubiquiti_all.csv`](data-german/SPS/Ubiquiti/Ubiquiti_all.csv) | `UniFi_Switches` (USW-Flex-Mini, USW-Flex, USW-Lite-8/16-PoE, USW-24/48-PoE, USW-Pro-24/48-PoE, USW-Aggregation), `UniFi_Access_Points` (U6+, U6-Pro, U6-LR, U6-Mesh, U6-IW, U7-Pro, U7-Pro-Max, U7-Outdoor), `UniFi_Gateways_CloudKey` (UCG-Ultra, UCG-Max, UXG-Lite, UDM-Pro, UDM-SE, UDM-Pro-Max, UCK-G2-PLUS), `UniFi_SFP_Module` (1G/10G LC Duplex/Simplex SFP/SFP+, RJ45 Kupfer & DAC-Kabel) |
 | **Wago** | [`Wago_all.csv`](data-german/SPS/Wago/Wago_all.csv) | `WAGO_IO_750_PFC200` (PFC200 750-8212/8210, CC100 751-9301, 750-375 PN, DI/DO/AI/AO/RTD), `Industrial_Switches_852` (852-111/112 ECO, 852-1102 Gigabit, 852-1305 Managed), `IO_Systeme` (168), `Controller` (32), `Industrial_Switches` (10), `Edge_Devices` (4) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/SPS/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (UC20-WL2000-AC, UR20-FBC-PN-IRT-V2, DI/DO/AI/AO/RTD & UR20-PF-I) |
 

@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-24T05:21:11Z",
-  "commit": "461e86a",
+  "database_updated": "2026-12-25T14:48:18Z",
+  "commit": "f421351",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "6cb041d6270cc67261cfcc0c2e715781cbc3e7bf471254cdc755b80b0c9be5fc",
+  "all_sha256": "0740975c09d197acb837c50fb9555ce30e6b64258d33f366212b18f45b030b6a",
   "manufacturers": [
     {
       "id": "abb",
@@ -577,7 +577,7 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 980,
-      "updated": "2026-12-24T04:59:51Z",
+      "updated": "2026-12-24T05:35:11Z",
       "sha256": "76553d7f4a28725d05c990200a6d4347a18c4c9465e0497808a0040dc827ca46"
     },
     {
@@ -643,6 +643,14 @@
       "items": 1,
       "updated": "2026-12-23T23:21:17Z",
       "sha256": "9bb227e21761088e2c850c91422fc6b820e0a74de26d3e952ad6d647af067160"
+    },
+    {
+      "id": "ubiquiti",
+      "name": "Ubiquiti",
+      "file": "manufacturers_de/ubiquiti.csv",
+      "items": 32,
+      "updated": "2026-12-25T14:48:18Z",
+      "sha256": "dfb32253e695c81e994d61322ccf9f40189ef8b1ca3bf1e32699f9a6dd8649fd"
     },
     {
       "id": "vega",
