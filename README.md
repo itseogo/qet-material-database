@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 9,141 items, English default):**
+> **Direct download – complete database (all 9,172 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -95,7 +95,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Tinkerforge** | [`Tinkerforge_all.csv`](data-english/E_Mobility/Tinkerforge/Tinkerforge_all.csv) | `WARP3_Charger_Wallbox` (WARP3 Charger Smart & Pro 11/22 kW 5 m / 7.5 m Type 2 cable MID/RFID) |
 | **VW / Elli** | [`VW_Elli_all.csv`](data-english/E_Mobility/VW_Elli/VW_Elli_all.csv) | `ID_Charger_Elli_Wallbox` (ID. Charger Connect 2 & Pro 2 11/22 kW 4.5 m / 7.5 m Type 2 cable MID/LTE) |
 
-#### `data-english/Sensors_Switches_Pushbuttons/` (1,108 items)
+#### `data-english/Sensors_Switches_Pushbuttons/` (1,111 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Berker** | [`Berker_all.csv`](data-english/Sensors_Switches_Pushbuttons/Berker/Berker_all.csv) | `S1_und_W1_IP55` (41: Berker S.1/B.3/B.7 flush-mount & W.1 IP55 surface-mount switches, pushbuttons & SCHUKO sockets) |
@@ -105,7 +105,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **ESYLUX** | [`ESYLUX_all.csv`](data-english/Sensors_Switches_Pushbuttons/ESYLUX/ESYLUX_all.csv) | `Praesenz_und_Bewegungsmelder` (25: PD-C 360i, MD-C 360i & RC 230i presence & motion detectors) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-english/Sensors_Switches_Pushbuttons/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET NC/NO/CO & twin thermostats for enclosures) |
 | **Gira** | [`Gira_all.csv`](data-english/Sensors_Switches_Pushbuttons/Gira/Gira_all.csv) | `System_55_und_Aufputz_IP44` (13: System 55 flush-mount & WG IP44 surface-mount switches & SCHUKO sockets) |
-| **Hager** | [`Hager_all.csv`](data-english/Sensors_Switches_Pushbuttons/Hager/Hager_all.csv) | `Lumina_Cubyko_SVN_SBN_Schalter` (23: lumina flush-mount, cubyko W.1 IP55 surface-mount & SVN/SBN DIN-rail switches, pushbuttons & LED indicators) |
+| **Hager** | [`Hager_all.csv`](data-english/Sensors_Switches_Pushbuttons/Hager/Hager_all.csv) | `Lumina_Cubyko_SVN_SBN_Schalter` (23: lumina flush-mount, cubyko W.1 IP55 surface-mount & SVN/SBN DIN-rail switches, pushbuttons & LED indicators), `REG_Steckdose_und_Signalgeraete` (3: SN016 DIN-rail SCHUKO socket & SU212/SU213 modular buzzers) |
 | **Heinrich Kopp GmbH** | [`Kopp_all.csv`](data-english/Sensors_Switches_Pushbuttons/Kopp/Kopp_all.csv) | `Blue_Electric_Paris_Milano_Europa` (18: Blue Electric IP44 surface-mount & Paris/Milano/Europa flush-mount switches & SCHUKO sockets) |
 | **Indexa** | [`Indexa_all.csv`](data-english/Sensors_Switches_Pushbuttons/Indexa/Indexa_all.csv) | `Rauchwarnmelder` (RA260 9 V block, RA170Q/RA290Q 10-year lithium battery, RA702LB 230 V AC + 9 V lithium, RA360F radio smoke alarm 868 MHz, SD283ST combined smoke/heat detector, I-NB380F-S4R, 500IDO, 500IDO/R & CHOR-E EN 54-7 detectors, Ø 98–126 mm) |
 | **Jung** | [`Jung_all.csv`](data-english/Sensors_Switches_Pushbuttons/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (surface-mount IP44 switches & sockets), `A-Serie_Unterputz` (flush-mount inserts `505 U`–`539 VU`, `A 1520 WW`, rockers & frames) |
@@ -134,9 +134,10 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Rutenbeck** | [`Rutenbeck_all.csv`](data-english/Plugs/Rutenbeck/Rutenbeck_all.csv) | `Netzwerkdosen_UP_Cat6A` (Cat.6A iso & ClassEA iso flush-mount network outlets 8/8 & 8, shielded, IP21), `Patchpanel_19Zoll_Cat6A` (PP-Cat.6A iso-24/1 & PP-ClassEA iso-24/1 19"/1 HE 24-port patch panels), `LWL_Dosen_UP_Montageadapter` (SC-D/LC-Q-MA Up flush-mount fibre adapters 1/2-way, pure white & mouse grey), `LWL_Keystone_Module` (KMK-LC-D & KMK-SC fibre keystone modules, OM3/OM4/OM5/OS2, with & without shutter) |
 | **Walther-Werke** | [`Walther_all.csv`](data-english/Plugs/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO screw `SK` & spring-loaded `CC`, 63/125 A) |
 
-#### `data-english/Transformers/` (37 items)
+#### `data-english/Transformers/` (42 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
+| **Hager** | [`Hager_all.csv`](data-english/Transformers/Hager/Hager_all.csv) | `Klingel_und_Sicherheitstransformatoren` (5: ST301/ST303/ST305 bell transformers 4–16 VA & ST312/ST314 safety transformers 25–40 VA) |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data-english/Transformers/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6.3 kVA), `MDT_Drehstrom_400V` (3-phase 1.5–10 kVA) |
 | **Siemens** | [`Siemens_all.csv`](data-english/Transformers/Siemens/Siemens_all.csv) | `SITAS_4AM_Transformatoren` (SITAS 4AM control/isolation/safety transformers 100–1000 VA, 400 V/230 V & 230/400 V → 24 V) |
 
@@ -353,7 +354,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](data-english/Voltage_Source_Generator/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1.25–20 A, 24 V DC), `Stromversorgungen` (51) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/Voltage_Source_Generator/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
-#### `data-english/Relays_Contactors/` (619 items)
+#### `data-english/Relays_Contactors/` (636 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/Relays_Contactors/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Schuetze_AF80_AF116_B6` (25: AF80/AF96/AF116 power contactors & B6/BC6 mini contactors), `Installationsschuetze_ESB` (ESB20–ESB63 REG), `Ueberlast_und_Thermistorrelais_TF42_CM-MSS` (28: TF42 thermal overload relays & CM-MSS thermistor motor protection relays) |
@@ -363,6 +364,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Eaton** | [`Eaton_all.csv`](data-english/Relays_Contactors/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (`Z-S`, `Z-R`, `TLE`, `ETR2`/`ETR4`), `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC, screw & Push-in), `Ueberlast_und_Thermistorrelais_ZB_EMT6` (22: ZB12/ZB32 thermal overload relays & EMT6 thermistor relays) |
 | **Eltako** | [`Eltako_all.csv`](data-english/Relais_Contactors/Eltako/Eltako_all.csv) | `Eltako_Reiheneinbau_Relais` (`ES12` impulse switches, `TLZ12` staircase timers, `MFZ12` multifunction timers, `ER12` relays), `Smart_Home_Baureihe14_und_61` (8: Series 14 FAM14/FSR14/FSB14/FUD14/FGW14-USB & Series 61 FSR61NP/FT55 EnOcean Smart Home) |
 | **Finder** | [`Finder_all.csv`](data-english/Relays_Contactors/Finder/Finder_all.csv) | `Finder_Relais_Zeitrelais` (Series `20`/`26` impulse, `14` staircase, `80` timer, `22` installation relays, `38`/`48`/`58` coupling relays, `40`/`55` plug-in relays) |
+| **Hager** | [`Hager_all.csv`](data-english/Relays_Contactors/Hager/Hager_all.csv) | `Installationsschuetze_Relais_Zeitschaltuhren` (17: ESC installation contactors 25–63 A, EPN impulse switches, EG/EE/EH digital & analog time switches, EMN001 staircase & EZN001 multifunction timer) |
 | **Legrand** | [`Legrand_all.csv`](data-english/Relays_Contactors/Legrand/Legrand_all.csv) | `Installationsschuetze_CX3` (CX³ 25 A 2 NO / 4 NO REG with & without manual override) |
 | **Omron** | [`Omron_all.csv`](data-english/Relays_Contactors/Omron/Omron_all.csv) | `Sicherheitsrelais_G9SE` (G9SE-221-T05 DC24 24 V DC safety relay with 5 s off-delay) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-english/Relays_Contactors/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 CO & 4 CO, 24 V DC & 230 V AC, with & without manual test button), `PLC_INTERFACE_Koppelrelais` (22: PLC-RSC & PLC-RPT coupling relays 24–230 V) |
@@ -377,7 +379,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-english/Relays_Contactors/Xylem_Flygt/Xylem_Flygt_all.csv) | `MiniCAS_II_Ueberwachungsrelais` (4: MiniCAS II pump supervision relays 24 V AC/DC, 120 V AC, 230 V AC & 11-pin DIN-rail socket) |
 | **ZIEHL** | [`Ziehl_all.csv`](data-english/Relays_Contactors/Ziehl/Ziehl_all.csv) | `Thermistor_und_Temperaturrelais_MS220_TR` (6: MS220/MSF220 thermistor & TR temperature monitoring relays) |
 
-#### `data-english/Protection_Devices/` (1,649 items)
+#### `data-english/Protection_Devices/` (1,655 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/Protection_Devices/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Type A 30/300 mA & DS201 RCBO), `Motorschutzschalter_MS132` (MS132-0.63 to MS132-32), `Motorschutzschalter_MS116_MS165` (20: MS116 up to 32 A & MS165 up to 80 A), `SLS-Schalter_S751` (S751/3 40 mm busbar & S751/3DR DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `Hauptschalter_Lasttrennschalter_OT` (16: OT16F3–OT250E03 3-pole switch-disconnectors & change-over switches), `Lastumschalter_OT` (OT16F4C–OT125F4C 4-pole manual change-over switches), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N), `Sicherungen_E90_XLP_OFAF` (28: E 91/E 93 fuse holders, XLP00/XLP1 NH switch-disconnectors & OFAF000/OFAF00 NH fuse links) |
@@ -391,7 +393,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **ETI** | [`ETI_all.csv`](data-english/Protection_Devices/ETI/ETI_all.csv) | `ETIMAT6_und_EFI_Schutzgeraete` (9: ETIMAT 6 6 kA MCBs 1p/3p & EFI-P4/EFI-4 Type A RCCBs) |
 | **Finder** | [`Finder_all.csv`](data-english/Protection_Devices/Finder/Finder_all.csv) | `Ueberspannungsschutz_7P` (Series 7P Type 1+2, Type 2 1p/3p TN-S/TT/TN-C & Type 2+3 SPDs) |
 | **GEWISS** | [`GEWISS_all.csv`](data-english/Protection_Devices/GEWISS/GEWISS_all.csv) | `Leitungsschutzschalter_MT_MTC` (31: MT60/MTC60 6 kA & MT100 10 kA MCBs), `FI_und_FILS_Schalter` (48: SD/IDP RCCBs, MDC60/MDC100 RCBOs & ReStart Autotest Pro), `Lasttrennschalter_90AM` (5: 90AM switch-disconnectors 40–125 A & residual current relay) |
-| **Hager** | [`Hager_all.csv`](data-english/Protection_Devices/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `FI_FILS_CDS_CDA_ADS` (CDS/CDA/CFA Type A 30/300 mA & ADS/ADA RCBO), `SLS-Schalter_HTS_HTN` (HTS 40 mm busbar & HTN DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SBN_h3` (SH363N/SBN REG 32–125 A & h3 100–250 A), `Lasttrennschalter_HAB_HAC_HAD_HA` (12: HAB/HAC/HAD/HA 3p/4p load break switches 20–250 A), `NH_D02_Lasttrennschalter` (LT NH000–NH3, L71M/L73M & LD043/LD046 D02) |
+| **Hager** | [`Hager_all.csv`](data-english/Protection_Devices/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `FI_FILS_CDS_CDA_ADS` (CDS/CDA/CFA Type A 30/300 mA & ADS/ADA RCBO), `SLS-Schalter_HTS_HTN` (HTS 40 mm busbar & HTN DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SBN_h3` (SH363N/SBN REG 32–125 A & h3 100–250 A), `Lasttrennschalter_HAB_HAC_HAD_HA` (12: HAB/HAC/HAD/HA 3p/4p load break switches 20–250 A), `NH_D02_Lasttrennschalter` (LT NH000–NH3, L71M/L73M & LD043/LD046 D02), `Ueberspannungsschutz_SPN_SPA` (6: SPN240D/415D/440D/440R Type 2 & SPA701Z/801Z Type 1+2+3 surge arresters) |
 | **Heinrich Kopp GmbH** | [`Kopp_all.csv`](data-english/Protection_Devices/Kopp/Kopp_all.csv) | `PRCD_Personenschutzschalter` (4: PRCD-S & PRCD-K portable RCDs 16 A 30 mA IP44/IP55) |
 | **Legrand** | [`Legrand_all.csv`](data-english/Protection_Devices/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63), `FI_FILS_DX3` (DX3-ID Type A RCCB & DX3 RCBO) |
 | **Mersen** | [`Mersen_all.csv`](data-english/Protection_Devices/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1P/3P 63 A D02 fuse disconnectors, NEOZED D01/D02 gG 2–63 A & gauge pieces), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
@@ -435,7 +437,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 9.141 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 9.172 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -521,7 +523,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Tinkerforge** | [`Tinkerforge_all.csv`](data-german/Elektromobilitaet/Tinkerforge/Tinkerforge_all.csv) | `WARP3_Charger_Wallbox` (WARP3 Charger Smart & Pro 11/22 kW 5 m / 7,5 m Typ 2 Kabel MID/RFID) |
 | **VW / Elli** | [`VW_Elli_all.csv`](data-german/Elektromobilitaet/VW_Elli/VW_Elli_all.csv) | `ID_Charger_Elli_Wallbox` (ID. Charger Connect 2 & Pro 2 11/22 kW 4,5 m / 7,5 m Typ 2 Kabel MID/LTE) |
 
-#### `data-german/Sensorik_Schalter_Taster/` (1.108 Artikel)
+#### `data-german/Sensorik_Schalter_Taster/` (1.111 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Berker** | [`Berker_all.csv`](data-german/Sensorik_Schalter_Taster/Berker/Berker_all.csv) | `S1_und_W1_IP55` (41: Berker S.1/B.3/B.7 UP & W.1 IP55 Aufputz Schalter, Taster & SCHUKO-Steckdosen) |
@@ -531,7 +533,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **ESYLUX** | [`ESYLUX_all.csv`](data-german/Sensorik_Schalter_Taster/ESYLUX/ESYLUX_all.csv) | `Praesenz_und_Bewegungsmelder` (25: PD-C 360i, MD-C 360i & RC 230i Präsenz- & Bewegungsmelder) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-german/Sensorik_Schalter_Taster/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET Öffner/Schließer/Wechsler & Doppelthermostat für Schaltschränke) |
 | **Gira** | [`Gira_all.csv`](data-german/Sensorik_Schalter_Taster/Gira/Gira_all.csv) | `System_55_und_Aufputz_IP44` (13: System 55 UP & WG IP44 Aufputz Schalter & SCHUKO-Steckdosen) |
-| **Hager** | [`Hager_all.csv`](data-german/Sensorik_Schalter_Taster/Hager/Hager_all.csv) | `Lumina_Cubyko_SVN_SBN_Schalter` (23: lumina Unterputz, cubyko W.1 IP55 Aufputz & SVN/SBN Reiheneinbau-Schalter, -Taster & -LED-Leuchtmelder) |
+| **Hager** | [`Hager_all.csv`](data-german/Sensorik_Schalter_Taster/Hager/Hager_all.csv) | `Lumina_Cubyko_SVN_SBN_Schalter` (23: lumina Unterputz, cubyko W.1 IP55 Aufputz & SVN/SBN Reiheneinbau-Schalter, -Taster & -LED-Leuchtmelder), `REG_Steckdose_und_Signalgeraete` (3: SN016 Hutschienen-SCHUKO-Steckdose & SU212/SU213 Einbau-Summer) |
 | **Heinrich Kopp GmbH** | [`Kopp_all.csv`](data-german/Sensorik_Schalter_Taster/Kopp/Kopp_all.csv) | `Blue_Electric_Paris_Milano_Europa` (18: Blue Electric IP44 Aufputz & Paris/Milano/Europa Unterputz Schalter & SCHUKO-Steckdosen) |
 | **Indexa** | [`Indexa_all.csv`](data-german/Sensorik_Schalter_Taster/Indexa/Indexa_all.csv) | `Rauchwarnmelder` (RA260 9-V-Block, RA170Q/RA290Q 10-Jahres-Lithiumbatterie, RA702LB 230 V AC + 9 V Lithium, RA360F Funkrauchmelder 868 MHz, SD283ST Rauch- und Hitzemelder, I-NB380F-S4R, 500IDO, 500IDO/R & CHOR-E EN-54-7-Melder, Ø 98–126 mm) |
 | **Jung** | [`Jung_all.csv`](data-german/Sensorik_Schalter_Taster/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (Aufputz-Feuchtraum IP44 Schalter & Steckdosen), `A-Serie_Unterputz` (UP-Einsätze `505 U`–`539 VU`, `A 1520 WW`, Wippen & Rahmen alpinweiß) |
@@ -587,9 +589,10 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Rutenbeck** | [`Rutenbeck_all.csv`](data-german/Stecker/Rutenbeck/Rutenbeck_all.csv) | `Netzwerkdosen_UP_Cat6A` (Cat.6A iso & ClassEA iso Netzwerkdosen Unterputz 8/8 & 8, geschirmt, IP21), `Patchpanel_19Zoll_Cat6A` (PP-Cat.6A iso-24/1 & PP-ClassEA iso-24/1 19"/1 HE 24-Port Patchpanel), `LWL_Dosen_UP_Montageadapter` (SC-D/LC-Q-MA Up Montageadapter 1/2-fach für LWL-Keystonemodul, reinweiß & mausgrau), `LWL_Keystone_Module` (KMK-LC-D & KMK-SC LWL-Keystonemodule OM3/OM4/OM5/OS2, mit & ohne Shutter) |
 | **Walther-Werke** | [`Walther_all.csv`](data-german/Stecker/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO Schraub `SK` & Federzug `CC`, 63/125 A) |
 
-#### `data-german/Transformatoren/` (37 Artikel)
+#### `data-german/Transformatoren/` (42 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
+| **Hager** | [`Hager_all.csv`](data-german/Transformatoren/Hager/Hager_all.csv) | `Klingel_und_Sicherheitstransformatoren` (5: ST301/ST303/ST305 Klingeltransformatoren 4–16 VA & ST312/ST314 Sicherheitstransformatoren 25–40 VA) |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data-german/Transformatoren/Murrelektronik/Murrelektronik_all.csv) | `MST_230-400V_auf_24V` (63 VA–1 kVA), `MST_MET_230-400V_auf_230V` (63 VA–6,3 kVA), `MDT_Drehstrom_400V` (Drehstrom 1,5–10 kVA) |
 | **Siemens** | [`Siemens_all.csv`](data-german/Transformatoren/Siemens/Siemens_all.csv) | `SITAS_4AM_Transformatoren` (SITAS 4AM Steuer-/Trenn-/Sicherheitstransformatoren 100–1000 VA, 400 V/230 V & 230/400 V → 24 V) |
 
@@ -779,7 +782,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **SMA** | [`SMA_all.csv`](data-german/Photovoltaik/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 | **Sungrow** | [`Sungrow_all.csv`](data-german/Photovoltaik/Sungrow/Sungrow_all.csv) | `Hybrid_Wechselrichter_SH_und_SBR_Batterien` (6: SH6.0RT/SH8.0RT/SH10RT Hybrid-Wechselrichter & SBR096/SBR128/SBR160 Hochvolt-LFP-Batteriespeicher) |
 
-#### `data-german/Relais_Schuetze/` (619 Artikel)
+#### `data-german/Relais_Schuetze/` (636 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/Relais_Schuetze/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Schuetze_AF80_AF116_B6` (25: AF80/AF96/AF116 Leistungsschütze & B6/BC6 Mini-Schütze), `Installationsschuetze_ESB` (ESB20–ESB63 REG), `Ueberlast_und_Thermistorrelais_TF42_CM-MSS` (28: TF42 thermische Überlastrelais & CM-MSS Thermistor-Motorschutzrelais) |
@@ -789,6 +792,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Eaton** | [`Eaton_all.csv`](data-german/Relais_Schuetze/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (`Z-S`, `Z-R`, `TLE`, `ETR2`/`ETR4`), `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC, Schraub & Push-in), `Ueberlast_und_Thermistorrelais_ZB_EMT6` (22: ZB12/ZB32 thermische Überlastrelais & EMT6 Thermistorrelais) |
 | **Eltako** | [`Eltako_all.csv`](data-german/Relais_Schuetze/Eltako/Eltako_all.csv) | `Eltako_Reiheneinbau_Relais` (`ES12` Stromstoßschalter, `TLZ12` Treppenlicht, `MFZ12` Multifunktions-Zeitrelais, `ER12` Schaltrelais), `Smart_Home_Baureihe14_und_61` (8: Baureihe 14 FAM14/FSR14/FSB14/FUD14/FGW14-USB & Baureihe 61 FSR61NP/FT55 EnOcean Smart Home) |
 | **Finder** | [`Finder_all.csv`](data-german/Relais_Schuetze/Finder/Finder_all.csv) | `Finder_Relais_Zeitrelais` (Serie `20`/`26` Stromstoß, `14` Treppenlicht, `80` Zeitrelais, `22` Installationsrelais, `38`/`48`/`58` Koppelrelais, `40`/`55` Steck-/Industrierelais) |
+| **Hager** | [`Hager_all.csv`](data-german/Relais_Schuetze/Hager/Hager_all.csv) | `Installationsschuetze_Relais_Zeitschaltuhren` (17: ESC Installationsschütze 25–63 A, EPN Stromstoßschalter, EG/EE/EH digitale & analoge Zeitschaltuhren, EMN001 Treppenlicht- & EZN001 Multifunktions-Zeitrelais) |
 | **Legrand** | [`Legrand_all.csv`](data-german/Relais_Schuetze/Legrand/Legrand_all.csv) | `Installationsschuetze_CX3` (CX³ 25 A 2S / 4S REG mit & ohne Handschalter) |
 | **Omron** | [`Omron_all.csv`](data-german/Relais_Schuetze/Omron/Omron_all.csv) | `Sicherheitsrelais_G9SE` (G9SE-221-T05 DC24 24 V DC Sicherheitsrelais mit 5 s Ausschaltverzögerung) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/Relais_Schuetze/Phoenix_Contact/Phoenix_Contact_all.csv) | `RIFLINE_Koppelrelais` (2 Wechsler & 4 Wechsler, 24 V DC & 230 V AC, mit & ohne Handbedienung/Prüftaste), `PLC_INTERFACE_Koppelrelais` (22: PLC-RSC & PLC-RPT Koppelrelais 24–230 V) |
@@ -803,7 +807,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-german/Relais_Schuetze/Xylem_Flygt/Xylem_Flygt_all.csv) | `MiniCAS_II_Ueberwachungsrelais` (4: MiniCAS II Überwachungsrelais 24 V AC/DC, 120 V AC, 230 V AC & 11-poliger Hutschienensockel) |
 | **ZIEHL** | [`Ziehl_all.csv`](data-german/Relais_Schuetze/Ziehl/Ziehl_all.csv) | `Thermistor_und_Temperaturrelais_MS220_TR` (6: MS220/MSF220 Thermistor- & TR Temperaturüberwachungsrelais) |
 
-#### `data-german/Schutzeinrichtungen/` (1.649 Artikel)
+#### `data-german/Schutzeinrichtungen/` (1.655 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/Schutzeinrichtungen/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Typ A 30/300 mA & DS201 FI/LS), `Motorschutzschalter_MS132` (MS132-0.63 bis MS132-32), `Motorschutzschalter_MS116_MS165` (20: MS116 bis 32 A & MS165 bis 80 A), `SLS-Schalter_S751` (S751/3 40 mm Sammelschiene & S751/3DR Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `Hauptschalter_Lasttrennschalter_OT` (16: OT16F3–OT250E03 3-polige Lasttrenn- & Umschalter), `Lastumschalter_OT` (OT16F4C–OT125F4C 4-polige Hand-Lastumschalter), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N), `Sicherungen_E90_XLP_OFAF` (28: E 91/E 93 Sicherungshalter, XLP00/XLP1 NH-Lasttrennschalter & OFAF000/OFAF00 NH-Sicherungseinsätze) |
@@ -817,7 +821,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **ETI** | [`ETI_all.csv`](data-german/Schutzeinrichtungen/ETI/ETI_all.csv) | `ETIMAT6_und_EFI_Schutzgeraete` (9: ETIMAT 6 6 kA LS-Schalter 1p/3p & EFI-P4/EFI-4 Typ A FI-Schalter) |
 | **Finder** | [`Finder_all.csv`](data-german/Schutzeinrichtungen/Finder/Finder_all.csv) | `Ueberspannungsschutz_7P` (Serie 7P Typ 1+2, Typ 2 1p/3p TN-S/TT/TN-C & Typ 2+3 Ableiter) |
 | **GEWISS** | [`GEWISS_all.csv`](data-german/Schutzeinrichtungen/GEWISS/GEWISS_all.csv) | `Leitungsschutzschalter_MT_MTC` (31: MT60/MTC60 6 kA & MT100 10 kA LS-Schalter), `FI_und_FILS_Schalter` (48: SD/IDP FI-Schalter, MDC60/MDC100 FI/LS & ReStart Autotest Pro), `Lasttrennschalter_90AM` (5: 90AM Lasttrennschalter 40–125 A & Fehlerstromrelais) |
-| **Hager** | [`Hager_all.csv`](data-german/Schutzeinrichtungen/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `FI_FILS_CDS_CDA_ADS` (CDS/CDA/CFA Typ A 30/300 mA & ADS/ADA FI/LS), `SLS-Schalter_HTS_HTN` (HTS 40 mm Sammelschiene & HTN Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SBN_h3` (SH363N/SBN REG 32–125 A & h3 100–250 A), `Lasttrennschalter_HAB_HAC_HAD_HA` (12: HAB/HAC/HAD/HA 3p/4p Lasttrennschalter 20–250 A), `NH_D02_Lasttrennschalter` (LT NH000–NH3, L71M/L73M & LD043/LD046 D02) |
+| **Hager** | [`Hager_all.csv`](data-german/Schutzeinrichtungen/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `FI_FILS_CDS_CDA_ADS` (CDS/CDA/CFA Typ A 30/300 mA & ADS/ADA FI/LS), `SLS-Schalter_HTS_HTN` (HTS 40 mm Sammelschiene & HTN Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SBN_h3` (SH363N/SBN REG 32–125 A & h3 100–250 A), `Lasttrennschalter_HAB_HAC_HAD_HA` (12: HAB/HAC/HAD/HA 3p/4p Lasttrennschalter 20–250 A), `NH_D02_Lasttrennschalter` (LT NH000–NH3, L71M/L73M & LD043/LD046 D02), `Ueberspannungsschutz_SPN_SPA` (6: SPN240D/415D/440D/440R Typ 2 & SPA701Z/801Z Typ 1+2+3 Überspannungsableiter) |
 | **Heinrich Kopp GmbH** | [`Kopp_all.csv`](data-german/Schutzeinrichtungen/Kopp/Kopp_all.csv) | `PRCD_Personenschutzschalter` (4: PRCD-S & PRCD-K Personenschutzschalter 16 A 30 mA IP44/IP55) |
 | **Legrand** | [`Legrand_all.csv`](data-german/Schutzeinrichtungen/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63), `FI_FILS_DX3` (DX3-ID Typ A FI & DX3 FI/LS) |
 | **Mersen** | [`Mersen_all.csv`](data-german/Schutzeinrichtungen/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1p/3p 63 A D02 Lasttrennschalter, NEOZED D01/D02 gG 2–63 A & Passhülsen), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
