@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,814 items, English default):**
+> **Direct download – complete database (all 8,838 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (141 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (142 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -65,7 +65,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 
 ### Included Categories & Manufacturers
 
-#### `data-english/General/` (123 items)
+#### `data-english/General/` (141 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ekey biometric systems** | [`ekey_all.csv`](data-english/General/ekey/ekey_all.csv) | `ekey_Fingerprint_Zutrittskontrolle` (9: ekey dLine, xLine & sLine fingerprint scanners & REG/dLine controllers) |
@@ -74,6 +74,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Mobotix** | [`Mobotix_all.csv`](data-english/General/Mobotix/Mobotix_all.csv) | `IP_Kameras_und_Tuerstationen` (24: Mobotix IP cameras, T26 door stations & camera accessories) |
 | **Ritto** | [`Ritto_all.csv`](data-english/General/Ritto/Ritto_all.csv) | `TwinBus_Sprechanlagen` (30: TwinBus indoor intercom stations, IP video sets, power supplies, Entravox & Acero door stations) |
 | **Siedle** | [`Siedle_all.csv`](data-english/General/Siedle/Siedle_all.csv) | `Siedle_Sprechanlagen_und_Netzgeraete` (31: BTS/BTSV 850 bus telephones, BNG 650/NG 602 power supplies, Vario & Compact door stations) |
+| **TCS TürControlSysteme AG** | [`TCS_all.csv`](data-english/General/TCS/TCS_all.csv) | `TCS_Tuersprechanlagen` (18: BVS20-SG/VBVS05-SG power supplies, TASTA/ecoos/sky audio & video indoor stations, ASI/AVU/AVC door stations & FBS/FFL modules) |
 
 #### `data-english/E_Mobility/` (55 items)
 | Manufacturer | Combined file | Individual series |
@@ -177,14 +178,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Telegärtner** | [`Telegaertner_all.csv`](data-english/Cables/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0.5 m – 10.0 m, pre-assembled) |
 | **Balluff** | [`Balluff_all.csv`](data-english/Cables/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC M12/M8 sensor/actuator cordsets: socket straight & 90° angled, open end, M12–M12 & M12–M8 double-ended, 0.6–5 m, 4 A) |
 
-#### `data-english/Terminals/` (1,547 items)
+#### `data-english/Terminals/` (1,553 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/Terminals/ABB/ABB_all.csv) | `Hauptleitungsabzweigklemmen_ZHK_ZKH` (Striebel & John ZKH5 25/16 mm² & ZHK355 35/25 mm² 5-pole main line branch terminals) |
 | **ABN** | [`ABN_all.csv`](data-english/Terminals/ABN/ABN_all.csv) | `Hauptleitungsabzweigklemmen_XHKB` (XHKB1254 1-pole grey/blue/PE & XHKB5254/5354 5-pole 25/35 mm² main line branch terminals) |
 | **Hager** | [`Hager_all.csv`](data-english/Terminals/Hager/Hager_all.csv) | `Hauptleitungsabzweigklemmen_KH_KJ` (KH25C 5-pole 80 A main line branch terminal & KJ01A–D distribution blocks 80–160 A) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-english/Terminals/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grey/blue/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX), `PTFIX_Verteilerbloecke` (PTFIX 6X10/S, 6/6X2,5, 12X2,5, 18X2,5 & PTFIX-NS35 adapter) |
-| **Pollmann** | [`Pollmann_all.csv`](data-english/Terminals/Pollmann/Pollmann_all.csv) | `HLAK_Hauptleitungsabzweigklemmen` (HLAK 25-1/2 M2 1-pole grey/blue/green & HLAK 25/35-4/8-S 4-pole main line branch terminals) |
+| **Pollmann** | [`Pollmann_all.csv`](data-english/Terminals/Pollmann/Pollmann_all.csv) | `HLAK_Hauptleitungsabzweigklemmen` (HLAK 25-1/2 M2 1-pole grey/blue/green & HLAK 25/35-4/8-S 4-pole main line branch terminals), `Potentialausgleich_und_Sammelschienenklemmen` (6: POT 16/25 & POT 25/V equipotential bonding bars, SK35/SK120 busbar clamps & EB earthing pipe clamps) |
 | **Rittal** | [`Rittal_all.csv`](data-english/Terminals/Rittal/Rittal_all.csv) | `RiLine60_Sammelschienensystem` (72: RiLine60/RiLine Compact/RiLineX/Mini-PLS busbar supports, E-Cu copper busbars, component & connection adaptors, base trays & cover sections), `RiLine60_Leiteranschlussklemmen` (21: SV 3450–3459 screw & push-in conductor connection clamps 0.5–185 mm² & SV 3460/3554–3563 plate clamps) |
 | **Siemens** | [`Siemens_all.csv`](data-english/Terminals/Siemens/Siemens_all.csv) | `ALPHA_FIX_8WH1_Schraubklemmen` (screw 2.5–16 mm², grey/blue/PE), `ALPHA_FIX_8WH2_Federzugklemmen` (spring-loaded 2.5–16 mm²), `ALPHA_FIX_8WH6_PushIn_Klemmen` (Push-in iPo 2.5–16 mm²) |
 | **Wago** | [`Wago_all.csv`](data-english/Terminals/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grey/blue/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (end plates, jumpers, end stops), `COMPACT_221_2273_Verbindungsklemmen` (221 lever splicing connectors 4/6 mm² & inline, 2273 push-wire connectors & mounting carriers), `POWER_CAGE_CLAMP_285_Hochstromklemmen` (Series 285 high-current terminals 35/50/95/185 mm² grey/blue/PE, jumpers & power taps), `Reihenklemmen` (466), `Steckverbinder` (57), `Uebergabemodule_und_Systemverkabelung` (18), `Zubehoer` (18), `Bauteilmodule` (10) |
@@ -417,7 +418,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.814 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.838 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -433,7 +434,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 141 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 142 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -473,7 +474,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 
 ### Enthaltene Kategorien & Hersteller
 
-#### `data-german/Allgemeine/` (123 Artikel)
+#### `data-german/Allgemeine/` (141 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ekey biometric systems** | [`ekey_all.csv`](data-german/Allgemeine/ekey/ekey_all.csv) | `ekey_Fingerprint_Zutrittskontrolle` (9: ekey dLine, xLine & sLine Fingerscanner & REG-/dLine-Controller) |
@@ -482,6 +483,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Mobotix** | [`Mobotix_all.csv`](data-german/Allgemeine/Mobotix/Mobotix_all.csv) | `IP_Kameras_und_Tuerstationen` (24: Mobotix IP-Kameras, T26 Türstationen & Kamera-Zubehör) |
 | **Ritto** | [`Ritto_all.csv`](data-german/Allgemeine/Ritto/Ritto_all.csv) | `TwinBus_Sprechanlagen` (30: TwinBus Wohntelefone, IP Video Sets, Netzgeräte, Entravox & Acero Türstationen) |
 | **Siedle** | [`Siedle_all.csv`](data-german/Allgemeine/Siedle/Siedle_all.csv) | `Siedle_Sprechanlagen_und_Netzgeraete` (31: BTS/BTSV 850 Bus-Telefone, BNG 650/NG 602 Netzgeräte, Vario & Compact Türstationen) |
+| **TCS TürControlSysteme AG** | [`TCS_all.csv`](data-german/Allgemeine/TCS/TCS_all.csv) | `TCS_Tuersprechanlagen` (18: BVS20-SG/VBVS05-SG Versorgungs-/Steuergeräte, TASTA/ecoos/sky Audio-/Video-Innenstationen, ASI/AVU/AVC Türstationen & FBS/FFL-Module) |
 
 #### `data-german/Elektromobilitaet/` (55 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
@@ -608,14 +610,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Telegärtner** | [`Telegaertner_all.csv`](data-german/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0,5 m – 10,0 m, fertig konfektioniert) |
 | **Balluff** | [`Balluff_all.csv`](data-german/Kabel/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC Sensor-/Aktor-Leitungen M12/M8: Buchse gerade & gewinkelt 90 Grad, offenes Ende, M12–M12 & M12–M8 beidseitig, 0,6–5 m, 4 A) |
 
-#### `data-german/Klemmen/` (1.547 Artikel)
+#### `data-german/Klemmen/` (1.553 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/Klemmen/ABB/ABB_all.csv) | `Hauptleitungsabzweigklemmen_ZHK_ZKH` (Striebel & John ZKH5 25/16 mm² & ZHK355 35/25 mm² 5-polige Hauptleitungsabzweigklemmen) |
 | **ABN** | [`ABN_all.csv`](data-german/Klemmen/ABN/ABN_all.csv) | `Hauptleitungsabzweigklemmen_XHKB` (XHKB1254 1-polig grau/blau/PE & XHKB5254/5354 5-polige Hauptleitungsabzweigklemmen 25/35 mm²) |
 | **Hager** | [`Hager_all.csv`](data-german/Klemmen/Hager/Hager_all.csv) | `Hauptleitungsabzweigklemmen_KH_KJ` (KH25C 5-polige Hauptleitungsabzweigklemme 80 A & KJ01A–D Verteilerblöcke 80–160 A) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/Klemmen/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grau/blau/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX), `PTFIX_Verteilerbloecke` (PTFIX 6X10/S, 6/6X2,5, 12X2,5, 18X2,5 & PTFIX-NS35 Adapter) |
-| **Pollmann** | [`Pollmann_all.csv`](data-german/Klemmen/Pollmann/Pollmann_all.csv) | `HLAK_Hauptleitungsabzweigklemmen` (HLAK 25-1/2 M2 1-polig grau/blau/grün & HLAK 25/35-4/8-S 4-polige Hauptleitungsabzweigklemmen) |
+| **Pollmann** | [`Pollmann_all.csv`](data-german/Klemmen/Pollmann/Pollmann_all.csv) | `HLAK_Hauptleitungsabzweigklemmen` (HLAK 25-1/2 M2 1-polig grau/blau/grün & HLAK 25/35-4/8-S 4-polige Hauptleitungsabzweigklemmen), `Potentialausgleich_und_Sammelschienenklemmen` (6: POT 16/25 & POT 25/V Potentialausgleichsschienen, SK35/SK120 Sammelschienenklemmen & EB Erdungsbandschellen) |
 | **Rittal** | [`Rittal_all.csv`](data-german/Klemmen/Rittal/Rittal_all.csv) | `RiLine60_Sammelschienensystem` (72: RiLine60/RiLine Compact/RiLineX/Mini-PLS Sammelschienenhalter, E-Cu-Sammelschienen, Geräte- & Anschlussadapter, Bodenwannen & Abdeckprofile), `RiLine60_Leiteranschlussklemmen` (21: SV 3450–3459 Schraub- & Push-in-Leiteranschlussklemmen 0,5–185 mm² & SV 3460/3554–3563 Plattenklemmen) |
 | **Siemens** | [`Siemens_all.csv`](data-german/Klemmen/Siemens/Siemens_all.csv) | `ALPHA_FIX_8WH1_Schraubklemmen` (Schraub 2,5–16 mm², grau/blau/PE), `ALPHA_FIX_8WH2_Federzugklemmen` (Federzug 2,5–16 mm²), `ALPHA_FIX_8WH6_PushIn_Klemmen` (Push-in iPo 2,5–16 mm²) |
 | **Wago** | [`Wago_all.csv`](data-german/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grau/blau/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (Abschlussplatten, Kammbrücker, Endklammern), `COMPACT_221_2273_Verbindungsklemmen` (221 Hebelklemmen 4/6 mm² & Durchgangsverbinder, 2273 Dosenklemmen & Befestigungsadapter), `POWER_CAGE_CLAMP_285_Hochstromklemmen` (Serie 285 Hochstromklemmen 35/50/95/185 mm² grau/blau/PE, Brücker & Potentialabgriffe), `Reihenklemmen` (466), `Steckverbinder` (57), `Uebergabemodule_und_Systemverkabelung` (18), `Zubehoer` (18), `Bauteilmodule` (10) |

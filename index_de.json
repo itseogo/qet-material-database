@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:23:51Z",
-  "commit": "81d1978",
+  "database_updated": "2026-12-26T16:27:33Z",
+  "commit": "c7f1d98",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "58d9962d63df1862a4a7d7d8f01f572eb971581d58e87b66ba1d8317c614cbb9",
+  "all_sha256": "f413ad84447396c01824d422e68995c22820580165975c5a9db6345456d03fdb",
   "manufacturers": [
     {
       "id": "abb",
@@ -193,7 +193,7 @@
       "name": "Draka",
       "file": "manufacturers_de/draka.csv",
       "items": 39,
-      "updated": "2026-12-26T03:29:27Z",
+      "updated": "2026-12-26T16:25:21Z",
       "sha256": "20f55e1698f11a589f9bb829b22822919b66ea8b438da4d82e9f7fea42528727"
     },
     {
@@ -760,9 +760,9 @@
       "id": "pollmann",
       "name": "Pollmann",
       "file": "manufacturers_de/pollmann.csv",
-      "items": 11,
+      "items": 17,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "d354738abe5b178be7baff4c3f5fc07407e755693b62358f5065036ca7a002f6"
+      "sha256": "28e00a7807f67287e555780e5bfe7c3ed73d48659b95d12ab1897ffa5355ffb2"
     },
     {
       "id": "pr_electronics",
@@ -931,6 +931,14 @@
       "items": 6,
       "updated": "2026-12-26T03:56:28Z",
       "sha256": "69d875e90b3a4436e5412f89ff39309cd90510e93f934c3a8e32fbc43758dbe6"
+    },
+    {
+      "id": "tcs_tuercontrolsysteme_ag",
+      "name": "TCS TürControlSysteme AG",
+      "file": "manufacturers_de/tcs_tuercontrolsysteme_ag.csv",
+      "items": 18,
+      "updated": "2026-12-26T16:27:33Z",
+      "sha256": "4210d51d58feba8c7d0c1443f460df1db106aa3c5b80450390cfb7a5335c35e9"
     },
     {
       "id": "tdk_lambda",

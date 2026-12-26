@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:23:51Z",
-  "commit": "81d1978",
+  "database_updated": "2026-12-26T16:27:33Z",
+  "commit": "c7f1d98",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "3c377e1526af42505ad58058b18098e2e348c419fb79be1cbf50470e78c10581",
+  "all_sha256": "816817724fb51474c7371a3cec37608439e56a00b0320780fe447797e4e5f41b",
   "manufacturers": [
     {
       "id": "abb",
@@ -26,7 +26,7 @@
       "file": "manufacturers/abn.csv",
       "items": 20,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "e66877bbd7a90b3aaff10013639194870c7b15c588ef3641889ea7dd6d61ebe2"
+      "sha256": "a025c7fe52ff29b99df25f7c8f0b09f9f45a2d0fb6489a5c2ccd006fb276d97b"
     },
     {
       "id": "adamczewski",
@@ -193,7 +193,7 @@
       "name": "Draka",
       "file": "manufacturers/draka.csv",
       "items": 39,
-      "updated": "2026-12-26T03:29:27Z",
+      "updated": "2026-12-26T16:25:21Z",
       "sha256": "5b8ca18165c61c3bd14c96d6825c196137eb1919bfd56c44056c5d55705be3f8"
     },
     {
@@ -290,7 +290,7 @@
       "file": "manufacturers/esylux.csv",
       "items": 32,
       "updated": "2026-12-26T00:53:00Z",
-      "sha256": "769319386c7ab34394c82ca05102cf2a1b9dd0b2402d4742f1ef6fba6c8a890c"
+      "sha256": "7d9dba95cc69ef56c24c0c4a8bde303f3a6650c309b03ef069256d2168ade821"
     },
     {
       "id": "eti",
@@ -394,7 +394,7 @@
       "file": "manufacturers/hager.csv",
       "items": 188,
       "updated": "2026-12-26T04:08:01Z",
-      "sha256": "1ff7848c74c3e185212b6c7fd184618482f3555fd15d39fb3c0178708ea4dee6"
+      "sha256": "576c751cea20f1e18a85e2a479c960551c9dbeac0439f50b01b975899ccff61e"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -490,7 +490,7 @@
       "file": "manufacturers/janitza.csv",
       "items": 20,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "a68ac1fa31d05ec66f1173f6434f2d112f6aed9da1afe67ea35ee75e73d9bb29"
+      "sha256": "f1113e8af7b76e2e083504d1f1cca0b55c2a5065b89fb778080ad33087c395e0"
     },
     {
       "id": "jumo",
@@ -506,7 +506,7 @@
       "file": "manufacturers/jung.csv",
       "items": 60,
       "updated": "2026-12-26T03:50:12Z",
-      "sha256": "35b38871d73e772254ef260c07bc7b4f5b48116d3fa84c44a31e157f7d185d70"
+      "sha256": "6e91c15a0a2dd98d56496e95b139f9b59765257751eb7f5336ac5e14808418e0"
     },
     {
       "id": "k_a_schmersal_gmbh_co_kg",
@@ -626,7 +626,7 @@
       "file": "manufacturers/merten.csv",
       "items": 6,
       "updated": "2026-12-26T00:49:30Z",
-      "sha256": "e0e36bcdd6acef3ff65995d6f2c164360ca24fe5fbe577cceea5ab91326a1d5e"
+      "sha256": "e8eb5f23952d3fe053ee39abc2e477784755d8cafcaf4c6cb1e4c03a556eb59e"
     },
     {
       "id": "metz_connect",
@@ -760,9 +760,9 @@
       "id": "pollmann",
       "name": "Pollmann",
       "file": "manufacturers/pollmann.csv",
-      "items": 11,
+      "items": 17,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "a37903525bde6ede60794ea6c297cbfd2fd135a069476f39dcd8fc766d1bf5e1"
+      "sha256": "9d057df6df1f6f283fd4f06ab0b61bb2fdf7bf829a38888076f04809af2e8c01"
     },
     {
       "id": "pr_electronics",
@@ -866,7 +866,7 @@
       "file": "manufacturers/siedle.csv",
       "items": 31,
       "updated": "2026-12-26T03:51:31Z",
-      "sha256": "4f06f88203042632f6f13b5a92b08e225d29d239b211d726394eb876de635ebf"
+      "sha256": "a4bd6ad3f4635f92ef5957ed279d71ad72fc31d756fb637af1168e511a2634d9"
     },
     {
       "id": "siemens",
@@ -874,7 +874,7 @@
       "file": "manufacturers/siemens.csv",
       "items": 1086,
       "updated": "2026-12-26T16:20:32Z",
-      "sha256": "73d257f8233fbcf52bf13708dbf50a4b726a101dec985f1f18ccb0807a93e344"
+      "sha256": "73071101ead3818e798e63ef9de49f418a0af2d45fbd1c16b7634ca86266bce0"
     },
     {
       "id": "sma",
@@ -922,7 +922,7 @@
       "file": "manufacturers/striebel_john.csv",
       "items": 34,
       "updated": "2026-12-26T03:56:28Z",
-      "sha256": "e3b811b2c6e155fda43ba57e495eb3bbfb47cc5cee7f4e2b40445366c3e5fc25"
+      "sha256": "f4a60fba4f080a54d0c489647353659fd0e6d534a45d76da46b316349234d5bc"
     },
     {
       "id": "sungrow",
@@ -931,6 +931,14 @@
       "items": 6,
       "updated": "2026-12-26T03:56:28Z",
       "sha256": "8fab0c36a5d05375c67e91a4b32566e906227761199d806cf9db7ad832c54f43"
+    },
+    {
+      "id": "tcs_tuercontrolsysteme_ag",
+      "name": "TCS TürControlSysteme AG",
+      "file": "manufacturers/tcs_tuercontrolsysteme_ag.csv",
+      "items": 18,
+      "updated": "2026-12-26T16:27:33Z",
+      "sha256": "36ef004ab28a7de82c4280d07e0a393e69484e6fc163f34c36aff536c3756398"
     },
     {
       "id": "tdk_lambda",
