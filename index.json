@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T19:02:11Z",
-  "commit": "39d8bea",
+  "database_updated": "2026-12-26T20:58:21Z",
+  "commit": "734bbcb",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "45fbf4aee905108d31d442b41fe3a87575caf39456480aea1d9c36e20a398b1d",
+  "all_sha256": "312f65cbee3404d6a04789907c805e061b0fdcc5ee4f294c26339d24eac2c760",
   "manufacturers": [
     {
       "id": "abb",
@@ -889,7 +889,7 @@
       "name": "Rittal",
       "file": "manufacturers/rittal.csv",
       "items": 385,
-      "updated": "2026-12-26T16:51:20Z",
+      "updated": "2026-12-26T20:58:21Z",
       "sha256": "e646b56c8ca111882513aab4708b893fe58c58c9d452fef5f70c194df05b506b"
     },
     {
@@ -970,7 +970,7 @@
       "file": "manufacturers/siemens.csv",
       "items": 44572,
       "updated": "2026-12-26T17:53:59Z",
-      "sha256": "c5057e549d74ece90129166e4e3c78a4aaf34cf4b2e074cae7bf6a66af979b12"
+      "sha256": "7f46c0fd10259c2fb33746af923f3e42ed342bd8952f9cdc7d452d76a50f59b6"
     },
     {
       "id": "sma",
