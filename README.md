@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,179 items, English default):**
+> **Direct download – complete database (all 8,198 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (128 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (129 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -306,7 +306,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/PLC/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (26 items: UC20-WL2000-AC, UR20 fieldbus couplers PROFINET/CANopen/EtherCAT/EtherNet/IP/Modbus TCP/PROFIBUS DP, DI/DO/DIO/AI/AO/RTD/TC, FSoE safe DI, IO-Link, energy/stepper modules & UR20-PF-I/16AUX-FE/ES) |
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-english/PLC/Xylem_Flygt/Xylem_Flygt_all.csv) | `Gateways_FPG_CCD_MAS801` (7: FPG 411/412/414 Concertor VFD gateways, CCD 301 gateway/modem, MAS 801 CU/BU/PEM monitoring modules) |
 
-#### `data-english/Voltage_Source_Generator/` (199 items)
+#### `data-english/Voltage_Source_Generator/` (218 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-english/Voltage_Source_Generator/Allen_Bradley/Allen_Bradley_all.csv) | `Netzteile_1606` (2: 1606-XLE/XLP DIN-rail 24 V DC power supplies) |
@@ -317,6 +317,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **PULS** | [`PULS_all.csv`](data-english/Voltage_Source_Generator/PULS/PULS_all.csv) | `DIMENSION_Netzteile` (CS5/CS10, CP5/CP10/CP20, QS10/QS20, QT20/QT40, 24 V DC) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-english/Voltage_Source_Generator/Schneider_Electric/Schneider_Electric_all.csv) | `Modicon_ABL8_Netzteile` (Modicon ABL8 Universal `ABL8RPS24050` 100–500 V AC → 24 V DC 5 A 120 W) |
 | **Siemens** | [`Siemens_all.csv`](data-english/Voltage_Source_Generator/Siemens/Siemens_all.csv) | `SITOP_PSU6200_Netzteile` (SITOP PSU6200 1AC 1.3–20 A & 3AC 20–40 A, 24 V DC), `SITOP_LOGO_Power_UPS1600` (4AC2402 REG, LOGO!Power 1.3–4 A, SITOP PSU8200/8600, UPS1600 10/20 A & UPS1100/BAT1600 battery modules) |
+| **TDK-Lambda** | [`TDK_Lambda_all.csv`](data-english/Voltage_Source_Generator/TDK_Lambda/TDK_Lambda_all.csv) | `DRB_DRL_DRF_DSP_Netzteile` (19: DRB 15–960 W 1~/3~, DRL 30–100 W Low Profile, DRF 120–960 W High Efficiency & DSP 30–100 W REG 24 V DC power supplies) |
 | **Wago** | [`Wago_all.csv`](data-english/Voltage_Source_Generator/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1.25–20 A, 24 V DC), `Stromversorgungen` (51) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/Voltage_Source_Generator/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
@@ -400,7 +401,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.179 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.198 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -416,7 +417,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 128 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 129 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -686,7 +687,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Xylem WTW** | [`Xylem_WTW_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Xylem_WTW/Xylem_WTW_all.csv) | `IQ_Sensor_Net_Analyser` (25: MIQ/TC 2020 3G, DIQ/S 282 & 284 Messumformer, Alyza IQ NH4/PO4 Analysatoren, FDO 700/701 O2, VARiON Plus 700 NH4/NO3 & ViSolid 700 Trübungssensoren) |
 | **ZIEHL** | [`Ziehl_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Ziehl/Ziehl_all.csv) | `Ziehl_STWA_Stromwandler` (STWA1/1H/1AH/2AH Stromwandler) |
 
-#### `data-german/Spannungsquelle_und_Generator/` (199 Artikel)
+#### `data-german/Spannungsquelle_und_Generator/` (218 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-german/Spannungsquelle_und_Generator/Allen_Bradley/Allen_Bradley_all.csv) | `Netzteile_1606` (2: 1606-XLE/XLP Hutschienen-Netzteile 24 V DC) |
@@ -697,6 +698,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **PULS** | [`PULS_all.csv`](data-german/Spannungsquelle_und_Generator/PULS/PULS_all.csv) | `DIMENSION_Netzteile` (CS5/CS10, CP5/CP10/CP20, QS10/QS20, QT20/QT40, 24 V DC) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-german/Spannungsquelle_und_Generator/Schneider_Electric/Schneider_Electric_all.csv) | `Modicon_ABL8_Netzteile` (Modicon ABL8 Universal `ABL8RPS24050` 100–500 V AC → 24 V DC 5 A 120 W) |
 | **Siemens** | [`Siemens_all.csv`](data-german/Spannungsquelle_und_Generator/Siemens/Siemens_all.csv) | `SITOP_PSU6200_Netzteile` (SITOP PSU6200 1-phasig 1,3–20 A & 3-phasig 20–40 A, 24 V DC), `SITOP_LOGO_Power_UPS1600` (4AC2402 REG, LOGO!Power 1,3–4 A, SITOP PSU8200/8600, UPS1600 10/20 A & UPS1100/BAT1600 Batteriemodule) |
+| **TDK-Lambda** | [`TDK_Lambda_all.csv`](data-german/Spannungsquelle_und_Generator/TDK_Lambda/TDK_Lambda_all.csv) | `DRB_DRL_DRF_DSP_Netzteile` (19: DRB 15–960 W 1~/3~, DRL 30–100 W Low Profile, DRF 120–960 W High Efficiency & DSP 30–100 W REG Hutschienen-Netzteile 24 V DC) |
 | **Wago** | [`Wago_all.csv`](data-german/Spannungsquelle_und_Generator/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1,25–20 A, 24 V DC), `Stromversorgungen` (51) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/Spannungsquelle_und_Generator/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 

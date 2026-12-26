@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T03:56:28Z",
-  "commit": "a00ec74",
+  "database_updated": "2026-12-26T04:00:44Z",
+  "commit": "b8b22ae",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "f1e7005abfd376b35c0abb9ae8e6212b279f31777cfc3bbe100107d10cab810c",
+  "all_sha256": "347dd91722ad3c3c2019e5d4c4944dd116e541c6ddb4bb176eaf91205469d255",
   "manufacturers": [
     {
       "id": "abb",
@@ -297,7 +297,7 @@
       "name": "EUCHNER GmbH + Co. KG",
       "file": "manufacturers_de/euchner_gmbh_co_kg.csv",
       "items": 188,
-      "updated": "2026-12-26T00:46:33Z",
+      "updated": "2026-12-26T03:59:10Z",
       "sha256": "71904c7de56d0b17ec70cd963dd9524012f84081008bcf8d1062c95d4168b0b8"
     },
     {
@@ -867,6 +867,14 @@
       "items": 6,
       "updated": "2026-12-26T03:56:28Z",
       "sha256": "69d875e90b3a4436e5412f89ff39309cd90510e93f934c3a8e32fbc43758dbe6"
+    },
+    {
+      "id": "tdk_lambda",
+      "name": "TDK-Lambda",
+      "file": "manufacturers_de/tdk_lambda.csv",
+      "items": 19,
+      "updated": "2026-12-26T04:00:44Z",
+      "sha256": "1fd70713a8bd52c3ae24f304cc117fa6b10c23e0573f765b1d80597feafc3886"
     },
     {
       "id": "telegaertner",
