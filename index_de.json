@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:42:45Z",
-  "commit": "6a8a42d",
+  "database_updated": "2026-12-26T16:45:08Z",
+  "commit": "4d224f1",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "5503bb2ebf9ec3506c96b156f6bf2b8c75c8bec3b0d2406c8de97cee88c30dba",
+  "all_sha256": "1de7e086d98633f09dae4076dc90857f16977fa1ed63729e3178ac4f00acdc3c",
   "manufacturers": [
     {
       "id": "abb",
@@ -361,7 +361,7 @@
       "name": "FlexDSL",
       "file": "manufacturers_de/flexdsl.csv",
       "items": 10,
-      "updated": "2026-12-26T16:42:45Z",
+      "updated": "2026-12-26T16:42:52Z",
       "sha256": "59c77e1554622c8a2d30835a20adf3bbfa226ff8dd1e9e66cf565d5afb9eeb95"
     },
     {
@@ -621,6 +621,14 @@
       "sha256": "248e7aaa925a5dadbef50c3ab06cb31e3bdd2be74006d28f87185003aa2ec78e"
     },
     {
+      "id": "lucom",
+      "name": "LUCOM",
+      "file": "manufacturers_de/lucom.csv",
+      "items": 12,
+      "updated": "2026-12-26T16:45:08Z",
+      "sha256": "845612c3a423f9a069c5e1f04edd59ab241becb7c02707cb4610f303ee00c2d6"
+    },
+    {
       "id": "maico_elektroapparate_fabrik_gmbh",
       "name": "Maico Elektroapparate-Fabrik GmbH",
       "file": "manufacturers_de/maico_elektroapparate_fabrik_gmbh.csv",
@@ -793,7 +801,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 228,
-      "updated": "2026-12-26T15:36:53Z",
+      "updated": "2026-12-26T16:42:52Z",
       "sha256": "67b772008a34ab8f0ce4437e48cbdc75d94f9cbb9bb901a6a5b545d668b61057"
     },
     {
@@ -1037,6 +1045,14 @@
       "sha256": "60b6e1dfa4179db594a3c82e57f8c805967780c0d1f9b830cd91f363ee04219e"
     },
     {
+      "id": "tp_link",
+      "name": "TP-Link",
+      "file": "manufacturers_de/tp_link.csv",
+      "items": 14,
+      "updated": "2026-12-26T16:45:08Z",
+      "sha256": "23ea9e79d6337a9b53dbf8dcdc46845fa6a995e15ea95086f2b32fb6e1e97e88"
+    },
+    {
       "id": "trendnet",
       "name": "TRENDnet",
       "file": "manufacturers_de/trendnet.csv",
@@ -1145,7 +1161,7 @@
       "name": "Westermo",
       "file": "manufacturers_de/westermo.csv",
       "items": 12,
-      "updated": "2026-12-26T16:42:45Z",
+      "updated": "2026-12-26T16:42:52Z",
       "sha256": "832b484c7c8160977ed47a614a82bb9ebcc77bf768d2d6164e7df5ccbc5374da"
     },
     {
