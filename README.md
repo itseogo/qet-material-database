@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 9,046 items, English default):**
+> **Direct download – complete database (all 9,070 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -310,7 +310,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **SMA** | [`SMA_all.csv`](data-english/Photovoltaics/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 | **Sungrow** | [`Sungrow_all.csv`](data-english/Photovoltaics/Sungrow/Sungrow_all.csv) | `Hybrid_Wechselrichter_SH_und_SBR_Batterien` (6: SH6.0RT/SH8.0RT/SH10RT hybrid inverters & SBR096/SBR128/SBR160 HV LFP batteries) |
 
-#### `data-english/PLC/` (590 items)
+#### `data-english/PLC/` (614 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-english/PLC/Allen_Bradley/Allen_Bradley_all.csv) | `POINT_IO_1734` (12: POINT I/O 1734-AENT, 1734-IB4/IB8S/OB4E/OB8S/IR2/OE2V/OW2/EP24DC/TB modules), `CompactLogix_1769_Micro800_2080` (7: CompactLogix 1769 & Micro800 2080 modules) |
@@ -334,7 +334,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](data-english/PLC/Wago/Wago_all.csv) | `WAGO_IO_750_PFC200` (PFC200 750-8212/8210, CC100 751-9301, 750-375 PN, DI/DO/AI/AO/RTD), `Industrial_Switches_852` (852-111/112 ECO, 852-1102 Gigabit, 852-1305 Managed), `Smart_Home_2757_und_750` (9: 2757 Home Relay/Dimmer/Blind Control & 750-940 EnOcean gateway), `Modbus_Gateways_750` (750-653 RS-485 serial interface), `IO_Systeme` (168), `Controller` (32), `Industrial_Switches` (10), `Edge_Devices` (4) |
 | **Waveshare** | [`Waveshare_all.csv`](data-english/PLC/Waveshare/Waveshare_all.csv) | `Modbus_Gateways_und_Relaismodule` (12: RS485/2-CH/4-CH/RS232-485-422 to Ethernet/PoE/Wi-Fi Modbus gateways & Modbus RTU/PoE ETH 8-channel relay modules) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/PLC/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (26 items: UC20-WL2000-AC, UR20 fieldbus couplers PROFINET/CANopen/EtherCAT/EtherNet/IP/Modbus TCP/PROFIBUS DP, DI/DO/DIO/AI/AO/RTD/TC, FSoE safe DI, IO-Link, energy/stepper modules & UR20-PF-I/16AUX-FE/ES) |
-| **Westermo** | [`Westermo_all.csv`](data-english/PLC/Westermo/Westermo_all.csv) | `Wolverine_SHDSL_Extender` (12: Wolverine DDW-120, DDW-142, DDW-242, DDW-225 & DDW-226 industrial SHDSL Ethernet extenders) |
+| **Westermo** | [`Westermo_all.csv`](data-english/PLC/Westermo/Westermo_all.csv) | `Wolverine_SHDSL_Extender` (12: Wolverine DDW-120, DDW-142, DDW-242, DDW-225 & DDW-226 industrial SHDSL Ethernet extenders), `Merlin_Mobilfunk_Router` (9: Merlin-3103 LTE/5G/450 MHz, Merlin-4407 & Merlin-4610 Dual-Radio industrial cellular routers), `Lynx_und_RedFox_Switches` (15: Lynx L110/L210/L108/L208 L2/L3 switches, RedFox RFI-211/219 & ODW-720/730 fiber optic modems) |
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-english/PLC/Xylem_Flygt/Xylem_Flygt_all.csv) | `Gateways_FPG_CCD_MAS801` (7: FPG 411/412/414 Concertor VFD gateways, CCD 301 gateway/modem, MAS 801 CU/BU/PEM monitoring modules) |
 
 #### `data-english/Voltage_Source_Generator/` (248 items)
@@ -435,7 +435,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 9.046 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 9.070 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -545,7 +545,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **STEGO** | [`STEGO_all.csv`](data-german/Sensorik_Schalter_Taster/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 Öffner, KTS 011 Schließer, ZR 011 Zwillings-Thermostat, ETF 012 elektronischer Hygrotherm) |
 | **Turck** | [`Turck_all.csv`](data-german/Sensorik_Schalter_Taster/Turck/Turck_all.csv) | `Induktive_Sensoren_BI` (23: BI2/BI5 induktive Näherungssensoren M12/M18) |
 
-#### `data-german/SPS/` (590 Artikel)
+#### `data-german/SPS/` (614 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-german/SPS/Allen_Bradley/Allen_Bradley_all.csv) | `POINT_IO_1734` (12: POINT I/O 1734-AENT, 1734-IB4/IB8S/OB4E/OB8S/IR2/OE2V/OW2/EP24DC/TB Module), `CompactLogix_1769_Micro800_2080` (7: CompactLogix 1769 & Micro800 2080 Module) |
@@ -569,7 +569,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Wago** | [`Wago_all.csv`](data-german/SPS/Wago/Wago_all.csv) | `WAGO_IO_750_PFC200` (PFC200 750-8212/8210, CC100 751-9301, 750-375 PN, DI/DO/AI/AO/RTD), `Industrial_Switches_852` (852-111/112 ECO, 852-1102 Gigabit, 852-1305 Managed), `Smart_Home_2757_und_750` (9: 2757 Home Relay/Dimmer/Blind Control & 750-940 EnOcean-Gateway), `Modbus_Gateways_750` (750-653 RS-485 Schnittstelle), `IO_Systeme` (168), `Controller` (32), `Industrial_Switches` (10), `Edge_Devices` (4) |
 | **Waveshare** | [`Waveshare_all.csv`](data-german/SPS/Waveshare/Waveshare_all.csv) | `Modbus_Gateways_und_Relaismodule` (12: RS485/2-CH/4-CH/RS232-485-422 auf Ethernet/PoE/WLAN Modbus-Gateways & Modbus RTU/PoE ETH 8-Kanal Relaismodule) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/SPS/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (26 Artikel: UC20-WL2000-AC, UR20 Feldbuskoppler PROFINET/CANopen/EtherCAT/EtherNet/IP/Modbus TCP/PROFIBUS DP, DI/DO/DIO/AI/AO/RTD/TC, FSoE Safe-DI, IO-Link, Energie-/Schrittmotormodule & UR20-PF-I/16AUX-FE/ES) |
-| **Westermo** | [`Westermo_all.csv`](data-german/SPS/Westermo/Westermo_all.csv) | `Wolverine_SHDSL_Extender` (12: Wolverine DDW-120, DDW-142, DDW-242, DDW-225 & DDW-226 industrielle SHDSL Ethernet-Extender) |
+| **Westermo** | [`Westermo_all.csv`](data-german/SPS/Westermo/Westermo_all.csv) | `Wolverine_SHDSL_Extender` (12: Wolverine DDW-120, DDW-142, DDW-242, DDW-225 & DDW-226 industrielle SHDSL Ethernet-Extender), `Merlin_Mobilfunk_Router` (9: Merlin-3103 LTE/5G/450 MHz, Merlin-4407 & Merlin-4610 Dual-Radio Mobilfunkrouter), `Lynx_und_RedFox_Switches` (15: Lynx L110/L210/L108/L208 L2/L3 Switches, RedFox RFI-211/219 & ODW-720/730 LWL-Modems) |
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-german/SPS/Xylem_Flygt/Xylem_Flygt_all.csv) | `Gateways_FPG_CCD_MAS801` (7: FPG 411/412/414 Concertor FU-Gateways, CCD 301 Gateway/Modem, MAS 801 CU/BU/PEM Überwachungsmodule) |
 
 #### `data-german/Stecker/` (231 Artikel)

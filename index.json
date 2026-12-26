@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:45:08Z",
-  "commit": "4d224f1",
+  "database_updated": "2026-12-26T16:45:14Z",
+  "commit": "2b39e1f",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "844651ae8ae38db5287a7959892698b43916d8945937bc46a657f15219b0898d",
+  "all_sha256": "c7e476eb0754bc9a9da5d26a1eba4580b45f08c47340d5619fcbd617a998db59",
   "manufacturers": [
     {
       "id": "abb",
@@ -625,7 +625,7 @@
       "name": "LUCOM",
       "file": "manufacturers/lucom.csv",
       "items": 12,
-      "updated": "2026-12-26T16:45:08Z",
+      "updated": "2026-12-26T16:45:14Z",
       "sha256": "0ed0e7a4197c33db44154dcb25cc57999684613de6fcfe0166fa8f981210446f"
     },
     {
@@ -1049,7 +1049,7 @@
       "name": "TP-Link",
       "file": "manufacturers/tp_link.csv",
       "items": 14,
-      "updated": "2026-12-26T16:45:08Z",
+      "updated": "2026-12-26T16:45:14Z",
       "sha256": "87fa84a87bc089348ed2ecd699da68d45cbd2b28f1f154357e714b9505cb0a13"
     },
     {
@@ -1160,9 +1160,9 @@
       "id": "westermo",
       "name": "Westermo",
       "file": "manufacturers/westermo.csv",
-      "items": 12,
+      "items": 36,
       "updated": "2026-12-26T16:42:52Z",
-      "sha256": "a6e14b86a696e41087e2e600fbdd05ca54c52f239f122083fa2077e2d3345e50"
+      "sha256": "88804075f6c501d3dbc3280072225c1cacea31bd1fb2e353ff2a780ee21bd186"
     },
     {
       "id": "wieland_electric_gmbh",
