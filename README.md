@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 9,309 items, English default):**
+> **Direct download – complete database (all 9,336 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -279,7 +279,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Xylem WTW** | [`Xylem_WTW_all.csv`](data-english/Measuring_Instruments/Xylem_WTW/Xylem_WTW_all.csv) | `IQ_Sensor_Net_Analyser` (25: MIQ/TC 2020 3G, DIQ/S 282 & 284 controllers, Alyza IQ NH4/PO4 analyzers, FDO 700/701 O2, VARiON Plus 700 NH4/NO3 & ViSolid 700 turbidity sensors) |
 | **ZIEHL** | [`Ziehl_all.csv`](data-english/Measuring_Instruments/Ziehl/Ziehl_all.csv) | `Ziehl_STWA_Stromwandler` (STWA1/1H/1AH/2AH current transformers) |
 
-#### `data-english/Mechanics/` (807 items)
+#### `data-english/Mechanics/` (834 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/Mechanics/ABB/ABB_all.csv) | `UK600_Kleinverteiler` (Striebel & John UK612E3–UK660E3 flush-mount 12–60 mod.), `ComfortLine_A_Zaehlerschraenke` (A17–A47 1100 mm & A29–A49 1400 mm IP44) |
@@ -296,7 +296,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Rittal** | [`Rittal_all.csv`](data-english/Mechanics/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (terminal boxes & E-Boxes IP66), `AX_Kompaktschaltschraenke` (compact enclosures 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (baying enclosures 600–1200×2000 mm IP55), `VX25_und_VX_IT_Schraenke` (11: VX25 1800/2000/2200 mm, VX IT 19" racks & PC cabinets), `Edelstahl_Schraenke_KX_AX_VX25` (25: KX, AX & VX25 stainless steel 1.4301 enclosures), `Montageplatten` (KX/AX/VX25 mounting plates), `VX_Teilmontageplatten_und_Montageplatten` (23: VX partial mounting plates, AX plates & mounting hardware), `VX_Seitenwaende_und_Bodenbleche` (31: VX bolt-on side panels, gland plates & VX IT multi-piece gland plates), `VX_System_Chassis_und_Zubehoer` (36: VX system chassis, support/combination rails & VX/VX IT accessories), `VX_Sockel_und_Blenden` (28: VX plinth corner pieces 100/200 mm, side & brush-strip trim panels), `VX_Sockel_Edelstahl` (14: VX stainless steel 1.4301 plinth corner pieces & side trim panels 100/200 mm) |
 | **Siemens** | [`Siemens_all.csv`](data-english/Mechanics/Siemens/Siemens_all.csv) | `ALPHA_SIMBOX_Schaltschraenke` (SIMBOX WP IP65 18–54 mod., ALPHA 400 wall cabinets & ALPHA 630 floor-standing cabinets) |
 | **Spelsberg** | [`Spelsberg_all.csv`](data-english/Mechanics/Spelsberg/Spelsberg_all.csv) | `Abox_i12_TK_Abzweigdosen` (i 12-L IP55, Abox 025–160 empty & with terminals IP65, TK PC polycarbonate terminal boxes IP66) |
-| **Striebel & John** | [`Striebel_und_John_all.csv`](data-english/Mechanics/Striebel_und_John/Striebel_und_John_all.csv) | `TwinLine_ComfortLine_CombiLine` (34: TwinLine cabinets & accessories, ComfortLine service/meter enclosures & CombiLine modules), `ComfortLine_A_B_CA_Schraenke` (21: ComfortLine A Class II, ComfortLine B Class I IP44 meter/wall cabinets & Compact CA cabinets), `ComfortLine_Innenausbau_Zaehlerbereich` (17: BF eHZ/BKE-I & DF 3-point meter fields, FV distribution & FM multimedia fields, ZAA2/ZAE+/ZB5/ZB3/CZB215/CZE623 accessories) |
+| **Striebel & John** | [`Striebel_und_John_all.csv`](data-english/Mechanics/Striebel_und_John/Striebel_und_John_all.csv) | `TwinLine_ComfortLine_CombiLine` (34: TwinLine cabinets & accessories, ComfortLine service/meter enclosures & CombiLine modules), `ComfortLine_A_B_CA_Schraenke` (21: ComfortLine A Class II, ComfortLine B Class I IP44 meter/wall cabinets & Compact CA cabinets), `ComfortLine_Innenausbau_Zaehlerbereich` (17: BF eHZ/BKE-I & DF 3-point meter fields, FV distribution & FM multimedia fields, ZAA2/ZAE+/ZB5/ZB3/CZB215/CZE623 accessories), `ComfortLine_Compact_CA_CU_Kleinverteiler` (27: Compact CA surface-mount IP44 & CU flush-mount IP30 small distribution & multimedia boards 36–216 mod.) |
 | **WISKA** | [`WISKA_all.csv`](data-english/Mechanics/WISKA/WISKA_all.csv) | `COMBI_Kabelabzweigkaesten` (COMBI 108–1210 LG junction boxes IP66/IP67) |
 
 #### `data-english/Photovoltaics/` (80 items)
@@ -437,7 +437,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 9.309 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 9.336 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -713,7 +713,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **TRILUX GmbH** | [`TRILUX_all.csv`](data-german/Leuchte/TRILUX/TRILUX_all.csv) | `Oleveon_Arimo_Mirona_LED` (10: Oleveon Fit IP66 Feuchtraum-, Arimo Fit Einbau- & Mirona Fit IP65 Hallen-LED-Leuchten) |
 | **WERMA Signaltechnik** | [`WERMA_all.csv`](data-german/Leuchte/WERMA/WERMA_all.csv) | `KombiSIGN_eSIGN_Signalsaeulen` (11: KombiSIGN 71/72 LED- & Summer-Elemente, Anschlusselemente, eSIGN Signalsäulen & Midi Signalleuchte) |
 
-#### `data-german/Mechanik/` (807 Artikel)
+#### `data-german/Mechanik/` (834 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/Mechanik/ABB/ABB_all.csv) | `UK600_Kleinverteiler` (Striebel & John UK612E3–UK660E3 UP 12–60 PLE), `ComfortLine_A_Zaehlerschraenke` (A17–A47 1100 mm & A29–A49 1400 mm IP44) |
@@ -730,7 +730,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Rittal** | [`Rittal_all.csv`](data-german/Mechanik/Rittal/Rittal_all.csv) | `KX_Kleingehaeuse` (Klemmenkästen & E-Boxen IP66), `AX_Kompaktschaltschraenke` (Kompaktschaltschränke 300×300–800×1200 mm IP66), `VX25_Schaltschraenke` (Anreih-Schaltschränke 600–1200×2000 mm IP55), `VX25_und_VX_IT_Schraenke` (11: VX25 1800/2000/2200 mm, VX IT 19"-Schränke & PC-Schränke), `Edelstahl_Schraenke_KX_AX_VX25` (25: KX, AX & VX25 Edelstahl-Schaltschränke 1.4301), `Montageplatten` (Montageplatten für KX/AX/VX25), `VX_Teilmontageplatten_und_Montageplatten` (23: VX Teilmontageplatten, AX Montageplatten & Befestigung), `VX_Seitenwaende_und_Bodenbleche` (31: VX Seitenwände, Bodenbleche & VX IT Bodenbleche), `VX_System_Chassis_und_Zubehoer` (36: VX System-Chassis, Trag-/Kombischienen & VX/VX IT Zubehör), `VX_Sockel_und_Blenden` (28: VX Sockel-Eckstücke 100/200 mm, Seiten- & Bürstenleisten-Blenden), `VX_Sockel_Edelstahl` (14: VX Edelstahl-Sockel-Eckstücke & Seitenblenden 1.4301 100/200 mm) |
 | **Siemens** | [`Siemens_all.csv`](data-german/Mechanik/Siemens/Siemens_all.csv) | `ALPHA_SIMBOX_Schaltschraenke` (SIMBOX WP IP65 18–54 TE, ALPHA 400 Wandverteiler & ALPHA 630 Standschränke) |
 | **Spelsberg** | [`Spelsberg_all.csv`](data-german/Mechanik/Spelsberg/Spelsberg_all.csv) | `Abox_i12_TK_Abzweigdosen` (i 12-L IP55, Abox 025–160 leer & mit Klemmen IP65, TK PC Polycarbonat-Leergehäuse IP66) |
-| **Striebel & John** | [`Striebel_und_John_all.csv`](data-german/Mechanik/Striebel_und_John/Striebel_und_John_all.csv) | `TwinLine_ComfortLine_CombiLine` (34: TwinLine Schränke & Zubehör, ComfortLine Einspeise-/Zählerschränke & CombiLine-Module), `ComfortLine_A_B_CA_Schraenke` (21: ComfortLine A SK II, ComfortLine B SK I IP44 Zähler-/Wandschränke & Compact CA Schränke), `ComfortLine_Innenausbau_Zaehlerbereich` (17: BF eHZ/BKE-I & DF 3-Punkt Zählerfelder, FV Verteiler- & FM Multimediafelder, ZAA2/ZAE+/ZB5/ZB3/CZB215/CZE623 Zubehör) |
+| **Striebel & John** | [`Striebel_und_John_all.csv`](data-german/Mechanik/Striebel_und_John/Striebel_und_John_all.csv) | `TwinLine_ComfortLine_CombiLine` (34: TwinLine Schränke & Zubehör, ComfortLine Einspeise-/Zählerschränke & CombiLine-Module), `ComfortLine_A_B_CA_Schraenke` (21: ComfortLine A SK II, ComfortLine B SK I IP44 Zähler-/Wandschränke & Compact CA Schränke), `ComfortLine_Innenausbau_Zaehlerbereich` (17: BF eHZ/BKE-I & DF 3-Punkt Zählerfelder, FV Verteiler- & FM Multimediafelder, ZAA2/ZAE+/ZB5/ZB3/CZB215/CZE623 Zubehör), `ComfortLine_Compact_CA_CU_Kleinverteiler` (27: Compact CA Aufputz IP44 & CU Unterputz IP30 Klein- & Multimediaverteiler 36–216 PLE) |
 | **WISKA** | [`WISKA_all.csv`](data-german/Mechanik/WISKA/WISKA_all.csv) | `COMBI_Kabelabzweigkaesten` (COMBI 108–1210 LG Kabelabzweigkästen IP66/IP67) |
 
 #### `data-german/Messgeraete_Pruefeinrichtungen/` (216 Artikel)
