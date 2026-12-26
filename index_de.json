@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T17:08:02Z",
-  "commit": "04a0030",
+  "database_updated": "2026-12-26T17:11:33Z",
+  "commit": "d0e2e0d",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "e269fce7898aa189185474f4d879414cda8d3c08cd7f1d386fcbf881039355ae",
+  "all_sha256": "9a57c55a8dd49d500703c4a89389b945ab3c4393672d6857cc28086c093ff346",
   "manufacturers": [
     {
       "id": "abb",
@@ -35,6 +35,14 @@
       "items": 6,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "ad85a4acfcc70c8dec0ab38063ef43c2b32804c49655caf02f5334f2d9921478"
+    },
+    {
+      "id": "adolf_thies_gmbh_co_kg",
+      "name": "Adolf Thies GmbH & Co. KG",
+      "file": "manufacturers_de/adolf_thies_gmbh_co_kg.csv",
+      "items": 10,
+      "updated": "2026-12-26T17:11:33Z",
+      "sha256": "c1c3cb7550a22f023037474e6e8a8828caa01b0bd44264b9e016d4c82352c982"
     },
     {
       "id": "aeg",
@@ -977,7 +985,7 @@
       "name": "Striebel & John",
       "file": "manufacturers_de/striebel_john.csv",
       "items": 99,
-      "updated": "2026-12-26T17:08:02Z",
+      "updated": "2026-12-26T17:09:50Z",
       "sha256": "6628a3a3c5f224d845d65071d478535c819c3141f7561ba534712e78b9e3f74c"
     },
     {

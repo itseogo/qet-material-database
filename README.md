@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 9,336 items, English default):**
+> **Direct download – complete database (all 9,346 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (152 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (153 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -258,9 +258,10 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **TRILUX GmbH** | [`TRILUX_all.csv`](data-english/Light/TRILUX/TRILUX_all.csv) | `Oleveon_Arimo_Mirona_LED` (10: Oleveon Fit IP66 damp-proof, Arimo Fit recessed & Mirona Fit IP65 high-bay LED luminaires) |
 | **WERMA Signaltechnik** | [`WERMA_all.csv`](data-english/Light/WERMA/WERMA_all.csv) | `KombiSIGN_eSIGN_Signalsaeulen` (11: KombiSIGN 71/72 LED & buzzer elements, terminal bases, eSIGN signal towers & Midi beacon) |
 
-#### `data-english/Measuring_Instruments/` (216 items)
+#### `data-english/Measuring_Instruments/` (226 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
+| **Adolf Thies GmbH & Co. KG** | [`Adolf_Thies_all.csv`](data-english/Measuring_Instruments/Adolf_Thies/Adolf_Thies_all.csv) | `Wetterstationen_und_Sensoren` (10: WSC11 compact weather stations RS485/Modbus RTU, Clima Sensor US ultrasonic stations, Windgeber compact & opto-electronic precipitation sensors) |
 | **Balluff** | [`Balluff_all.csv`](data-english/Measuring_Instruments/Balluff/Balluff_all.csv) | `Balluff_Induktive_Sensoren` (BES inductive sensors M8/M12/M18, flush & non-flush, Sn 1.5–20 mm, PNP/NPN NO/NC, M8/M12 connector or cable) |
 | **Bürkert GmbH & Co. KG** | [`Buerkert_all.csv`](data-english/Measuring_Instruments/Buerkert/Buerkert_all.csv) | `Durchflussmesser_8025_8030_8045` (6: Type 8025/8030 paddlewheel flow transmitters & sensors, Type 8045 electromagnetic flowmeters) |
 | **Eltako** | [`Eltako_all.csv`](data-english/Measuring_Instruments/Eltako/Eltako_all.csv) | `Eltako_Stromzaehler` (WSZ15D 32/65 A, DSZ15D/DE/DM 80 A, DSZ15WD 5 A, Series 16 WSZ16D/DE/DZ/DZE 63 A, DSZ16D/DE/DZ/DZE 100 A, DSZ16WD 5 A Modbus RTU/S0 & ZGW16WL-IP gateway) |
@@ -437,7 +438,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 9.336 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 9.346 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -453,7 +454,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 152 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 153 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -733,9 +734,10 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Striebel & John** | [`Striebel_und_John_all.csv`](data-german/Mechanik/Striebel_und_John/Striebel_und_John_all.csv) | `TwinLine_ComfortLine_CombiLine` (34: TwinLine Schränke & Zubehör, ComfortLine Einspeise-/Zählerschränke & CombiLine-Module), `ComfortLine_A_B_CA_Schraenke` (21: ComfortLine A SK II, ComfortLine B SK I IP44 Zähler-/Wandschränke & Compact CA Schränke), `ComfortLine_Innenausbau_Zaehlerbereich` (17: BF eHZ/BKE-I & DF 3-Punkt Zählerfelder, FV Verteiler- & FM Multimediafelder, ZAA2/ZAE+/ZB5/ZB3/CZB215/CZE623 Zubehör), `ComfortLine_Compact_CA_CU_Kleinverteiler` (27: Compact CA Aufputz IP44 & CU Unterputz IP30 Klein- & Multimediaverteiler 36–216 PLE) |
 | **WISKA** | [`WISKA_all.csv`](data-german/Mechanik/WISKA/WISKA_all.csv) | `COMBI_Kabelabzweigkaesten` (COMBI 108–1210 LG Kabelabzweigkästen IP66/IP67) |
 
-#### `data-german/Messgeraete_Pruefeinrichtungen/` (216 Artikel)
+#### `data-german/Messgeraete_Pruefeinrichtungen/` (226 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
+| **Adolf Thies GmbH & Co. KG** | [`Adolf_Thies_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Adolf_Thies/Adolf_Thies_all.csv) | `Wetterstationen_und_Sensoren` (10: WSC11 Kompakt-Wetterstationen RS485/Modbus RTU, Clima Sensor US Ultraschall-Stationen, Windgeber compact & opto-elektronische Niederschlagssensoren) |
 | **Balluff** | [`Balluff_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Balluff/Balluff_all.csv) | `Balluff_Induktive_Sensoren` (BES induktive Sensoren M8/M12/M18, bündig & nicht bündig, Sn 1,5–20 mm, PNP/NPN Schließer/Öffner, M8/M12-Steckverbinder oder Kabel) |
 | **Bürkert GmbH & Co. KG** | [`Buerkert_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Buerkert/Buerkert_all.csv) | `Durchflussmesser_8025_8030_8045` (6: Typ 8025/8030 Flügelrad-Durchflussmessgeräte/-sensoren & Typ 8045 magnetisch-induktive Durchflussmesser) |
 | **Eltako** | [`Eltako_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Eltako/Eltako_all.csv) | `Eltako_Stromzaehler` (WSZ15D 32/65 A, DSZ15D/DE/DM 80 A, DSZ15WD 5 A, Baureihe 16 WSZ16D/DE/DZ/DZE 63 A, DSZ16D/DE/DZ/DZE 100 A, DSZ16WD 5 A Modbus RTU/S0 & ZGW16WL-IP Gateway) |
