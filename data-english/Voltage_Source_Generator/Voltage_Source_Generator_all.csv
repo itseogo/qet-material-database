@@ -55,6 +55,7 @@ PULS DIMENSION QS10.241 Power supply 1-phase 24V DC 10A 240W;PULS.QS10.241;PULS;
 PULS DIMENSION QS20.241 Power supply 1-phase 24V DC 20A 480W;PULS.QS20.241;PULS;QS20.241;;;1;pcs;Power supply;;;QS20.241;Voltage source and generator;24V DC;20A;;;82;124;127;;;;0875404001201
 PULS DIMENSION QT20.241 Power supply 3-phase 24V DC 20A 480W;PULS.QT20.241;PULS;QT20.241;;;1;pcs;Power supply;;;QT20.241;Voltage source and generator;24V DC;20A;;;65;124;127;;;;0875404000211
 PULS DIMENSION QT40.241 Power supply 3-phase 24V DC 40A 960W;PULS.QT40.241;PULS;QT40.241;;;1;pcs;Power supply;;;QT40.241;Voltage source and generator;24V DC;40A;;;110;124;127;;;;0875404001461
+Schneider Electric ABL8RPS24050 Power supply Modicon ABL8 Universal, 1-/2-phase, 100-500V AC, 24V DC, 5A, 120W;SCH.ABL8RPS24050;Schneider Electric;ABL8RPS24050;;Schneider Electric;1;pcs;Switching power supply;IP20;;ABL8RPS24050;Voltage source and generator;24V DC;5A;;;56;143;125;;;;3389119405614
 Siemens 4AC2402 Electronic power supply REG 2 mod. 24V DC 0,35A 8,4W SELV;SIE.4AC2402;Siemens;4AC2402;;;1;pcs;Power supply;;;4AC2402;Voltage source and generator;24V DC;0,35A;;;36;90;70;;;;
 Siemens LOGO!Power 24V/1,3A Power supply 1-phase 24V DC 1,3A 1 mod.;SIE.6EP3331-6SB00-0AY0;Siemens;6EP3331-6SB00-0AY0;;;1;pcs;Power supply;;;LOGO!Power 24V/1,3A;Voltage source and generator;24V DC;1,3A;;;18;90;53;;;;4025515154846
 Siemens LOGO!Power 24V/2,5A Power supply 1-phase 24V DC 2,5A 2 mod.;SIE.6EP3332-6SB00-0AY0;Siemens;6EP3332-6SB00-0AY0;;;1;pcs;Power supply;;;LOGO!Power 24V/2,5A;Voltage source and generator;24V DC;2,5A;;;36;90;53;;;;4025515154853
@@ -106,10 +107,10 @@ DC-DC converter, Eingangsspannung DC 24 V, Ausgangsspannung DC 5 V, Ausgangsstro
 DC-DC converter, Eingangsspannung DC 24 V, Ausgangsspannung einstellbar DC 5 V/ 10 V/ 12 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2810;Wago;787-2810;;Wago;1;pcs;;;;787-2810;Voltage source and generator;;;;;6;94;97,8;;;;4055143440745
 DC-DC converter, Eingangsspannung DC 48 V, Ausgangsspannung DC 24 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2803;Wago;787-2803;;Wago;1;pcs;;;;787-2803;Voltage source and generator;;;;;6;94;97,8;;;;4055143454308
 Displaymodul;WAGO.2789-9090;Wago;2789-9090;;Wago;1;pcs;;;;2789-9090;Voltage source and generator;;;;;35;80;20;;;;4066966723540
-Kommunikationsmodul, EtherNet/IP, MQTT Pub/Sub, kommunikationsfähig;WAGO.2789-9023;Wago;2789-9023;;Wago;1;pcs;;;;2789-9023;Voltage source and generator;;;;;35;80;22;;;;4066966333367
-Kommunikationsmodul, IO-Link, kommunikationsfähig;WAGO.2789-9080;Wago;2789-9080;;Wago;1;pcs;;;;2789-9080;Voltage source and generator;;;;;35;95;22;;;;4055143905701
-Kommunikationsmodul, MODBUS RTU, RJ45, kommunikationsfähig;WAGO.2789-9015;Wago;2789-9015;;Wago;1;pcs;;;;2789-9015;Voltage source and generator;;;;;35;80;22;;;;4066966073966
-Kommunikationsmodul, MODBUS TCP, kommunikationsfähig;WAGO.2789-9052;Wago;2789-9052;;Wago;1;pcs;;;;2789-9052;Voltage source and generator;;;;;35;80;22;;;;4066966419481
+communication module, EtherNet/IP, MQTT Pub/Sub, kommunikationsfähig;WAGO.2789-9023;Wago;2789-9023;;Wago;1;pcs;;;;2789-9023;Voltage source and generator;;;;;35;80;22;;;;4066966333367
+communication module, IO-Link, kommunikationsfähig;WAGO.2789-9080;Wago;2789-9080;;Wago;1;pcs;;;;2789-9080;Voltage source and generator;;;;;35;95;22;;;;4055143905701
+communication module, MODBUS RTU, RJ45, kommunikationsfähig;WAGO.2789-9015;Wago;2789-9015;;Wago;1;pcs;;;;2789-9015;Voltage source and generator;;;;;35;80;22;;;;4066966073966
+communication module, MODBUS TCP, kommunikationsfähig;WAGO.2789-9052;Wago;2789-9052;;Wago;1;pcs;;;;2789-9052;Voltage source and generator;;;;;35;80;22;;;;4066966419481
 Primär getaktete Stromversorgung, 1-phase, Ausgangsspannung DC 22 V, Ausgangsstrom 1 A;WAGO.787-914;Wago;787-914;;Wago;1;pcs;;;;787-914;Voltage source and generator;;;;;45;138;35;;;;4055143576239
 Primär getaktete Stromversorgung, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 1 A;WAGO.787-2852;Wago;787-2852;;Wago;1;pcs;;;;787-2852;Voltage source and generator;;;;;22,5;105;107;;;;4055143295529
 Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 12 V, Ausgangsstrom 2,5 A, DC-OK LED;WAGO.787-1201;Wago;787-1201;;Wago;1;pcs;;;;787-1201;Voltage source and generator;;;;;54;90;56;;;;4055143863308

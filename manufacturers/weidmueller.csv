@@ -92,7 +92,7 @@ Weidmüller PRO ECO 120W 24V 5A Power supply 1-phase;WDM.1469480000;Weidmüller;
 Weidmüller PRO ECO 240W 24V 10A Power supply 1-phase;WDM.1469490000;Weidmüller;1469490000;;;1;pcs;Power supply;;;PRO ECO 240W 24V 10A;Voltage source and generator;24V DC;10A;;;60;125;100;;;;4050118275599
 Weidmüller PRO ECO 480W 24V 20A Power supply 1-phase;WDM.1469510000;Weidmüller;1469510000;;;1;pcs;Power supply;;;PRO ECO 480W 24V 20A;Voltage source and generator;24V DC;20A;;;100;125;120;;;;4050118275483
 Weidmüller UC20-WL2000-AC u-control 2000 Web Controller;WDM.1334950000;Weidmüller;1334950000;;;1;pcs;PLC CPU;;;UC20-WL2000-AC;PLC;24V DC;;;;52;120;76;;;;4050118138351
-Weidmüller UR20-FBC-PN-IRT-V2 u-remote Feldbuskoppler PROFINET IRT;WDM.2566380000;Weidmüller;2566380000;;;1;pcs;Fieldbus coupler;;;UR20-FBC-PN-IRT-V2;PLC;24V DC;;;;52;120;76;;;;4050118576030
+Weidmüller UR20-FBC-PN-IRT-V2 u-remote fieldbus coupler PROFINET IRT;WDM.2566380000;Weidmüller;2566380000;;;1;pcs;Fieldbus coupler;;;UR20-FBC-PN-IRT-V2;PLC;24V DC;;;;52;120;76;;;;4050118576030
 Weidmüller UR20-8DI-P-2W u-remote digital input module 8x 24V DC;WDM.1315180000;Weidmüller;1315180000;;;1;pcs;PLC input module;;;UR20-8DI-P-2W;PLC;24V DC;;;;11.5;120;76;;;;4050118118155
 Weidmüller UR20-16DI-P u-remote digital input module 16x 24V DC;WDM.1315200000;Weidmüller;1315200000;;;1;pcs;PLC input module;;;UR20-16DI-P;PLC;24V DC;;;;11.5;120;76;;;;4050118118346
 Weidmüller UR20-4DO-P u-remote digital output module 4x 24V DC;WDM.1315220000;Weidmüller;1315220000;;;1;pcs;PLC output module;;;UR20-4DO-P;PLC;24V DC;;;;11.5;120;76;;;;
@@ -100,5 +100,20 @@ Weidmüller UR20-8DO-P u-remote digital output module 8x 24V DC;WDM.1315240000;W
 Weidmüller UR20-16DO-P u-remote digital output module 16x 24V DC;WDM.1315250000;Weidmüller;1315250000;;;1;pcs;PLC output module;;;UR20-16DO-P;PLC;24V DC;;;;11.5;120;76;;;;4050118118537
 Weidmüller UR20-4AI-UI-16 u-remote analog input module 4x U/I 16Bit;WDM.1315620000;Weidmüller;1315620000;;;1;pcs;PLC analog module;;;UR20-4AI-UI-16;PLC;24V DC;;;;11.5;120;76;;;;4050118118551
 Weidmüller UR20-4AO-UI-16 u-remote Analogausgangsmodul 4x U/I 16Bit;WDM.1315680000;Weidmüller;1315680000;;;1;pcs;PLC analog module;;;UR20-4AO-UI-16;PLC;24V DC;;;;11.5;120;76;;;;4050118118803
-Weidmüller UR20-4AI-RTD-DIAG u-remote Temperatureingangsmodul 4x RTD;WDM.1315700000;Weidmüller;1315700000;;;1;pcs;PLC temperature module;;;UR20-4AI-RTD-DIAG;PLC;24V DC;;;;11.5;120;76;;;;4050118118872
+Weidmüller UR20-4AI-RTD-DIAG u-remote temperature input module 4x RTD;WDM.1315700000;Weidmüller;1315700000;;;1;pcs;PLC temperature module;;;UR20-4AI-RTD-DIAG;PLC;24V DC;;;;11.5;120;76;;;;4050118118872
 Weidmüller UR20-PF-I u-remote Einspeisemodul Eingangsstrompfad 24V DC;WDM.1334710000;Weidmüller;1334710000;;;1;pcs;PLC power feed module;;;UR20-PF-I;PLC;24V DC;;;;11.5;120;76;;;;4050118138023
+Weidmüller UR20-16AUX-FE u-remote potential distribution module 16x FE, Push-In;WDM.1334790000;Weidmüller;1334790000;;;1;pcs;PLC power feed module;IP20;;UR20-16AUX-FE;PLC;24V DC;;;;11,5;120;76;;;;4050118138085
+Weidmüller UR20-1SM-50W-6DI2DO-P u-remote stepper motor function module 50W, 6DI/2DO, 24V DC;WDM.2489830000;Weidmüller;2489830000;;;1;pcs;PLC function module;IP20;;UR20-1SM-50W-6DI2DO-P;PLC;24V DC;;;;23;120;76;;;;4050118499810
+Weidmüller UR20-2DI-P-TS u-remote digital input module 2x 24V DC, timestamp;WDM.1460140000;Weidmüller;1460140000;;;1;pcs;PLC input module;IP20;;UR20-2DI-P-TS;PLC;24V DC;;;;11,5;120;76;;;;4050118266221
+Weidmüller UR20-3EM-230V-AC u-remote energy measurement module 3-phase 230V AC;WDM.2007420000;Weidmüller;2007420000;;;1;pcs;PLC function module;IP20;;UR20-3EM-230V-AC;PLC;24V DC;;;;11,5;120;76;;;;4050118392777
+Weidmüller UR20-4AI-TC-DIAG u-remote temperature input module 4x thermocouple, Push-In, diagnostics;WDM.1315710000;Weidmüller;1315710000;;;1;pcs;PLC temperature module;IP20;;UR20-4AI-TC-DIAG;PLC;24V DC;;;;11,5;120;76;;;;4050118118889
+Weidmüller UR20-4COM-IO-LINK u-remote communication module 4x IO-Link Master, Push-In;WDM.1315740000;Weidmüller;1315740000;;;1;pcs;Communication module;IP20;;UR20-4COM-IO-LINK;PLC;24V DC;;;;11,5;120;76;;;;4050118118728
+Weidmüller UR20-4DI-2W-230V-AC u-remote digital input module 4x 230V AC, 2-Leiter, Push-In;WDM.1550070000;Weidmüller;1550070000;;;1;pcs;PLC input module;IP20;;UR20-4DI-2W-230V-AC;PLC;230V AC;;;;11,5;120;76;;;;4050118356380
+Weidmüller UR20-8DI-PN-FSOE-V2 u-remote safe digital input module 8x 24V DC, FSoE, Push-In;WDM.2464600000;Weidmüller;2464600000;;;1;pcs;PLC input module;IP20;;UR20-8DI-PN-FSOE-V2;PLC;24V DC;;;;11,5;120;76;;;;4050118479409
+Weidmüller UR20-8DIO-P-3W-DIAG u-remote digital I/O module 8x 24V DC, 3-Leiter, diagnostics;WDM.2456530000;Weidmüller;2456530000;;;1;pcs;PLC I/O module;IP20;;UR20-8DIO-P-3W-DIAG;PLC;24V DC;;;;11,5;120;76;;;;4050118471694
+Weidmüller UR20-ES u-remote empty module, Push-In;WDM.1315770000;Weidmüller;1315770000;;;1;pcs;PLC empty module;IP20;;UR20-ES;PLC;;;;;11,5;120;76;;;;4050118118841
+Weidmüller UR20-FBC-CAN u-remote fieldbus coupler CANopen, Push-In, Micro USB 2.0, 24V DC;WDM.1334890000;Weidmüller;1334890000;;;1;pcs;Fieldbus coupler;IP20;;UR20-FBC-CAN;PLC;24V DC;;;;52;120;76;;;;4050118138313
+Weidmüller UR20-FBC-EC-ECO u-remote fieldbus coupler EtherCAT Eco, Push-In, 24V DC;WDM.2659690000;Weidmüller;2659690000;;;1;pcs;Fieldbus coupler;IP20;;UR20-FBC-EC-ECO;PLC;24V DC;;;;52;120;76;;;;4050118674064
+Weidmüller UR20-FBC-EIP u-remote fieldbus coupler EtherNet/IP, Push-In, Micro USB 2.0, 24V DC;WDM.1334920000;Weidmüller;1334920000;;;1;pcs;Fieldbus coupler;IP20;;UR20-FBC-EIP;PLC;24V DC;;;;52;120;76;;;;4050118138160
+Weidmüller UR20-FBC-MOD-TCP-V2 u-remote fieldbus coupler Modbus TCP, Push-In, Micro USB 2.0, 24V DC;WDM.2476450000;Weidmüller;2476450000;;;1;pcs;Fieldbus coupler;IP20;;UR20-FBC-MOD-TCP-V2;PLC;24V DC;;;;52;120;76;;;;4050118487367
+Weidmüller UR20-FBC-PB-DP-V2 u-remote fieldbus coupler PROFIBUS DP, Push-In, Micro USB 2.0, 24V DC;WDM.2614380000;Weidmüller;2614380000;;;1;pcs;Fieldbus coupler;IP20;;UR20-FBC-PB-DP-V2;PLC;24V DC;;;;52;120;76;;;;4050118624977

@@ -1,6 +1,6 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-ABB SV/S 30.640.5.1 KNX Power supply 640mA Diagnose 4 mod. REG;ABB.2CDG110146R0011;ABB;2CDG110146R0011;;;1;pcs;KNX power supply;;;SV/S 30.640.5.1;KNX;230V AC;0,64A;;;72;90;64.5;;;;4016779866699
+ABB SV/S 30.640.5.1 KNX Power supply 640mA diagnostics 4 mod. REG;ABB.2CDG110146R0011;ABB;2CDG110146R0011;;;1;pcs;KNX power supply;;;SV/S 30.640.5.1;KNX;230V AC;0,64A;;;72;90;64.5;;;;4016779866699
 ABB IPS/S 3.1.1 KNX IP-Schnittstelle 2 mod. REG;ABB.2CDG110177R0011;ABB;2CDG110177R0011;;;1;pcs;KNX IP interface;;;IPS/S 3.1.1;KNX;30V DC;;;;36;90;64.5;;;;4016779906517
 ABB SA/S 8.16.2.2 KNX Switch actuator 8-way 16A REG;ABB.2CDG110263R0011;ABB;2CDG110263R0011;;;1;pcs;KNX switch actuator;;;SA/S 8.16.2.2;KNX;230V AC;16A;;;144;90;64.5;;;;4016779066679
 ABB JRA/S 4.230.5.1 KNX Blind actuator 4-way 230V AC REG;ABB.2CDG110125R0011;ABB;2CDG110125R0011;;;1;pcs;KNX blind actuator;;;JRA/S 4.230.5.1;KNX;230V AC;;;;72;90;64.5;;;;4016779698443

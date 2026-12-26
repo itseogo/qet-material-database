@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-25T14:51:26Z",
-  "commit": "6d85cc9",
+  "database_updated": "2026-12-25T14:51:30Z",
+  "commit": "faef0bb",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "e30840d18d62a756866ce54f0c454ba3ac7758bc4a2d264df4e140a8bbaf8617",
+  "all_sha256": "edd10c24a864aee36e15032faa799857448f46482909b7d1d92720f80899b180",
   "manufacturers": [
     {
       "id": "abb",
@@ -136,9 +136,9 @@
       "id": "eaton",
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
-      "items": 144,
+      "items": 157,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "4b348dfc7b1fa8ebad667aa16a2126c5a26c70aee5d9bbfb65d07aa8e4746696"
+      "sha256": "8f8bf3ed60cec2a9e3d6ddb8f3d15393ef50964ee15febb95778dfea2f9d0a35"
     },
     {
       "id": "elmeko",
@@ -169,7 +169,7 @@
       "name": "Endress+Hauser",
       "file": "manufacturers_de/endress_hauser.csv",
       "items": 28,
-      "updated": "2026-12-25T14:51:26Z",
+      "updated": "2026-12-25T14:51:30Z",
       "sha256": "4e4bf9d4eea615a3bdbfd7bfa05bd2c476ff58c6f3dfa37fdd67a42c941dcd52"
     },
     {
@@ -480,9 +480,9 @@
       "id": "phoenix_contact",
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
-      "items": 165,
+      "items": 169,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "38ce6f9cda291e1cde3a716ceb8cd8017fcd4348eb11f3cf0beaeddceee75963"
+      "sha256": "982573593c2514450eac820543bb41c6006c356e9069ca83b114863772087c18"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -552,9 +552,9 @@
       "id": "schneider_electric",
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
-      "items": 67,
+      "items": 78,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "f454a666629b17a86534531f3361904b779b5ed92238feff7c3898968c0d502e"
+      "sha256": "e4bf144abd2c950ecaa102935081d7d15128865f0ee5471ecd7aa0b088d8c3a8"
     },
     {
       "id": "schuch",
@@ -704,9 +704,9 @@
       "id": "weidmueller",
       "name": "Weidmüller",
       "file": "manufacturers_de/weidmueller.csv",
-      "items": 102,
+      "items": 117,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "db01d214872a2133bf80e63ec1061aa99afb5128c6397082f3e10fc911fa02ed"
+      "sha256": "df5b3d053abe9ec5827333083dd9153b2c6894dbcdc997d8f5e610d41d28364d"
     },
     {
       "id": "wieland_electric_gmbh",

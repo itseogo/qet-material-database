@@ -2302,7 +2302,7 @@ STEGO Exhaust filter FPI 118 size 2 with Klappentechnologie Ausschnitt 124x124mm
 STEGO Exhaust filter FPI 118 size 3 with Klappentechnologie Ausschnitt 176x176mm;STEGO.11872.0-00;STEGO;11872.0-00;;;1;pcs;Exhaust filter;;;FPI 118 Gr.3;Climate Control;;;;;;;;;;;4251823469758
 STEGO Exhaust filter FPI 118 size 4 with Klappentechnologie Ausschnitt 223x223mm;STEGO.11873.0-00;STEGO;11873.0-00;;;1;pcs;Exhaust filter;;;FPI 118 Gr.4;Climate Control;;;;;257;257;;;;;4251823469765
 STEGO Exhaust filter FPI 118 size 5 with Klappentechnologie Ausschnitt 291x291mm;STEGO.11874.0-00;STEGO;11874.0-00;;;1;pcs;Exhaust filter;;;FPI 118 Gr.5;Climate Control;;;;;322;322;;;;;4251823469772
-ABB SV/S 30.640.5.1 KNX Power supply 640mA Diagnose 4 mod. REG;ABB.2CDG110146R0011;ABB;2CDG110146R0011;;;1;pcs;KNX power supply;;;SV/S 30.640.5.1;KNX;230V AC;0,64A;;;72;90;64.5;;;;4016779866699
+ABB SV/S 30.640.5.1 KNX Power supply 640mA diagnostics 4 mod. REG;ABB.2CDG110146R0011;ABB;2CDG110146R0011;;;1;pcs;KNX power supply;;;SV/S 30.640.5.1;KNX;230V AC;0,64A;;;72;90;64.5;;;;4016779866699
 ABB IPS/S 3.1.1 KNX IP-Schnittstelle 2 mod. REG;ABB.2CDG110177R0011;ABB;2CDG110177R0011;;;1;pcs;KNX IP interface;;;IPS/S 3.1.1;KNX;30V DC;;;;36;90;64.5;;;;4016779906517
 ABB SA/S 8.16.2.2 KNX Switch actuator 8-way 16A REG;ABB.2CDG110263R0011;ABB;2CDG110263R0011;;;1;pcs;KNX switch actuator;;;SA/S 8.16.2.2;KNX;230V AC;16A;;;144;90;64.5;;;;4016779066679
 ABB JRA/S 4.230.5.1 KNX Blind actuator 4-way 230V AC REG;ABB.2CDG110125R0011;ABB;2CDG110125R0011;;;1;pcs;KNX blind actuator;;;JRA/S 4.230.5.1;KNX;230V AC;;;;72;90;64.5;;;;4016779698443
@@ -2858,11 +2858,11 @@ Endress+Hauser Oxymax COS51D amperometric dissolved oxygen sensor Memosens IP68;
 Endress+Hauser Oxymax COS81E optical dissolved oxygen sensor Memosens 2.0;EH.COS81E;Endress+Hauser;COS81E;;;1;pcs;Dissolved oxygen sensor;Optische O2-Messung, Memosens 2.0, hygienisch/Prozess;;Oxymax COS81E;Measuring instruments, testing equipment;Memosens;;;;12;225;12;;;;
 Endress+Hauser ISEmax CAS40D ion-selective ammonium/nitrate sensor (NH4+/NO3-) Memosens IP68;EH.CAS40D;Endress+Hauser;CAS40D;;;1;pcs;Ammonium sensor;NH4-N / NO3-N Direktmessung in Belebung, Memosens, Ø112x510mm;;ISEmax CAS40D;Measuring instruments, testing equipment;Memosens;;;;112;510;112;;;;
 Endress+Hauser Liquiline system CA80AM ammonium analyzer (NH4+) kolorimetrisch;EH.CA80AM;Endress+Hauser;CA80AM;;;1;pcs;Ammonium analyzer;Kolorimetrische NH4-N Messung (Indophenolblau), 4-20mA/Modbus/PROFIBUS;;Liquiline CA80AM;Measuring instruments, testing equipment;230V AC;;;;;;;;;;
-Endress+Hauser Liquiline CM442 multi-channel transmitter 1-2 Kanäle Memosens field housing IP66/67;EH.CM442;Endress+Hauser;CM442;;;1;pcs;Multi-channel transmitter;1-2 Memosens-Eingänge, 4-20mA HART / Modbus / PROFINET, field housing;;Liquiline CM442;Measuring instruments, testing equipment;230V AC / 24V DC;;;;194;237;162;;;;
-Endress+Hauser Liquiline CM444 multi-channel transmitter 1-4 Kanäle Memosens field housing IP66/67;EH.CM444;Endress+Hauser;CM444;;;1;pcs;Multi-channel transmitter;1-4 Memosens-Eingänge (z.B. O2, NH4, pH, Trübung), 4-20mA / Feldbus;;Liquiline CM444;Measuring instruments, testing equipment;230V AC / 24V DC;;;;194;237;162;;;;
-Endress+Hauser Liquiline CM448 multi-channel transmitter 1-8 Kanäle Memosens field housing IP66/67;EH.CM448;Endress+Hauser;CM448;;;1;pcs;Multi-channel transmitter;1-8 Memosens-Eingänge, 4-20mA HART / Modbus / PROFINET / EtherNet/IP;;Liquiline CM448;Measuring instruments, testing equipment;230V AC / 24V DC;;;;194;237;162;;;;
-Endress+Hauser Liquiline CM442R multi-channel transmitter 1-2 Kanäle Memosens DIN rail;EH.CM442R;Endress+Hauser;CM442R;;;1;pcs;Multi-channel transmitter;1-2 Memosens-Eingänge, Enclosure-Hutschienenmontage DIN 35;;Liquiline CM442R;Measuring instruments, testing equipment;24V DC / 230V AC;;;;108;108;116;;;;
-Endress+Hauser Liquiline CM444R multi-channel transmitter 1-4 Kanäle Memosens DIN rail;EH.CM444R;Endress+Hauser;CM444R;;;1;pcs;Multi-channel transmitter;1-4 Memosens-Eingänge, Enclosure-Hutschienenmontage DIN 35;;Liquiline CM444R;Measuring instruments, testing equipment;24V DC / 230V AC;;;;144;108;116;;;;
+Endress+Hauser Liquiline CM442 multi-channel transmitter 1-2 channels Memosens field housing IP66/67;EH.CM442;Endress+Hauser;CM442;;;1;pcs;Multi-channel transmitter;1-2 Memosens-inputs, 4-20mA HART / Modbus / PROFINET, field housing;;Liquiline CM442;Measuring instruments, testing equipment;230V AC / 24V DC;;;;194;237;162;;;;
+Endress+Hauser Liquiline CM444 multi-channel transmitter 1-4 channels Memosens field housing IP66/67;EH.CM444;Endress+Hauser;CM444;;;1;pcs;Multi-channel transmitter;1-4 Memosens-inputs (z.B. O2, NH4, pH, Trübung), 4-20mA / Feldbus;;Liquiline CM444;Measuring instruments, testing equipment;230V AC / 24V DC;;;;194;237;162;;;;
+Endress+Hauser Liquiline CM448 multi-channel transmitter 1-8 channels Memosens field housing IP66/67;EH.CM448;Endress+Hauser;CM448;;;1;pcs;Multi-channel transmitter;1-8 Memosens-inputs, 4-20mA HART / Modbus / PROFINET / EtherNet/IP;;Liquiline CM448;Measuring instruments, testing equipment;230V AC / 24V DC;;;;194;237;162;;;;
+Endress+Hauser Liquiline CM442R multi-channel transmitter 1-2 channels Memosens DIN rail;EH.CM442R;Endress+Hauser;CM442R;;;1;pcs;Multi-channel transmitter;1-2 Memosens-inputs, Enclosure-Hutschienenmontage DIN 35;;Liquiline CM442R;Measuring instruments, testing equipment;24V DC / 230V AC;;;;108;108;116;;;;
+Endress+Hauser Liquiline CM444R multi-channel transmitter 1-4 channels Memosens DIN rail;EH.CM444R;Endress+Hauser;CM444R;;;1;pcs;Multi-channel transmitter;1-4 Memosens-inputs, Enclosure-Hutschienenmontage DIN 35;;Liquiline CM444R;Measuring instruments, testing equipment;24V DC / 230V AC;;;;144;108;116;;;;
 Endress+Hauser Liquiline Compact CM82 compact transmitter 1-Kanal Memosens 4-20mA Bluetooth;EH.CM82;Endress+Hauser;CM82;;;1;pcs;Transmitter;1x Memosens-Eingang, 4-20mA 2-Leiter, SmartBlue Bluetooth, IP67/68;;Liquiline CM82;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
 Endress+Hauser Cerabar PMC21 pressure transmitter Keramikmesszelle 4-20mA 2-Leiter;EH.PMC21;Endress+Hauser;PMC21;;;1;pcs;Pressure sensor;Keramikmesszelle Ceraphire, 4-20mA, IP65/67;;Cerabar PMC21;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
 Endress+Hauser Cerabar PMP21 pressure transmitter Metallmesszelle 4-20mA 2-Leiter;EH.PMP21;Endress+Hauser;PMP21;;;1;pcs;Pressure sensor;Piezoresistive Metallmesszelle, to 400 bar, 4-20mA;;Cerabar PMP21;Measuring instruments, testing equipment;24V DC;;;;;;;;;;
@@ -5456,6 +5456,7 @@ PULS DIMENSION QS10.241 Power supply 1-phase 24V DC 10A 240W;PULS.QS10.241;PULS;
 PULS DIMENSION QS20.241 Power supply 1-phase 24V DC 20A 480W;PULS.QS20.241;PULS;QS20.241;;;1;pcs;Power supply;;;QS20.241;Voltage source and generator;24V DC;20A;;;82;124;127;;;;0875404001201
 PULS DIMENSION QT20.241 Power supply 3-phase 24V DC 20A 480W;PULS.QT20.241;PULS;QT20.241;;;1;pcs;Power supply;;;QT20.241;Voltage source and generator;24V DC;20A;;;65;124;127;;;;0875404000211
 PULS DIMENSION QT40.241 Power supply 3-phase 24V DC 40A 960W;PULS.QT40.241;PULS;QT40.241;;;1;pcs;Power supply;;;QT40.241;Voltage source and generator;24V DC;40A;;;110;124;127;;;;0875404001461
+Schneider Electric ABL8RPS24050 Power supply Modicon ABL8 Universal, 1-/2-phase, 100-500V AC, 24V DC, 5A, 120W;SCH.ABL8RPS24050;Schneider Electric;ABL8RPS24050;;Schneider Electric;1;pcs;Switching power supply;IP20;;ABL8RPS24050;Voltage source and generator;24V DC;5A;;;56;143;125;;;;3389119405614
 Siemens 4AC2402 Electronic power supply REG 2 mod. 24V DC 0,35A 8,4W SELV;SIE.4AC2402;Siemens;4AC2402;;;1;pcs;Power supply;;;4AC2402;Voltage source and generator;24V DC;0,35A;;;36;90;70;;;;
 Siemens LOGO!Power 24V/1,3A Power supply 1-phase 24V DC 1,3A 1 mod.;SIE.6EP3331-6SB00-0AY0;Siemens;6EP3331-6SB00-0AY0;;;1;pcs;Power supply;;;LOGO!Power 24V/1,3A;Voltage source and generator;24V DC;1,3A;;;18;90;53;;;;4025515154846
 Siemens LOGO!Power 24V/2,5A Power supply 1-phase 24V DC 2,5A 2 mod.;SIE.6EP3332-6SB00-0AY0;Siemens;6EP3332-6SB00-0AY0;;;1;pcs;Power supply;;;LOGO!Power 24V/2,5A;Voltage source and generator;24V DC;2,5A;;;36;90;53;;;;4025515154853
@@ -5507,10 +5508,10 @@ DC-DC converter, Eingangsspannung DC 24 V, Ausgangsspannung DC 5 V, Ausgangsstro
 DC-DC converter, Eingangsspannung DC 24 V, Ausgangsspannung einstellbar DC 5 V/ 10 V/ 12 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2810;Wago;787-2810;;Wago;1;pcs;;;;787-2810;Voltage source and generator;;;;;6;94;97,8;;;;4055143440745
 DC-DC converter, Eingangsspannung DC 48 V, Ausgangsspannung DC 24 V, Ausgangsstrom 0,5 A, DC-OK-Kontakt;WAGO.787-2803;Wago;787-2803;;Wago;1;pcs;;;;787-2803;Voltage source and generator;;;;;6;94;97,8;;;;4055143454308
 Displaymodul;WAGO.2789-9090;Wago;2789-9090;;Wago;1;pcs;;;;2789-9090;Voltage source and generator;;;;;35;80;20;;;;4066966723540
-Kommunikationsmodul, EtherNet/IP, MQTT Pub/Sub, kommunikationsfähig;WAGO.2789-9023;Wago;2789-9023;;Wago;1;pcs;;;;2789-9023;Voltage source and generator;;;;;35;80;22;;;;4066966333367
-Kommunikationsmodul, IO-Link, kommunikationsfähig;WAGO.2789-9080;Wago;2789-9080;;Wago;1;pcs;;;;2789-9080;Voltage source and generator;;;;;35;95;22;;;;4055143905701
-Kommunikationsmodul, MODBUS RTU, RJ45, kommunikationsfähig;WAGO.2789-9015;Wago;2789-9015;;Wago;1;pcs;;;;2789-9015;Voltage source and generator;;;;;35;80;22;;;;4066966073966
-Kommunikationsmodul, MODBUS TCP, kommunikationsfähig;WAGO.2789-9052;Wago;2789-9052;;Wago;1;pcs;;;;2789-9052;Voltage source and generator;;;;;35;80;22;;;;4066966419481
+communication module, EtherNet/IP, MQTT Pub/Sub, kommunikationsfähig;WAGO.2789-9023;Wago;2789-9023;;Wago;1;pcs;;;;2789-9023;Voltage source and generator;;;;;35;80;22;;;;4066966333367
+communication module, IO-Link, kommunikationsfähig;WAGO.2789-9080;Wago;2789-9080;;Wago;1;pcs;;;;2789-9080;Voltage source and generator;;;;;35;95;22;;;;4055143905701
+communication module, MODBUS RTU, RJ45, kommunikationsfähig;WAGO.2789-9015;Wago;2789-9015;;Wago;1;pcs;;;;2789-9015;Voltage source and generator;;;;;35;80;22;;;;4066966073966
+communication module, MODBUS TCP, kommunikationsfähig;WAGO.2789-9052;Wago;2789-9052;;Wago;1;pcs;;;;2789-9052;Voltage source and generator;;;;;35;80;22;;;;4066966419481
 Primär getaktete Stromversorgung, 1-phase, Ausgangsspannung DC 22 V, Ausgangsstrom 1 A;WAGO.787-914;Wago;787-914;;Wago;1;pcs;;;;787-914;Voltage source and generator;;;;;45;138;35;;;;4055143576239
 Primär getaktete Stromversorgung, 1-phase, Ausgangsspannung DC 24 V, Ausgangsstrom 1 A;WAGO.787-2852;Wago;787-2852;;Wago;1;pcs;;;;787-2852;Voltage source and generator;;;;;22,5;105;107;;;;4055143295529
 Primär getaktete Stromversorgung, Compact, 1-phase, Ausgangsspannung DC 12 V, Ausgangsstrom 2,5 A, DC-OK LED;WAGO.787-1201;Wago;787-1201;;Wago;1;pcs;;;;787-1201;Voltage source and generator;;;;;54;90;56;;;;4055143863308
@@ -5561,10 +5562,10 @@ Weidmüller PRO ECO 72W 24V 3A Power supply 1-phase;WDM.1469470000;Weidmüller;1
 Weidmüller PRO ECO 120W 24V 5A Power supply 1-phase;WDM.1469480000;Weidmüller;1469480000;;;1;pcs;Power supply;;;PRO ECO 120W 24V 5A;Voltage source and generator;24V DC;5A;;;40;125;100;;;;4050118275476
 Weidmüller PRO ECO 240W 24V 10A Power supply 1-phase;WDM.1469490000;Weidmüller;1469490000;;;1;pcs;Power supply;;;PRO ECO 240W 24V 10A;Voltage source and generator;24V DC;10A;;;60;125;100;;;;4050118275599
 Weidmüller PRO ECO 480W 24V 20A Power supply 1-phase;WDM.1469510000;Weidmüller;1469510000;;;1;pcs;Power supply;;;PRO ECO 480W 24V 20A;Voltage source and generator;24V DC;20A;;;100;125;120;;;;4050118275483
-Beckhoff EK1814, EtherCAT coupler, 4 digital inputs, 4 digital outputs, 24 V DC;BECKHOFF.EK1814;Beckhoff Automation;EK1814;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1814;PLC;24 V DC;;;;;;;;;;
-Beckhoff EK1818, EtherCAT coupler, 8 digital inputs, 4 digital outputs, 24 V DC;BECKHOFF.EK1818;Beckhoff Automation;EK1818;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1818;PLC;;;;;;;;;;;
-Beckhoff EK1828, EtherCAT coupler, 4 digital inputs, 8 digital outputs, 24 V DC;BECKHOFF.EK1828;Beckhoff Automation;EK1828;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1828;PLC;;;;;;;;;;;
-Beckhoff EK1914, EtherCAT coupler, 6 digital inputs, 6 digital outputs, 24 V DC;BECKHOFF.EK1914;Beckhoff Automation;EK1914;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1914;PLC;;;;;;;;;;;
+Beckhoff EK1814, EtherCAT coupler, 4 digitale inputs, 4 digitale outputs, 24 V DC;BECKHOFF.EK1814;Beckhoff Automation;EK1814;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1814;PLC;24 V DC;;;;;;;;;;
+Beckhoff EK1818, EtherCAT coupler, 8 digitale inputs, 4 digitale outputs, 24 V DC;BECKHOFF.EK1818;Beckhoff Automation;EK1818;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1818;PLC;;;;;;;;;;;
+Beckhoff EK1828, EtherCAT coupler, 4 digitale inputs, 8 digitale outputs, 24 V DC;BECKHOFF.EK1828;Beckhoff Automation;EK1828;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1828;PLC;;;;;;;;;;;
+Beckhoff EK1914, EtherCAT coupler, 6 digitale inputs, 6 digitale outputs, 24 V DC;BECKHOFF.EK1914;Beckhoff Automation;EK1914;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1914;PLC;;;;;;;;;;;
 Beckhoff EL1008, EtherCAT terminal, 8-channel digital input, 24 V DC, 3 ms;BECKHOFF.EL1008;Beckhoff Automation;EL1008;;Beckhoff;1;pcs;EtherCAT terminal;;;EL1008;PLC;24 V DC;;;;;;;;;;
 Beckhoff EL1904, EtherCAT terminal, 4-channel digital input, 24 V DC, TwinSAFE;BECKHOFF.EL1904;Beckhoff Automation;EL1904;;Beckhoff;1;pcs;EtherCAT terminal;;;EL1904;PLC;;;;;;;;;;;
 Beckhoff EL2008, EtherCAT terminal, 8-channel digital output, 24 V DC, 0,5 A;BECKHOFF.EL2008;Beckhoff Automation;EL2008;;Beckhoff;1;pcs;EtherCAT terminal;;;EL2008;PLC;24 V DC;;;;;;;;;;
@@ -5581,9 +5582,9 @@ Beckhoff EL6900, EtherCAT terminal, communication interface, TwinSAFE, TwinSAFE 
 Beckhoff EL6910, EtherCAT terminal, communication interface, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL6910;Beckhoff Automation;EL6910;;Beckhoff;1;pcs;EtherCAT terminal;;;EL6910;PLC;;;;;;;;;;;
 Beckhoff EL6930, EtherCAT terminal, communication interface, TwinSAFE, TwinSAFE Logic;BECKHOFF.EL6930;Beckhoff Automation;EL6930;;Beckhoff;1;pcs;EtherCAT terminal;;;EL6930;PLC;;;;;;;;;;;
 Beckhoff EL9012, EtherCAT terminal, end cap, Power- and E-Bus-Kontakte, grey;BECKHOFF.EL9012;Beckhoff Automation;EL9012;;Beckhoff;1;pcs;EtherCAT terminal;;;EL9012;PLC;;;;;;;;;;;
-Beckhoff EL9110, EtherCAT terminal, power feed, 24 V DC, 10 A, with Diagnose;BECKHOFF.EL9110;Beckhoff Automation;EL9110;;Beckhoff;1;pcs;EtherCAT terminal;;;EL9110;PLC;;;;;;;;;;;
+Beckhoff EL9110, EtherCAT terminal, power feed, 24 V DC, 10 A, with diagnostics;BECKHOFF.EL9110;Beckhoff Automation;EL9110;;Beckhoff;1;pcs;EtherCAT terminal;;;EL9110;PLC;;;;;;;;;;;
 Beckhoff EL9184, EtherCAT terminal, potential distribution, 8 x 24 V DC, 8 x 0 V DC;BECKHOFF.EL9184;Beckhoff Automation;EL9184;;Beckhoff;1;pcs;EtherCAT terminal;;;EL9184;PLC;;;;;;;;;;;
-Beckhoff EL9410, EtherCAT terminal, Power supply zur E-Bus-Versorgung, 24 V DC, 2 A, with Diagnose;BECKHOFF.EL9410;Beckhoff Automation;EL9410;;Beckhoff;1;pcs;EtherCAT terminal;;;EL9410;PLC;24 V DC;;;;;;;;;;
+Beckhoff EL9410, EtherCAT terminal, Power supply zur E-Bus-Versorgung, 24 V DC, 2 A, with diagnostics;BECKHOFF.EL9410;Beckhoff Automation;EL9410;;Beckhoff;1;pcs;EtherCAT terminal;;;EL9410;PLC;24 V DC;;;;;;;;;;
 Beckhoff EP1008-0001, EtherCAT Box, 8-channel digital input, 24 V DC, 3 ms, M8;BECKHOFF.EP1008-0001;Beckhoff Automation;EP1008-0001;;Beckhoff;1;pcs;EtherCAT box;;;EP1008-0001;PLC;;;;;;;;;;;
 Beckhoff EP1008-0002, EtherCAT Box, 8-channel digital input, 24 V DC, 3 ms, M12;BECKHOFF.EP1008-0002;Beckhoff Automation;EP1008-0002;;Beckhoff;1;pcs;EtherCAT box;;;EP1008-0002;PLC;;;;;;;;;;;
 Beckhoff EP1918-0002, EtherCAT Box, 8-channel digital input, 24 V DC, M12, TwinSAFE, TwinSAFE Logic;BECKHOFF.EP1918-0002;Beckhoff Automation;EP1918-0002;;Beckhoff;1;pcs;EtherCAT box;;;EP1918-0002;PLC;;;;;;;;;;;
@@ -5599,10 +5600,23 @@ B&R X20DI9371 X20 digital input module 12x 24V DC;BR.X20DI9371;B&R;X20DI9371;;;1
 B&R X20DO9322 X20 digital output module 12x 24V DC 0,5A;BR.X20DO9322;B&R;X20DO9322;;;1;pcs;PLC output module;;;X20DO9322;PLC;24V DC;;;;12.5;99;75;;;;
 B&R X20AI4622 X20 analog input module 4x ±10V / 0-20mA 12Bit;BR.X20AI4622;B&R;X20AI4622;;;1;pcs;PLC analog module;;;X20AI4622;PLC;24V DC;;;;12.5;99;75;;;;
 B&R X20AO4622 X20 Analogausgangsmodul 4x ±10V / 0-20mA 12Bit;BR.X20AO4622;B&R;X20AO4622;;;1;pcs;PLC analog module;;;X20AO4622;PLC;24V DC;;;;12.5;99;75;;;;
-B&R X20AT4222 X20 Temperatureingangsmodul 4x PT100/PT1000;BR.X20AT4222;B&R;X20AT4222;;;1;pcs;PLC temperature module;;;X20AT4222;PLC;24V DC;;;;12.5;99;75;;;;
+B&R X20AT4222 X20 temperature input module 4x PT100/PT1000;BR.X20AT4222;B&R;X20AT4222;;;1;pcs;PLC temperature module;;;X20AT4222;PLC;24V DC;;;;12.5;99;75;;;;
 B&R X20BM11 X20 Busmodul 24V DC kodiert (Standard-Sockel);BR.X20BM11;B&R;X20BM11;;;1;pcs;X20 bus module;;;X20BM11;PLC;24V DC;;;;12.5;99;72;;;;
 B&R X20TB12 X20 Klemmenblock 12-pole steckbar Push-in;BR.X20TB12;B&R;X20TB12;;;1;pcs;X20 terminal block;;;X20TB12;PLC;24V DC;;;;12.5;99;30;;;;
 Brainboxes ED-538 Ethernet to 4 Relays and 8 Digital Inputs + Serial Gateway, 5-30 V DC, 128x102x23 mm;BRAINBOXES.ED-538;Brainboxes;ED-538;;;1;pcs;Ethernet I/O module;8 digital inputs, 4 relays 5 A 30 V DC / 250 V AC, Modbus TCP / ASCII, -40...+80 °C, 2,5 W, 0,149 kg;;ED-538;PLC;5-30V DC;100 mA;;;128;102;23;;;;
+Eaton EASY-E4-UC-12RC1 control relay easyE4 with Display, Ethernet, 12/24V DC / 24V AC, 8 digital inputs (4 analog), 4 relay outputs, screw terminal;ETN.197211;Eaton;197211;;Eaton;1;pcs;Logic module;IP20;;EASY-E4-UC-12RC1;PLC;12/24V DC / 24V AC;8A;;;71,5;90;58;;;;4015081939480
+Eaton EASY-E4-DC-12TC1 control relay easyE4 with Display, Ethernet, 24V DC, 8 digital inputs (4 analog), 4 transistor outputs, screw terminal;ETN.197213;Eaton;197213;;Eaton;1;pcs;Logic module;IP20;;EASY-E4-DC-12TC1;PLC;24V DC;0,5A;;;71,5;90;58;;;;4015081939466
+Eaton EASY-E4-AC-12RC1 control relay easyE4 with Display, Ethernet, 100-240V AC / 110-220V DC, 8 digital inputs, 4 relay outputs, screw terminal;ETN.197215;Eaton;197215;;Eaton;1;pcs;Logic module;IP20;;EASY-E4-AC-12RC1;PLC;100-240V AC;8A;;;71,5;90;58;;;;4015081939442
+Eaton EASY-E4-AC-12RC1P control relay easyE4 with Display, Ethernet, 100-240V AC/DC, 8 digital inputs, 4 relay outputs, push-in terminal;ETN.197508;Eaton;197508;;Eaton;1;pcs;Logic module;IP20;;EASY-E4-AC-12RC1P;PLC;100-240V AC/DC;8A;;;72;90;58;;;;4015081940868
+Eaton EASY-E4-UC-8RE1 I/O expansion easyE4, 12/24V DC / 24V AC, 4 digital inputs, 4 relay outputs, screw terminal;ETN.197217;Eaton;197217;;Eaton;1;pcs;PLC expansion module;IP20;;EASY-E4-UC-8RE1;PLC;12/24V DC / 24V AC;5A;;;35,5;90;58;;;;4015080892786
+Eaton EASY-E4-UC-16RE1 I/O expansion easyE4, 12/24V DC / 24V AC, 8 digital inputs, 8 relay outputs, screw terminal;ETN.197218;Eaton;197218;;Eaton;1;pcs;PLC expansion module;IP20;;EASY-E4-UC-16RE1;PLC;12/24V DC / 24V AC;5A;;;71,5;90;58;;;;4015080892793
+Eaton EASY-E4-DC-8TE1 I/O expansion easyE4, 24V DC, 4 digital inputs, 4 transistor outputs, screw terminal;ETN.197219;Eaton;197219;;Eaton;1;pcs;PLC expansion module;IP20;;EASY-E4-DC-8TE1;PLC;24V DC;0,5A;;;35,5;90;58;;;;4015080892809
+Eaton EASY-E4-DC-16TE1 I/O expansion easyE4, 24V DC, 8 digital inputs, 8 transistor outputs, screw terminal;ETN.197220;Eaton;197220;;Eaton;1;pcs;PLC expansion module;IP20;;EASY-E4-DC-16TE1;PLC;24V DC;0,5A;;;71,5;90;58;;;;4015080892816
+Eaton EASY-E4-AC-8RE1 I/O expansion easyE4, 100-240V AC / 110-220V DC, 4 digital inputs, 4 relay outputs, screw terminal;ETN.197221;Eaton;197221;;Eaton;1;pcs;PLC expansion module;IP20;;EASY-E4-AC-8RE1;PLC;100-240V AC;5A;;;35,5;90;58;;;;4015081939435
+Eaton EASY-E4-AC-16RE1 I/O expansion easyE4, 100-240V AC / 110-220V DC, 8 digital inputs, 8 relay outputs, screw terminal;ETN.197222;Eaton;197222;;Eaton;1;pcs;PLC expansion module;IP20;;EASY-E4-AC-16RE1;PLC;100-240V AC;5A;;;71,5;90;58;;;;4015081939428
+Eaton EASY-E4-DC-6AE1 analog expansion easyE4, 24V DC, 4 analog inputs, 2 analog outputs, screw terminal;ETN.197223;Eaton;197223;;Eaton;1;pcs;PLC analog module;IP20;;EASY-E4-DC-6AE1;PLC;24V DC;;;;35,5;90;58;;;;4015080892847
+Eaton EASY-E4-DC-4PE1 analog expansion easyE4, 24V DC, 4 analog inputs, screw terminal;ETN.197224;Eaton;197224;;Eaton;1;pcs;PLC analog module;IP20;;EASY-E4-DC-4PE1;PLC;24V DC;;;;35,5;90;58;;;;4015080892854
+Eaton EASY-COM-SWD-C1 communication module easyE4 SmartWire-DT coordinator, 24V DC, screw terminal;ETN.199452;Eaton;199452;;Eaton;1;pcs;Communication module;IP20;;EASY-COM-SWD-C1;PLC;24V DC;;;;36;90;58;;;;4015081978434
 Moxa EDS-2005-EL Unmanaged Industrial Ethernet Switch 5x RJ45;MOXA.EDS-2005-EL;Moxa;EDS-2005-EL;;;1;pcs;Ethernet switch;;;EDS-2005-EL;PLC;24V DC;;;;18;81;65;;;;
 Moxa EDS-2008-EL Unmanaged Industrial Ethernet Switch 8x RJ45;MOXA.EDS-2008-EL;Moxa;EDS-2008-EL;;;1;pcs;Ethernet switch;;;EDS-2008-EL;PLC;24V DC;;;;18;81;65;;;;
 Moxa EDS-G2005-EL Unmanaged Gigabit Switch 5x RJ45 metal;MOXA.EDS-G2005-EL;Moxa;EDS-G2005-EL;;;1;pcs;Ethernet switch;;;EDS-G2005-EL;PLC;24V DC;;;;18;81;65;;;;
@@ -5623,6 +5637,16 @@ Phoenix Contact AXL F DO16/3 2F Axioline F digital output module 16x 24V DC 3-Le
 Phoenix Contact AXL F AI8 1F Axioline F analog input module 8x U/I;PXC.2688064;Phoenix Contact;2688064;;;1;pcs;PLC analog module;;;AXL F AI8 1F;PLC;24V DC;;;;53.6;126.1;54;;;;4046356501460
 Phoenix Contact AXL F AO8 1F Axioline F Analogausgangsmodul 8x U/I;PXC.2688080;Phoenix Contact;2688080;;;1;pcs;PLC analog module;;;AXL F AO8 1F;PLC;24V DC;;;;53.6;126.1;54;;;;4046356501446
 Phoenix Contact AXL F RTD4 1H Axioline F Temperaturmodul 4x RTD;PXC.2688556;Phoenix Contact;2688556;;;1;pcs;PLC temperature module;;;AXL F RTD4 1H;PLC;24V DC;;;;35;126.1;54;;;;4046356744201
+Schneider Electric TM262L10MESE8T PLC controller Modicon M262, IIoT-ready, 2x Ethernet, OPC UA, 8 fast I/O, 24V DC;SCH.TM262L10MESE8T;Schneider Electric;TM262L10MESE8T;;Schneider Electric;1;pcs;PLC CPU;;;TM262L10MESE8T;PLC;24V DC;;;;125;100;100,5;;;;3606489604189
+Schneider Electric TM3DI32K digital input module Modicon TM3, 32 inputs, 24V DC, HE10;SCH.TM3DI32K;Schneider Electric;TM3DI32K;;Schneider Electric;1;pcs;PLC input module;IP20;;TM3DI32K;PLC;24V DC;;;;33,5;90;81,3;;;;3606480611414
+Schneider Electric TM3DQ8RG digital output module Modicon TM3, 8 relay outputs, 24V DC / 240V AC, spring terminals;SCH.TM3DQ8RG;Schneider Electric;TM3DQ8RG;;Schneider Electric;1;pcs;PLC output module;IP20;;TM3DQ8RG;PLC;24V DC / 240V AC;;;;27,4;90;84,6;;;;3606480611438
+Schneider Electric TM3TI4G analog input module Modicon TM3, 4 inputs voltage/current/temperature, 16 Bit, spring terminals;SCH.TM3TI4G;Schneider Electric;TM3TI4G;;Schneider Electric;1;pcs;PLC analog module;IP20;;TM3TI4G;PLC;24V DC;;;;23,6;90;70;;;;3606480649011
+Schneider Electric STBACI1400K Modicon STB analog input module Standard Kit, 8 inputs 4-20mA, 15 Bit+VZ;SCH.STBACI1400K;Schneider Electric;STBACI1400K;;Schneider Electric;1;pcs;PLC analog module;IP20;;STBACI1400K;PLC;24V DC;;;;128,3;18,4;70;;;;3595863948400
+Schneider Electric STBACO1225K Modicon STB analog output module basic kit, 2 outputs 4-20mA, 10 Bit;SCH.STBACO1225K;Schneider Electric;STBACO1225K;;Schneider Electric;1;pcs;PLC analog module;IP20;;STBACO1225K;PLC;24V DC;;;;128,3;18,4;70;;;;3595863948790
+Schneider Electric STBAVO1255K Modicon STB analog output module basic kit, 2 outputs 0-10V, 10 Bit;SCH.STBAVO1255K;Schneider Electric;STBAVO1255K;;Schneider Electric;1;pcs;PLC analog module;IP20;;STBAVO1255K;PLC;24V DC;;;;128,3;13,9;70;;;;3595863948974
+Schneider Electric STBDDI3725KC Modicon STB digital input module basic kit, 16 inputs, 24V DC;SCH.STBDDI3725KC;Schneider Electric;STBDDI3725KC;;Schneider Electric;1;pcs;PLC input module;IP20;;STBDDI3725KC;PLC;24V DC;;;;125;18,4;65,1;;;;3595863932980
+Schneider Electric STBDDO3605K Modicon STB digital output module basic kit, 6 outputs, 24V DC;SCH.STBDDO3605K;Schneider Electric;STBDDO3605K;;Schneider Electric;1;pcs;PLC output module;IP20;;STBDDO3605K;PLC;24V DC;;;;128,3;13,9;70;;;;3595863949346
+Schneider Electric STBDDO3705KC Modicon STB digital output module basic kit, 16 outputs, 24V DC;SCH.STBDDO3705KC;Schneider Electric;STBDDO3705KC;;Schneider Electric;1;pcs;PLC output module;IP20;;STBDDO3705KC;PLC;24V DC;;;;128,3;13,9;70;;;;3595863933000
 Siemens SIMATIC AS-i IP67 K60, 2 A, M12;SIE.3RK1400-1DQ03-0AA3;Siemens;3RK1400-1DQ03-0AA3;;;1;pcs;AS-i digital I/O module;;;K60 4E/4A;PLC;;2 A;;;60;;;;;;
 Siemens SIMATIC AS-i IP67 K45, 200 mA, M12;SIE.3RK1200-0CQ20-0AA3;Siemens;3RK1200-0CQ20-0AA3;;;1;pcs;AS-i input module;;;K45 4E;PLC;;200 mA;;;45;;;;;;
 Siemens LOGO! 8 12/24RCE logic module Display 8DI 4DO Relais Ethernet;SIE.6ED1052-1MD08-0BA2;Siemens;6ED1052-1MD08-0BA2;;;1;pcs;Logic module;;;LOGO! 12/24RCE;PLC;12/24V DC;;;;71.5;90;60;;;;4034106034474
@@ -5649,8 +5673,8 @@ Siemens SIMATIC HMI KTP700 Basic color PN 7 Zoll Touch;SIE.6AV2123-2GB03-0AX0;Si
 Siemens 6ES7151-3AA23-0AB0, SIMATIC ET 200NO IM 151-3 PN ST;SIE.6ES71513AA230AB0;Siemens;6ES71513AA230AB0;;;1;pcs;PLC module;;;6ES71513AA230AB0;PLC;;;;;;;;;;;4025515076339
 Siemens 6ES7153-1AA03-0XB0, SIMATIC ET 200M IM 153-1 DP ST for to zu 8 Peripheriemodule;SIE.6ES71531AA030XB0;Siemens;6ES71531AA030XB0;;;1;pcs;PLC module;;;6ES71531AA030XB0;PLC;20,4...28,8 V DC;;;;;;;;;;4025515059134
 Siemens 6ES7153-4BA00-0XB0, SIMATIC ET 200M IM 153-4 PN HF for to zu 12 Peripheriemodule;SIE.6ES71534BA000XB0;Siemens;6ES71534BA000XB0;;;1;pcs;PLC module;;;6ES71534BA000XB0;PLC;20,4...28,8 V DC;;;;;;;;;;4025515078579
-Siemens 6ES7193-4CA50-0AA0, SIMATIC ET 200NO TM-E15C26-A1 Federzugklemmen VPE 5;SIE.6ES71934CA500AA0;Siemens;6ES71934CA500AA0;;;1;pcs;PLC module;;;6ES71934CA500AA0;PLC;;;;;;;;;;;4025515051732
-Siemens 6ES7193-4CD30-0AA0, SIMATIC ET 200NO TM-P15C23-A0 Federzugklemmen;SIE.6ES71934CD300AA0;Siemens;6ES71934CD300AA0;;;1;pcs;PLC module;;;6ES71934CD300AA0;PLC;;;;;;;;;;;4025515059950
+Siemens 6ES7193-4CA50-0AA0, SIMATIC ET 200NO TM-E15C26-A1 spring terminals VPE 5;SIE.6ES71934CA500AA0;Siemens;6ES71934CA500AA0;;;1;pcs;PLC module;;;6ES71934CA500AA0;PLC;;;;;;;;;;;4025515051732
+Siemens 6ES7193-4CD30-0AA0, SIMATIC ET 200NO TM-P15C23-A0 spring terminals;SIE.6ES71934CD300AA0;Siemens;6ES71934CD300AA0;;;1;pcs;PLC module;;;6ES71934CD300AA0;PLC;;;;;;;;;;;4025515059950
 Siemens 6ES7214-1BG40-0XB0, SIMATIC S7-1200 CPU 1214C AC/DC/Relais 14DI / 10DO / 2AI;SIE.6ES72141BG400XB0;Siemens;6ES72141BG400XB0;;;1;pcs;PLC module;;;6ES72141BG400XB0;PLC;;;;;;;;;;;4047623402749
 Siemens 6ES7234-4HE32-0XB0, SIMATIC S7-1200 SM 1234,  AI 4x13 bit/AO 2x14 bit;SIE.6ES72344HE320XB0;Siemens;6ES72344HE320XB0;;;1;pcs;PLC module;;;6ES72344HE320XB0;PLC;;;;;;;;;;;6940408102071
 Siemens 6ES7326-1BK02-0AB0, SIMATIC S7-300 SM 326,  F-DI 24xDC 24 V;SIE.6ES73261BK020AB0;Siemens;6ES73261BK020AB0;;;1;pcs;PLC module;;;6ES73261BK020AB0;PLC;20,4...28,8 V DC;;;;;;;;;;4025515078234
@@ -5788,7 +5812,7 @@ WAGO 852-1305 Industrial Managed Switch 8x Gigabit RJ45 + 4x SFP;WAGO.852-1305;W
 2-Kanal-Analogeingang, 4 … 20 mA, Single-Ended, 16 Bit;WAGO.753-474;Wago;753-474;;Wago;1;pcs;;;;753-474;PLC;;;;;12;100;69,8;;;;4045454394523
 2-Kanal-Analogeingang, AC/DC 0 … 1 A, Differenzeingang;WAGO.750-475;Wago;750-475;;Wago;1;pcs;;;;750-475;PLC;;;;;12;100;69,8;;;;4045454439620
 2-Kanal-Analogeingang, DC 0 … 30 V, Differenzeingang;WAGO.750-483;Wago;750-483;;Wago;1;pcs;;;;750-483;PLC;;;;;12;100;69,8;;;;4045454478384
-2-Kanal-Analogeingang, Thermoelement K, Diagnose;WAGO.750-469;Wago;750-469;;Wago;1;pcs;;;;750-469;PLC;;;;;12;100;69,8;;;;4045454393083
+2-Kanal-Analogeingang, thermocouple K, diagnostics;WAGO.750-469;Wago;750-469;;Wago;1;pcs;;;;750-469;PLC;;;;;12;100;69,8;;;;4045454393083
 2-Kanal-Digitalausgang, AC 230 V, 0,3 A, Solid State;WAGO.750-509;Wago;750-509;;Wago;1;pcs;;;;750-509;PLC;;;;;12;100;69,8;;;;4045454393403
 2-Kanal-Digitalausgang, AC 230 V, 0,3 A, Solid State;WAGO.753-509;Wago;753-509;;Wago;1;pcs;;;;753-509;PLC;;;;;12;100;69,8;;;;4045454394554
 2-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.750-501;Wago;750-501;;Wago;1;pcs;;;;750-501;PLC;;;;;12;100;69,8;;;;4045454573171
@@ -5828,9 +5852,9 @@ WAGO 852-1305 Industrial Managed Switch 8x Gigabit RJ45 + 4x SFP;WAGO.852-1305;W
 4-Kanal-Analogeingang, DC 0 … 10 V, Single-Ended;WAGO.750-468;Wago;750-468;;Wago;1;pcs;;;;750-468;PLC;;;;;12;100;69,8;;;;4045454393045
 4-Kanal-Analogeingang, DC ±10 V, Single-Ended;WAGO.750-457;Wago;750-457;;Wago;1;pcs;;;;750-457;PLC;;;;;12;100;69,8;;;;4045454485375
 4-Kanal-Analogeingang, Für Widerstandssensoren Pt100-/RTD;WAGO.750-460;Wago;750-460;;Wago;1;pcs;;;;750-460;PLC;;;;;12;100;69,8;;;;4045454848927
-4-Kanal-Analogeingang, Spannung / Strom, Differenzeingang, 16 Bit, Diagnose;WAGO.750-471;Wago;750-471;;Wago;1;pcs;;;;750-471;PLC;;;;;12;100;69,8;;;;4055143764520
+4-Kanal-Analogeingang, Spannung / Strom, Differenzeingang, 16 Bit, diagnostics;WAGO.750-471;Wago;750-471;;Wago;1;pcs;;;;750-471;PLC;;;;;12;100;69,8;;;;4055143764520
 4-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-450;Wago;750-450;;Wago;1;pcs;;;;750-450;PLC;;;;;12;100;69;;;;4017332448635
-4-Kanal-Analogeingang, Widerstandssensoren/Thermoelemente/Widerstandsbrücken (DMS), 16 Bit, Diagnose, Eigensicher;WAGO.750-489;Wago;750-489;;Wago;1;pcs;;;;750-489;PLC;;;;;24;100;67,8;;;;4055143948029
+4-Kanal-Analogeingang, Widerstandssensoren/Thermoelemente/Widerstandsbrücken (DMS), 16 Bit, diagnostics, Eigensicher;WAGO.750-489;Wago;750-489;;Wago;1;pcs;;;;750-489;PLC;;;;;24;100;67,8;;;;4055143948029
 4-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.750-504;Wago;750-504;;Wago;1;pcs;;;;750-504;PLC;;;;;12;100;69,8;;;;4045454582326
 4-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.753-504;Wago;753-504;;Wago;1;pcs;;;;753-504;PLC;;;;;12;100;69,8;;;;4045454582364
 4-Kanal-Digitaleingang, DC 24 V, 0,2 ms, 2-Leiter-connection;WAGO.750-433;Wago;750-433;;Wago;1;pcs;;;;750-433;PLC;;;;;12;100;69,8;;;;4045454466183
@@ -5850,11 +5874,11 @@ WAGO 852-1305 Industrial Managed Switch 8x Gigabit RJ45 + 4x SFP;WAGO.852-1305;W
 8-Kanal-Analogausgang, DC 0 … 10 V/±10 V;WAGO.750-597;Wago;750-597;;Wago;1;pcs;;;;750-597;PLC;;;;;12;100;69;;;;4055143432146
 8-Kanal-Analogeingang, 0/4 … 20 mA, Single-Ended;WAGO.750-496;Wago;750-496;;Wago;1;pcs;;;;750-496;PLC;;;;;12;100;69;;;;4055143350365
 8-Kanal-Analogeingang, DC 0 … 10 V/±10 V, Single-Ended;WAGO.750-497;Wago;750-497;;Wago;1;pcs;;;;750-497;PLC;;;;;12;100;69;;;;4055143350389
-8-Kanal-Analogeingang, Thermoelement, Einstellbar;WAGO.750-498;Wago;750-498;;Wago;1;pcs;;;;750-498;PLC;;;;;12;100;69;;;;4055143944380
+8-Kanal-Analogeingang, thermocouple, Einstellbar;WAGO.750-498;Wago;750-498;;Wago;1;pcs;;;;750-498;PLC;;;;;12;100;69;;;;4055143944380
 8-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-451;Wago;750-451;;Wago;1;pcs;;;;750-451;PLC;;;;;12;100;69;;;;4017332258388
 8-Kanal-Digitalausgang, DC 12 V, 1 A;WAGO.750-534;Wago;750-534;;Wago;1;pcs;;;;750-534;PLC;;;;;12;100;67,8;;;;4045454754549
 8-Kanal-Digitalausgang, DC 24 V, 0,5 A, 2-Leiter-connection;WAGO.750-1515;Wago;750-1515;;Wago;1;pcs;;;;750-1515;PLC;;;;;12;100;69;;;;4050821085584
-8-Kanal-Digitalausgang, DC 24 V, 0,5 A, Diagnose;WAGO.750-537;Wago;750-537;;Wago;1;pcs;;;;750-537;PLC;;;;;12;100;67,8;;;;4045454431853
+8-Kanal-Digitalausgang, DC 24 V, 0,5 A, diagnostics;WAGO.750-537;Wago;750-537;;Wago;1;pcs;;;;750-537;PLC;;;;;12;100;67,8;;;;4045454431853
 8-Kanal-Digitalausgang, DC 24 V, 0,5 A, Negativschaltend, 2-Leiter-connection;WAGO.750-1516;Wago;750-1516;;Wago;1;pcs;;;;750-1516;PLC;;;;;12;100;69;;;;4050821085652
 8-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.753-530;Wago;753-530;;Wago;1;pcs;;;;753-530;PLC;;;;;12;100;69;;;;4045454686956
 8-Kanal-Digitalein-/-ausgang, DC 24 V, 0,5 A, Flachbandkabel;WAGO.750-1502;Wago;750-1502;;Wago;1;pcs;;;;750-1502;PLC;;;;;12;100;74,1;;;;4045454898281
@@ -5880,18 +5904,18 @@ DC-Drive-Controller, DC 24 V, 5 A;WAGO.750-636;Wago;750-636;;Wago;1;pcs;;;;750-6
 Distanzmodul;WAGO.750-616;Wago;750-616;;Wago;1;pcs;;;;750-616;PLC;;;;;12;100;69,8;;;;4045454393908
 Distanzmodul;WAGO.750-621;Wago;750-621;;Wago;1;pcs;;;;750-621;PLC;;;;;12;100;69,8;;;;4045454393946
 Endmodul zur Busverlängerung;WAGO.750-627;Wago;750-627;;Wago;1;pcs;;;;750-627;PLC;;;;;24;100;69,8;;;;4045454901264
-Feldbuskoppler CANopen, D-Sub, ECO;WAGO.750-348;Wago;750-348;;Wago;1;pcs;;;;750-348;PLC;;;;;49,5;96,8;71,9;;;;4045454395964
-Feldbuskoppler CANopen, D-Sub;WAGO.750-338;Wago;750-338;;Wago;1;pcs;;;;750-338;PLC;;;;;50,5;100;71,1;;;;4045454526948
-Feldbuskoppler CANopen, MCS, ECO;WAGO.750-347;Wago;750-347;;Wago;1;pcs;;;;750-347;PLC;;;;;49,5;96,8;71,9;;;;4045454406820
-Feldbuskoppler CANopen, MCS;WAGO.750-337;Wago;750-337;;Wago;1;pcs;;;;750-337;PLC;;;;;50,5;100;71,1;;;;4045454526900
-Feldbuskoppler ETHERNET, 1. Generation;WAGO.750-342;Wago;750-342;;Wago;1;pcs;;;;750-342;PLC;;;;;50,5;100;71,1;;;;4045454527006
-Feldbuskoppler EtherCAT;WAGO.750-354;Wago;750-354;;Wago;1;pcs;;;;750-354;PLC;;;;;49,5;96,8;71,9;;;;4050821086819
-Feldbuskoppler EtherNet/IP, 4. Generation, DLR;WAGO.750-366;Wago;750-366;;Wago;1;pcs;;;;750-366;PLC;;;;;62;100;71,9;;;;4066966108903
-Feldbuskoppler EtherNet/IP, 4. Generation, ECO;WAGO.750-363;Wago;750-363;;Wago;1;pcs;;;;750-363;PLC;;;;;49,5;96,8;71,9;;;;4055143889827
-Feldbuskoppler Modbus TCP, 4. Generation;WAGO.750-362;Wago;750-362;;Wago;1;pcs;;;;750-362;PLC;;;;;49,5;96,8;71,9;;;;4055143821421
-Feldbuskoppler PROFIBUS DP, 12 MBd, ECO;WAGO.750-343;Wago;750-343;;Wago;1;pcs;;;;750-343;PLC;;;;;49,5;96,8;71,9;;;;4045454422554
-Feldbuskoppler PROFIBUS DP, 2. Generation, 12 MBd;WAGO.750-333;Wago;750-333;;Wago;1;pcs;;;;750-333;PLC;;;;;50,5;100;71,1;;;;4045454526856
-Feldbuskoppler PROFINET IO, 3. Generation, ECO Advanced;WAGO.750-377;Wago;750-377;;Wago;1;pcs;;;;750-377;PLC;;;;;49,5;96,8;71,9;;;;4050821687443
+fieldbus coupler CANopen, D-Sub, ECO;WAGO.750-348;Wago;750-348;;Wago;1;pcs;;;;750-348;PLC;;;;;49,5;96,8;71,9;;;;4045454395964
+fieldbus coupler CANopen, D-Sub;WAGO.750-338;Wago;750-338;;Wago;1;pcs;;;;750-338;PLC;;;;;50,5;100;71,1;;;;4045454526948
+fieldbus coupler CANopen, MCS, ECO;WAGO.750-347;Wago;750-347;;Wago;1;pcs;;;;750-347;PLC;;;;;49,5;96,8;71,9;;;;4045454406820
+fieldbus coupler CANopen, MCS;WAGO.750-337;Wago;750-337;;Wago;1;pcs;;;;750-337;PLC;;;;;50,5;100;71,1;;;;4045454526900
+fieldbus coupler ETHERNET, 1. Generation;WAGO.750-342;Wago;750-342;;Wago;1;pcs;;;;750-342;PLC;;;;;50,5;100;71,1;;;;4045454527006
+fieldbus coupler EtherCAT;WAGO.750-354;Wago;750-354;;Wago;1;pcs;;;;750-354;PLC;;;;;49,5;96,8;71,9;;;;4050821086819
+fieldbus coupler EtherNet/IP, 4. Generation, DLR;WAGO.750-366;Wago;750-366;;Wago;1;pcs;;;;750-366;PLC;;;;;62;100;71,9;;;;4066966108903
+fieldbus coupler EtherNet/IP, 4. Generation, ECO;WAGO.750-363;Wago;750-363;;Wago;1;pcs;;;;750-363;PLC;;;;;49,5;96,8;71,9;;;;4055143889827
+fieldbus coupler Modbus TCP, 4. Generation;WAGO.750-362;Wago;750-362;;Wago;1;pcs;;;;750-362;PLC;;;;;49,5;96,8;71,9;;;;4055143821421
+fieldbus coupler PROFIBUS DP, 12 MBd, ECO;WAGO.750-343;Wago;750-343;;Wago;1;pcs;;;;750-343;PLC;;;;;49,5;96,8;71,9;;;;4045454422554
+fieldbus coupler PROFIBUS DP, 2. Generation, 12 MBd;WAGO.750-333;Wago;750-333;;Wago;1;pcs;;;;750-333;PLC;;;;;50,5;100;71,1;;;;4045454526856
+fieldbus coupler PROFINET IO, 3. Generation, ECO Advanced;WAGO.750-377;Wago;750-377;;Wago;1;pcs;;;;750-377;PLC;;;;;49,5;96,8;71,9;;;;4050821687443
 Funkempfänger EnOcean;WAGO.750-642;Wago;750-642;;Wago;1;pcs;;;;750-642;PLC;;;;;24;100;72;;;;4045454509583
 IO-Link-Master;WAGO.750-657;Wago;750-657;;Wago;1;pcs;;;;750-657;PLC;;;;;12;100;69;;;;4045454989330
 KNX TP Secure Interface;WAGO.753-1646;Wago;753-1646;;Wago;1;pcs;;;;753-1646;PLC;;;;;12;100;69;;;;4066966699210
@@ -5899,13 +5923,13 @@ KNX/EIB/TP1-Schnittstelle;WAGO.753-646;Wago;753-646;;Wago;1;pcs;;;;753-646;PLC;;
 Kopplermodul zur Busverlängerung;WAGO.750-628;Wago;750-628;;Wago;1;pcs;;;;750-628;PLC;;;;;24;100;69,8;;;;4045454830991
 Netzteilfilter, DC 24 V;WAGO.750-626;Wago;750-626;;Wago;1;pcs;;;;750-626;PLC;;;;;12;100;69,8;;;;4045454393977
 Potentialeinspeisung, AC 120 V, Sicherungshalter;WAGO.750-615;Wago;750-615;;Wago;1;pcs;;;;750-615;PLC;;;;;12;100;69,8;;;;4045454605896
-Potentialeinspeisung, AC 230 V, Sicherungshalter, Diagnose;WAGO.750-611;Wago;750-611;;Wago;1;pcs;;;;750-611;PLC;;;;;12;100;69,8;;;;4066966712896
+Potentialeinspeisung, AC 230 V, Sicherungshalter, diagnostics;WAGO.750-611;Wago;750-611;;Wago;1;pcs;;;;750-611;PLC;;;;;12;100;69,8;;;;4066966712896
 Potentialeinspeisung, AC 230 V, Sicherungshalter;WAGO.750-609;Wago;750-609;;Wago;1;pcs;;;;750-609;PLC;;;;;12;100;69,8;;;;4045454509699
 Potentialeinspeisung, AC 24 V, Sicherungshalter;WAGO.750-617;Wago;750-617;;Wago;1;pcs;;;;750-617;PLC;;;;;12;100;69,8;;;;4050821215233
 Potentialeinspeisung, AC/DC 0 … 230 V;WAGO.750-612;Wago;750-612;;Wago;1;pcs;;;;750-612;PLC;;;;;12;100;69,8;;;;4045454393793
 Potentialeinspeisung, AC/DC 0 … 230 V;WAGO.753-612;Wago;753-612;;Wago;1;pcs;;;;753-612;PLC;;;;;12;100;69,8;;;;4045454394615
-Potentialeinspeisung, DC 24 V, Diagnose, Eigensicher;WAGO.750-606;Wago;750-606;;Wago;1;pcs;;;;750-606;PLC;;;;;48;100;70,9;;;;4045454961909
-Potentialeinspeisung, DC 24 V, Sicherungshalter, Diagnose;WAGO.750-610;Wago;750-610;;Wago;1;pcs;;;;750-610;PLC;;;;;12;100;69,8;;;;4045454396145
+Potentialeinspeisung, DC 24 V, diagnostics, Eigensicher;WAGO.750-606;Wago;750-606;;Wago;1;pcs;;;;750-606;PLC;;;;;48;100;70,9;;;;4045454961909
+Potentialeinspeisung, DC 24 V, Sicherungshalter, diagnostics;WAGO.750-610;Wago;750-610;;Wago;1;pcs;;;;750-610;PLC;;;;;12;100;69,8;;;;4045454396145
 Potentialeinspeisung, DC 24 V, Sicherungshalter;WAGO.750-601;Wago;750-601;;Wago;1;pcs;;;;750-601;PLC;;;;;12;100;69,8;;;;4045454415297
 Potentialeinspeisung, DC 24 V/5 V … 15 V;WAGO.750-623;Wago;750-623;;Wago;1;pcs;;;;750-623;PLC;;;;;12;100;69,8;;;;4017332395793
 Potentialeinspeisung, DC 24 V;WAGO.753-602;Wago;753-602;;Wago;1;pcs;;;;753-602;PLC;;;;;12;100;69,8;;;;4045454394608
@@ -5926,7 +5950,7 @@ Serielle TTY-Schnittstelle, 9600 Baud, None, 8/1 Bits;WAGO.750-651;Wago;750-651;
 Steppercontroller, DC 24 V, 1,5 A;WAGO.750-671;Wago;750-671;;Wago;1;pcs;;;;750-671;PLC;;;;;12;100;67,8;;;;4045454853310
 Steppercontroller, DC 70 V, 7,5 A;WAGO.750-672;Wago;750-672;;Wago;1;pcs;;;;750-672;PLC;;;;;48;100;69,8;;;;4045454763701
 Steppercontroller, RS-422/DC 24 V, 20 mA;WAGO.750-670;Wago;750-670;;Wago;1;pcs;;;;750-670;PLC;;;;;12;100;67,8;;;;4045454539719
-Stepperservo, DC 70 V, 7,5 A, 6 Eingänge, 2 Ausgänge;WAGO.750-673;Wago;750-673;;Wago;1;pcs;;;;750-673;PLC;;;;;48;100;69,8;;;;4045454957193
+Stepperservo, DC 70 V, 7,5 A, 6 inputs, 2 outputs;WAGO.750-673;Wago;750-673;;Wago;1;pcs;;;;750-673;PLC;;;;;48;100;69,8;;;;4045454957193
 Systemeinspeisung, DC 24 V;WAGO.750-613;Wago;750-613;;Wago;1;pcs;;;;750-613;PLC;;;;;12;100;69,8;;;;4045454393823
 Vor-/Rückwärtszähler, Eigensicher;WAGO.750-633;Wago;750-633;;Wago;1;pcs;;;;750-633;PLC;;;;;24;100;67,8;;;;4050821386926
 Vor-/Rückwärtszähler;WAGO.750-404;Wago;750-404;;Wago;1;pcs;;;;750-404;PLC;;;;;12;100;69,8;;;;4045454429737
@@ -5934,7 +5958,7 @@ Vor-/Rückwärtszähler;WAGO.753-404;Wago;753-404;;Wago;1;pcs;;;;753-404;PLC;;;;
 WAGO 750-8212 Controller PFC200 G2 2x Ethernet RS-232/485;WAGO.750-8212;Wago;750-8212;;;1;pcs;PLC CPU;;;750-8212;PLC;24V DC;;;;71,5;100;71,9;;;;4055143758789
 WAGO 750-8210 Controller PFC200 G2 4x Ethernet;WAGO.750-8210;Wago;750-8210;;;1;pcs;PLC CPU;;;750-8210;PLC;24V DC;;;;71,5;100;71,9;;;;4055143981378
 WAGO 751-9301 Compact Controller 100 8DI 4DO 2AI 2AO 2PT1000 REG;WAGO.751-9301;Wago;751-9301;;;1;pcs;PLC CPU;;;751-9301;PLC;24V DC;;;;108;90;55;;;;4066966192865
-WAGO 750-375 Feldbuskoppler PROFINET IO Advanced G3;WAGO.750-375;Wago;750-375;;;1;pcs;Fieldbus coupler;;;750-375;PLC;24V DC;;;;62;100;65;;;;4050821687436
+WAGO 750-375 fieldbus coupler PROFINET IO Advanced G3;WAGO.750-375;Wago;750-375;;;1;pcs;Fieldbus coupler;;;750-375;PLC;24V DC;;;;62;100;65;;;;4050821687436
 WAGO 750-430 8-Kanal Digitaleingangsklemme 24V DC 3ms;WAGO.750-430;Wago;750-430;;;1;pcs;PLC input module;;;750-430;PLC;24V DC;;;;12;100;67,8;;;;4045454392802
 WAGO 750-1405 16-Kanal Digitaleingangsklemme 24V DC 3ms;WAGO.750-1405;Wago;750-1405;;;1;pcs;PLC input module;;;750-1405;PLC;24V DC;;;;12;100;69;;;;4045454905590
 WAGO 750-530 8-Kanal Digitalausgangsklemme 24V DC 0,5A;WAGO.750-530;Wago;750-530;;;1;pcs;PLC output module;;;750-530;PLC;24V DC;;;;12;100;67,8;;;;4045454686901
@@ -5945,7 +5969,7 @@ WAGO 750-461 2-Kanal Analogeingangsklemme RTD Pt100;WAGO.750-461;Wago;750-461;;;
 WAGO 750-602 Potenzialeinspeiseklemme 24V DC;WAGO.750-602;Wago;750-602;;;1;pcs;PLC power feed module;;;750-602;PLC;24V DC;;;;12;100;69,8;;;;4045454393731
 WAGO 750-600 Endklemme Bus-Endmodul;WAGO.750-600;Wago;750-600;;;1;pcs;PLC accessory;;;750-600;PLC;24V DC;;;;12;100;69,8;;;;4045454073985
 Weidmüller UC20-WL2000-AC u-control 2000 Web Controller;WDM.1334950000;Weidmüller;1334950000;;;1;pcs;PLC CPU;;;UC20-WL2000-AC;PLC;24V DC;;;;52;120;76;;;;4050118138351
-Weidmüller UR20-FBC-PN-IRT-V2 u-remote Feldbuskoppler PROFINET IRT;WDM.2566380000;Weidmüller;2566380000;;;1;pcs;Fieldbus coupler;;;UR20-FBC-PN-IRT-V2;PLC;24V DC;;;;52;120;76;;;;4050118576030
+Weidmüller UR20-FBC-PN-IRT-V2 u-remote fieldbus coupler PROFINET IRT;WDM.2566380000;Weidmüller;2566380000;;;1;pcs;Fieldbus coupler;;;UR20-FBC-PN-IRT-V2;PLC;24V DC;;;;52;120;76;;;;4050118576030
 Weidmüller UR20-8DI-P-2W u-remote digital input module 8x 24V DC;WDM.1315180000;Weidmüller;1315180000;;;1;pcs;PLC input module;;;UR20-8DI-P-2W;PLC;24V DC;;;;11.5;120;76;;;;4050118118155
 Weidmüller UR20-16DI-P u-remote digital input module 16x 24V DC;WDM.1315200000;Weidmüller;1315200000;;;1;pcs;PLC input module;;;UR20-16DI-P;PLC;24V DC;;;;11.5;120;76;;;;4050118118346
 Weidmüller UR20-4DO-P u-remote digital output module 4x 24V DC;WDM.1315220000;Weidmüller;1315220000;;;1;pcs;PLC output module;;;UR20-4DO-P;PLC;24V DC;;;;11.5;120;76;;;;
@@ -5953,8 +5977,23 @@ Weidmüller UR20-8DO-P u-remote digital output module 8x 24V DC;WDM.1315240000;W
 Weidmüller UR20-16DO-P u-remote digital output module 16x 24V DC;WDM.1315250000;Weidmüller;1315250000;;;1;pcs;PLC output module;;;UR20-16DO-P;PLC;24V DC;;;;11.5;120;76;;;;4050118118537
 Weidmüller UR20-4AI-UI-16 u-remote analog input module 4x U/I 16Bit;WDM.1315620000;Weidmüller;1315620000;;;1;pcs;PLC analog module;;;UR20-4AI-UI-16;PLC;24V DC;;;;11.5;120;76;;;;4050118118551
 Weidmüller UR20-4AO-UI-16 u-remote Analogausgangsmodul 4x U/I 16Bit;WDM.1315680000;Weidmüller;1315680000;;;1;pcs;PLC analog module;;;UR20-4AO-UI-16;PLC;24V DC;;;;11.5;120;76;;;;4050118118803
-Weidmüller UR20-4AI-RTD-DIAG u-remote Temperatureingangsmodul 4x RTD;WDM.1315700000;Weidmüller;1315700000;;;1;pcs;PLC temperature module;;;UR20-4AI-RTD-DIAG;PLC;24V DC;;;;11.5;120;76;;;;4050118118872
+Weidmüller UR20-4AI-RTD-DIAG u-remote temperature input module 4x RTD;WDM.1315700000;Weidmüller;1315700000;;;1;pcs;PLC temperature module;;;UR20-4AI-RTD-DIAG;PLC;24V DC;;;;11.5;120;76;;;;4050118118872
 Weidmüller UR20-PF-I u-remote Einspeisemodul Eingangsstrompfad 24V DC;WDM.1334710000;Weidmüller;1334710000;;;1;pcs;PLC power feed module;;;UR20-PF-I;PLC;24V DC;;;;11.5;120;76;;;;4050118138023
+Weidmüller UR20-16AUX-FE u-remote potential distribution module 16x FE, Push-In;WDM.1334790000;Weidmüller;1334790000;;;1;pcs;PLC power feed module;IP20;;UR20-16AUX-FE;PLC;24V DC;;;;11,5;120;76;;;;4050118138085
+Weidmüller UR20-1SM-50W-6DI2DO-P u-remote stepper motor function module 50W, 6DI/2DO, 24V DC;WDM.2489830000;Weidmüller;2489830000;;;1;pcs;PLC function module;IP20;;UR20-1SM-50W-6DI2DO-P;PLC;24V DC;;;;23;120;76;;;;4050118499810
+Weidmüller UR20-2DI-P-TS u-remote digital input module 2x 24V DC, timestamp;WDM.1460140000;Weidmüller;1460140000;;;1;pcs;PLC input module;IP20;;UR20-2DI-P-TS;PLC;24V DC;;;;11,5;120;76;;;;4050118266221
+Weidmüller UR20-3EM-230V-AC u-remote energy measurement module 3-phase 230V AC;WDM.2007420000;Weidmüller;2007420000;;;1;pcs;PLC function module;IP20;;UR20-3EM-230V-AC;PLC;24V DC;;;;11,5;120;76;;;;4050118392777
+Weidmüller UR20-4AI-TC-DIAG u-remote temperature input module 4x thermocouple, Push-In, diagnostics;WDM.1315710000;Weidmüller;1315710000;;;1;pcs;PLC temperature module;IP20;;UR20-4AI-TC-DIAG;PLC;24V DC;;;;11,5;120;76;;;;4050118118889
+Weidmüller UR20-4COM-IO-LINK u-remote communication module 4x IO-Link Master, Push-In;WDM.1315740000;Weidmüller;1315740000;;;1;pcs;Communication module;IP20;;UR20-4COM-IO-LINK;PLC;24V DC;;;;11,5;120;76;;;;4050118118728
+Weidmüller UR20-4DI-2W-230V-AC u-remote digital input module 4x 230V AC, 2-Leiter, Push-In;WDM.1550070000;Weidmüller;1550070000;;;1;pcs;PLC input module;IP20;;UR20-4DI-2W-230V-AC;PLC;230V AC;;;;11,5;120;76;;;;4050118356380
+Weidmüller UR20-8DI-PN-FSOE-V2 u-remote safe digital input module 8x 24V DC, FSoE, Push-In;WDM.2464600000;Weidmüller;2464600000;;;1;pcs;PLC input module;IP20;;UR20-8DI-PN-FSOE-V2;PLC;24V DC;;;;11,5;120;76;;;;4050118479409
+Weidmüller UR20-8DIO-P-3W-DIAG u-remote digital I/O module 8x 24V DC, 3-Leiter, diagnostics;WDM.2456530000;Weidmüller;2456530000;;;1;pcs;PLC I/O module;IP20;;UR20-8DIO-P-3W-DIAG;PLC;24V DC;;;;11,5;120;76;;;;4050118471694
+Weidmüller UR20-ES u-remote empty module, Push-In;WDM.1315770000;Weidmüller;1315770000;;;1;pcs;PLC empty module;IP20;;UR20-ES;PLC;;;;;11,5;120;76;;;;4050118118841
+Weidmüller UR20-FBC-CAN u-remote fieldbus coupler CANopen, Push-In, Micro USB 2.0, 24V DC;WDM.1334890000;Weidmüller;1334890000;;;1;pcs;Fieldbus coupler;IP20;;UR20-FBC-CAN;PLC;24V DC;;;;52;120;76;;;;4050118138313
+Weidmüller UR20-FBC-EC-ECO u-remote fieldbus coupler EtherCAT Eco, Push-In, 24V DC;WDM.2659690000;Weidmüller;2659690000;;;1;pcs;Fieldbus coupler;IP20;;UR20-FBC-EC-ECO;PLC;24V DC;;;;52;120;76;;;;4050118674064
+Weidmüller UR20-FBC-EIP u-remote fieldbus coupler EtherNet/IP, Push-In, Micro USB 2.0, 24V DC;WDM.1334920000;Weidmüller;1334920000;;;1;pcs;Fieldbus coupler;IP20;;UR20-FBC-EIP;PLC;24V DC;;;;52;120;76;;;;4050118138160
+Weidmüller UR20-FBC-MOD-TCP-V2 u-remote fieldbus coupler Modbus TCP, Push-In, Micro USB 2.0, 24V DC;WDM.2476450000;Weidmüller;2476450000;;;1;pcs;Fieldbus coupler;IP20;;UR20-FBC-MOD-TCP-V2;PLC;24V DC;;;;52;120;76;;;;4050118487367
+Weidmüller UR20-FBC-PB-DP-V2 u-remote fieldbus coupler PROFIBUS DP, Push-In, Micro USB 2.0, 24V DC;WDM.2614380000;Weidmüller;2614380000;;;1;pcs;Fieldbus coupler;IP20;;UR20-FBC-PB-DP-V2;PLC;24V DC;;;;52;120;76;;;;4050118624977
 SCHUKO-Plug Vollgummi 16A, 230V, IP44, screw terminal;BALS.7306;Bals;7306;;Bals;1;pcs;;;;7306;Plugs;230 V;16 A;;;;;;;;;4024941073066
 SCHUKO-Coupler Vollgummi 16A, 230V, IP44, screw terminal;BALS.7307;Bals;7307;;Bals;1;pcs;;;;7307;Plugs;230 V;16 A;;;;;;;;;
 CEE-Plug 16A, 5p, 400V, 6h, IP44, screw terminal;BALS.215;Bals;215;;Bals;1;pcs;;;;215;Plugs;400 V;16 A;;;;;;;;;4024941345910
@@ -6150,7 +6189,7 @@ Isolation amplifier AD-TV 300 GS, Normsignale (mA/V), screw terminals;ADM.AD-TV3
 Speisetrennverstärker AD-STV 300 GS, 2-Draht-Transmitterspeisung;ADM.AD-STV300GS;Adamczewski;AD-STV 300 GS;;Adamczewski;1;pcs;;;;AD-STV 300 GS;Converters;20-253 V AC/DC;;;;;;;;;;
 Isolation amplifier bipolar/schnell AD-TV 810 GS, screw terminals;ADM.AD-TV810GS;Adamczewski;AD-TV 810 GS;;Adamczewski;1;pcs;;;;AD-TV 810 GS;Converters;20-253 V AC/DC;;;;;;;;;;
 Messwertumformer AD-MV 110 GS, Potentiometer/Widerstand;ADM.AD-MV110GS;Adamczewski;AD-MV 110 GS;;Adamczewski;1;pcs;;;;AD-MV 110 GS;Converters;20-253 V AC/DC;;;;;;;;;;
-Temperatur-Messwertumformer AD-MV 500 GL, Pt100/Thermoelement;ADM.AD-MV500GL;Adamczewski;AD-MV 500 GL;;Adamczewski;1;pcs;;;;AD-MV 500 GL;Converters;20-253 V AC/DC;;;;;;;;;;
+Temperatur-Messwertumformer AD-MV 500 GL, Pt100/thermocouple;ADM.AD-MV500GL;Adamczewski;AD-MV 500 GL;;Adamczewski;1;pcs;;;;AD-MV 500 GL;Converters;20-253 V AC/DC;;;;;;;;;;
 Danfoss VLT AQUA Drive FC 202 Frequency inverter 0,37kW 3-phase 380-480V AC IP20 size A2;DAN.FC-202PK37T4E20;Danfoss;FC-202PK37T4E20;;;1;pcs;Frequency inverter (VFD);Water/Wastewater, Normal Overload 110%;;FC 202 0,37kW 3~;Converters;400V AC;1,3A;;;90;268;205;;;;
 Danfoss VLT AQUA Drive FC 202 Frequency inverter 0,55kW 3-phase 380-480V AC IP20 size A2;DAN.FC-202PK55T4E20;Danfoss;FC-202PK55T4E20;;;1;pcs;Frequency inverter (VFD);Water/Wastewater, Normal Overload 110%;;FC 202 0,55kW 3~;Converters;400V AC;1,8A;;;90;268;205;;;;
 Danfoss VLT AQUA Drive FC 202 Frequency inverter 0,75kW 3-phase 380-480V AC IP20 size A2;DAN.FC-202PK75T4E20;Danfoss;FC-202PK75T4E20;;;1;pcs;Frequency inverter (VFD);Water/Wastewater, Normal Overload 110%;;FC 202 0,75kW 3~;Converters;400V AC;2,4A;;;90;268;205;;;;
@@ -6186,22 +6225,26 @@ Endress+Hauser RN42 1-Kanal Ex-Power supply isolator Ex i wide-range 24-230V AC/
 Chr. Mayr ROBA switch 017.110.2 fast-switching rectifier, 100-500 V AC, 1,5 A, IP65/IP20;MAYR.017.110.2;Chr. Mayr GmbH + Co. KG;017.110.2;;Mayr;1;pcs;Rectifier module;size 10/20;;ROBA switch 017.110.2;Converters;100-500V AC;1,5 A;;;;;;;;;
 Chr. Mayr ROBA switch 24V 018.100.2 fast-switching module, 24 V DC, 5 A, IP00;MAYR.018.100.2;Chr. Mayr GmbH & Co. KG;018.100.2;;Mayr;1;pcs;Fast-switching module;holding voltage 6/8/12/16 V;;ROBA switch 24V 018.100.2;Converters;24V DC;5 A;;;;;;;;;
 Chr. Mayr ROBA multiswitch 019.100.2 fast-switching rectifier, 100-500 V AC, 2 A, IP65/IP20;MAYR.019.100.2;Chr. Mayr GmbH & Co. KG;019.100.2;;Mayr;1;pcs;Rectifier module;size 10, UO 90 V DC, UH 52 V DC;;ROBA multiswitch 019.100.2;Converters;100-500V AC;2 A;;;;;;;;;
-3-Wege-Isolation amplifier MINI Analog Pro, konfigurierbar (mA/V), Push-in, 6,2mm;PXC.2902040;Phoenix Contact;2902040;;Phoenix Contact;1;pcs;;;;MINI MCR-2-UI-UI-PT;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356652063
-3-Wege-Isolation amplifier MINI Analog Pro, konfigurierbar (mA/V), screw, 6,2mm;PXC.2902037;Phoenix Contact;2902037;;Phoenix Contact;1;pcs;;;;MINI MCR-2-UI-UI;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356649728
-3-Wege-Isolation amplifier MINI Analog Pro, 0/4-20mA -> 0/4-20mA, Push-in, 6,2mm;PXC.2901999;Phoenix Contact;2901999;;Phoenix Contact;1;pcs;;;;MINI MCR-2-I-I-PT;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356649506
+3-way isolation amplifier MINI Analog Pro, konfigurierbar (mA/V), Push-in, 6,2mm;PXC.2902040;Phoenix Contact;2902040;;Phoenix Contact;1;pcs;;;;MINI MCR-2-UI-UI-PT;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356652063
+3-way isolation amplifier MINI Analog Pro, konfigurierbar (mA/V), screw, 6,2mm;PXC.2902037;Phoenix Contact;2902037;;Phoenix Contact;1;pcs;;;;MINI MCR-2-UI-UI;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356649728
+3-way isolation amplifier MINI Analog Pro, 0/4-20mA -> 0/4-20mA, Push-in, 6,2mm;PXC.2901999;Phoenix Contact;2901999;;Phoenix Contact;1;pcs;;;;MINI MCR-2-I-I-PT;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356649506
 3-Wege-Power supply isolator MINI Analog Pro, 4-20mA HART, Push-in, 6,2mm;PXC.2902015;Phoenix Contact;2902015;;Phoenix Contact;1;pcs;;;;MINI MCR-2-RPSS-I-I-PT;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356649544
 Passive isolator 1-channel MINI Analog Pro, 4-20mA schleifengespeist, Push-in, 6,2mm;PXC.2901995;Phoenix Contact;2901995;;Phoenix Contact;1;pcs;;;;MINI MCR-2-I-I-ILP-PT;Converters;;;;;6,2;109,8;119,2;;;;4046356649261
 Temperaturmessumformer RTD MINI Analog Pro, Pt100/2-3-4-Leiter, Push-in, 6,2mm;PXC.2902052;Phoenix Contact;2902052;;Phoenix Contact;1;pcs;;;;MINI MCR-2-RTD-UI-PT;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356652094
-Thermoelement-Messumformer TC MINI Analog Pro, Push-in, 6,2mm;PXC.2905249;Phoenix Contact;2905249;;Phoenix Contact;1;pcs;;;;MINI MCR-2-TC-UI-PT;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356937313
+thermocouple-Messumformer TC MINI Analog Pro, Push-in, 6,2mm;PXC.2905249;Phoenix Contact;2905249;;Phoenix Contact;1;pcs;;;;MINI MCR-2-TC-UI-PT;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356937313
 4-Wege-Universal-Isolation amplifier with Schaltausgang MINI Analog Pro, Push-in, 6,2mm;PXC.2902028;Phoenix Contact;2902028;;Phoenix Contact;1;pcs;;;;MINI MCR-2-UNI-UI-UIRO-PT;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356649698
+Phoenix Contact PSM-ME-RS232/RS485-P interface converter RS-232 to RS-422/RS-485, galvanic isolation, 2 channels, DIN rail;PXC.2744416;Phoenix Contact;2744416;;Phoenix Contact;1;pcs;Interface converter;;;PSM-ME-RS232/RS485-P;Converters;24V AC/DC;;;;22,5;99;114,5;;;;4017918171780
+Phoenix Contact PSM-ME-RS232/RS232-P interface converter RS-232, galvanic isolation, 4 channels, DIN rail;PXC.2744461;Phoenix Contact;2744461;;Phoenix Contact;1;pcs;Interface converter;;;PSM-ME-RS232/RS232-P;Converters;24V AC/DC;;;;22,5;99;118,6;;;;4017918188795
+Phoenix Contact MINI MCR-SL-U-I-0 3-way isolation amplifier 0-10V to 0-20mA, screw terminal, 6,2mm;PXC.2813512;Phoenix Contact;2813512;;Phoenix Contact;1;pcs;Isolation amplifier;IP20;;MINI MCR-SL-U-I-0;Converters;24V DC;;;;6,2;93,1;102,5;;;;4046356100656
+Phoenix Contact MINI MCR-SL-UI-F frequency transducer analog to frequency/PWM, DIP switch, screw terminal, 6,2mm;PXC.2864082;Phoenix Contact;2864082;;Phoenix Contact;1;pcs;Frequency transducer;IP20;;MINI MCR-SL-UI-F;Converters;24V DC;;;;6,2;93,1;101,2;;;;4046356046435
 Isolierter Isolation amplifier / Repeater PR 3103, 0/4-20mA / 0-10V, 24V DC, 6mm;PRE.3103;PR electronics;3103;;PR electronics;1;pcs;;;;PR 3103;Converters;24 V DC;;;;6,1;113;115;;;;5705150954740
 Isolierter Messumformer PR 3104, analoge Normsignale, 24V DC, 6mm;PRE.3104;PR electronics;3104;;PR electronics;1;pcs;;;;PR 3104;Converters;24 V DC;;;;6,1;113;115;;;;5705150961601
-Isolierter Power supply isolator / Signalverdoppler PR 3109, 1 Ein- / 2 Ausgänge, 24V DC, 6mm;PRE.3109;PR electronics;3109;;PR electronics;1;pcs;;;;PR 3109;Converters;24 V DC;;;;6,1;113;115;;;;
+Isolierter Power supply isolator / Signalverdoppler PR 3109, 1 Ein- / 2 outputs, 24V DC, 6mm;PRE.3109;PR electronics;3109;;PR electronics;1;pcs;;;;PR 3109;Converters;24 V DC;;;;6,1;113;115;;;;
 Universal-Messumformer PR 3114, RTD/TC/Ohm/mA/V, 24V DC, 6mm;PRE.3114;PR electronics;3114;;PR electronics;1;pcs;;;;PR 3114;Converters;24 V DC;;;;6,1;113;115;;;;0782451500109
 Universal-Isolation amplifier uni-/bipolar PR 4104, 21,6-253V AC / 19,2-300V DC;PRE.4104;PR electronics;4104;;PR electronics;1;pcs;;;;PR 4104;Converters;21,6-253 V AC/DC;;;;23,5;109;104;;;;
 Universal-Messumformer PR 4114, RTD/TC/Ohm/mA/V, 21,6-253V AC / 19,2-300V DC;PRE.4114;PR electronics;4114;;PR electronics;1;pcs;;;;PR 4114;Converters;21,6-253 V AC/DC;;;;23,5;109;104;;;;5060641281997
 Universal-Messumformer with relay output PR 4116, 21,6-253V AC / 19,2-300V DC;PRE.4116;PR electronics;4116;;PR electronics;1;pcs;;;;PR 4116;Converters;21,6-253 V AC/DC;;;;23,5;109;104;;;;5060641225052
-Universal-Grenzwertschalter PR 4131, 2 Relaisausgänge, 21,6-253V AC / 19,2-300V DC;PRE.4131;PR electronics;4131;;PR electronics;1;pcs;;;;PR 4131;Converters;21,6-253 V AC/DC;;;;23,5;109;104;;;;5707157492287
+Universal-Grenzwertschalter PR 4131, 2 relay outputs, 21,6-253V AC / 19,2-300V DC;PRE.4131;PR electronics;4131;;PR electronics;1;pcs;;;;PR 4131;Converters;21,6-253 V AC/DC;;;;23,5;109;104;;;;5707157492287
 Schneider Electric Altivar Machine ATV320U04M2C Frequency inverter 0,37kW 1-phase 200-240V AC;SCH.ATV320U04M2C;Schneider Electric;ATV320U04M2C;;;1;pcs;Frequency inverter (VFD);;;ATV320U04M2C;Converters;230V AC;;;;;;;;;;3606480966521
 Schneider Electric Altivar Machine ATV320U07M2C Frequency inverter 0,75kW 1-phase 200-240V AC;SCH.ATV320U07M2C;Schneider Electric;ATV320U07M2C;;;1;pcs;Frequency inverter (VFD);;;ATV320U07M2C;Converters;230V AC;;;;;;;;;;3606480966545
 Schneider Electric Altivar Machine ATV320U15M2C Frequency inverter 1,5kW 1-phase 200-240V AC;SCH.ATV320U15M2C;Schneider Electric;ATV320U15M2C;;;1;pcs;Frequency inverter (VFD);;;ATV320U15M2C;Converters;230V AC;;;;;;;;;;3606480966569
@@ -6285,13 +6328,13 @@ VEGA VEGATRENN 142 Zweikanaliger Ex-i Power supply isolator 4-20mA HART Weitbere
 Victron Orion-Tr 48/24-16A (380W) Isolated DC-DC converter, 48 V on 24 V, 16 A, 380 W;VIC.ORI482441110;Victron Energy B.V.;ORI482441110;;Victron Energy;1;pcs;DC-DC converter;isolated, 380 W;;Orion-Tr 48/24-16A (380W);Converters;48V/24V DC;16 A;;;;;;;;;
 Isolation amplifier JUMPFLEX 857-400, konfigurierbar (0/4-20mA, 0-10V), 24V DC, 6mm;WAGO.857-400;Wago;857-400;;Wago;1;pcs;;;;857-400;Converters;24 V DC;;;;6;94;97,8;;;;4045454471293
 Power supply isolator JUMPFLEX 857-420, 2-Draht-Transmitterspeisung, 24V DC, 6mm;WAGO.857-420;Wago;857-420;;Wago;1;pcs;;;;857-420;Converters;24 V DC;;;;6;94;97,8;;;;4045454471330
-Signalverdoppler JUMPFLEX 857-423, 1 Eingang / 2 Ausgänge, 24V DC, 6mm;WAGO.857-423;Wago;857-423;;Wago;1;pcs;;;;857-423;Converters;24 V DC;;;;6;94;97,8;;;;4045454471316
+Signalverdoppler JUMPFLEX 857-423, 1 Eingang / 2 outputs, 24V DC, 6mm;WAGO.857-423;Wago;857-423;;Wago;1;pcs;;;;857-423;Converters;24 V DC;;;;6;94;97,8;;;;4045454471316
 Passive isolator 1-channel JUMPFLEX 857-451, 0/4-20mA, input-loop-powered, 6mm;WAGO.857-451;Wago;857-451;;Wago;1;pcs;;;;857-451;Converters;;;;;6;94;97,8;;;;4045454471323
 Passive isolator 2-channel JUMPFLEX 857-452, 0/4-20mA, input-loop-powered, 6mm;WAGO.857-452;Wago;857-452;;Wago;1;pcs;;;;857-452;Converters;;;;;6;94;97,8;;;;4045454471354
-Frequenzmessumformer JUMPFLEX 857-500, NAMUR/NPN/PNP, 24V DC, 6mm;WAGO.857-500;Wago;857-500;;Wago;1;pcs;;;;857-500;Converters;24 V DC;;;;6;94;97,8;;;;4066966874105
+frequency transducer JUMPFLEX 857-500, NAMUR/NPN/PNP, 24V DC, 6mm;WAGO.857-500;Wago;857-500;;Wago;1;pcs;;;;857-500;Converters;24 V DC;;;;6;94;97,8;;;;4066966874105
 Strommessumformer JUMPFLEX 857-550, AC/DC-Strom, 24V DC, 6mm;WAGO.857-550;Wago;857-550;;Wago;1;pcs;;;;857-550;Converters;24 V DC;;;;6;94;97,8;;;;4050821226734
 Temperaturmessumformer RTD JUMPFLEX 857-800, Pt100/Pt1000, 24V DC, 6mm;WAGO.857-800;Wago;857-800;;Wago;1;pcs;;;;857-800;Converters;24 V DC;;;;6;94;97,8;;;;4045454470128
-Temperaturmessumformer Thermoelement JUMPFLEX 857-810, Type J/K, 24V DC, 6mm;WAGO.857-810;Wago;857-810;;Wago;1;pcs;;;;857-810;Converters;24 V DC;;;;6;94;97,8;;;;4045454470135
+Temperaturmessumformer thermocouple JUMPFLEX 857-810, Type J/K, 24V DC, 6mm;WAGO.857-810;Wago;857-810;;Wago;1;pcs;;;;857-810;Converters;24 V DC;;;;6;94;97,8;;;;4045454470135
 Einspeise- and Feed-through terminal;WAGO.857-979;Wago;857-979;;Wago;1;pcs;;;;857-979;Converters;;;;;6;94;97,8;;;;4050821088189
 Grenzwertschalter, Analogwerte, 1 CO, Digitalausgang, Konfiguration per Software, Versorgungsspannung DC 24 V, 6 mm Baubreite, 2,50 mm²;WAGO.857-531;Wago;857-531;;Wago;1;pcs;;;;857-531;Converters;;;;;6;94;97,8;;;;4066966662375
 Grenzwertschalter, RTD-Sensoren, 1 NO, Digitalausgang, Konfiguration per Software, Versorgungsspannung DC 24 V, 12,5 mm Baubreite;WAGO.2857-533;Wago;2857-533;;Wago;1;pcs;;;;2857-533;Converters;;;;;12,5;110;107;;;;4050821676973

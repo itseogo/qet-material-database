@@ -25,7 +25,7 @@ description;designation;manufacturer;manufacturer_reference;machine_manufacturer
 2-Kanal-Analogeingang, 4 … 20 mA, Single-Ended, 16 Bit;WAGO.753-474;Wago;753-474;;Wago;1;pcs;;;;753-474;PLC;;;;;12;100;69,8;;;;4045454394523
 2-Kanal-Analogeingang, AC/DC 0 … 1 A, Differenzeingang;WAGO.750-475;Wago;750-475;;Wago;1;pcs;;;;750-475;PLC;;;;;12;100;69,8;;;;4045454439620
 2-Kanal-Analogeingang, DC 0 … 30 V, Differenzeingang;WAGO.750-483;Wago;750-483;;Wago;1;pcs;;;;750-483;PLC;;;;;12;100;69,8;;;;4045454478384
-2-Kanal-Analogeingang, Thermoelement K, Diagnose;WAGO.750-469;Wago;750-469;;Wago;1;pcs;;;;750-469;PLC;;;;;12;100;69,8;;;;4045454393083
+2-Kanal-Analogeingang, thermocouple K, diagnostics;WAGO.750-469;Wago;750-469;;Wago;1;pcs;;;;750-469;PLC;;;;;12;100;69,8;;;;4045454393083
 2-Kanal-Digitalausgang, AC 230 V, 0,3 A, Solid State;WAGO.750-509;Wago;750-509;;Wago;1;pcs;;;;750-509;PLC;;;;;12;100;69,8;;;;4045454393403
 2-Kanal-Digitalausgang, AC 230 V, 0,3 A, Solid State;WAGO.753-509;Wago;753-509;;Wago;1;pcs;;;;753-509;PLC;;;;;12;100;69,8;;;;4045454394554
 2-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.750-501;Wago;750-501;;Wago;1;pcs;;;;750-501;PLC;;;;;12;100;69,8;;;;4045454573171
@@ -65,9 +65,9 @@ description;designation;manufacturer;manufacturer_reference;machine_manufacturer
 4-Kanal-Analogeingang, DC 0 … 10 V, Single-Ended;WAGO.750-468;Wago;750-468;;Wago;1;pcs;;;;750-468;PLC;;;;;12;100;69,8;;;;4045454393045
 4-Kanal-Analogeingang, DC ±10 V, Single-Ended;WAGO.750-457;Wago;750-457;;Wago;1;pcs;;;;750-457;PLC;;;;;12;100;69,8;;;;4045454485375
 4-Kanal-Analogeingang, Für Widerstandssensoren Pt100-/RTD;WAGO.750-460;Wago;750-460;;Wago;1;pcs;;;;750-460;PLC;;;;;12;100;69,8;;;;4045454848927
-4-Kanal-Analogeingang, Spannung / Strom, Differenzeingang, 16 Bit, Diagnose;WAGO.750-471;Wago;750-471;;Wago;1;pcs;;;;750-471;PLC;;;;;12;100;69,8;;;;4055143764520
+4-Kanal-Analogeingang, Spannung / Strom, Differenzeingang, 16 Bit, diagnostics;WAGO.750-471;Wago;750-471;;Wago;1;pcs;;;;750-471;PLC;;;;;12;100;69,8;;;;4055143764520
 4-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-450;Wago;750-450;;Wago;1;pcs;;;;750-450;PLC;;;;;12;100;69;;;;4017332448635
-4-Kanal-Analogeingang, Widerstandssensoren/Thermoelemente/Widerstandsbrücken (DMS), 16 Bit, Diagnose, Eigensicher;WAGO.750-489;Wago;750-489;;Wago;1;pcs;;;;750-489;PLC;;;;;24;100;67,8;;;;4055143948029
+4-Kanal-Analogeingang, Widerstandssensoren/Thermoelemente/Widerstandsbrücken (DMS), 16 Bit, diagnostics, Eigensicher;WAGO.750-489;Wago;750-489;;Wago;1;pcs;;;;750-489;PLC;;;;;24;100;67,8;;;;4055143948029
 4-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.750-504;Wago;750-504;;Wago;1;pcs;;;;750-504;PLC;;;;;12;100;69,8;;;;4045454582326
 4-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.753-504;Wago;753-504;;Wago;1;pcs;;;;753-504;PLC;;;;;12;100;69,8;;;;4045454582364
 4-Kanal-Digitaleingang, DC 24 V, 0,2 ms, 2-Leiter-connection;WAGO.750-433;Wago;750-433;;Wago;1;pcs;;;;750-433;PLC;;;;;12;100;69,8;;;;4045454466183
@@ -87,11 +87,11 @@ description;designation;manufacturer;manufacturer_reference;machine_manufacturer
 8-Kanal-Analogausgang, DC 0 … 10 V/±10 V;WAGO.750-597;Wago;750-597;;Wago;1;pcs;;;;750-597;PLC;;;;;12;100;69;;;;4055143432146
 8-Kanal-Analogeingang, 0/4 … 20 mA, Single-Ended;WAGO.750-496;Wago;750-496;;Wago;1;pcs;;;;750-496;PLC;;;;;12;100;69;;;;4055143350365
 8-Kanal-Analogeingang, DC 0 … 10 V/±10 V, Single-Ended;WAGO.750-497;Wago;750-497;;Wago;1;pcs;;;;750-497;PLC;;;;;12;100;69;;;;4055143350389
-8-Kanal-Analogeingang, Thermoelement, Einstellbar;WAGO.750-498;Wago;750-498;;Wago;1;pcs;;;;750-498;PLC;;;;;12;100;69;;;;4055143944380
+8-Kanal-Analogeingang, thermocouple, Einstellbar;WAGO.750-498;Wago;750-498;;Wago;1;pcs;;;;750-498;PLC;;;;;12;100;69;;;;4055143944380
 8-Kanal-Analogeingang, Widerstandsmessung, Einstellbar;WAGO.750-451;Wago;750-451;;Wago;1;pcs;;;;750-451;PLC;;;;;12;100;69;;;;4017332258388
 8-Kanal-Digitalausgang, DC 12 V, 1 A;WAGO.750-534;Wago;750-534;;Wago;1;pcs;;;;750-534;PLC;;;;;12;100;67,8;;;;4045454754549
 8-Kanal-Digitalausgang, DC 24 V, 0,5 A, 2-Leiter-connection;WAGO.750-1515;Wago;750-1515;;Wago;1;pcs;;;;750-1515;PLC;;;;;12;100;69;;;;4050821085584
-8-Kanal-Digitalausgang, DC 24 V, 0,5 A, Diagnose;WAGO.750-537;Wago;750-537;;Wago;1;pcs;;;;750-537;PLC;;;;;12;100;67,8;;;;4045454431853
+8-Kanal-Digitalausgang, DC 24 V, 0,5 A, diagnostics;WAGO.750-537;Wago;750-537;;Wago;1;pcs;;;;750-537;PLC;;;;;12;100;67,8;;;;4045454431853
 8-Kanal-Digitalausgang, DC 24 V, 0,5 A, Negativschaltend, 2-Leiter-connection;WAGO.750-1516;Wago;750-1516;;Wago;1;pcs;;;;750-1516;PLC;;;;;12;100;69;;;;4050821085652
 8-Kanal-Digitalausgang, DC 24 V, 0,5 A;WAGO.753-530;Wago;753-530;;Wago;1;pcs;;;;753-530;PLC;;;;;12;100;69;;;;4045454686956
 8-Kanal-Digitalein-/-ausgang, DC 24 V, 0,5 A, Flachbandkabel;WAGO.750-1502;Wago;750-1502;;Wago;1;pcs;;;;750-1502;PLC;;;;;12;100;74,1;;;;4045454898281
@@ -117,18 +117,18 @@ DC-Drive-Controller, DC 24 V, 5 A;WAGO.750-636;Wago;750-636;;Wago;1;pcs;;;;750-6
 Distanzmodul;WAGO.750-616;Wago;750-616;;Wago;1;pcs;;;;750-616;PLC;;;;;12;100;69,8;;;;4045454393908
 Distanzmodul;WAGO.750-621;Wago;750-621;;Wago;1;pcs;;;;750-621;PLC;;;;;12;100;69,8;;;;4045454393946
 Endmodul zur Busverlängerung;WAGO.750-627;Wago;750-627;;Wago;1;pcs;;;;750-627;PLC;;;;;24;100;69,8;;;;4045454901264
-Feldbuskoppler CANopen, D-Sub, ECO;WAGO.750-348;Wago;750-348;;Wago;1;pcs;;;;750-348;PLC;;;;;49,5;96,8;71,9;;;;4045454395964
-Feldbuskoppler CANopen, D-Sub;WAGO.750-338;Wago;750-338;;Wago;1;pcs;;;;750-338;PLC;;;;;50,5;100;71,1;;;;4045454526948
-Feldbuskoppler CANopen, MCS, ECO;WAGO.750-347;Wago;750-347;;Wago;1;pcs;;;;750-347;PLC;;;;;49,5;96,8;71,9;;;;4045454406820
-Feldbuskoppler CANopen, MCS;WAGO.750-337;Wago;750-337;;Wago;1;pcs;;;;750-337;PLC;;;;;50,5;100;71,1;;;;4045454526900
-Feldbuskoppler ETHERNET, 1. Generation;WAGO.750-342;Wago;750-342;;Wago;1;pcs;;;;750-342;PLC;;;;;50,5;100;71,1;;;;4045454527006
-Feldbuskoppler EtherCAT;WAGO.750-354;Wago;750-354;;Wago;1;pcs;;;;750-354;PLC;;;;;49,5;96,8;71,9;;;;4050821086819
-Feldbuskoppler EtherNet/IP, 4. Generation, DLR;WAGO.750-366;Wago;750-366;;Wago;1;pcs;;;;750-366;PLC;;;;;62;100;71,9;;;;4066966108903
-Feldbuskoppler EtherNet/IP, 4. Generation, ECO;WAGO.750-363;Wago;750-363;;Wago;1;pcs;;;;750-363;PLC;;;;;49,5;96,8;71,9;;;;4055143889827
-Feldbuskoppler Modbus TCP, 4. Generation;WAGO.750-362;Wago;750-362;;Wago;1;pcs;;;;750-362;PLC;;;;;49,5;96,8;71,9;;;;4055143821421
-Feldbuskoppler PROFIBUS DP, 12 MBd, ECO;WAGO.750-343;Wago;750-343;;Wago;1;pcs;;;;750-343;PLC;;;;;49,5;96,8;71,9;;;;4045454422554
-Feldbuskoppler PROFIBUS DP, 2. Generation, 12 MBd;WAGO.750-333;Wago;750-333;;Wago;1;pcs;;;;750-333;PLC;;;;;50,5;100;71,1;;;;4045454526856
-Feldbuskoppler PROFINET IO, 3. Generation, ECO Advanced;WAGO.750-377;Wago;750-377;;Wago;1;pcs;;;;750-377;PLC;;;;;49,5;96,8;71,9;;;;4050821687443
+fieldbus coupler CANopen, D-Sub, ECO;WAGO.750-348;Wago;750-348;;Wago;1;pcs;;;;750-348;PLC;;;;;49,5;96,8;71,9;;;;4045454395964
+fieldbus coupler CANopen, D-Sub;WAGO.750-338;Wago;750-338;;Wago;1;pcs;;;;750-338;PLC;;;;;50,5;100;71,1;;;;4045454526948
+fieldbus coupler CANopen, MCS, ECO;WAGO.750-347;Wago;750-347;;Wago;1;pcs;;;;750-347;PLC;;;;;49,5;96,8;71,9;;;;4045454406820
+fieldbus coupler CANopen, MCS;WAGO.750-337;Wago;750-337;;Wago;1;pcs;;;;750-337;PLC;;;;;50,5;100;71,1;;;;4045454526900
+fieldbus coupler ETHERNET, 1. Generation;WAGO.750-342;Wago;750-342;;Wago;1;pcs;;;;750-342;PLC;;;;;50,5;100;71,1;;;;4045454527006
+fieldbus coupler EtherCAT;WAGO.750-354;Wago;750-354;;Wago;1;pcs;;;;750-354;PLC;;;;;49,5;96,8;71,9;;;;4050821086819
+fieldbus coupler EtherNet/IP, 4. Generation, DLR;WAGO.750-366;Wago;750-366;;Wago;1;pcs;;;;750-366;PLC;;;;;62;100;71,9;;;;4066966108903
+fieldbus coupler EtherNet/IP, 4. Generation, ECO;WAGO.750-363;Wago;750-363;;Wago;1;pcs;;;;750-363;PLC;;;;;49,5;96,8;71,9;;;;4055143889827
+fieldbus coupler Modbus TCP, 4. Generation;WAGO.750-362;Wago;750-362;;Wago;1;pcs;;;;750-362;PLC;;;;;49,5;96,8;71,9;;;;4055143821421
+fieldbus coupler PROFIBUS DP, 12 MBd, ECO;WAGO.750-343;Wago;750-343;;Wago;1;pcs;;;;750-343;PLC;;;;;49,5;96,8;71,9;;;;4045454422554
+fieldbus coupler PROFIBUS DP, 2. Generation, 12 MBd;WAGO.750-333;Wago;750-333;;Wago;1;pcs;;;;750-333;PLC;;;;;50,5;100;71,1;;;;4045454526856
+fieldbus coupler PROFINET IO, 3. Generation, ECO Advanced;WAGO.750-377;Wago;750-377;;Wago;1;pcs;;;;750-377;PLC;;;;;49,5;96,8;71,9;;;;4050821687443
 Funkempfänger EnOcean;WAGO.750-642;Wago;750-642;;Wago;1;pcs;;;;750-642;PLC;;;;;24;100;72;;;;4045454509583
 IO-Link-Master;WAGO.750-657;Wago;750-657;;Wago;1;pcs;;;;750-657;PLC;;;;;12;100;69;;;;4045454989330
 KNX TP Secure Interface;WAGO.753-1646;Wago;753-1646;;Wago;1;pcs;;;;753-1646;PLC;;;;;12;100;69;;;;4066966699210
@@ -136,13 +136,13 @@ KNX/EIB/TP1-Schnittstelle;WAGO.753-646;Wago;753-646;;Wago;1;pcs;;;;753-646;PLC;;
 Kopplermodul zur Busverlängerung;WAGO.750-628;Wago;750-628;;Wago;1;pcs;;;;750-628;PLC;;;;;24;100;69,8;;;;4045454830991
 Netzteilfilter, DC 24 V;WAGO.750-626;Wago;750-626;;Wago;1;pcs;;;;750-626;PLC;;;;;12;100;69,8;;;;4045454393977
 Potentialeinspeisung, AC 120 V, Sicherungshalter;WAGO.750-615;Wago;750-615;;Wago;1;pcs;;;;750-615;PLC;;;;;12;100;69,8;;;;4045454605896
-Potentialeinspeisung, AC 230 V, Sicherungshalter, Diagnose;WAGO.750-611;Wago;750-611;;Wago;1;pcs;;;;750-611;PLC;;;;;12;100;69,8;;;;4066966712896
+Potentialeinspeisung, AC 230 V, Sicherungshalter, diagnostics;WAGO.750-611;Wago;750-611;;Wago;1;pcs;;;;750-611;PLC;;;;;12;100;69,8;;;;4066966712896
 Potentialeinspeisung, AC 230 V, Sicherungshalter;WAGO.750-609;Wago;750-609;;Wago;1;pcs;;;;750-609;PLC;;;;;12;100;69,8;;;;4045454509699
 Potentialeinspeisung, AC 24 V, Sicherungshalter;WAGO.750-617;Wago;750-617;;Wago;1;pcs;;;;750-617;PLC;;;;;12;100;69,8;;;;4050821215233
 Potentialeinspeisung, AC/DC 0 … 230 V;WAGO.750-612;Wago;750-612;;Wago;1;pcs;;;;750-612;PLC;;;;;12;100;69,8;;;;4045454393793
 Potentialeinspeisung, AC/DC 0 … 230 V;WAGO.753-612;Wago;753-612;;Wago;1;pcs;;;;753-612;PLC;;;;;12;100;69,8;;;;4045454394615
-Potentialeinspeisung, DC 24 V, Diagnose, Eigensicher;WAGO.750-606;Wago;750-606;;Wago;1;pcs;;;;750-606;PLC;;;;;48;100;70,9;;;;4045454961909
-Potentialeinspeisung, DC 24 V, Sicherungshalter, Diagnose;WAGO.750-610;Wago;750-610;;Wago;1;pcs;;;;750-610;PLC;;;;;12;100;69,8;;;;4045454396145
+Potentialeinspeisung, DC 24 V, diagnostics, Eigensicher;WAGO.750-606;Wago;750-606;;Wago;1;pcs;;;;750-606;PLC;;;;;48;100;70,9;;;;4045454961909
+Potentialeinspeisung, DC 24 V, Sicherungshalter, diagnostics;WAGO.750-610;Wago;750-610;;Wago;1;pcs;;;;750-610;PLC;;;;;12;100;69,8;;;;4045454396145
 Potentialeinspeisung, DC 24 V, Sicherungshalter;WAGO.750-601;Wago;750-601;;Wago;1;pcs;;;;750-601;PLC;;;;;12;100;69,8;;;;4045454415297
 Potentialeinspeisung, DC 24 V/5 V … 15 V;WAGO.750-623;Wago;750-623;;Wago;1;pcs;;;;750-623;PLC;;;;;12;100;69,8;;;;4017332395793
 Potentialeinspeisung, DC 24 V;WAGO.753-602;Wago;753-602;;Wago;1;pcs;;;;753-602;PLC;;;;;12;100;69,8;;;;4045454394608
@@ -163,7 +163,7 @@ Serielle TTY-Schnittstelle, 9600 Baud, None, 8/1 Bits;WAGO.750-651;Wago;750-651;
 Steppercontroller, DC 24 V, 1,5 A;WAGO.750-671;Wago;750-671;;Wago;1;pcs;;;;750-671;PLC;;;;;12;100;67,8;;;;4045454853310
 Steppercontroller, DC 70 V, 7,5 A;WAGO.750-672;Wago;750-672;;Wago;1;pcs;;;;750-672;PLC;;;;;48;100;69,8;;;;4045454763701
 Steppercontroller, RS-422/DC 24 V, 20 mA;WAGO.750-670;Wago;750-670;;Wago;1;pcs;;;;750-670;PLC;;;;;12;100;67,8;;;;4045454539719
-Stepperservo, DC 70 V, 7,5 A, 6 Eingänge, 2 Ausgänge;WAGO.750-673;Wago;750-673;;Wago;1;pcs;;;;750-673;PLC;;;;;48;100;69,8;;;;4045454957193
+Stepperservo, DC 70 V, 7,5 A, 6 inputs, 2 outputs;WAGO.750-673;Wago;750-673;;Wago;1;pcs;;;;750-673;PLC;;;;;48;100;69,8;;;;4045454957193
 Systemeinspeisung, DC 24 V;WAGO.750-613;Wago;750-613;;Wago;1;pcs;;;;750-613;PLC;;;;;12;100;69,8;;;;4045454393823
 Vor-/Rückwärtszähler, Eigensicher;WAGO.750-633;Wago;750-633;;Wago;1;pcs;;;;750-633;PLC;;;;;24;100;67,8;;;;4050821386926
 Vor-/Rückwärtszähler;WAGO.750-404;Wago;750-404;;Wago;1;pcs;;;;750-404;PLC;;;;;12;100;69,8;;;;4045454429737
