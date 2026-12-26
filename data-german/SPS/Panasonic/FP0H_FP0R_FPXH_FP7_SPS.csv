@@ -1,0 +1,19 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Panasonic FP0H C32ET Kompakt-SPS 16 DI / 16 DO Transistor Ethernet;PAN.AFP0HC32ET;Panasonic;AFP0HC32ET;;;1;stk;SPS-Steuerung;64k Steps;;FP0H C32ET;SPS;24 V DC;;;;;;;;;;
+Panasonic FP0H C32P Kompakt-SPS 16 DI / 16 DO Transistor PNP Dual Ethernet;PAN.AFP0HC32P;Panasonic;AFP0HC32P;;;1;stk;SPS-Steuerung;64k Steps;;FP0H C32P;SPS;24 V DC;;;;;;;;;;
+Panasonic FP0H C32T Kompakt-SPS 16 DI / 16 DO Transistor NPN Dual Ethernet;PAN.AFP0HC32T;Panasonic;AFP0HC32T;;;1;stk;SPS-Steuerung;64k Steps;;FP0H C32T;SPS;24 V DC;;;;;;;;;;
+Panasonic FP0R C14T Kompakt-SPS 14 E/A Transistor;PAN.AFP0RC14T;Panasonic;AFP0RC14T;;;1;stk;SPS-Steuerung;;;FP0R C14T;SPS;24 V DC;;;;;;;;;;
+Panasonic FP0R C16T Kompakt-SPS 16 E/A Transistor;PAN.AFP0RC16T;Panasonic;AFP0RC16T;;;1;stk;SPS-Steuerung;;;FP0R C16T;SPS;24 V DC;;;;;;;;;;
+Panasonic FP0R C32T Kompakt-SPS 32 E/A Transistor;PAN.AFP0RC32T;Panasonic;AFP0RC32T;;;1;stk;SPS-Steuerung;;;FP0R C32T;SPS;24 V DC;;;;;;;;;;
+Panasonic FP0R E16T Erweiterungsmodul 16 E/A Transistor;PAN.AFP0RE16T;Panasonic;AFP0RE16T;;;1;stk;SPS-Erweiterungsmodul;;;FP0R E16T;SPS;24 V DC;;;;;;;;;;
+Panasonic FP0R E32T Erweiterungsmodul 32 E/A Transistor;PAN.AFP0RE32T;Panasonic;AFP0RE32T;;;1;stk;SPS-Erweiterungsmodul;;;FP0R E32T;SPS;24 V DC;;;;;;;;;;
+Panasonic FP7 AD4H Analogeingangsmodul 4-kanalig;PAN.AFP7AD4H;Panasonic;AFP7AD4H;;;1;stk;SPS-Erweiterungsmodul;FP7 Modular;;FP7 AD4H;SPS;24 V DC;;;;;;;;;;
+Panasonic FP7 CPS31E CPU-Modul Ethernet;PAN.AFP7CPS31E;Panasonic;AFP7CPS31E;;;1;stk;SPS-Steuerung;FP7 Modular;;FP7 CPS31E;SPS;24 V DC;;;;;;;;;;
+Panasonic FP7 CPS41E CPU-Modul 196k Steps Ethernet;PAN.AFP7CPS41E;Panasonic;AFP7CPS41E;;;1;stk;SPS-Steuerung;FP7 Modular;;FP7 CPS41E;SPS;24 V DC;;;;;;;;;;
+Panasonic FP7 DA4H Analogausgangsmodul 4-kanalig;PAN.AFP7DA4H;Panasonic;AFP7DA4H;;;1;stk;SPS-Erweiterungsmodul;FP7 Modular;;FP7 DA4H;SPS;24 V DC;;;;;;;;;;
+Panasonic FP7 PSA1 Stromversorgungsmodul 100-240 V AC / 24 V DC;PAN.AFP7PSA1;Panasonic;AFP7PSA1;;;1;stk;Schaltnetzteil;FP7 Modular;;FP7 PSA1;SPS;100-240 V AC;1,8 A;;;;;;;;;
+Panasonic FP7 X32D2 Digitaleingangsmodul 32 DI 24 V DC;PAN.AFP7X32D2;Panasonic;AFP7X32D2;;;1;stk;SPS-Erweiterungsmodul;FP7 Modular;;FP7 X32D2;SPS;24 V DC;;;;;;;;;;
+Panasonic FP7 Y32T Digitalausgangsmodul 32 DO Transistor NPN;PAN.AFP7Y32T;Panasonic;AFP7Y32T;;;1;stk;SPS-Erweiterungsmodul;FP7 Modular;;FP7 Y32T;SPS;24 V DC;;;;;;;;;;
+Panasonic FP-XH C30T Kompakt-SPS 16 DI / 14 DO Transistor NPN 100-240 V AC;PAN.AFPXHC30T;Panasonic;AFPXHC30T;;;1;stk;SPS-Steuerung;;;FP-XH C30T;SPS;100-240 V AC;;;;;;;;;;
+Panasonic FP-XH C60T Kompakt-SPS 32 DI / 28 DO Transistor NPN 100-240 V AC;PAN.AFPXHC60T;Panasonic;AFPXHC60T;;;1;stk;SPS-Steuerung;;;FP-XH C60T;SPS;100-240 V AC;;;;;;;;;;

@@ -7378,6 +7378,28 @@ Moxa EDS-G2005-EL Unmanaged Gigabit Switch 5x RJ45 metal;MOXA.EDS-G2005-EL;Moxa;
 Moxa EDS-G2008-EL Unmanaged Gigabit Switch 8x RJ45 metal;MOXA.EDS-G2008-EL;Moxa;EDS-G2008-EL;;;1;pcs;Ethernet switch;;;EDS-G2008-EL;PLC;24V DC;;;;36;81;65;;;;
 Moxa EDS-208A Unmanaged Industrial Ethernet Switch 8x RJ45 Aluminium;MOXA.EDS-208A;Moxa;EDS-208A;;;1;pcs;Ethernet switch;;;EDS-208A;PLC;24V DC;;;;50;115;70;;;;
 Omron CJ1W-ID232 digital input module, 32x 24V DC, MIL-connector;OMRON.177394;Omron;177394;;Omron;1;pcs;PLC input module;;;CJ1W-ID232;PLC;24V DC;;;;20;90;83,6;;;;4547648050319
+Panasonic FP0H C32ET Kompakt-SPS 16 DI / 16 DO Transistor Ethernet;PAN.AFP0HC32ET;Panasonic;AFP0HC32ET;;;1;pcs;PLC controller;64k Steps;;FP0H C32ET;PLC;24 V DC;;;;;;;;;;
+Panasonic FP0H C32P Kompakt-SPS 16 DI / 16 DO Transistor PNP Dual Ethernet;PAN.AFP0HC32P;Panasonic;AFP0HC32P;;;1;pcs;PLC controller;64k Steps;;FP0H C32P;PLC;24 V DC;;;;;;;;;;
+Panasonic FP0H C32T Kompakt-SPS 16 DI / 16 DO Transistor NPN Dual Ethernet;PAN.AFP0HC32T;Panasonic;AFP0HC32T;;;1;pcs;PLC controller;64k Steps;;FP0H C32T;PLC;24 V DC;;;;;;;;;;
+Panasonic FP0R C14T Kompakt-SPS 14 E/A Transistor;PAN.AFP0RC14T;Panasonic;AFP0RC14T;;;1;pcs;PLC controller;;;FP0R C14T;PLC;24 V DC;;;;;;;;;;
+Panasonic FP0R C16T Kompakt-SPS 16 E/A Transistor;PAN.AFP0RC16T;Panasonic;AFP0RC16T;;;1;pcs;PLC controller;;;FP0R C16T;PLC;24 V DC;;;;;;;;;;
+Panasonic FP0R C32T Kompakt-SPS 32 E/A Transistor;PAN.AFP0RC32T;Panasonic;AFP0RC32T;;;1;pcs;PLC controller;;;FP0R C32T;PLC;24 V DC;;;;;;;;;;
+Panasonic FP0R E16T expansion module 16 E/A Transistor;PAN.AFP0RE16T;Panasonic;AFP0RE16T;;;1;pcs;PLC expansion module;;;FP0R E16T;PLC;24 V DC;;;;;;;;;;
+Panasonic FP0R E32T expansion module 32 E/A Transistor;PAN.AFP0RE32T;Panasonic;AFP0RE32T;;;1;pcs;PLC expansion module;;;FP0R E32T;PLC;24 V DC;;;;;;;;;;
+Panasonic FP7 AD4H analog input module 4-channel;PAN.AFP7AD4H;Panasonic;AFP7AD4H;;;1;pcs;PLC expansion module;FP7 Modular;;FP7 AD4H;PLC;24 V DC;;;;;;;;;;
+Panasonic FP7 CPS31E CPU-module Ethernet;PAN.AFP7CPS31E;Panasonic;AFP7CPS31E;;;1;pcs;PLC controller;FP7 Modular;;FP7 CPS31E;PLC;24 V DC;;;;;;;;;;
+Panasonic FP7 CPS41E CPU-module 196k Steps Ethernet;PAN.AFP7CPS41E;Panasonic;AFP7CPS41E;;;1;pcs;PLC controller;FP7 Modular;;FP7 CPS41E;PLC;24 V DC;;;;;;;;;;
+Panasonic FP7 DA4H Analogausgangsmodul 4-channel;PAN.AFP7DA4H;Panasonic;AFP7DA4H;;;1;pcs;PLC expansion module;FP7 Modular;;FP7 DA4H;PLC;24 V DC;;;;;;;;;;
+Panasonic FP7 PSA1 Stromversorgungsmodul 100-240 V AC / 24 V DC;PAN.AFP7PSA1;Panasonic;AFP7PSA1;;;1;pcs;Switching power supply;FP7 Modular;;FP7 PSA1;PLC;100-240 V AC;1,8 A;;;;;;;;;
+Panasonic FP7 X32D2 digital input module 32 DI 24 V DC;PAN.AFP7X32D2;Panasonic;AFP7X32D2;;;1;pcs;PLC expansion module;FP7 Modular;;FP7 X32D2;PLC;24 V DC;;;;;;;;;;
+Panasonic FP7 Y32T digital output module 32 DO Transistor NPN;PAN.AFP7Y32T;Panasonic;AFP7Y32T;;;1;pcs;PLC expansion module;FP7 Modular;;FP7 Y32T;PLC;24 V DC;;;;;;;;;;
+Panasonic FP-XH C30T Kompakt-SPS 16 DI / 14 DO Transistor NPN 100-240 V AC;PAN.AFPXHC30T;Panasonic;AFPXHC30T;;;1;pcs;PLC controller;;;FP-XH C30T;PLC;100-240 V AC;;;;;;;;;;
+Panasonic FP-XH C60T Kompakt-SPS 32 DI / 28 DO Transistor NPN 100-240 V AC;PAN.AFPXHC60T;Panasonic;AFPXHC60T;;;1;pcs;PLC controller;;;FP-XH C60T;PLC;100-240 V AC;;;;;;;;;;
+Panasonic GT02G Bedienpanel 3,8 Zoll Monochrom TFT LCD 24 V DC IP67;PAN.AIG02GQ14D;Panasonic;AIG02GQ14D;;;1;pcs;HMI panel;GT02-Series;;GT02G;PLC;24 V DC;;;;;;;;;;
+Panasonic GT05 Kompakt-Bedienpanel Touch HMI 24 V DC;PAN.AIG05MQ04D;Panasonic;AIG05MQ04D;;;1;pcs;HMI panel;GT05-Series;;GT05;PLC;24 V DC;;;;;;;;;;
+Panasonic GT12G Bedienpanel 320x120 Monochrom TFT LCD 24 V DC;PAN.AIG12GQ14D;Panasonic;AIG12GQ14D;;;1;pcs;HMI panel;GT12-Series;;GT12G;PLC;24 V DC;;;;;;;;;;
+Panasonic GT32 Touch-Bedienpanel HMI 24 V DC RS422/RS485;PAN.AIG32TQ04D;Panasonic;AIG32TQ04D;;;1;pcs;HMI panel;GT32-Series;;GT32;PLC;24 V DC;;;;;;;;;;
+Panasonic GT707 Widescreen Touch-Bedienpanel 7 Zoll TFT Color 800x480 24 V DC;PAN.AIG707WCL1G2;Panasonic;AIG707WCL1G2;;;1;pcs;HMI panel;GT707-Series;;GT707;PLC;24 V DC;;;;;;;;;;
 Phoenix Contact FL SWITCH 1005N Unmanaged Industrial Switch 5x RJ45;PXC.1085039;Phoenix Contact;1085039;;;1;pcs;Ethernet switch;;;FL SWITCH 1005N;PLC;24V DC;;;;22.5;117;84;;;;4055626834320
 Phoenix Contact FL SWITCH 1008N Unmanaged Industrial Switch 8x RJ45;PXC.1085256;Phoenix Contact;1085256;;;1;pcs;Ethernet switch;;;FL SWITCH 1008N;PLC;24V DC;;;;22.5;140.4;92.4;;;;4055626833590
 Phoenix Contact FL SWITCH 1016N Unmanaged Industrial Switch 16x RJ45;PXC.1085255;Phoenix Contact;1085255;;;1;pcs;Ethernet switch;;;FL SWITCH 1016N;PLC;24V DC;;;;40;140.4;92.4;;;;4055626835037

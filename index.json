@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T04:03:06Z",
-  "commit": "b26f5ba",
+  "database_updated": "2026-12-26T04:05:01Z",
+  "commit": "6bdd6aa",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "c7cb0fa6542e94416bfc81ebf110a39ea7d1238fd4bcbfdd15f62c61328cefea",
+  "all_sha256": "d8b835f21a5f11b531d679e68bc2e7853f2eee42d58aea9673e537a6968f8692",
   "manufacturers": [
     {
       "id": "abb",
@@ -641,7 +641,7 @@
       "name": "Neutrik",
       "file": "manufacturers/neutrik.csv",
       "items": 36,
-      "updated": "2026-12-26T04:03:06Z",
+      "updated": "2026-12-26T04:03:35Z",
       "sha256": "a9721003eb1e55a7ba65d9006da13e32f254f6826029feb9eb3af6da35de38d6"
     },
     {
@@ -675,6 +675,14 @@
       "items": 12,
       "updated": "2026-12-23T14:37:45Z",
       "sha256": "1fe1d40164fbcd4d2f277e87f3e99eb585536f741bb918cc68bef40454ce4a9d"
+    },
+    {
+      "id": "panasonic",
+      "name": "Panasonic",
+      "file": "manufacturers/panasonic.csv",
+      "items": 22,
+      "updated": "2026-12-26T04:05:01Z",
+      "sha256": "3279b6f80555f66dd368f664aa253effd6e885306fe03785c6de5f23c0fb4b25"
     },
     {
       "id": "pce",

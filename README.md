@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,234 items, English default):**
+> **Direct download – complete database (all 8,256 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (130 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (131 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -286,7 +286,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **SMA** | [`SMA_all.csv`](data-english/Photovoltaics/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 | **Sungrow** | [`Sungrow_all.csv`](data-english/Photovoltaics/Sungrow/Sungrow_all.csv) | `Hybrid_Wechselrichter_SH_und_SBR_Batterien` (6: SH6.0RT/SH8.0RT/SH10RT hybrid inverters & SBR096/SBR128/SBR160 HV LFP batteries) |
 
-#### `data-english/PLC/` (499 items)
+#### `data-english/PLC/` (521 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-english/PLC/Allen_Bradley/Allen_Bradley_all.csv) | `POINT_IO_1734` (12: POINT I/O 1734-AENT, 1734-IB4/IB8S/OB4E/OB8S/IR2/OE2V/OW2/EP24DC/TB modules), `CompactLogix_1769_Micro800_2080` (7: CompactLogix 1769 & Micro800 2080 modules) |
@@ -297,6 +297,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Intesis** | [`Intesis_all.csv`](data-english/PLC/Intesis/Intesis_all.csv) | `Intesis_BACnet_Modbus_Gateways` (7: BACnet/Modbus/M-Bus/LG AC protocol converter gateways) |
 | **Moxa** | [`Moxa_all.csv`](data-english/PLC/Moxa/Moxa_all.csv) | `EDS_Switches` (EDS-2005/2008-EL, EDS-G2005/G2008-EL Gigabit, EDS-208A) |
 | **Omron** | [`Omron_all.csv`](data-english/PLC/Omron/Omron_all.csv) | `CJ1W_IO_Module` (CJ1W-ID232 32-channel 24 V DC digital input module) |
+| **Panasonic** | [`Panasonic_all.csv`](data-english/PLC/Panasonic/Panasonic_all.csv) | `FP0H_FP0R_FPXH_FP7_SPS` (17: FP0H/FP0R/FP-XH compact PLCs & FP7 modular CPUs/I/O/PSU), `GT_HMI_Bedienpanels` (5: GT02G/GT05/GT12G/GT32/GT707 touch HMI panels) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-english/PLC/Phoenix_Contact/Phoenix_Contact_all.csv) | `PLCnext_Axioline_F` (AXC F 2152/3152, AXL F BK PN, DI/DO/AI/AO/RTD), `FL_SWITCH` (FL SWITCH 1005N/1008N/1016N unmanaged & 2005/2008 managed) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-english/PLC/Schneider_Electric/Schneider_Electric_all.csv) | `Modicon_M262_TM3_STB` (10 items: Modicon M262 controller `TM262L10MESE8T`, TM3 I/O `TM3DI32K`/`TM3DQ8RG`/`TM3TI4G`, STB I/O kits `STBACI1400K`/`STBACO1225K`/`STBAVO1255K`/`STBDDI3725KC`/`STBDDO3605K`/`STBDDO3705KC`) |
 | **Siemens** | [`Siemens_all.csv`](data-english/PLC/Siemens/Siemens_all.csv) | `LOGO_8` (12/24RCE, 230RCE, DM8, AM2), `SIMATIC_S7-1200` (CPU 1211C–1217C, SM1221/1222/1223/1231/1234, PM 1207), `SIMATIC_S7-1500` (CPU 1511–1515, DI/DQ/AI), `SIMATIC_ET200SP` (IM155-6 PN, DI/DQ/AI, BaseUnits), `SIMATIC_HMI_Basic_Panels` (KTP700 Basic color PN), `SCALANCE_Switches` (XB005/XB008/XC208, CSM 1277), `AS_Interface_3RK1` (AS-i IP67 I/O modules: K60 4I/4O 2 A, K45 4I) |
@@ -402,7 +403,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.234 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.256 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -418,7 +419,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 130 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 131 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -505,7 +506,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **STEGO** | [`STEGO_all.csv`](data-german/Sensorik_Schalter_Taster/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 Öffner, KTS 011 Schließer, ZR 011 Zwillings-Thermostat, ETF 012 elektronischer Hygrotherm) |
 | **Turck** | [`Turck_all.csv`](data-german/Sensorik_Schalter_Taster/Turck/Turck_all.csv) | `Induktive_Sensoren_BI` (23: BI2/BI5 induktive Näherungssensoren M12/M18) |
 
-#### `data-german/SPS/` (499 Artikel)
+#### `data-german/SPS/` (521 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-german/SPS/Allen_Bradley/Allen_Bradley_all.csv) | `POINT_IO_1734` (12: POINT I/O 1734-AENT, 1734-IB4/IB8S/OB4E/OB8S/IR2/OE2V/OW2/EP24DC/TB Module), `CompactLogix_1769_Micro800_2080` (7: CompactLogix 1769 & Micro800 2080 Module) |
@@ -516,6 +517,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Intesis** | [`Intesis_all.csv`](data-german/SPS/Intesis/Intesis_all.csv) | `Intesis_BACnet_Modbus_Gateways` (7: BACnet/Modbus/M-Bus/LG-Klima Protokoll-Gateways) |
 | **Moxa** | [`Moxa_all.csv`](data-german/SPS/Moxa/Moxa_all.csv) | `EDS_Switches` (EDS-2005/2008-EL, EDS-G2005/G2008-EL Gigabit, EDS-208A) |
 | **Omron** | [`Omron_all.csv`](data-german/SPS/Omron/Omron_all.csv) | `CJ1W_IO_Module` (CJ1W-ID232 32-Kanal 24 V DC Digitaleingangsmodul) |
+| **Panasonic** | [`Panasonic_all.csv`](data-german/SPS/Panasonic/Panasonic_all.csv) | `FP0H_FP0R_FPXH_FP7_SPS` (17: FP0H/FP0R/FP-XH Kompakt-SPS & FP7 Modular-CPUs/E/A/Netzteil), `GT_HMI_Bedienpanels` (5: GT02G/GT05/GT12G/GT32/GT707 Touch-HMI-Bedienpanels) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/SPS/Phoenix_Contact/Phoenix_Contact_all.csv) | `PLCnext_Axioline_F` (AXC F 2152/3152, AXL F BK PN, DI/DO/AI/AO/RTD), `FL_SWITCH` (FL SWITCH 1005N/1008N/1016N Unmanaged & 2005/2008 Managed) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-german/SPS/Schneider_Electric/Schneider_Electric_all.csv) | `Modicon_M262_TM3_STB` (10 Artikel: Modicon M262 Steuerung `TM262L10MESE8T`, TM3 E/A `TM3DI32K`/`TM3DQ8RG`/`TM3TI4G`, STB E/A-Kits `STBACI1400K`/`STBACO1225K`/`STBAVO1255K`/`STBDDI3725KC`/`STBDDO3605K`/`STBDDO3705KC`) |
 | **Siemens** | [`Siemens_all.csv`](data-german/SPS/Siemens/Siemens_all.csv) | `LOGO_8` (12/24RCE, 230RCE, DM8, AM2), `SIMATIC_S7-1200` (CPU 1211C–1217C, SM1221/1222/1223/1231/1234, PM 1207), `SIMATIC_S7-1500` (CPU 1511–1515, DI/DQ/AI), `SIMATIC_ET200SP` (IM155-6 PN, DI/DQ/AI, BaseUnits), `SIMATIC_HMI_Basic_Panels` (KTP700 Basic color PN), `SCALANCE_Switches` (XB005/XB008/XC208, CSM 1277), `AS_Interface_3RK1` (AS-i IP67 E/A-Module: K60 4E/4A 2 A, K45 4E) |
