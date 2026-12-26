@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 7,058 items, English default):**
+> **Direct download – complete database (all 7,183 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (107 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (109 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -222,7 +222,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **RZB** | [`RZB_all.csv`](data-english/Light/RZB/RZB_all.csv) | `RZB_LED_Wand_Deckenleuchten` (Flat Polymero Kreis Slim Ø300–460 mm 3000K/4000K/DALI/HF, Sidelite ECO 300 & Less is more 21) |
 | **Schuch** | [`Schuch_all.csv`](data-english/Light/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Series 161 & 162 H50 damp-proof LED wall/ceiling luminaires 1.2/1.5 m IP65) |
 
-#### `data-english/Measuring_Instruments/` (138 items)
+#### `data-english/Measuring_Instruments/` (163 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Balluff** | [`Balluff_all.csv`](data-english/Measuring_Instruments/Balluff/Balluff_all.csv) | `Balluff_Induktive_Sensoren` (BES inductive sensors M8/M12/M18, flush & non-flush, Sn 1.5–20 mm, PNP/NPN NO/NC, M8/M12 connector or cable) |
@@ -237,6 +237,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Socomec** | [`Socomec_all.csv`](data-english/Measuring_Instruments/Socomec/Socomec_all.csv) | `Energiezaehler_DIRIS` (23: DIRIS multifunction meters & power monitoring devices) |
 | **VEGA** | [`VEGA_all.csv`](data-english/Measuring_Instruments/VEGA/VEGA_all.csv) | `VEGA_Fuellstand_Druck` (VEGAPULS C 11–23, VEGABAR 28/38, VEGAPOINT 21, VEGASWING 51, VEGAMET 841, VEGAWELL 52, VEGABOX 03) |
 | **Wago** | [`Wago_all.csv`](data-english/Measuring_Instruments/Wago/Wago_all.csv) | `WAGO_855_Stromwandler` (Series 855-305/301 plug-on & 855-4001 split-core current transformers 100–600 A), `WAGO_879_Energiezaehler` (Series 879-3000/3020/3040/3001/3021 MID/METAS direct & CT energy meters Modbus/M-Bus), `Energiemesstechnik` (3) |
+| **Xylem WTW** | [`Xylem_WTW_all.csv`](data-english/Measuring_Instruments/Xylem_WTW/Xylem_WTW_all.csv) | `IQ_Sensor_Net_Analyser` (25: MIQ/TC 2020 3G, DIQ/S 282 & 284 controllers, Alyza IQ NH4/PO4 analyzers, FDO 700/701 O2, VARiON Plus 700 NH4/NO3 & ViSolid 700 turbidity sensors) |
 | **ZIEHL** | [`Ziehl_all.csv`](data-english/Measuring_Instruments/Ziehl/Ziehl_all.csv) | `Ziehl_STWA_Stromwandler` (STWA1/1H/1AH/2AH current transformers) |
 
 #### `data-english/Mechanics/` (316 items)
@@ -265,7 +266,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **KOSTAL** | [`KOSTAL_all.csv`](data-english/Photovoltaics/KOSTAL/KOSTAL_all.csv) | `PLENTICORE_PIKO_Wechselrichter` (PLENTICORE G3 S/M/L hybrid & PIKO CI 30/50/100 commercial inverters) |
 | **SMA** | [`SMA_all.csv`](data-english/Photovoltaics/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 
-#### `data-english/PLC/` (461 items)
+#### `data-english/PLC/` (468 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-english/PLC/Allen_Bradley/Allen_Bradley_all.csv) | `POINT_IO_1734` (POINT I/O 1734-IB4, 1734-OB4E, 1734-OE2V & 1734-OW2 modules) |
@@ -283,6 +284,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Ubiquiti** | [`Ubiquiti_all.csv`](data-english/PLC/Ubiquiti/Ubiquiti_all.csv) | `UniFi_Switches` (USW-Flex-Mini, USW-Flex, USW-Lite-8/16-PoE, USW-24/48-PoE, USW-Pro-24/48-PoE, USW-Aggregation), `UniFi_Access_Points` (U6+, U6-Pro, U6-LR, U6-Mesh, U6-IW, U7-Pro, U7-Pro-Max, U7-Outdoor), `UniFi_Gateways_CloudKey` (UCG-Ultra, UCG-Max, UXG-Lite, UDM-Pro, UDM-SE, UDM-Pro-Max, UCK-G2-PLUS), `UniFi_SFP_Module` (1G/10G LC Duplex/Simplex SFP/SFP+, RJ45 copper & DAC cables) |
 | **Wago** | [`Wago_all.csv`](data-english/PLC/Wago/Wago_all.csv) | `WAGO_IO_750_PFC200` (PFC200 750-8212/8210, CC100 751-9301, 750-375 PN, DI/DO/AI/AO/RTD), `Industrial_Switches_852` (852-111/112 ECO, 852-1102 Gigabit, 852-1305 Managed), `IO_Systeme` (168), `Controller` (32), `Industrial_Switches` (10), `Edge_Devices` (4) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/PLC/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (26 items: UC20-WL2000-AC, UR20 fieldbus couplers PROFINET/CANopen/EtherCAT/EtherNet/IP/Modbus TCP/PROFIBUS DP, DI/DO/DIO/AI/AO/RTD/TC, FSoE safe DI, IO-Link, energy/stepper modules & UR20-PF-I/16AUX-FE/ES) |
+| **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-english/PLC/Xylem_Flygt/Xylem_Flygt_all.csv) | `Gateways_FPG_CCD_MAS801` (7: FPG 411/412/414 Concertor VFD gateways, CCD 301 gateway/modem, MAS 801 CU/BU/PEM monitoring modules) |
 
 #### `data-english/Voltage_Source_Generator/` (161 items)
 | Manufacturer | Combined file | Individual series |
@@ -296,10 +298,10 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](data-english/Voltage_Source_Generator/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1.25–20 A, 24 V DC), `Stromversorgungen` (51) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/Voltage_Source_Generator/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
-#### `data-english/Relays_Contactors/` (439 items)
+#### `data-english/Relays_Contactors/` (468 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **ABB** | [`ABB_all.csv`](data-english/Relays_Contactors/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Installationsschuetze_ESB` (ESB20–ESB63 REG) |
+| **ABB** | [`ABB_all.csv`](data-english/Relays_Contactors/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Schuetze_AF80_AF116_B6` (25: AF80/AF96/AF116 power contactors & B6/BC6 mini contactors), `Installationsschuetze_ESB` (ESB20–ESB63 REG) |
 | **Doepke** | [`Doepke_all.csv`](data-english/Relays_Contactors/Doepke/Doepke_all.csv) | `Schuetze_HS` (HS 25-20 / HS25-40 25 A & HS63-40 63 A, 230 V AC; HS 2-024AC/25-40 & HS 3-024AC/63-40 with 24 V AC coil) |
 | **Dold** | [`Dold_all.csv`](data-english/Relays_Contactors/Dold/Dold_all.csv) | `Sicherheitsrelais_LG_BN_BG` (16: LG5925, BN5983 & BG5925 emergency-stop safety modules), `Ueberwachungsrelais_BA_IK_MK` (23: BA9053, IK9170 & MK9163 current & voltage monitoring relays) |
 | **Eaton** | [`Eaton_all.csv`](data-english/Relays_Contactors/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (`Z-S`, `Z-R`, `TLE`, `ETR2`/`ETR4`), `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC, screw & Push-in) |
@@ -315,11 +317,12 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Siemens** | [`Siemens_all.csv`](data-english/Relays_Contactors/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, screw & spring-loaded), `Stern_Dreieck_3RA24` (SIRIUS 3RA24 star-delta combinations 5.5–90 kW, 3RA29 assembly kits & 3RA2816 function module), `Installationsschuetze_5TT5` (20–63 A REG) |
 | **Theben** | [`Theben_all.csv`](data-english/Relays_Contactors/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` staircase timers, `TR 610`/`612 top3` & `SELEKTA 170 top3` digital/astro time switches) |
 | **Wago** | [`Wago_all.csv`](data-english/Relays_Contactors/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Series 788 2 CO & Series 858 4 CO, 24 V & 230 V, with & without manual override), `Relais_und_Optokopplermodule` (70) |
+| **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-english/Relays_Contactors/Xylem_Flygt/Xylem_Flygt_all.csv) | `MiniCAS_II_Ueberwachungsrelais` (4: MiniCAS II pump supervision relays 24 V AC/DC, 120 V AC, 230 V AC & 11-pin DIN-rail socket) |
 
-#### `data-english/Protection_Devices/` (1,473 items)
+#### `data-english/Protection_Devices/` (1,537 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **ABB** | [`ABB_all.csv`](data-english/Protection_Devices/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Type A 30/300 mA & DS201 RCBO), `Motorschutzschalter_MS132` (MS132-0.63 to MS132-32), `SLS-Schalter_S751` (S751/3 40 mm busbar & S751/3DR DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `Lastumschalter_OT` (OT16F4C–OT125F4C 4-pole manual change-over switches), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
+| **ABB** | [`ABB_all.csv`](data-english/Protection_Devices/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Type A 30/300 mA & DS201 RCBO), `Motorschutzschalter_MS132` (MS132-0.63 to MS132-32), `Motorschutzschalter_MS116_MS165` (20: MS116 up to 32 A & MS165 up to 80 A), `SLS-Schalter_S751` (S751/3 40 mm busbar & S751/3DR DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `Hauptschalter_Lasttrennschalter_OT` (16: OT16F3–OT250E03 3-pole switch-disconnectors & change-over switches), `Lastumschalter_OT` (OT16F4C–OT125F4C 4-pole manual change-over switches), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N), `Sicherungen_E90_XLP_OFAF` (28: E 91/E 93 fuse holders, XLP00/XLP1 NH switch-disconnectors & OFAF000/OFAF00 NH fuse links) |
 | **DEHN** | [`DEHN_all.csv`](data-english/Protection_Devices/DEHN/DEHN_all.csv) | `Ueberspannungsschutz_Typ1_2_3` (DEHNshield ZP / DSH, DEHNventil M/M2, DEHNguard M, DEHNrail M, DEHNflex M) |
 | **Doepke** | [`Doepke_all.csv`](data-english/Protection_Devices/Doepke/Doepke_all.csv) | `FI_Schutzschalter_DFS` (DFS4 40/63 A & DFS2 25 A, Type A/B/B+/F, 30–500 mA, 2-/4-pole), `Leitungsschutzschalter_DLS` (DLS 6i 10 kA, DLS 6HSL 6 kA & DLS 6hdc 250 V DC, B/C, 1–3-pole) |
 | **Eaton** | [`Eaton_all.csv`](data-english/Protection_Devices/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 screw & Push-in, PKZM4 up to 65 A), `FI-LS_PXK`, `FI-Schalter_PXF`, `D02_Neozed_Lasttrennschalter_Sicherungen` (Z-SLS/CEK, D01/D02 fuse links & gauge pieces), `NH_Sicherungseinsaetze_Bussmann` (NH000–NH3 gG 16–630 A) |
@@ -369,7 +372,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 7.058 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 7.183 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -385,7 +388,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 107 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 109 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -469,7 +472,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **STEGO** | [`STEGO_all.csv`](data-german/Sensorik_Schalter_Taster/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 Öffner, KTS 011 Schließer, ZR 011 Zwillings-Thermostat, ETF 012 elektronischer Hygrotherm) |
 | **Turck** | [`Turck_all.csv`](data-german/Sensorik_Schalter_Taster/Turck/Turck_all.csv) | `Induktive_Sensoren_BI` (23: BI2/BI5 induktive Näherungssensoren M12/M18) |
 
-#### `data-german/SPS/` (461 Artikel)
+#### `data-german/SPS/` (468 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-german/SPS/Allen_Bradley/Allen_Bradley_all.csv) | `POINT_IO_1734` (POINT I/O 1734-IB4, 1734-OB4E, 1734-OE2V & 1734-OW2 Module) |
@@ -487,6 +490,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Ubiquiti** | [`Ubiquiti_all.csv`](data-german/SPS/Ubiquiti/Ubiquiti_all.csv) | `UniFi_Switches` (USW-Flex-Mini, USW-Flex, USW-Lite-8/16-PoE, USW-24/48-PoE, USW-Pro-24/48-PoE, USW-Aggregation), `UniFi_Access_Points` (U6+, U6-Pro, U6-LR, U6-Mesh, U6-IW, U7-Pro, U7-Pro-Max, U7-Outdoor), `UniFi_Gateways_CloudKey` (UCG-Ultra, UCG-Max, UXG-Lite, UDM-Pro, UDM-SE, UDM-Pro-Max, UCK-G2-PLUS), `UniFi_SFP_Module` (1G/10G LC Duplex/Simplex SFP/SFP+, RJ45 Kupfer & DAC-Kabel) |
 | **Wago** | [`Wago_all.csv`](data-german/SPS/Wago/Wago_all.csv) | `WAGO_IO_750_PFC200` (PFC200 750-8212/8210, CC100 751-9301, 750-375 PN, DI/DO/AI/AO/RTD), `Industrial_Switches_852` (852-111/112 ECO, 852-1102 Gigabit, 852-1305 Managed), `IO_Systeme` (168), `Controller` (32), `Industrial_Switches` (10), `Edge_Devices` (4) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/SPS/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (26 Artikel: UC20-WL2000-AC, UR20 Feldbuskoppler PROFINET/CANopen/EtherCAT/EtherNet/IP/Modbus TCP/PROFIBUS DP, DI/DO/DIO/AI/AO/RTD/TC, FSoE Safe-DI, IO-Link, Energie-/Schrittmotormodule & UR20-PF-I/16AUX-FE/ES) |
+| **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-german/SPS/Xylem_Flygt/Xylem_Flygt_all.csv) | `Gateways_FPG_CCD_MAS801` (7: FPG 411/412/414 Concertor FU-Gateways, CCD 301 Gateway/Modem, MAS 801 CU/BU/PEM Überwachungsmodule) |
 
 #### `data-german/Stecker/` (184 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
@@ -618,7 +622,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Spelsberg** | [`Spelsberg_all.csv`](data-german/Mechanik/Spelsberg/Spelsberg_all.csv) | `Abox_i12_TK_Abzweigdosen` (i 12-L IP55, Abox 025–160 leer & mit Klemmen IP65, TK PC Polycarbonat-Leergehäuse IP66) |
 | **WISKA** | [`WISKA_all.csv`](data-german/Mechanik/WISKA/WISKA_all.csv) | `COMBI_Kabelabzweigkaesten` (COMBI 108–1210 LG Kabelabzweigkästen IP66/IP67) |
 
-#### `data-german/Messgeraete_Pruefeinrichtungen/` (138 Artikel)
+#### `data-german/Messgeraete_Pruefeinrichtungen/` (163 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Balluff** | [`Balluff_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Balluff/Balluff_all.csv) | `Balluff_Induktive_Sensoren` (BES induktive Sensoren M8/M12/M18, bündig & nicht bündig, Sn 1,5–20 mm, PNP/NPN Schließer/Öffner, M8/M12-Steckverbinder oder Kabel) |
@@ -633,6 +637,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Socomec** | [`Socomec_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Socomec/Socomec_all.csv) | `Energiezaehler_DIRIS` (23: DIRIS Multifunktionsmessgeräte & Energiemessgeräte) |
 | **VEGA** | [`VEGA_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/VEGA/VEGA_all.csv) | `VEGA_Fuellstand_Druck` (VEGAPULS C 11–23, VEGABAR 28/38, VEGAPOINT 21, VEGASWING 51, VEGAMET 841, VEGAWELL 52, VEGABOX 03) |
 | **Wago** | [`Wago_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Wago/Wago_all.csv) | `WAGO_855_Stromwandler` (Serie 855-305/301 Aufsteck- & 855-4001 Kabelumbau-Stromwandler 100–600 A), `WAGO_879_Energiezaehler` (Serie 879-3000/3020/3040/3001/3021 MID/METAS Direkt- & Wandler-Energiezähler Modbus/M-Bus), `Energiemesstechnik` (3) |
+| **Xylem WTW** | [`Xylem_WTW_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Xylem_WTW/Xylem_WTW_all.csv) | `IQ_Sensor_Net_Analyser` (25: MIQ/TC 2020 3G, DIQ/S 282 & 284 Messumformer, Alyza IQ NH4/PO4 Analysatoren, FDO 700/701 O2, VARiON Plus 700 NH4/NO3 & ViSolid 700 Trübungssensoren) |
 | **ZIEHL** | [`Ziehl_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Ziehl/Ziehl_all.csv) | `Ziehl_STWA_Stromwandler` (STWA1/1H/1AH/2AH Stromwandler) |
 
 #### `data-german/Spannungsquelle_und_Generator/` (161 Artikel)
@@ -656,10 +661,10 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **KOSTAL** | [`KOSTAL_all.csv`](data-german/Photovoltaik/KOSTAL/KOSTAL_all.csv) | `PLENTICORE_PIKO_Wechselrichter` (PLENTICORE G3 S/M/L Hybrid & PIKO CI 30/50/100 Gewerbe-Wechselrichter) |
 | **SMA** | [`SMA_all.csv`](data-german/Photovoltaik/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 
-#### `data-german/Relais_Schuetze/` (439 Artikel)
+#### `data-german/Relais_Schuetze/` (468 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **ABB** | [`ABB_all.csv`](data-german/Relais_Schuetze/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Installationsschuetze_ESB` (ESB20–ESB63 REG) |
+| **ABB** | [`ABB_all.csv`](data-german/Relais_Schuetze/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Schuetze_AF80_AF116_B6` (25: AF80/AF96/AF116 Leistungsschütze & B6/BC6 Mini-Schütze), `Installationsschuetze_ESB` (ESB20–ESB63 REG) |
 | **Doepke** | [`Doepke_all.csv`](data-german/Relais_Schuetze/Doepke/Doepke_all.csv) | `Schuetze_HS` (HS 25-20 / HS25-40 25 A & HS63-40 63 A mit 230 V AC; HS 2-024AC/25-40 & HS 3-024AC/63-40 mit 24 V AC Spule) |
 | **Dold** | [`Dold_all.csv`](data-german/Relais_Schuetze/Dold/Dold_all.csv) | `Sicherheitsrelais_LG_BN_BG` (16: LG5925, BN5983 & BG5925 Not-Aus-Module), `Ueberwachungsrelais_BA_IK_MK` (23: BA9053, IK9170 & MK9163 Strom- & Spannungsüberwachungsrelais) |
 | **Eaton** | [`Eaton_all.csv`](data-german/Relais_Schuetze/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (`Z-S`, `Z-R`, `TLE`, `ETR2`/`ETR4`), `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC, Schraub & Push-in) |
@@ -675,11 +680,12 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Siemens** | [`Siemens_all.csv`](data-german/Relais_Schuetze/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, Schraub & Federzug), `Stern_Dreieck_3RA24` (SIRIUS 3RA24 Stern-Dreieck-Kombinationen 5,5–90 kW, 3RA29 Bausätze & 3RA2816 Funktionsmodul), `Installationsschuetze_5TT5` (20–63 A REG) |
 | **Theben** | [`Theben_all.csv`](data-german/Relais_Schuetze/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` Treppenlicht, `TR 610`/`612 top3` & `SELEKTA 170 top3` Digital-/Astro-Zeitschaltuhren) |
 | **Wago** | [`Wago_all.csv`](data-german/Relais_Schuetze/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Serie 788 2 Wechsler & Serie 858 4 Wechsler, 24 V & 230 V, mit & ohne Handbedienung), `Relais_und_Optokopplermodule` (70) |
+| **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-german/Relais_Schuetze/Xylem_Flygt/Xylem_Flygt_all.csv) | `MiniCAS_II_Ueberwachungsrelais` (4: MiniCAS II Überwachungsrelais 24 V AC/DC, 120 V AC, 230 V AC & 11-poliger Hutschienensockel) |
 
-#### `data-german/Schutzeinrichtungen/` (1.473 Artikel)
+#### `data-german/Schutzeinrichtungen/` (1.537 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **ABB** | [`ABB_all.csv`](data-german/Schutzeinrichtungen/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Typ A 30/300 mA & DS201 FI/LS), `Motorschutzschalter_MS132` (MS132-0.63 bis MS132-32), `SLS-Schalter_S751` (S751/3 40 mm Sammelschiene & S751/3DR Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `Lastumschalter_OT` (OT16F4C–OT125F4C 4-polige Hand-Lastumschalter), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
+| **ABB** | [`ABB_all.csv`](data-german/Schutzeinrichtungen/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Typ A 30/300 mA & DS201 FI/LS), `Motorschutzschalter_MS132` (MS132-0.63 bis MS132-32), `Motorschutzschalter_MS116_MS165` (20: MS116 bis 32 A & MS165 bis 80 A), `SLS-Schalter_S751` (S751/3 40 mm Sammelschiene & S751/3DR Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `Hauptschalter_Lasttrennschalter_OT` (16: OT16F3–OT250E03 3-polige Lasttrenn- & Umschalter), `Lastumschalter_OT` (OT16F4C–OT125F4C 4-polige Hand-Lastumschalter), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N), `Sicherungen_E90_XLP_OFAF` (28: E 91/E 93 Sicherungshalter, XLP00/XLP1 NH-Lasttrennschalter & OFAF000/OFAF00 NH-Sicherungseinsätze) |
 | **DEHN** | [`DEHN_all.csv`](data-german/Schutzeinrichtungen/DEHN/DEHN_all.csv) | `Ueberspannungsschutz_Typ1_2_3` (DEHNshield ZP / DSH, DEHNventil M/M2, DEHNguard M, DEHNrail M, DEHNflex M) |
 | **Doepke** | [`Doepke_all.csv`](data-german/Schutzeinrichtungen/Doepke/Doepke_all.csv) | `FI_Schutzschalter_DFS` (DFS4 40/63 A & DFS2 25 A, Typ A/B/B+/F, 30–500 mA, 2-/4-polig), `Leitungsschutzschalter_DLS` (DLS 6i 10 kA, DLS 6HSL 6 kA & DLS 6hdc 250 V DC, B/C, 1–3-polig) |
 | **Eaton** | [`Eaton_all.csv`](data-german/Schutzeinrichtungen/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 Schraub & Push-in, PKZM4 bis 65 A), `FI-LS_PXK`, `FI-Schalter_PXF`, `D02_Neozed_Lasttrennschalter_Sicherungen` (Z-SLS/CEK, D01/D02 Einsätze & Passhülsen), `NH_Sicherungseinsaetze_Bussmann` (NH000–NH3 gG 16–630 A) |

@@ -1,0 +1,9 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Xylem Flygt FPG 411 Gateway for Concertor EA pump controller and Frequency inverter, Modbus/Ethernet;FLYGT.8012100;Xylem Flygt;8012100;;Xylem Flygt;1;pcs;Network gateway;Concertor EA;;FPG 411;PLC;24V DC;;;;;;;;;;
+Xylem Flygt FPG 412 Gateway for Concertor DP pump controller and Frequency inverter, Modbus/Ethernet;FLYGT.8012000;Xylem Flygt;8012000;;Xylem Flygt;1;pcs;Network gateway;Concertor DP;;FPG 412;PLC;24V DC;;;;;;;;;;
+Xylem Flygt FPG 414 Gateway for Concertor DP/XPC pump controller and Frequency inverter, Modbus/Ethernet;FLYGT.8164700;Xylem Flygt;8164700;;Xylem Flygt;1;pcs;Network gateway;Concertor DP/XPC;;FPG 414;PLC;24V DC;;;;;;;;;;
+Xylem Flygt CCD 301 Kommunikations-Gateway / Modem (RS-232, RS-485, Ethernet) for FGC, MAS and Frequency inverter;FLYGT.8034900;Xylem Flygt;8034900;;Xylem Flygt;1;pcs;Network gateway;RS-232/RS-485/Ethernet;;CCD 301;PLC;24V DC;;;;;;;;;;
+Xylem Flygt MAS CU 801 Zentraleinheit pump monitoring system MAS 801;FLYGT.8230700;Xylem Flygt;8230700;;Xylem Flygt;1;pcs;Monitoring relay;MAS 801;;MAS CU 801;PLC;24V DC;;;;;;;;;;
+Xylem Flygt MAS BU 812 Basismodul / Kommunikations-Gateway RS-485 for MAS 801;FLYGT.8230601;Xylem Flygt;8230601;;Xylem Flygt;1;pcs;Communication module;RS-485, MAS 801;;MAS BU 812;PLC;24V DC;;;;;;;;;;
+Xylem Flygt MAS PEM 811 Pumpen-Elektronikmodul for MAS 801 Überwachungssystem;FLYGT.8230500;Xylem Flygt;8230500;;Xylem Flygt;1;pcs;PLC module;MAS 801;;MAS PEM 811;PLC;24V DC;;;;;;;;;;

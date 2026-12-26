@@ -320,6 +320,7 @@ FUNCTION_TO_EN: dict[str, str] = {
     "LED-Fluter": "LED floodlight",
     "Lichttaster": "Diffuse reflection sensor",
     "Lichtschranke": "Photoelectric sensor",
+    "Analysator": "Analyzer",
 }
 
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions
@@ -333,6 +334,17 @@ DESC_REPLACEMENTS: list[tuple[str, str]] = [
     ("Deckeneinbau-Präsenzmelder", "recessed ceiling presence detector"),
     ("Berührungslose Sicherheitsschalter", "non-contact safety switch"),
     ("Induktive Näherungssensoren", "inductive proximity sensor"),
+    ("Feststoff- und Trübungssensor", "suspended solids and turbidity sensor"),
+    ("Pumpenüberwachungssystem", "pump monitoring system"),
+    ("Orthophosphat-Analysator", "orthophosphate analyzer"),
+    ("mit schwarzem Knebelgriff", "with black selector handle"),
+    ("Ultraschallreinigung", "ultrasonic cleaning"),
+    ("mit Griff und Welle", "with handle and shaft"),
+    ("ohne Griff und Welle", "without handle and shaft"),
+    ("Tauchmotorpumpen", "submersible pumps"),
+    ("Pumpensteuerung", "pump controller"),
+    ("Auslöseklasse", "trip class"),
+    ("Knebelgriff", "selector handle"),
     ("Decken-Präsenzmelder", "ceiling presence detector"),
     ("LED-Feuchtraumleuchte", "LED damp-proof luminaire"),
     ("Bewegungsmelder", "motion detector"),

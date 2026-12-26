@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-26T00:52:17Z",
-  "commit": "973ff67",
+  "database_updated": "2026-12-26T00:55:58Z",
+  "commit": "ff8c5e5",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "0d53bc1914bf6569f9c1458320769e8fe461e49a4f73c0d4051f15449b4496e1",
+  "all_sha256": "416dfb2f8866c119d6190857efee789f508d0d45c738aa8ccc72f1fd425478fe",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
-      "items": 118,
+      "items": 207,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "0facda78c0cb5f2b0204805083f7a9c01c52275b286dbcabe3320e04a955c8a6"
+      "sha256": "65fc1e3435ca2439be62d3091641123fa959c9a58334d75e5254745f91d5bc63"
     },
     {
       "id": "abl",
@@ -209,7 +209,7 @@
       "name": "ESYLUX",
       "file": "manufacturers_de/esylux.csv",
       "items": 32,
-      "updated": "2026-12-26T00:52:17Z",
+      "updated": "2026-12-26T00:53:00Z",
       "sha256": "81a28f09aa69b180805288a061dff24e2147ae5f07fe5951275bc4df861d0d8f"
     },
     {
@@ -305,7 +305,7 @@
       "name": "Hans Turck GmbH & Co. KG",
       "file": "manufacturers_de/hans_turck_gmbh_co_kg.csv",
       "items": 47,
-      "updated": "2026-12-26T00:52:17Z",
+      "updated": "2026-12-26T00:53:00Z",
       "sha256": "e283eced65894dda4a4d9a642f870a642e5c0b9ce05232540b9bd3f3a9858afa"
     },
     {
@@ -433,7 +433,7 @@
       "name": "LEDVANCE",
       "file": "manufacturers_de/ledvance.csv",
       "items": 44,
-      "updated": "2026-12-26T00:52:17Z",
+      "updated": "2026-12-26T00:53:00Z",
       "sha256": "665bb24eef5ec66df809f6c4c86a0cab0a50fa7c9d08f561993de00446472cdd"
     },
     {
@@ -681,7 +681,7 @@
       "name": "SICK AG",
       "file": "manufacturers_de/sick_ag.csv",
       "items": 43,
-      "updated": "2026-12-26T00:52:17Z",
+      "updated": "2026-12-26T00:53:00Z",
       "sha256": "cdb47b1bcbd0d10f2a2d2aa09c56d977ce2ab14eb9740ff75dc91743d22ab07f"
     },
     {
@@ -843,6 +843,22 @@
       "items": 356,
       "updated": "2026-12-23T18:11:56Z",
       "sha256": "b937d8dd860acdc3853d6eac232b0da17b3f6534214e0185b39ede01f6716fa6"
+    },
+    {
+      "id": "xylem_flygt",
+      "name": "Xylem Flygt",
+      "file": "manufacturers_de/xylem_flygt.csv",
+      "items": 11,
+      "updated": "2026-12-26T00:55:58Z",
+      "sha256": "323e96a8c3a9dd4e8c64f3740577d737dbde253eb2c1d13f52f8e17eaf044b47"
+    },
+    {
+      "id": "xylem_wtw",
+      "name": "Xylem WTW",
+      "file": "manufacturers_de/xylem_wtw.csv",
+      "items": 25,
+      "updated": "2026-12-26T00:55:58Z",
+      "sha256": "3ab40401a8b6cde1d4e41ec174f970df6e142a61a982100e6553bff3720454be"
     },
     {
       "id": "zennio",
