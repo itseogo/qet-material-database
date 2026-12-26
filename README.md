@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 9,070 items, English default):**
+> **Direct download – complete database (all 9,102 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -185,7 +185,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **TechniSat Digital GmbH** | [`TechniSat_all.csv`](data-english/Cables/TechniSat/TechniSat_all.csv) | `CoaxSat_Koaxialkabel` (2: CoaxSat 120-4.6 Class A+ 120 dB coaxial cable & F-Quick jumper) |
 | **Balluff** | [`Balluff_all.csv`](data-english/Cables/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC M12/M8 sensor/actuator cordsets: socket straight & 90° angled, open end, M12–M12 & M12–M8 double-ended, 0.6–5 m, 4 A) |
 
-#### `data-english/Terminals/` (1,564 items)
+#### `data-english/Terminals/` (1,596 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/Terminals/ABB/ABB_all.csv) | `Hauptleitungsabzweigklemmen_ZHK_ZKH` (Striebel & John ZKH5 25/16 mm² & ZHK355 35/25 mm² 5-pole main line branch terminals) |
@@ -197,7 +197,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Rittal** | [`Rittal_all.csv`](data-english/Terminals/Rittal/Rittal_all.csv) | `RiLine60_Sammelschienensystem` (72: RiLine60/RiLine Compact/RiLineX/Mini-PLS busbar supports, E-Cu copper busbars, component & connection adaptors, base trays & cover sections), `RiLine60_Leiteranschlussklemmen` (21: SV 3450–3459 screw & push-in conductor connection clamps 0.5–185 mm² & SV 3460/3554–3563 plate clamps) |
 | **Siemens** | [`Siemens_all.csv`](data-english/Terminals/Siemens/Siemens_all.csv) | `ALPHA_FIX_8WH1_Schraubklemmen` (screw 2.5–16 mm², grey/blue/PE), `ALPHA_FIX_8WH2_Federzugklemmen` (spring-loaded 2.5–16 mm²), `ALPHA_FIX_8WH6_PushIn_Klemmen` (Push-in iPo 2.5–16 mm²) |
 | **Wago** | [`Wago_all.csv`](data-english/Terminals/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grey/blue/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (end plates, jumpers, end stops), `COMPACT_221_2273_Verbindungsklemmen` (221 lever splicing connectors 4/6 mm² & inline, 2273 push-wire connectors & mounting carriers), `POWER_CAGE_CLAMP_285_Hochstromklemmen` (Series 285 high-current terminals 35/50/95/185 mm² grey/blue/PE, jumpers & power taps), `Reihenklemmen` (466), `Steckverbinder` (57), `Uebergabemodule_und_Systemverkabelung` (18), `Zubehoer` (18), `Bauteilmodule` (10) |
-| **Weidmüller** | [`Weidmueller_all.csv`](data-english/Terminals/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, beige/blue/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
+| **Weidmüller** | [`Weidmueller_all.csv`](data-english/Terminals/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, beige/blue/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35), `MultiCard_und_THM_Markierer` (32: DEK/WS/ESG/SM/SF/TM-I MultiCard & THM MT30X/WO/EL/GEW thermal transfer printer markers) |
 | **Wieland** | [`Wieland_all.csv`](data-english/Terminals/Wieland/Wieland_all.csv) | `selos_WTPN_PushIn_Klemmen` (147: WTPN 1.5–6 push-in terminal blocks – feed-through, PE, multi-level, fuse, knife & cutting clamp, sensor, motor connection terminals, 0.5–76 A, 24–1000 V), `selos_WTN_Schraub_Klemmen` (203: WTN screw terminal blocks – feed-through, PE, multi-level, fuse, disconnect, plug-in & initiator terminals, 0.5–415 A), `Europa_Reihenklemmen` (74: Europa terminal strips 2–20-pole, 1.5 mm², 17.5–57 A, 400/500 V), `Sonderklemmen_WRTN_WST_WKIF_WAK` (55: WRTN high-current terminals 76–415 A, WST shield connection terminals, WKIF installation & neutral disconnect terminals, WAK serial terminals) |
 
 #### `data-english/KNX/` (295 items)
@@ -435,7 +435,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 9.070 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 9.102 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -638,7 +638,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **TechniSat Digital GmbH** | [`TechniSat_all.csv`](data-german/Kabel/TechniSat/TechniSat_all.csv) | `CoaxSat_Koaxialkabel` (2: CoaxSat 120-4.6 Klasse A+ 120 dB Koaxialkabel & F-Quick-Patchkabel) |
 | **Balluff** | [`Balluff_all.csv`](data-german/Kabel/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC Sensor-/Aktor-Leitungen M12/M8: Buchse gerade & gewinkelt 90 Grad, offenes Ende, M12–M12 & M12–M8 beidseitig, 0,6–5 m, 4 A) |
 
-#### `data-german/Klemmen/` (1.564 Artikel)
+#### `data-german/Klemmen/` (1.596 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/Klemmen/ABB/ABB_all.csv) | `Hauptleitungsabzweigklemmen_ZHK_ZKH` (Striebel & John ZKH5 25/16 mm² & ZHK355 35/25 mm² 5-polige Hauptleitungsabzweigklemmen) |
@@ -650,7 +650,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Rittal** | [`Rittal_all.csv`](data-german/Klemmen/Rittal/Rittal_all.csv) | `RiLine60_Sammelschienensystem` (72: RiLine60/RiLine Compact/RiLineX/Mini-PLS Sammelschienenhalter, E-Cu-Sammelschienen, Geräte- & Anschlussadapter, Bodenwannen & Abdeckprofile), `RiLine60_Leiteranschlussklemmen` (21: SV 3450–3459 Schraub- & Push-in-Leiteranschlussklemmen 0,5–185 mm² & SV 3460/3554–3563 Plattenklemmen) |
 | **Siemens** | [`Siemens_all.csv`](data-german/Klemmen/Siemens/Siemens_all.csv) | `ALPHA_FIX_8WH1_Schraubklemmen` (Schraub 2,5–16 mm², grau/blau/PE), `ALPHA_FIX_8WH2_Federzugklemmen` (Federzug 2,5–16 mm²), `ALPHA_FIX_8WH6_PushIn_Klemmen` (Push-in iPo 2,5–16 mm²) |
 | **Wago** | [`Wago_all.csv`](data-german/Klemmen/Wago/Wago_all.csv) | `TOPJOB_S_Durchgangsklemmen` (1–16 mm², grau/blau/PE), `TOPJOB_S_Installationsetagenklemmen` (2003/2005), `TOPJOB_S_Mehrstockklemmen` (2002), `TOPJOB_S_Trennklemmen` (2002–2016), `TOPJOB_S_Sicherungsklemmen` (2002/2006), `TOPJOB_S_Zubehoer` (Abschlussplatten, Kammbrücker, Endklammern), `COMPACT_221_2273_Verbindungsklemmen` (221 Hebelklemmen 4/6 mm² & Durchgangsverbinder, 2273 Dosenklemmen & Befestigungsadapter), `POWER_CAGE_CLAMP_285_Hochstromklemmen` (Serie 285 Hochstromklemmen 35/50/95/185 mm² grau/blau/PE, Brücker & Potentialabgriffe), `Reihenklemmen` (466), `Steckverbinder` (57), `Uebergabemodule_und_Systemverkabelung` (18), `Zubehoer` (18), `Bauteilmodule` (10) |
-| **Weidmüller** | [`Weidmueller_all.csv`](data-german/Klemmen/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, dunkelbeige/blau/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
+| **Weidmüller** | [`Weidmueller_all.csv`](data-german/Klemmen/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, dunkelbeige/blau/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35), `MultiCard_und_THM_Markierer` (32: DEK/WS/ESG/SM/SF/TM-I MultiCard & THM MT30X/WO/EL/GEW Thermotransfer-Druckermarkierer) |
 | **Wieland** | [`Wieland_all.csv`](data-german/Klemmen/Wieland/Wieland_all.csv) | `selos_WTPN_PushIn_Klemmen` (147: WTPN 1.5–6 Push-in-Reihenklemmen – Durchgangs-, Schutzleiter-, Mehrstock-, Sicherungs-, Messer- & Schneidklemm-, Sensor-, Motoranschlussklemmen, 0,5–76 A, 24–1000 V), `selos_WTN_Schraub_Klemmen` (203: WTN Schraub-Reihenklemmen – Durchgangs-, Schutzleiter-, Mehrstock-, Sicherungs-, Trenn-, Steck- & Initiatorklemmen, 0,5–415 A), `Europa_Reihenklemmen` (74: Europa-Reihenklemmen 2–20-polig, 1,5 mm², 17,5–57 A, 400/500 V), `Sonderklemmen_WRTN_WST_WKIF_WAK` (55: WRTN Hochstromklemmen 76–415 A, WST Schirmanschlussklemmen, WKIF Installations- & Neutralleiter-Trennklemmen, WAK Reihenklemmen) |
 
 #### `data-german/KNX/` (295 Artikel)

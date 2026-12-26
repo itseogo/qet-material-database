@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:45:14Z",
-  "commit": "2b39e1f",
+  "database_updated": "2026-12-26T16:47:01Z",
+  "commit": "3ac28ad",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "915d2099171b8d3d9ecd928fcf4449d042d52bb917ecf16f74176ae42e7629e3",
+  "all_sha256": "6ac89e5efa75a95d6734828fd7779c6b37d34d2aeb8a96081e534e9dd51f769a",
   "manufacturers": [
     {
       "id": "abb",
@@ -1136,9 +1136,9 @@
       "id": "weidmueller",
       "name": "Weidmüller",
       "file": "manufacturers_de/weidmueller.csv",
-      "items": 141,
+      "items": 173,
       "updated": "2026-12-26T03:56:28Z",
-      "sha256": "d18cd0f88b3b16135173af00c5e52c498377ceaa0a5981c63c8173b93770d365"
+      "sha256": "58c445b1231f3f6b89447a0d933d615f2ca325c58dd228a09fb585ff8a110064"
     },
     {
       "id": "weinzierl",
@@ -1161,7 +1161,7 @@
       "name": "Westermo",
       "file": "manufacturers_de/westermo.csv",
       "items": 36,
-      "updated": "2026-12-26T16:42:52Z",
+      "updated": "2026-12-26T16:47:01Z",
       "sha256": "b529586057261fe4e3d684e5f8657177bb3dfb9c6909ae0303a090e279d96b69"
     },
     {
