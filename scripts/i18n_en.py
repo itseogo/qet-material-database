@@ -374,6 +374,17 @@ FUNCTION_TO_EN: dict[str, str] = {
     "KNX-Modul": "KNX module",
     "BACnet-Gateway": "BACnet gateway",
     "Modbus-Gateway": "Modbus gateway",
+    "Türstation": "Door station",
+    "Video-Türsprechanlage": "Video door intercom system",
+    "Sprechanlagen-Netzgerät": "Intercom power supply",
+    "Wohntelefon": "Indoor intercom station",
+    "Video-Innenstation": "Video indoor station",
+    "IP-Türstation": "IP door station",
+    "IP-Kamera": "IP camera",
+    "Kamera-Zubehör": "Camera accessory",
+    "Split-Klimagerät Inneneinheit": "Split air conditioner indoor unit",
+    "Split-Klimagerät Außeneinheit": "Split air conditioner outdoor unit",
+    "Zubehör Klimagerät": "Air conditioner accessory",
 }
 
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions

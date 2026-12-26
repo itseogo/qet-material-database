@@ -1,0 +1,26 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+APC Back-UPS 350, 230 V, Batterie 12V, 7.0Ah;APC.BK350EI;APC;BK350EI;;;1;stk;AC-USV;;;BK350EI;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304016342
+APC Back-UPS 500, 230V, Batterie 12V, 7.0Ah;APC.BK500EI;APC;BK500EI;;;1;stk;AC-USV;;;BK500EI;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304016359
+APC Back-UPS 650, 230 V, Batterie 12V, 9.0Ah;APC.BK650EI;APC;BK650EI;;;1;stk;AC-USV;;;BK650EI;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304219781
+APC Power-Saving Back-UPS Pro 1500, 230 V, Schuko;APC.BR1500G-GR;APC;BR1500G-GR;;;1;stk;AC-USV;;;BR1500G-GR;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304286875
+APC Back-UPS Pro, 1600 VA/960 W, Tower, 230 V, 8x IEC C13- Ausgänge, Sinuswelle, AVR, USB-Anschlüsse Typ A + C, LCD, austauschbare Batterie;APC.BR1600SI;APC;BR1600SI;;;1;stk;AC-USV;;;BR1600SI;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304346920
+APC BR24BPG Externer Batteriesatz APC-Back-UPS Pro (für die Modelle 1500 VA Back-UPS Pro);APC.BR24BPG;APC;BR24BPG;;;1;stk;USV-Batteriemodul;;;BR24BPG;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304268789
+APC Back-UPS 1200 VA, 230 V, AVR, 4 Schuko Ausgänge;APC.BX1200MI-GR;APC;BX1200MI-GR;;;1;stk;AC-USV;;;BX1200MI-GR;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304410867
+APC Back-UPS 1600VA, 230V, Tower, AVR, 6 IEC C13 Ausgänge;APC.BX1600MI;APC;BX1600MI;;;1;stk;AC-USV;;;BX1600MI;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304410829
+APC Back-UPS 500VA, 230V, AVR, IEC Ausgänge;APC.BX500MI;APC;BX500MI;;;1;stk;AC-USV;;;BX500MI;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304435648
+APC Back-UPS 750 VA, 230 V, AVR, 4 Schuko Ausgänge;APC.BX750MI-GR;APC;BX750MI-GR;;;1;stk;AC-USV;;;BX750MI-GR;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304410843
+APC Back-UPS 950 VA, 230 V, Tower, AVR, 6 IEC C13 Ausgänge;APC.BX950MI;APC;BX950MI;;;1;stk;AC-USV;;;BX950MI;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304410805
+APC Back-UPS Connect 12V DC 36W, Lithium-Ionen, Mini-Netzwerk-USV zum Schutz von Internet-Routern, IP-Kameras und mehr;APC.CP12036LI;APC;CP12036LI;;;1;stk;DC-USV;;;CP12036LI;Spannungsquelle und Generator;12 V DC;;;;;;;;;;0731304632399
+APC Ersatzbatterie für Smart-UPS Line Interactive, 24V 7Ah Blei-Säure-Batterie, 2 Jahre Garantie Reparatur oder Ersatz;APC.RBC48;APC;RBC48;;;1;stk;USV-Batteriemodul;;;RBC48;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304221586
+APC Smart-UPS X, 750 VA, Rack/Tower LCD, 230 V, mit Netzwerkkarte;APC.SMX750INC;APC;SMX750INC;;;1;stk;AC-USV;;;SMX750INC;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304327745
+APC Smart-UPS SRT 2200 VA/3000 VA, Kit für festverdrahtete Ein- und Ausgänge;APC.SRT012;APC;SRT012;;;1;stk;AC-USV;;;SRT012;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304323983
+APC Smart-UPS Online Lithium-Ionen XBP 180V 2HE Rack/Tower;APC.SRTL180RM2UBP;APC;SRTL180RM2UBP;;;1;stk;AC-USV;;;SRTL180RM2UBP;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304437024
+APC Smart-UPS Ultra, 2200VA 230V 1HE, mit Lithium-Ionen-Batterie, mit SmartConnect;APC.SRTL2K2RM1UIC;APC;SRTL2K2RM1UIC;;;1;stk;AC-USV;;;SRTL2K2RM1UIC;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304573616
+APC Smart-UPS Ultra, 2200VA 230V 1HE, mit Lithium-Ionen-Batterie, mit integrierter Netzwerkmanagement-Karte;APC.SRTL2K2RM1UINC;APC;SRTL2K2RM1UINC;;;1;stk;AC-USV;;;SRTL2K2RM1UINC;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304573623
+APC Smart-UPS Ultra, 3000VA 230V 1HE, mit Lithium-Ionen-Batterie, mit SmartConnect;APC.SRTL3KRM1UIC;APC;SRTL3KRM1UIC;;;1;stk;AC-USV;;;SRTL3KRM1UIC;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304573555
+APC Smart-UPS Ultra, 3000VA 230V 1HE, mit Lithium-Ionen-Batterie, mit integrierter Netzwerkmanagement-Karte;APC.SRTL3KRM1UINC;APC;SRTL3KRM1UINC;;;1;stk;AC-USV;;;SRTL3KRM1UINC;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304573562
+APC Smart-UPS Ultra Lithium-Ionen-Batteriesatz 1HE;APC.SRTL50RMBP1U-LI;APC;SRTL50RMBP1U-LI;;;1;stk;USV-Batteriemodul;;;SRTL50RMBP1U-LI;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304414377
+APC Smart-UPS Ultra On-Line Lithium-Ionen, 5KVA/5KW, 2HE Rack/Tower, 230V;APC.SRTL5KRM2UI;APC;SRTL5KRM2UI;;;1;stk;AC-USV;;;SRTL5KRM2UI;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304435754
+APC Smart-UPS RT, 1000 VA, RM, 230 V;APC.SURT1000RMXLI;APC;SURT1000RMXLI;;;1;stk;AC-USV;;;SURT1000RMXLI;Spannungsquelle und Generator;230 V AC;;;;;;;;;;3606485318950
+APC Smart-UPS RT 3000 VA, 230 V Marine;APC.SURTD3000XLIM;APC;SURTD3000XLIM;;;1;stk;AC-USV;;;SURTD3000XLIM;Spannungsquelle und Generator;230 V AC;;;;;;;;;;0731304283546

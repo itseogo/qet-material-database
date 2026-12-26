@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T03:49:46Z",
-  "commit": "8aff5d5",
+  "database_updated": "2026-12-26T03:51:08Z",
+  "commit": "ad9adca",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "fab3cbc8ecb3db8590af2c7937a0d1a671f9137c7436549ae977d7fde99eb8c7",
+  "all_sha256": "72022b1026f1af652053b6e894fd9be7e84f29552b0a1aeb4bab1d69d00beb79",
   "manufacturers": [
     {
       "id": "abb",
@@ -45,6 +45,14 @@
       "sha256": "eb23512f180372666886e842166940c4d879c617fd497221639924fbf09f31ec"
     },
     {
+      "id": "apc",
+      "name": "APC",
+      "file": "manufacturers_de/apc.csv",
+      "items": 24,
+      "updated": "2026-12-26T03:51:08Z",
+      "sha256": "1f984b3e40070e734693f8f4af0e3c55eaadb65d1a5e0aae52e301f7705ad2b4"
+    },
+    {
       "id": "b_r",
       "name": "B&R",
       "file": "manufacturers_de/b_r.csv",
@@ -83,6 +91,14 @@
       "items": 41,
       "updated": "2026-12-26T00:49:30Z",
       "sha256": "ed9a43295311219fb33e37dd0441002d47d581f7f2c79acaada8fbfcc11c4287"
+    },
+    {
+      "id": "bosch",
+      "name": "Bosch",
+      "file": "manufacturers_de/bosch.csv",
+      "items": 24,
+      "updated": "2026-12-26T03:51:08Z",
+      "sha256": "36c701e75e77b9ad321ec63a28d9ec45025658171bc15d615b98c411473eae00"
     },
     {
       "id": "brainboxes",
@@ -321,7 +337,7 @@
       "name": "Gira",
       "file": "manufacturers_de/gira.csv",
       "items": 49,
-      "updated": "2026-12-26T00:49:30Z",
+      "updated": "2026-12-26T03:50:12Z",
       "sha256": "f03c404dad90b5f41b07aadb4671415b5f336264c98901c94bff72d14c8ee298"
     },
     {
@@ -337,7 +353,7 @@
       "name": "Hager",
       "file": "manufacturers_de/hager.csv",
       "items": 155,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T03:50:12Z",
       "sha256": "24695fe0257a02c009e5d7d1a34a2f09d072dcf40e649eda967bf4bc3b142d1c"
     },
     {
@@ -417,7 +433,7 @@
       "name": "Intesis",
       "file": "manufacturers_de/intesis.csv",
       "items": 22,
-      "updated": "2026-12-26T03:49:46Z",
+      "updated": "2026-12-26T03:50:12Z",
       "sha256": "176ac98b5a2914085f63a78deb96b18819f6ce633c5bce61175ba4fd7d99b091"
     },
     {
@@ -433,7 +449,7 @@
       "name": "Jung",
       "file": "manufacturers_de/jung.csv",
       "items": 60,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T03:50:12Z",
       "sha256": "f5a3d3e6ae3a38a6457d6b2b455d29609dcf6ccf8e64093b42ee3872b7dd7591"
     },
     {
@@ -565,6 +581,14 @@
       "sha256": "39dab171ecfe99935232a0bba467b9e63f211fe98201fc37cab2f2ba6253978f"
     },
     {
+      "id": "mobotix",
+      "name": "Mobotix",
+      "file": "manufacturers_de/mobotix.csv",
+      "items": 24,
+      "updated": "2026-12-26T03:51:08Z",
+      "sha256": "e5d1505d90becc2c881ed35841145cb88069b16aaa290003d2a73e32c459d38b"
+    },
+    {
       "id": "moxa",
       "name": "Moxa",
       "file": "manufacturers_de/moxa.csv",
@@ -685,6 +709,14 @@
       "sha256": "edba516291d0c737e5389600b3e4b940bf39376261357c105abedc2ce55953c3"
     },
     {
+      "id": "ritto",
+      "name": "Ritto",
+      "file": "manufacturers_de/ritto.csv",
+      "items": 30,
+      "updated": "2026-12-26T03:51:08Z",
+      "sha256": "efbd1af544444b412292e3bc10af56fa2da8b2bb840c52c259a81af5e062a051"
+    },
+    {
       "id": "rutenbeck",
       "name": "Rutenbeck",
       "file": "manufacturers_de/rutenbeck.csv",
@@ -741,11 +773,19 @@
       "sha256": "cdb47b1bcbd0d10f2a2d2aa09c56d977ce2ab14eb9740ff75dc91743d22ab07f"
     },
     {
+      "id": "siedle",
+      "name": "Siedle",
+      "file": "manufacturers_de/siedle.csv",
+      "items": 31,
+      "updated": "2026-12-26T03:51:08Z",
+      "sha256": "65b2985eb101aba9ada4391f5cec6af5f0992728bbfdeb96eac6792e3753f5d0"
+    },
+    {
       "id": "siemens",
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 1008,
-      "updated": "2026-12-24T05:35:11Z",
+      "updated": "2026-12-26T03:50:12Z",
       "sha256": "a05a498544612847e87f9251d01a03c9a009c0b05e7019a6a379dbd0be506074"
     },
     {
@@ -881,7 +921,7 @@
       "name": "Weinzierl",
       "file": "manufacturers_de/weinzierl.csv",
       "items": 16,
-      "updated": "2026-12-26T03:49:46Z",
+      "updated": "2026-12-26T03:50:12Z",
       "sha256": "d30ebfd5e5286edc955489e85d10f3a0690022d72947cd94cc86b9d6252d5dde"
     },
     {
