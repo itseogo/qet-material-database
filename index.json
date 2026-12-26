@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T00:09:49Z",
-  "commit": "736398f",
+  "database_updated": "2026-12-26T00:40:54Z",
+  "commit": "3082ef1",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "2b8f3d38719828640bead9f935cba113692aac7a2188358f3ec0a19accb169d0",
+  "all_sha256": "be262aa6c49a65eeab20b6385088b2f4c1812c9fa384034ae89ae1d464e58a85",
   "manufacturers": [
     {
       "id": "abb",
@@ -41,7 +41,7 @@
       "name": "Allen-Bradley",
       "file": "manufacturers/allen_bradley.csv",
       "items": 4,
-      "updated": "2026-12-26T00:09:49Z",
+      "updated": "2026-12-26T00:10:09Z",
       "sha256": "2faf4ffdfc69f82e8c0bc37ffa17ba2cee842b73daac153071af06f6d3aa7be2"
     },
     {
@@ -237,6 +237,14 @@
       "sha256": "83a572bbe77d0dd1dd3cd74513d8c028314ce94dac38ff5f049a50893775cef2"
     },
     {
+      "id": "gewiss",
+      "name": "GEWISS",
+      "file": "manufacturers/gewiss.csv",
+      "items": 122,
+      "updated": "2026-12-26T00:40:54Z",
+      "sha256": "26f92c3ceb012e200fe49273c9033696c421de76f1682804f0377fbad08accd8"
+    },
+    {
       "id": "gira",
       "name": "Gira",
       "file": "manufacturers/gira.csv",
@@ -389,6 +397,14 @@
       "sha256": "0c8a6833633b9000ad44b4538f273bb4e423c8da920bd8a5a32f8cbefa26b2ab"
     },
     {
+      "id": "maico_elektroapparate_fabrik_gmbh",
+      "name": "Maico Elektroapparate-Fabrik GmbH",
+      "file": "manufacturers/maico_elektroapparate_fabrik_gmbh.csv",
+      "items": 76,
+      "updated": "2026-12-26T00:40:54Z",
+      "sha256": "b03c0e218b1da67f78ba633137d2ebde35973fb102f2a6b36cc9500706931214"
+    },
+    {
       "id": "mdt",
       "name": "MDT",
       "file": "manufacturers/mdt.csv",
@@ -465,7 +481,7 @@
       "name": "Omron",
       "file": "manufacturers/omron.csv",
       "items": 3,
-      "updated": "2026-12-26T00:09:49Z",
+      "updated": "2026-12-26T00:10:09Z",
       "sha256": "0037c052d282a5456b41ee968acd5e09eea2d1b329f8d6a41e732044f62a5254"
     },
     {
@@ -505,7 +521,7 @@
       "name": "Pilz GmbH & Co. KG",
       "file": "manufacturers/pilz_gmbh_co_kg.csv",
       "items": 19,
-      "updated": "2026-12-23T16:53:34Z",
+      "updated": "2026-12-26T00:10:09Z",
       "sha256": "1962507d83684e7dcca8a6cd67babb07c96cd58c9dae8df4c8312ae235e86a7c"
     },
     {
@@ -585,7 +601,7 @@
       "name": "SEW-EURODRIVE",
       "file": "manufacturers/sew_eurodrive.csv",
       "items": 13,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T00:10:09Z",
       "sha256": "073761c4f3a2f9eee2b0494b9c250beb346cb8e93a60a93ef81ab30a0c98cd7e"
     },
     {

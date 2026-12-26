@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 6,370 items, English default):**
+> **Direct download – complete database (all 6,568 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (95 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (97 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -100,10 +100,11 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Siemens** | [`Siemens_all.csv`](data-english/Sensors_Switches_Pushbuttons/Siemens/Siemens_all.csv) | `SIRIUS_ACT_3SU1_Kunststoff` (22 mm plastic pushbuttons, E-STOP, selector/key switches, indicator lights, contact & LED modules, enclosures), `SIRIUS_ACT_3SU1_Komplettgeraete` (22 mm plastic & metal complete pushbuttons, illuminated pushbuttons, E-STOPs, indicator lights 24 V/230 V, buzzers & potentiometers), `DELTA_SENTRON_Steckdosen` (SENTRON `5TE6800/01/03` DIN-rail REG sockets, DELTA i-system `5UB1` flush sockets & DELTA fläche `5UB4711` IP44) |
 | **STEGO** | [`STEGO_all.csv`](data-english/Sensors_Switches_Pushbuttons/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 NC, KTS 011 NO, ZR 011 twin thermostat, ETF 012 electronic hygrotherm) |
 
-#### `data-english/Plugs/` (153 items)
+#### `data-english/Plugs/` (184 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Bals** | [`Bals_all.csv`](data-english/Plugs/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A screw & QUICK-CONNECT) |
+| **GEWISS** | [`GEWISS_all.csv`](data-english/Plugs/GEWISS/GEWISS_all.csv) | `CEE_Stecker_Kupplungen_Steckdosen` (31: IEC 309 CEE plugs, couplers, wall & panel-mount sockets, appliance inlets 16–125 A IP44/IP67) |
 | **HARTING** | [`HARTING_all.csv`](data-english/Plugs/HARTING/HARTING_all.csv) | `Han_Industriesteckverbinder` (Han 3A–24B inserts 3+PE–24+PE, screw & crimp, bulkhead & hood housings, IP65/IP67) |
 | **Mennekes** | [`Mennekes_all.csv`](data-english/Plugs/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra screw / SafeCONTACT) |
 | **METZ CONNECT** | [`Metz_Connect_all.csv`](data-english/Plugs/Metz_Connect/Metz_Connect_all.csv) | `RJ45_Stecker_REG_Buchsen` (field-terminable Cat.6A RJ45 plugs, E-DAT/C6Amodul RJ45 jacks & REG/REGplus DIN-rail sockets) |
@@ -180,12 +181,13 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Theben** | [`Theben_all.csv`](data-english/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec coupler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Zennio** | [`Zennio_all.csv`](data-english/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
 
-#### `data-english/Climate_Control/` (93 items)
+#### `data-english/Climate_Control/` (169 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ELMEKO** | [`ELMEKO_all.csv`](data-english/Climate_Control/ELMEKO/ELMEKO_all.csv) | `LV_Filterluefter_PK_Kuehlgeraete` (PK 50/100 Peltier cooling units 24 V DC, LV 100–410 filter fans & GV 100–400 exhaust filters) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-english/Climate_Control/Fuhrmeister/Fuhrmeister_all.csv) | `FC-IND_Filterluefter` (Series D FC-IND filter fans 230 V AC / 24 V DC & exhaust filters F112–F325 IP54) |
 | **Helios** | [`Helios_all.csv`](data-english/Climate_Control/Helios/Helios_all.csv) | `Kleinraumventilatoren_MiniVent_M1` (16: MiniVent M1/100, M1/120, M1/150 two-stage small room fans incl. F, N/C, P and black variants, 9/5–4.5/8 W, 90–260 m³/h, IP45), `Kleinraumventilatoren_Wand_Decke_Fenster` (10: GX 225/300, GX EC 150, HR 90 KE/KEZ, HV 200/4 R, HV 250/4 R, HVR 150/2 E/RE, HVR 150/4 E, 30–125 W, 95–1650 m³/h, IP44–IP54), `Rohreinschubventilatoren` (4: REW 90 K, REW 150/2, REW 200/2, REW 200/4), `Aussenwandventilatoren` (4: AV 100/125/150/200), `Deckenventilatoren` (4: DVW 90/140, DVAM 130, DVAW 130), `Heizluefter` (4: STH 3/5/9 T/15 T fan heaters 3–15 kW, 230/400 V AC) |
+| **Maico** | [`Maico_all.csv`](data-english/Climate_Control/Maico/Maico_all.csv) | `Kleinraumventilatoren_ECA_ipro_piano` (29: ECA 100/150 ipro, ECA piano & AKE 100/150 small room fans), `Einbau_und_Aufputzventilatoren_ER` (31: ER 60/100 fan inserts & ER-AP/APB 60/100 surface-mount fans), `Radial_Rohrventilatoren_ERR` (16: ERR AC & EC centrifugal duct fans DN 100–315) |
 | **Rittal** | [`Rittal_all.csv`](data-english/Climate_Control/Rittal/Rittal_all.csv) | `TopTherm_Filterluefter` (SK 3237.100–3244.100 filter fans & SK 3237.200–3243.200 exhaust filters), `Blue_e_Plus_Kuehlgeraete` (SK 3185–3189 Blue e+ wall-mounted cooling units 1.6–5.5 kW) |
 | **STEGO** | [`STEGO_all.csv`](data-english/Climate_Control/STEGO/STEGO_all.csv) | `FPI_018_Filterluefter` (FPI 018 Filter Fan Plus sizes 1–5 230 V AC & FPI 118 exhaust filters sizes 1–5) |
 
@@ -224,13 +226,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](data-english/Measuring_Instruments/Wago/Wago_all.csv) | `WAGO_855_Stromwandler` (Series 855-305/301 plug-on & 855-4001 split-core current transformers 100–600 A), `WAGO_879_Energiezaehler` (Series 879-3000/3020/3040/3001/3021 MID/METAS direct & CT energy meters Modbus/M-Bus), `Energiemesstechnik` (3) |
 | **ZIEHL** | [`Ziehl_all.csv`](data-english/Measuring_Instruments/Ziehl/Ziehl_all.csv) | `Ziehl_STWA_Stromwandler` (STWA1/1H/1AH/2AH current transformers) |
 
-#### `data-english/Mechanics/` (309 items)
+#### `data-english/Mechanics/` (316 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/Mechanics/ABB/ABB_all.csv) | `UK600_Kleinverteiler` (Striebel & John UK612E3–UK660E3 flush-mount 12–60 mod.), `ComfortLine_A_Zaehlerschraenke` (A17–A47 1100 mm & A29–A49 1400 mm IP44) |
 | **ABN** | [`ABN_all.csv`](data-english/Mechanics/ABN/ABN_all.csv) | `Amigo_Kleinverteiler` (A12UP–A48UP flush-mount & A12A–A48A surface-mount 12–48 mod.), `S-Serie_Zaehlerschraenke` (S27–S47 1100 mm & S29–S49 1400 mm IP43) |
 | **Eaton** | [`Eaton_all.csv`](data-english/Mechanics/Eaton/Eaton_all.csv) | `CI-K_Isolierstoffgehaeuse` (CI-K1 to CI-K4 IP65 insulated terminal boxes with DIN rail `-TS` or mounting plate `-M`) |
 | **f-tronic** | [`f_tronic_all.csv`](data-english/Mechanics/f_tronic/f_tronic_all.csv) | `Kleinverteiler_AP_VISION` (VISION12+2–VISION60+10 surface-mount 1–5 rows 14–70 mod. 400 V/63 A, plus VISION-K communication boards), `Kleinverteiler_Jumbo_UP_HW` (Jumbo UPV/HWV/Jumbo/Twin flush-mount, hollow-wall & combination boards 14–70 mod.), `Feuchtraumverteiler_NEPTUN_APV` (NEPTUN12–NEPTUN48 / `SQ` IP65 damp-proof boards & APV4/APV6), `Verteilerschraenke_VS` (VS1-6–VS5-9 1–5 fields 6–9 rows up to 540 mod. IP31/IP43), `Feldverteiler_FV` (FV1-4–FV4-6 surface-mount field distributors 1–4 fields 3–6 rows 165 mm deep), `Zaehlerschrank_Leergehaeuse_ZA` (ZA091–ZA145 meter cabinet empty enclosures 950–1400 mm IP31/IP43) |
+| **GEWISS** | [`GEWISS_all.csv`](data-english/Mechanics/GEWISS/GEWISS_all.csv) | `Kleinverteiler_GW40` (7: GW40 surface-mount & flush-mount small distribution boards 6–60 mod. IP40) |
 | **Hager** | [`Hager_all.csv`](data-english/Mechanics/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC flush-mount & VA12CN–VA48CN surface-mount), `mini_gamma_vector_Kleinverteiler` (mini gamma GD102N–GD110N 2–10 mod. IP30 & vector VE103L–VE312L 3–36 mod. IP65), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
 | **Hensel** | [`Hensel_all.csv`](data-english/Mechanics/Hensel/Hensel_all.csv) | `ENYCASE_DK_Kabelabzweigkaesten` (DK 0200–1600 G empty & DK 0202–1616 G with 5-pole terminals, 2.5–16 mm², IP66) |
 | **OBO Bettermann** | [`OBO_Bettermann_all.csv`](data-english/Mechanics/OBO_Bettermann/OBO_Bettermann_all.csv) | `T-Serie_Kabelabzweigkaesten` (T 40–T 350 junction boxes with plug-in seals, IP55/IP66) |
@@ -297,7 +300,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Theben** | [`Theben_all.csv`](data-english/Relays_Contactors/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` staircase timers, `TR 610`/`612 top3` & `SELEKTA 170 top3` digital/astro time switches) |
 | **Wago** | [`Wago_all.csv`](data-english/Relays_Contactors/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Series 788 2 CO & Series 858 4 CO, 24 V & 230 V, with & without manual override), `Relais_und_Optokopplermodule` (70) |
 
-#### `data-english/Protection_Devices/` (1,361 items)
+#### `data-english/Protection_Devices/` (1,445 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/Protection_Devices/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Type A 30/300 mA & DS201 RCBO), `Motorschutzschalter_MS132` (MS132-0.63 to MS132-32), `SLS-Schalter_S751` (S751/3 40 mm busbar & S751/3DR DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `Lastumschalter_OT` (OT16F4C–OT125F4C 4-pole manual change-over switches), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
@@ -306,6 +309,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Eaton** | [`Eaton_all.csv`](data-english/Protection_Devices/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 screw & Push-in, PKZM4 up to 65 A), `FI-LS_PXK`, `FI-Schalter_PXF`, `D02_Neozed_Lasttrennschalter_Sicherungen` (Z-SLS/CEK, D01/D02 fuse links & gauge pieces), `NH_Sicherungseinsaetze_Bussmann` (NH000–NH3 gG 16–630 A) |
 | **ESKA** | [`Eska_all.csv`](data-english/Protection_Devices/Eska/Eska_all.csv) | `NH_Sicherungseinsaetze_gG_gS` (NH00C gS 16–125 A 690 V AC 100 kA, NH1C gG 25–160 A 500 V AC 120 kA, 78×52×21 mm), `NH_Sicherungseinsaetze_gPV_DC` (NH0 gPV 750 V DC & NH01 gPV 1000 V DC, 32–160 A, 20 kA, size 0) |
 | **Finder** | [`Finder_all.csv`](data-english/Protection_Devices/Finder/Finder_all.csv) | `Ueberspannungsschutz_7P` (Series 7P Type 1+2, Type 2 1p/3p TN-S/TT/TN-C & Type 2+3 SPDs) |
+| **GEWISS** | [`GEWISS_all.csv`](data-english/Protection_Devices/GEWISS/GEWISS_all.csv) | `Leitungsschutzschalter_MT_MTC` (31: MT60/MTC60 6 kA & MT100 10 kA MCBs), `FI_und_FILS_Schalter` (48: SD/IDP RCCBs, MDC60/MDC100 RCBOs & ReStart Autotest Pro), `Lasttrennschalter_90AM` (5: 90AM switch-disconnectors 40–125 A & residual current relay) |
 | **Hager** | [`Hager_all.csv`](data-english/Protection_Devices/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `FI_FILS_CDS_CDA_ADS` (CDS/CDA/CFA Type A 30/300 mA & ADS/ADA RCBO), `SLS-Schalter_HTS_HTN` (HTS 40 mm busbar & HTN DIN rail, E25–E63), `Hauptschalter_Leistungsschalter_SBN_h3` (SH363N/SBN REG 32–125 A & h3 100–250 A), `NH_D02_Lasttrennschalter` (LT NH000–NH3, L71M/L73M & LD043/LD046 D02) |
 | **Legrand** | [`Legrand_all.csv`](data-english/Protection_Devices/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63), `FI_FILS_DX3` (DX3-ID Type A RCCB & DX3 RCBO) |
 | **Mersen** | [`Mersen_all.csv`](data-english/Protection_Devices/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1P/3P 63 A D02 fuse disconnectors, NEOZED D01/D02 gG 2–63 A & gauge pieces), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
@@ -348,7 +352,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 6.370 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 6.568 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -364,7 +368,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 95 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 97 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -457,10 +461,11 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Wago** | [`Wago_all.csv`](data-german/SPS/Wago/Wago_all.csv) | `WAGO_IO_750_PFC200` (PFC200 750-8212/8210, CC100 751-9301, 750-375 PN, DI/DO/AI/AO/RTD), `Industrial_Switches_852` (852-111/112 ECO, 852-1102 Gigabit, 852-1305 Managed), `IO_Systeme` (168), `Controller` (32), `Industrial_Switches` (10), `Edge_Devices` (4) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/SPS/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (26 Artikel: UC20-WL2000-AC, UR20 Feldbuskoppler PROFINET/CANopen/EtherCAT/EtherNet/IP/Modbus TCP/PROFIBUS DP, DI/DO/DIO/AI/AO/RTD/TC, FSoE Safe-DI, IO-Link, Energie-/Schrittmotormodule & UR20-PF-I/16AUX-FE/ES) |
 
-#### `data-german/Stecker/` (153 Artikel)
+#### `data-german/Stecker/` (184 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Bals** | [`Bals_all.csv`](data-german/Stecker/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A Schraub & QUICK-CONNECT) |
+| **GEWISS** | [`GEWISS_all.csv`](data-german/Stecker/GEWISS/GEWISS_all.csv) | `CEE_Stecker_Kupplungen_Steckdosen` (31: IEC 309 CEE-Stecker, Kupplungen, Wand-/Anbausteckdosen & Wandgerätestecker 16–125 A IP44/IP67) |
 | **HARTING** | [`HARTING_all.csv`](data-german/Stecker/HARTING/HARTING_all.csv) | `Han_Industriesteckverbinder` (Han 3A–24B Stift-/Buchseneinsätze 3+PE–24+PE, Schraub & Crimp, Anbau- & Tüllengehäuse, IP65/IP67) |
 | **Mennekes** | [`Mennekes_all.csv`](data-german/Stecker/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra Schraub / SafeCONTACT) |
 | **METZ CONNECT** | [`Metz_Connect_all.csv`](data-german/Stecker/Metz_Connect/Metz_Connect_all.csv) | `RJ45_Stecker_REG_Buchsen` (feldkonfektionierbare Cat.6A RJ45-Stecker, E-DAT/C6Amodul Buchsen & REG/REGplus Hutschienen-Buchsen) |
@@ -537,12 +542,13 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Theben** | [`Theben_all.csv`](data-german/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec Koppler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Zennio** | [`Zennio_all.csv`](data-german/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
 
-#### `data-german/Klimatisierung/` (93 Artikel)
+#### `data-german/Klimatisierung/` (169 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ELMEKO** | [`ELMEKO_all.csv`](data-german/Klimatisierung/ELMEKO/ELMEKO_all.csv) | `LV_Filterluefter_PK_Kuehlgeraete` (PK 50/100 Peltier-Kühlgeräte 24 V DC, LV 100–410 Filterlüfter & GV 100–400 Austrittsfilter) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-german/Klimatisierung/Fuhrmeister/Fuhrmeister_all.csv) | `FC-IND_Filterluefter` (Serie D FC-IND Filterlüfter 230 V AC / 24 V DC & Austrittsfilter F112–F325 IP54) |
 | **Helios** | [`Helios_all.csv`](data-german/Klimatisierung/Helios/Helios_all.csv) | `Kleinraumventilatoren_MiniVent_M1` (16: MiniVent M1/100, M1/120, M1/150 zweistufige Kleinraumventilatoren inkl. F-, N/C-, P- und black-Varianten, 9/5–4,5/8 W, 90–260 m³/h, IP45), `Kleinraumventilatoren_Wand_Decke_Fenster` (10: GX 225/300, GX EC 150, HR 90 KE/KEZ, HV 200/4 R, HV 250/4 R, HVR 150/2 E/RE, HVR 150/4 E, 30–125 W, 95–1650 m³/h, IP44–IP54), `Rohreinschubventilatoren` (4: REW 90 K, REW 150/2, REW 200/2, REW 200/4), `Aussenwandventilatoren` (4: AV 100/125/150/200), `Deckenventilatoren` (4: DVW 90/140, DVAM 130, DVAW 130), `Heizluefter` (4: STH 3/5/9 T/15 T Heizlüfter 3–15 kW, 230/400 V AC) |
+| **Maico** | [`Maico_all.csv`](data-german/Klimatisierung/Maico/Maico_all.csv) | `Kleinraumventilatoren_ECA_ipro_piano` (29: ECA 100/150 ipro, ECA piano & AKE 100/150 Kleinraumventilatoren), `Einbau_und_Aufputzventilatoren_ER` (31: ER 60/100 Ventilatoreinsätze & ER-AP/APB 60/100 Aufputzventilatoren), `Radial_Rohrventilatoren_ERR` (16: ERR AC & EC Radial-Rohrventilatoren DN 100–315) |
 | **Rittal** | [`Rittal_all.csv`](data-german/Klimatisierung/Rittal/Rittal_all.csv) | `TopTherm_Filterluefter` (SK 3237.100–3244.100 Filterlüfter & SK 3237.200–3243.200 Austrittsfilter), `Blue_e_Plus_Kuehlgeraete` (SK 3185–3189 Blue e+ Wandanbau-Kühlgeräte 1,6–5,5 kW) |
 | **STEGO** | [`STEGO_all.csv`](data-german/Klimatisierung/STEGO/STEGO_all.csv) | `FPI_018_Filterluefter` (FPI 018 Filterlüfter Plus Gr. 1–5 230 V AC & FPI 118 Austrittsfilter Gr. 1–5) |
 
@@ -565,13 +571,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **RZB** | [`RZB_all.csv`](data-german/Leuchte/RZB/RZB_all.csv) | `RZB_LED_Wand_Deckenleuchten` (Flat Polymero Kreis Slim Ø300–460 mm 3000K/4000K/DALI/HF, Sidelite ECO 300 & Less is more 21) |
 | **Schuch** | [`Schuch_all.csv`](data-german/Leuchte/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Baureihen 161 & 162 H50 Feuchtraum-LED-Wand-/Deckenleuchten 1,2/1,5 m IP65) |
 
-#### `data-german/Mechanik/` (309 Artikel)
+#### `data-german/Mechanik/` (316 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/Mechanik/ABB/ABB_all.csv) | `UK600_Kleinverteiler` (Striebel & John UK612E3–UK660E3 UP 12–60 PLE), `ComfortLine_A_Zaehlerschraenke` (A17–A47 1100 mm & A29–A49 1400 mm IP44) |
 | **ABN** | [`ABN_all.csv`](data-german/Mechanik/ABN/ABN_all.csv) | `Amigo_Kleinverteiler` (A12UP–A48UP UP & A12A–A48A AP 12–48 TE), `S-Serie_Zaehlerschraenke` (S27–S47 1100 mm & S29–S49 1400 mm IP43) |
 | **Eaton** | [`Eaton_all.csv`](data-german/Mechanik/Eaton/Eaton_all.csv) | `CI-K_Isolierstoffgehaeuse` (CI-K1 bis CI-K4 IP65 Isolierstoff-Klemmenkästen mit Tragschiene `-TS` oder Montageplatte `-M`) |
 | **f-tronic** | [`f_tronic_all.csv`](data-german/Mechanik/f_tronic/f_tronic_all.csv) | `Kleinverteiler_AP_VISION` (VISION12+2–VISION60+10 Aufputz 1–5-reihig 14–70 TE 400 V/63 A, dazu VISION-K Kommunikationsverteiler), `Kleinverteiler_Jumbo_UP_HW` (Jumbo UPV/HWV/Jumbo/Twin UP-, Hohlwand- & Kombiverteiler 14–70 TE), `Feuchtraumverteiler_NEPTUN_APV` (NEPTUN12–NEPTUN48 / `SQ` IP65 Feuchtraumverteiler & APV4/APV6), `Verteilerschraenke_VS` (VS1-6–VS5-9 1–5-feldrig 6–9-reihig bis 540 TE IP31/IP43), `Feldverteiler_FV` (FV1-4–FV4-6 AP-Feldverteiler 1–4-feldrig 3–6-reihig 165 mm tief), `Zaehlerschrank_Leergehaeuse_ZA` (ZA091–ZA145 Zählerschrank-Leergehäuse 950–1400 mm IP31/IP43) |
+| **GEWISS** | [`GEWISS_all.csv`](data-german/Mechanik/GEWISS/GEWISS_all.csv) | `Kleinverteiler_GW40` (7: GW40 Aufputz- & Unterputz-Kleinverteiler 6–60 TE IP40) |
 | **Hager** | [`Hager_all.csv`](data-german/Mechanik/Hager/Hager_all.csv) | `Volta_Kleinverteiler` (VU12NC–VU60NC UP & VA12CN–VA48CN AP), `mini_gamma_vector_Kleinverteiler` (mini gamma GD102N–GD110N 2–10 PLE IP30 & vector VE103L–VE312L 3–36 PLE IP65), `univers_Z_Zaehlerschraenke_ZB` (ZB31S–ZB35S 1100 mm & ZB51S–ZB55S 1400 mm IP44) |
 | **Hensel** | [`Hensel_all.csv`](data-german/Mechanik/Hensel/Hensel_all.csv) | `ENYCASE_DK_Kabelabzweigkaesten` (DK 0200–1600 G leer & DK 0202–1616 G 5-polig mit Klemmen, 2,5–16 mm², IP66) |
 | **OBO Bettermann** | [`OBO_Bettermann_all.csv`](data-german/Mechanik/OBO_Bettermann/OBO_Bettermann_all.csv) | `T-Serie_Kabelabzweigkaesten` (T 40–T 350 Kabelabzweigkästen mit Einsteckdichtungen, IP55/IP66) |
@@ -636,7 +643,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Theben** | [`Theben_all.csv`](data-german/Relais_Schuetze/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` Treppenlicht, `TR 610`/`612 top3` & `SELEKTA 170 top3` Digital-/Astro-Zeitschaltuhren) |
 | **Wago** | [`Wago_all.csv`](data-german/Relais_Schuetze/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Serie 788 2 Wechsler & Serie 858 4 Wechsler, 24 V & 230 V, mit & ohne Handbedienung), `Relais_und_Optokopplermodule` (70) |
 
-#### `data-german/Schutzeinrichtungen/` (1.361 Artikel)
+#### `data-german/Schutzeinrichtungen/` (1.445 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/Schutzeinrichtungen/ABB/ABB_all.csv) | `LS-Schalter_S200` (S201/S203, 6 kA), `FI_FILS_F200_DS201` (F202/F204 Typ A 30/300 mA & DS201 FI/LS), `Motorschutzschalter_MS132` (MS132-0.63 bis MS132-32), `SLS-Schalter_S751` (S751/3 40 mm Sammelschiene & S751/3DR Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SD200_E200_Tmax` (SD200/E200 REG 32–125 A & Tmax XT 100–250 A), `Lastumschalter_OT` (OT16F4C–OT125F4C 4-polige Hand-Lastumschalter), `D02_Neozed_Lasttrennschalter` (ILTS-E3D0 / ILTS-E3+N) |
@@ -645,6 +652,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Eaton** | [`Eaton_all.csv`](data-german/Schutzeinrichtungen/Eaton/Eaton_all.csv) | `LS-Schalter_PXL` (10 kA), `LS-Schalter_PL6` (6 kA), `Motorschutzschalter_PKZM` (PKZM0 Schraub & Push-in, PKZM4 bis 65 A), `FI-LS_PXK`, `FI-Schalter_PXF`, `D02_Neozed_Lasttrennschalter_Sicherungen` (Z-SLS/CEK, D01/D02 Einsätze & Passhülsen), `NH_Sicherungseinsaetze_Bussmann` (NH000–NH3 gG 16–630 A) |
 | **ESKA** | [`Eska_all.csv`](data-german/Schutzeinrichtungen/Eska/Eska_all.csv) | `NH_Sicherungseinsaetze_gG_gS` (NH00C gS 16–125 A 690 V AC 100 kA, NH1C gG 25–160 A 500 V AC 120 kA, 78×52×21 mm), `NH_Sicherungseinsaetze_gPV_DC` (NH0 gPV 750 V DC & NH01 gPV 1000 V DC, 32–160 A, 20 kA, Größe 0) |
 | **Finder** | [`Finder_all.csv`](data-german/Schutzeinrichtungen/Finder/Finder_all.csv) | `Ueberspannungsschutz_7P` (Serie 7P Typ 1+2, Typ 2 1p/3p TN-S/TT/TN-C & Typ 2+3 Ableiter) |
+| **GEWISS** | [`GEWISS_all.csv`](data-german/Schutzeinrichtungen/GEWISS/GEWISS_all.csv) | `Leitungsschutzschalter_MT_MTC` (31: MT60/MTC60 6 kA & MT100 10 kA LS-Schalter), `FI_und_FILS_Schalter` (48: SD/IDP FI-Schalter, MDC60/MDC100 FI/LS & ReStart Autotest Pro), `Lasttrennschalter_90AM` (5: 90AM Lasttrennschalter 40–125 A & Fehlerstromrelais) |
 | **Hager** | [`Hager_all.csv`](data-german/Schutzeinrichtungen/Hager/Hager_all.csv) | `LS-Schalter_MBS_MCS` (QuickConnect, 6 kA), `FI_FILS_CDS_CDA_ADS` (CDS/CDA/CFA Typ A 30/300 mA & ADS/ADA FI/LS), `SLS-Schalter_HTS_HTN` (HTS 40 mm Sammelschiene & HTN Hutschiene, E25–E63), `Hauptschalter_Leistungsschalter_SBN_h3` (SH363N/SBN REG 32–125 A & h3 100–250 A), `NH_D02_Lasttrennschalter` (LT NH000–NH3, L71M/L73M & LD043/LD046 D02) |
 | **Legrand** | [`Legrand_all.csv`](data-german/Schutzeinrichtungen/Legrand/Legrand_all.csv) | `LS-Schalter_TX3` (TX3 6 kA & DX3 C63), `FI_FILS_DX3` (DX3-ID Typ A FI & DX3 FI/LS) |
 | **Mersen** | [`Mersen_all.csv`](data-german/Schutzeinrichtungen/Mersen/Mersen_all.csv) | `Linocur_D02_Sicherungen` (Linocur 1p/3p 63 A D02 Lasttrennschalter, NEOZED D01/D02 gG 2–63 A & Passhülsen), `NH_Sicherungseinsaetze_gG` (NH000–NH3 gG 16–630 A) |
