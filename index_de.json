@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:47:01Z",
-  "commit": "3ac28ad",
+  "database_updated": "2026-12-26T16:49:14Z",
+  "commit": "f3c99b6",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "6ac89e5efa75a95d6734828fd7779c6b37d34d2aeb8a96081e534e9dd51f769a",
+  "all_sha256": "641644626c032c6feac6c6d84e11e19cf21067a5ec8373cb6e03dd3860aaa859",
   "manufacturers": [
     {
       "id": "abb",
@@ -848,9 +848,9 @@
       "id": "rittal",
       "name": "Rittal",
       "file": "manufacturers_de/rittal.csv",
-      "items": 346,
+      "items": 385,
       "updated": "2026-12-26T03:35:19Z",
-      "sha256": "edba516291d0c737e5389600b3e4b940bf39376261357c105abedc2ce55953c3"
+      "sha256": "0fcf12aaaa8ee72fe4fbf3c005da4aac4f0ef2ca41f3a14f43e05855248cf2aa"
     },
     {
       "id": "ritto",
@@ -1137,7 +1137,7 @@
       "name": "Weidmüller",
       "file": "manufacturers_de/weidmueller.csv",
       "items": 173,
-      "updated": "2026-12-26T03:56:28Z",
+      "updated": "2026-12-26T16:49:14Z",
       "sha256": "58c445b1231f3f6b89447a0d933d615f2ca325c58dd228a09fb585ff8a110064"
     },
     {
