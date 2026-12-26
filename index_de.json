@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T00:44:29Z",
-  "commit": "0e38e71",
+  "database_updated": "2026-12-26T00:48:59Z",
+  "commit": "d8ae06c",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "e9dbf0451d15f5119876b5281351153dca96f27c035d48d4eeb25cd2ba4fd224",
+  "all_sha256": "0a28edbd7237e76c34e686f232c4e6e9993cd5ee5efcb818a0132c7631e91d4e",
   "manufacturers": [
     {
       "id": "abb",
@@ -77,6 +77,14 @@
       "sha256": "bca6aa1410054f4087f4a7f414f40650614cf92709cadc01e136333d4c1a501a"
     },
     {
+      "id": "berker",
+      "name": "Berker",
+      "file": "manufacturers_de/berker.csv",
+      "items": 41,
+      "updated": "2026-12-26T00:48:59Z",
+      "sha256": "ed9a43295311219fb33e37dd0441002d47d581f7f2c79acaada8fbfcc11c4287"
+    },
+    {
       "id": "brainboxes",
       "name": "Brainboxes",
       "file": "manufacturers_de/brainboxes.csv",
@@ -88,9 +96,9 @@
       "id": "busch_jaeger",
       "name": "Busch-Jaeger",
       "file": "manufacturers_de/busch_jaeger.csv",
-      "items": 5,
+      "items": 30,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "df818403fe3a6ef459c6f4b7140856ec895280f8bf636846882f49063d081ea4"
+      "sha256": "3d145aa494b2e2c9d389eac43ecc1e2edf135d493286ca448bf7f0bb5862fe17"
     },
     {
       "id": "byd",
@@ -145,7 +153,7 @@
       "name": "E. Dold & Söhne GmbH & Co. KG",
       "file": "manufacturers_de/e_dold_soehne_gmbh_co_kg.csv",
       "items": 39,
-      "updated": "2026-12-26T00:44:29Z",
+      "updated": "2026-12-26T00:46:33Z",
       "sha256": "d1b569780279f78790a332e68075ff03567e2ad156387c84f49d46c02a31ec31"
     },
     {
@@ -201,7 +209,7 @@
       "name": "EUCHNER GmbH + Co. KG",
       "file": "manufacturers_de/euchner_gmbh_co_kg.csv",
       "items": 84,
-      "updated": "2026-12-26T00:44:29Z",
+      "updated": "2026-12-26T00:46:33Z",
       "sha256": "45986c23574c1052c3d681f68c6614707eb4e997fa5437d736dd7aa323779681"
     },
     {
@@ -264,9 +272,9 @@
       "id": "gira",
       "name": "Gira",
       "file": "manufacturers_de/gira.csv",
-      "items": 6,
+      "items": 19,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "c02ee7551568c9656e7806d83c88a463f13520df85f7b208662e2e0e2355406d"
+      "sha256": "48ecc68408fe2761a88293f70a9560fd72f7ab55d3cc126d480d3cedc8d86bca"
     },
     {
       "id": "go_e",
@@ -369,7 +377,7 @@
       "name": "K.A. Schmersal GmbH & Co. KG",
       "file": "manufacturers_de/k_a_schmersal_gmbh_co_kg.csv",
       "items": 65,
-      "updated": "2026-12-26T00:44:29Z",
+      "updated": "2026-12-26T00:46:33Z",
       "sha256": "216e2bcb77353c6fb5d5baeca479532fee767c3ccdb788afd584e7a50036c61a"
     },
     {
@@ -459,6 +467,14 @@
       "items": 37,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "7d425bd9b7405b384211f793ef7748778fc5cb680323fd253188267ac46ff1d4"
+    },
+    {
+      "id": "merten",
+      "name": "Merten",
+      "file": "manufacturers_de/merten.csv",
+      "items": 6,
+      "updated": "2026-12-26T00:48:59Z",
+      "sha256": "2fe3b6a2349eaee0aef022067ff1d3880ef33a9badb6092242e254d1d644aaa5"
     },
     {
       "id": "metz_connect",
@@ -657,7 +673,7 @@
       "name": "Socomec",
       "file": "manufacturers_de/socomec.csv",
       "items": 51,
-      "updated": "2026-12-26T00:44:29Z",
+      "updated": "2026-12-26T00:46:33Z",
       "sha256": "d36727a164ee67ee36bc0f0c37d16e0af7bb75c34d6addd7496928fddbb0ab00"
     },
     {

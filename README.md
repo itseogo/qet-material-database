@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 6,807 items, English default):**
+> **Direct download – complete database (all 6,892 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (101 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (103 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -88,14 +88,18 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Tinkerforge** | [`Tinkerforge_all.csv`](data-english/E_Mobility/Tinkerforge/Tinkerforge_all.csv) | `WARP3_Charger_Wallbox` (WARP3 Charger Smart & Pro 11/22 kW 5 m / 7.5 m Type 2 cable MID/RFID) |
 | **VW / Elli** | [`VW_Elli_all.csv`](data-english/E_Mobility/VW_Elli/VW_Elli_all.csv) | `ID_Charger_Elli_Wallbox` (ID. Charger Connect 2 & Pro 2 11/22 kW 4.5 m / 7.5 m Type 2 cable MID/LTE) |
 
-#### `data-english/Sensors_Switches_Pushbuttons/` (769 items)
+#### `data-english/Sensors_Switches_Pushbuttons/` (854 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
+| **Berker** | [`Berker_all.csv`](data-english/Sensors_Switches_Pushbuttons/Berker/Berker_all.csv) | `S1_und_W1_IP55` (41: Berker S.1/B.3/B.7 flush-mount & W.1 IP55 surface-mount switches, pushbuttons & SCHUKO sockets) |
+| **Busch-Jaeger** | [`Busch-Jaeger_all.csv`](data-english/Sensors_Switches_Pushbuttons/Busch-Jaeger/Busch-Jaeger_all.csv) | `Schalter_Steckdosen_UP_Ocean_IP44` (25: 2000/6 US, 20 EUC flush-mount & Ocean IP44 surface-mount switches & SCHUKO sockets) |
 | **EUCHNER** | [`Euchner_all.csv`](data-english/Sensors_Switches_Pushbuttons/Euchner/Euchner_all.csv) | `Sicherheitsschalter_NZ_TZ_CES_MGB` (84: NZ1/TZ1/CES/MGB safety switches & position switches) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-english/Sensors_Switches_Pushbuttons/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET NC/NO/CO & twin thermostats for enclosures) |
+| **Gira** | [`Gira_all.csv`](data-english/Sensors_Switches_Pushbuttons/Gira/Gira_all.csv) | `System_55_und_Aufputz_IP44` (13: System 55 flush-mount & WG IP44 surface-mount switches & SCHUKO sockets) |
 | **Indexa** | [`Indexa_all.csv`](data-english/Sensors_Switches_Pushbuttons/Indexa/Indexa_all.csv) | `Rauchwarnmelder` (RA260 9 V block, RA170Q/RA290Q 10-year lithium battery, RA702LB 230 V AC + 9 V lithium, RA360F radio smoke alarm 868 MHz, SD283ST combined smoke/heat detector, I-NB380F-S4R, 500IDO, 500IDO/R & CHOR-E EN 54-7 detectors, Ø 98–126 mm) |
 | **Jung** | [`Jung_all.csv`](data-english/Sensors_Switches_Pushbuttons/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (surface-mount IP44 switches & sockets), `A-Serie_Unterputz` (flush-mount inserts `505 U`–`539 VU`, `A 1520 WW`, rockers & frames) |
 | **Leuze** | [`Leuze_all.csv`](data-english/Sensors_Switches_Pushbuttons/Leuze/Leuze_all.csv) | `Induktive_Sensoren` (360: IS 203/204/205/206/208/212/218/230/232/240/244/255/288 & IS D08/D12/D18/D30 cylindrical Ø3–30 mm and cubic inductive sensors, Sn 1–40 mm, PNP/NPN/2× PNP/relay, NO/NC/antivalent, cable, M8/M12 connector or terminal, IP67/IP68), `Kapazitive_Sensoren` (135: LCS-1 & LCS-2 cylindrical Ø12–30 mm and cubic capacitive sensors, Sn 1–30 mm, PNP/NPN/push-pull, NO/NC (programmable), cable or M8/M12 connector, IP65/IP67) |
+| **Merten** | [`Merten_all.csv`](data-english/Sensors_Switches_Pushbuttons/Merten/Merten_all.csv) | `System_M_und_Aquastar_IP44` (6: Aquastar IP44 surface-mount switches, SCHUKO sockets & combinations) |
 | **Pilz** | [`Pilz_all.csv`](data-english/Sensors_Switches_Pushbuttons/Pilz/Pilz_all.csv) | `Sicherheitsschalter_PSEN` (PSEN cs3.1/3.1p RFID coded safety switches IP6K9K, PSEN 1.1p-20 & ma1.1p-10 magnetic safety switches 24 V DC, PSEN ml b 1.1 safety door system IP67, PSEN ix1 interface) |
 | **Rittal** | [`Rittal_all.csv`](data-english/Sensors_Switches_Pushbuttons/Rittal/Rittal_all.csv) | `SK_Thermostate_Hygrostate` (SK 3110.000 thermostat, SK 3118.000 hygrostat, SK 3114.200 digital temperature controller) |
 | **Schmersal** | [`Schmersal_all.csv`](data-english/Sensors_Switches_Pushbuttons/Schmersal/Schmersal_all.csv) | `Sicherheitsschalter_AZ_AZM_BNS` (41: AZ 15/16 & BNS safety switches, AZM 161 safety interlocks) |
@@ -358,7 +362,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 6.807 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 6.892 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -374,7 +378,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 101 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 103 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -437,14 +441,18 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Tinkerforge** | [`Tinkerforge_all.csv`](data-german/Elektromobilitaet/Tinkerforge/Tinkerforge_all.csv) | `WARP3_Charger_Wallbox` (WARP3 Charger Smart & Pro 11/22 kW 5 m / 7,5 m Typ 2 Kabel MID/RFID) |
 | **VW / Elli** | [`VW_Elli_all.csv`](data-german/Elektromobilitaet/VW_Elli/VW_Elli_all.csv) | `ID_Charger_Elli_Wallbox` (ID. Charger Connect 2 & Pro 2 11/22 kW 4,5 m / 7,5 m Typ 2 Kabel MID/LTE) |
 
-#### `data-german/Sensorik_Schalter_Taster/` (769 Artikel)
+#### `data-german/Sensorik_Schalter_Taster/` (854 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
+| **Berker** | [`Berker_all.csv`](data-german/Sensorik_Schalter_Taster/Berker/Berker_all.csv) | `S1_und_W1_IP55` (41: Berker S.1/B.3/B.7 UP & W.1 IP55 Aufputz Schalter, Taster & SCHUKO-Steckdosen) |
+| **Busch-Jaeger** | [`Busch-Jaeger_all.csv`](data-german/Sensorik_Schalter_Taster/Busch-Jaeger/Busch-Jaeger_all.csv) | `Schalter_Steckdosen_UP_Ocean_IP44` (25: 2000/6 US, 20 EUC UP & Ocean IP44 Aufputz Schalter & SCHUKO-Steckdosen) |
 | **EUCHNER** | [`Euchner_all.csv`](data-german/Sensorik_Schalter_Taster/Euchner/Euchner_all.csv) | `Sicherheitsschalter_NZ_TZ_CES_MGB` (84: NZ1/TZ1/CES/MGB Sicherheits- & Positionsschalter) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-german/Sensorik_Schalter_Taster/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET Öffner/Schließer/Wechsler & Doppelthermostat für Schaltschränke) |
+| **Gira** | [`Gira_all.csv`](data-german/Sensorik_Schalter_Taster/Gira/Gira_all.csv) | `System_55_und_Aufputz_IP44` (13: System 55 UP & WG IP44 Aufputz Schalter & SCHUKO-Steckdosen) |
 | **Indexa** | [`Indexa_all.csv`](data-german/Sensorik_Schalter_Taster/Indexa/Indexa_all.csv) | `Rauchwarnmelder` (RA260 9-V-Block, RA170Q/RA290Q 10-Jahres-Lithiumbatterie, RA702LB 230 V AC + 9 V Lithium, RA360F Funkrauchmelder 868 MHz, SD283ST Rauch- und Hitzemelder, I-NB380F-S4R, 500IDO, 500IDO/R & CHOR-E EN-54-7-Melder, Ø 98–126 mm) |
 | **Jung** | [`Jung_all.csv`](data-german/Sensorik_Schalter_Taster/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (Aufputz-Feuchtraum IP44 Schalter & Steckdosen), `A-Serie_Unterputz` (UP-Einsätze `505 U`–`539 VU`, `A 1520 WW`, Wippen & Rahmen alpinweiß) |
 | **Leuze** | [`Leuze_all.csv`](data-german/Sensorik_Schalter_Taster/Leuze/Leuze_all.csv) | `Induktive_Sensoren` (360: IS 203/204/205/206/208/212/218/230/232/240/244/255/288 & IS D08/D12/D18/D30 induktive Zylinder- (Ø3–30 mm) und Quader-Sensoren, Sn 1–40 mm, PNP/NPN/2× PNP/Relais, Schließer/Öffner/antivalent, Kabel, M8-/M12-Stecker oder Klemme, IP67/IP68), `Kapazitive_Sensoren` (135: LCS-1 & LCS-2 kapazitive Zylinder- (Ø12–30 mm) und Quader-Sensoren, Sn 1–30 mm, PNP/NPN/Gegentakt, Öffner/Schließer (programmierbar), Kabel oder M8-/M12-Stecker, IP65/IP67) |
+| **Merten** | [`Merten_all.csv`](data-german/Sensorik_Schalter_Taster/Merten/Merten_all.csv) | `System_M_und_Aquastar_IP44` (6: Aquastar IP44 Aufputz Schalter, SCHUKO-Steckdosen & Kombinationen) |
 | **Pilz** | [`Pilz_all.csv`](data-german/Sensorik_Schalter_Taster/Pilz/Pilz_all.csv) | `Sicherheitsschalter_PSEN` (PSEN cs3.1/3.1p RFID-Sicherheitsschalter IP6K9K, PSEN 1.1p-20 & ma1.1p-10 magnetische Sicherheitsschalter 24 V DC, PSEN ml b 1.1 Schutztürsystem IP67, PSEN ix1 Interface) |
 | **Rittal** | [`Rittal_all.csv`](data-german/Sensorik_Schalter_Taster/Rittal/Rittal_all.csv) | `SK_Thermostate_Hygrostate` (SK 3110.000 Thermostat, SK 3118.000 Hygrostat, SK 3114.200 Digital-Temperaturregler) |
 | **Schmersal** | [`Schmersal_all.csv`](data-german/Sensorik_Schalter_Taster/Schmersal/Schmersal_all.csv) | `Sicherheitsschalter_AZ_AZM_BNS` (41: AZ 15/16 & BNS Sicherheitsschalter, AZM 161 Sicherheitszuhaltungen) |
