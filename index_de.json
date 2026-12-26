@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T17:01:29Z",
-  "commit": "aa4f062",
+  "database_updated": "2026-12-26T17:03:21Z",
+  "commit": "f8a425d",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "7f40b928172399b9b9ec2d67ce99b27892e74c484ee889d7cae4ff11d35e9e89",
+  "all_sha256": "168c614f45ab8a57b01607e775df15f99e3db89184a2f342078026422d171f75",
   "manufacturers": [
     {
       "id": "abb",
@@ -425,7 +425,7 @@
       "name": "Hager",
       "file": "manufacturers_de/hager.csv",
       "items": 341,
-      "updated": "2026-12-26T17:01:29Z",
+      "updated": "2026-12-26T17:03:21Z",
       "sha256": "ef8f81cc15493bcd01e5a21df8e5b0666207069043ff81387673702cfb51a8c1"
     },
     {
@@ -976,9 +976,9 @@
       "id": "striebel_john",
       "name": "Striebel & John",
       "file": "manufacturers_de/striebel_john.csv",
-      "items": 34,
+      "items": 55,
       "updated": "2026-12-26T03:56:28Z",
-      "sha256": "da32c04af91928da3d99da7b5fc28c83b17a20ef43b5d7d62546e44189aabc2e"
+      "sha256": "0beb83cb080784943d3124a40ae25996a4b0f613ed364c92bcf154ecc6a8cbe6"
     },
     {
       "id": "sungrow",
