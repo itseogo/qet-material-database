@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T17:03:21Z",
-  "commit": "f8a425d",
+  "database_updated": "2026-12-26T17:05:33Z",
+  "commit": "a858412",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "168c614f45ab8a57b01607e775df15f99e3db89184a2f342078026422d171f75",
+  "all_sha256": "6db06969fa387729d54f67a5dcda90c7bd78609e31360ee4bccef0ff350e3c3d",
   "manufacturers": [
     {
       "id": "abb",
@@ -976,9 +976,9 @@
       "id": "striebel_john",
       "name": "Striebel & John",
       "file": "manufacturers_de/striebel_john.csv",
-      "items": 55,
-      "updated": "2026-12-26T03:56:28Z",
-      "sha256": "0beb83cb080784943d3124a40ae25996a4b0f613ed364c92bcf154ecc6a8cbe6"
+      "items": 72,
+      "updated": "2026-12-26T17:05:33Z",
+      "sha256": "5ded3817d18229784f79c105424dc8645c229e4c7f8517ce6bb7d2dd6dfe1ca5"
     },
     {
       "id": "sungrow",
