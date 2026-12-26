@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T15:34:05Z",
-  "commit": "7a5f1a9",
+  "database_updated": "2026-12-26T16:20:25Z",
+  "commit": "e23df4b",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "a24f8e65ffae629f8cd49b54dd5597b441c968811dc226abcb5bcebca78501c5",
+  "all_sha256": "c661d7c8580115907fe7762b0dc37812f384056addf305acdf3ef2b55fe8d616",
   "manufacturers": [
     {
       "id": "abb",
@@ -161,7 +161,7 @@
       "name": "DEHN",
       "file": "manufacturers_de/dehn.csv",
       "items": 47,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T15:36:53Z",
       "sha256": "9e60d4468ec276fb3e1aaf8f548f205f4b0c0ecaacea03072b285507e4c2d6b6"
     },
     {
@@ -485,6 +485,14 @@
       "sha256": "5038362cc9193d29fe34498999069318b10d6dfe2bc38fa04a8bc1f34abc93a5"
     },
     {
+      "id": "jumo",
+      "name": "JUMO",
+      "file": "manufacturers_de/jumo.csv",
+      "items": 20,
+      "updated": "2026-12-26T16:20:25Z",
+      "sha256": "7048ad0da8cf22d90be78f2ec8b75a8fac2d40399234cea519b226c5fa869c12"
+    },
+    {
       "id": "jung",
       "name": "Jung",
       "file": "manufacturers_de/jung.csv",
@@ -721,7 +729,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 220,
-      "updated": "2026-12-26T03:56:28Z",
+      "updated": "2026-12-26T15:36:53Z",
       "sha256": "b18445d08972025817e34705f17f67308ebdcf326012f9cd50ac2f8f5a6abecd"
     },
     {
@@ -848,9 +856,9 @@
       "id": "siemens",
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
-      "items": 1063,
+      "items": 1086,
       "updated": "2026-12-26T04:26:19Z",
-      "sha256": "1be69e3616ac69cbf5464ce3e6f186d247b4ad4e4cbe0c050b493c4bdeec88f7"
+      "sha256": "b19d4b6beeb7de66d47ea7fc48cf8d897a129ce7f8882cfde5f78646fa37278c"
     },
     {
       "id": "sma",

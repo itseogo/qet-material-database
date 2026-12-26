@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T15:34:05Z",
-  "commit": "7a5f1a9",
+  "database_updated": "2026-12-26T16:20:25Z",
+  "commit": "e23df4b",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "3db5bec2857e5d6df3126733a20ca1f6e2c01bb6f11b71b8939986185416d287",
+  "all_sha256": "3df01c9cc3de3720157a325145473dad0e0ad34e6f9f8fdcb6796bf81dfa2fb6",
   "manufacturers": [
     {
       "id": "abb",
@@ -122,7 +122,7 @@
       "file": "manufacturers/busch_jaeger.csv",
       "items": 30,
       "updated": "2026-12-26T00:49:30Z",
-      "sha256": "60ec918803a96e884a8a37890906f9f330d9c0815ad50932a22011175235db6d"
+      "sha256": "da9986cd5f25690ab711f384e62c27176424ade12cbde67a9a6c62b4f7079d54"
     },
     {
       "id": "byd",
@@ -161,7 +161,7 @@
       "name": "DEHN",
       "file": "manufacturers/dehn.csv",
       "items": 47,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T15:36:53Z",
       "sha256": "4eb9af36c7c6d1be0ea97f9020cfdeff0f9fa5c5ff677ba7df61d64db27393c4"
     },
     {
@@ -386,7 +386,7 @@
       "file": "manufacturers/hager.csv",
       "items": 188,
       "updated": "2026-12-26T04:08:01Z",
-      "sha256": "f764d4dfa4d94c11f9a10aed2cdb55835789ea44294bf44fb1c5cafda4a396b6"
+      "sha256": "574bfce048308e6c72c1c0aea8025306feab4c135387020df91f81bd062f7383"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -485,12 +485,20 @@
       "sha256": "a68ac1fa31d05ec66f1173f6434f2d112f6aed9da1afe67ea35ee75e73d9bb29"
     },
     {
+      "id": "jumo",
+      "name": "JUMO",
+      "file": "manufacturers/jumo.csv",
+      "items": 20,
+      "updated": "2026-12-26T16:20:25Z",
+      "sha256": "3aa599734a173761d28f56e3db5ab01a7345f412186c9587c4e73514714bd3a0"
+    },
+    {
       "id": "jung",
       "name": "Jung",
       "file": "manufacturers/jung.csv",
       "items": 60,
       "updated": "2026-12-26T03:50:12Z",
-      "sha256": "b03e5d5008b30a3fc3c2c7722d20f839e80714f83445dcdde9371adbeeda1aaf"
+      "sha256": "677eba3f9e4780a12f65b16d4e5800516304362f2457fab44100ba67ae7af17e"
     },
     {
       "id": "k_a_schmersal_gmbh_co_kg",
@@ -690,7 +698,7 @@
       "file": "manufacturers/panasonic.csv",
       "items": 22,
       "updated": "2026-12-26T04:05:27Z",
-      "sha256": "3279b6f80555f66dd368f664aa253effd6e885306fe03785c6de5f23c0fb4b25"
+      "sha256": "7b05e1f6107835b2450dddfd4275042622a5639e2a9e4b58280f33c179f4f210"
     },
     {
       "id": "pce",
@@ -721,7 +729,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 220,
-      "updated": "2026-12-26T03:56:28Z",
+      "updated": "2026-12-26T15:36:53Z",
       "sha256": "0b1d4025e184a8c55ce71898b409152f53b5c8f2f7f62c340cc6e72293a3ee39"
     },
     {
@@ -848,9 +856,9 @@
       "id": "siemens",
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
-      "items": 1063,
+      "items": 1086,
       "updated": "2026-12-26T04:26:19Z",
-      "sha256": "088e02786bc2a589c0f122b7cd1495d53b2134e7f731408a4fbfd537f7f2ecf0"
+      "sha256": "7b3dda57338ad350bedf4932acba1ea51aa8a42eddea5693ddb89797837fbfce"
     },
     {
       "id": "sma",
@@ -962,7 +970,7 @@
       "file": "manufacturers/ubiquiti.csv",
       "items": 32,
       "updated": "2026-12-25T14:49:00Z",
-      "sha256": "9b2e6664b8db8fdf6d6f3a57b5e54c8c0157419f1a9a1020e825fb36fc7f2247"
+      "sha256": "d5dc5a595b318a10b90a9b9c18aec2e81c1d81afb29b004c2b8f49838df00614"
     },
     {
       "id": "vega",
@@ -1074,7 +1082,7 @@
       "file": "manufacturers/zennio.csv",
       "items": 15,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "2742c170015bd0d46d50bbd95075d4c7143b11eb3049d52655887d30b0badd9a"
+      "sha256": "07e6a2f6d04ca747f8c4b8b687919fcb742c772c3e3602ebe619293053163c32"
     },
     {
       "id": "ziehl",
@@ -1082,7 +1090,7 @@
       "file": "manufacturers/ziehl.csv",
       "items": 14,
       "updated": "2026-12-26T04:21:58Z",
-      "sha256": "a771866af485071c3ea4e8559e0d74a301536c506b9d9cbcc0541db918ef4f33"
+      "sha256": "694f0dfc3b4ef1be9523f1e61da5e9fe4c3e07228195368f65e6b0bff9579d45"
     }
   ]
 }

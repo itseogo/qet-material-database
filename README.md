@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,711 items, English default):**
+> **Direct download – complete database (all 8,754 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (135 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (136 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -190,7 +190,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/Terminals/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, beige/blue/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
 | **Wieland** | [`Wieland_all.csv`](data-english/Terminals/Wieland/Wieland_all.csv) | `selos_WTPN_PushIn_Klemmen` (147: WTPN 1.5–6 push-in terminal blocks – feed-through, PE, multi-level, fuse, knife & cutting clamp, sensor, motor connection terminals, 0.5–76 A, 24–1000 V), `selos_WTN_Schraub_Klemmen` (203: WTN screw terminal blocks – feed-through, PE, multi-level, fuse, disconnect, plug-in & initiator terminals, 0.5–415 A), `Europa_Reihenklemmen` (74: Europa terminal strips 2–20-pole, 1.5 mm², 17.5–57 A, 400/500 V), `Sonderklemmen_WRTN_WST_WKIF_WAK` (55: WRTN high-current terminals 76–415 A, WST shield connection terminals, WKIF installation & neutral disconnect terminals, WAK serial terminals) |
 
-#### `data-english/KNX/` (272 items)
+#### `data-english/KNX/` (295 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/KNX/ABB/ABB_all.csv) | `KNX_i-bus_REG` (SV/S 30.640.5.1, IPS/S 3.1.1, SA/S 8.16.2.2, JRA/S 4.230.5.1, UD/S 4.210.2.1) |
@@ -202,7 +202,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Jung** | [`Jung_all.csv`](data-english/KNX/Jung/Jung_all.csv) | `KNX_Jung_REG` (20640 REG, IPS/IPR 300 SREG, 2308.16 REGHM, 2504 REGHE, 3904 REGHE), `KNX_Jung_Aktoren_und_Tastsensoren` (31: switch/blind actuators, F40/F50 push-button sensors, presence detectors) |
 | **MDT** | [`MDT_all.csv`](data-english/KNX/MDT/MDT_all.csv) | `KNX_MDT_REG_UP` (STV-0640.02, SCN-IP000.03, AKI/AKS, JAL, AKD, AKH, BE-08000.02, BE-GT2TW.02; extended with AKK Kompakt & AKI Industrie & AKS Standard switch actuators 2–24-way 10/16 A, STC/STR/STV bus power supplies 160–1280 mA, SCN-IP100.03 IP router, SCN-LK001.03 line coupler, SCN-SAFE.01 safety module, SCN-USBR.02 USB interface, AIO 0-10 V analog actuators; plus older series AMI/AMS-xx16.02 & AZI-xx16.01 with current/active-power measurement and SCN-LOG1.02 logic module) |
 | **MEAN WELL** | [`MEAN_WELL_all.csv`](data-english/KNX/MEAN_WELL/MEAN_WELL_all.csv) | `KNX_MEAN_WELL_REG_LED` (12: KNX-20E-640/40E-1280 power supplies, KAA-8R/4R4V actuators, KSI-01U USB, KSR-01IP IP router, KSC-01L line coupler, KDA-64 DALI gateway, LCM-40/60KN & PWM-60/120KN KNX LED drivers) |
-| **Siemens** | [`Siemens_all.csv`](data-english/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02), `KNX_GAMMA_Aktoren_und_Gateways` (28: 5WG1 GAMMA instabus switch/blind/dimming actuators, power supplies & DALI gateway) |
+| **Siemens** | [`Siemens_all.csv`](data-english/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02), `KNX_GAMMA_Aktoren_und_Gateways` (28: 5WG1 GAMMA instabus switch/blind/dimming actuators, power supplies & DALI gateway), `KNX_Displays_und_Systemgeraete` (23: Touch Control TC5, UP 588/13, UP 227/11, QMX3.P34/P74, RDG200KN/RDF800KN displays & thermostats, UP 258 presence detectors, UP 285/287 pushbuttons, UP 117, N 140/146/152/262/554) |
 | **Theben** | [`Theben_all.csv`](data-english/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec coupler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Weinzierl** | [`Weinzierl_all.csv`](data-english/KNX/Weinzierl/Weinzierl_all.csv) | `KNX_Weinzierl_Schnittstellen_und_Gateways` (17: IP Interface 731/732/740.2, IP Router 751/752, IP BAOS 777, LineMaster 762/762.1, LineCoupler 650, Modbus 716/886, ENO 626, KNX IO 510/511 & USB 332) |
 | **Zennio** | [`Zennio_all.csv`](data-english/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
@@ -241,7 +241,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Schuch** | [`Schuch_all.csv`](data-english/Light/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Series 161 & 162 H50 damp-proof LED wall/ceiling luminaires 1.2/1.5 m IP65), `FOCO_LED_Strahler` (10: FOCO LED floodlights) |
 | **Steinel** | [`Steinel_all.csv`](data-english/Light/Steinel/Steinel_all.csv) | `XLED_und_LS_LED_Strahler` (22: XLED & LS 150/300 LED floodlights with & without sensor) |
 
-#### `data-english/Measuring_Instruments/` (190 items)
+#### `data-english/Measuring_Instruments/` (210 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Balluff** | [`Balluff_all.csv`](data-english/Measuring_Instruments/Balluff/Balluff_all.csv) | `Balluff_Induktive_Sensoren` (BES inductive sensors M8/M12/M18, flush & non-flush, Sn 1.5–20 mm, PNP/NPN NO/NC, M8/M12 connector or cable) |
@@ -249,6 +249,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **EMU Electronic** | [`EMU_all.csv`](data-english/Measuring_Instruments/EMU/EMU_all.csv) | `EMU_EMCT_Stromwandler` (EMCT 31 100/250/400/5 A current transformers) |
 | **ifm electronic** | [`ifm_all.csv`](data-english/Measuring_Instruments/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |
 | **Janitza** | [`Janitza_all.csv`](data-english/Measuring_Instruments/Janitza/Janitza_all.csv) | `Janitza_Stromwandler` (ASK/CTB plug-on & KUW1/2/4 split-core current transformers 100–600/5 A), `Janitza_UMG_Energiezaehler` (UMG 103-CBM, UMG 604E-PRO, UMG 96RM-E, UMG 96-PA/-MID+, UMG 96-PQ-L & UMG 801) |
+| **JUMO** | [`JUMO_all.csv`](data-english/Measuring_Instruments/JUMO/JUMO_all.csv) | `JUMO_Sensoren` (7: Pt100/Pt1000 RTD probes 902020/902150/902190/902006, dTRANS T100 & MIDAS/dTRANS p30 pressure transmitters), `JUMO_Regler_und_Auswertegeraete` (13: dTRON 316, diraTRON 132/116/108, iTRON 32, quantrol, DICON touch, safetyM STB/STW & dTRANS T05/T07/pH 02/CR 02 transmitters) |
 | **NZR** | [`NZR_all.csv`](data-english/Measuring_Instruments/NZR/NZR_all.csv) | `NZR_ENZR_Stromwandler` (ENZR 3010 MessEV calibrated 100/250/400/5 A current transformers) |
 | **Endress+Hauser** | [`Endress_Hauser_all.csv`](data-english/Measuring_Instruments/Endress_Hauser/Endress_Hauser_all.csv) | `Druck_Fuellstand_Cerabar_Micropilot` (Cerabar PMC21/PMP21/PMC51B/PMP51B pressure, Deltapilot FMB50, Waterpilot FMX21, Micropilot FMR10/10B/20/60B/62B radar), `Analyse_Sauerstoff_NH4_Liquiline` (Oxymax COS61D/51D/81E O2, ISEmax CAS40D & CA80AM NH4+, Liquiline CM442/444/448/442R/444R/CM82 transmitters) |
 | **Oppermann Regelgeräte** | [`Oppermann_all.csv`](data-english/Measuring_Instruments/Oppermann/Oppermann_all.csv) | `Oppermann_HLK_Sensoren_KRM` (PT1000 duct/strap-on/outdoor sensors & KRM-X duct smoke detectors) |
@@ -411,7 +412,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.711 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.754 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -427,7 +428,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 135 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 136 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -615,7 +616,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/Klemmen/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, dunkelbeige/blau/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35) |
 | **Wieland** | [`Wieland_all.csv`](data-german/Klemmen/Wieland/Wieland_all.csv) | `selos_WTPN_PushIn_Klemmen` (147: WTPN 1.5–6 Push-in-Reihenklemmen – Durchgangs-, Schutzleiter-, Mehrstock-, Sicherungs-, Messer- & Schneidklemm-, Sensor-, Motoranschlussklemmen, 0,5–76 A, 24–1000 V), `selos_WTN_Schraub_Klemmen` (203: WTN Schraub-Reihenklemmen – Durchgangs-, Schutzleiter-, Mehrstock-, Sicherungs-, Trenn-, Steck- & Initiatorklemmen, 0,5–415 A), `Europa_Reihenklemmen` (74: Europa-Reihenklemmen 2–20-polig, 1,5 mm², 17,5–57 A, 400/500 V), `Sonderklemmen_WRTN_WST_WKIF_WAK` (55: WRTN Hochstromklemmen 76–415 A, WST Schirmanschlussklemmen, WKIF Installations- & Neutralleiter-Trennklemmen, WAK Reihenklemmen) |
 
-#### `data-german/KNX/` (272 Artikel)
+#### `data-german/KNX/` (295 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/KNX/ABB/ABB_all.csv) | `KNX_i-bus_REG` (SV/S 30.640.5.1, IPS/S 3.1.1, SA/S 8.16.2.2, JRA/S 4.230.5.1, UD/S 4.210.2.1) |
@@ -627,7 +628,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Jung** | [`Jung_all.csv`](data-german/KNX/Jung/Jung_all.csv) | `KNX_Jung_REG` (20640 REG, IPS/IPR 300 SREG, 2308.16 REGHM, 2504 REGHE, 3904 REGHE), `KNX_Jung_Aktoren_und_Tastsensoren` (31: Schalt-/Jalousieaktoren, F40/F50 Tastsensoren, Präsenzmelder) |
 | **MDT** | [`MDT_all.csv`](data-german/KNX/MDT/MDT_all.csv) | `KNX_MDT_REG_UP` (STV-0640.02, SCN-IP000.03, AKI/AKS, JAL, AKD, AKH, BE-08000.02, BE-GT2TW.02; erweitert um AKK Kompakt & AKI Industrie & AKS Standard Schaltaktoren 2–24-fach 10/16 A, STC/STR/STV Busspannungsversorgungen 160–1280 mA, SCN-IP100.03 IP-Router, SCN-LK001.03 Linienkoppler, SCN-SAFE.01 Sicherheitsmodul, SCN-USBR.02 USB-Interface, AIO 0-10 V Analogaktoren; dazu Alt-Serien AMI/AMS-xx16.02 & AZI-xx16.01 mit Strom-/Wirkleistungsmessung und SCN-LOG1.02 Logikmodul) |
 | **MEAN WELL** | [`MEAN_WELL_all.csv`](data-german/KNX/MEAN_WELL/MEAN_WELL_all.csv) | `KNX_MEAN_WELL_REG_LED` (12: KNX-20E-640/40E-1280 Busspannungsversorgungen, KAA-8R/4R4V Aktoren, KSI-01U USB, KSR-01IP IP-Router, KSC-01L Linienkoppler, KDA-64 DALI-Gateway, LCM-40/60KN & PWM-60/120KN KNX-LED-Treiber) |
-| **Siemens** | [`Siemens_all.csv`](data-german/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02), `KNX_GAMMA_Aktoren_und_Gateways` (28: 5WG1 GAMMA instabus Schalt-/Jalousie-/Dimmaktoren, Spannungsversorgungen & DALI-Gateway) |
+| **Siemens** | [`Siemens_all.csv`](data-german/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02), `KNX_GAMMA_Aktoren_und_Gateways` (28: 5WG1 GAMMA instabus Schalt-/Jalousie-/Dimmaktoren, Spannungsversorgungen & DALI-Gateway), `KNX_Displays_und_Systemgeraete` (23: Touch Control TC5, UP 588/13, UP 227/11, QMX3.P34/P74, RDG200KN/RDF800KN Displays & Raumthermostate, UP 258 Präsenzmelder, UP 285/287 Taster, UP 117, N 140/146/152/262/554) |
 | **Theben** | [`Theben_all.csv`](data-german/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec Koppler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Weinzierl** | [`Weinzierl_all.csv`](data-german/KNX/Weinzierl/Weinzierl_all.csv) | `KNX_Weinzierl_Schnittstellen_und_Gateways` (17: IP Interface 731/732/740.2, IP Router 751/752, IP BAOS 777, LineMaster 762/762.1, LineCoupler 650, Modbus 716/886, ENO 626, KNX IO 510/511 & USB 332) |
 | **Zennio** | [`Zennio_all.csv`](data-german/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
@@ -686,7 +687,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Striebel & John** | [`Striebel_und_John_all.csv`](data-german/Mechanik/Striebel_und_John/Striebel_und_John_all.csv) | `TwinLine_ComfortLine_CombiLine` (34: TwinLine Schränke & Zubehör, ComfortLine Einspeise-/Zählerschränke & CombiLine-Module) |
 | **WISKA** | [`WISKA_all.csv`](data-german/Mechanik/WISKA/WISKA_all.csv) | `COMBI_Kabelabzweigkaesten` (COMBI 108–1210 LG Kabelabzweigkästen IP66/IP67) |
 
-#### `data-german/Messgeraete_Pruefeinrichtungen/` (190 Artikel)
+#### `data-german/Messgeraete_Pruefeinrichtungen/` (210 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Balluff** | [`Balluff_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Balluff/Balluff_all.csv) | `Balluff_Induktive_Sensoren` (BES induktive Sensoren M8/M12/M18, bündig & nicht bündig, Sn 1,5–20 mm, PNP/NPN Schließer/Öffner, M8/M12-Steckverbinder oder Kabel) |
@@ -694,6 +695,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **EMU Electronic** | [`EMU_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/EMU/EMU_all.csv) | `EMU_EMCT_Stromwandler` (EMCT 31 100/250/400/5 A Aufsteck-Stromwandler) |
 | **ifm electronic** | [`ifm_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |
 | **Janitza** | [`Janitza_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Janitza/Janitza_all.csv) | `Janitza_Stromwandler` (ASK/CTB Aufsteck- & KUW1/2/4 Kabelumbau-Stromwandler 100–600/5 A), `Janitza_UMG_Energiezaehler` (UMG 103-CBM, UMG 604E-PRO, UMG 96RM-E, UMG 96-PA/-MID+, UMG 96-PQ-L & UMG 801) |
+| **JUMO** | [`JUMO_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/JUMO/JUMO_all.csv) | `JUMO_Sensoren` (7: Pt100/Pt1000 Widerstandsthermometer 902020/902150/902190/902006, dTRANS T100 & MIDAS/dTRANS p30 Druckmessumformer), `JUMO_Regler_und_Auswertegeraete` (13: dTRON 316, diraTRON 132/116/108, iTRON 32, quantrol, DICON touch, safetyM STB/STW & dTRANS T05/T07/pH 02/CR 02 Messumformer) |
 | **NZR** | [`NZR_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/NZR/NZR_all.csv) | `NZR_ENZR_Stromwandler` (ENZR 3010 MessEV geeicht 100/250/400/5 A Aufsteck-Stromwandler) |
 | **Endress+Hauser** | [`Endress_Hauser_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Endress_Hauser/Endress_Hauser_all.csv) | `Druck_Fuellstand_Cerabar_Micropilot` (Cerabar PMC21/PMP21/PMC51B/PMP51B Druck, Deltapilot FMB50, Waterpilot FMX21, Micropilot FMR10/10B/20/60B/62B Radar), `Analyse_Sauerstoff_NH4_Liquiline` (Oxymax COS61D/51D/81E O2, ISEmax CAS40D & CA80AM NH4+, Liquiline CM442/444/448/442R/444R/CM82 Controller) |
 | **Oppermann Regelgeräte** | [`Oppermann_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Oppermann/Oppermann_all.csv) | `Oppermann_HLK_Sensoren_KRM` (PT1000 Kanal-/Anlege-/Außenfühler & KRM-X Kanalrauchmelder) |

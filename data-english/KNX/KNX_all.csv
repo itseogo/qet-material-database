@@ -8,7 +8,7 @@ ABB UD/S 4.210.2.1 KNX Universal-Dimming actuator 4-way 4x210W REG;ABB.2CKA00619
 Busch-Jaeger 6197/13-101 KNX Universal-Dimming actuator 4-way 4x315W REG;BJ.2CKA006197A0033;Busch-Jaeger;2CKA006197A0033;;;1;pcs;KNX dimming actuator;;;6197/13-101;KNX;230V AC;;;;144;90;64;;;;4011395163634
 Busch-Jaeger 6197/14 KNX Universal-Dimming actuator 6-way 6x315W REG;BJ.6197/14;Busch-Jaeger;6197/14;;;1;pcs;KNX dimming actuator;;;6197/14;KNX;230V AC;;;;216;90;64;;;;
 Busch-Jaeger 6197/15 KNX Universal-Dimming actuator 4-way 4x600W REG;BJ.6197/15;Busch-Jaeger;6197/15;;;1;pcs;KNX dimming actuator;;;6197/15;KNX;230V AC;;;;216;90;64;;;;
-Busch-Jaeger 6186/01 UP KNX Power supply and Busankoppler for ComfortPanel;BJ.2CKA006186A0022;Busch-Jaeger;2CKA006186A0022;;;1;pcs;KNX system device;;;6186/01 UP;KNX;230V AC;;;;71;71;40;;;;4011395158852
+Busch-Jaeger 6186/01 UP KNX Power supply and bus coupler for ComfortPanel;BJ.2CKA006186A0022;Busch-Jaeger;2CKA006186A0022;;;1;pcs;KNX system device;;;6186/01 UP;KNX;230V AC;;;;71;71;40;;;;4011395158852
 Busch-Jaeger 6320/38 Busch-triton KNX Bedienelement 3/6-way with IR UP;BJ.6320/38;Busch-Jaeger;6320/38;;;1;pcs;KNX pushbutton sensor;;;6320/38;KNX;30V DC;;;;90;155;25;;;;
 ESYLUX PD-C 360i/8 mini KNX recessed ceiling presence detector 360°, range ca. 8 m, KNX-Bus, fernbedienbar;ESYLUX.EP10426155;ESYLUX;EP10426155;;ESYLUX;1;pcs;KNX presence detector;;;PD-C 360i/8 mini KNX;KNX;30V DC;;;;33;60;33;;;;4015120426155
 ESYLUX PD-C 360i/8 KNX UP ceiling presence detector 360°, Unterputz, range ca. 8 m, KNX-Bus;ESYLUX.EP10427404;ESYLUX;EP10427404;;ESYLUX;1;pcs;KNX presence detector;;;PD-C 360i/8 KNX UP;KNX;30V DC;;;;108;62;108;;;;4015120427404
@@ -52,7 +52,7 @@ Gira 503800 KNX Switch actuator 16-way / Blind actuator 8-way Komfort 16A REG;GI
 Gira 217400 KNX Universal-Dimming actuator 4-way 4x250W REG;GIRA.217400;Gira;217400;;;1;pcs;KNX dimming actuator;;;217400;KNX;230V AC;;;;144;90;65;;;;4010337082224
 Hager TCC510S Einbau KNX presence detector 1 Kanal;HAG.TCC510S;Hager;TCC510S;;;1;pcs;KNX presence detector;;;TCC510S;KNX;30 V DC (KNX);;;;;;;;;;3250617579254
 Hager TCC520E presence detector KNX with Schaltausgang;HAG.TCC520E;Hager;TCC520E;;;1;pcs;KNX presence detector;;;TCC520E;KNX;30 V DC (KNX);;;;;;;;;;3250617579407
-Hager TCC521E Einbau KNX presence detector with DALI Ausgang and Konstantlichtregelung;HAG.TCC521E;Hager;TCC521E;;;1;pcs;KNX/DALI gateway;;;TCC521E;KNX;30 V DC (KNX);;;;;;;;;;3250617579414
+Hager TCC521E Einbau KNX presence detector with DALI Ausgang and constant light control;HAG.TCC521E;Hager;TCC521E;;;1;pcs;KNX/DALI gateway;;;TCC521E;KNX;30 V DC (KNX);;;;;;;;;;3250617579414
 Hager TRM692G Unterputz wireless KNX Blind actuator 1-way/Binary input 2-way 3A;HAG.TRM692G;Hager;TRM692G;;;1;pcs;KNX blind actuator;;;TRM692G;KNX;230 V AC;3 A;;;;;;;;;3250615989031
 Hager TXA111 Power supply KNX with 1 Ausgang and 1 Drossel, 320mA;HAG.TXA111;Hager;TXA111;;;1;pcs;KNX power supply;;;TXA111;KNX;230 V AC;;;;;;;;;;3250616049451
 Hager TXA114 KNX Power supply, 1-for Ausg. with Drossel 320mA and 1-for Ausg. 24VDC 640mA;HAG.TXA114;Hager;TXA114;;;1;pcs;KNX power supply;;;TXA114;KNX;230 V AC;;;;;;;;;;3250616048997
@@ -105,11 +105,11 @@ Jung 230241SR 23024 1NO R, KNX Switch actuator 24fach, KNX Blind actuator 12fach
 Jung 2304.16REGCHM 2304.16 REGCHM, KNX Switch actuator 4fach C-Last, REG, 4 mod.;JUNG.2304.16REGCHM;Jung;2304.16REGCHM;;;1;pcs;KNX switch actuator;;;2304.16REGCHM;KNX;230 V AC;;;;72;;;;;;4011377020962
 Jung 2304.16REGHM 2304.16 REGHM, KNX Switch actuator 4fach, REG, 4 mod.;JUNG.2304.16REGHM;Jung;2304.16REGHM;;;1;pcs;KNX switch actuator;;;2304.16REGHM;KNX;230 V AC;;;;72;;;;;;4011377020917
 Jung 2308.16REGCHM 2308.16 REGCHM, KNX Switch actuator 8fach C-Last, REG, 8 mod.;JUNG.2308.16REGCHM;Jung;2308.16REGCHM;;;1;pcs;KNX switch actuator;;;2308.16REGCHM;KNX;230 V AC;;;;144;;;;;;4011377020979
-Jung 3361-1MWW 3361-1 M WW, KNX presence detector Mini with Temperaturmessung, Universal, IP 44, 3,00 m, alpine white;JUNG.3361-1MWW;Jung;3361-1MWW;;;1;pcs;KNX presence detector;;;3361-1MWW;KNX;30 V DC (KNX);;;;;38;35;;;;4011377127548
+Jung 3361-1MWW 3361-1 M WW, KNX presence detector Mini with temperature measurement, Universal, IP 44, 3,00 m, alpine white;JUNG.3361-1MWW;Jung;3361-1MWW;;;1;pcs;KNX presence detector;;;3361-1MWW;KNX;30 V DC (KNX);;;;;38;35;;;;4011377127548
 Jung 3361MWW 3361 M WW, KNX presence detector Mini, Standard, IP 44, 3,00 m, Thermoplast, alpine white;JUNG.3361MWW;Jung;3361MWW;;;1;pcs;KNX presence detector;;;3361MWW;KNX;30 V DC (KNX);;;;;38;35;;;;4011377127531
 Jung 3361WW 3361 WW, KNX presence detector/Deckenwächter, Standard, 3,00 m, Thermoplast, alpine white;JUNG.3361WW;Jung;3361WW;;;1;pcs;KNX presence detector;;;3361WW;KNX;30 V DC (KNX);;;;;;;;;;4011377095328
-Jung 337001SDE 33700 1NO DE, KNX presence detector Mini with Temperaturmessung, Standard, Secure, IP 44, 3,00 m, dunkle Linse, black;JUNG.337001SDE;Jung;337001SDE;;;1;pcs;KNX presence detector;;;337001SDE;KNX;30 V DC (KNX);;;;;;38;;;;4011377336773
-Jung 337001SLE 33700 1NO LE, KNX presence detector Mini with Temperaturmessung, Standard, Secure, IP 44, 3,00 m, helle Linse, alpine white;JUNG.337001SLE;Jung;337001SLE;;;1;pcs;KNX presence detector;;;337001SLE;KNX;30 V DC (KNX);;;;;;38;;;;4011377336766
+Jung 337001SDE 33700 1NO DE, KNX presence detector Mini with temperature measurement, Standard, Secure, IP 44, 3,00 m, dunkle Linse, black;JUNG.337001SDE;Jung;337001SDE;;;1;pcs;KNX presence detector;;;337001SDE;KNX;30 V DC (KNX);;;;;;38;;;;4011377336773
+Jung 337001SLE 33700 1NO LE, KNX presence detector Mini with temperature measurement, Standard, Secure, IP 44, 3,00 m, helle Linse, alpine white;JUNG.337001SLE;Jung;337001SLE;;;1;pcs;KNX presence detector;;;337001SLE;KNX;30 V DC (KNX);;;;;;38;;;;4011377336766
 Jung 339001SDE 33900 1NO DE, KNX presence detector Mini with Temperatur- and Raumfeuchtemessung, Universal, Secure, IP 44, 3,00 m, dunkle Linse, black;JUNG.339001SDE;Jung;339001SDE;;;1;pcs;KNX presence detector;;;339001SDE;KNX;30 V DC (KNX);;;;;38;35;;;;4011377336797
 Jung 339001SLE 33900 1NO LE, KNX presence detector Mini with Temperatur- and Raumfeuchtemessung, Universal, Secure, IP 44, 3,00 m, helle Linse, alpine white;JUNG.339001SLE;Jung;339001SLE;;;1;pcs;KNX presence detector;;;339001SLE;KNX;30 V DC (KNX);;;;;38;35;;;;4011377336780
 Jung LS42911ST LS 4291 1ST, KNX Tastsensor-module Universal, 1fach, F40, Secure, Series LS;JUNG.LS42911ST;Jung;LS42911ST;;;1;pcs;KNX push-button sensor;;;LS42911ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339101
@@ -192,6 +192,29 @@ MEAN WELL LCM-40KN KNX Konstantstrom-LED-driver 40W, 350-1050mA;MW.LCM-40KN;MEAN
 MEAN WELL LCM-60KN KNX Konstantstrom-LED-driver 60W, 500-1400mA;MW.LCM-60KN;MEAN WELL;LCM-60KN;;MEAN WELL;1;pcs;KNX dimming actuator;Konstantstrom 60W;;LCM-60KN;KNX;230V AC;;;;81,5;23;123,5;;;;
 MEAN WELL PWM-60KN KNX Konstantspannungs-LED-driver 60W, PWM;MW.PWM-60KN;MEAN WELL;PWM-60KN;;MEAN WELL;1;pcs;KNX dimming actuator;Konstantspannung 60W;;PWM-60KN;KNX;230V AC;;;;53;35;150;;;;
 MEAN WELL PWM-120KN KNX Konstantspannungs-LED-driver 120W, PWM;MW.PWM-120KN;MEAN WELL;PWM-120KN;;MEAN WELL;1;pcs;KNX dimming actuator;Konstantspannung 120W;;PWM-120KN;KNX;230V AC;;;;63;37,5;191;;;;
+Siemens Touch Control TC5 (5WG1205-2AB22) KNX 5-inch color touch panel white;SIE.5WG1205-2AB22;Siemens;5WG1205-2AB22;;;1;pcs;KNX touch panel;5 inch Display 480x854 px, 120 Funktionen, 24-30 V DC;;Touch Control TC5;KNX;24-30 V DC;;;;;;;;;;
+Siemens UP 588/13 (5WG1588-2AB13) KNX Unterputz-color touch panel 5,7 inch;SIE.5WG1588-2AB13;Siemens;5WG1588-2AB13;;;1;pcs;KNX touch panel;5,7 inch Farb-Touchscreen, Szenen, Alarme, Zeitprogramme;;UP 588/13;KNX;24 V DC;;;;;;;;;;
+Siemens UP 227/11 (5WG1227-2AB11) KNX room operator unit with LCD-Display and Touch-Tastfeldern;SIE.5WG1227-2AB11;Siemens;5WG1227-2AB11;;;1;pcs;KNX room operator unit;Dot-Matrix-LCD 96x128 px, i-system;;UP 227/11;KNX;30 V DC (KNX);;;;;;;;;;
+Siemens QMX3.P34 (S55624-H105) KNX room operator unit with temperature sensor and Display;SIE.S55624-H105;Siemens;S55624-H105;;;1;pcs;KNX room operator unit;temperature sensor, hintergrundbeleuchtetes Display, Touch-Tasten;;QMX3.P34;KNX;30 V DC (KNX);;;;;;;;;;
+Siemens QMX3.P74 (S55624-H106) KNX room operator unit with Temperatur-/Feuchte-/CO2-Sensor and Display;SIE.S55624-H106;Siemens;S55624-H106;;;1;pcs;KNX room operator unit;Temperatur, Feuchte, CO2, hintergrundbeleuchtetes Display;;QMX3.P74;KNX;30 V DC (KNX);;;;;;;;;;
+Siemens RDG200KN (S55770-T409) KNX room thermostat with LCD-Display white;SIE.S55770-T409;Siemens;S55770-T409;;;1;pcs;KNX room thermostat;Fan Coil / HLK, Drehknopf, Touch-Tasten, NFC;;RDG200KN;KNX;230 V AC;;;;;;;;;;
+Siemens RDG200KN/BK (S55770-T452) KNX room thermostat with LCD-Display black;SIE.S55770-T452;Siemens;S55770-T452;;;1;pcs;KNX room thermostat;Fan Coil / HLK, Drehknopf, Touch-Tasten, NFC;;RDG200KN/BK;KNX;230 V AC;;;;;;;;;;
+Siemens RDF800KN (S55770-T350) KNX flush-mount room thermostat with Touchscreen white;SIE.S55770-T350;Siemens;S55770-T350;;;1;pcs;KNX room thermostat;2-/4-Rohr Fan Coil / Universal, Touchscreen;;RDF800KN;KNX;230 V AC;;;;;;;;;;
+Siemens RDF800KN/VB (S55770-T429) KNX flush-mount room thermostat with Touchscreen black;SIE.S55770-T429;Siemens;S55770-T429;;;1;pcs;KNX room thermostat;2-/4-Rohr Fan Coil / Universal, Touchscreen;;RDF800KN/VB;KNX;230 V AC;;;;;;;;;;
+Siemens UP 258/21 (5WG1258-2AB21) KNX ceiling presence detector PIR;SIE.5WG1258-2AB21;Siemens;5WG1258-2AB21;;;1;pcs;KNX presence detector;ceiling mount, PIR, Helligkeitsmessung;;UP 258/21;KNX;30 V DC (KNX);;;;;;;;;;
+Siemens UP 258E22 (5WG1258-2EB22) KNX presence detector DESK with constant light control;SIE.5WG1258-2EB22;Siemens;5WG1258-2EB22;;;1;pcs;KNX presence detector;PIR, constant light control;;UP 258E22;KNX;30 V DC (KNX);;;;;;;;;;
+Siemens UP 258D31 (5WG1258-2DB31) KNX presence detector WIDE with temperature measurement;SIE.5WG1258-2DB31;Siemens;5WG1258-2DB31;;;1;pcs;KNX presence detector;PIR wide-range, temperature measurement;;UP 258D31;KNX;30 V DC (KNX);;;;;;;;;;
+Siemens UP 285/12 (5WG1285-2DB12) KNX Taster 1-way DELTA style titanium white;SIE.5WG1285-2DB12;Siemens;5WG1285-2DB12;;;1;pcs;KNX push-button sensor;1-way, Beschriftungsfeld, without Status-LED;;UP 285/12;KNX;30 V DC (KNX);;;;;;;;;;
+Siemens UP 285/13 (5WG1285-2DB13) KNX Taster 1-way with Status-LED DELTA style titanium white;SIE.5WG1285-2DB13;Siemens;5WG1285-2DB13;;;1;pcs;KNX push-button sensor;1-way, Beschriftungsfeld, Status-LED;;UP 285/13;KNX;30 V DC (KNX);;;;;;;;;;
+Siemens UP 287/13 (5WG1287-2DB13) KNX Taster 4-way with Status-LED DELTA style titanium white;SIE.5WG1287-2DB13;Siemens;5WG1287-2DB13;;;1;pcs;KNX push-button sensor;4-way, Beschriftungsfeld, Status-LED;;UP 287/13;KNX;30 V DC (KNX);;;;;;;;;;
+Siemens UP 287/14 (5WG1287-2AB14) KNX Taster 4-way with Status-LED and temperature sensor DELTA style;SIE.5WG1287-2AB14;Siemens;5WG1287-2AB14;;;1;pcs;KNX push-button sensor;4-way, Status-LED, Szenenbaustein, Raumtemperaturfühler;;UP 287/14;KNX;30 V DC (KNX);;;;;;;;;;
+Siemens UP 117/12 (5WG1117-2AB12) KNX bus coupler BTM Unterputz;SIE.5WG1117-2AB12;Siemens;5WG1117-2AB12;;;1;pcs;KNX bus coupler;18 mm Einbautiefe, 10-pole BTI-Buchsenleiste;;UP 117/12;KNX;30 V DC (KNX);;;;;;;;;;
+Siemens N 140/13 (5WG1140-1AB13) KNX line/area coupler REG;SIE.5WG1140-1AB13;Siemens;5WG1140-1AB13;;;1;pcs;KNX line coupler;DIN rail REG, galvanic isolation;;N 140/13;KNX;30 V DC (KNX);;;;36;90;60;;;;
+Siemens N 140S11 (5WG1140-1SB11) KNX line/area coupler Secure REG;SIE.5WG1140-1SB11;Siemens;5WG1140-1SB11;;;1;pcs;KNX line coupler;KNX Data Secure, DIN rail REG;;N 140S11;KNX;30 V DC (KNX);;;;36;90;60;;;;
+Siemens N 146/02 (5WG1146-1AB02) KNX IP-Router REG;SIE.5WG1146-1AB02;Siemens;5WG1146-1AB02;;;1;pcs;KNX IP router;DIN rail REG, LAN/KNX line coupler;;N 146/02;KNX;30 V DC (KNX);;;;36;90;60;;;;
+Siemens N 152/01 (5WG1152-1AB01) KNX IP Control Center visualization server REG;SIE.5WG1152-1AB01;Siemens;5WG1152-1AB01;;;1;pcs;KNX server;Web-Visualisierung, Logik, Zeitsteuerung;;N 152/01;KNX;24 V DC;;;;72;90;60;;;;
+Siemens N 262D31 (5WG1262-1DB31) KNX Binary input REG 4 mod. potenzialfrei;SIE.5WG1262-1DB31;Siemens;5WG1262-1DB31;;;1;pcs;KNX binary input;Potenzialfreie Kontakte, Impulszählung, 4 mod.;;N 262D31;KNX;30 V DC (KNX);;;;72;90;60;;;;
+Siemens N 554D31 (5WG1554-1DB31) KNX universal dimmer 4-way 300 VA REG;SIE.5WG1554-1DB31;Siemens;5WG1554-1DB31;;;1;pcs;KNX dimming actuator;4x 300 VA, Kanalbündelung to 1000 VA;;N 554D31;KNX;230 V AC;;;;144;90;60;;;;
 Siemens N 125/02 (5WG11251AB02) Power supply DC 29 V, 160 mA, with zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB02;Siemens;5WG11251AB02;;;1;pcs;KNX power supply;;;N 125/02;KNX;230 V AC;;;;72;90;60;;;;4001869435503
 Siemens N 125/12 (5WG11251AB12) Power supply DC 29 V, 320 mA, with zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB12;Siemens;5WG11251AB12;;;1;pcs;KNX power supply;;;N 125/12;KNX;230 V AC;;;;;;;;;;4001869435510
 Siemens N 125/13 (5WG11251AB13) KNX Power supply, 320 mA;SIE.5WG11251AB13;Siemens;5WG11251AB13;;;1;pcs;KNX power supply;;;N 125/13;KNX;230 V AC;;;;54;55;90;;;;4047625028084
@@ -202,7 +225,7 @@ Siemens N 141/31 (5WG11411AB31) KNX/DALI Gateway Twin;SIE.5WG11411AB31;Siemens;5
 Siemens UP 511S32 (5WG15112SB32) KNX Switch actuator 1 x AC 230 V, 16 A;SIE.5WG15112SB32;Siemens;5WG15112SB32;;;1;pcs;KNX switch actuator;;;UP 511S32;KNX;230 V AC;16 A;;;;;;;;;4047625017545
 Siemens RL 524D23 (5WG15244DB23) KNX Sonnenschutzaktor 2 x DC 24 V, 6A;SIE.5WG15244DB23;Siemens;5WG15244DB23;;;1;pcs;KNX blind actuator;;;RL 524D23;KNX;30 V DC (KNX);6 A;;;;;;;;;4047625017484
 Siemens N 525D11 (5WG15251DB11) KNX Schalt-/Dimming actuator 2 x DALI Broadcast;SIE.5WG15251DB11;Siemens;5WG15251DB11;;;1;pcs;KNX/DALI gateway;;;N 525D11;KNX;230 V AC;;;;72;;;;;;4047625010508
-Siemens UP 525S32 (5WG15252SB32) KNX Universaldimmer, 1-way;SIE.5WG15252SB32;Siemens;5WG15252SB32;;;1;pcs;KNX dimming actuator;;;UP 525S32;KNX;30 V DC (KNX);;;;;;;;;;4047625017552
+Siemens UP 525S32 (5WG15252SB32) KNX universal dimmer, 1-way;SIE.5WG15252SB32;Siemens;5WG15252SB32;;;1;pcs;KNX dimming actuator;;;UP 525S32;KNX;30 V DC (KNX);;;;;;;;;;4047625017552
 Siemens RL 526D23 (5WG15264DB23) KNX Schalt-/Dimming actuator 2 x AC 230 V, 6 A, 1…10 V;SIE.5WG15264DB23;Siemens;5WG15264DB23;;;1;pcs;KNX dimming actuator;;;RL 526D23;KNX;230 V AC;6 A;;;;;;;;;7612914108692
 Siemens N 532D31 (5WG15321DB31) Switch actuator 4 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB31;Siemens;5WG15321DB31;;;1;pcs;KNX switch actuator;;;N 532D31;KNX;230 V AC;;;;72;;;;;;7612914108555
 Siemens N 532D51 (5WG15321DB51) Switch actuator 8 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB51;Siemens;5WG15321DB51;;;1;pcs;KNX switch actuator;;;N 532D51;KNX;230 V AC;;;;144;;;;;;7612914108562
@@ -269,6 +292,6 @@ Zennio HeatingBOX 230V 2X v2 KNX Heating actuator 2-way 2 mod. REG;ZEN.ZCL2H230V
 Zennio HeatingBOX 230V 6X v2 KNX Heating actuator 6-way 4 mod. REG;ZEN.ZCL6H230V2;Zennio;ZCL6H230V2;;;1;pcs;KNX heating actuator;;;HeatingBOX 230V 6X v2;KNX;230V AC;;;;72;90;60;;;;8411080790149
 Zennio HeatingBOX 230V 8X v2 KNX Heating actuator 8-way 4,5 mod. REG;ZEN.ZCL8H230V2;Zennio;ZCL8H230V2;;;1;pcs;KNX heating actuator;;;HeatingBOX 230V 8X v2;KNX;230V AC;;;;81;90;60;;;;8411080790064
 Zennio RailQUAD 8 v2 KNX Eingangsmodul 8-way Analog/Digital 2 mod. REG;ZEN.ZIORQ8V2;Zennio;ZIORQ8V2;;;1;pcs;KNX binary input;;;RailQUAD 8 v2;KNX;30V DC;;;;35;90;60;;;;8435740190797
-Zennio Z41 Pro KNX Touchpanel 4,1 Zoll white with IP UP;ZEN.ZVI-Z41PRO-W;Zennio;ZVI-Z41PRO-W;;;1;pcs;KNX touch panel;;;Z41 Pro weiß;KNX;30V DC;;;;82;126;31;;;;
-Zennio Z35 v3 KNX Touchpanel 3,5 Zoll white UP;ZEN.ZVIZ35V3W;Zennio;ZVIZ35V3W;;;1;pcs;KNX touch panel;;;Z35 v3 weiß;KNX;30V DC;;;;88;88;28;;;;8411080802644
-Zennio Z50 KNX Touchpanel 5 Zoll white UP;ZEN.ZVIZ50W;Zennio;ZVIZ50W;;;1;pcs;KNX touch panel;;;Z50 weiß;KNX;30V DC;;;;131;88;28;;;;8411080802576
+Zennio Z41 Pro KNX Touchpanel 4,1 inch white with IP UP;ZEN.ZVI-Z41PRO-W;Zennio;ZVI-Z41PRO-W;;;1;pcs;KNX touch panel;;;Z41 Pro weiß;KNX;30V DC;;;;82;126;31;;;;
+Zennio Z35 v3 KNX Touchpanel 3,5 inch white UP;ZEN.ZVIZ35V3W;Zennio;ZVIZ35V3W;;;1;pcs;KNX touch panel;;;Z35 v3 weiß;KNX;30V DC;;;;88;88;28;;;;8411080802644
+Zennio Z50 KNX Touchpanel 5 inch white UP;ZEN.ZVIZ50W;Zennio;ZVIZ50W;;;1;pcs;KNX touch panel;;;Z50 weiß;KNX;30V DC;;;;131;88;28;;;;8411080802576
