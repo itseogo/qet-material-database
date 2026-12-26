@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T15:32:04Z",
-  "commit": "aa02887",
+  "database_updated": "2026-12-26T15:32:11Z",
+  "commit": "0d95d0a",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "d82fbe15895da3fbbe03decaca7e17b5808bb691e44db3d86cddb6c672ba2a1e",
+  "all_sha256": "6749ed8c9f661081312fbe48e87422729ab9ac641c2c16fb5c00dfbb8d0ec437",
   "manufacturers": [
     {
       "id": "abb",
@@ -472,9 +472,9 @@
       "id": "j_schneider_elektrotechnik",
       "name": "J. Schneider Elektrotechnik",
       "file": "manufacturers_de/j_schneider_elektrotechnik.csv",
-      "items": 21,
-      "updated": "2026-12-26T15:32:04Z",
-      "sha256": "d9dec3ede376484d35d2a5d1e8532278864b5fee42a6ae05e5d3256bc7f8542d"
+      "items": 30,
+      "updated": "2026-12-26T15:32:11Z",
+      "sha256": "6c0b87d718c544548cbedc9d60105df9513c8462d61c175d7785b2286ffe840b"
     },
     {
       "id": "janitza",

@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,648 items, English default):**
+> **Direct download – complete database (all 8,657 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -314,12 +314,12 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/PLC/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (26 items: UC20-WL2000-AC, UR20 fieldbus couplers PROFINET/CANopen/EtherCAT/EtherNet/IP/Modbus TCP/PROFIBUS DP, DI/DO/DIO/AI/AO/RTD/TC, FSoE safe DI, IO-Link, energy/stepper modules & UR20-PF-I/16AUX-FE/ES) |
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-english/PLC/Xylem_Flygt/Xylem_Flygt_all.csv) | `Gateways_FPG_CCD_MAS801` (7: FPG 411/412/414 Concertor VFD gateways, CCD 301 gateway/modem, MAS 801 CU/BU/PEM monitoring modules) |
 
-#### `data-english/Voltage_Source_Generator/` (239 items)
+#### `data-english/Voltage_Source_Generator/` (248 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-english/Voltage_Source_Generator/Allen_Bradley/Allen_Bradley_all.csv) | `Netzteile_1606` (2: 1606-XLE/XLP DIN-rail 24 V DC power supplies) |
 | **APC** | [`APC_all.csv`](data-english/Voltage_Source_Generator/APC/APC_all.csv) | `Smart_UPS_und_Back_UPS` (24: Smart-UPS, Back-UPS, Back-UPS Pro & external battery packs) |
-| **J. Schneider Elektrotechnik** | [`J_Schneider_all.csv`](data-english/Voltage_Source_Generator/J_Schneider/J_Schneider_all.csv) | `UNOTEC_und_TRETEC_Netzteile` (7: UNOTEC 1-phase 5–20 A & TRETEC 3-phase 6–48 A 24 V DC power supplies), `AKKUTEC_und_C-TEC_DC_USV` (14: AKKUTEC 3–40 A battery DC-UPS & C-TEC ultracapacitor DC-UPS) |
+| **J. Schneider Elektrotechnik** | [`J_Schneider_all.csv`](data-english/Voltage_Source_Generator/J_Schneider/J_Schneider_all.csv) | `UNOTEC_und_TRETEC_Netzteile` (7: UNOTEC 1-phase 5–20 A & TRETEC 3-phase 6–48 A 24 V DC power supplies), `AKKUTEC_und_C-TEC_DC_USV` (14: AKKUTEC 3–40 A battery DC-UPS & C-TEC ultracapacitor DC-UPS), `NBBH_Batteriemodule` (9: NBBH 24 V DC VRLA/AGM battery modules 1.2–100 Ah) |
 | **MEAN WELL** | [`MEAN_WELL_all.csv`](data-english/Voltage_Source_Generator/MEAN_WELL/MEAN_WELL_all.csv) | `HDR_NDR_SDR_Netzteile` (HDR-15–150, NDR-120–480 & SDR-240/480 DIN-rail 24 V DC power supplies), `MDR_EDR_TDR_DUPS_Netzteile` (12: MDR-20–100, EDR-75–150, TDR-240/480/960 3-phase & DUPS20/40 DC-UPS modules) |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data-english/Voltage_Source_Generator/Murrelektronik/Murrelektronik_all.csv) | `Emparro_Netzteile` (Emparro 1AC 5–20 A & 3AC 10–40 A, 24 V DC) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-english/Voltage_Source_Generator/Phoenix_Contact/Phoenix_Contact_all.csv) | `QUINT4_TRIO_Netzteile` (QUINT4-PS 1AC/3AC 2.5–40 A & TRIO-PS-2G 3–20 A, 24 V DC), `QUINT_TRIO_USV_Batterien` (QUINT4-UPS 5–40 A / 500 VA, TRIO-UPS-2G & UPS-BAT PB/LI battery modules) |
@@ -411,7 +411,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.648 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.657 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -705,12 +705,12 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Xylem WTW** | [`Xylem_WTW_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Xylem_WTW/Xylem_WTW_all.csv) | `IQ_Sensor_Net_Analyser` (25: MIQ/TC 2020 3G, DIQ/S 282 & 284 Messumformer, Alyza IQ NH4/PO4 Analysatoren, FDO 700/701 O2, VARiON Plus 700 NH4/NO3 & ViSolid 700 Trübungssensoren) |
 | **ZIEHL** | [`Ziehl_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Ziehl/Ziehl_all.csv) | `Ziehl_STWA_Stromwandler` (STWA1/1H/1AH/2AH Stromwandler) |
 
-#### `data-german/Spannungsquelle_und_Generator/` (239 Artikel)
+#### `data-german/Spannungsquelle_und_Generator/` (248 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-german/Spannungsquelle_und_Generator/Allen_Bradley/Allen_Bradley_all.csv) | `Netzteile_1606` (2: 1606-XLE/XLP Hutschienen-Netzteile 24 V DC) |
 | **APC** | [`APC_all.csv`](data-german/Spannungsquelle_und_Generator/APC/APC_all.csv) | `Smart_UPS_und_Back_UPS` (24: Smart-UPS, Back-UPS, Back-UPS Pro & externe Batteriesätze) |
-| **J. Schneider Elektrotechnik** | [`J_Schneider_all.csv`](data-german/Spannungsquelle_und_Generator/J_Schneider/J_Schneider_all.csv) | `UNOTEC_und_TRETEC_Netzteile` (7: UNOTEC 1-phasig 5–20 A & TRETEC 3-phasig 6–48 A 24 V DC Netzteile), `AKKUTEC_und_C-TEC_DC_USV` (14: AKKUTEC 3–40 A Batterie-DC-USV & C-TEC Ultrakondensator-DC-USV) |
+| **J. Schneider Elektrotechnik** | [`J_Schneider_all.csv`](data-german/Spannungsquelle_und_Generator/J_Schneider/J_Schneider_all.csv) | `UNOTEC_und_TRETEC_Netzteile` (7: UNOTEC 1-phasig 5–20 A & TRETEC 3-phasig 6–48 A 24 V DC Netzteile), `AKKUTEC_und_C-TEC_DC_USV` (14: AKKUTEC 3–40 A Batterie-DC-USV & C-TEC Ultrakondensator-DC-USV), `NBBH_Batteriemodule` (9: NBBH 24 V DC Blei-AGM-Batteriemodule 1,2–100 Ah) |
 | **MEAN WELL** | [`MEAN_WELL_all.csv`](data-german/Spannungsquelle_und_Generator/MEAN_WELL/MEAN_WELL_all.csv) | `HDR_NDR_SDR_Netzteile` (HDR-15–150, NDR-120–480 & SDR-240/480 Hutschienen-Netzteile 24 V DC), `MDR_EDR_TDR_DUPS_Netzteile` (12: MDR-20–100, EDR-75–150, TDR-240/480/960 3-phasig & DUPS20/40 DC-USV-Module) |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data-german/Spannungsquelle_und_Generator/Murrelektronik/Murrelektronik_all.csv) | `Emparro_Netzteile` (Emparro 1-phasig 5–20 A & 3-phasig 10–40 A, 24 V DC) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/Spannungsquelle_und_Generator/Phoenix_Contact/Phoenix_Contact_all.csv) | `QUINT4_TRIO_Netzteile` (QUINT4-PS 1AC/3AC 2,5–40 A & TRIO-PS-2G 3–20 A, 24 V DC), `QUINT_TRIO_USV_Batterien` (QUINT4-UPS 5–40 A / 500 VA, TRIO-UPS-2G & UPS-BAT Blei-AGM / LiFePO4 Batteriemodule) |
