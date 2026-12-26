@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,945 items, English default):**
+> **Direct download – complete database (all 8,968 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -95,7 +95,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Tinkerforge** | [`Tinkerforge_all.csv`](data-english/E_Mobility/Tinkerforge/Tinkerforge_all.csv) | `WARP3_Charger_Wallbox` (WARP3 Charger Smart & Pro 11/22 kW 5 m / 7.5 m Type 2 cable MID/RFID) |
 | **VW / Elli** | [`VW_Elli_all.csv`](data-english/E_Mobility/VW_Elli/VW_Elli_all.csv) | `ID_Charger_Elli_Wallbox` (ID. Charger Connect 2 & Pro 2 11/22 kW 4.5 m / 7.5 m Type 2 cable MID/LTE) |
 
-#### `data-english/Sensors_Switches_Pushbuttons/` (1,085 items)
+#### `data-english/Sensors_Switches_Pushbuttons/` (1,108 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Berker** | [`Berker_all.csv`](data-english/Sensors_Switches_Pushbuttons/Berker/Berker_all.csv) | `S1_und_W1_IP55` (41: Berker S.1/B.3/B.7 flush-mount & W.1 IP55 surface-mount switches, pushbuttons & SCHUKO sockets) |
@@ -105,6 +105,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **ESYLUX** | [`ESYLUX_all.csv`](data-english/Sensors_Switches_Pushbuttons/ESYLUX/ESYLUX_all.csv) | `Praesenz_und_Bewegungsmelder` (25: PD-C 360i, MD-C 360i & RC 230i presence & motion detectors) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-english/Sensors_Switches_Pushbuttons/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET NC/NO/CO & twin thermostats for enclosures) |
 | **Gira** | [`Gira_all.csv`](data-english/Sensors_Switches_Pushbuttons/Gira/Gira_all.csv) | `System_55_und_Aufputz_IP44` (13: System 55 flush-mount & WG IP44 surface-mount switches & SCHUKO sockets) |
+| **Hager** | [`Hager_all.csv`](data-english/Sensors_Switches_Pushbuttons/Hager/Hager_all.csv) | `Lumina_Cubyko_SVN_SBN_Schalter` (23: lumina flush-mount, cubyko W.1 IP55 surface-mount & SVN/SBN DIN-rail switches, pushbuttons & LED indicators) |
 | **Heinrich Kopp GmbH** | [`Kopp_all.csv`](data-english/Sensors_Switches_Pushbuttons/Kopp/Kopp_all.csv) | `Blue_Electric_Paris_Milano_Europa` (18: Blue Electric IP44 surface-mount & Paris/Milano/Europa flush-mount switches & SCHUKO sockets) |
 | **Indexa** | [`Indexa_all.csv`](data-english/Sensors_Switches_Pushbuttons/Indexa/Indexa_all.csv) | `Rauchwarnmelder` (RA260 9 V block, RA170Q/RA290Q 10-year lithium battery, RA702LB 230 V AC + 9 V lithium, RA360F radio smoke alarm 868 MHz, SD283ST combined smoke/heat detector, I-NB380F-S4R, 500IDO, 500IDO/R & CHOR-E EN 54-7 detectors, Ø 98–126 mm) |
 | **Jung** | [`Jung_all.csv`](data-english/Sensors_Switches_Pushbuttons/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (surface-mount IP44 switches & sockets), `A-Serie_Unterputz` (flush-mount inserts `505 U`–`539 VU`, `A 1520 WW`, rockers & frames) |
@@ -428,7 +429,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.945 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.968 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -514,7 +515,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Tinkerforge** | [`Tinkerforge_all.csv`](data-german/Elektromobilitaet/Tinkerforge/Tinkerforge_all.csv) | `WARP3_Charger_Wallbox` (WARP3 Charger Smart & Pro 11/22 kW 5 m / 7,5 m Typ 2 Kabel MID/RFID) |
 | **VW / Elli** | [`VW_Elli_all.csv`](data-german/Elektromobilitaet/VW_Elli/VW_Elli_all.csv) | `ID_Charger_Elli_Wallbox` (ID. Charger Connect 2 & Pro 2 11/22 kW 4,5 m / 7,5 m Typ 2 Kabel MID/LTE) |
 
-#### `data-german/Sensorik_Schalter_Taster/` (1.085 Artikel)
+#### `data-german/Sensorik_Schalter_Taster/` (1.108 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Berker** | [`Berker_all.csv`](data-german/Sensorik_Schalter_Taster/Berker/Berker_all.csv) | `S1_und_W1_IP55` (41: Berker S.1/B.3/B.7 UP & W.1 IP55 Aufputz Schalter, Taster & SCHUKO-Steckdosen) |
@@ -524,6 +525,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **ESYLUX** | [`ESYLUX_all.csv`](data-german/Sensorik_Schalter_Taster/ESYLUX/ESYLUX_all.csv) | `Praesenz_und_Bewegungsmelder` (25: PD-C 360i, MD-C 360i & RC 230i Präsenz- & Bewegungsmelder) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-german/Sensorik_Schalter_Taster/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET Öffner/Schließer/Wechsler & Doppelthermostat für Schaltschränke) |
 | **Gira** | [`Gira_all.csv`](data-german/Sensorik_Schalter_Taster/Gira/Gira_all.csv) | `System_55_und_Aufputz_IP44` (13: System 55 UP & WG IP44 Aufputz Schalter & SCHUKO-Steckdosen) |
+| **Hager** | [`Hager_all.csv`](data-german/Sensorik_Schalter_Taster/Hager/Hager_all.csv) | `Lumina_Cubyko_SVN_SBN_Schalter` (23: lumina Unterputz, cubyko W.1 IP55 Aufputz & SVN/SBN Reiheneinbau-Schalter, -Taster & -LED-Leuchtmelder) |
 | **Heinrich Kopp GmbH** | [`Kopp_all.csv`](data-german/Sensorik_Schalter_Taster/Kopp/Kopp_all.csv) | `Blue_Electric_Paris_Milano_Europa` (18: Blue Electric IP44 Aufputz & Paris/Milano/Europa Unterputz Schalter & SCHUKO-Steckdosen) |
 | **Indexa** | [`Indexa_all.csv`](data-german/Sensorik_Schalter_Taster/Indexa/Indexa_all.csv) | `Rauchwarnmelder` (RA260 9-V-Block, RA170Q/RA290Q 10-Jahres-Lithiumbatterie, RA702LB 230 V AC + 9 V Lithium, RA360F Funkrauchmelder 868 MHz, SD283ST Rauch- und Hitzemelder, I-NB380F-S4R, 500IDO, 500IDO/R & CHOR-E EN-54-7-Melder, Ø 98–126 mm) |
 | **Jung** | [`Jung_all.csv`](data-german/Sensorik_Schalter_Taster/Jung/Jung_all.csv) | `WG_800_Aufputz_IP44` (Aufputz-Feuchtraum IP44 Schalter & Steckdosen), `A-Serie_Unterputz` (UP-Einsätze `505 U`–`539 VU`, `A 1520 WW`, Wippen & Rahmen alpinweiß) |
