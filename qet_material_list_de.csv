@@ -3131,6 +3131,7 @@ Legrand CX3 Installationsschütz REG 25A 2S 230V AC ohne Handschalter;LEG.412523
 Legrand CX3 Installationsschütz REG 25A 2S 230V AC mit Handschalter;LEG.412544;Legrand;412544;;;1;stk;Installationsschütz;;;CX3 412544;Relais, Schütze;230V AC;25A;;;17.8;83;66;;;;3245064125444
 Legrand CX3 Installationsschütz REG 25A 4S 230V AC mit Handschalter;LEG.412551;Legrand;412551;;;1;stk;Installationsschütz;;;CX3 412551;Relais, Schütze;230V AC;25A;;;35.6;83;66;;;;3245064125512
 Legrand CX3 Installationsschütz REG brummfrei 25A 2S 230V AC mit Handschalter;LEG.412558;Legrand;412558;;;1;stk;Installationsschütz;;;CX3 412558;Relais, Schütze;230V AC;25A;;;17.8;83;66;;;;3245064125581
+Omron G9SE-221-T05 DC24 Sicherheitsrelais, 24V DC, 4 Sicherheitsausgänge 5A, 2x 5s Ausschaltverzögerung, PNP-Hilfsausgang;OMRON.679416;Omron;679416;;Omron;1;stk;Sicherheitsrelais;;;G9SE-221-T05 DC24;Relais, Schütze;24V DC;5A;;;22,5;133;111,6;;;;4549734169356
 Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, ohne Handbedienung;PXC.2903334;Phoenix Contact;2903334;;Phoenix Contact;1;stk;;;;RIF-1-RPT-LDP-24DC/2X21;Relais, Schütze;24 V DC;8 A;;;16;93;75;;;;4046356732277
 Koppelrelais RIFLINE 2 Wechsler, 230V AC, Push-in, ohne Handbedienung;PXC.2903331;Phoenix Contact;2903331;;Phoenix Contact;1;stk;;;;RIF-1-RPT-LV-230AC/2X21;Relais, Schütze;230 V AC;8 A;;;16;93;75;;;;4046356732307
 Koppelrelais RIFLINE 2 Wechsler, 24V DC, Push-in, mit Handbedienung (Prüftaste);PXC.2903315;Phoenix Contact;2903315;;Phoenix Contact;1;stk;;;;RIF-2-RPT-LDP-24DC/2X21;Relais, Schütze;24 V DC;10 A;;;31;96;75;;;;4046356732178
@@ -5298,6 +5299,7 @@ Pilz PSEN 1.1p-20/8mm magnetischer Sicherheitsschalter 24 V DC, 2 Schließer, IP
 Pilz PSEN ma1.1p-10/3mm magnetischer Sicherheitsschalter 24 V DC, 2 Schließer, IP65/IP67;PILZ.506411;Pilz GmbH & Co. KG;506411;;;1;stk;Sicherheitsschalter;;;PSEN ma1.1p-10;Sensorik, Schalter und Taster;24 V DC;;;;;;;;;;4046548066791
 Pilz PSEN 1.1a-20/8mm/5m magnetischer Sicherheitsschalter;PILZ.524126;Pilz GmbH & Co. KG;524126;;;1;stk;Sicherheitsschalter;;;PSEN 1.1a-20;Sensorik, Schalter und Taster;;;;;;;;;;;4046548026641
 Pilz PSEN ml b 1.1 Schutztürsystem 24 V DC, mechanische Verriegelung, IP67;PILZ.570400;Pilz GmbH & Co. KG;570400;;;1;stk;Sicherheitsschalter;;;PSEN ml b 1.1;Sensorik, Schalter und Taster;24 V DC;;;;;;;;;;4046548081725
+Pilz PSEN ix1 Interface für 4 PSEN 1 Sicherheitssensoren, 24V DC, Federkraftklemmen;PILZ.535120;Pilz GmbH & Co. KG;535120;;;1;stk;Sicherheitsschalter;;;PSEN ix1;Sensorik, Schalter und Taster;24 V DC;;;;48;96;43,5;;;;4046548013474
 Rittal SK 3110.000 Schaltschrank-Innentemperaturregler Thermostat Wechsler +5..+55°C;RIT.3110000;Rittal;3110.000;;;1;stk;Thermostat;;;SK 3110.000;Sensorik, Schalter und Taster;230V AC;10A;;;;;;;;;4028177036598
 Rittal SK 3118.000 Schaltschrank-Hygrostat 50-100% rF Wechsler;RIT.3118000;Rittal;3118.000;;;1;stk;Hygrostat;;;SK 3118.000;Sensorik, Schalter und Taster;230V AC;10A;;;;;;;;;4028177036734
 Rittal SK 3114.200 Digitale Schaltschrank-Temperaturanzeige und -regler +5..+55°C mit NTC-Fühler;RIT.3114200;Rittal;3114.200;;;1;stk;Thermostat;;;SK 3114.200;Sensorik, Schalter und Taster;230V AC;;;;;;;;;;4028177631434
@@ -5562,6 +5564,10 @@ Weidmüller PRO ECO 72W 24V 3A Netzteil 1-phasig;WDM.1469470000;Weidmüller;1469
 Weidmüller PRO ECO 120W 24V 5A Netzteil 1-phasig;WDM.1469480000;Weidmüller;1469480000;;;1;stk;Netzteil;;;PRO ECO 120W 24V 5A;Spannungsquelle und Generator;24V DC;5A;;;40;125;100;;;;4050118275476
 Weidmüller PRO ECO 240W 24V 10A Netzteil 1-phasig;WDM.1469490000;Weidmüller;1469490000;;;1;stk;Netzteil;;;PRO ECO 240W 24V 10A;Spannungsquelle und Generator;24V DC;10A;;;60;125;100;;;;4050118275599
 Weidmüller PRO ECO 480W 24V 20A Netzteil 1-phasig;WDM.1469510000;Weidmüller;1469510000;;;1;stk;Netzteil;;;PRO ECO 480W 24V 20A;Spannungsquelle und Generator;24V DC;20A;;;100;125;120;;;;4050118275483
+Allen-Bradley 1734-IB4 POINT I/O Digitaleingangsmodul, 4-kanalig, 24V DC, stromziehend;AB.1734-IB4;Allen-Bradley;1734-IB4;;Allen-Bradley;1;stk;SPS Eingangsmodul;;;1734-IB4;SPS;24V DC;;;;;;;;;;
+Allen-Bradley 1734-OB4E POINT I/O Digitalausgangsmodul, 4-kanalig, 24V DC, elektronisch gesichert;AB.1734-OB4E;Allen-Bradley;1734-OB4E;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1734-OB4E;SPS;24V DC;;;;;;;;;;
+Allen-Bradley 1734-OE2V POINT I/O Analogausgangsmodul Spannung, 2-kanalig;AB.1734-OE2V;Allen-Bradley;1734-OE2V;;Allen-Bradley;1;stk;SPS Analogmodul;;;1734-OE2V;SPS;24V DC;;;;;;;;;;
+Allen-Bradley 1734-OW2 POINT I/O Relais-Ausgangsmodul, 2-kanalig;AB.1734-OW2;Allen-Bradley;1734-OW2;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1734-OW2;SPS;;;;;;;;;;;
 Beckhoff EK1814, EtherCAT-Koppler, 4 digitale Eingänge, 4 digitale Ausgänge, 24 V DC;BECKHOFF.EK1814;Beckhoff Automation;EK1814;;Beckhoff;1;stk;EtherCAT-Koppler;;;EK1814;SPS;24 V DC;;;;;;;;;;
 Beckhoff EK1818, EtherCAT-Koppler, 8 digitale Eingänge, 4 digitale Ausgänge, 24 V DC;BECKHOFF.EK1818;Beckhoff Automation;EK1818;;Beckhoff;1;stk;EtherCAT-Koppler;;;EK1818;SPS;;;;;;;;;;;
 Beckhoff EK1828, EtherCAT-Koppler, 4 digitale Eingänge, 8 digitale Ausgänge, 24 V DC;BECKHOFF.EK1828;Beckhoff Automation;EK1828;;Beckhoff;1;stk;EtherCAT-Koppler;;;EK1828;SPS;;;;;;;;;;;
@@ -5622,6 +5628,7 @@ Moxa EDS-2008-EL Unmanaged Industrial Ethernet Switch 8x RJ45;MOXA.EDS-2008-EL;M
 Moxa EDS-G2005-EL Unmanaged Gigabit Switch 5x RJ45 Metall;MOXA.EDS-G2005-EL;Moxa;EDS-G2005-EL;;;1;stk;Ethernet-Switch;;;EDS-G2005-EL;SPS;24V DC;;;;18;81;65;;;;
 Moxa EDS-G2008-EL Unmanaged Gigabit Switch 8x RJ45 Metall;MOXA.EDS-G2008-EL;Moxa;EDS-G2008-EL;;;1;stk;Ethernet-Switch;;;EDS-G2008-EL;SPS;24V DC;;;;36;81;65;;;;
 Moxa EDS-208A Unmanaged Industrial Ethernet Switch 8x RJ45 Aluminium;MOXA.EDS-208A;Moxa;EDS-208A;;;1;stk;Ethernet-Switch;;;EDS-208A;SPS;24V DC;;;;50;115;70;;;;
+Omron CJ1W-ID232 Digitaleingangsmodul, 32x 24V DC, MIL-Steckverbinder;OMRON.177394;Omron;177394;;Omron;1;stk;SPS Eingangsmodul;;;CJ1W-ID232;SPS;24V DC;;;;20;90;83,6;;;;4547648050319
 Phoenix Contact FL SWITCH 1005N Unmanaged Industrial Switch 5x RJ45;PXC.1085039;Phoenix Contact;1085039;;;1;stk;Ethernet-Switch;;;FL SWITCH 1005N;SPS;24V DC;;;;22.5;117;84;;;;4055626834320
 Phoenix Contact FL SWITCH 1008N Unmanaged Industrial Switch 8x RJ45;PXC.1085256;Phoenix Contact;1085256;;;1;stk;Ethernet-Switch;;;FL SWITCH 1008N;SPS;24V DC;;;;22.5;140.4;92.4;;;;4055626833590
 Phoenix Contact FL SWITCH 1016N Unmanaged Industrial Switch 16x RJ45;PXC.1085255;Phoenix Contact;1085255;;;1;stk;Ethernet-Switch;;;FL SWITCH 1016N;SPS;24V DC;;;;40;140.4;92.4;;;;4055626835037
@@ -6225,6 +6232,7 @@ Endress+Hauser RN42 1-Kanal Ex-Speisetrenner Ex i Weitbereich 24-230V AC/DC 4-20
 Chr. Mayr ROBA switch 017.110.2 Schnellschaltgleichrichter, 100-500 V AC, 1,5 A, IP65/IP20;MAYR.017.110.2;Chr. Mayr GmbH + Co. KG;017.110.2;;Mayr;1;stk;Gleichrichtermodul;Größe 10/20;;ROBA switch 017.110.2;Umformer;100-500V AC;1,5 A;;;;;;;;;
 Chr. Mayr ROBA switch 24V 018.100.2 Schnellschaltmodul, 24 V DC, 5 A, IP00;MAYR.018.100.2;Chr. Mayr GmbH & Co. KG;018.100.2;;Mayr;1;stk;Schnellschaltmodul;Haltespannung 6/8/12/16 V;;ROBA switch 24V 018.100.2;Umformer;24V DC;5 A;;;;;;;;;
 Chr. Mayr ROBA multiswitch 019.100.2 Schnellschaltgleichrichter, 100-500 V AC, 2 A, IP65/IP20;MAYR.019.100.2;Chr. Mayr GmbH & Co. KG;019.100.2;;Mayr;1;stk;Gleichrichtermodul;Größe 10, UO 90 V DC, UH 52 V DC;;ROBA multiswitch 019.100.2;Umformer;100-500V AC;2 A;;;;;;;;;
+Omron JZAB0P7BAA Frequenzumrichter, 1,1kW, 5A, 230V AC, 1-phasig, max. 400Hz;OMRON.246649;Omron;246649;;Omron;1;stk;Frequenzumrichter;IP20;;JZAB0P7BAA;Umformer;230V AC;5A;;;108;128;137,5;;;;4547648550635
 3-Wege-Trennverstärker MINI Analog Pro, konfigurierbar (mA/V), Push-in, 6,2mm;PXC.2902040;Phoenix Contact;2902040;;Phoenix Contact;1;stk;;;;MINI MCR-2-UI-UI-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356652063
 3-Wege-Trennverstärker MINI Analog Pro, konfigurierbar (mA/V), Schraub, 6,2mm;PXC.2902037;Phoenix Contact;2902037;;Phoenix Contact;1;stk;;;;MINI MCR-2-UI-UI;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356649728
 3-Wege-Trennverstärker MINI Analog Pro, 0/4-20mA -> 0/4-20mA, Push-in, 6,2mm;PXC.2901999;Phoenix Contact;2901999;;Phoenix Contact;1;stk;;;;MINI MCR-2-I-I-PT;Umformer;24 V DC;;;;6,2;109,8;119,2;;;;4046356649506
@@ -6256,6 +6264,11 @@ Schneider Electric Altivar Machine ATV320U40N4C Frequenzumrichter 4,0kW 3-phasig
 Schneider Electric Altivar Machine ATV320U75N4C Frequenzumrichter 7,5kW 3-phasig 380-500V AC;SCH.ATV320U75N4C;Schneider Electric;ATV320U75N4C;;;1;stk;Frequenzumrichter;;;ATV320U75N4C;Umformer;400V AC;;;;;;;;;;3606489917807
 Schneider Electric Altivar Machine ATV320D11N4C Frequenzumrichter 11kW 3-phasig 380-500V AC;SCH.ATV320D11N4C;Schneider Electric;ATV320D11N4C;;;1;stk;Frequenzumrichter;;;ATV320D11N4C;Umformer;400V AC;;;;;;;;;;3606489917814
 Schneider Electric Altivar Machine ATV320D15N4C Frequenzumrichter 15kW 3-phasig 380-500V AC;SCH.ATV320D15N4C;Schneider Electric;ATV320D15N4C;;;1;stk;Frequenzumrichter;;;ATV320D15N4C;Umformer;400V AC;;;;;;;;;;3606489917821
+SEW-EURODRIVE MOVIDRIVE B MDX61B0110-5A3-4-00/DER11B/DFP21B Frequenzumrichter;SEW.08279632;SEW-EURODRIVE;08279632;;;1;stk;Frequenzumrichter;;;MDX61B0110-5A3-4-00/DER11B/DFP21B;Umformer;;;;;;;;;;;
+SEW-EURODRIVE BW072-005 Bremswiderstand komplett;SEW.8260605;SEW-EURODRIVE;8260605;;;1;stk;Bremswiderstand;;;BW072-005;Umformer;;;;;;;;;;;
+SEW-EURODRIVE BMK 1,5 Bremsgleichrichter;SEW.08264635;SEW-EURODRIVE;08264635;;;1;stk;Gleichrichtermodul;;;BMK 1,5;Umformer;;;;;;;;;;;
+SEW-EURODRIVE DBG60B-10 Bediengerät für MOVIDRIVE B;SEW.28229150;SEW-EURODRIVE;28229150;;;1;stk;Bedienpanel;;;DBG60B-10;Umformer;;;;;;;;;;;
+SEW-EURODRIVE FBG11B Bediengerät für MOVITRAC B;SEW.18206352;SEW-EURODRIVE;18206352;;;1;stk;Bedienpanel;IP20;;FBG11B;Umformer;;;;;;;;;;;
 SEW-EURODRIVE MOVITRAC B MC07B0005-5A3-4-00 Frequenzumrichter 0,55kW 3-phasig 380-500V AC;SEW.MC07B0005-5A3-4-00;SEW-EURODRIVE;MC07B0005-5A3-4-00;;;1;stk;Frequenzumrichter;;;MC07B0005-5A3-4-00;Umformer;400V AC;2A;;;;;;;;;
 SEW-EURODRIVE MOVITRAC B MC07B0008-5A3-4-00 Frequenzumrichter 0,75kW 3-phasig 380-500V AC;SEW.MC07B0008-5A3-4-00;SEW-EURODRIVE;MC07B0008-5A3-4-00;;;1;stk;Frequenzumrichter;;;MC07B0008-5A3-4-00;Umformer;400V AC;2.4A;;;;;;;;;
 SEW-EURODRIVE MOVITRAC B MC07B0015-5A3-4-00 Frequenzumrichter 1,5kW 3-phasig 380-500V AC;SEW.MC07B0015-5A3-4-00;SEW-EURODRIVE;8284972;;;1;stk;Frequenzumrichter;;;MC07B0015-5A3-4-00;Umformer;400V AC;4A;;;;;;;;;

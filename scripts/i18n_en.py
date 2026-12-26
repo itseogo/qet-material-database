@@ -305,12 +305,26 @@ FUNCTION_TO_EN: dict[str, str] = {
     "SPS Funktionsmodul": "PLC function module",
     "SPS Ein-/Ausgangsmodul": "PLC I/O module",
     "SPS Leermodul": "PLC empty module",
+    "Bremswiderstand": "Braking resistor",
 }
 
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions
 DESC_REPLACEMENTS: list[tuple[str, str]] = [
     # Multi-word & compound electrical terms (longest first)
     ("Sicheres Digitaleingangsmodul", "safe digital input module"),
+    ("Analogausgangsmodul Spannung", "analog voltage output module"),
+    ("elektronisch gesichert", "electronically protected"),
+    ("Relais-Ausgangsmodul", "relay output module"),
+    ("Ausschaltverzögerung", "off-delay"),
+    ("Sicherheitsausgänge", "safety outputs"),
+    ("Sicherheitssensoren", "safety sensors"),
+    ("Bremsgleichrichter", "brake rectifier"),
+    ("Federkraftklemmen", "spring-cage terminals"),
+    ("Bremswiderstand", "braking resistor"),
+    ("Hilfsausgang", "auxiliary output"),
+    ("stromziehend", "sinking"),
+    ("Bediengerät", "operator panel"),
+    ("komplett", "complete"),
     ("Digitales Ein-/Ausgangsmodul", "digital I/O module"),
     ("Digitales Eingangsmodul", "digital input module"),
     ("Digitales Ausgangsmodul", "digital output module"),

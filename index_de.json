@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-25T14:51:30Z",
-  "commit": "faef0bb",
+  "database_updated": "2026-12-26T00:09:49Z",
+  "commit": "736398f",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "edd10c24a864aee36e15032faa799857448f46482909b7d1d92720f80899b180",
+  "all_sha256": "f0b4d3d69e1532e588fe97929f8b6c184ab3b98766ff32e85f54f590b3f3c55a",
   "manufacturers": [
     {
       "id": "abb",
@@ -35,6 +35,14 @@
       "items": 6,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "ad85a4acfcc70c8dec0ab38063ef43c2b32804c49655caf02f5334f2d9921478"
+    },
+    {
+      "id": "allen_bradley",
+      "name": "Allen-Bradley",
+      "file": "manufacturers_de/allen_bradley.csv",
+      "items": 4,
+      "updated": "2026-12-26T00:09:49Z",
+      "sha256": "9c60483b4603974f23d2a0691728a51b0760b0f0ad6567be56c978ae3a58055e"
     },
     {
       "id": "b_r",
@@ -137,7 +145,7 @@
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
       "items": 157,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T00:03:20Z",
       "sha256": "8f8bf3ed60cec2a9e3d6ddb8f3d15393ef50964ee15febb95778dfea2f9d0a35"
     },
     {
@@ -453,6 +461,14 @@
       "sha256": "9fbc102ecb36c98410b3723b6b90d8a3d16b150d4b74a4305e024cbe98c6d053"
     },
     {
+      "id": "omron",
+      "name": "Omron",
+      "file": "manufacturers_de/omron.csv",
+      "items": 3,
+      "updated": "2026-12-26T00:09:49Z",
+      "sha256": "451f5be4ae6a703deb8a048b5f9dd395fbe6e867e2ba4cad9010e84155b1a0ca"
+    },
+    {
       "id": "oppermann_regelgeraete",
       "name": "Oppermann Regelgeräte",
       "file": "manufacturers_de/oppermann_regelgeraete.csv",
@@ -481,16 +497,16 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 169,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T00:03:20Z",
       "sha256": "982573593c2514450eac820543bb41c6006c356e9069ca83b114863772087c18"
     },
     {
       "id": "pilz_gmbh_co_kg",
       "name": "Pilz GmbH & Co. KG",
       "file": "manufacturers_de/pilz_gmbh_co_kg.csv",
-      "items": 18,
+      "items": 19,
       "updated": "2026-12-23T16:53:34Z",
-      "sha256": "d19dc0fa41c24df4247e9e2c2f5f556acf1517197e5ac1d0cea545efd3623757"
+      "sha256": "1f3b36e682694efb7d8d504b5da0dab9c2377aaef289d9347a5d94d59686470e"
     },
     {
       "id": "pollmann",
@@ -553,7 +569,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 78,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T00:03:20Z",
       "sha256": "e4bf144abd2c950ecaa102935081d7d15128865f0ee5471ecd7aa0b088d8c3a8"
     },
     {
@@ -568,9 +584,9 @@
       "id": "sew_eurodrive",
       "name": "SEW-EURODRIVE",
       "file": "manufacturers_de/sew_eurodrive.csv",
-      "items": 8,
+      "items": 13,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "8dda7677757eb856c61a2e17349393c8b56ca7766575c7bb5ed0974de10442a2"
+      "sha256": "33a5e7309e90a8091cb72e33a1094c667deef6c777926691cb6a823c3de174a0"
     },
     {
       "id": "shelly",
@@ -705,7 +721,7 @@
       "name": "Weidmüller",
       "file": "manufacturers_de/weidmueller.csv",
       "items": 117,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T00:03:20Z",
       "sha256": "df5b3d053abe9ec5827333083dd9153b2c6894dbcdc997d8f5e610d41d28364d"
     },
     {

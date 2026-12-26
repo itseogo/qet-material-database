@@ -1,5 +1,10 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+SEW-EURODRIVE MOVIDRIVE B MDX61B0110-5A3-4-00/DER11B/DFP21B Frequenzumrichter;SEW.08279632;SEW-EURODRIVE;08279632;;;1;stk;Frequenzumrichter;;;MDX61B0110-5A3-4-00/DER11B/DFP21B;Umformer;;;;;;;;;;;
+SEW-EURODRIVE BW072-005 Bremswiderstand komplett;SEW.8260605;SEW-EURODRIVE;8260605;;;1;stk;Bremswiderstand;;;BW072-005;Umformer;;;;;;;;;;;
+SEW-EURODRIVE BMK 1,5 Bremsgleichrichter;SEW.08264635;SEW-EURODRIVE;08264635;;;1;stk;Gleichrichtermodul;;;BMK 1,5;Umformer;;;;;;;;;;;
+SEW-EURODRIVE DBG60B-10 Bediengerät für MOVIDRIVE B;SEW.28229150;SEW-EURODRIVE;28229150;;;1;stk;Bedienpanel;;;DBG60B-10;Umformer;;;;;;;;;;;
+SEW-EURODRIVE FBG11B Bediengerät für MOVITRAC B;SEW.18206352;SEW-EURODRIVE;18206352;;;1;stk;Bedienpanel;IP20;;FBG11B;Umformer;;;;;;;;;;;
 SEW-EURODRIVE MOVITRAC B MC07B0005-5A3-4-00 Frequenzumrichter 0,55kW 3-phasig 380-500V AC;SEW.MC07B0005-5A3-4-00;SEW-EURODRIVE;MC07B0005-5A3-4-00;;;1;stk;Frequenzumrichter;;;MC07B0005-5A3-4-00;Umformer;400V AC;2A;;;;;;;;;
 SEW-EURODRIVE MOVITRAC B MC07B0008-5A3-4-00 Frequenzumrichter 0,75kW 3-phasig 380-500V AC;SEW.MC07B0008-5A3-4-00;SEW-EURODRIVE;MC07B0008-5A3-4-00;;;1;stk;Frequenzumrichter;;;MC07B0008-5A3-4-00;Umformer;400V AC;2.4A;;;;;;;;;
 SEW-EURODRIVE MOVITRAC B MC07B0015-5A3-4-00 Frequenzumrichter 1,5kW 3-phasig 380-500V AC;SEW.MC07B0015-5A3-4-00;SEW-EURODRIVE;8284972;;;1;stk;Frequenzumrichter;;;MC07B0015-5A3-4-00;Umformer;400V AC;4A;;;;;;;;;

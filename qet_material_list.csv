@@ -3131,6 +3131,7 @@ Legrand CX3 Installation contactor REG 25A 2NO 230V AC without manual switch;LEG
 Legrand CX3 Installation contactor REG 25A 2NO 230V AC with manual switch;LEG.412544;Legrand;412544;;;1;pcs;Installation contactor;;;CX3 412544;Relays, contactors;230V AC;25A;;;17.8;83;66;;;;3245064125444
 Legrand CX3 Installation contactor REG 25A 4NO 230V AC with manual switch;LEG.412551;Legrand;412551;;;1;pcs;Installation contactor;;;CX3 412551;Relays, contactors;230V AC;25A;;;35.6;83;66;;;;3245064125512
 Legrand CX3 Installation contactor REG hum-free 25A 2NO 230V AC with manual switch;LEG.412558;Legrand;412558;;;1;pcs;Installation contactor;;;CX3 412558;Relays, contactors;230V AC;25A;;;17.8;83;66;;;;3245064125581
+Omron G9SE-221-T05 DC24 safety relay, 24V DC, 4 safety outputs 5A, 2x 5s off-delay, PNP-auxiliary output;OMRON.679416;Omron;679416;;Omron;1;pcs;safety relay;;;G9SE-221-T05 DC24;Relays, contactors;24V DC;5A;;;22,5;133;111,6;;;;4549734169356
 Coupling relay RIFLINE 2 CO, 24V DC, Push-in, without manual override;PXC.2903334;Phoenix Contact;2903334;;Phoenix Contact;1;pcs;;;;RIF-1-RPT-LDP-24DC/2X21;Relays, contactors;24 V DC;8 A;;;16;93;75;;;;4046356732277
 Coupling relay RIFLINE 2 CO, 230V AC, Push-in, without manual override;PXC.2903331;Phoenix Contact;2903331;;Phoenix Contact;1;pcs;;;;RIF-1-RPT-LV-230AC/2X21;Relays, contactors;230 V AC;8 A;;;16;93;75;;;;4046356732307
 Coupling relay RIFLINE 2 CO, 24V DC, Push-in, with manual override (test button);PXC.2903315;Phoenix Contact;2903315;;Phoenix Contact;1;pcs;;;;RIF-2-RPT-LDP-24DC/2X21;Relays, contactors;24 V DC;10 A;;;31;96;75;;;;4046356732178
@@ -5298,6 +5299,7 @@ Pilz PSEN 1.1p-20/8mm magnetic safety switch 24 V DC, 2 NO, IP65/IP67;PILZ.50422
 Pilz PSEN ma1.1p-10/3mm magnetic safety switch 24 V DC, 2 NO, IP65/IP67;PILZ.506411;Pilz GmbH & Co. KG;506411;;;1;pcs;safety switch;;;PSEN ma1.1p-10;Sensors, switches and pushbuttons;24 V DC;;;;;;;;;;4046548066791
 Pilz PSEN 1.1a-20/8mm/5m magnetic safety switch;PILZ.524126;Pilz GmbH & Co. KG;524126;;;1;pcs;safety switch;;;PSEN 1.1a-20;Sensors, switches and pushbuttons;;;;;;;;;;;4046548026641
 Pilz PSEN ml b 1.1 safety door system 24 V DC, mechanical locking, IP67;PILZ.570400;Pilz GmbH & Co. KG;570400;;;1;pcs;safety switch;;;PSEN ml b 1.1;Sensors, switches and pushbuttons;24 V DC;;;;;;;;;;4046548081725
+Pilz PSEN ix1 Interface for 4 PSEN 1 safety sensors, 24V DC, spring-cage terminals;PILZ.535120;Pilz GmbH & Co. KG;535120;;;1;pcs;safety switch;;;PSEN ix1;Sensors, switches and pushbuttons;24 V DC;;;;48;96;43,5;;;;4046548013474
 Rittal SK 3110.000 Enclosure-Innentemperaturregler Thermostat CO +5..+55°C;RIT.3110000;Rittal;3110.000;;;1;pcs;Thermostat;;;SK 3110.000;Sensors, switches and pushbuttons;230V AC;10A;;;;;;;;;4028177036598
 Rittal SK 3118.000 Enclosure-Hygrostat 50-100% rF CO;RIT.3118000;Rittal;3118.000;;;1;pcs;Hygrostat;;;SK 3118.000;Sensors, switches and pushbuttons;230V AC;10A;;;;;;;;;4028177036734
 Rittal SK 3114.200 Digitale Enclosure-Temperaturanzeige and -regler +5..+55°C with NTC-Fühler;RIT.3114200;Rittal;3114.200;;;1;pcs;Thermostat;;;SK 3114.200;Sensors, switches and pushbuttons;230V AC;;;;;;;;;;4028177631434
@@ -5562,6 +5564,10 @@ Weidmüller PRO ECO 72W 24V 3A Power supply 1-phase;WDM.1469470000;Weidmüller;1
 Weidmüller PRO ECO 120W 24V 5A Power supply 1-phase;WDM.1469480000;Weidmüller;1469480000;;;1;pcs;Power supply;;;PRO ECO 120W 24V 5A;Voltage source and generator;24V DC;5A;;;40;125;100;;;;4050118275476
 Weidmüller PRO ECO 240W 24V 10A Power supply 1-phase;WDM.1469490000;Weidmüller;1469490000;;;1;pcs;Power supply;;;PRO ECO 240W 24V 10A;Voltage source and generator;24V DC;10A;;;60;125;100;;;;4050118275599
 Weidmüller PRO ECO 480W 24V 20A Power supply 1-phase;WDM.1469510000;Weidmüller;1469510000;;;1;pcs;Power supply;;;PRO ECO 480W 24V 20A;Voltage source and generator;24V DC;20A;;;100;125;120;;;;4050118275483
+Allen-Bradley 1734-IB4 POINT I/O digital input module, 4-channel, 24V DC, sinking;AB.1734-IB4;Allen-Bradley;1734-IB4;;Allen-Bradley;1;pcs;PLC input module;;;1734-IB4;PLC;24V DC;;;;;;;;;;
+Allen-Bradley 1734-OB4E POINT I/O digital output module, 4-channel, 24V DC, electronically protected;AB.1734-OB4E;Allen-Bradley;1734-OB4E;;Allen-Bradley;1;pcs;PLC output module;;;1734-OB4E;PLC;24V DC;;;;;;;;;;
+Allen-Bradley 1734-OE2V POINT I/O analog voltage output module, 2-channel;AB.1734-OE2V;Allen-Bradley;1734-OE2V;;Allen-Bradley;1;pcs;PLC analog module;;;1734-OE2V;PLC;24V DC;;;;;;;;;;
+Allen-Bradley 1734-OW2 POINT I/O relay output module, 2-channel;AB.1734-OW2;Allen-Bradley;1734-OW2;;Allen-Bradley;1;pcs;PLC output module;;;1734-OW2;PLC;;;;;;;;;;;
 Beckhoff EK1814, EtherCAT coupler, 4 digitale inputs, 4 digitale outputs, 24 V DC;BECKHOFF.EK1814;Beckhoff Automation;EK1814;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1814;PLC;24 V DC;;;;;;;;;;
 Beckhoff EK1818, EtherCAT coupler, 8 digitale inputs, 4 digitale outputs, 24 V DC;BECKHOFF.EK1818;Beckhoff Automation;EK1818;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1818;PLC;;;;;;;;;;;
 Beckhoff EK1828, EtherCAT coupler, 4 digitale inputs, 8 digitale outputs, 24 V DC;BECKHOFF.EK1828;Beckhoff Automation;EK1828;;Beckhoff;1;pcs;EtherCAT coupler;;;EK1828;PLC;;;;;;;;;;;
@@ -5622,6 +5628,7 @@ Moxa EDS-2008-EL Unmanaged Industrial Ethernet Switch 8x RJ45;MOXA.EDS-2008-EL;M
 Moxa EDS-G2005-EL Unmanaged Gigabit Switch 5x RJ45 metal;MOXA.EDS-G2005-EL;Moxa;EDS-G2005-EL;;;1;pcs;Ethernet switch;;;EDS-G2005-EL;PLC;24V DC;;;;18;81;65;;;;
 Moxa EDS-G2008-EL Unmanaged Gigabit Switch 8x RJ45 metal;MOXA.EDS-G2008-EL;Moxa;EDS-G2008-EL;;;1;pcs;Ethernet switch;;;EDS-G2008-EL;PLC;24V DC;;;;36;81;65;;;;
 Moxa EDS-208A Unmanaged Industrial Ethernet Switch 8x RJ45 Aluminium;MOXA.EDS-208A;Moxa;EDS-208A;;;1;pcs;Ethernet switch;;;EDS-208A;PLC;24V DC;;;;50;115;70;;;;
+Omron CJ1W-ID232 digital input module, 32x 24V DC, MIL-connector;OMRON.177394;Omron;177394;;Omron;1;pcs;PLC input module;;;CJ1W-ID232;PLC;24V DC;;;;20;90;83,6;;;;4547648050319
 Phoenix Contact FL SWITCH 1005N Unmanaged Industrial Switch 5x RJ45;PXC.1085039;Phoenix Contact;1085039;;;1;pcs;Ethernet switch;;;FL SWITCH 1005N;PLC;24V DC;;;;22.5;117;84;;;;4055626834320
 Phoenix Contact FL SWITCH 1008N Unmanaged Industrial Switch 8x RJ45;PXC.1085256;Phoenix Contact;1085256;;;1;pcs;Ethernet switch;;;FL SWITCH 1008N;PLC;24V DC;;;;22.5;140.4;92.4;;;;4055626833590
 Phoenix Contact FL SWITCH 1016N Unmanaged Industrial Switch 16x RJ45;PXC.1085255;Phoenix Contact;1085255;;;1;pcs;Ethernet switch;;;FL SWITCH 1016N;PLC;24V DC;;;;40;140.4;92.4;;;;4055626835037
@@ -6225,6 +6232,7 @@ Endress+Hauser RN42 1-Kanal Ex-Power supply isolator Ex i wide-range 24-230V AC/
 Chr. Mayr ROBA switch 017.110.2 fast-switching rectifier, 100-500 V AC, 1,5 A, IP65/IP20;MAYR.017.110.2;Chr. Mayr GmbH + Co. KG;017.110.2;;Mayr;1;pcs;Rectifier module;size 10/20;;ROBA switch 017.110.2;Converters;100-500V AC;1,5 A;;;;;;;;;
 Chr. Mayr ROBA switch 24V 018.100.2 fast-switching module, 24 V DC, 5 A, IP00;MAYR.018.100.2;Chr. Mayr GmbH & Co. KG;018.100.2;;Mayr;1;pcs;Fast-switching module;holding voltage 6/8/12/16 V;;ROBA switch 24V 018.100.2;Converters;24V DC;5 A;;;;;;;;;
 Chr. Mayr ROBA multiswitch 019.100.2 fast-switching rectifier, 100-500 V AC, 2 A, IP65/IP20;MAYR.019.100.2;Chr. Mayr GmbH & Co. KG;019.100.2;;Mayr;1;pcs;Rectifier module;size 10, UO 90 V DC, UH 52 V DC;;ROBA multiswitch 019.100.2;Converters;100-500V AC;2 A;;;;;;;;;
+Omron JZAB0P7BAA Frequency inverter, 1,1kW, 5A, 230V AC, 1-phase, max. 400Hz;OMRON.246649;Omron;246649;;Omron;1;pcs;Frequency inverter (VFD);IP20;;JZAB0P7BAA;Converters;230V AC;5A;;;108;128;137,5;;;;4547648550635
 3-way isolation amplifier MINI Analog Pro, konfigurierbar (mA/V), Push-in, 6,2mm;PXC.2902040;Phoenix Contact;2902040;;Phoenix Contact;1;pcs;;;;MINI MCR-2-UI-UI-PT;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356652063
 3-way isolation amplifier MINI Analog Pro, konfigurierbar (mA/V), screw, 6,2mm;PXC.2902037;Phoenix Contact;2902037;;Phoenix Contact;1;pcs;;;;MINI MCR-2-UI-UI;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356649728
 3-way isolation amplifier MINI Analog Pro, 0/4-20mA -> 0/4-20mA, Push-in, 6,2mm;PXC.2901999;Phoenix Contact;2901999;;Phoenix Contact;1;pcs;;;;MINI MCR-2-I-I-PT;Converters;24 V DC;;;;6,2;109,8;119,2;;;;4046356649506
@@ -6256,6 +6264,11 @@ Schneider Electric Altivar Machine ATV320U40N4C Frequency inverter 4,0kW 3-phase
 Schneider Electric Altivar Machine ATV320U75N4C Frequency inverter 7,5kW 3-phase 380-500V AC;SCH.ATV320U75N4C;Schneider Electric;ATV320U75N4C;;;1;pcs;Frequency inverter (VFD);;;ATV320U75N4C;Converters;400V AC;;;;;;;;;;3606489917807
 Schneider Electric Altivar Machine ATV320D11N4C Frequency inverter 11kW 3-phase 380-500V AC;SCH.ATV320D11N4C;Schneider Electric;ATV320D11N4C;;;1;pcs;Frequency inverter (VFD);;;ATV320D11N4C;Converters;400V AC;;;;;;;;;;3606489917814
 Schneider Electric Altivar Machine ATV320D15N4C Frequency inverter 15kW 3-phase 380-500V AC;SCH.ATV320D15N4C;Schneider Electric;ATV320D15N4C;;;1;pcs;Frequency inverter (VFD);;;ATV320D15N4C;Converters;400V AC;;;;;;;;;;3606489917821
+SEW-EURODRIVE MOVIDRIVE B MDX61B0110-5A3-4-00/DER11B/DFP21B Frequency inverter;SEW.08279632;SEW-EURODRIVE;08279632;;;1;pcs;Frequency inverter (VFD);;;MDX61B0110-5A3-4-00/DER11B/DFP21B;Converters;;;;;;;;;;;
+SEW-EURODRIVE BW072-005 braking resistor complete;SEW.8260605;SEW-EURODRIVE;8260605;;;1;pcs;Braking resistor;;;BW072-005;Converters;;;;;;;;;;;
+SEW-EURODRIVE BMK 1,5 brake rectifier;SEW.08264635;SEW-EURODRIVE;08264635;;;1;pcs;Rectifier module;;;BMK 1,5;Converters;;;;;;;;;;;
+SEW-EURODRIVE DBG60B-10 operator panel for MOVIDRIVE B;SEW.28229150;SEW-EURODRIVE;28229150;;;1;pcs;HMI panel;;;DBG60B-10;Converters;;;;;;;;;;;
+SEW-EURODRIVE FBG11B operator panel for MOVITRAC B;SEW.18206352;SEW-EURODRIVE;18206352;;;1;pcs;HMI panel;IP20;;FBG11B;Converters;;;;;;;;;;;
 SEW-EURODRIVE MOVITRAC B MC07B0005-5A3-4-00 Frequency inverter 0,55kW 3-phase 380-500V AC;SEW.MC07B0005-5A3-4-00;SEW-EURODRIVE;MC07B0005-5A3-4-00;;;1;pcs;Frequency inverter (VFD);;;MC07B0005-5A3-4-00;Converters;400V AC;2A;;;;;;;;;
 SEW-EURODRIVE MOVITRAC B MC07B0008-5A3-4-00 Frequency inverter 0,75kW 3-phase 380-500V AC;SEW.MC07B0008-5A3-4-00;SEW-EURODRIVE;MC07B0008-5A3-4-00;;;1;pcs;Frequency inverter (VFD);;;MC07B0008-5A3-4-00;Converters;400V AC;2.4A;;;;;;;;;
 SEW-EURODRIVE MOVITRAC B MC07B0015-5A3-4-00 Frequency inverter 1,5kW 3-phase 380-500V AC;SEW.MC07B0015-5A3-4-00;SEW-EURODRIVE;8284972;;;1;pcs;Frequency inverter (VFD);;;MC07B0015-5A3-4-00;Converters;400V AC;4A;;;;;;;;;
