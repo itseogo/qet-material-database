@@ -37,15 +37,15 @@ Jung IPR 300 SREG KNX IP-Router Secure 2 mod. REG;JUNG.IPR300SREG;Jung;IPR 300 S
 Jung 2308.16 REGHM KNX Switch actuator 8-way 16A manual override REG;JUNG.2308.16REGHM;Jung;2308.16 REGHM;;;1;pcs;KNX switch actuator;;;2308.16 REGHM;KNX;230V AC;16A;;;144;90;70;;;;4011377020924
 Jung 2504 REGHE KNX Blind actuator 4-way 230V AC 4 mod. REG;JUNG.2504REGHE;Jung;2504 REGHE;;;1;pcs;KNX blind actuator;;;2504 REGHE;KNX;230V AC;;;;72;90;70;;;;4011377020955
 Jung 3904 REGHE KNX LED-Universal-Dimming actuator 4-way REG;JUNG.3904REGHE;Jung;3904 REGHE;;;1;pcs;KNX dimming actuator;;;3904 REGHE;KNX;230V AC;;;;72;90;70;;;;4011377117020
-Unterputz-Aus-/Wechselschalter-Einsatz 506 U;JUNG.506U;Jung;506 U;;Jung;1;pcs;;;;506 U;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377262706
-Unterputz-Serienschalter-Einsatz 505 U;JUNG.505U;Jung;505 U;;Jung;1;pcs;;;;505 U;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377261303
-Unterputz-Kreuzschalter-Einsatz 507 U;JUNG.507U;Jung;507 U;;Jung;1;pcs;;;;507 U;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377263307
-Unterputz-Doppelwechselschalter-Einsatz 509 U;JUNG.509U;Jung;509 U;;Jung;1;pcs;;;;509 U;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377263703
-Unterputz-Taster-Einsatz (1 NO) 531 U;JUNG.531U;Jung;531 U;;Jung;1;pcs;;;;531 U;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377272903
-Unterputz-Jalousieschalter-Einsatz 509 VU;JUNG.509VU;Jung;509 VU;;Jung;1;pcs;;;;509 VU;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377264007
-Unterputz-Jalousietaster-Einsatz 539 VU;JUNG.539VU;Jung;539 VU;;Jung;1;pcs;;;;539 VU;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377274808
-SCHUKO-Socket A-Series, Unterputz, alpine white;JUNG.A1520WW;Jung;A 1520 WW;;Jung;1;pcs;;;;A 1520 WW;Sensors, switches and pushbuttons;250 V;16 A;;;55;55;30;;;;4011377057487
-SCHUKO-Socket with hinged lid A-Series, Unterputz, alpine white;JUNG.A1520KLWW;Jung;A 1520 KL WW;;Jung;1;pcs;;;;A 1520 KL WW;Sensors, switches and pushbuttons;250 V;16 A;;;55;55;30;;;;4011377059344
+flush-mount-Aus-/Wechselschalter-Einsatz 506 U;JUNG.506U;Jung;506 U;;Jung;1;pcs;;;;506 U;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377262706
+flush-mount-Serienschalter-Einsatz 505 U;JUNG.505U;Jung;505 U;;Jung;1;pcs;;;;505 U;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377261303
+flush-mount-Kreuzschalter-Einsatz 507 U;JUNG.507U;Jung;507 U;;Jung;1;pcs;;;;507 U;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377263307
+flush-mount-Doppelwechselschalter-Einsatz 509 U;JUNG.509U;Jung;509 U;;Jung;1;pcs;;;;509 U;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377263703
+flush-mount-Taster-Einsatz (1 NO) 531 U;JUNG.531U;Jung;531 U;;Jung;1;pcs;;;;531 U;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377272903
+flush-mount-Jalousieschalter-Einsatz 509 VU;JUNG.509VU;Jung;509 VU;;Jung;1;pcs;;;;509 VU;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377264007
+flush-mount-Jalousietaster-Einsatz 539 VU;JUNG.539VU;Jung;539 VU;;Jung;1;pcs;;;;539 VU;Sensors, switches and pushbuttons;250 V;10 A;;;71;71;32;;;;4011377274808
+SCHUKO-Socket A-Series, flush-mount, alpine white;JUNG.A1520WW;Jung;A 1520 WW;;Jung;1;pcs;;;;A 1520 WW;Sensors, switches and pushbuttons;250 V;16 A;;;55;55;30;;;;4011377057487
+SCHUKO-Socket with hinged lid A-Series, flush-mount, alpine white;JUNG.A1520KLWW;Jung;A 1520 KL WW;;Jung;1;pcs;;;;A 1520 KL WW;Sensors, switches and pushbuttons;250 V;16 A;;;55;55;30;;;;4011377059344
 Wippe 1-way A-Series, alpine white;JUNG.A590WW;Jung;A 590 WW;;Jung;1;pcs;;;;A 590 WW;Sensors, switches and pushbuttons;;;;;55;55;;;;;4011377030459
 Serienwippe 2-way A-Series, alpine white;JUNG.A595WW;Jung;A 595 WW;;Jung;1;pcs;;;;A 595 WW;Sensors, switches and pushbuttons;;;;;55;55;;;;;4011377031852
 Abdeckrahmen 1-way A-Series, alpine white;JUNG.A581WW;Jung;A 581 WW;;Jung;1;pcs;;;;A 581 WW;Sensors, switches and pushbuttons;;;;;80;80;10;;;;4011377042452

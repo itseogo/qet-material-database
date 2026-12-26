@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:20:25Z",
-  "commit": "e23df4b",
+  "database_updated": "2026-12-26T16:23:43Z",
+  "commit": "db8a1a0",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "c661d7c8580115907fe7762b0dc37812f384056addf305acdf3ef2b55fe8d616",
+  "all_sha256": "b339fc8530b189fe290e080eb523b15e756ca98aa4a4888fb9bb13abe8156953",
   "manufacturers": [
     {
       "id": "abb",
@@ -235,6 +235,14 @@
       "items": 3,
       "updated": "2026-12-26T03:29:27Z",
       "sha256": "518ccb097a2f21c6ce6d84af4c74086ed6adf99903b46849f141ffbce6c3827e"
+    },
+    {
+      "id": "ekey_biometric_systems",
+      "name": "ekey biometric systems",
+      "file": "manufacturers_de/ekey_biometric_systems.csv",
+      "items": 9,
+      "updated": "2026-12-26T16:23:43Z",
+      "sha256": "b83d5fc4d27a488e8b694a8d33fe53a09c536f221b73d4bd7dbf8b8b582b8409"
     },
     {
       "id": "elmeko",
@@ -489,7 +497,7 @@
       "name": "JUMO",
       "file": "manufacturers_de/jumo.csv",
       "items": 20,
-      "updated": "2026-12-26T16:20:25Z",
+      "updated": "2026-12-26T16:20:32Z",
       "sha256": "7048ad0da8cf22d90be78f2ec8b75a8fac2d40399234cea519b226c5fa869c12"
     },
     {
@@ -651,6 +659,14 @@
       "items": 68,
       "updated": "2026-12-22T18:40:57Z",
       "sha256": "cb284bfb73d7e2d95e2f27fe88fc2aa2a93e95cddb7ea48dc7fcef8dc4fe1e11"
+    },
+    {
+      "id": "my_pv_gmbh",
+      "name": "my-PV GmbH",
+      "file": "manufacturers_de/my_pv_gmbh.csv",
+      "items": 10,
+      "updated": "2026-12-26T16:23:43Z",
+      "sha256": "3cb24bf5a43a19edacc849127b0e137df58ecee2bd00934a5575aa5853042c34"
     },
     {
       "id": "neutrik",
@@ -857,7 +873,7 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 1086,
-      "updated": "2026-12-26T04:26:19Z",
+      "updated": "2026-12-26T16:20:32Z",
       "sha256": "b19d4b6beeb7de66d47ea7fc48cf8d897a129ce7f8882cfde5f78646fa37278c"
     },
     {
@@ -965,12 +981,28 @@
       "sha256": "9bb227e21761088e2c850c91422fc6b820e0a74de26d3e952ad6d647af067160"
     },
     {
+      "id": "trilux_gmbh",
+      "name": "TRILUX GmbH",
+      "file": "manufacturers_de/trilux_gmbh.csv",
+      "items": 10,
+      "updated": "2026-12-26T16:23:43Z",
+      "sha256": "05b4c49c26dde819b8d9747d659143204d933f2b1c3b425ff78f46a9dee68af8"
+    },
+    {
       "id": "ubiquiti",
       "name": "Ubiquiti",
       "file": "manufacturers_de/ubiquiti.csv",
       "items": 32,
       "updated": "2026-12-25T14:49:00Z",
       "sha256": "dfb32253e695c81e994d61322ccf9f40189ef8b1ca3bf1e32699f9a6dd8649fd"
+    },
+    {
+      "id": "vaillant_deutschland",
+      "name": "Vaillant Deutschland",
+      "file": "manufacturers_de/vaillant_deutschland.csv",
+      "items": 8,
+      "updated": "2026-12-26T16:23:43Z",
+      "sha256": "8a8fa1f55d8440da7c10e79b1c2094983f3ab97fa29ef34ecb4c45ed139ff781"
     },
     {
       "id": "vega",
@@ -1035,6 +1067,14 @@
       "items": 17,
       "updated": "2026-12-26T04:23:53Z",
       "sha256": "e3762a22eede767696ba47991a0af11a2435a5ec2af9e3bd04054a9bddf60128"
+    },
+    {
+      "id": "werma_signaltechnik",
+      "name": "WERMA Signaltechnik",
+      "file": "manufacturers_de/werma_signaltechnik.csv",
+      "items": 11,
+      "updated": "2026-12-26T16:23:43Z",
+      "sha256": "87ddd437a1295d2ddf369fcc835e88dc5ce5961bf5b0f079a0bf361ebe404807"
     },
     {
       "id": "wieland_electric_gmbh",
