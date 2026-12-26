@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:23:43Z",
-  "commit": "db8a1a0",
+  "database_updated": "2026-12-26T16:23:51Z",
+  "commit": "81d1978",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "b21a70c65351c55842f180dd222a38fdff31d6899f0a083352e1b40af7fffa93",
+  "all_sha256": "3c377e1526af42505ad58058b18098e2e348c419fb79be1cbf50470e78c10581",
   "manufacturers": [
     {
       "id": "abb",
@@ -192,9 +192,9 @@
       "id": "draka",
       "name": "Draka",
       "file": "manufacturers/draka.csv",
-      "items": 27,
+      "items": 39,
       "updated": "2026-12-26T03:29:27Z",
-      "sha256": "f3bfc636c58e8d3c16040c6b2315acd11afa250fdb27c43dbf9366a8995ed48c"
+      "sha256": "5b8ca18165c61c3bd14c96d6825c196137eb1919bfd56c44056c5d55705be3f8"
     },
     {
       "id": "e_t_a",
@@ -241,7 +241,7 @@
       "name": "ekey biometric systems",
       "file": "manufacturers/ekey_biometric_systems.csv",
       "items": 9,
-      "updated": "2026-12-26T16:23:43Z",
+      "updated": "2026-12-26T16:23:51Z",
       "sha256": "16c9f1a87ebfaacfeb4c6c391b4d956939b5755d47408604b9bf4cf8edf766d6"
     },
     {
@@ -665,7 +665,7 @@
       "name": "my-PV GmbH",
       "file": "manufacturers/my_pv_gmbh.csv",
       "items": 10,
-      "updated": "2026-12-26T16:23:43Z",
+      "updated": "2026-12-26T16:23:51Z",
       "sha256": "5427948a13e9ab827471d27779a83ca0fd40cf3f4ae37fc46ca2dc9f098dba75"
     },
     {
@@ -985,7 +985,7 @@
       "name": "TRILUX GmbH",
       "file": "manufacturers/trilux_gmbh.csv",
       "items": 10,
-      "updated": "2026-12-26T16:23:43Z",
+      "updated": "2026-12-26T16:23:51Z",
       "sha256": "91c5aad7453e6e20e4fec031d5298aa2f1f4125ce8000c8652af10146669b90e"
     },
     {
@@ -1001,7 +1001,7 @@
       "name": "Vaillant Deutschland",
       "file": "manufacturers/vaillant_deutschland.csv",
       "items": 8,
-      "updated": "2026-12-26T16:23:43Z",
+      "updated": "2026-12-26T16:23:51Z",
       "sha256": "df8f39189c5801a826c9b5dc3bc7bdf2756a3693cb115c6b8794fdd6a0b364e0"
     },
     {
@@ -1073,7 +1073,7 @@
       "name": "WERMA Signaltechnik",
       "file": "manufacturers/werma_signaltechnik.csv",
       "items": 11,
-      "updated": "2026-12-26T16:23:43Z",
+      "updated": "2026-12-26T16:23:51Z",
       "sha256": "3311d00067e82516c0ae0b90f7d43542f280807eff26a1e1a30595d4eeb12253"
     },
     {

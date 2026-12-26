@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,802 items, English default):**
+> **Direct download – complete database (all 8,814 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -162,13 +162,13 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Rittal** | [`Rittal_all.csv`](data-english/Cable_Entries/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 polyamide cable glands M12–M63 incl. locknut IP68) |
 | **WISKA** | [`WISKA_all.csv`](data-english/Cable_Entries/WISKA/WISKA_all.csv) | `SPRINT_ESKV_Kabelverschraubungen` (SPRINT ESKV 12–63 polyamide cable glands light grey IP68) |
 
-#### `data-english/Cables/` (686 items)
+#### `data-english/Cables/` (698 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Lapp** | [`Lapp_all.csv`](data-english/Cables/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (up to 240 mm²), `H05V-K` (0.5–1.0 mm²), `H07V-K` (1.5–25 mm²), `NSGAFOEU` (1.8/3 kV short-circuit-proof 1.5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `Fernmelde_und_Datenkabel_UNITRONIC` (UNITRONIC LiYCY TP, Li2YCYv TP, BUS LD & A-2YF(L)2Y), `KNX_EIB_Busleitung` (UNITRONIC BUS EIB PVC/H/COMBI), `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Helukabel** | [`Helukabel_all.csv`](data-english/Cables/Helukabel/Helukabel_all.csv) | `NYM-J`, `NYY-J`, `JZ-500_OZ-500`, `Y-CY-JZ_Y-CY-OZ`, `H07RN-F` (up to 300 mm²), `NSGAFOEU` (1.8/3 kV short-circuit-proof 1.5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (E-BUS KNX PVC/FRNC/PE), `Cat7_Verlegekabel` |
 | **Faber Kabel** | [`Faber_Kabel_all.csv`](data-english/Cables/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `Fernmeldekabel_J-HStH` (halogen-free J-H(St)H), `Brandmeldekabel_J-YStY_J-HStH_JE-HStH` (J-Y(St)Y BMK red, J-H(St)H BMK red, JE-H(St)H FE180/E30–E90 orange), `Halogenfreie_Kabel_NHXMH_N2XH_NHXH` (NHXMH-J, N2XH-J, (N)HXH-J FE180/E30 & E90), `KNX_EIB_Busleitung` (EIB KNX PVC/FRNC/PE), `Cat7_Verlegekabel` (Simplex & Duplex) |
-| **Draka** | [`Draka_all.csv`](data-english/Cables/Draka/Draka_all.csv) | `LWL_Universalkabel_und_Aussenkabel` (27: UCFibre U-DQ(ZN)BH universal, A-DQ(ZN)B2Y outdoor, I-V(ZN)H & UC home fibre I-DH indoor fiber optic cables, OS2/OM1–OM5) |
+| **Draka** | [`Draka_all.csv`](data-english/Cables/Draka/Draka_all.csv) | `LWL_Universalkabel_und_Aussenkabel` (27: UCFibre U-DQ(ZN)BH universal, A-DQ(ZN)B2Y outdoor, I-V(ZN)H & UC home fibre I-DH indoor fiber optic cables, OS2/OM1–OM5), `UC_Datenkabel_Cat6_Cat7_Cat7A` (12: UC400 Cat.6, UC900 Cat.7 LSHF/PE, UC1500 Cat.7A & UC HOME Cat.7 Simplex/Duplex copper data cables) |
 | **DIGITUS** | [`DIGITUS_all.csv`](data-english/Cables/DIGITUS/DIGITUS_all.csv) | `LWL_Patchkabel` (22: LSZH OM4 & OS2 LC/LC, SC/LC duplex & LC-APC simplex fiber optic patch cables, 1–15 m) |
 | **Easylan** | [`Easylan_all.csv`](data-english/Cables/Easylan/Easylan_all.csv) | `LWL_Universalkabel_U-DQZNBH` (8: U-DQ(ZN)BH 4–48F OS2/OM3/OM4 halogen-free fiber optic universal cables) |
 | **Corning** | [`Corning_all.csv`](data-english/Cables/Corning/Corning_all.csv) | `LWL_Universalkabel_und_Aussenkabel` (5: U-DQ(ZN)BH OM3/OM4 universal & A-DQ(ZN)2Y 48–96F OS2 outdoor fiber optic cables) |
@@ -417,7 +417,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.802 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.814 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -593,13 +593,13 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Rittal** | [`Rittal_all.csv`](data-german/Kabeleinfuehrung/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 Polyamid-Kabelverschraubungen M12–M63 inkl. Gegenmutter IP68) |
 | **WISKA** | [`WISKA_all.csv`](data-german/Kabeleinfuehrung/WISKA/WISKA_all.csv) | `SPRINT_ESKV_Kabelverschraubungen` (SPRINT ESKV 12–63 Polyamid-Kabelverschraubungen lichtgrau IP68) |
 
-#### `data-german/Kabel/` (686 Artikel)
+#### `data-german/Kabel/` (698 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Lapp** | [`Lapp_all.csv`](data-german/Kabel/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (bis 240 mm²), `H05V-K` (0,5–1,0 mm²), `H07V-K` (1,5–25 mm²), `NSGAFOEU` (1,8/3 kV kurzschlussfest 1,5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `Fernmelde_und_Datenkabel_UNITRONIC` (UNITRONIC LiYCY TP, Li2YCYv TP, BUS LD & A-2YF(L)2Y), `KNX_EIB_Busleitung` (UNITRONIC BUS EIB PVC/H/COMBI), `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Helukabel** | [`Helukabel_all.csv`](data-german/Kabel/Helukabel/Helukabel_all.csv) | `NYM-J`, `NYY-J`, `JZ-500_OZ-500`, `Y-CY-JZ_Y-CY-OZ`, `H07RN-F` (bis 300 mm²), `NSGAFOEU` (1,8/3 kV kurzschlussfest 1,5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (E-BUS KNX PVC/FRNC/PE), `Cat7_Verlegekabel` |
 | **Faber Kabel** | [`Faber_Kabel_all.csv`](data-german/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (bis 300 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `Fernmeldekabel_J-HStH` (halogenfreies J-H(St)H), `Brandmeldekabel_J-YStY_J-HStH_JE-HStH` (J-Y(St)Y BMK rot, J-H(St)H BMK rot, JE-H(St)H FE180/E30–E90 orange), `Halogenfreie_Kabel_NHXMH_N2XH_NHXH` (NHXMH-J, N2XH-J, (N)HXH-J FE180/E30 & E90), `KNX_EIB_Busleitung` (EIB KNX PVC/FRNC/PE), `Cat7_Verlegekabel` (Simplex & Duplex) |
-| **Draka** | [`Draka_all.csv`](data-german/Kabel/Draka/Draka_all.csv) | `LWL_Universalkabel_und_Aussenkabel` (27: UCFibre U-DQ(ZN)BH Universal-, A-DQ(ZN)B2Y Außen-, I-V(ZN)H & UC home fibre I-DH Innen-LWL-Kabel, OS2/OM1–OM5) |
+| **Draka** | [`Draka_all.csv`](data-german/Kabel/Draka/Draka_all.csv) | `LWL_Universalkabel_und_Aussenkabel` (27: UCFibre U-DQ(ZN)BH Universal-, A-DQ(ZN)B2Y Außen-, I-V(ZN)H & UC home fibre I-DH Innen-LWL-Kabel, OS2/OM1–OM5), `UC_Datenkabel_Cat6_Cat7_Cat7A` (12: UC400 Cat.6, UC900 Cat.7 LSHF/PE, UC1500 Cat.7A & UC HOME Cat.7 Simplex/Duplex Kupfer-Datenkabel) |
 | **DIGITUS** | [`DIGITUS_all.csv`](data-german/Kabel/DIGITUS/DIGITUS_all.csv) | `LWL_Patchkabel` (22: LSZH OM4 & OS2 LC/LC, SC/LC Duplex & LC-APC Simplex LWL-Patchkabel, 1–15 m) |
 | **Easylan** | [`Easylan_all.csv`](data-german/Kabel/Easylan/Easylan_all.csv) | `LWL_Universalkabel_U-DQZNBH` (8: U-DQ(ZN)BH 4–48F OS2/OM3/OM4 halogenfreie LWL-Universalkabel) |
 | **Corning** | [`Corning_all.csv`](data-german/Kabel/Corning/Corning_all.csv) | `LWL_Universalkabel_und_Aussenkabel` (5: U-DQ(ZN)BH OM3/OM4 Universal- & A-DQ(ZN)2Y 48–96F OS2 LWL-Außenkabel) |
