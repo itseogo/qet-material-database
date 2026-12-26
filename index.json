@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T17:28:47Z",
-  "commit": "e8c32bb",
+  "database_updated": "2026-12-26T17:34:27Z",
+  "commit": "43b56b9",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "e58855d7d31845b1a8b126e5a6c67552032eb897a613e93e94f65be658b9e3ec",
+  "all_sha256": "b938c774a073106113cc793a2dcb46652679c643ccfaa8496e149c48cfe41b35",
   "manufacturers": [
     {
       "id": "abb",
@@ -625,7 +625,7 @@
       "name": "Legrand",
       "file": "manufacturers/legrand.csv",
       "items": 3036,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T17:34:27Z",
       "sha256": "5f0ddba519f3320ff30c33414d9c6c9a025894866ccae8696f51f93aed23e760"
     },
     {
@@ -1176,9 +1176,9 @@
       "id": "weidmueller",
       "name": "Weidmüller",
       "file": "manufacturers/weidmueller.csv",
-      "items": 173,
+      "items": 11799,
       "updated": "2026-12-26T17:28:47Z",
-      "sha256": "b3be69eff9aa54102c84bf3873e104295e53abfdf6a6df45917dd5931472d017"
+      "sha256": "9cc646692fc5467f41c6abc45a773744b6dab3cfefc353372922031ef5f5bb36"
     },
     {
       "id": "weinzierl",

@@ -1,0 +1,371 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Weidmüller CH-SMC-00.80-ECS180 – Energieleitung;WM.2784120080;Weidmüller;2784120080;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.80-ECS180;Kabel;;;;;;;;;;;4064675329718
+Weidmüller CH-SMC-00.33-ECS180 – Energieleitung;WM.2784120033;Weidmüller;2784120033;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.33-ECS180;Kabel;;;;;;;;;;;4064675061007
+Weidmüller CH-SMC-00.33-ECB180 – Energieleitung;WM.2784110033;Weidmüller;2784110033;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.33-ECB180;Kabel;;;;;;;;;;;4064675060796
+Weidmüller CH-SMC-00.95-ECB90 – Energieleitung;WM.2817650095;Weidmüller;2817650095;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.95-ECB90;Kabel;;;;;;;;;;;4064675323075
+Weidmüller CH-SMC-00.33-CG90 – Energieleitung;WM.2775910033;Weidmüller;2775910033;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.33-CG90;Kabel;;;;;;;;;;;4064675041511
+Weidmüller CH-SMC-KB-2X1.5-6KV- – Datenkabel Kupfer, Leitung, Anzahl der A;WM.2852960050;Weidmüller;2852960050;;;1;stk;Leitung / Patchkabel;;;CH-SMC-KB-2X1.5-6KV-;Kabel;;;;;;;;;;;4064675474661
+Weidmüller CH-SMC-00.80-VC180 – Energieleitung;WM.2775880080;Weidmüller;2775880080;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.80-VC180;Kabel;;;;;;;;;;;4064675329909
+Weidmüller CH-SMC-00.60-ECB90 – Energieleitung;WM.2817650060;Weidmüller;2817650060;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.60-ECB90;Kabel;;;;;;;;;;;4064675323051
+Weidmüller CH-SMC-00.33-VC180 – Energieleitung;WM.2775880033;Weidmüller;2775880033;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.33-VC180;Kabel;;;;;;;;;;;4064675041528
+Weidmüller CH-SMC-00.33-Y2C180 – Energieleitung;WM.2775940033;Weidmüller;2775940033;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.33-Y2C180;Kabel;;;;;;;;;;;4064675041504
+Weidmüller CH-SMC-00.80-CG90 – Energieleitung;WM.2775910080;Weidmüller;2775910080;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.80-CG90;Kabel;;;;;;;;;;;4064675329732
+Weidmüller CH-SMC-00.80-OVP180 – Energieleitung;WM.2853620080;Weidmüller;2853620080;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.80-OVP180;Kabel;;;;;;;;;;;4064675477549
+Weidmüller CH-SMC-00.33-OVP180 – Energieleitung;WM.2853620033;Weidmüller;2853620033;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.33-OVP180;Kabel;;;;;;;;;;;4064675477518
+Weidmüller CH-SMC-01.20-ECB90 – Energieleitung;WM.2817650120;Weidmüller;2817650120;;;1;stk;Leitung / Patchkabel;;;CH-SMC-01.20-ECB90;Kabel;;;;;;;;;;;4064675323082
+Weidmüller CH-SMC-00.33-YCC90 – Energieleitung;WM.2774930033;Weidmüller;2774930033;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.33-YCC90;Kabel;;;;;;;;;;;4064675041542
+Weidmüller CH-SMC-00.33-ECB90 – Energieleitung;WM.2817650033;Weidmüller;2817650033;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.33-ECB90;Kabel;;;;;;;;;;;4064675323044
+Weidmüller CH-SMC-00.80-ECB90 – Energieleitung;WM.2817650080;Weidmüller;2817650080;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.80-ECB90;Kabel;;;;;;;;;;;4064675323068
+Weidmüller CH-SMC-00.33-VCC180 – Energieleitung;WM.2775840033;Weidmüller;2775840033;;;1;stk;Leitung / Patchkabel;;;CH-SMC-00.33-VCC180;Kabel;;;;;;;;;;;4064675041535
+Weidmüller IE-DM – Gerätemarkierung, Länge: 210 mm, Aufgedr;WM.8813500000;Weidmüller;8813500000;;;1;stk;Leitung / Patchkabel;;;IE-DM;Kabel;;;;;;;;;;;4032248513345
+Weidmüller IE-C7BS8UG-100 – Datenkabel Kupfer, Installationskabel, C;WM.8813140000;Weidmüller;8813140000;;;1;stk;Leitung / Patchkabel;;;IE-C7BS8UG-100;Kabel;;;;;;;;;;;4032248512898
+Weidmüller IE-C7ES8UG-100 – Datenkabel Kupfer, Systemkabel, Cat.7 (I;WM.8813180000;Weidmüller;8813180000;;;1;stk;Leitung / Patchkabel;;;IE-C7ES8UG-100;Kabel;;;;;;;;;;;4032248513031
+Weidmüller IE-FM5Z2VO0002MSD0SD – Datenleitung (konfektioniert) LWL, ZIPCO;WM.8813310000;Weidmüller;8813310000;;;1;stk;Leitung / Patchkabel;;;IE-FM5Z2VO0002MSD0SD;Kabel;;;;;;;;;;;4032248513161
+Weidmüller IE-C7BS8VG-100 – Datenkabel Kupfer, Installationskabel, C;WM.8813130000;Weidmüller;8813130000;;;1;stk;Leitung / Patchkabel;;;IE-C7BS8VG-100;Kabel;;;;;;;;;;;4032248512881
+Weidmüller IE-FM6Z2VO0002MST0ST – Datenleitung (konfektioniert) LWL, ZIPCO;WM.8813280000;Weidmüller;8813280000;;;1;stk;Leitung / Patchkabel;;;IE-FM6Z2VO0002MST0ST;Kabel;;;;;;;;;;;4032248513130
+Weidmüller IE-C5ES8UG-100 – Datenkabel Kupfer, Systemkabel, Cat.5 (I;WM.8813200000;Weidmüller;8813200000;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8UG-100;Kabel;;;;;;;;;;;4032248513055
+Weidmüller IE-FM6Z2VO0003MST0ST – Datenleitung (konfektioniert) LWL, ZIPCO;WM.8813290000;Weidmüller;8813290000;;;1;stk;Leitung / Patchkabel;;;IE-FM6Z2VO0003MST0ST;Kabel;;;;;;;;;;;4032248513147
+Weidmüller IE-C7ES8VG-100 – Datenkabel Kupfer, Systemkabel, Cat.7 (I;WM.8813170000;Weidmüller;8813170000;;;1;stk;Leitung / Patchkabel;;;IE-C7ES8VG-100;Kabel;;;;;;;;;;;4032248513024
+Weidmüller IE-C6ES8UG0200A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8909650200;Weidmüller;8909650200;;;1;stk;Leitung / Patchkabel;;;IE-C6ES8UG0200A40A40;Kabel;;;;;;;;;;;4032248691067
+Weidmüller IE-C6FS8UG0005A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8941350005;Weidmüller;8941350005;;;1;stk;Leitung / Patchkabel;;;IE-C6FS8UG0005A40A40;Kabel;;;;;;;;;;;4032248734580
+Weidmüller IE-C6FS8UG0010A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8941350010;Weidmüller;8941350010;;;1;stk;Leitung / Patchkabel;;;IE-C6FS8UG0010A40A40;Kabel;;;;;;;;;;;4032248734597
+Weidmüller IE-C5DD4UG0030MCSXXX – PROFINET Kabel (konfektioniert), M12 D-C;WM.1025940030;Weidmüller;1025940030;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0030MCSXXX;Kabel;;;;;;;;;;;4032248779697
+Weidmüller IE-C5DD4UG0015MCSXXX – PROFINET Kabel (konfektioniert), M12 D-C;WM.1025940015;Weidmüller;1025940015;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0015MCSXXX;Kabel;;;;;;;;;;;4032248779703
+Weidmüller IE-C5DD4UG0050MCSXXX – PROFINET Kabel (konfektioniert), M12 D-C;WM.1025940050;Weidmüller;1025940050;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0050MCSXXX;Kabel;;;;;;;;;;;4032248775699
+Weidmüller IE-C5DD4UG0100MCSXXX – PROFINET Kabel (konfektioniert), M12 D-C;WM.1025940100;Weidmüller;1025940100;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0100MCSXXX;Kabel;;;;;;;;;;;4032248775705
+Weidmüller IE-C5DD4UG0005MCSMCS – PROFINET Kabel (konfektioniert), M12 D-C;WM.1025950005;Weidmüller;1025950005;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0005MCSMCS;Kabel;;;;;;;;;;;4032248775682
+Weidmüller IE-C5DD4UG0015MCSMCS – PROFINET Kabel (konfektioniert), M12 D-C;WM.1025950015;Weidmüller;1025950015;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0015MCSMCS;Kabel;;;;;;;;;;;4032248776054
+Weidmüller IE-C5DD4UG0030MCSMCS – PROFINET Kabel (konfektioniert), M12 D-C;WM.1025950030;Weidmüller;1025950030;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0030MCSMCS;Kabel;;;;;;;;;;;4032248776061
+Weidmüller IE-C5DD4UG0050MCSMCS – PROFINET Kabel (konfektioniert), M12 D-C;WM.1025950050;Weidmüller;1025950050;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0050MCSMCS;Kabel;;;;;;;;;;;4032248775675
+Weidmüller IE-C5DD4UG0100MCSMCS – PROFINET Kabel (konfektioniert), M12 D-C;WM.1025950100;Weidmüller;1025950100;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0100MCSMCS;Kabel;;;;;;;;;;;4032248776078
+Weidmüller IE-C5DD4UG0100MCSA70 – PROFINET Kabel (konfektioniert), M12 D-C;WM.1044470100;Weidmüller;1044470100;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0100MCSA70;Kabel;;;;;;;;;;;4032248776597
+Weidmüller IE-C5DD4UG0010MCSA70 – PROFINET Kabel (konfektioniert), M12 D-C;WM.1044470010;Weidmüller;1044470010;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0010MCSA70;Kabel;;;;;;;;;;;4032248776573
+Weidmüller IE-C5DD4UG0015MCSA70 – PROFINET Kabel (konfektioniert), M12 D-C;WM.1044470015;Weidmüller;1044470015;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0015MCSA70;Kabel;;;;;;;;;;;4032248779062
+Weidmüller IE-C5DD4UG0030MCSA70 – PROFINET Kabel (konfektioniert), M12 D-C;WM.1044470030;Weidmüller;1044470030;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0030MCSA70;Kabel;;;;;;;;;;;4032248779079
+Weidmüller IE-C5DD4UG0050MCSA70 – PROFINET Kabel (konfektioniert), M12 D-C;WM.1044470050;Weidmüller;1044470050;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0050MCSA70;Kabel;;;;;;;;;;;4032248776580
+Weidmüller IE-C5ES8UG0100B41B41 – Datenleitung (konfektioniert) Kupfer, Po;WM.1066880000;Weidmüller;1066880000;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8UG0100B41B41;Kabel;;;;;;;;;;;4032248820313
+Weidmüller IE-C5DD4UG0015MSSMCS – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059330015;Weidmüller;1059330015;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0015MSSMCS;Kabel;;;;;;;;;;;4032248806393
+Weidmüller IE-C5DD4UG0030MSSMCS – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059330030;Weidmüller;1059330030;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0030MSSMCS;Kabel;;;;;;;;;;;4032248806409
+Weidmüller IE-C5DD4UG0050MSSMCS – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059330050;Weidmüller;1059330050;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0050MSSMCS;Kabel;;;;;;;;;;;4032248806614
+Weidmüller IE-C5DD4UG0100MSSMCS – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059330100;Weidmüller;1059330100;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0100MSSMCS;Kabel;;;;;;;;;;;4032248806621
+Weidmüller IE-C6FP8LM0005M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1201270005;Weidmüller;1201270005;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LM0005M40M40;Kabel;;;;;;;;;;;4032248984176
+Weidmüller IE-C6FP8LM0010M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1201270010;Weidmüller;1201270010;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LM0010M40M40;Kabel;;;;;;;;;;;4032248984190
+Weidmüller IE-C6FP8LM0015M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1201270015;Weidmüller;1201270015;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LM0015M40M40;Kabel;;;;;;;;;;;4032248984541
+Weidmüller IE-C6FP8LM0020M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1201270020;Weidmüller;1201270020;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LM0020M40M40;Kabel;;;;;;;;;;;4032248984206
+Weidmüller IE-C6FP8LM0030M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1201270030;Weidmüller;1201270030;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LM0030M40M40;Kabel;;;;;;;;;;;4032248984619
+Weidmüller IE-C6FP8LM0050M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1201270050;Weidmüller;1201270050;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LM0050M40M40;Kabel;;;;;;;;;;;4032248984404
+Weidmüller IE-C6FP8LM0100M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1201270100;Weidmüller;1201270100;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LM0100M40M40;Kabel;;;;;;;;;;;4032248984626
+Weidmüller IE-C6FP8LM0150M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1201270150;Weidmüller;1201270150;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LM0150M40M40;Kabel;;;;;;;;;;;4032248984633
+Weidmüller IE-C6FP8LM0200M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1201270200;Weidmüller;1201270200;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LM0200M40M40;Kabel;;;;;;;;;;;4032248984558
+Weidmüller IE-C6FP8LD0020M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940020;Weidmüller;1165940020;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0020M40M40;Kabel;;;;;;;;;;;4032248956111
+Weidmüller IE-C6FP8LB0005M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900005;Weidmüller;1165900005;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0005M40M40;Kabel;;;;;;;;;;;4032248955992
+Weidmüller IE-C6FP8LB0010M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900010;Weidmüller;1165900010;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0010M40M40;Kabel;;;;;;;;;;;4032248956005
+Weidmüller IE-C6FP8LB0015M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900015;Weidmüller;1165900015;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0015M40M40;Kabel;;;;;;;;;;;4032248956012
+Weidmüller IE-C6FP8LB0020M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900020;Weidmüller;1165900020;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0020M40M40;Kabel;;;;;;;;;;;4032248956029
+Weidmüller IE-C6FP8LB0030M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900030;Weidmüller;1165900030;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0030M40M40;Kabel;;;;;;;;;;;4032248956036
+Weidmüller IE-C6FP8LB0050M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900050;Weidmüller;1165900050;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0050M40M40;Kabel;;;;;;;;;;;4032248956043
+Weidmüller IE-C6FP8LB0100M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900100;Weidmüller;1165900100;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0100M40M40;Kabel;;;;;;;;;;;4032248956050
+Weidmüller IE-C6FP8LB0150M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900150;Weidmüller;1165900150;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0150M40M40;Kabel;;;;;;;;;;;4032248956067
+Weidmüller IE-C6FP8LB0200M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900200;Weidmüller;1165900200;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0200M40M40;Kabel;;;;;;;;;;;4032248956074
+Weidmüller IE-C6FP8LD0005M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940005;Weidmüller;1165940005;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0005M40M40;Kabel;;;;;;;;;;;4032248956081
+Weidmüller IE-C6FP8LD0010M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940010;Weidmüller;1165940010;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0010M40M40;Kabel;;;;;;;;;;;4032248956098
+Weidmüller IE-C6FP8LD0030M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940030;Weidmüller;1165940030;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0030M40M40;Kabel;;;;;;;;;;;4032248956135
+Weidmüller IE-C6FP8LD0015M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940015;Weidmüller;1165940015;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0015M40M40;Kabel;;;;;;;;;;;4032248956104
+Weidmüller IE-C6FP8LR0050M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166030050;Weidmüller;1166030050;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LR0050M40M40;Kabel;;;;;;;;;;;4032248956944
+Weidmüller IE-C6FP8LR0100M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166030100;Weidmüller;1166030100;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LR0100M40M40;Kabel;;;;;;;;;;;4032248956951
+Weidmüller IE-C6FP8LR0150M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166030150;Weidmüller;1166030150;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LR0150M40M40;Kabel;;;;;;;;;;;4032248956968
+Weidmüller IE-C6FP8LR0200M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166030200;Weidmüller;1166030200;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LR0200M40M40;Kabel;;;;;;;;;;;4032248956975
+Weidmüller IE-C6FP8LR0020M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166030020;Weidmüller;1166030020;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LR0020M40M40;Kabel;;;;;;;;;;;4032248956920
+Weidmüller IE-C6FP8LR0015M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166030015;Weidmüller;1166030015;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LR0015M40M40;Kabel;;;;;;;;;;;4032248956913
+Weidmüller IE-C5ES8UG0100M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166000100;Weidmüller;1166000100;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8UG0100M40M40;Kabel;;;;;;;;;;;4032248956586
+Weidmüller IE-C6FP8LD0050M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940050;Weidmüller;1165940050;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0050M40M40;Kabel;;;;;;;;;;;4032248956159
+Weidmüller IE-C6FP8LD0075M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940075;Weidmüller;1165940075;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0075M40M40;Kabel;;;;;;;;;;;4032248956166
+Weidmüller IE-C6FP8LD0100M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940100;Weidmüller;1165940100;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0100M40M40;Kabel;;;;;;;;;;;4032248956173
+Weidmüller IE-C6FP8LD0150M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940150;Weidmüller;1165940150;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0150M40M40;Kabel;;;;;;;;;;;4032248956180
+Weidmüller IE-C6FP8LD0200M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940200;Weidmüller;1165940200;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0200M40M40;Kabel;;;;;;;;;;;4032248956197
+Weidmüller IE-C5ES8UG0005M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166000005;Weidmüller;1166000005;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8UG0005M40M40;Kabel;;;;;;;;;;;4032248956524
+Weidmüller IE-C5ES8UG0010M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166000010;Weidmüller;1166000010;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8UG0010M40M40;Kabel;;;;;;;;;;;4032248956531
+Weidmüller IE-C5ES8UG0015M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166000015;Weidmüller;1166000015;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8UG0015M40M40;Kabel;;;;;;;;;;;4032248956548
+Weidmüller IE-C5ES8UG0020M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166000020;Weidmüller;1166000020;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8UG0020M40M40;Kabel;;;;;;;;;;;4032248956555
+Weidmüller IE-C6FP8LR0030M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166030030;Weidmüller;1166030030;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LR0030M40M40;Kabel;;;;;;;;;;;4032248956937
+Weidmüller IE-C5ES8UG0050M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166000050;Weidmüller;1166000050;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8UG0050M40M40;Kabel;;;;;;;;;;;4032248956579
+Weidmüller IE-C5ES8UG0150M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166000150;Weidmüller;1166000150;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8UG0150M40M40;Kabel;;;;;;;;;;;4032248956593
+Weidmüller IE-C5ES8UG0200M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166000200;Weidmüller;1166000200;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8UG0200M40M40;Kabel;;;;;;;;;;;4032248956609
+Weidmüller IE-C5ES8VG0005M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166020005;Weidmüller;1166020005;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0005M40M40;Kabel;;;;;;;;;;;4032248956500
+Weidmüller IE-C5ES8VG0010M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166020010;Weidmüller;1166020010;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0010M40M40;Kabel;;;;;;;;;;;4032248956814
+Weidmüller IE-C5ES8VG0015M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166020015;Weidmüller;1166020015;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0015M40M40;Kabel;;;;;;;;;;;4032248956821
+Weidmüller IE-C5ES8VG0020M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166020020;Weidmüller;1166020020;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0020M40M40;Kabel;;;;;;;;;;;4032248956838
+Weidmüller IE-C5ES8VG0030M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166020030;Weidmüller;1166020030;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0030M40M40;Kabel;;;;;;;;;;;4032248956845
+Weidmüller IE-C5ES8VG0050M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166020050;Weidmüller;1166020050;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0050M40M40;Kabel;;;;;;;;;;;4032248956852
+Weidmüller IE-C5ES8VG0100M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166020100;Weidmüller;1166020100;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0100M40M40;Kabel;;;;;;;;;;;4032248956869
+Weidmüller IE-C5ES8VG0150M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166020150;Weidmüller;1166020150;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0150M40M40;Kabel;;;;;;;;;;;4032248956876
+Weidmüller IE-C5ES8VG0200M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166020200;Weidmüller;1166020200;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0200M40M40;Kabel;;;;;;;;;;;4032248956883
+Weidmüller IE-C6FP8LR0005M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166030005;Weidmüller;1166030005;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LR0005M40M40;Kabel;;;;;;;;;;;4032248956890
+Weidmüller IE-C6FP8LR0010M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166030010;Weidmüller;1166030010;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LR0010M40M40;Kabel;;;;;;;;;;;4032248956906
+Weidmüller IE-C5ES8UG0030M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166000030;Weidmüller;1166000030;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8UG0030M40M40;Kabel;;;;;;;;;;;4032248956562
+Weidmüller IE-C5IT4UG0050B2EB2E – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1312690050;Weidmüller;1312690050;;;1;stk;Leitung / Patchkabel;;;IE-C5IT4UG0050B2EB2E;Kabel;;;;;;;;;;;4050118116526
+Weidmüller IE-USB-A-MICRO-1.8M – USB-Kabel, USB A, PVC, schwarz, Länge: 1;WM.1487980000;Weidmüller;1487980000;;;1;stk;Leitung / Patchkabel;;;IE-USB-A-MICRO-1.8M;Kabel;;;;;;;;;;;4050118298451
+Weidmüller IE-KSF-PKV14M-KLROB- – Datenleitung (konfektioniert) Hybrid;WM.1103660050;Weidmüller;1103660050;;;1;stk;Leitung / Patchkabel;;;IE-KSF-PKV14M-KLROB-;Kabel;;;;;;;;;;;4032248922369
+Weidmüller IE-C6FP8LG0015M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590015;Weidmüller;1251590015;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0015M40M40;Kabel;;;;;;;;;;;4050118043273
+Weidmüller IE-C6FP8LD0400M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940400;Weidmüller;1165940400;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0400M40M40;Kabel;;;;;;;;;;;4032248956333
+Weidmüller IE-C6FP8LD0002M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940002;Weidmüller;1165940002;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0002M40M40;Kabel;;;;;;;;;;;4050118066814
+Weidmüller IE-C6FP8LG0010M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590010;Weidmüller;1251590010;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0010M40M40;Kabel;;;;;;;;;;;4050118043280
+Weidmüller IE-C6FP8LY0050M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251580050;Weidmüller;1251580050;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LY0050M40M40;Kabel;;;;;;;;;;;4050118043099
+Weidmüller IE-C6FP8LY0005M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251580005;Weidmüller;1251580005;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LY0005M40M40;Kabel;;;;;;;;;;;4050118042931
+Weidmüller IE-C6FP8LD0007M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940007;Weidmüller;1165940007;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0007M40M40;Kabel;;;;;;;;;;;4050118479096
+Weidmüller IE-C6FP8LY0010M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251580010;Weidmüller;1251580010;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LY0010M40M40;Kabel;;;;;;;;;;;4050118043181
+Weidmüller IE-C6FP8LG0030M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590030;Weidmüller;1251590030;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0030M40M40;Kabel;;;;;;;;;;;4050118043358
+Weidmüller IE-C6FP8LG0050M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590050;Weidmüller;1251590050;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0050M40M40;Kabel;;;;;;;;;;;4050118043365
+Weidmüller IE-C6FP8LD0020M40V40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1248280020;Weidmüller;1248280020;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0020M40V40;Kabel;;;;;;;;;;;4050118044805
+Weidmüller IE-C6FP8LD0030M40V40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1248280030;Weidmüller;1248280030;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0030M40V40;Kabel;;;;;;;;;;;4050118044720
+Weidmüller IE-C5DD4UG0015MCAA70 – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059760015;Weidmüller;1059760015;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0015MCAA70;Kabel;;;;;;;;;;;4032248808090
+Weidmüller IE-C6FP8LG0003M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590003;Weidmüller;1251590003;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0003M40M40;Kabel;;;;;;;;;;;4050118435153
+Weidmüller IE-C6FP8LG0020M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590020;Weidmüller;1251590020;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0020M40M40;Kabel;;;;;;;;;;;4050118043341
+Weidmüller IE-C6FP8LD0600M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940600;Weidmüller;1165940600;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0600M40M40;Kabel;;;;;;;;;;;4032248956364
+Weidmüller IE-C6FP8LD0250M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940250;Weidmüller;1165940250;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0250M40M40;Kabel;;;;;;;;;;;4032248956203
+Weidmüller IE-C6FP8LD0350M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940350;Weidmüller;1165940350;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0350M40M40;Kabel;;;;;;;;;;;4032248956326
+Weidmüller IE-C6FP8LD0500M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940500;Weidmüller;1165940500;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0500M40M40;Kabel;;;;;;;;;;;4032248956340
+Weidmüller IE-C6FP8LD0800M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940800;Weidmüller;1165940800;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0800M40M40;Kabel;;;;;;;;;;;4032248956388
+Weidmüller IE-C6FP8LD0300M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940300;Weidmüller;1165940300;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0300M40M40;Kabel;;;;;;;;;;;4032248956319
+Weidmüller IE-C6FP8LD0850M40M40 – Datenleitung (konfektioniert) Kupfer;WM.1165940850;Weidmüller;1165940850;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0850M40M40;Kabel;;;;;;;;;;;4032248956395
+Weidmüller IE-C6FP8LD0010M40V40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1248280010;Weidmüller;1248280010;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0010M40V40;Kabel;;;;;;;;;;;4050118044706
+Weidmüller IE-KSF-PKV14M-KLROB- – Datenleitung (konfektioniert) Hybrid, sc;WM.1103660015;Weidmüller;1103660015;;;1;stk;Leitung / Patchkabel;;;IE-KSF-PKV14M-KLROB-;Kabel;;;;;;;;;;;4032248922512
+Weidmüller IE-C6FP8LB0003M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900003;Weidmüller;1165900003;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0003M40M40;Kabel;;;;;;;;;;;4050118076424
+Weidmüller IE-C6FP8LY0020M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251580020;Weidmüller;1251580020;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LY0020M40M40;Kabel;;;;;;;;;;;4050118042948
+Weidmüller IE-C6FP8LG0150M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590150;Weidmüller;1251590150;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0150M40M40;Kabel;;;;;;;;;;;4050118043419
+Weidmüller IE-C6FP8LG0200M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590200;Weidmüller;1251590200;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0200M40M40;Kabel;;;;;;;;;;;4050118043297
+Weidmüller IE-C5DD4UG0160MCSMCS – Datenleitung (konfektioniert) Kupfer, Po;WM.1025950160;Weidmüller;1025950160;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0160MCSMCS;Kabel;;;;;;;;;;;4032248830879
+Weidmüller IE-C5DD4UG0100MCAXXX – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059750100;Weidmüller;1059750100;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0100MCAXXX;Kabel;;;;;;;;;;;4032248808052
+Weidmüller IE-C6FP8LD0005M40V40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1248280005;Weidmüller;1248280005;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0005M40V40;Kabel;;;;;;;;;;;4050118044591
+Weidmüller IE-C6FS8UG0050A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8941350050;Weidmüller;8941350050;;;1;stk;Leitung / Patchkabel;;;IE-C6FS8UG0050A40A40;Kabel;;;;;;;;;;;4050118089714
+Weidmüller IE-C5DD4UG0150MCSA20 – Datenleitung (konfektioniert) Kupfer, Po;WM.1044470150;Weidmüller;1044470150;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0150MCSA20;Kabel;;;;;;;;;;;4032248776603
+Weidmüller IE-C5DD4UG0250MCSA70 – PROFINET Kabel (konfektioniert), M12 D-C;WM.1044470250;Weidmüller;1044470250;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0250MCSA70;Kabel;;;;;;;;;;;4050118351811
+Weidmüller IE-C5DD4UG0300MCSA20 – Datenleitung (konfektioniert) Kupfer, Po;WM.1044470300;Weidmüller;1044470300;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0300MCSA20;Kabel;;;;;;;;;;;4050118155372
+Weidmüller IE-C6FP8LY0015M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251580015;Weidmüller;1251580015;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LY0015M40M40;Kabel;;;;;;;;;;;4050118042962
+Weidmüller IE-C5DS4VG0005A60A60 – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1522100005;Weidmüller;1522100005;;;1;stk;Leitung / Patchkabel;;;IE-C5DS4VG0005A60A60;Kabel;;;;;;;;;;;4050118333534
+Weidmüller IE-C5DS4VG0020A60A60 – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1522100020;Weidmüller;1522100020;;;1;stk;Leitung / Patchkabel;;;IE-C5DS4VG0020A60A60;Kabel;;;;;;;;;;;4050118333541
+Weidmüller IE-C5IT4UG0010B2EB2E – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1312690010;Weidmüller;1312690010;;;1;stk;Leitung / Patchkabel;;;IE-C5IT4UG0010B2EB2E;Kabel;;;;;;;;;;;4050118116489
+Weidmüller IE-C5DD4UG0030MCAMCA – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059890030;Weidmüller;1059890030;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0030MCAMCA;Kabel;;;;;;;;;;;4032248808328
+Weidmüller IE-USB-A-A-1.8M – USB-Kabel, USB A, PVC, schwarz, Länge: 1;WM.1993550018;Weidmüller;1993550018;;;1;stk;Leitung / Patchkabel;;;IE-USB-A-A-1.8M;Kabel;;;;;;;;;;;4050118378641
+Weidmüller IE-C5ED8UB-100 – Datenkabel Kupfer, Schleppkettenkabel, C;WM.8960670000;Weidmüller;8960670000;;;1;stk;Leitung / Patchkabel;;;IE-C5ED8UB-100;Kabel;;;;;;;;;;;4032248771028
+Weidmüller IE-C6FP8LB0075M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900075;Weidmüller;1165900075;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0075M40M40;Kabel;;;;;;;;;;;4050118089080
+Weidmüller IE-C6FP8LB0250M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900250;Weidmüller;1165900250;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0250M40M40;Kabel;;;;;;;;;;;4050118043075
+Weidmüller IE-C5DS4VG0010A60A60 – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1522100010;Weidmüller;1522100010;;;1;stk;Leitung / Patchkabel;;;IE-C5DS4VG0010A60A60;Kabel;;;;;;;;;;;4050118333701
+Weidmüller IE-C5DD4UG0030MCSMCA – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059770030;Weidmüller;1059770030;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0030MCSMCA;Kabel;;;;;;;;;;;4032248808144
+Weidmüller IE-C6ES8UG0050A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8909650050;Weidmüller;8909650050;;;1;stk;Leitung / Patchkabel;;;IE-C6ES8UG0050A40A40;Kabel;;;;;;;;;;;4050118473582
+Weidmüller IE-C6FP8LG0004M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590004;Weidmüller;1251590004;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0004M40M40;Kabel;;;;;;;;;;;4050118529937
+Weidmüller IE-C6FP8LG0005M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590005;Weidmüller;1251590005;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0005M40M40;Kabel;;;;;;;;;;;4050118043334
+Weidmüller IE-C6FP8LG0008M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590008;Weidmüller;1251590008;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0008M40M40;Kabel;;;;;;;;;;;4050118435030
+Weidmüller IE-USB-A-A-0.5M – USB-Kabel, USB A, PVC, schwarz, Länge: 0;WM.1993550005;Weidmüller;1993550005;;;1;stk;Leitung / Patchkabel;;;IE-USB-A-A-0.5M;Kabel;;;;;;;;;;;4050118378542
+Weidmüller IE-C6FP8LY0002M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251580002;Weidmüller;1251580002;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LY0002M40M40;Kabel;;;;;;;;;;;4050118379822
+Weidmüller IE-C6FP8LB0002M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165900002;Weidmüller;1165900002;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LB0002M40M40;Kabel;;;;;;;;;;;4050118076684
+Weidmüller IE-C6FP8LD0003M40X40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1312160003;Weidmüller;1312160003;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0003M40X40;Kabel;;;;;;;;;;;4050118114911
+Weidmüller IE-USB-3.0-A-A-1.8M – USB-Kabel, USB A 3.0, PVC, blau, Länge:;WM.2581730018;Weidmüller;2581730018;;;1;stk;Leitung / Patchkabel;;;IE-USB-3.0-A-A-1.8M;Kabel;;;;;;;;;;;4050118650099
+Weidmüller IE-C5DD4UG0150MCAXXX – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059750150;Weidmüller;1059750150;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0150MCAXXX;Kabel;;;;;;;;;;;4050118323566
+Weidmüller IE-C5DD4UG0300MCSXXX – PROFINET Kabel (konfektioniert), M12 D-C;WM.1025940300;Weidmüller;1025940300;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0300MCSXXX;Kabel;;;;;;;;;;;4032248750580
+Weidmüller IE-C6ES8UG0100A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8909650100;Weidmüller;8909650100;;;1;stk;Leitung / Patchkabel;;;IE-C6ES8UG0100A40A40;Kabel;;;;;;;;;;;4050118473612
+Weidmüller IE-C5DD4UG0020A20A20 – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1173030020;Weidmüller;1173030020;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0020A20A20;Kabel;;;;;;;;;;;4050118013269
+Weidmüller IE-C5DS4UG0010MBSA70 – PROFINET Kabel (konfektioniert), M12 D-C;WM.1234750010;Weidmüller;1234750010;;;1;stk;Leitung / Patchkabel;;;IE-C5DS4UG0010MBSA70;Kabel;;;;;;;;;;;4050118023909
+Weidmüller IE-C6FP8LO0050M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.2563810050;Weidmüller;2563810050;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LO0050M40M40;Kabel;;;;;;;;;;;4050118584554
+Weidmüller IE-C5DD4UG0020A2EA2E – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1119730020;Weidmüller;1119730020;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0020A2EA2E;Kabel;;;;;;;;;;;4050118004106
+Weidmüller IE-C6ES8UG0005A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8909650005;Weidmüller;8909650005;;;1;stk;Leitung / Patchkabel;;;IE-C6ES8UG0005A40A40;Kabel;;;;;;;;;;;4050118473520
+Weidmüller IE-C6FP8LD0150M40X40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1312160150;Weidmüller;1312160150;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0150M40X40;Kabel;;;;;;;;;;;4050118114935
+Weidmüller IE-C5DS4VG0050A60A60 – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1522100050;Weidmüller;1522100050;;;1;stk;Leitung / Patchkabel;;;IE-C5DS4VG0050A60A60;Kabel;;;;;;;;;;;4050118333718
+Weidmüller IE-C7BS8VG-500 – Datenkabel Kupfer, Installationskabel, C;WM.2763540000;Weidmüller;2763540000;;;1;stk;Leitung / Patchkabel;;;IE-C7BS8VG-500;Kabel;;;;;;;;;;;4064675031031
+Weidmüller IE-C6FP8LD0030M40W40 – Ethernet Patchkabel, RJ45 IP 20, Gewinke;WM.1233160030;Weidmüller;1233160030;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0030M40W40;Kabel;;;;;;;;;;;4050118016826
+Weidmüller IE-C6FP8LD0050M40W40 – Ethernet Patchkabel, RJ45 IP 20, Gewinke;WM.1233160050;Weidmüller;1233160050;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0050M40W40;Kabel;;;;;;;;;;;4050118016833
+Weidmüller IE-C6FP8LG0100M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590100;Weidmüller;1251590100;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0100M40M40;Kabel;;;;;;;;;;;4050118043402
+Weidmüller IE-C6FP8LG0002M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590002;Weidmüller;1251590002;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0002M40M40;Kabel;;;;;;;;;;;4050118379631
+Weidmüller IE-C6ES8UG0020A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8909650020;Weidmüller;8909650020;;;1;stk;Leitung / Patchkabel;;;IE-C6ES8UG0020A40A40;Kabel;;;;;;;;;;;4050118473544
+Weidmüller IE-C5DD4UG0050A20A20 – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1173030050;Weidmüller;1173030050;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0050A20A20;Kabel;;;;;;;;;;;4032248985609
+Weidmüller IE-C5AS4VG-500 – Datenkabel Kupfer, Installationskabel, C;WM.2763430000;Weidmüller;2763430000;;;1;stk;Leitung / Patchkabel;;;IE-C5AS4VG-500;Kabel;;;;;;;;;;;4064675030904
+Weidmüller IE-FM5D2UE0005MSJ0SJ – Sensor-/Aktor-Anschlussleitung 5M;WM.1367380050;Weidmüller;1367380050;;;1;stk;Leitung / Patchkabel;;;IE-FM5D2UE0005MSJ0SJ;Kabel;;;;;;;;;;;4050118538243
+Weidmüller IE-FM6Z2LO0002MST0ST – Datenleitung (konfektioniert) LWL, ZIPCO;WM.1433980020;Weidmüller;1433980020;;;1;stk;Leitung / Patchkabel;;;IE-FM6Z2LO0002MST0ST;Kabel;;;;;;;;;;;4050118242737
+Weidmüller IE-C6FP8LD0035M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940035;Weidmüller;1165940035;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0035M40M40;Kabel;;;;;;;;;;;4050118159011
+Weidmüller IE-C6FP8LD0700M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940700;Weidmüller;1165940700;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0700M40M40;Kabel;;;;;;;;;;;4032248956371
+Weidmüller IE-C6FP8LE0050M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251610050;Weidmüller;1251610050;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LE0050M40M40;Kabel;;;;;;;;;;;4050118042993
+Weidmüller IE-C6FP8LE0100M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251610100;Weidmüller;1251610100;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LE0100M40M40;Kabel;;;;;;;;;;;4050118043259
+Weidmüller IE-C6FP8LY0200M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251580200;Weidmüller;1251580200;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LY0200M40M40;Kabel;;;;;;;;;;;4050118042979
+Weidmüller IE-C6FP8LY0150M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251580150;Weidmüller;1251580150;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LY0150M40M40;Kabel;;;;;;;;;;;4050118043211
+Weidmüller IE-C6FP8LY0100M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251580100;Weidmüller;1251580100;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LY0100M40M40;Kabel;;;;;;;;;;;4050118042955
+Weidmüller IE-C6FP8LY0030M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251580030;Weidmüller;1251580030;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LY0030M40M40;Kabel;;;;;;;;;;;4050118043204
+Weidmüller IE-C6EL8UG0250XCAU40 – Datenleitung (konfektioniert) Kupfer, Lä;WM.2485600250;Weidmüller;2485600250;;;1;stk;Leitung / Patchkabel;;;IE-C6EL8UG0250XCAU40;Kabel;;;;;;;;;;;4050118648898
+Weidmüller IE-C6FP8LD0025M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940025;Weidmüller;1165940025;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0025M40M40;Kabel;;;;;;;;;;;4050118159004
+Weidmüller IE-C6ES8UG0010A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8909650010;Weidmüller;8909650010;;;1;stk;Leitung / Patchkabel;;;IE-C6ES8UG0010A40A40;Kabel;;;;;;;;;;;4050118473537
+Weidmüller IE-C6FS8UG0020A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8941350020;Weidmüller;8941350020;;;1;stk;Leitung / Patchkabel;;;IE-C6FS8UG0020A40A40;Kabel;;;;;;;;;;;4050118064377
+Weidmüller IE-C6FS8UG0030A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8941350030;Weidmüller;8941350030;;;1;stk;Leitung / Patchkabel;;;IE-C6FS8UG0030A40A40;Kabel;;;;;;;;;;;4032248792023
+Weidmüller IE-FM6Z2LO0005DST0ST – Datenleitung (konfektioniert) LWL, ZIPCO;WM.1433980005;Weidmüller;1433980005;;;1;stk;Leitung / Patchkabel;;;IE-FM6Z2LO0005DST0ST;Kabel;;;;;;;;;;;4050118242829
+Weidmüller IE-FM6Z2LO0005MST0ST – Datenleitung (konfektioniert) LWL, ZIPCO;WM.1433980050;Weidmüller;1433980050;;;1;stk;Leitung / Patchkabel;;;IE-FM6Z2LO0005MST0ST;Kabel;;;;;;;;;;;4050118242928
+Weidmüller IE-C6FP8LO0020M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.2563810020;Weidmüller;2563810020;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LO0020M40M40;Kabel;;;;;;;;;;;4050118584530
+Weidmüller IE-C6FP8LD0012M40V40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1248280012;Weidmüller;1248280012;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0012M40V40;Kabel;;;;;;;;;;;4050118044713
+Weidmüller IE-C6FP8LD0003M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940003;Weidmüller;1165940003;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0003M40M40;Kabel;;;;;;;;;;;4050118479065
+Weidmüller IE-C6FP8LG0075M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590075;Weidmüller;1251590075;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0075M40M40;Kabel;;;;;;;;;;;4050118435160
+Weidmüller IE-C5ES8VG0010N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2814800010;Weidmüller;2814800010;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0010N40N40;Kabel;;;;;;;;;;;4064675301646
+Weidmüller IE-C5ES8VB0020N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2813820020;Weidmüller;2813820020;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VB0020N40N40;Kabel;;;;;;;;;;;4064675298342
+Weidmüller IE-C5GO6LR0030F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910030;Weidmüller;2860910030;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0030F40F40;Kabel;;;;;;;;;;;4064675758426
+Weidmüller IE-C5GO6LR0050F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910050;Weidmüller;2860910050;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0050F40F40;Kabel;;;;;;;;;;;4064675758440
+Weidmüller IE-C5GO6LR0011F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910011;Weidmüller;2860910011;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0011F40F40;Kabel;;;;;;;;;;;4064675578680
+Weidmüller IE-C5GO6LR0003F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910003;Weidmüller;2860910003;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0003F40F40;Kabel;;;;;;;;;;;4064675578062
+Weidmüller IE-C5ES8VB0004N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2813820004;Weidmüller;2813820004;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VB0004N40N40;Kabel;;;;;;;;;;;4064675298304
+Weidmüller IE-C5ES8VG0005N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2814800005;Weidmüller;2814800005;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0005N40N40;Kabel;;;;;;;;;;;4064675301639
+Weidmüller IE-C5GO6LR0020F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910020;Weidmüller;2860910020;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0020F40F40;Kabel;;;;;;;;;;;4064675757580
+Weidmüller IE-TO-RJ45-C-ZP-C5 – Durchführungssteckverbindung RJ45, IP20,;WM.2819260000;Weidmüller;2819260000;;;1;stk;Leitung / Patchkabel;;;IE-TO-RJ45-C-ZP-C5;Kabel;;;;;;;;;;;4064675330110
+Weidmüller IE-C5ES8VB0015N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2813820015;Weidmüller;2813820015;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VB0015N40N40;Kabel;;;;;;;;;;;4064675298335
+Weidmüller IE-C5ES8VB0010N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2813820010;Weidmüller;2813820010;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VB0010N40N40;Kabel;;;;;;;;;;;4064675298328
+Weidmüller IE-C5ES8VB0005N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2813820005;Weidmüller;2813820005;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VB0005N40N40;Kabel;;;;;;;;;;;4064675298311
+Weidmüller IE-C5ES8VB0025N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2813820025;Weidmüller;2813820025;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VB0025N40N40;Kabel;;;;;;;;;;;4064675298359
+Weidmüller IE-C5ES8VG0003N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2814800003;Weidmüller;2814800003;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0003N40N40;Kabel;;;;;;;;;;;4064675301622
+Weidmüller IE-C5ES8VB0050N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2813820050;Weidmüller;2813820050;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VB0050N40N40;Kabel;;;;;;;;;;;4064675298366
+Weidmüller IE-C5GO6LR0008F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910008;Weidmüller;2860910008;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0008F40F40;Kabel;;;;;;;;;;;4064675578659
+Weidmüller IE-C5ES8VG0020N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2814800020;Weidmüller;2814800020;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0020N40N40;Kabel;;;;;;;;;;;4064675301677
+Weidmüller IE-C5ES8VB0003N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2813820003;Weidmüller;2813820003;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VB0003N40N40;Kabel;;;;;;;;;;;4064675297895
+Weidmüller IE-C5ES8VG0015N40N40 – Smart Metering Patchkabel, RJ45 IP30 (ge;WM.2814800015;Weidmüller;2814800015;;;1;stk;Leitung / Patchkabel;;;IE-C5ES8VG0015N40N40;Kabel;;;;;;;;;;;4064675301653
+Weidmüller IE-C6FS8UG0025A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8941350025;Weidmüller;8941350025;;;1;stk;Leitung / Patchkabel;;;IE-C6FS8UG0025A40A40;Kabel;;;;;;;;;;;4050118617542
+Weidmüller IE-C6FS8UG0003A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8941350003;Weidmüller;8941350003;;;1;stk;Leitung / Patchkabel;;;IE-C6FS8UG0003A40A40;Kabel;;;;;;;;;;;4050118206005
+Weidmüller IE-C5DS4VG0100A60A60 – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1522100100;Weidmüller;1522100100;;;1;stk;Leitung / Patchkabel;;;IE-C5DS4VG0100A60A60;Kabel;;;;;;;;;;;4050118333558
+Weidmüller IE-C5DS4VG0030A60A60 – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1522100030;Weidmüller;1522100030;;;1;stk;Leitung / Patchkabel;;;IE-C5DS4VG0030A60A60;Kabel;;;;;;;;;;;4050118333633
+Weidmüller IE-C7FP8LV-305M – Datenkabel Kupfer, Systemkabel, Cat.7 (I;WM.2779910000;Weidmüller;2779910000;;;1;stk;Leitung / Patchkabel;;;IE-C7FP8LV-305M;Kabel;;;;;;;;;;;4064675050100
+Weidmüller IE-C5DD4UG0030MCAA70 – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059760030;Weidmüller;1059760030;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0030MCAA70;Kabel;;;;;;;;;;;4032248808106
+Weidmüller IE-C6EL8UG0100U40XCS – Datenleitung (konfektioniert) Kupfer, Po;WM.1457580100;Weidmüller;1457580100;;;1;stk;Leitung / Patchkabel;;;IE-C6EL8UG0100U40XCS;Kabel;;;;;;;;;;;4050118264081
+Weidmüller IE-C5DD4UG0020MCSMCS – PROFINET Kabel (konfektioniert), M12 D-C;WM.1025950020;Weidmüller;1025950020;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0020MCSMCS;Kabel;;;;;;;;;;;4032248830862
+Weidmüller IE-C6FP8LD0010M40W40 – Ethernet Patchkabel, RJ45 IP 20, Gewinke;WM.1233160010;Weidmüller;1233160010;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0010M40W40;Kabel;;;;;;;;;;;4050118016772
+Weidmüller IE-C6FP8LG0025M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590025;Weidmüller;1251590025;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0025M40M40;Kabel;;;;;;;;;;;4050118617580
+Weidmüller IE-TO-RJ45-C-LP – Durchführungssteckverbindung RJ45, IP20,;WM.2812440000;Weidmüller;2812440000;;;1;stk;Leitung / Patchkabel;;;IE-TO-RJ45-C-LP;Kabel;;;;;;;;;;;4064675295822
+Weidmüller IE-C5DD4UG0025MCAXXX – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059750025;Weidmüller;1059750025;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0025MCAXXX;Kabel;;;;;;;;;;;4050118656329
+Weidmüller IE-C5DD4UG0200A20A20 – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1173030200;Weidmüller;1173030200;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0200A20A20;Kabel;;;;;;;;;;;4032248985630
+Weidmüller IE-C5DD4UG0100A20A20 – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1173030100;Weidmüller;1173030100;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0100A20A20;Kabel;;;;;;;;;;;4032248985616
+Weidmüller IE-C5DD4UG0005A20A20 – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1173030005;Weidmüller;1173030005;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0005A20A20;Kabel;;;;;;;;;;;4050118013252
+Weidmüller IE-C6FP8LG0300M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590300;Weidmüller;1251590300;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0300M40M40;Kabel;;;;;;;;;;;4050118609653
+Weidmüller IE-C5DD4UG0015MCAMCA – PROFINET Kabel (konfektioniert), M12 D-C;WM.1059890015;Weidmüller;1059890015;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0015MCAMCA;Kabel;;;;;;;;;;;4032248808311
+Weidmüller IE-C5DD4UG0050A2EA2E – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1119730050;Weidmüller;1119730050;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0050A2EA2E;Kabel;;;;;;;;;;;4032248985494
+Weidmüller IE-C5DD4UG0200A2EA2E – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1119730200;Weidmüller;1119730200;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0200A2EA2E;Kabel;;;;;;;;;;;4032248985531
+Weidmüller IE-C5DD4UG0010B2EB2E – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1307610010;Weidmüller;1307610010;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0010B2EB2E;Kabel;;;;;;;;;;;4050118109825
+Weidmüller IE-C5DD4UG0020B2EB2E – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1307610020;Weidmüller;1307610020;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0020B2EB2E;Kabel;;;;;;;;;;;4050118109900
+Weidmüller IE-C5DD4UG0030B2EB2E – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1307610030;Weidmüller;1307610030;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0030B2EB2E;Kabel;;;;;;;;;;;4050118109924
+Weidmüller IE-C5DD4UG0050B2EB2E – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1307610050;Weidmüller;1307610050;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0050B2EB2E;Kabel;;;;;;;;;;;4050118109849
+Weidmüller IE-C5DD4UG0100B2EB2E – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1307610100;Weidmüller;1307610100;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0100B2EB2E;Kabel;;;;;;;;;;;4050118109948
+Weidmüller IE-CSPS5VS0050VAPVAP – Energieleitung (Industrial Ethernet), An;WM.1350120050;Weidmüller;1350120050;;;1;stk;Leitung / Patchkabel;;;IE-CSPS5VS0050VAPVAP;Kabel;;;;;;;;;;;4050118165616
+Weidmüller IE-C6FP8LD0040M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940040;Weidmüller;1165940040;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0040M40M40;Kabel;;;;;;;;;;;4032248956142
+Weidmüller IE-C6FP8LD0010M40L40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.2703320010;Weidmüller;2703320010;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0010M40L40;Kabel;;;;;;;;;;;4050118711363
+Weidmüller IE-C5DHAG-100 – Datenkabel Kupfer, Systemkabel, Cat.5 (I;WM.2763660000;Weidmüller;2763660000;;;1;stk;Leitung / Patchkabel;;;IE-C5DHAG-100;Kabel;;;;;;;;;;;4064675030942
+Weidmüller IE-USB-A-A-3.0M – USB-Kabel, USB A, PVC, schwarz, Länge: 3;WM.1993550030;Weidmüller;1993550030;;;1;stk;Leitung / Patchkabel;;;IE-USB-A-A-3.0M;Kabel;;;;;;;;;;;4050118378566
+Weidmüller IE-CSQS9VE0015AQEAQE – Systemkabel, V14 Hybrid (geschirmt) V14H;WM.1465850015;Weidmüller;1465850015;;;1;stk;Leitung / Patchkabel;;;IE-CSQS9VE0015AQEAQE;Kabel;;;;;;;;;;;
+Weidmüller IE-CSQS9VE0010AQEAQE – Systemkabel, V14 Hybrid (geschirmt) V14H;WM.1465850010;Weidmüller;1465850010;;;1;stk;Leitung / Patchkabel;;;IE-CSQS9VE0010AQEAQE;Kabel;;;;;;;;;;;
+Weidmüller IE-C5DD4UG0200B2EB2E – Schleppkettenkabel, PROFINET, RJ45 IP 67;WM.1307610200;Weidmüller;1307610200;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0200B2EB2E;Kabel;;;;;;;;;;;
+Weidmüller IE-KSF-PKV14M-KLROB- – Konfektioniertes Datenkabel (nicht klass;WM.1103660150;Weidmüller;1103660150;;;1;stk;Leitung / Patchkabel;;;IE-KSF-PKV14M-KLROB-;Kabel;;;;;;;;;;;
+Weidmüller IE-CSQS9VE0050AQEAQE – Systemkabel, V14 Hybrid (geschirmt) V14H;WM.1465850050;Weidmüller;1465850050;;;1;stk;Leitung / Patchkabel;;;IE-CSQS9VE0050AQEAQE;Kabel;;;;;;;;;;;
+Weidmüller IE-C5DD4UG0015B2EB2E – Schleppkettenkabel, PROFINET, RJ45 IP 67;WM.1307610015;Weidmüller;1307610015;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0015B2EB2E;Kabel;;;;;;;;;;;
+Weidmüller IE-C5DD4UG0075B2EB2E – Schleppkettenkabel, PROFINET, RJ45 IP 67;WM.1307610075;Weidmüller;1307610075;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0075B2EB2E;Kabel;;;;;;;;;;;
+Weidmüller IE-KSF-PKV14M-KLROB- – Konfektioniertes Datenkabel (nicht klass;WM.1103660350;Weidmüller;1103660350;;;1;stk;Leitung / Patchkabel;;;IE-KSF-PKV14M-KLROB-;Kabel;;;;;;;;;;;
+Weidmüller IE-KSF-PKV14M-KLROB- – Konfektioniertes Datenkabel (nicht klass;WM.1103660060;Weidmüller;1103660060;;;1;stk;Leitung / Patchkabel;;;IE-KSF-PKV14M-KLROB-;Kabel;;;;;;;;;;;
+Weidmüller IE-CSQS9VE0260AQEAQE – Systemkabel, V14 Hybrid (geschirmt) V14H;WM.1465850260;Weidmüller;1465850260;;;1;stk;Leitung / Patchkabel;;;IE-CSQS9VE0260AQEAQE;Kabel;;;;;;;;;;;
+Weidmüller IE-CSQS9VE0020AQEAQE – Systemkabel, V14 Hybrid (geschirmt) V14H;WM.1465850020;Weidmüller;1465850020;;;1;stk;Leitung / Patchkabel;;;IE-CSQS9VE0020AQEAQE;Kabel;;;;;;;;;;;
+Weidmüller IE-KSF-PKV14M-KLROB- – Konfektioniertes Datenkabel (nicht klass;WM.1103660070;Weidmüller;1103660070;;;1;stk;Leitung / Patchkabel;;;IE-KSF-PKV14M-KLROB-;Kabel;;;;;;;;;;;
+Weidmüller SAIL-M12BGM12G-K50S0 – Kabel, Leitung;WM.1350200075;Weidmüller;1350200075;;;1;stk;Leitung / Patchkabel;;;SAIL-M12BGM12G-K50S0;Kabel;;;;;;;;;;;
+Weidmüller IE-CSQS9VE0160AQEAQE – Systemkabel, V14 Hybrid (geschirmt) V14H;WM.1465850160;Weidmüller;1465850160;;;1;stk;Leitung / Patchkabel;;;IE-CSQS9VE0160AQEAQE;Kabel;;;;;;;;;;;
+Weidmüller IE-C5DD4UG0300B2EB2E – Schleppkettenkabel, PROFINET, RJ45 IP 67;WM.1307610300;Weidmüller;1307610300;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0300B2EB2E;Kabel;;;;;;;;;;;
+Weidmüller IE-KSF-PKV14M-KLROB- – Konfektioniertes Datenkabel (nicht klass;WM.1103660080;Weidmüller;1103660080;;;1;stk;Leitung / Patchkabel;;;IE-KSF-PKV14M-KLROB-;Kabel;;;;;;;;;;;
+Weidmüller IE-KSF-PKV14M-KLROB- – Datenkabel;WM.1103660400;Weidmüller;1103660400;;;1;stk;Leitung / Patchkabel;;;IE-KSF-PKV14M-KLROB-;Kabel;;;;;;;;;;;
+Weidmüller IE-KSF-PKV14M-KLROB- – Konfektioniertes Datenkabel (nicht klass;WM.1103660250;Weidmüller;1103660250;;;1;stk;Leitung / Patchkabel;;;IE-KSF-PKV14M-KLROB-;Kabel;;;;;;;;;;;
+Weidmüller IE-KSF-PKV14M-KLROB- – Konfektioniertes Datenkabel (nicht klass;WM.1103660100;Weidmüller;1103660100;;;1;stk;Leitung / Patchkabel;;;IE-KSF-PKV14M-KLROB-;Kabel;;;;;;;;;;;
+Weidmüller IE-CSQS9VE0080AQEAQE – Systemkabel, V14 Hybrid (geschirmt) V14H;WM.1465850080;Weidmüller;1465850080;;;1;stk;Leitung / Patchkabel;;;IE-CSQS9VE0080AQEAQE;Kabel;;;;;;;;;;;
+Weidmüller IE-C5DD4UG0150B2EB2E – Schleppkettenkabel, PROFINET, RJ45 IP 67;WM.1307610150;Weidmüller;1307610150;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0150B2EB2E;Kabel;;;;;;;;;;;
+Weidmüller IE-C5DD4UG0260MCSMCS – Schleppkettenkabel, PROFINET, M12 D-Code;WM.1025950260;Weidmüller;1025950260;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0260MCSMCS;Kabel;;;;;;;;;;;
+Weidmüller IE-C5DD4UG0085MCSMCS – Schleppkettenkabel, PROFINET, M12 D-Code;WM.1025950085;Weidmüller;1025950085;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0085MCSMCS;Kabel;;;;;;;;;;;
+Weidmüller IE-C6FP8LD0050M40V40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1248280050;Weidmüller;1248280050;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0050M40V40;Kabel;;;;;;;;;;;4050118044690
+Weidmüller IE-C6FP8LE0250M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251610250;Weidmüller;1251610250;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LE0250M40M40;Kabel;;;;;;;;;;;4050118043266
+Weidmüller IE-C6OP8LB015CN40N40 – Smart Metering Patchkabel, Verbindungsle;WM.3009730000;Weidmüller;3009730000;;;1;stk;Leitung / Patchkabel;;;IE-C6OP8LB015CN40N40;Kabel;;;;;;;;;;;4099986913042
+Weidmüller IE-C6OP8LO015CN40N40 – Smart Metering Patchkabel, Verbindungsle;WM.3009630000;Weidmüller;3009630000;;;1;stk;Leitung / Patchkabel;;;IE-C6OP8LO015CN40N40;Kabel;;;;;;;;;;;4099986913011
+Weidmüller IE-C6OP8LG015CN40N40 – Smart Metering Patchkabel, Verbindungsle;WM.3009740000;Weidmüller;3009740000;;;1;stk;Leitung / Patchkabel;;;IE-C6OP8LG015CN40N40;Kabel;;;;;;;;;;;4099986913059
+Weidmüller CH-SMR-00.60-ECB90 V – Energieleitung;WM.2924890060;Weidmüller;2924890060;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.60-ECB90 V;Kabel;;;;;;;;;;;4099986795686
+Weidmüller BST SET 9 DATA WAN B – BST SET 9 DATA WAN BL - 100;WM.3098470000;Weidmüller;3098470000;;;1;stk;Leitung / Patchkabel;;;BST SET 9 DATA WAN B;Kabel;;;;;;;;;;;4099987129770
+Weidmüller BST SET 5 OVP-APZ-RF – BST SET 5 OVP-APZ-RFZ - 1400;WM.3103760000;Weidmüller;3103760000;;;1;stk;Leitung / Patchkabel;;;BST SET 5 OVP-APZ-RF;Kabel;;;;;;;;;;;4099987153997
+Weidmüller IE-C5GO6LR0015F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910015;Weidmüller;2860910015;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0015F40F40;Kabel;;;;;;;;;;;4099986760806
+Weidmüller IE-C5GO6LR0012F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910012;Weidmüller;2860910012;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0012F40F40;Kabel;;;;;;;;;;;4099986760691
+Weidmüller BST SET 3 APZ/RFZ - – BST SET 3 APZ/RFZ - 1100;WM.3098460000;Weidmüller;3098460000;;;1;stk;Leitung / Patchkabel;;;BST SET 3 APZ/RFZ -;Kabel;;;;;;;;;;;4099987129763
+Weidmüller CH-SMR-00.33-VCC180 – Energieleitung;WM.2924970033;Weidmüller;2924970033;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.33-VCC180;Kabel;;;;;;;;;;;4099986795624
+Weidmüller IE-C5GO6LR0010F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910010;Weidmüller;2860910010;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0010F40F40;Kabel;;;;;;;;;;;4099986760684
+Weidmüller IE-C5GO6LR0009F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910009;Weidmüller;2860910009;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0009F40F40;Kabel;;;;;;;;;;;4099986760677
+Weidmüller IE-C6OP8LO020CN40N40 – Smart Metering Patchkabel, Verbindungsle;WM.3009480002;Weidmüller;3009480002;;;1;stk;Leitung / Patchkabel;;;IE-C6OP8LO020CN40N40;Kabel;;;;;;;;;;;4099986912915
+Weidmüller BST SET 8 DATA WAN B – BST SET 8 DATA WAN BL - 100/200;WM.3098420000;Weidmüller;3098420000;;;1;stk;Leitung / Patchkabel;;;BST SET 8 DATA WAN B;Kabel;;;;;;;;;;;4099987129695
+Weidmüller CH-SMR-00.95-ECB90 V – Energieleitung;WM.2924890095;Weidmüller;2924890095;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.95-ECB90 V;Kabel;;;;;;;;;;;4099986795709
+Weidmüller CH-SMR-01.20-ECB90 V – Energieleitung;WM.2924890120;Weidmüller;2924890120;;;1;stk;Leitung / Patchkabel;;;CH-SMR-01.20-ECB90 V;Kabel;;;;;;;;;;;4099986795716
+Weidmüller CH-SMR-00.33-ECB180 – Energieleitung;WM.2924870033;Weidmüller;2924870033;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.33-ECB180;Kabel;;;;;;;;;;;4099986795655
+Weidmüller CH-SMR-00.80-ECB180 – Energieleitung;WM.2924870080;Weidmüller;2924870080;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.80-ECB180;Kabel;;;;;;;;;;;4099986795662
+Weidmüller CH-SMR-00.33-VC180 V – Energieleitung;WM.2924830033;Weidmüller;2924830033;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.33-VC180 V;Kabel;;;;;;;;;;;4099986795570
+Weidmüller CH-SMR-00.33-CG90 VP – Energieleitung;WM.2924780033;Weidmüller;2924780033;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.33-CG90 VP;Kabel;;;;;;;;;;;4099986795594
+Weidmüller CH-SMR-00.80-VC180 V – Energieleitung;WM.2924830080;Weidmüller;2924830080;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.80-VC180 V;Kabel;;;;;;;;;;;4099986795587
+Weidmüller BST SET 2 RETROFIT O – BST SET 2 RETROFIT OVP- APZ-3.HZ - 1100;WM.3103770000;Weidmüller;3103770000;;;1;stk;Leitung / Patchkabel;;;BST SET 2 RETROFIT O;Kabel;;;;;;;;;;;4099987154000
+Weidmüller IE-C5GO6LR0100F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910100;Weidmüller;2860910100;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0100F40F40;Kabel;;;;;;;;;;;4099986834194
+Weidmüller IE-C5GO6LR0150F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910150;Weidmüller;2860910150;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0150F40F40;Kabel;;;;;;;;;;;4099986912663
+Weidmüller BST SET 1 RETROFIT A – Energieleitung;WM.3098450000;Weidmüller;3098450000;;;1;stk;Leitung / Patchkabel;;;BST SET 1 RETROFIT A;Kabel;;;;;;;;;;;4099987129756
+Weidmüller CH-SMR-00.80-CG90 VP – Energieleitung;WM.2924780080;Weidmüller;2924780080;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.80-CG90 VP;Kabel;;;;;;;;;;;4099986795600
+Weidmüller CH-SMR-00.33-YCC90 V – Energieleitung;WM.2924960033;Weidmüller;2924960033;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.33-YCC90 V;Kabel;;;;;;;;;;;4099986795617
+Weidmüller IE-C6OP8LO030CN40N40 – Smart Metering Patchkabel, Verbindungsle;WM.3009480003;Weidmüller;3009480003;;;1;stk;Leitung / Patchkabel;;;IE-C6OP8LO030CN40N40;Kabel;;;;;;;;;;;4099986912922
+Weidmüller BST SET 7 RETROFIT 3 – BST SET 7 RETROFIT 3.HZ/SMGW/CLS;WM.3098410000;Weidmüller;3098410000;;;1;stk;Leitung / Patchkabel;;;BST SET 7 RETROFIT 3;Kabel;;;;;;;;;;;4099987129688
+Weidmüller IE-C6OP8LG030CN40N40 – Smart Metering Patchkabel, Verbindungsle;WM.3009500003;Weidmüller;3009500003;;;1;stk;Leitung / Patchkabel;;;IE-C6OP8LG030CN40N40;Kabel;;;;;;;;;;;4099986912960
+Weidmüller CH-SMR-00.80-ECS180 – Energieleitung;WM.2924850080;Weidmüller;2924850080;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.80-ECS180;Kabel;;;;;;;;;;;4099986795730
+Weidmüller IE-C5GO6LR0002F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910002;Weidmüller;2860910002;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0002F40F40;Kabel;;;;;;;;;;;4099986876309
+Weidmüller CH-SMR-00.33-ECS180 – Energieleitung;WM.2924850033;Weidmüller;2924850033;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.33-ECS180;Kabel;;;;;;;;;;;4099986795723
+Weidmüller CH-SMR-00.33-ECB90 V – Energieleitung;WM.2924890033;Weidmüller;2924890033;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.33-ECB90 V;Kabel;;;;;;;;;;;4099986795679
+Weidmüller IE-C6OP8LB030CN40N40 – Smart Metering Patchkabel, Verbindungsle;WM.3009490003;Weidmüller;3009490003;;;1;stk;Leitung / Patchkabel;;;IE-C6OP8LB030CN40N40;Kabel;;;;;;;;;;;4099986912946
+Weidmüller IE-C6OP8LG020CN40N40 – Smart Metering Patchkabel, Verbindungsle;WM.3009500002;Weidmüller;3009500002;;;1;stk;Leitung / Patchkabel;;;IE-C6OP8LG020CN40N40;Kabel;;;;;;;;;;;4099986912953
+Weidmüller BST SET 4 APZ-1400;WM.3098250000;Weidmüller;3098250000;;;1;stk;Leitung / Patchkabel;;;BST SET 4 APZ-1400;Kabel;;;;;;;;;;;4099987129664
+Weidmüller CH-SMR-00.80-ECB90 V – Energieleitung;WM.2924890080;Weidmüller;2924890080;;;1;stk;Leitung / Patchkabel;;;CH-SMR-00.80-ECB90 V;Kabel;;;;;;;;;;;4099986795693
+Weidmüller IE-C6OP8LB020CN40N40 – Smart Metering Patchkabel, Verbindungsle;WM.3009490002;Weidmüller;3009490002;;;1;stk;Leitung / Patchkabel;;;IE-C6OP8LB020CN40N40;Kabel;;;;;;;;;;;4099986912939
+Weidmüller IE-C5GO6LR0013F40F40 – Smart Metering Patchkabel, RJ12, RJ12, P;WM.2860910013;Weidmüller;2860910013;;;1;stk;Leitung / Patchkabel;;;IE-C5GO6LR0013F40F40;Kabel;;;;;;;;;;;4099986761209
+Weidmüller BST SET 6 RETROFIT 3 – BST SET 6 RETROFIT 3.HZ/SMGW;WM.3098260000;Weidmüller;3098260000;;;1;stk;Leitung / Patchkabel;;;BST SET 6 RETROFIT 3;Kabel;;;;;;;;;;;4099987129671
+Weidmüller IE-C5DS4UG0015MBSA70 – PROFINET Kabel (konfektioniert), M12 D-C;WM.1234750015;Weidmüller;1234750015;;;1;stk;Leitung / Patchkabel;;;IE-C5DS4UG0015MBSA70;Kabel;;;;;;;;;;;4050118024036
+Weidmüller IE-C5DS4UG0010MBSMCS – PROFINET Kabel (konfektioniert), M12 D-C;WM.1244130010;Weidmüller;1244130010;;;1;stk;Leitung / Patchkabel;;;IE-C5DS4UG0010MBSMCS;Kabel;;;;;;;;;;;4050118045185
+Weidmüller IE-C6FP8LV0100M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.2701550100;Weidmüller;2701550100;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LV0100M40M40;Kabel;;;;;;;;;;;4050118769173
+Weidmüller IE-C6FP8LV0150M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.2701550150;Weidmüller;2701550150;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LV0150M40M40;Kabel;;;;;;;;;;;4050118769180
+Weidmüller IE-C6FP8LE0150M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251610150;Weidmüller;1251610150;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LE0150M40M40;Kabel;;;;;;;;;;;4050118043310
+Weidmüller IE-C6FP8LO0150M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.2563810150;Weidmüller;2563810150;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LO0150M40M40;Kabel;;;;;;;;;;;4050118584578
+Weidmüller IE-C6FP8LD0200M40X40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1312160200;Weidmüller;1312160200;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0200M40X40;Kabel;;;;;;;;;;;4050118114928
+Weidmüller IE-C6GB8RB0006XCSXCS – Ethernet Bahnleitung (konfektioniert), E;WM.2464200006;Weidmüller;2464200006;;;1;stk;Leitung / Patchkabel;;;IE-C6GB8RB0006XCSXCS;Kabel;;;;;;;;;;;4050118517651
+Weidmüller IE-C6FP8LD0005M40L40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.2703320005;Weidmüller;2703320005;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0005M40L40;Kabel;;;;;;;;;;;4050118711356
+Weidmüller IE-C6FP8LD0015M40V40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1248280015;Weidmüller;1248280015;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0015M40V40;Kabel;;;;;;;;;;;4050118044461
+Weidmüller IE-CABLE-BENDER-90 – Knickschutz (Leitung), schwarz;WM.2704480000;Weidmüller;2704480000;;;1;stk;Leitung / Patchkabel;;;IE-CABLE-BENDER-90;Kabel;;;;;;;;;;;4050118801132
+Weidmüller IE-C7BS8UG-500 – Datenkabel Kupfer, Installationskabel, C;WM.2763530000;Weidmüller;2763530000;;;1;stk;Leitung / Patchkabel;;;IE-C7BS8UG-500;Kabel;;;;;;;;;;;4064675031024
+Weidmüller IE-C6OP8LO0010N40N40 – Smart Metering Patchkabel, Verbindungsle;WM.3009480010;Weidmüller;3009480010;;;1;stk;Leitung / Patchkabel;;;IE-C6OP8LO0010N40N40;Kabel;;;;;;;;;;;4099987065870
+Weidmüller IE-C6FP8LD0065M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1165940065;Weidmüller;1165940065;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0065M40M40;Kabel;;;;;;;;;;;4050118479218
+Weidmüller IE-CSQS9VE0200AQEAQE – Konfektioniertes Datenkabel (nicht klass;WM.1465850200;Weidmüller;1465850200;;;1;stk;Leitung / Patchkabel;;;IE-CSQS9VE0200AQEAQE;Kabel;;;;;;;;;;;
+Weidmüller IE-CSQS9VE0350AQEAQE – Konfektioniertes Datenkabel (nicht klass;WM.1465850350;Weidmüller;1465850350;;;1;stk;Leitung / Patchkabel;;;IE-CSQS9VE0350AQEAQE;Kabel;;;;;;;;;;;
+Weidmüller IE-FM5Z2VO0020MST0ST – Datenleitung (konfektioniert) LWL, ZIPCO;WM.8876370200;Weidmüller;8876370200;;;1;stk;Leitung / Patchkabel;;;IE-FM5Z2VO0020MST0ST;Kabel;;;;;;;;;;;4032248645732
+Weidmüller IE-C5DD4UG0010A2EA2E – PROFINET Kabel (konfektioniert), RJ45 IP;WM.1119730010;Weidmüller;1119730010;;;1;stk;Leitung / Patchkabel;;;IE-C5DD4UG0010A2EA2E;Kabel;;;;;;;;;;;4032248985463
+Weidmüller IE-C6FP8LD0020M40R40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.2703330020;Weidmüller;2703330020;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0020M40R40;Kabel;;;;;;;;;;;4050118715477
+Weidmüller IE-C6FP8LD0015M40R40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.2703330015;Weidmüller;2703330015;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0015M40R40;Kabel;;;;;;;;;;;4050118715460
+Weidmüller IE-C6FS8UG0200A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8941350200;Weidmüller;8941350200;;;1;stk;Leitung / Patchkabel;;;IE-C6FS8UG0200A40A40;Kabel;;;;;;;;;;;4032248734603
+Weidmüller IE-C6FP8LD0020M40W40 – Ethernet Patchkabel, RJ45 IP 20, Gewinke;WM.1233160020;Weidmüller;1233160020;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0020M40W40;Kabel;;;;;;;;;;;4050118016734
+Weidmüller IE-C6NO8LW0005S40S40 – Smart Metering Patchkabel, RJ45 IP 20, R;WM.3109120005;Weidmüller;3109120005;;;1;stk;Leitung / Patchkabel;;;IE-C6NO8LW0005S40S40;Kabel;;;;;;;;;;;4099987186438
+Weidmüller IE-C6NO8LW0002S40S40 – Smart Metering Patchkabel, RJ45 IP 20, R;WM.3109120002;Weidmüller;3109120002;;;1;stk;Leitung / Patchkabel;;;IE-C6NO8LW0002S40S40;Kabel;;;;;;;;;;;4099987186407
+Weidmüller IE-C5ED8UG-500 – Datenkabel Kupfer, Schleppkettenkabel, C;WM.2763490000;Weidmüller;2763490000;;;1;stk;Leitung / Patchkabel;;;IE-C5ED8UG-500;Kabel;;;;;;;;;;;4064675030980
+Weidmüller IE-C6NO8LW0003S40S40 – Smart Metering Patchkabel, RJ45 IP 20, R;WM.3109120003;Weidmüller;3109120003;;;1;stk;Leitung / Patchkabel;;;IE-C6NO8LW0003S40S40;Kabel;;;;;;;;;;;4099987186414
+Weidmüller IE-C6NO8LW0020S40S40 – Smart Metering Patchkabel, RJ45 IP 20, R;WM.3109120020;Weidmüller;3109120020;;;1;stk;Leitung / Patchkabel;;;IE-C6NO8LW0020S40S40;Kabel;;;;;;;;;;;4099987186476
+Weidmüller IE-C6NO8LW0015S40S40 – Smart Metering Patchkabel, RJ45 IP 20, R;WM.3109120015;Weidmüller;3109120015;;;1;stk;Leitung / Patchkabel;;;IE-C6NO8LW0015S40S40;Kabel;;;;;;;;;;;4099987186469
+Weidmüller IE-C6NO8LW0025S40S40 – Smart Metering Patchkabel, RJ45 IP 20, R;WM.3109120025;Weidmüller;3109120025;;;1;stk;Leitung / Patchkabel;;;IE-C6NO8LW0025S40S40;Kabel;;;;;;;;;;;4099987186483
+Weidmüller IE-C6NO8LW0004S40S40 – Smart Metering Patchkabel, RJ45 IP 20, R;WM.3109120004;Weidmüller;3109120004;;;1;stk;Leitung / Patchkabel;;;IE-C6NO8LW0004S40S40;Kabel;;;;;;;;;;;4099987186421
+Weidmüller IE-C6NO8LW0006S40S40 – Smart Metering Patchkabel, RJ45 IP 20, R;WM.3109120006;Weidmüller;3109120006;;;1;stk;Leitung / Patchkabel;;;IE-C6NO8LW0006S40S40;Kabel;;;;;;;;;;;4099987186445
+Weidmüller IE-C6FP8LG0250M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1251590250;Weidmüller;1251590250;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LG0250M40M40;Kabel;;;;;;;;;;;4050118043426
+Weidmüller IE-C6FP8LD0030M40R40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.2703330030;Weidmüller;2703330030;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LD0030M40R40;Kabel;;;;;;;;;;;4050118715484
+Weidmüller IE-C6FP8LR0002M40M40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.1166030002;Weidmüller;1166030002;;;1;stk;Leitung / Patchkabel;;;IE-C6FP8LR0002M40M40;Kabel;;;;;;;;;;;4050118379723
+Weidmüller IE-C6FS8UG0015A40A40 – Ethernet Patchkabel, RJ45 IP 20, RJ45 IP;WM.8941350015;Weidmüller;8941350015;;;1;stk;Leitung / Patchkabel;;;IE-C6FS8UG0015A40A40;Kabel;;;;;;;;;;;4050118089707
+Weidmüller IE-C6NO8LW0010S40S40 – Smart Metering Patchkabel, RJ45 IP 20, R;WM.3195150010;Weidmüller;3195150010;;;1;stk;Leitung / Patchkabel;;;IE-C6NO8LW0010S40S40;Kabel;;;;;;;;;;;4099987982986
+Weidmüller IE-C6NO8LW0002S40S40 – Smart Metering Patchkabel, RJ45 IP 20, R;WM.3195150002;Weidmüller;3195150002;;;1;stk;Leitung / Patchkabel;;;IE-C6NO8LW0002S40S40;Kabel;;;;;;;;;;;4099987982931
+Weidmüller IE-C6NO8LW0005S40S40 – Smart Metering Patchkabel, RJ45 IP 20, R;WM.3195150005;Weidmüller;3195150005;;;1;stk;Leitung / Patchkabel;;;IE-C6NO8LW0005S40S40;Kabel;;;;;;;;;;;4099987982962
+Weidmüller Datenleitung Kupfer IE-C5DD4UG0010A20A20-E;WM.1173030010;Weidmüller;1173030010;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C5DD4UG0010A20A20-E;Kabel;;;;;;;;;;;4032248985586
+Weidmüller USB-Kabel IE-USB-A-A-1.0M;WM.1993550010;Weidmüller;1993550010;;;1;stk;Leitung / Patchkabel;;;USB-Kabel IE-USB-A-A-1.0M;Kabel;;;;;;;;;;;4050118378559
+Weidmüller Datenleitung Kupfer IE-C6FP8LD0005M40W40-D;WM.1233160005;Weidmüller;1233160005;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C6FP8LD0005M40W40-D;Kabel;;;;;;;;;;;4050118016819
+Weidmüller Datenleitung Kupfer IE-C6FP8LE0010M40M40-E;WM.1251610010;Weidmüller;1251610010;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C6FP8LE0010M40M40-E;Kabel;;;;;;;;;;;4050118043235
+Weidmüller Datenleitung Kupfer IE-C5DS4VG-100;WM.8898990000;Weidmüller;8898990000;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C5DS4VG-100;Kabel;;;;;;;;;;;4032248649358
+Weidmüller Datenleitung Kupfer IE-C5DS4VG0200A60A60-E;WM.1522100200;Weidmüller;1522100200;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C5DS4VG0200A60A60-E;Kabel;;;;;;;;;;;4050118333640
+Weidmüller Datenleitung Kupfer IE-C5DD4UG0015A20A20-E;WM.1173030015;Weidmüller;1173030015;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C5DD4UG0015A20A20-E;Kabel;;;;;;;;;;;4032248100347
+Weidmüller Datenleitung Kupfer IE-C5DD4UG0050MCAA70-E;WM.1059760050;Weidmüller;1059760050;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C5DD4UG0050MCAA70-E;Kabel;;;;;;;;;;;4032248808113
+Weidmüller Datenleitung Kupfer IE-C6FP8LD025CM40M40-D;WM.1353030000;Weidmüller;1353030000;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C6FP8LD025CM40M40-D;Kabel;;;;;;;;;;;4050118155440
+Weidmüller Datenleitung Kupfer IE-C5DD4UG0030A20A20-E;WM.1173030030;Weidmüller;1173030030;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C5DD4UG0030A20A20-E;Kabel;;;;;;;;;;;4032248985593
+Weidmüller Datenleitung Kupfer IE-C5DS4UG0020MBSA70-E;WM.1234750020;Weidmüller;1234750020;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C5DS4UG0020MBSA70-E;Kabel;;;;;;;;;;;4050118023947
+Weidmüller Datenleitung Kupfer IE-C5DS4VG0300A60A60-E;WM.1522100300;Weidmüller;1522100300;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C5DS4VG0300A60A60-E;Kabel;;;;;;;;;;;4050118329025
+Weidmüller Datenleitung Kupfer IE-C6FS8UG0100A40A40-G;WM.8941350100;Weidmüller;8941350100;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C6FS8UG0100A40A40-G;Kabel;;;;;;;;;;;4032248724697
+Weidmüller Datenleitung Kupfer IE-C6FP8LD0100M40V40-D;WM.1248280100;Weidmüller;1248280100;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C6FP8LD0100M40V40-D;Kabel;;;;;;;;;;;4050118044812
+Weidmüller Datenleitung Kupfer IE-C6FP8LD0030M40X40-Y;WM.1312160030;Weidmüller;1312160030;;;1;stk;Leitung / Patchkabel;;;Datenleitung Kupfer IE-C6FP8LD0030M40X40-Y;Kabel;;;;;;;;;;;4050118114751
