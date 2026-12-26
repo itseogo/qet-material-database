@@ -14,12 +14,119 @@ ESYLUX PD-C 360i/8 mini KNX Deckeneinbau-Präsenzmelder 360°, Reichweite ca. 8 
 ESYLUX PD-C 360i/8 KNX UP Decken-Präsenzmelder 360°, Unterputz, Reichweite ca. 8 m, KNX-Bus;ESYLUX.EP10427404;ESYLUX;EP10427404;;ESYLUX;1;stk;KNX Präsenzmelder;;;PD-C 360i/8 KNX UP;KNX;30V DC;;;;108;62;108;;;;4015120427404
 ESYLUX PD-C 360i/24 KNX UP Decken-Präsenzmelder 360°, Unterputz, Reichweite ca. 24 m, 2 x Lichtkanal, KNX-Bus;ESYLUX.EP10427428;ESYLUX;EP10427428;;ESYLUX;1;stk;KNX Präsenzmelder;;;PD-C 360i/24 KNX UP;KNX;30V DC;;;;108;70;108;;;;4015120427428
 ESYLUX PD-C 360i/24 KNX ECO UP Decken-Präsenzmelder 360° Unterputz, Reichweite ca. 24 m, 2 x Lichtkanal, KNX-Bus;ESYLUX.EP10427435;ESYLUX;EP10427435;;ESYLUX;1;stk;KNX Präsenzmelder;;;PD-C 360i/24 KNX ECO UP;KNX;30V DC;;;;108;70;108;;;;4015120427435
+Gira 100400 Schaltaktor 4f 16 A Hand KNX REG;GIRA.100400;Gira;100400;;;1;stk;KNX-Schaltaktor;;;100400;KNX;230 V AC;16 A;;;72;;;;;;4010337042174
+Gira 100600 Schaltaktor 8f 16 A Hand KNX REG;GIRA.100600;Gira;100600;;;1;stk;KNX-Schaltaktor;;;100600;KNX;230 V AC;16 A;;;144;;;;;;4010337042181
+Gira 103900 Jal.aktor 4f AC 230 V Hand KNX REG;GIRA.103900;Gira;103900;;;1;stk;KNX-Jalousieaktor;;;103900;KNX;230 V AC;;;;72;;;;;;4010337042211
+Gira 104000 Schaltaktor 2f 16 A Hand KNX REG;GIRA.104000;Gira;104000;;;1;stk;KNX-Schaltaktor;;;104000;KNX;230 V AC;16 A;;;72;;;;;;4010337058359
+Gira 104500 Schaltaktor 4f 16 A Hand + Strom C-Last KNX REG;GIRA.104500;Gira;104500;;;1;stk;KNX-Schaltaktor;;;104500;KNX;230 V AC;16 A;;;72;;;;;;4010337042266
+Gira 104600 Schaltaktor 8f 16 A Hand + Strom C-Last KNX REG;GIRA.104600;Gira;104600;;;1;stk;KNX-Schaltaktor;;;104600;KNX;230 V AC;16 A;;;144;;;;;;4010337042273
+Gira 2034112 Tastsens.3 Komfort 4f KNX Flächenschalter Reinweiß;GIRA.2034112;Gira;2034112;;;1;stk;KNX-Tastsensor;;;2034112;KNX;30 V DC (KNX);;;;;;;;;;4010337081845
+Gira S1 KNX REG;GIRA.208900;Gira;208900;;;1;stk;KNX-Server;;;208900;KNX;30 V DC (KNX);;;;36;;;;;;4010337035374
+Gira X1 KNX REG;GIRA.209600;Gira;209600;;;1;stk;KNX-Server;;;209600;KNX;30 V DC (KNX);;;;36;;;;;;4010337023647
+Gira 215200 Jal.aktor 2f AC 230 V Hand KNX REG;GIRA.215200;Gira;215200;;;1;stk;KNX-Jalousieaktor;;;215200;KNX;230 V AC;;;;72;;;;;;4010337082231
+Gira 215400 Jal.aktor 4f DC 24 V Hand KNX REG;GIRA.215400;Gira;215400;;;1;stk;KNX-Jalousieaktor;;;215400;KNX;30 V DC (KNX);;;;72;;;;;;4010337082248
+Gira 216100 Jal.aktor 8f AC 230 V Hand KNX REG;GIRA.216100;Gira;216100;;;1;stk;KNX-Jalousieaktor;;;216100;KNX;230 V AC;;;;144;;;;;;4010337059363
+Gira 222000 Präsenzm. Mini Standard KNX;GIRA.222000;Gira;222000;;;1;stk;KNX-Präsenzmelder;;;222000;KNX;30 V DC (KNX);;;;;;;;;;4010337014683
+Gira 5004003 Tastsens.4.95 Komfort 4f OneKNX Weiß;GIRA.5004003;Gira;5004003;;;1;stk;KNX-Tastsensor;;;5004003;KNX;30 V DC (KNX);;;;;;;;;;4010337070627
+Gira 501100 Tastsens.4.55 Standard 1f KNX;GIRA.501100;Gira;501100;;;1;stk;KNX-Tastsensor;;;501100;KNX;30 V DC (KNX);;;;;;;;;;4010337110811
+Gira 501200 Tastsens.4.55 Standard 2f KNX;GIRA.501200;Gira;501200;;;1;stk;KNX-Tastsensor;;;501200;KNX;30 V DC (KNX);;;;;;;;;;4010337110828
+Gira 501300 Tastsens.4.55 Standard 3f KNX;GIRA.501300;Gira;501300;;;1;stk;KNX-Tastsensor;;;501300;KNX;30 V DC (KNX);;;;;;;;;;4010337110835
+Gira 502300 Schalt-/Jal.aktor 6f/3f 16 A Std OneKNX REG;GIRA.502300;Gira;502300;;;1;stk;KNX-Schalt-/Jalousieaktor;;;502300;KNX;230 V AC;16 A;;;72;;;;;;4010337061106
+Gira 503000 Schalt-/Jal.aktor 24f/12f 16 A Std OneKNX REG;GIRA.503000;Gira;503000;;;1;stk;KNX-Schalt-/Jalousieaktor;;;503000;KNX;30 V DC (KNX);16 A;;;216;;;;;;4010337060987
+Gira 503300 Schalt-/Jal.aktor 6f/3f 16 A REG Kmf KNX Secure;GIRA.503300;Gira;503300;;;1;stk;KNX-Schalt-/Jalousieaktor;;;503300;KNX;30 V DC (KNX);16 A;;;72;;;;;;4010337061090
+Gira 504000 Schalt-/Jal.aktor 24f/12f 16 A REG Kmf KNX Secure;GIRA.504000;Gira;504000;;;1;stk;KNX-Schalt-/Jalousieaktor;;;504000;KNX;30 V DC (KNX);16 A;;;216;;;;;;4010337060970
+Gira 504300 Tastsens.4.55 Komfort 3f OneKNX;GIRA.504300;Gira;504300;;;1;stk;KNX-Tastsensor;;;504300;KNX;30 V DC (KNX);;;;;;;;;;4010337110804
+Gira 506100 Schaltaktor 1f 16 A UP Binäreing. 3f OneKNX;GIRA.506100;Gira;506100;;;1;stk;KNX-Schaltaktor;;;506100;KNX;230 V AC;16 A;;;;;;;;;4010337099284
+Gira 506200 Schalt-/Jal.aktor 2f/1f 16 A UP OneKNX;GIRA.506200;Gira;506200;;;1;stk;KNX-Schalt-/Jalousieaktor;;;506200;KNX;30 V DC (KNX);16 A;;;;;;;;;4010337099253
+Gira 510300 RF Tastsens. 3f KNX;GIRA.510300;Gira;510300;;;1;stk;KNX-Tastsensor;;;510300;KNX;30 V DC (KNX);;;;;;;;;;4010337017257
+Gira 511300 Tastsens.3 Basis 3f KNX System 55;GIRA.511300;Gira;511300;;;1;stk;KNX-Tastsensor;;;511300;KNX;30 V DC (KNX);;;;;;;;;;4010337086826
+Gira 513100 Tastsens.3 Komfort 1f KNX System 55;GIRA.513100;Gira;513100;;;1;stk;KNX-Tastsensor;;;513100;KNX;30 V DC (KNX);;;;;;;;;;4010337086833
+Gira 513300 Tastsens.3 Komfort 3f KNX System 55;GIRA.513300;Gira;513300;;;1;stk;KNX-Tastsensor;;;513300;KNX;30 V DC (KNX);;;;;;;;;;4010337086857
+Gira 513400 Tastsens.3 Komfort 4f (1+3) KNX System 55;GIRA.513400;Gira;513400;;;1;stk;KNX-Tastsensor;;;513400;KNX;30 V DC (KNX);;;;;;;;;;4010337086864
+Gira 514200 Tastsens.3 Plus 2f KNX System 55;GIRA.514200;Gira;514200;;;1;stk;KNX-Tastsensor;;;514200;KNX;30 V DC (KNX);;;;;;;;;;4010337086888
 Gira 212200 KNX Spannungsversorgung 320mA mit Drossel REG;GIRA.212200;Gira;212200;;;1;stk;KNX Spannungsversorgung;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;;4010337023227
 Gira 213000 KNX Spannungsversorgung 640mA mit Drossel REG;GIRA.213000;Gira;213000;;;1;stk;KNX Spannungsversorgung;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;;4010337023234
 Gira 216700 KNX IP-Router Secure 2TE REG;GIRA.216700;Gira;216700;;;1;stk;KNX IP-Router;;;216700;KNX;30V DC;;;;36;90;65;;;;4010337084440
 Gira 502800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Standard 16A REG;GIRA.502800;Gira;502800;;;1;stk;KNX Schaltaktor;;;502800;KNX;230V AC;16A;;;144;90;65;;;;4010337061076
 Gira 503800 KNX Schaltaktor 16-fach / Jalousieaktor 8-fach Komfort 16A REG;GIRA.503800;Gira;503800;;;1;stk;KNX Schaltaktor;;;503800;KNX;230V AC;16A;;;144;90;65;;;;4010337060994
 Gira 217400 KNX Universal-Dimmaktor 4-fach 4x250W REG;GIRA.217400;Gira;217400;;;1;stk;KNX Dimmaktor;;;217400;KNX;230V AC;;;;144;90;65;;;;4010337082224
+Hager TCC510S Einbau KNX Präsenzmelder 1 Kanal;HAG.TCC510S;Hager;TCC510S;;;1;stk;KNX-Präsenzmelder;;;TCC510S;KNX;30 V DC (KNX);;;;;;;;;;3250617579254
+Hager TCC520E Präsenzmelder KNX mit Schaltausgang;HAG.TCC520E;Hager;TCC520E;;;1;stk;KNX-Präsenzmelder;;;TCC520E;KNX;30 V DC (KNX);;;;;;;;;;3250617579407
+Hager TCC521E Einbau KNX Präsenzmelder mit DALI Ausgang und Konstantlichtregelung;HAG.TCC521E;Hager;TCC521E;;;1;stk;KNX-DALI-Gateway;;;TCC521E;KNX;30 V DC (KNX);;;;;;;;;;3250617579414
+Hager TRM692G Unterputz Funk KNX Jalousieaktor 1-fach/Binäreingang 2-fach 3A;HAG.TRM692G;Hager;TRM692G;;;1;stk;KNX-Jalousieaktor;;;TRM692G;KNX;230 V AC;3 A;;;;;;;;;3250615989031
+Hager TXA111 Spannungsversorgung KNX mit 1 Ausgang und 1 Drossel, 320mA;HAG.TXA111;Hager;TXA111;;;1;stk;KNX-Spannungsversorgung;;;TXA111;KNX;230 V AC;;;;;;;;;;3250616049451
+Hager TXA114 KNX Spannungsversorgung, 1-f. Ausg. mit Drossel 320mA und 1-f. Ausg. 24VDC 640mA;HAG.TXA114;Hager;TXA114;;;1;stk;KNX-Spannungsversorgung;;;TXA114;KNX;230 V AC;;;;;;;;;;3250616048997
+Hager TXA604D KNX Schalt-/Jalousieaktor 4/2-fach KNX easy, 16A, C-Last, für Jalousiesteuerung;HAG.TXA604D;Hager;TXA604D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TXA604D;KNX;230 V AC;16 A;;;72;;;;;;3250616048867
+Hager TXA606B KNX Schalt-/Jalousieaktor 6/3-fach KNX easy/ETS, 10A, für Jalousiesteuerung;HAG.TXA606B;Hager;TXA606B;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TXA606B;KNX;230 V AC;10 A;;;;;;;;;3250616048850
+Hager TXA606D KNX Schalt-/Jalousieaktor 6/3-fach KNX easy, 16A, C-Last, für Jalousiesteuerung;HAG.TXA606D;Hager;TXA606D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TXA606D;KNX;230 V AC;16 A;;;72;;;;;;3250616048843
+Hager TXA610B Schalt-/Jal.aktor 10/5fach KNX easy,10A;HAG.TXA610B;Hager;TXA610B;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TXA610B;KNX;30 V DC (KNX);10 A;;;108;;;;;;3250616048812
+Hager TXA610D KNX Schalt-/Jalousieaktor 10/5-fach KNX easy, 16A, C-Last, für Jalousiesteuerung;HAG.TXA610D;Hager;TXA610D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TXA610D;KNX;230 V AC;16 A;;;108;;;;;;3250616048805
+Hager TXC513 Aufputz KNX Präsenz-/ Bewegungsmelder 360°, Erfassung Ø20m;HAG.TXC513;Hager;TXC513;;;1;stk;KNX-Präsenzmelder;;;TXC513;KNX;30 V DC (KNX);;;;;;;;;;3250612256280
+Hager TXC515 Aufputz KNX Bewegungsmelder Korridor  360°, Erfassung 30x5m;HAG.TXC515;Hager;TXC515;;;1;stk;KNX-Präsenzmelder;;;TXC515;KNX;30 V DC (KNX);;;;;;;;;;3250612256297
+Hager TXC518 Aufputz Bewegungsmelder Highbay KNX 360°, Erfassunghöhe 8m, für Lichtsteuerung;HAG.TXC518;Hager;TXC518;;;1;stk;KNX-Präsenzmelder;;;TXC518;KNX;30 V DC (KNX);;;;;;;;;;3250612256303
+Hager TXD501 Einbau KNX Präsenz-/ Bewegungsmelder 360°, Erfassung Ø10m;HAG.TXD501;Hager;TXD501;;;1;stk;KNX-Präsenzmelder;;;TXD501;KNX;30 V DC (KNX);;;;;;;;;;3250612256310
+Hager TXD503 Einbau KNX Präsenz-/ Bewegungsmelder 360°, Erfassung Ø20m;HAG.TXD503;Hager;TXD503;;;1;stk;KNX-Präsenzmelder;;;TXD503;KNX;30 V DC (KNX);;;;;;;;;;3250612256327
+Hager TXD505 KNX  Bewegungsmelder Korridor 360°, Einbau, Erfassung 30x5m;HAG.TXD505;Hager;TXD505;;;1;stk;KNX-Präsenzmelder;;;TXD505;KNX;30 V DC (KNX);;;;;;;;;;3250612256334
+Hager TYA604A Schalt-/Jalousieaktor 4/2fach KNX, 4A;HAG.TYA604A;Hager;TYA604A;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA604A;KNX;230 V AC;4 A;;;;;;;;;3250616059863
+Hager TYA606C Schalt-/Jalousieaktor 6/3fach KNX, 16A;HAG.TYA606C;Hager;TYA606C;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA606C;KNX;230 V AC;16 A;;;;;;;;;3250616059801
+Hager TYA606E Schaltaktor 6fach KNX,16A,C-L.,Stromerk.;HAG.TYA606E;Hager;TYA606E;;;1;stk;KNX-Schaltaktor;;;TYA606E;KNX;230 V AC;16 A;;;108;;;;;;3250616059917
+Hager TYA610A KNX Schalt-/Jalousieaktor 10/5fach,4A, für Jalousiesteuerung;HAG.TYA610A;Hager;TYA610A;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA610A;KNX;230 V AC;4 A;;;;;;;;;3250616059788
+Hager TYA610B KNX Schalt-/Jalousieaktor 10/5fach,10A, für Jalousiesteuerung;HAG.TYA610B;Hager;TYA610B;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA610B;KNX;230 V AC;10 A;;;;;;;;;3250616059771
+Hager TYA610C KNX Schalt-/Jalousieaktor 10/5fach,16A, für Jalousiesteuerung;HAG.TYA610C;Hager;TYA610C;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA610C;KNX;230 V AC;16 A;;;;;;;;;3250616059764
+Hager TYA610D KNX Schalt-/Jalousieaktor 10/5-fach, 16A, C-Last, für Jalousiesteuerung;HAG.TYA610D;Hager;TYA610D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA610D;KNX;230 V AC;16 A;;;;;;;;;3250616059757
+Hager TYA624C KNX Rollladen-/Jalousieaktor 4-fach, 230V, für Jalousiesteuerung;HAG.TYA624C;Hager;TYA624C;;;1;stk;KNX-Jalousieaktor;;;TYA624C;KNX;230 V AC;;;;;;;;;;3250616059665
+Hager TYAS608D Schalt-/Jalousieaktor, 8/4-fach, KNX Secure, 16 A, C-Last;HAG.TYAS608D;Hager;TYAS608D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYAS608D;KNX;230 V AC;16 A;;;;;;;;;3250610050088
+Hager TYAS624C Rolll.-/Jalousieakt. 4fach KNX Sec, 230V;HAG.TYAS624C;Hager;TYAS624C;;;1;stk;KNX-Jalousieaktor;;;TYAS624C;KNX;230 V AC;;;;;;;;;;3250610022030
+Hager TYAS624D Rolll.-/Jalousieakt. 4fach KNX Sec, 24V;HAG.TYAS624D;Hager;TYAS624D;;;1;stk;KNX-Jalousieaktor;;;TYAS624D;KNX;30 V DC (KNX);;;;;;;;;;3250610022047
+Hager TYAS628C Rollladen-/Jalousieaktor, 8-fach, KNX Secure, 230 V;HAG.TYAS628C;Hager;TYAS628C;;;1;stk;KNX-Jalousieaktor;;;TYAS628C;KNX;230 V AC;;;;;;;;;;3250610050095
+Hager TYBS602F Schalt-/Jalousieaktor, 2/1-fach, KNX, 6 A, Unterputz;HAG.TYBS602F;Hager;TYBS602F;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYBS602F;KNX;230 V AC;6 A;;;;;;;;;3250610050354
+Hager TYMS616D KNX Secure Schalt-/Jalousieaktor 16/8fach, 16A, C-Last, für Jalousiesteuerung;HAG.TYMS616D;Hager;TYMS616D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYMS616D;KNX;230 V AC;16 A;;;;;;;;;3250610050064
+Intesis IN701KNX1000000 KNX Multiprotokoll-Gateway (BACnet/Modbus/ASCII, 100 Datenpunkte);INT.IN701KNX1000000;Intesis;IN701KNX1000000;;;1;stk;KNX-Gateway;;;IN701KNX1000000;KNX;24 V AC/DC;;;;;;;;;;
+Intesis IN701KNX2500000 KNX Multiprotokoll-Gateway (BACnet/Modbus/ASCII, 250 Datenpunkte);INT.IN701KNX2500000;Intesis;IN701KNX2500000;;;1;stk;KNX-Gateway;;;IN701KNX2500000;KNX;24 V AC/DC;;;;;;;;;;
+Intesis IN701KNX6000000 KNX Multiprotokoll-Gateway (BACnet/Modbus/ASCII, 600 Datenpunkte);INT.IN701KNX6000000;Intesis;IN701KNX6000000;;;1;stk;KNX-Gateway;;;IN701KNX6000000;KNX;24 V AC/DC;;;;;;;;;;
+Intesis INKNXDAI001I000 KNX Interface für Daikin AC (Domestic line);INT.INKNXDAI001I000;Intesis;INKNXDAI001I000;;;1;stk;KNX-Gateway;;;INKNXDAI001I000;KNX;;;;;;;;;;;8437009191590
+Intesis INKNXDAI001I100 KNX Interface für Daikin AC mit 4 Binäreingänge;INT.INKNXDAI001I100;Intesis;INKNXDAI001I100;;;1;stk;KNX-Gateway;;;INKNXDAI001I100;KNX;;;;;;;;;;;
+Intesis INKNXDAI001R000 KNX Interface für DAIKIN AC (SKY & VRV);INT.INKNXDAI001R000;Intesis;INKNXDAI001R000;;;1;stk;KNX-Gateway;;;INKNXDAI001R000;KNX;;;;;;;;;;;8437009191606
+Intesis INKNXFGL001R000 KNX Interface für FUJITSU AC mit 4 Binäreingänge;INT.INKNXFGL001R000;Intesis;INKNXFGL001R000;;;1;stk;KNX-Gateway;;;INKNXFGL001R000;KNX;;;;;;;;;;;
+Intesis INKNXMBM1000100 Modbus RTU Master to KNX TP Gateway - 100 Datenpunkte;INT.INKNXMBM1000100;Intesis;INKNXMBM1000100;;;1;stk;KNX-Gateway;;;INKNXMBM1000100;KNX;;;;;;;;;;;
+Intesis INKNXMEB0100000 IBOX-KNX-MBUS M-Bus zu KNX-Gateway (250 Punkte und 10 Geräte);INT.INKNXMEB0100000;Intesis;INKNXMEB0100000;;;1;stk;KNX-Gateway;;;INKNXMEB0100000;KNX;;;;;;;;;;;
+Intesis INKNXMIT001I000 KNX Interface für ME AC (Dom/Mr.Slim);INT.INKNXMIT001I000;Intesis;INKNXMIT001I000;;;1;stk;KNX-Gateway;;;INKNXMIT001I000;KNX;;;;;;;;;;;8437009191446
+Intesis INKNXMIT001I100 KNX Interface für Mitsubishi Electric AC mit 4 Binäreingänge;INT.INKNXMIT001I100;Intesis;INKNXMIT001I100;;;1;stk;KNX-Gateway;;;INKNXMIT001I100;KNX;;;;;;;;;;;
+Intesis INKNXMIT100C000 KNX interface für ME G50 (100 Gruppen);INT.INKNXMIT100C000;Intesis;INKNXMIT100C000;;;1;stk;KNX-Gateway;;;INKNXMIT100C000;KNX;;;;;;;;;;;8437009191439
+Intesis INKNXPAN001I000 KNX Interface für Panasonic AC mit 4 Binäreingänge;INT.INKNXPAN001I000;Intesis;INKNXPAN001I000;;;1;stk;KNX-Gateway;;;INKNXPAN001I000;KNX;;;;;;;;;;;
+Intesis INKNXPAN001R000 KNX Interface für Panasonic AC und SANYO Klimaanlagen;INT.INKNXPAN001R000;Intesis;INKNXPAN001R000;;;1;stk;KNX-Gateway;;;INKNXPAN001R000;KNX;;;;;;;;;;;
+Intesis INMBSKNX1000000 Gateway Modbus Server - KNX (100 Datenpunkte);INT.INMBSKNX1000000;Intesis;INMBSKNX1000000;;;1;stk;KNX-Gateway;;;INMBSKNX1000000;KNX;;;;;;;;;;;
+Jung 230011SU 23001 1S U, KNX Schaltaktor 1fach, UP, Secure;JUNG.230011SU;Jung;230011SU;;;1;stk;KNX-Schaltaktor;;;230011SU;KNX;230 V AC;;;;;;;;;;4011377194830
+Jung 230021SU 23002 1S U, KNX Schaltaktor 2fach, KNX Jalousieaktor 1fach, UP, Secure;JUNG.230021SU;Jung;230021SU;;;1;stk;KNX-Schalt-/Jalousieaktor;;;230021SU;KNX;230 V AC;;;;;;;;;;4011377194847
+Jung 230061SR 23006 1S R, KNX Schaltaktor 6fach, KNX Jalousieaktor 3fach, REG, 4 TE, Secure;JUNG.230061SR;Jung;230061SR;;;1;stk;KNX-Schalt-/Jalousieaktor;;;230061SR;KNX;230 V AC;;;;72;;;;;;4011377179110
+Jung 230161SR 23016 1S R, KNX Schaltaktor 16fach, KNX Jalousieaktor 8fach, REG, 8 TE, Secure;JUNG.230161SR;Jung;230161SR;;;1;stk;KNX-Schalt-/Jalousieaktor;;;230161SR;KNX;230 V AC;;;;144;;;;;;4011377179127
+Jung 2302.16REGHM 2302.16 REGHM, KNX Schaltaktor 2fach, REG, 4 TE;JUNG.2302.16REGHM;Jung;2302.16REGHM;;;1;stk;KNX-Schaltaktor;;;2302.16REGHM;KNX;230 V AC;;;;72;;;;;;4011377030114
+Jung 230241SR 23024 1S R, KNX Schaltaktor 24fach, KNX Jalousieaktor 12fach, REG, 12 TE, Secure;JUNG.230241SR;Jung;230241SR;;;1;stk;KNX-Schalt-/Jalousieaktor;;;230241SR;KNX;230 V AC;;;;216;;;;;;4011377179134
+Jung 2304.16REGCHM 2304.16 REGCHM, KNX Schaltaktor 4fach C-Last, REG, 4 TE;JUNG.2304.16REGCHM;Jung;2304.16REGCHM;;;1;stk;KNX-Schaltaktor;;;2304.16REGCHM;KNX;230 V AC;;;;72;;;;;;4011377020962
+Jung 2304.16REGHM 2304.16 REGHM, KNX Schaltaktor 4fach, REG, 4 TE;JUNG.2304.16REGHM;Jung;2304.16REGHM;;;1;stk;KNX-Schaltaktor;;;2304.16REGHM;KNX;230 V AC;;;;72;;;;;;4011377020917
+Jung 2308.16REGCHM 2308.16 REGCHM, KNX Schaltaktor 8fach C-Last, REG, 8 TE;JUNG.2308.16REGCHM;Jung;2308.16REGCHM;;;1;stk;KNX-Schaltaktor;;;2308.16REGCHM;KNX;230 V AC;;;;144;;;;;;4011377020979
+Jung 3361-1MWW 3361-1 M WW, KNX Präsenzmelder Mini mit Temperaturmessung, Universal, IP 44, 3,00 m, alpinweiß;JUNG.3361-1MWW;Jung;3361-1MWW;;;1;stk;KNX-Präsenzmelder;;;3361-1MWW;KNX;30 V DC (KNX);;;;;38;35;;;;4011377127548
+Jung 3361MWW 3361 M WW, KNX Präsenzmelder Mini, Standard, IP 44, 3,00 m, Thermoplast, alpinweiß;JUNG.3361MWW;Jung;3361MWW;;;1;stk;KNX-Präsenzmelder;;;3361MWW;KNX;30 V DC (KNX);;;;;38;35;;;;4011377127531
+Jung 3361WW 3361 WW, KNX Präsenzmelder/Deckenwächter, Standard, 3,00 m, Thermoplast, alpinweiß;JUNG.3361WW;Jung;3361WW;;;1;stk;KNX-Präsenzmelder;;;3361WW;KNX;30 V DC (KNX);;;;;;;;;;4011377095328
+Jung 337001SDE 33700 1S DE, KNX Präsenzmelder Mini mit Temperaturmessung, Standard, Secure, IP 44, 3,00 m, dunkle Linse, schwarz;JUNG.337001SDE;Jung;337001SDE;;;1;stk;KNX-Präsenzmelder;;;337001SDE;KNX;30 V DC (KNX);;;;;;38;;;;4011377336773
+Jung 337001SLE 33700 1S LE, KNX Präsenzmelder Mini mit Temperaturmessung, Standard, Secure, IP 44, 3,00 m, helle Linse, alpinweiß;JUNG.337001SLE;Jung;337001SLE;;;1;stk;KNX-Präsenzmelder;;;337001SLE;KNX;30 V DC (KNX);;;;;;38;;;;4011377336766
+Jung 339001SDE 33900 1S DE, KNX Präsenzmelder Mini mit Temperatur- und Raumfeuchtemessung, Universal, Secure, IP 44, 3,00 m, dunkle Linse, schwarz;JUNG.339001SDE;Jung;339001SDE;;;1;stk;KNX-Präsenzmelder;;;339001SDE;KNX;30 V DC (KNX);;;;;38;35;;;;4011377336797
+Jung 339001SLE 33900 1S LE, KNX Präsenzmelder Mini mit Temperatur- und Raumfeuchtemessung, Universal, Secure, IP 44, 3,00 m, helle Linse, alpinweiß;JUNG.339001SLE;Jung;339001SLE;;;1;stk;KNX-Präsenzmelder;;;339001SLE;KNX;30 V DC (KNX);;;;;38;35;;;;4011377336780
+Jung LS42911ST LS 4291 1ST, KNX Tastsensor-Modul Universal, 1fach, F40, Secure, Serie LS;JUNG.LS42911ST;Jung;LS42911ST;;;1;stk;KNX-Tastsensor;;;LS42911ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339101
+Jung LS42921ST LS 4292 1ST, KNX Tastsensor-Modul Universal, 2fach, F40, Secure, Serie LS;JUNG.LS42921ST;Jung;LS42921ST;;;1;stk;KNX-Tastsensor;;;LS42921ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339132
+Jung LS42931ST LS 4293 1ST, KNX Tastsensor-Modul Universal, 3fach, F40, Secure, Serie LS;JUNG.LS42931ST;Jung;LS42931ST;;;1;stk;KNX-Tastsensor;;;LS42931ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339170
+Jung LS42941ST LS 4294 1ST, KNX Tastsensor-Modul Universal, 4fach, F40, Secure, Serie LS;JUNG.LS42941ST;Jung;LS42941ST;;;1;stk;KNX-Tastsensor;;;LS42941ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339200
+Jung LS429D1ST LS 429 D 1ST, KNX Raumcontroller-Modul, 3fach, F40, Secure, Serie LS;JUNG.LS429D1ST;Jung;LS429D1ST;;;1;stk;KNX-Modul;;;LS429D1ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339231
+Jung LS52911ST LS 5291 1ST, KNX Tastsensor-Modul Universal, 1fach, F50, Secure, Serie LS;JUNG.LS52911ST;Jung;LS52911ST;;;1;stk;KNX-Tastsensor;;;LS52911ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321311
+Jung LS52921ST LS 5292 1ST, KNX Tastsensor-Modul Universal, 2fach, F50, Secure, Serie LS;JUNG.LS52921ST;Jung;LS52921ST;;;1;stk;KNX-Tastsensor;;;LS52921ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321328
+Jung LS5292D1ST LS 5292 D 1ST, KNX Raumcontroller-Modul, 2fach, F50, Secure, Serie LS;JUNG.LS5292D1ST;Jung;LS5292D1ST;;;1;stk;KNX-Modul;;;LS5292D1ST;KNX;30 V DC (KNX);;;;;;;;;;4011377322622
+Jung LS52931ST LS 5293 1ST, KNX Tastsensor-Modul Universal, 3fach, F50, Secure, Serie LS;JUNG.LS52931ST;Jung;LS52931ST;;;1;stk;KNX-Tastsensor;;;LS52931ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321335
+Jung LS52941ST LS 5294 1ST, KNX Tastsensor-Modul Universal, 4fach, F50, Secure, Serie LS;JUNG.LS52941ST;Jung;LS52941ST;;;1;stk;KNX-Tastsensor;;;LS52941ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321342
+Jung LSCD10911ST LS CD 1091 1ST, KNX Taster Universal, 1fach, F10, Secure, Serie CD/LS;JUNG.LSCD10911ST;Jung;LSCD10911ST;;;1;stk;KNX-Tastsensor;;;LSCD10911ST;KNX;30 V DC (KNX);;;;;;;;;;4011377179233
+Jung LSCD10921ST LS CD 1092 1ST, KNX Taster Universal, 2fach, F10, Secure, Serie CD/LS;JUNG.LSCD10921ST;Jung;LSCD10921ST;;;1;stk;KNX-Tastsensor;;;LSCD10921ST;KNX;30 V DC (KNX);;;;;;;;;;4011377179240
+Jung PM-KAPPE Aufputz-Gehäuse für KNX Präsenzmelder / Automatikschalter, alpinweiß;JUNG.PM-KAPPE;Jung;PM-KAPPE;;;1;stk;KNX-Präsenzmelder;;;PM-KAPPE;KNX;30 V DC (KNX);;;;;;;;;;4011377236158
+Jung PM-KAPPE-1 Aufputz-Gehäuse für KNX Präsenzmelder / Automatikschalter, alpinweiß;JUNG.PM-KAPPE-1;Jung;PM-KAPPE-1;;;1;stk;KNX-Präsenzmelder;;;PM-KAPPE-1;KNX;30 V DC (KNX);;;;;;;;;;4011377096738
+Jung RA23024REGHE RA 23024 REGHE, KNX Raumaktor 110-230 V, REG, 4 TE;JUNG.RA23024REGHE;Jung;RA23024REGHE;;;1;stk;KNX-Modul;;;RA23024REGHE;KNX;230 V AC;;;;72;;;;;;4011377036000
 Jung 20640 REG KNX Spannungsversorgung 640mA 4TE REG;JUNG.20640REG;Jung;20640 REG;;;1;stk;KNX Spannungsversorgung;;;20640 REG;KNX;230V AC;0,64A;;;72;90;70;;;;4011377159044
 Jung IPS 300 SREG KNX IP-Schnittstelle Secure 2TE REG;JUNG.IPS300SREG;Jung;IPS 300 SREG;;;1;stk;KNX IP-Schnittstelle;;;IPS 300 SREG;KNX;30V DC;;;;36;90;70;;;;4011377173378
 Jung IPR 300 SREG KNX IP-Router Secure 2TE REG;JUNG.IPR300SREG;Jung;IPR 300 SREG;;;1;stk;KNX IP-Router;;;IPR 300 SREG;KNX;30V DC;;;;36;90;70;;;;4011377173385
@@ -85,6 +192,34 @@ MEAN WELL LCM-40KN KNX Konstantstrom-LED-Treiber 40W, 350-1050mA;MW.LCM-40KN;MEA
 MEAN WELL LCM-60KN KNX Konstantstrom-LED-Treiber 60W, 500-1400mA;MW.LCM-60KN;MEAN WELL;LCM-60KN;;MEAN WELL;1;stk;KNX Dimmaktor;Konstantstrom 60W;;LCM-60KN;KNX;230V AC;;;;81,5;23;123,5;;;;
 MEAN WELL PWM-60KN KNX Konstantspannungs-LED-Treiber 60W, PWM;MW.PWM-60KN;MEAN WELL;PWM-60KN;;MEAN WELL;1;stk;KNX Dimmaktor;Konstantspannung 60W;;PWM-60KN;KNX;230V AC;;;;53;35;150;;;;
 MEAN WELL PWM-120KN KNX Konstantspannungs-LED-Treiber 120W, PWM;MW.PWM-120KN;MEAN WELL;PWM-120KN;;MEAN WELL;1;stk;KNX Dimmaktor;Konstantspannung 120W;;PWM-120KN;KNX;230V AC;;;;63;37,5;191;;;;
+Siemens N 125/02 (5WG11251AB02) Spannungsversorgung DC 29 V, 160 mA, mit zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB02;Siemens;5WG11251AB02;;;1;stk;KNX-Spannungsversorgung;;;N 125/02;KNX;230 V AC;;;;72;90;60;;;;4001869435503
+Siemens N 125/12 (5WG11251AB12) Spannungsversorgung DC 29 V, 320 mA, mit zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB12;Siemens;5WG11251AB12;;;1;stk;KNX-Spannungsversorgung;;;N 125/12;KNX;230 V AC;;;;;;;;;;4001869435510
+Siemens N 125/13 (5WG11251AB13) KNX Spannungsversorgung, 320 mA;SIE.5WG11251AB13;Siemens;5WG11251AB13;;;1;stk;KNX-Spannungsversorgung;;;N 125/13;KNX;230 V AC;;;;54;55;90;;;;4047625028084
+Siemens N 125/23 (5WG11251AB23) KNX Spannungsversorgung, 640 mA;SIE.5WG11251AB23;Siemens;5WG11251AB23;;;1;stk;KNX-Spannungsversorgung;;;N 125/23;KNX;230 V AC;;;;54;55;90;;;;4047625028091
+Siemens RL 125/23 (5WG11254AB23) Dezentrale Spannungsversorgung, 80 mA, AC 230 V;SIE.5WG11254AB23;Siemens;5WG11254AB23;;;1;stk;KNX-Spannungsversorgung;;;RL 125/23;KNX;230 V AC;;;;48;87;36;;;;7612914097194
+Siemens N 141/03 (5WG11411AB03) KNX/DALI Gateway plus, 1 Kanal;SIE.5WG11411AB03;Siemens;5WG11411AB03;;;1;stk;KNX-DALI-Gateway;;;N 141/03;KNX;30 V DC (KNX);;;;72;;;;;;7612914101006
+Siemens N 141/31 (5WG11411AB31) KNX/DALI Gateway Twin;SIE.5WG11411AB31;Siemens;5WG11411AB31;;;1;stk;KNX-DALI-Gateway;;;N 141/31;KNX;30 V DC (KNX);;;;;;;;;;4001869471419
+Siemens UP 511S32 (5WG15112SB32) KNX Schaltaktor 1 x AC 230 V, 16 A;SIE.5WG15112SB32;Siemens;5WG15112SB32;;;1;stk;KNX-Schaltaktor;;;UP 511S32;KNX;230 V AC;16 A;;;;;;;;;4047625017545
+Siemens RL 524D23 (5WG15244DB23) KNX Sonnenschutzaktor 2 x DC 24 V, 6A;SIE.5WG15244DB23;Siemens;5WG15244DB23;;;1;stk;KNX-Jalousieaktor;;;RL 524D23;KNX;30 V DC (KNX);6 A;;;;;;;;;4047625017484
+Siemens N 525D11 (5WG15251DB11) KNX Schalt-/Dimmaktor 2 x DALI Broadcast;SIE.5WG15251DB11;Siemens;5WG15251DB11;;;1;stk;KNX-DALI-Gateway;;;N 525D11;KNX;230 V AC;;;;72;;;;;;4047625010508
+Siemens UP 525S32 (5WG15252SB32) KNX Universaldimmer, 1-fach;SIE.5WG15252SB32;Siemens;5WG15252SB32;;;1;stk;KNX-Dimmaktor;;;UP 525S32;KNX;30 V DC (KNX);;;;;;;;;;4047625017552
+Siemens RL 526D23 (5WG15264DB23) KNX Schalt-/Dimmaktor 2 x AC 230 V, 6 A, 1…10 V;SIE.5WG15264DB23;Siemens;5WG15264DB23;;;1;stk;KNX-Dimmaktor;;;RL 526D23;KNX;230 V AC;6 A;;;;;;;;;7612914108692
+Siemens N 532D31 (5WG15321DB31) Schaltaktor 4 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB31;Siemens;5WG15321DB31;;;1;stk;KNX-Schaltaktor;;;N 532D31;KNX;230 V AC;;;;72;;;;;;7612914108555
+Siemens N 532D51 (5WG15321DB51) Schaltaktor 8 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB51;Siemens;5WG15321DB51;;;1;stk;KNX-Schaltaktor;;;N 532D51;KNX;230 V AC;;;;144;;;;;;7612914108562
+Siemens N 532D61 (5WG15321DB61) Schaltaktor 12 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB61;Siemens;5WG15321DB61;;;1;stk;KNX-Schaltaktor;;;N 532D61;KNX;230 V AC;;;;;;;;;;7612914108579
+Siemens N 534D31 (5WG15341DB31) Schaltaktor 4 x AC 230 V, 16 / 20 AX, C-Last;SIE.5WG15341DB31;Siemens;5WG15341DB31;;;1;stk;KNX-Schaltaktor;;;N 534D31;KNX;230 V AC;;;;;;;;;;7612914108593
+Siemens N 534D51 (5WG15341DB51) Schaltaktor 8 x AC 230 V, 16/20 AX, C-Last;SIE.5WG15341DB51;Siemens;5WG15341DB51;;;1;stk;KNX-Schaltaktor;;;N 534D51;KNX;230 V AC;;;;;;;;;;7612914108609
+Siemens N 534D61 (5WG15341DB61) Schaltaktor 12 x AC 230 V, 16/20 AX, C-Last;SIE.5WG15341DB61;Siemens;5WG15341DB61;;;1;stk;KNX-Schaltaktor;;;N 534D61;KNX;230 V AC;;;;216;;;;;;7612914108616
+Siemens N 535D31 (5WG15351DB31) KNX Schaltaktor, 4 x AC 230 V, 16/20 AX, C-Last, Laststrom-Überwachung;SIE.5WG15351DB31;Siemens;5WG15351DB31;;;1;stk;KNX-Schaltaktor;;;N 535D31;KNX;230 V AC;;;;72;;;;;;7612914108630
+Siemens N 535D61 (5WG15351DB61) KNX Schaltaktor, 12 x AC 230 V, 16/20 AX, C-Last, Laststrom-Überwachung;SIE.5WG15351DB61;Siemens;5WG15351DB61;;;1;stk;KNX-Schaltaktor;;;N 535D61;KNX;230 V AC;;;;216;;;;;;7612914108654
+Siemens N 536D31 (5WG15361DB31) KNX Schalt-/Dimmaktor, 4 x AC 230 V, 10 AX, 1…10 V;SIE.5WG15361DB31;Siemens;5WG15361DB31;;;1;stk;KNX-Dimmaktor;;;N 536D31;KNX;230 V AC;;;;108;;;;;;7612914108678
+Siemens N 543D31 (5WG15431DB31) KNX Sonnenschutzaktor, 4 x AC 230 V, 6 A, mit Endlagenerkennung;SIE.5WG15431DB31;Siemens;5WG15431DB31;;;1;stk;KNX-Jalousieaktor;;;N 543D31;KNX;230 V AC;6 A;;;;;;;;;7612914108760
+Siemens N 545D31 (5WG15451DB31) KNX Sonnenschutzaktor, 4 x DC 24 V, 6A;SIE.5WG15451DB31;Siemens;5WG15451DB31;;;1;stk;KNX-Jalousieaktor;;;N 545D31;KNX;30 V DC (KNX);6 A;;;72;;;;;;4047625017477
+Siemens UP 562S32 (5WG15622SB32) KNX Schalt-/Sonnenschutzaktor 2 x AC 230 V, ? 16 A;SIE.5WG15622SB32;Siemens;5WG15622SB32;;;1;stk;KNX-Schalt-/Jalousieaktor;;;UP 562S32;KNX;230 V AC;16 A;;;;;;;;;4047625017569
+Siemens N 568/81 (5WG15681AB81) KNX Raumaktor 24-fach, 24 x AC 230 V, 10 A, multifunktional;SIE.5WG15681AB81;Siemens;5WG15681AB81;;;1;stk;KNX-Modul;;;N 568/81;KNX;230 V AC;10 A;;;;;;;;;4047625023638
+Siemens N 141/31 5WG1141-1AB31, KNX/DALI Gateway Twin N 141/31,;SIE.N 141/31;Siemens;N 141/31;;;1;stk;KNX-DALI-Gateway;;;N 141/31;KNX;30 V DC (KNX);;;;;;;;;;4001869471419
+Siemens N 143/01 5WG1143-1AB01, IP Gateway KNX / BACnet,;SIE.N 143/01;Siemens;N 143/01;;;1;stk;KNX-Gateway;;;N 143/01;KNX;30 V DC (KNX);;;;;;;;;;7612914097538
+Siemens N 543D31 5WG1543-1DB31, Sonnenschutzaktor 4 x, AC 230 V, 6 A, mit Endlagenerkennung;SIE.N 543D31;Siemens;N 543D31;;;1;stk;KNX-Jalousieaktor;;;N 543D31;KNX;230 V AC;6 A;;;;;;;;;7612914108760
 Siemens GAMMA N 125/22 KNX Spannungsversorgung 640mA 4TE REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;stk;KNX Spannungsversorgung;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;4001869435527
 Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2TE REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;stk;KNX IP-Schnittstelle;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;4047625006235
 Siemens GAMMA N 512/12 KNX Schaltaktor REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;stk;KNX Schaltaktor;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;;
@@ -105,6 +240,22 @@ Theben thePrema P360 KNX UP Präsenzmelder quadratisch weiß;THB.2079000;Theben;
 Theben theRonda P360 KNX UP Präsenzmelder rund weiß;THB.2089000;Theben;2089000;;;1;stk;KNX Präsenzmelder;;;theRonda P360 KNX;KNX;30V DC;;;;110;110;47;;;;7612748005433
 Theben TA 4.1 KNX Tasterschnittstelle Binäreingang 4-fach UP;THB.4969274;Theben;4969274;;;1;stk;KNX Binäreingang;;;TA 4.1 KNX;KNX;30V DC;;;;44;44;16;;;;4003468492109
 Theben Meteodata 140 S 24V KNX Wetterstation Kombisensor;THB.1409201;Theben;1409201;;;1;stk;KNX Wetterstation;;;Meteodata 140 S KNX;KNX;24V DC;;;;130;68;104;;;;4003468140031
+Weinzierl 5193 KNX IP BAOS 777;WZ.5193;Weinzierl;5193;;;1;stk;KNX-IP-Schnittstelle;;;5193;KNX;30 V DC (KNX);;;;36;;;;;;
+Weinzierl 5212 KNX IP LineMaster 762 (Spannungsversorgung 640 mA + IP Router);WZ.5212;Weinzierl;5212;;;1;stk;KNX-Spannungsversorgung;;;5212;KNX;230 V AC;;;;108;;;;;;
+Weinzierl 5231 KNX IO 510 (2O Schaltaktor 2-fach);WZ.5231;Weinzierl;5231;;;1;stk;KNX-Schaltaktor;;;5231;KNX;230 V AC;;;;18;;;;;;
+Weinzierl 5232 KNX IO 511 (1O2I Schaltaktor 1-fach + 2 Binäreingänge);WZ.5232;Weinzierl;5232;;;1;stk;KNX-Schaltaktor;;;5232;KNX;230 V AC;;;;18;;;;;;
+Weinzierl 5233 KNX LineCoupler 650 (TP Linienkoppler);WZ.5233;Weinzierl;5233;;;1;stk;KNX-Linienkoppler;;;5233;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5242 KNX IP Interface 731;WZ.5242;Weinzierl;5242;;;1;stk;KNX-IP-Schnittstelle;;;5242;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5243 KNX IP Router 751;WZ.5243;Weinzierl;5243;;;1;stk;KNX-IP-Router;;;5243;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5248 KNX IP Interface 732 secure;WZ.5248;Weinzierl;5248;;;1;stk;KNX-IP-Schnittstelle;;;5248;KNX;30 V DC (KNX);;;;;;;;;;4260262772480
+Weinzierl 5249 KNX IP Router 752 secure;WZ.5249;Weinzierl;5249;;;1;stk;KNX-IP-Router;;;5249;KNX;30 V DC (KNX);;;;;;;;;;4260262772497
+Weinzierl 5254 KNX USB Interface Stick 332;WZ.5254;Weinzierl;5254;;;1;stk;KNX-USB-Schnittstelle;;;5254;KNX;5 V DC (USB);;;;;;;;;;
+Weinzierl 5256 KNX Modbus RTU Gateway 886;WZ.5256;Weinzierl;5256;;;1;stk;KNX-Gateway;;;5256;KNX;30 V DC (KNX);;;;;;;;;;4260262772565
+Weinzierl 5425 KNX Modbus TCP Gateway 716;WZ.5425;Weinzierl;5425;;;1;stk;KNX-Gateway;;;5425;KNX;30 V DC (KNX);;;;;;;;;;4260262774255
+Weinzierl 5451 KNX LineCoupler 650.1 secure (TP Linienkoppler);WZ.5451;Weinzierl;5451;;;1;stk;KNX-Linienkoppler;;;5451;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5465 KNX Spannungsversorgung 640 mA mit KNX IP Router;WZ.5465;Weinzierl;5465;;;1;stk;KNX-Spannungsversorgung;;;5465;KNX;230 V AC;;;;;;;;;;4260262774651
+Weinzierl 5498 KNX Modbus RTU Gateway 886.1 secure;WZ.5498;Weinzierl;5498;;;1;stk;KNX-Gateway;;;5498;KNX;30 V DC (KNX);;;;;;;;;;
+Weinzierl 5537 KNX IP INTERFACE 740.2 Wireless Secure;WZ.5537;Weinzierl;5537;;;1;stk;KNX-IP-Schnittstelle;;;5537;KNX;30 V DC (KNX);;;;;;;;;;
 Zennio ZPSU640 KNX Spannungsversorgung 640mA mit Hilfsspannung 4,5TE REG;ZEN.ZPSU640;Zennio;ZPSU640;;;1;stk;KNX Spannungsversorgung;;;ZPSU640;KNX;230V AC;0,64A;;;67;90;79;;;;8411080793874
 Zennio KIPI SC KNX IP-Interface Secure 2TE REG;ZEN.ZSYKIPISC;Zennio;ZSYKIPISC;;;1;stk;KNX IP-Schnittstelle;;;KIPI SC;KNX;30V DC;;;;35;90;60;;;;8411080793881
 Zennio MAXinBOX 8 v4 KNX Multifunktionsaktor 8-fach 16A 4,5TE REG;ZEN.ZIOMB8V4;Zennio;ZIOMB8V4;;;1;stk;KNX Schaltaktor;;;MAXinBOX 8 v4;KNX;230V AC;16A;;;81;90;60;;;;8411080789167

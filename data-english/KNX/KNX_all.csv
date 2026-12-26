@@ -14,12 +14,119 @@ ESYLUX PD-C 360i/8 mini KNX recessed ceiling presence detector 360°, range ca. 
 ESYLUX PD-C 360i/8 KNX UP ceiling presence detector 360°, Unterputz, range ca. 8 m, KNX-Bus;ESYLUX.EP10427404;ESYLUX;EP10427404;;ESYLUX;1;pcs;KNX presence detector;;;PD-C 360i/8 KNX UP;KNX;30V DC;;;;108;62;108;;;;4015120427404
 ESYLUX PD-C 360i/24 KNX UP ceiling presence detector 360°, Unterputz, range ca. 24 m, 2 x Lichtkanal, KNX-Bus;ESYLUX.EP10427428;ESYLUX;EP10427428;;ESYLUX;1;pcs;KNX presence detector;;;PD-C 360i/24 KNX UP;KNX;30V DC;;;;108;70;108;;;;4015120427428
 ESYLUX PD-C 360i/24 KNX ECO UP ceiling presence detector 360° Unterputz, range ca. 24 m, 2 x Lichtkanal, KNX-Bus;ESYLUX.EP10427435;ESYLUX;EP10427435;;ESYLUX;1;pcs;KNX presence detector;;;PD-C 360i/24 KNX ECO UP;KNX;30V DC;;;;108;70;108;;;;4015120427435
+Gira 100400 Switch actuator 4f 16 A Hand KNX REG;GIRA.100400;Gira;100400;;;1;pcs;KNX switch actuator;;;100400;KNX;230 V AC;16 A;;;72;;;;;;4010337042174
+Gira 100600 Switch actuator 8f 16 A Hand KNX REG;GIRA.100600;Gira;100600;;;1;pcs;KNX switch actuator;;;100600;KNX;230 V AC;16 A;;;144;;;;;;4010337042181
+Gira 103900 Jal.aktor 4f AC 230 V Hand KNX REG;GIRA.103900;Gira;103900;;;1;pcs;KNX blind actuator;;;103900;KNX;230 V AC;;;;72;;;;;;4010337042211
+Gira 104000 Switch actuator 2f 16 A Hand KNX REG;GIRA.104000;Gira;104000;;;1;pcs;KNX switch actuator;;;104000;KNX;230 V AC;16 A;;;72;;;;;;4010337058359
+Gira 104500 Switch actuator 4f 16 A Hand + Strom C-Last KNX REG;GIRA.104500;Gira;104500;;;1;pcs;KNX switch actuator;;;104500;KNX;230 V AC;16 A;;;72;;;;;;4010337042266
+Gira 104600 Switch actuator 8f 16 A Hand + Strom C-Last KNX REG;GIRA.104600;Gira;104600;;;1;pcs;KNX switch actuator;;;104600;KNX;230 V AC;16 A;;;144;;;;;;4010337042273
+Gira 2034112 Tastsens.3 Komfort 4f KNX Flächenschalter Reinweiß;GIRA.2034112;Gira;2034112;;;1;pcs;KNX push-button sensor;;;2034112;KNX;30 V DC (KNX);;;;;;;;;;4010337081845
+Gira S1 KNX REG;GIRA.208900;Gira;208900;;;1;pcs;KNX server;;;208900;KNX;30 V DC (KNX);;;;36;;;;;;4010337035374
+Gira X1 KNX REG;GIRA.209600;Gira;209600;;;1;pcs;KNX server;;;209600;KNX;30 V DC (KNX);;;;36;;;;;;4010337023647
+Gira 215200 Jal.aktor 2f AC 230 V Hand KNX REG;GIRA.215200;Gira;215200;;;1;pcs;KNX blind actuator;;;215200;KNX;230 V AC;;;;72;;;;;;4010337082231
+Gira 215400 Jal.aktor 4f DC 24 V Hand KNX REG;GIRA.215400;Gira;215400;;;1;pcs;KNX blind actuator;;;215400;KNX;30 V DC (KNX);;;;72;;;;;;4010337082248
+Gira 216100 Jal.aktor 8f AC 230 V Hand KNX REG;GIRA.216100;Gira;216100;;;1;pcs;KNX blind actuator;;;216100;KNX;230 V AC;;;;144;;;;;;4010337059363
+Gira 222000 Präsenzm. Mini Standard KNX;GIRA.222000;Gira;222000;;;1;pcs;KNX presence detector;;;222000;KNX;30 V DC (KNX);;;;;;;;;;4010337014683
+Gira 5004003 Tastsens.4.95 Komfort 4f OneKNX Weiß;GIRA.5004003;Gira;5004003;;;1;pcs;KNX push-button sensor;;;5004003;KNX;30 V DC (KNX);;;;;;;;;;4010337070627
+Gira 501100 Tastsens.4.55 Standard 1f KNX;GIRA.501100;Gira;501100;;;1;pcs;KNX push-button sensor;;;501100;KNX;30 V DC (KNX);;;;;;;;;;4010337110811
+Gira 501200 Tastsens.4.55 Standard 2f KNX;GIRA.501200;Gira;501200;;;1;pcs;KNX push-button sensor;;;501200;KNX;30 V DC (KNX);;;;;;;;;;4010337110828
+Gira 501300 Tastsens.4.55 Standard 3f KNX;GIRA.501300;Gira;501300;;;1;pcs;KNX push-button sensor;;;501300;KNX;30 V DC (KNX);;;;;;;;;;4010337110835
+Gira 502300 Schalt-/Jal.aktor 6f/3f 16 A Std OneKNX REG;GIRA.502300;Gira;502300;;;1;pcs;KNX switch/blind actuator;;;502300;KNX;230 V AC;16 A;;;72;;;;;;4010337061106
+Gira 503000 Schalt-/Jal.aktor 24f/12f 16 A Std OneKNX REG;GIRA.503000;Gira;503000;;;1;pcs;KNX switch/blind actuator;;;503000;KNX;30 V DC (KNX);16 A;;;216;;;;;;4010337060987
+Gira 503300 Schalt-/Jal.aktor 6f/3f 16 A REG Kmf KNX Secure;GIRA.503300;Gira;503300;;;1;pcs;KNX switch/blind actuator;;;503300;KNX;30 V DC (KNX);16 A;;;72;;;;;;4010337061090
+Gira 504000 Schalt-/Jal.aktor 24f/12f 16 A REG Kmf KNX Secure;GIRA.504000;Gira;504000;;;1;pcs;KNX switch/blind actuator;;;504000;KNX;30 V DC (KNX);16 A;;;216;;;;;;4010337060970
+Gira 504300 Tastsens.4.55 Komfort 3f OneKNX;GIRA.504300;Gira;504300;;;1;pcs;KNX push-button sensor;;;504300;KNX;30 V DC (KNX);;;;;;;;;;4010337110804
+Gira 506100 Switch actuator 1f 16 A UP Binäreing. 3f OneKNX;GIRA.506100;Gira;506100;;;1;pcs;KNX switch actuator;;;506100;KNX;230 V AC;16 A;;;;;;;;;4010337099284
+Gira 506200 Schalt-/Jal.aktor 2f/1f 16 A UP OneKNX;GIRA.506200;Gira;506200;;;1;pcs;KNX switch/blind actuator;;;506200;KNX;30 V DC (KNX);16 A;;;;;;;;;4010337099253
+Gira 510300 RF Tastsens. 3f KNX;GIRA.510300;Gira;510300;;;1;pcs;KNX push-button sensor;;;510300;KNX;30 V DC (KNX);;;;;;;;;;4010337017257
+Gira 511300 Tastsens.3 Basis 3f KNX system 55;GIRA.511300;Gira;511300;;;1;pcs;KNX push-button sensor;;;511300;KNX;30 V DC (KNX);;;;;;;;;;4010337086826
+Gira 513100 Tastsens.3 Komfort 1f KNX system 55;GIRA.513100;Gira;513100;;;1;pcs;KNX push-button sensor;;;513100;KNX;30 V DC (KNX);;;;;;;;;;4010337086833
+Gira 513300 Tastsens.3 Komfort 3f KNX system 55;GIRA.513300;Gira;513300;;;1;pcs;KNX push-button sensor;;;513300;KNX;30 V DC (KNX);;;;;;;;;;4010337086857
+Gira 513400 Tastsens.3 Komfort 4f (1+3) KNX system 55;GIRA.513400;Gira;513400;;;1;pcs;KNX push-button sensor;;;513400;KNX;30 V DC (KNX);;;;;;;;;;4010337086864
+Gira 514200 Tastsens.3 Plus 2f KNX system 55;GIRA.514200;Gira;514200;;;1;pcs;KNX push-button sensor;;;514200;KNX;30 V DC (KNX);;;;;;;;;;4010337086888
 Gira 212200 KNX Power supply 320mA with Drossel REG;GIRA.212200;Gira;212200;;;1;pcs;KNX power supply;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;;4010337023227
 Gira 213000 KNX Power supply 640mA with Drossel REG;GIRA.213000;Gira;213000;;;1;pcs;KNX power supply;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;;4010337023234
 Gira 216700 KNX IP-Router Secure 2 mod. REG;GIRA.216700;Gira;216700;;;1;pcs;KNX IP router;;;216700;KNX;30V DC;;;;36;90;65;;;;4010337084440
 Gira 502800 KNX Switch actuator 16-way / Blind actuator 8-way Standard 16A REG;GIRA.502800;Gira;502800;;;1;pcs;KNX switch actuator;;;502800;KNX;230V AC;16A;;;144;90;65;;;;4010337061076
 Gira 503800 KNX Switch actuator 16-way / Blind actuator 8-way Komfort 16A REG;GIRA.503800;Gira;503800;;;1;pcs;KNX switch actuator;;;503800;KNX;230V AC;16A;;;144;90;65;;;;4010337060994
 Gira 217400 KNX Universal-Dimming actuator 4-way 4x250W REG;GIRA.217400;Gira;217400;;;1;pcs;KNX dimming actuator;;;217400;KNX;230V AC;;;;144;90;65;;;;4010337082224
+Hager TCC510S Einbau KNX presence detector 1 Kanal;HAG.TCC510S;Hager;TCC510S;;;1;pcs;KNX presence detector;;;TCC510S;KNX;30 V DC (KNX);;;;;;;;;;3250617579254
+Hager TCC520E presence detector KNX with Schaltausgang;HAG.TCC520E;Hager;TCC520E;;;1;pcs;KNX presence detector;;;TCC520E;KNX;30 V DC (KNX);;;;;;;;;;3250617579407
+Hager TCC521E Einbau KNX presence detector with DALI Ausgang and Konstantlichtregelung;HAG.TCC521E;Hager;TCC521E;;;1;pcs;KNX/DALI gateway;;;TCC521E;KNX;30 V DC (KNX);;;;;;;;;;3250617579414
+Hager TRM692G Unterputz wireless KNX Blind actuator 1-way/Binary input 2-way 3A;HAG.TRM692G;Hager;TRM692G;;;1;pcs;KNX blind actuator;;;TRM692G;KNX;230 V AC;3 A;;;;;;;;;3250615989031
+Hager TXA111 Power supply KNX with 1 Ausgang and 1 Drossel, 320mA;HAG.TXA111;Hager;TXA111;;;1;pcs;KNX power supply;;;TXA111;KNX;230 V AC;;;;;;;;;;3250616049451
+Hager TXA114 KNX Power supply, 1-for Ausg. with Drossel 320mA and 1-for Ausg. 24VDC 640mA;HAG.TXA114;Hager;TXA114;;;1;pcs;KNX power supply;;;TXA114;KNX;230 V AC;;;;;;;;;;3250616048997
+Hager TXA604D KNX Schalt-/Blind actuator 4/2-way KNX easy, 16A, C-Last, for Jalousiesteuerung;HAG.TXA604D;Hager;TXA604D;;;1;pcs;KNX switch/blind actuator;;;TXA604D;KNX;230 V AC;16 A;;;72;;;;;;3250616048867
+Hager TXA606B KNX Schalt-/Blind actuator 6/3-way KNX easy/ETS, 10A, for Jalousiesteuerung;HAG.TXA606B;Hager;TXA606B;;;1;pcs;KNX switch/blind actuator;;;TXA606B;KNX;230 V AC;10 A;;;;;;;;;3250616048850
+Hager TXA606D KNX Schalt-/Blind actuator 6/3-way KNX easy, 16A, C-Last, for Jalousiesteuerung;HAG.TXA606D;Hager;TXA606D;;;1;pcs;KNX switch/blind actuator;;;TXA606D;KNX;230 V AC;16 A;;;72;;;;;;3250616048843
+Hager TXA610B Schalt-/Jal.aktor 10/5fach KNX easy,10A;HAG.TXA610B;Hager;TXA610B;;;1;pcs;KNX switch/blind actuator;;;TXA610B;KNX;30 V DC (KNX);10 A;;;108;;;;;;3250616048812
+Hager TXA610D KNX Schalt-/Blind actuator 10/5-way KNX easy, 16A, C-Last, for Jalousiesteuerung;HAG.TXA610D;Hager;TXA610D;;;1;pcs;KNX switch/blind actuator;;;TXA610D;KNX;230 V AC;16 A;;;108;;;;;;3250616048805
+Hager TXC513 Aufputz KNX Präsenz-/ motion detector 360°, Erfassung Ø20m;HAG.TXC513;Hager;TXC513;;;1;pcs;KNX presence detector;;;TXC513;KNX;30 V DC (KNX);;;;;;;;;;3250612256280
+Hager TXC515 Aufputz KNX motion detector Korridor  360°, Erfassung 30x5m;HAG.TXC515;Hager;TXC515;;;1;pcs;KNX presence detector;;;TXC515;KNX;30 V DC (KNX);;;;;;;;;;3250612256297
+Hager TXC518 Aufputz motion detector Highbay KNX 360°, Erfassunghöhe 8m, for light control;HAG.TXC518;Hager;TXC518;;;1;pcs;KNX presence detector;;;TXC518;KNX;30 V DC (KNX);;;;;;;;;;3250612256303
+Hager TXD501 Einbau KNX Präsenz-/ motion detector 360°, Erfassung Ø10m;HAG.TXD501;Hager;TXD501;;;1;pcs;KNX presence detector;;;TXD501;KNX;30 V DC (KNX);;;;;;;;;;3250612256310
+Hager TXD503 Einbau KNX Präsenz-/ motion detector 360°, Erfassung Ø20m;HAG.TXD503;Hager;TXD503;;;1;pcs;KNX presence detector;;;TXD503;KNX;30 V DC (KNX);;;;;;;;;;3250612256327
+Hager TXD505 KNX  motion detector Korridor 360°, Einbau, Erfassung 30x5m;HAG.TXD505;Hager;TXD505;;;1;pcs;KNX presence detector;;;TXD505;KNX;30 V DC (KNX);;;;;;;;;;3250612256334
+Hager TYA604A Schalt-/Blind actuator 4/2fach KNX, 4A;HAG.TYA604A;Hager;TYA604A;;;1;pcs;KNX switch/blind actuator;;;TYA604A;KNX;230 V AC;4 A;;;;;;;;;3250616059863
+Hager TYA606C Schalt-/Blind actuator 6/3fach KNX, 16A;HAG.TYA606C;Hager;TYA606C;;;1;pcs;KNX switch/blind actuator;;;TYA606C;KNX;230 V AC;16 A;;;;;;;;;3250616059801
+Hager TYA606E Switch actuator 6fach KNX,16A,C-L.,Stromerk.;HAG.TYA606E;Hager;TYA606E;;;1;pcs;KNX switch actuator;;;TYA606E;KNX;230 V AC;16 A;;;108;;;;;;3250616059917
+Hager TYA610A KNX Schalt-/Blind actuator 10/5fach,4A, for Jalousiesteuerung;HAG.TYA610A;Hager;TYA610A;;;1;pcs;KNX switch/blind actuator;;;TYA610A;KNX;230 V AC;4 A;;;;;;;;;3250616059788
+Hager TYA610B KNX Schalt-/Blind actuator 10/5fach,10A, for Jalousiesteuerung;HAG.TYA610B;Hager;TYA610B;;;1;pcs;KNX switch/blind actuator;;;TYA610B;KNX;230 V AC;10 A;;;;;;;;;3250616059771
+Hager TYA610C KNX Schalt-/Blind actuator 10/5fach,16A, for Jalousiesteuerung;HAG.TYA610C;Hager;TYA610C;;;1;pcs;KNX switch/blind actuator;;;TYA610C;KNX;230 V AC;16 A;;;;;;;;;3250616059764
+Hager TYA610D KNX Schalt-/Blind actuator 10/5-way, 16A, C-Last, for Jalousiesteuerung;HAG.TYA610D;Hager;TYA610D;;;1;pcs;KNX switch/blind actuator;;;TYA610D;KNX;230 V AC;16 A;;;;;;;;;3250616059757
+Hager TYA624C KNX Rollladen-/Blind actuator 4-way, 230V, for Jalousiesteuerung;HAG.TYA624C;Hager;TYA624C;;;1;pcs;KNX blind actuator;;;TYA624C;KNX;230 V AC;;;;;;;;;;3250616059665
+Hager TYAS608D Schalt-/Blind actuator, 8/4-way, KNX Secure, 16 A, C-Last;HAG.TYAS608D;Hager;TYAS608D;;;1;pcs;KNX switch/blind actuator;;;TYAS608D;KNX;230 V AC;16 A;;;;;;;;;3250610050088
+Hager TYAS624C Rolll.-/Jalousieakt. 4fach KNX Sec, 230V;HAG.TYAS624C;Hager;TYAS624C;;;1;pcs;KNX blind actuator;;;TYAS624C;KNX;230 V AC;;;;;;;;;;3250610022030
+Hager TYAS624D Rolll.-/Jalousieakt. 4fach KNX Sec, 24V;HAG.TYAS624D;Hager;TYAS624D;;;1;pcs;KNX blind actuator;;;TYAS624D;KNX;30 V DC (KNX);;;;;;;;;;3250610022047
+Hager TYAS628C Rollladen-/Blind actuator, 8-way, KNX Secure, 230 V;HAG.TYAS628C;Hager;TYAS628C;;;1;pcs;KNX blind actuator;;;TYAS628C;KNX;230 V AC;;;;;;;;;;3250610050095
+Hager TYBS602F Schalt-/Blind actuator, 2/1-way, KNX, 6 A, Unterputz;HAG.TYBS602F;Hager;TYBS602F;;;1;pcs;KNX switch/blind actuator;;;TYBS602F;KNX;230 V AC;6 A;;;;;;;;;3250610050354
+Hager TYMS616D KNX Secure Schalt-/Blind actuator 16/8fach, 16A, C-Last, for Jalousiesteuerung;HAG.TYMS616D;Hager;TYMS616D;;;1;pcs;KNX switch/blind actuator;;;TYMS616D;KNX;230 V AC;16 A;;;;;;;;;3250610050064
+Intesis IN701KNX1000000 KNX Multiprotokoll-Gateway (BACnet/Modbus/ASCII, 100 Datenpunkte);INT.IN701KNX1000000;Intesis;IN701KNX1000000;;;1;pcs;KNX gateway;;;IN701KNX1000000;KNX;24 V AC/DC;;;;;;;;;;
+Intesis IN701KNX2500000 KNX Multiprotokoll-Gateway (BACnet/Modbus/ASCII, 250 Datenpunkte);INT.IN701KNX2500000;Intesis;IN701KNX2500000;;;1;pcs;KNX gateway;;;IN701KNX2500000;KNX;24 V AC/DC;;;;;;;;;;
+Intesis IN701KNX6000000 KNX Multiprotokoll-Gateway (BACnet/Modbus/ASCII, 600 Datenpunkte);INT.IN701KNX6000000;Intesis;IN701KNX6000000;;;1;pcs;KNX gateway;;;IN701KNX6000000;KNX;24 V AC/DC;;;;;;;;;;
+Intesis INKNXDAI001I000 KNX Interface for Daikin AC (Domestic line);INT.INKNXDAI001I000;Intesis;INKNXDAI001I000;;;1;pcs;KNX gateway;;;INKNXDAI001I000;KNX;;;;;;;;;;;8437009191590
+Intesis INKNXDAI001I100 KNX Interface for Daikin AC with 4 Binäreingänge;INT.INKNXDAI001I100;Intesis;INKNXDAI001I100;;;1;pcs;KNX gateway;;;INKNXDAI001I100;KNX;;;;;;;;;;;
+Intesis INKNXDAI001R000 KNX Interface for DAIKIN AC (SKY & VRV);INT.INKNXDAI001R000;Intesis;INKNXDAI001R000;;;1;pcs;KNX gateway;;;INKNXDAI001R000;KNX;;;;;;;;;;;8437009191606
+Intesis INKNXFGL001R000 KNX Interface for FUJITSU AC with 4 Binäreingänge;INT.INKNXFGL001R000;Intesis;INKNXFGL001R000;;;1;pcs;KNX gateway;;;INKNXFGL001R000;KNX;;;;;;;;;;;
+Intesis INKNXMBM1000100 Modbus RTU Master to KNX TP Gateway - 100 Datenpunkte;INT.INKNXMBM1000100;Intesis;INKNXMBM1000100;;;1;pcs;KNX gateway;;;INKNXMBM1000100;KNX;;;;;;;;;;;
+Intesis INKNXMEB0100000 IBOX-KNX-MBUS M-Bus zu KNX-Gateway (250 Punkte and 10 Geräte);INT.INKNXMEB0100000;Intesis;INKNXMEB0100000;;;1;pcs;KNX gateway;;;INKNXMEB0100000;KNX;;;;;;;;;;;
+Intesis INKNXMIT001I000 KNX Interface for ME AC (Dom/Mr.Slim);INT.INKNXMIT001I000;Intesis;INKNXMIT001I000;;;1;pcs;KNX gateway;;;INKNXMIT001I000;KNX;;;;;;;;;;;8437009191446
+Intesis INKNXMIT001I100 KNX Interface for Mitsubishi Electric AC with 4 Binäreingänge;INT.INKNXMIT001I100;Intesis;INKNXMIT001I100;;;1;pcs;KNX gateway;;;INKNXMIT001I100;KNX;;;;;;;;;;;
+Intesis INKNXMIT100C000 KNX interface for ME G50 (100 Gruppen);INT.INKNXMIT100C000;Intesis;INKNXMIT100C000;;;1;pcs;KNX gateway;;;INKNXMIT100C000;KNX;;;;;;;;;;;8437009191439
+Intesis INKNXPAN001I000 KNX Interface for Panasonic AC with 4 Binäreingänge;INT.INKNXPAN001I000;Intesis;INKNXPAN001I000;;;1;pcs;KNX gateway;;;INKNXPAN001I000;KNX;;;;;;;;;;;
+Intesis INKNXPAN001R000 KNX Interface for Panasonic AC and SANYO Klimaanlagen;INT.INKNXPAN001R000;Intesis;INKNXPAN001R000;;;1;pcs;KNX gateway;;;INKNXPAN001R000;KNX;;;;;;;;;;;
+Intesis INMBSKNX1000000 Gateway Modbus Server - KNX (100 Datenpunkte);INT.INMBSKNX1000000;Intesis;INMBSKNX1000000;;;1;pcs;KNX gateway;;;INMBSKNX1000000;KNX;;;;;;;;;;;
+Jung 230011SU 23001 1NO U, KNX Switch actuator 1fach, UP, Secure;JUNG.230011SU;Jung;230011SU;;;1;pcs;KNX switch actuator;;;230011SU;KNX;230 V AC;;;;;;;;;;4011377194830
+Jung 230021SU 23002 1NO U, KNX Switch actuator 2fach, KNX Blind actuator 1fach, UP, Secure;JUNG.230021SU;Jung;230021SU;;;1;pcs;KNX switch/blind actuator;;;230021SU;KNX;230 V AC;;;;;;;;;;4011377194847
+Jung 230061SR 23006 1NO R, KNX Switch actuator 6fach, KNX Blind actuator 3fach, REG, 4 mod., Secure;JUNG.230061SR;Jung;230061SR;;;1;pcs;KNX switch/blind actuator;;;230061SR;KNX;230 V AC;;;;72;;;;;;4011377179110
+Jung 230161SR 23016 1NO R, KNX Switch actuator 16fach, KNX Blind actuator 8fach, REG, 8 mod., Secure;JUNG.230161SR;Jung;230161SR;;;1;pcs;KNX switch/blind actuator;;;230161SR;KNX;230 V AC;;;;144;;;;;;4011377179127
+Jung 2302.16REGHM 2302.16 REGHM, KNX Switch actuator 2fach, REG, 4 mod.;JUNG.2302.16REGHM;Jung;2302.16REGHM;;;1;pcs;KNX switch actuator;;;2302.16REGHM;KNX;230 V AC;;;;72;;;;;;4011377030114
+Jung 230241SR 23024 1NO R, KNX Switch actuator 24fach, KNX Blind actuator 12fach, REG, 12 mod., Secure;JUNG.230241SR;Jung;230241SR;;;1;pcs;KNX switch/blind actuator;;;230241SR;KNX;230 V AC;;;;216;;;;;;4011377179134
+Jung 2304.16REGCHM 2304.16 REGCHM, KNX Switch actuator 4fach C-Last, REG, 4 mod.;JUNG.2304.16REGCHM;Jung;2304.16REGCHM;;;1;pcs;KNX switch actuator;;;2304.16REGCHM;KNX;230 V AC;;;;72;;;;;;4011377020962
+Jung 2304.16REGHM 2304.16 REGHM, KNX Switch actuator 4fach, REG, 4 mod.;JUNG.2304.16REGHM;Jung;2304.16REGHM;;;1;pcs;KNX switch actuator;;;2304.16REGHM;KNX;230 V AC;;;;72;;;;;;4011377020917
+Jung 2308.16REGCHM 2308.16 REGCHM, KNX Switch actuator 8fach C-Last, REG, 8 mod.;JUNG.2308.16REGCHM;Jung;2308.16REGCHM;;;1;pcs;KNX switch actuator;;;2308.16REGCHM;KNX;230 V AC;;;;144;;;;;;4011377020979
+Jung 3361-1MWW 3361-1 M WW, KNX presence detector Mini with Temperaturmessung, Universal, IP 44, 3,00 m, alpine white;JUNG.3361-1MWW;Jung;3361-1MWW;;;1;pcs;KNX presence detector;;;3361-1MWW;KNX;30 V DC (KNX);;;;;38;35;;;;4011377127548
+Jung 3361MWW 3361 M WW, KNX presence detector Mini, Standard, IP 44, 3,00 m, Thermoplast, alpine white;JUNG.3361MWW;Jung;3361MWW;;;1;pcs;KNX presence detector;;;3361MWW;KNX;30 V DC (KNX);;;;;38;35;;;;4011377127531
+Jung 3361WW 3361 WW, KNX presence detector/Deckenwächter, Standard, 3,00 m, Thermoplast, alpine white;JUNG.3361WW;Jung;3361WW;;;1;pcs;KNX presence detector;;;3361WW;KNX;30 V DC (KNX);;;;;;;;;;4011377095328
+Jung 337001SDE 33700 1NO DE, KNX presence detector Mini with Temperaturmessung, Standard, Secure, IP 44, 3,00 m, dunkle Linse, black;JUNG.337001SDE;Jung;337001SDE;;;1;pcs;KNX presence detector;;;337001SDE;KNX;30 V DC (KNX);;;;;;38;;;;4011377336773
+Jung 337001SLE 33700 1NO LE, KNX presence detector Mini with Temperaturmessung, Standard, Secure, IP 44, 3,00 m, helle Linse, alpine white;JUNG.337001SLE;Jung;337001SLE;;;1;pcs;KNX presence detector;;;337001SLE;KNX;30 V DC (KNX);;;;;;38;;;;4011377336766
+Jung 339001SDE 33900 1NO DE, KNX presence detector Mini with Temperatur- and Raumfeuchtemessung, Universal, Secure, IP 44, 3,00 m, dunkle Linse, black;JUNG.339001SDE;Jung;339001SDE;;;1;pcs;KNX presence detector;;;339001SDE;KNX;30 V DC (KNX);;;;;38;35;;;;4011377336797
+Jung 339001SLE 33900 1NO LE, KNX presence detector Mini with Temperatur- and Raumfeuchtemessung, Universal, Secure, IP 44, 3,00 m, helle Linse, alpine white;JUNG.339001SLE;Jung;339001SLE;;;1;pcs;KNX presence detector;;;339001SLE;KNX;30 V DC (KNX);;;;;38;35;;;;4011377336780
+Jung LS42911ST LS 4291 1ST, KNX Tastsensor-module Universal, 1fach, F40, Secure, Series LS;JUNG.LS42911ST;Jung;LS42911ST;;;1;pcs;KNX push-button sensor;;;LS42911ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339101
+Jung LS42921ST LS 4292 1ST, KNX Tastsensor-module Universal, 2fach, F40, Secure, Series LS;JUNG.LS42921ST;Jung;LS42921ST;;;1;pcs;KNX push-button sensor;;;LS42921ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339132
+Jung LS42931ST LS 4293 1ST, KNX Tastsensor-module Universal, 3fach, F40, Secure, Series LS;JUNG.LS42931ST;Jung;LS42931ST;;;1;pcs;KNX push-button sensor;;;LS42931ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339170
+Jung LS42941ST LS 4294 1ST, KNX Tastsensor-module Universal, 4fach, F40, Secure, Series LS;JUNG.LS42941ST;Jung;LS42941ST;;;1;pcs;KNX push-button sensor;;;LS42941ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339200
+Jung LS429D1ST LS 429 D 1ST, KNX Raumcontroller-module, 3fach, F40, Secure, Series LS;JUNG.LS429D1ST;Jung;LS429D1ST;;;1;pcs;KNX module;;;LS429D1ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339231
+Jung LS52911ST LS 5291 1ST, KNX Tastsensor-module Universal, 1fach, F50, Secure, Series LS;JUNG.LS52911ST;Jung;LS52911ST;;;1;pcs;KNX push-button sensor;;;LS52911ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321311
+Jung LS52921ST LS 5292 1ST, KNX Tastsensor-module Universal, 2fach, F50, Secure, Series LS;JUNG.LS52921ST;Jung;LS52921ST;;;1;pcs;KNX push-button sensor;;;LS52921ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321328
+Jung LS5292D1ST LS 5292 D 1ST, KNX Raumcontroller-module, 2fach, F50, Secure, Series LS;JUNG.LS5292D1ST;Jung;LS5292D1ST;;;1;pcs;KNX module;;;LS5292D1ST;KNX;30 V DC (KNX);;;;;;;;;;4011377322622
+Jung LS52931ST LS 5293 1ST, KNX Tastsensor-module Universal, 3fach, F50, Secure, Series LS;JUNG.LS52931ST;Jung;LS52931ST;;;1;pcs;KNX push-button sensor;;;LS52931ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321335
+Jung LS52941ST LS 5294 1ST, KNX Tastsensor-module Universal, 4fach, F50, Secure, Series LS;JUNG.LS52941ST;Jung;LS52941ST;;;1;pcs;KNX push-button sensor;;;LS52941ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321342
+Jung LSCD10911ST LS CD 1091 1ST, KNX Taster Universal, 1fach, F10, Secure, Series CD/LS;JUNG.LSCD10911ST;Jung;LSCD10911ST;;;1;pcs;KNX push-button sensor;;;LSCD10911ST;KNX;30 V DC (KNX);;;;;;;;;;4011377179233
+Jung LSCD10921ST LS CD 1092 1ST, KNX Taster Universal, 2fach, F10, Secure, Series CD/LS;JUNG.LSCD10921ST;Jung;LSCD10921ST;;;1;pcs;KNX push-button sensor;;;LSCD10921ST;KNX;30 V DC (KNX);;;;;;;;;;4011377179240
+Jung PM-KAPPE Aufputz-enclosure for KNX presence detector / Automatikschalter, alpine white;JUNG.PM-KAPPE;Jung;PM-KAPPE;;;1;pcs;KNX presence detector;;;PM-KAPPE;KNX;30 V DC (KNX);;;;;;;;;;4011377236158
+Jung PM-KAPPE-1 Aufputz-enclosure for KNX presence detector / Automatikschalter, alpine white;JUNG.PM-KAPPE-1;Jung;PM-KAPPE-1;;;1;pcs;KNX presence detector;;;PM-KAPPE-1;KNX;30 V DC (KNX);;;;;;;;;;4011377096738
+Jung RA23024REGHE RA 23024 REGHE, KNX Raumaktor 110-230 V, REG, 4 mod.;JUNG.RA23024REGHE;Jung;RA23024REGHE;;;1;pcs;KNX module;;;RA23024REGHE;KNX;230 V AC;;;;72;;;;;;4011377036000
 Jung 20640 REG KNX Power supply 640mA 4 mod. REG;JUNG.20640REG;Jung;20640 REG;;;1;pcs;KNX power supply;;;20640 REG;KNX;230V AC;0,64A;;;72;90;70;;;;4011377159044
 Jung IPS 300 SREG KNX IP-Schnittstelle Secure 2 mod. REG;JUNG.IPS300SREG;Jung;IPS 300 SREG;;;1;pcs;KNX IP interface;;;IPS 300 SREG;KNX;30V DC;;;;36;90;70;;;;4011377173378
 Jung IPR 300 SREG KNX IP-Router Secure 2 mod. REG;JUNG.IPR300SREG;Jung;IPR 300 SREG;;;1;pcs;KNX IP router;;;IPR 300 SREG;KNX;30V DC;;;;36;90;70;;;;4011377173385
@@ -85,6 +192,34 @@ MEAN WELL LCM-40KN KNX Konstantstrom-LED-driver 40W, 350-1050mA;MW.LCM-40KN;MEAN
 MEAN WELL LCM-60KN KNX Konstantstrom-LED-driver 60W, 500-1400mA;MW.LCM-60KN;MEAN WELL;LCM-60KN;;MEAN WELL;1;pcs;KNX dimming actuator;Konstantstrom 60W;;LCM-60KN;KNX;230V AC;;;;81,5;23;123,5;;;;
 MEAN WELL PWM-60KN KNX Konstantspannungs-LED-driver 60W, PWM;MW.PWM-60KN;MEAN WELL;PWM-60KN;;MEAN WELL;1;pcs;KNX dimming actuator;Konstantspannung 60W;;PWM-60KN;KNX;230V AC;;;;53;35;150;;;;
 MEAN WELL PWM-120KN KNX Konstantspannungs-LED-driver 120W, PWM;MW.PWM-120KN;MEAN WELL;PWM-120KN;;MEAN WELL;1;pcs;KNX dimming actuator;Konstantspannung 120W;;PWM-120KN;KNX;230V AC;;;;63;37,5;191;;;;
+Siemens N 125/02 (5WG11251AB02) Power supply DC 29 V, 160 mA, with zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB02;Siemens;5WG11251AB02;;;1;pcs;KNX power supply;;;N 125/02;KNX;230 V AC;;;;72;90;60;;;;4001869435503
+Siemens N 125/12 (5WG11251AB12) Power supply DC 29 V, 320 mA, with zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB12;Siemens;5WG11251AB12;;;1;pcs;KNX power supply;;;N 125/12;KNX;230 V AC;;;;;;;;;;4001869435510
+Siemens N 125/13 (5WG11251AB13) KNX Power supply, 320 mA;SIE.5WG11251AB13;Siemens;5WG11251AB13;;;1;pcs;KNX power supply;;;N 125/13;KNX;230 V AC;;;;54;55;90;;;;4047625028084
+Siemens N 125/23 (5WG11251AB23) KNX Power supply, 640 mA;SIE.5WG11251AB23;Siemens;5WG11251AB23;;;1;pcs;KNX power supply;;;N 125/23;KNX;230 V AC;;;;54;55;90;;;;4047625028091
+Siemens RL 125/23 (5WG11254AB23) Dezentrale Power supply, 80 mA, AC 230 V;SIE.5WG11254AB23;Siemens;5WG11254AB23;;;1;pcs;KNX power supply;;;RL 125/23;KNX;230 V AC;;;;48;87;36;;;;7612914097194
+Siemens N 141/03 (5WG11411AB03) KNX/DALI Gateway plus, 1 Kanal;SIE.5WG11411AB03;Siemens;5WG11411AB03;;;1;pcs;KNX/DALI gateway;;;N 141/03;KNX;30 V DC (KNX);;;;72;;;;;;7612914101006
+Siemens N 141/31 (5WG11411AB31) KNX/DALI Gateway Twin;SIE.5WG11411AB31;Siemens;5WG11411AB31;;;1;pcs;KNX/DALI gateway;;;N 141/31;KNX;30 V DC (KNX);;;;;;;;;;4001869471419
+Siemens UP 511S32 (5WG15112SB32) KNX Switch actuator 1 x AC 230 V, 16 A;SIE.5WG15112SB32;Siemens;5WG15112SB32;;;1;pcs;KNX switch actuator;;;UP 511S32;KNX;230 V AC;16 A;;;;;;;;;4047625017545
+Siemens RL 524D23 (5WG15244DB23) KNX Sonnenschutzaktor 2 x DC 24 V, 6A;SIE.5WG15244DB23;Siemens;5WG15244DB23;;;1;pcs;KNX blind actuator;;;RL 524D23;KNX;30 V DC (KNX);6 A;;;;;;;;;4047625017484
+Siemens N 525D11 (5WG15251DB11) KNX Schalt-/Dimming actuator 2 x DALI Broadcast;SIE.5WG15251DB11;Siemens;5WG15251DB11;;;1;pcs;KNX/DALI gateway;;;N 525D11;KNX;230 V AC;;;;72;;;;;;4047625010508
+Siemens UP 525S32 (5WG15252SB32) KNX Universaldimmer, 1-way;SIE.5WG15252SB32;Siemens;5WG15252SB32;;;1;pcs;KNX dimming actuator;;;UP 525S32;KNX;30 V DC (KNX);;;;;;;;;;4047625017552
+Siemens RL 526D23 (5WG15264DB23) KNX Schalt-/Dimming actuator 2 x AC 230 V, 6 A, 1…10 V;SIE.5WG15264DB23;Siemens;5WG15264DB23;;;1;pcs;KNX dimming actuator;;;RL 526D23;KNX;230 V AC;6 A;;;;;;;;;7612914108692
+Siemens N 532D31 (5WG15321DB31) Switch actuator 4 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB31;Siemens;5WG15321DB31;;;1;pcs;KNX switch actuator;;;N 532D31;KNX;230 V AC;;;;72;;;;;;7612914108555
+Siemens N 532D51 (5WG15321DB51) Switch actuator 8 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB51;Siemens;5WG15321DB51;;;1;pcs;KNX switch actuator;;;N 532D51;KNX;230 V AC;;;;144;;;;;;7612914108562
+Siemens N 532D61 (5WG15321DB61) Switch actuator 12 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB61;Siemens;5WG15321DB61;;;1;pcs;KNX switch actuator;;;N 532D61;KNX;230 V AC;;;;;;;;;;7612914108579
+Siemens N 534D31 (5WG15341DB31) Switch actuator 4 x AC 230 V, 16 / 20 AX, C-Last;SIE.5WG15341DB31;Siemens;5WG15341DB31;;;1;pcs;KNX switch actuator;;;N 534D31;KNX;230 V AC;;;;;;;;;;7612914108593
+Siemens N 534D51 (5WG15341DB51) Switch actuator 8 x AC 230 V, 16/20 AX, C-Last;SIE.5WG15341DB51;Siemens;5WG15341DB51;;;1;pcs;KNX switch actuator;;;N 534D51;KNX;230 V AC;;;;;;;;;;7612914108609
+Siemens N 534D61 (5WG15341DB61) Switch actuator 12 x AC 230 V, 16/20 AX, C-Last;SIE.5WG15341DB61;Siemens;5WG15341DB61;;;1;pcs;KNX switch actuator;;;N 534D61;KNX;230 V AC;;;;216;;;;;;7612914108616
+Siemens N 535D31 (5WG15351DB31) KNX Switch actuator, 4 x AC 230 V, 16/20 AX, C-Last, Laststrom-Überwachung;SIE.5WG15351DB31;Siemens;5WG15351DB31;;;1;pcs;KNX switch actuator;;;N 535D31;KNX;230 V AC;;;;72;;;;;;7612914108630
+Siemens N 535D61 (5WG15351DB61) KNX Switch actuator, 12 x AC 230 V, 16/20 AX, C-Last, Laststrom-Überwachung;SIE.5WG15351DB61;Siemens;5WG15351DB61;;;1;pcs;KNX switch actuator;;;N 535D61;KNX;230 V AC;;;;216;;;;;;7612914108654
+Siemens N 536D31 (5WG15361DB31) KNX Schalt-/Dimming actuator, 4 x AC 230 V, 10 AX, 1…10 V;SIE.5WG15361DB31;Siemens;5WG15361DB31;;;1;pcs;KNX dimming actuator;;;N 536D31;KNX;230 V AC;;;;108;;;;;;7612914108678
+Siemens N 543D31 (5WG15431DB31) KNX Sonnenschutzaktor, 4 x AC 230 V, 6 A, with Endlagenerkennung;SIE.5WG15431DB31;Siemens;5WG15431DB31;;;1;pcs;KNX blind actuator;;;N 543D31;KNX;230 V AC;6 A;;;;;;;;;7612914108760
+Siemens N 545D31 (5WG15451DB31) KNX Sonnenschutzaktor, 4 x DC 24 V, 6A;SIE.5WG15451DB31;Siemens;5WG15451DB31;;;1;pcs;KNX blind actuator;;;N 545D31;KNX;30 V DC (KNX);6 A;;;72;;;;;;4047625017477
+Siemens UP 562S32 (5WG15622SB32) KNX Schalt-/Sonnenschutzaktor 2 x AC 230 V, ? 16 A;SIE.5WG15622SB32;Siemens;5WG15622SB32;;;1;pcs;KNX switch/blind actuator;;;UP 562S32;KNX;230 V AC;16 A;;;;;;;;;4047625017569
+Siemens N 568/81 (5WG15681AB81) KNX Raumaktor 24-way, 24 x AC 230 V, 10 A, multifunktional;SIE.5WG15681AB81;Siemens;5WG15681AB81;;;1;pcs;KNX module;;;N 568/81;KNX;230 V AC;10 A;;;;;;;;;4047625023638
+Siemens N 141/31 5WG1141-1AB31, KNX/DALI Gateway Twin N 141/31,;SIE.N 141/31;Siemens;N 141/31;;;1;pcs;KNX/DALI gateway;;;N 141/31;KNX;30 V DC (KNX);;;;;;;;;;4001869471419
+Siemens N 143/01 5WG1143-1AB01, IP Gateway KNX / BACnet,;SIE.N 143/01;Siemens;N 143/01;;;1;pcs;KNX gateway;;;N 143/01;KNX;30 V DC (KNX);;;;;;;;;;7612914097538
+Siemens N 543D31 5WG1543-1DB31, Sonnenschutzaktor 4 x, AC 230 V, 6 A, with Endlagenerkennung;SIE.N 543D31;Siemens;N 543D31;;;1;pcs;KNX blind actuator;;;N 543D31;KNX;230 V AC;6 A;;;;;;;;;7612914108760
 Siemens GAMMA N 125/22 KNX Power supply 640mA 4 mod. REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;pcs;KNX power supply;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;4001869435527
 Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2 mod. REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;pcs;KNX IP interface;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;4047625006235
 Siemens GAMMA N 512/12 KNX Switch actuator REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;pcs;KNX switch actuator;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;;
@@ -105,6 +240,22 @@ Theben thePrema P360 KNX UP presence detector quadratisch white;THB.2079000;Theb
 Theben theRonda P360 KNX UP presence detector rund white;THB.2089000;Theben;2089000;;;1;pcs;KNX presence detector;;;theRonda P360 KNX;KNX;30V DC;;;;110;110;47;;;;7612748005433
 Theben TA 4.1 KNX Tasterschnittstelle Binary input 4-way UP;THB.4969274;Theben;4969274;;;1;pcs;KNX binary input;;;TA 4.1 KNX;KNX;30V DC;;;;44;44;16;;;;4003468492109
 Theben Meteodata 140 S 24V KNX Weather station Kombisensor;THB.1409201;Theben;1409201;;;1;pcs;KNX weather station;;;Meteodata 140 S KNX;KNX;24V DC;;;;130;68;104;;;;4003468140031
+Weinzierl 5193 KNX IP BAOS 777;WZ.5193;Weinzierl;5193;;;1;pcs;KNX IP interface;;;5193;KNX;30 V DC (KNX);;;;36;;;;;;
+Weinzierl 5212 KNX IP LineMaster 762 (Power supply 640 mA + IP Router);WZ.5212;Weinzierl;5212;;;1;pcs;KNX power supply;;;5212;KNX;230 V AC;;;;108;;;;;;
+Weinzierl 5231 KNX IO 510 (2O Switch actuator 2-way);WZ.5231;Weinzierl;5231;;;1;pcs;KNX switch actuator;;;5231;KNX;230 V AC;;;;18;;;;;;
+Weinzierl 5232 KNX IO 511 (1O2I Switch actuator 1-way + 2 Binäreingänge);WZ.5232;Weinzierl;5232;;;1;pcs;KNX switch actuator;;;5232;KNX;230 V AC;;;;18;;;;;;
+Weinzierl 5233 KNX LineCoupler 650 (TP line coupler);WZ.5233;Weinzierl;5233;;;1;pcs;KNX line coupler;;;5233;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5242 KNX IP Interface 731;WZ.5242;Weinzierl;5242;;;1;pcs;KNX IP interface;;;5242;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5243 KNX IP Router 751;WZ.5243;Weinzierl;5243;;;1;pcs;KNX IP router;;;5243;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5248 KNX IP Interface 732 secure;WZ.5248;Weinzierl;5248;;;1;pcs;KNX IP interface;;;5248;KNX;30 V DC (KNX);;;;;;;;;;4260262772480
+Weinzierl 5249 KNX IP Router 752 secure;WZ.5249;Weinzierl;5249;;;1;pcs;KNX IP router;;;5249;KNX;30 V DC (KNX);;;;;;;;;;4260262772497
+Weinzierl 5254 KNX USB Interface Stick 332;WZ.5254;Weinzierl;5254;;;1;pcs;KNX USB interface;;;5254;KNX;5 V DC (USB);;;;;;;;;;
+Weinzierl 5256 KNX Modbus RTU Gateway 886;WZ.5256;Weinzierl;5256;;;1;pcs;KNX gateway;;;5256;KNX;30 V DC (KNX);;;;;;;;;;4260262772565
+Weinzierl 5425 KNX Modbus TCP Gateway 716;WZ.5425;Weinzierl;5425;;;1;pcs;KNX gateway;;;5425;KNX;30 V DC (KNX);;;;;;;;;;4260262774255
+Weinzierl 5451 KNX LineCoupler 650.1 secure (TP line coupler);WZ.5451;Weinzierl;5451;;;1;pcs;KNX line coupler;;;5451;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5465 KNX Power supply 640 mA with KNX IP Router;WZ.5465;Weinzierl;5465;;;1;pcs;KNX power supply;;;5465;KNX;230 V AC;;;;;;;;;;4260262774651
+Weinzierl 5498 KNX Modbus RTU Gateway 886.1 secure;WZ.5498;Weinzierl;5498;;;1;pcs;KNX gateway;;;5498;KNX;30 V DC (KNX);;;;;;;;;;
+Weinzierl 5537 KNX IP INTERFACE 740.2 Wireless Secure;WZ.5537;Weinzierl;5537;;;1;pcs;KNX IP interface;;;5537;KNX;30 V DC (KNX);;;;;;;;;;
 Zennio ZPSU640 KNX Power supply 640mA with Hilfsspannung 4,5 mod. REG;ZEN.ZPSU640;Zennio;ZPSU640;;;1;pcs;KNX power supply;;;ZPSU640;KNX;230V AC;0,64A;;;67;90;79;;;;8411080793874
 Zennio KIPI SC KNX IP-Interface Secure 2 mod. REG;ZEN.ZSYKIPISC;Zennio;ZSYKIPISC;;;1;pcs;KNX IP interface;;;KIPI SC;KNX;30V DC;;;;35;90;60;;;;8411080793881
 Zennio MAXinBOX 8 v4 KNX Multifunktionsaktor 8-way 16A 4,5 mod. REG;ZEN.ZIOMB8V4;Zennio;ZIOMB8V4;;;1;pcs;KNX switch actuator;;;MAXinBOX 8 v4;KNX;230V AC;16A;;;81;90;60;;;;8411080789167

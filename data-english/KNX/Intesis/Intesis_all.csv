@@ -1,0 +1,17 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Intesis IN701KNX1000000 KNX Multiprotokoll-Gateway (BACnet/Modbus/ASCII, 100 Datenpunkte);INT.IN701KNX1000000;Intesis;IN701KNX1000000;;;1;pcs;KNX gateway;;;IN701KNX1000000;KNX;24 V AC/DC;;;;;;;;;;
+Intesis IN701KNX2500000 KNX Multiprotokoll-Gateway (BACnet/Modbus/ASCII, 250 Datenpunkte);INT.IN701KNX2500000;Intesis;IN701KNX2500000;;;1;pcs;KNX gateway;;;IN701KNX2500000;KNX;24 V AC/DC;;;;;;;;;;
+Intesis IN701KNX6000000 KNX Multiprotokoll-Gateway (BACnet/Modbus/ASCII, 600 Datenpunkte);INT.IN701KNX6000000;Intesis;IN701KNX6000000;;;1;pcs;KNX gateway;;;IN701KNX6000000;KNX;24 V AC/DC;;;;;;;;;;
+Intesis INKNXDAI001I000 KNX Interface for Daikin AC (Domestic line);INT.INKNXDAI001I000;Intesis;INKNXDAI001I000;;;1;pcs;KNX gateway;;;INKNXDAI001I000;KNX;;;;;;;;;;;8437009191590
+Intesis INKNXDAI001I100 KNX Interface for Daikin AC with 4 Binäreingänge;INT.INKNXDAI001I100;Intesis;INKNXDAI001I100;;;1;pcs;KNX gateway;;;INKNXDAI001I100;KNX;;;;;;;;;;;
+Intesis INKNXDAI001R000 KNX Interface for DAIKIN AC (SKY & VRV);INT.INKNXDAI001R000;Intesis;INKNXDAI001R000;;;1;pcs;KNX gateway;;;INKNXDAI001R000;KNX;;;;;;;;;;;8437009191606
+Intesis INKNXFGL001R000 KNX Interface for FUJITSU AC with 4 Binäreingänge;INT.INKNXFGL001R000;Intesis;INKNXFGL001R000;;;1;pcs;KNX gateway;;;INKNXFGL001R000;KNX;;;;;;;;;;;
+Intesis INKNXMBM1000100 Modbus RTU Master to KNX TP Gateway - 100 Datenpunkte;INT.INKNXMBM1000100;Intesis;INKNXMBM1000100;;;1;pcs;KNX gateway;;;INKNXMBM1000100;KNX;;;;;;;;;;;
+Intesis INKNXMEB0100000 IBOX-KNX-MBUS M-Bus zu KNX-Gateway (250 Punkte and 10 Geräte);INT.INKNXMEB0100000;Intesis;INKNXMEB0100000;;;1;pcs;KNX gateway;;;INKNXMEB0100000;KNX;;;;;;;;;;;
+Intesis INKNXMIT001I000 KNX Interface for ME AC (Dom/Mr.Slim);INT.INKNXMIT001I000;Intesis;INKNXMIT001I000;;;1;pcs;KNX gateway;;;INKNXMIT001I000;KNX;;;;;;;;;;;8437009191446
+Intesis INKNXMIT001I100 KNX Interface for Mitsubishi Electric AC with 4 Binäreingänge;INT.INKNXMIT001I100;Intesis;INKNXMIT001I100;;;1;pcs;KNX gateway;;;INKNXMIT001I100;KNX;;;;;;;;;;;
+Intesis INKNXMIT100C000 KNX interface for ME G50 (100 Gruppen);INT.INKNXMIT100C000;Intesis;INKNXMIT100C000;;;1;pcs;KNX gateway;;;INKNXMIT100C000;KNX;;;;;;;;;;;8437009191439
+Intesis INKNXPAN001I000 KNX Interface for Panasonic AC with 4 Binäreingänge;INT.INKNXPAN001I000;Intesis;INKNXPAN001I000;;;1;pcs;KNX gateway;;;INKNXPAN001I000;KNX;;;;;;;;;;;
+Intesis INKNXPAN001R000 KNX Interface for Panasonic AC and SANYO Klimaanlagen;INT.INKNXPAN001R000;Intesis;INKNXPAN001R000;;;1;pcs;KNX gateway;;;INKNXPAN001R000;KNX;;;;;;;;;;;
+Intesis INMBSKNX1000000 Gateway Modbus Server - KNX (100 Datenpunkte);INT.INMBSKNX1000000;Intesis;INMBSKNX1000000;;;1;pcs;KNX gateway;;;INMBSKNX1000000;KNX;;;;;;;;;;;

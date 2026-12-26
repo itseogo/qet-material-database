@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T03:29:27Z",
-  "commit": "3a278db",
+  "database_updated": "2026-12-26T03:49:46Z",
+  "commit": "8aff5d5",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "94ecaa4e60ede58dfadb86c93d0059bb8188f40cf573dc5bceced9a263975e67",
+  "all_sha256": "fab3cbc8ecb3db8590af2c7937a0d1a671f9137c7436549ae977d7fde99eb8c7",
   "manufacturers": [
     {
       "id": "abb",
@@ -320,9 +320,9 @@
       "id": "gira",
       "name": "Gira",
       "file": "manufacturers_de/gira.csv",
-      "items": 19,
+      "items": 49,
       "updated": "2026-12-26T00:49:30Z",
-      "sha256": "48ecc68408fe2761a88293f70a9560fd72f7ab55d3cc126d480d3cedc8d86bca"
+      "sha256": "f03c404dad90b5f41b07aadb4671415b5f336264c98901c94bff72d14c8ee298"
     },
     {
       "id": "go_e",
@@ -336,9 +336,9 @@
       "id": "hager",
       "name": "Hager",
       "file": "manufacturers_de/hager.csv",
-      "items": 124,
+      "items": 155,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "c14729a64814f7acbb4581b7b2762af06f3280eb63d3cded07e2276e6819d3ee"
+      "sha256": "24695fe0257a02c009e5d7d1a34a2f09d072dcf40e649eda967bf4bc3b142d1c"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -413,6 +413,14 @@
       "sha256": "dbde9c0f1b4a88f87bf3e39be231eb5b62cefd73cf8a910d20be9c82633c9543"
     },
     {
+      "id": "intesis",
+      "name": "Intesis",
+      "file": "manufacturers_de/intesis.csv",
+      "items": 22,
+      "updated": "2026-12-26T03:49:46Z",
+      "sha256": "176ac98b5a2914085f63a78deb96b18819f6ce633c5bce61175ba4fd7d99b091"
+    },
+    {
       "id": "janitza",
       "name": "Janitza",
       "file": "manufacturers_de/janitza.csv",
@@ -424,9 +432,9 @@
       "id": "jung",
       "name": "Jung",
       "file": "manufacturers_de/jung.csv",
-      "items": 29,
+      "items": 60,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "5180dfb58d3fd4a1aa5d66ee65a0b5a1d7556a2d0a3cbed43172b4e74c732520"
+      "sha256": "f5a3d3e6ae3a38a6457d6b2b455d29609dcf6ccf8e64093b42ee3872b7dd7591"
     },
     {
       "id": "k_a_schmersal_gmbh_co_kg",
@@ -673,7 +681,7 @@
       "name": "Rittal",
       "file": "manufacturers_de/rittal.csv",
       "items": 346,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T03:35:19Z",
       "sha256": "edba516291d0c737e5389600b3e4b940bf39376261357c105abedc2ce55953c3"
     },
     {
@@ -736,9 +744,9 @@
       "id": "siemens",
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
-      "items": 980,
+      "items": 1008,
       "updated": "2026-12-24T05:35:11Z",
-      "sha256": "76553d7f4a28725d05c990200a6d4347a18c4c9465e0497808a0040dc827ca46"
+      "sha256": "a05a498544612847e87f9251d01a03c9a009c0b05e7019a6a379dbd0be506074"
     },
     {
       "id": "sma",
@@ -867,6 +875,14 @@
       "items": 117,
       "updated": "2026-12-26T00:03:20Z",
       "sha256": "df5b3d053abe9ec5827333083dd9153b2c6894dbcdc997d8f5e610d41d28364d"
+    },
+    {
+      "id": "weinzierl",
+      "name": "Weinzierl",
+      "file": "manufacturers_de/weinzierl.csv",
+      "items": 16,
+      "updated": "2026-12-26T03:49:46Z",
+      "sha256": "d30ebfd5e5286edc955489e85d10f3a0690022d72947cd94cc86b9d6252d5dde"
     },
     {
       "id": "wieland_electric_gmbh",

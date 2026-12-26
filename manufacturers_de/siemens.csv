@@ -45,6 +45,34 @@ Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 10mm² grün-gelb;SIE.8WH6
 Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 16mm² grau;SIE.8WH6000-0AK00;Siemens;8WH6000-0AK00;;;1;stk;Durchgangsklemme;;;8WH6 16mm²;Klemmen;800V;76A;;;12.2;;;;;;4001869522234
 Siemens ALPHA FIX 8WH6 Durchgangsklemme Push-in iPo 16mm² blau;SIE.8WH6000-0AK01;Siemens;8WH6000-0AK01;;;1;stk;Neutralleiterklemme;;;8WH6 16mm²;Klemmen;800V;76A;;;12.2;;;;;;4001869522241
 Siemens ALPHA FIX 8WH6 Schutzleiterklemme Push-in iPo 16mm² grün-gelb;SIE.8WH6000-0CK07;Siemens;8WH6000-0CK07;;;1;stk;Schutzleiterklemme;;;8WH6 16mm² PE;Klemmen;;;;;12.2;;;;;;4001869522258
+Siemens N 125/02 (5WG11251AB02) Spannungsversorgung DC 29 V, 160 mA, mit zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB02;Siemens;5WG11251AB02;;;1;stk;KNX-Spannungsversorgung;;;N 125/02;KNX;230 V AC;;;;72;90;60;;;;4001869435503
+Siemens N 125/12 (5WG11251AB12) Spannungsversorgung DC 29 V, 320 mA, mit zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB12;Siemens;5WG11251AB12;;;1;stk;KNX-Spannungsversorgung;;;N 125/12;KNX;230 V AC;;;;;;;;;;4001869435510
+Siemens N 125/13 (5WG11251AB13) KNX Spannungsversorgung, 320 mA;SIE.5WG11251AB13;Siemens;5WG11251AB13;;;1;stk;KNX-Spannungsversorgung;;;N 125/13;KNX;230 V AC;;;;54;55;90;;;;4047625028084
+Siemens N 125/23 (5WG11251AB23) KNX Spannungsversorgung, 640 mA;SIE.5WG11251AB23;Siemens;5WG11251AB23;;;1;stk;KNX-Spannungsversorgung;;;N 125/23;KNX;230 V AC;;;;54;55;90;;;;4047625028091
+Siemens RL 125/23 (5WG11254AB23) Dezentrale Spannungsversorgung, 80 mA, AC 230 V;SIE.5WG11254AB23;Siemens;5WG11254AB23;;;1;stk;KNX-Spannungsversorgung;;;RL 125/23;KNX;230 V AC;;;;48;87;36;;;;7612914097194
+Siemens N 141/03 (5WG11411AB03) KNX/DALI Gateway plus, 1 Kanal;SIE.5WG11411AB03;Siemens;5WG11411AB03;;;1;stk;KNX-DALI-Gateway;;;N 141/03;KNX;30 V DC (KNX);;;;72;;;;;;7612914101006
+Siemens N 141/31 (5WG11411AB31) KNX/DALI Gateway Twin;SIE.5WG11411AB31;Siemens;5WG11411AB31;;;1;stk;KNX-DALI-Gateway;;;N 141/31;KNX;30 V DC (KNX);;;;;;;;;;4001869471419
+Siemens UP 511S32 (5WG15112SB32) KNX Schaltaktor 1 x AC 230 V, 16 A;SIE.5WG15112SB32;Siemens;5WG15112SB32;;;1;stk;KNX-Schaltaktor;;;UP 511S32;KNX;230 V AC;16 A;;;;;;;;;4047625017545
+Siemens RL 524D23 (5WG15244DB23) KNX Sonnenschutzaktor 2 x DC 24 V, 6A;SIE.5WG15244DB23;Siemens;5WG15244DB23;;;1;stk;KNX-Jalousieaktor;;;RL 524D23;KNX;30 V DC (KNX);6 A;;;;;;;;;4047625017484
+Siemens N 525D11 (5WG15251DB11) KNX Schalt-/Dimmaktor 2 x DALI Broadcast;SIE.5WG15251DB11;Siemens;5WG15251DB11;;;1;stk;KNX-DALI-Gateway;;;N 525D11;KNX;230 V AC;;;;72;;;;;;4047625010508
+Siemens UP 525S32 (5WG15252SB32) KNX Universaldimmer, 1-fach;SIE.5WG15252SB32;Siemens;5WG15252SB32;;;1;stk;KNX-Dimmaktor;;;UP 525S32;KNX;30 V DC (KNX);;;;;;;;;;4047625017552
+Siemens RL 526D23 (5WG15264DB23) KNX Schalt-/Dimmaktor 2 x AC 230 V, 6 A, 1…10 V;SIE.5WG15264DB23;Siemens;5WG15264DB23;;;1;stk;KNX-Dimmaktor;;;RL 526D23;KNX;230 V AC;6 A;;;;;;;;;7612914108692
+Siemens N 532D31 (5WG15321DB31) Schaltaktor 4 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB31;Siemens;5WG15321DB31;;;1;stk;KNX-Schaltaktor;;;N 532D31;KNX;230 V AC;;;;72;;;;;;7612914108555
+Siemens N 532D51 (5WG15321DB51) Schaltaktor 8 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB51;Siemens;5WG15321DB51;;;1;stk;KNX-Schaltaktor;;;N 532D51;KNX;230 V AC;;;;144;;;;;;7612914108562
+Siemens N 532D61 (5WG15321DB61) Schaltaktor 12 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB61;Siemens;5WG15321DB61;;;1;stk;KNX-Schaltaktor;;;N 532D61;KNX;230 V AC;;;;;;;;;;7612914108579
+Siemens N 534D31 (5WG15341DB31) Schaltaktor 4 x AC 230 V, 16 / 20 AX, C-Last;SIE.5WG15341DB31;Siemens;5WG15341DB31;;;1;stk;KNX-Schaltaktor;;;N 534D31;KNX;230 V AC;;;;;;;;;;7612914108593
+Siemens N 534D51 (5WG15341DB51) Schaltaktor 8 x AC 230 V, 16/20 AX, C-Last;SIE.5WG15341DB51;Siemens;5WG15341DB51;;;1;stk;KNX-Schaltaktor;;;N 534D51;KNX;230 V AC;;;;;;;;;;7612914108609
+Siemens N 534D61 (5WG15341DB61) Schaltaktor 12 x AC 230 V, 16/20 AX, C-Last;SIE.5WG15341DB61;Siemens;5WG15341DB61;;;1;stk;KNX-Schaltaktor;;;N 534D61;KNX;230 V AC;;;;216;;;;;;7612914108616
+Siemens N 535D31 (5WG15351DB31) KNX Schaltaktor, 4 x AC 230 V, 16/20 AX, C-Last, Laststrom-Überwachung;SIE.5WG15351DB31;Siemens;5WG15351DB31;;;1;stk;KNX-Schaltaktor;;;N 535D31;KNX;230 V AC;;;;72;;;;;;7612914108630
+Siemens N 535D61 (5WG15351DB61) KNX Schaltaktor, 12 x AC 230 V, 16/20 AX, C-Last, Laststrom-Überwachung;SIE.5WG15351DB61;Siemens;5WG15351DB61;;;1;stk;KNX-Schaltaktor;;;N 535D61;KNX;230 V AC;;;;216;;;;;;7612914108654
+Siemens N 536D31 (5WG15361DB31) KNX Schalt-/Dimmaktor, 4 x AC 230 V, 10 AX, 1…10 V;SIE.5WG15361DB31;Siemens;5WG15361DB31;;;1;stk;KNX-Dimmaktor;;;N 536D31;KNX;230 V AC;;;;108;;;;;;7612914108678
+Siemens N 543D31 (5WG15431DB31) KNX Sonnenschutzaktor, 4 x AC 230 V, 6 A, mit Endlagenerkennung;SIE.5WG15431DB31;Siemens;5WG15431DB31;;;1;stk;KNX-Jalousieaktor;;;N 543D31;KNX;230 V AC;6 A;;;;;;;;;7612914108760
+Siemens N 545D31 (5WG15451DB31) KNX Sonnenschutzaktor, 4 x DC 24 V, 6A;SIE.5WG15451DB31;Siemens;5WG15451DB31;;;1;stk;KNX-Jalousieaktor;;;N 545D31;KNX;30 V DC (KNX);6 A;;;72;;;;;;4047625017477
+Siemens UP 562S32 (5WG15622SB32) KNX Schalt-/Sonnenschutzaktor 2 x AC 230 V, ? 16 A;SIE.5WG15622SB32;Siemens;5WG15622SB32;;;1;stk;KNX-Schalt-/Jalousieaktor;;;UP 562S32;KNX;230 V AC;16 A;;;;;;;;;4047625017569
+Siemens N 568/81 (5WG15681AB81) KNX Raumaktor 24-fach, 24 x AC 230 V, 10 A, multifunktional;SIE.5WG15681AB81;Siemens;5WG15681AB81;;;1;stk;KNX-Modul;;;N 568/81;KNX;230 V AC;10 A;;;;;;;;;4047625023638
+Siemens N 141/31 5WG1141-1AB31, KNX/DALI Gateway Twin N 141/31,;SIE.N 141/31;Siemens;N 141/31;;;1;stk;KNX-DALI-Gateway;;;N 141/31;KNX;30 V DC (KNX);;;;;;;;;;4001869471419
+Siemens N 143/01 5WG1143-1AB01, IP Gateway KNX / BACnet,;SIE.N 143/01;Siemens;N 143/01;;;1;stk;KNX-Gateway;;;N 143/01;KNX;30 V DC (KNX);;;;;;;;;;7612914097538
+Siemens N 543D31 5WG1543-1DB31, Sonnenschutzaktor 4 x, AC 230 V, 6 A, mit Endlagenerkennung;SIE.N 543D31;Siemens;N 543D31;;;1;stk;KNX-Jalousieaktor;;;N 543D31;KNX;230 V AC;6 A;;;;;;;;;7612914108760
 Siemens GAMMA N 125/22 KNX Spannungsversorgung 640mA 4TE REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;stk;KNX Spannungsversorgung;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;4001869435527
 Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2TE REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;stk;KNX IP-Schnittstelle;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;4047625006235
 Siemens GAMMA N 512/12 KNX Schaltaktor REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;stk;KNX Schaltaktor;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;;

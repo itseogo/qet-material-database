@@ -1,0 +1,18 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Weinzierl 5193 KNX IP BAOS 777;WZ.5193;Weinzierl;5193;;;1;pcs;KNX IP interface;;;5193;KNX;30 V DC (KNX);;;;36;;;;;;
+Weinzierl 5212 KNX IP LineMaster 762 (Power supply 640 mA + IP Router);WZ.5212;Weinzierl;5212;;;1;pcs;KNX power supply;;;5212;KNX;230 V AC;;;;108;;;;;;
+Weinzierl 5231 KNX IO 510 (2O Switch actuator 2-way);WZ.5231;Weinzierl;5231;;;1;pcs;KNX switch actuator;;;5231;KNX;230 V AC;;;;18;;;;;;
+Weinzierl 5232 KNX IO 511 (1O2I Switch actuator 1-way + 2 Binäreingänge);WZ.5232;Weinzierl;5232;;;1;pcs;KNX switch actuator;;;5232;KNX;230 V AC;;;;18;;;;;;
+Weinzierl 5233 KNX LineCoupler 650 (TP line coupler);WZ.5233;Weinzierl;5233;;;1;pcs;KNX line coupler;;;5233;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5242 KNX IP Interface 731;WZ.5242;Weinzierl;5242;;;1;pcs;KNX IP interface;;;5242;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5243 KNX IP Router 751;WZ.5243;Weinzierl;5243;;;1;pcs;KNX IP router;;;5243;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5248 KNX IP Interface 732 secure;WZ.5248;Weinzierl;5248;;;1;pcs;KNX IP interface;;;5248;KNX;30 V DC (KNX);;;;;;;;;;4260262772480
+Weinzierl 5249 KNX IP Router 752 secure;WZ.5249;Weinzierl;5249;;;1;pcs;KNX IP router;;;5249;KNX;30 V DC (KNX);;;;;;;;;;4260262772497
+Weinzierl 5254 KNX USB Interface Stick 332;WZ.5254;Weinzierl;5254;;;1;pcs;KNX USB interface;;;5254;KNX;5 V DC (USB);;;;;;;;;;
+Weinzierl 5256 KNX Modbus RTU Gateway 886;WZ.5256;Weinzierl;5256;;;1;pcs;KNX gateway;;;5256;KNX;30 V DC (KNX);;;;;;;;;;4260262772565
+Weinzierl 5425 KNX Modbus TCP Gateway 716;WZ.5425;Weinzierl;5425;;;1;pcs;KNX gateway;;;5425;KNX;30 V DC (KNX);;;;;;;;;;4260262774255
+Weinzierl 5451 KNX LineCoupler 650.1 secure (TP line coupler);WZ.5451;Weinzierl;5451;;;1;pcs;KNX line coupler;;;5451;KNX;30 V DC (KNX);;;;18;;;;;;
+Weinzierl 5465 KNX Power supply 640 mA with KNX IP Router;WZ.5465;Weinzierl;5465;;;1;pcs;KNX power supply;;;5465;KNX;230 V AC;;;;;;;;;;4260262774651
+Weinzierl 5498 KNX Modbus RTU Gateway 886.1 secure;WZ.5498;Weinzierl;5498;;;1;pcs;KNX gateway;;;5498;KNX;30 V DC (KNX);;;;;;;;;;
+Weinzierl 5537 KNX IP INTERFACE 740.2 Wireless Secure;WZ.5537;Weinzierl;5537;;;1;pcs;KNX IP interface;;;5537;KNX;30 V DC (KNX);;;;;;;;;;

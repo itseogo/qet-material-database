@@ -74,6 +74,13 @@ Eaton EASY-E4-AC-16RE1 I/O expansion easyE4, 100-240V AC / 110-220V DC, 8 digita
 Eaton EASY-E4-DC-6AE1 analog expansion easyE4, 24V DC, 4 analog inputs, 2 analog outputs, screw terminal;ETN.197223;Eaton;197223;;Eaton;1;pcs;PLC analog module;IP20;;EASY-E4-DC-6AE1;PLC;24V DC;;;;35,5;90;58;;;;4015080892847
 Eaton EASY-E4-DC-4PE1 analog expansion easyE4, 24V DC, 4 analog inputs, screw terminal;ETN.197224;Eaton;197224;;Eaton;1;pcs;PLC analog module;IP20;;EASY-E4-DC-4PE1;PLC;24V DC;;;;35,5;90;58;;;;4015080892854
 Eaton EASY-COM-SWD-C1 communication module easyE4 SmartWire-DT coordinator, 24V DC, screw terminal;ETN.199452;Eaton;199452;;Eaton;1;pcs;Communication module;IP20;;EASY-COM-SWD-C1;PLC;24V DC;;;;36;90;58;;;;4015081978434
+Intesis IN702MEB0100000 protocol converter with M-Bus, Modbus and pulse meters to serial and IP - up to 10 meters;INT.IN702MEB0100000;Intesis;IN702MEB0100000;;;1;pcs;Modbus gateway;;;IN702MEB0100000;PLC;;;;;;;;;;;
+Intesis INBACMBM1000000 BACnet IP and MS TP Server – Modbus TCP & RTU Master (100 Datenpunkte);INT.INBACMBM1000000;Intesis;INBACMBM1000000;;;1;pcs;BACnet gateway;;;INBACMBM1000000;PLC;;;;;;;;;;;
+Intesis INBACMBM1K20000 BACnet IP and MS TP Server – Modbus TCP & RTU Master (1200 Datenpunkte);INT.INBACMBM1K20000;Intesis;INBACMBM1K20000;;;1;pcs;BACnet gateway;;;INBACMBM1K20000;PLC;;;;;;;;;;;
+Intesis INBACMBM3K00000 BACnet IP and MS TP Server – Modbus TCP & RTU Master (3000 Datenpunkte);INT.INBACMBM3K00000;Intesis;INBACMBM3K00000;;;1;pcs;BACnet gateway;;;INBACMBM3K00000;PLC;;;;;;;;;;;
+Intesis INBACMIT001I000 Mitsubishi Electric to BACnet IP/MSTP Interface - 1 Einheit;INT.INBACMIT001I000;Intesis;INBACMIT001I000;;;1;pcs;BACnet gateway;;;INBACMIT001I000;PLC;;;;;;;;;;;
+Intesis INMBSLGE001R000 Modbus Interface for LG Klimageräte;INT.INMBSLGE001R000;Intesis;INMBSLGE001R000;;;1;pcs;Modbus gateway;;;INMBSLGE001R000;PLC;;;;;;;;;;;
+Intesis INMBSMEB0200000 Modbus Server RTU & TCP - M-Bus (20 Geräte, Level Converter integrated);INT.INMBSMEB0200000;Intesis;INMBSMEB0200000;;;1;pcs;Modbus gateway;;;INMBSMEB0200000;PLC;;;;;;;;;;;
 Moxa EDS-2005-EL Unmanaged Industrial Ethernet Switch 5x RJ45;MOXA.EDS-2005-EL;Moxa;EDS-2005-EL;;;1;pcs;Ethernet switch;;;EDS-2005-EL;PLC;24V DC;;;;18;81;65;;;;
 Moxa EDS-2008-EL Unmanaged Industrial Ethernet Switch 8x RJ45;MOXA.EDS-2008-EL;Moxa;EDS-2008-EL;;;1;pcs;Ethernet switch;;;EDS-2008-EL;PLC;24V DC;;;;18;81;65;;;;
 Moxa EDS-G2005-EL Unmanaged Gigabit Switch 5x RJ45 metal;MOXA.EDS-G2005-EL;Moxa;EDS-G2005-EL;;;1;pcs;Ethernet switch;;;EDS-G2005-EL;PLC;24V DC;;;;18;81;65;;;;

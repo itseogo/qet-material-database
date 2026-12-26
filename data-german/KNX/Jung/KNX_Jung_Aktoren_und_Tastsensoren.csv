@@ -1,0 +1,33 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Jung 230011SU 23001 1S U, KNX Schaltaktor 1fach, UP, Secure;JUNG.230011SU;Jung;230011SU;;;1;stk;KNX-Schaltaktor;;;230011SU;KNX;230 V AC;;;;;;;;;;4011377194830
+Jung 230021SU 23002 1S U, KNX Schaltaktor 2fach, KNX Jalousieaktor 1fach, UP, Secure;JUNG.230021SU;Jung;230021SU;;;1;stk;KNX-Schalt-/Jalousieaktor;;;230021SU;KNX;230 V AC;;;;;;;;;;4011377194847
+Jung 230061SR 23006 1S R, KNX Schaltaktor 6fach, KNX Jalousieaktor 3fach, REG, 4 TE, Secure;JUNG.230061SR;Jung;230061SR;;;1;stk;KNX-Schalt-/Jalousieaktor;;;230061SR;KNX;230 V AC;;;;72;;;;;;4011377179110
+Jung 230161SR 23016 1S R, KNX Schaltaktor 16fach, KNX Jalousieaktor 8fach, REG, 8 TE, Secure;JUNG.230161SR;Jung;230161SR;;;1;stk;KNX-Schalt-/Jalousieaktor;;;230161SR;KNX;230 V AC;;;;144;;;;;;4011377179127
+Jung 2302.16REGHM 2302.16 REGHM, KNX Schaltaktor 2fach, REG, 4 TE;JUNG.2302.16REGHM;Jung;2302.16REGHM;;;1;stk;KNX-Schaltaktor;;;2302.16REGHM;KNX;230 V AC;;;;72;;;;;;4011377030114
+Jung 230241SR 23024 1S R, KNX Schaltaktor 24fach, KNX Jalousieaktor 12fach, REG, 12 TE, Secure;JUNG.230241SR;Jung;230241SR;;;1;stk;KNX-Schalt-/Jalousieaktor;;;230241SR;KNX;230 V AC;;;;216;;;;;;4011377179134
+Jung 2304.16REGCHM 2304.16 REGCHM, KNX Schaltaktor 4fach C-Last, REG, 4 TE;JUNG.2304.16REGCHM;Jung;2304.16REGCHM;;;1;stk;KNX-Schaltaktor;;;2304.16REGCHM;KNX;230 V AC;;;;72;;;;;;4011377020962
+Jung 2304.16REGHM 2304.16 REGHM, KNX Schaltaktor 4fach, REG, 4 TE;JUNG.2304.16REGHM;Jung;2304.16REGHM;;;1;stk;KNX-Schaltaktor;;;2304.16REGHM;KNX;230 V AC;;;;72;;;;;;4011377020917
+Jung 2308.16REGCHM 2308.16 REGCHM, KNX Schaltaktor 8fach C-Last, REG, 8 TE;JUNG.2308.16REGCHM;Jung;2308.16REGCHM;;;1;stk;KNX-Schaltaktor;;;2308.16REGCHM;KNX;230 V AC;;;;144;;;;;;4011377020979
+Jung 3361-1MWW 3361-1 M WW, KNX Präsenzmelder Mini mit Temperaturmessung, Universal, IP 44, 3,00 m, alpinweiß;JUNG.3361-1MWW;Jung;3361-1MWW;;;1;stk;KNX-Präsenzmelder;;;3361-1MWW;KNX;30 V DC (KNX);;;;;38;35;;;;4011377127548
+Jung 3361MWW 3361 M WW, KNX Präsenzmelder Mini, Standard, IP 44, 3,00 m, Thermoplast, alpinweiß;JUNG.3361MWW;Jung;3361MWW;;;1;stk;KNX-Präsenzmelder;;;3361MWW;KNX;30 V DC (KNX);;;;;38;35;;;;4011377127531
+Jung 3361WW 3361 WW, KNX Präsenzmelder/Deckenwächter, Standard, 3,00 m, Thermoplast, alpinweiß;JUNG.3361WW;Jung;3361WW;;;1;stk;KNX-Präsenzmelder;;;3361WW;KNX;30 V DC (KNX);;;;;;;;;;4011377095328
+Jung 337001SDE 33700 1S DE, KNX Präsenzmelder Mini mit Temperaturmessung, Standard, Secure, IP 44, 3,00 m, dunkle Linse, schwarz;JUNG.337001SDE;Jung;337001SDE;;;1;stk;KNX-Präsenzmelder;;;337001SDE;KNX;30 V DC (KNX);;;;;;38;;;;4011377336773
+Jung 337001SLE 33700 1S LE, KNX Präsenzmelder Mini mit Temperaturmessung, Standard, Secure, IP 44, 3,00 m, helle Linse, alpinweiß;JUNG.337001SLE;Jung;337001SLE;;;1;stk;KNX-Präsenzmelder;;;337001SLE;KNX;30 V DC (KNX);;;;;;38;;;;4011377336766
+Jung 339001SDE 33900 1S DE, KNX Präsenzmelder Mini mit Temperatur- und Raumfeuchtemessung, Universal, Secure, IP 44, 3,00 m, dunkle Linse, schwarz;JUNG.339001SDE;Jung;339001SDE;;;1;stk;KNX-Präsenzmelder;;;339001SDE;KNX;30 V DC (KNX);;;;;38;35;;;;4011377336797
+Jung 339001SLE 33900 1S LE, KNX Präsenzmelder Mini mit Temperatur- und Raumfeuchtemessung, Universal, Secure, IP 44, 3,00 m, helle Linse, alpinweiß;JUNG.339001SLE;Jung;339001SLE;;;1;stk;KNX-Präsenzmelder;;;339001SLE;KNX;30 V DC (KNX);;;;;38;35;;;;4011377336780
+Jung LS42911ST LS 4291 1ST, KNX Tastsensor-Modul Universal, 1fach, F40, Secure, Serie LS;JUNG.LS42911ST;Jung;LS42911ST;;;1;stk;KNX-Tastsensor;;;LS42911ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339101
+Jung LS42921ST LS 4292 1ST, KNX Tastsensor-Modul Universal, 2fach, F40, Secure, Serie LS;JUNG.LS42921ST;Jung;LS42921ST;;;1;stk;KNX-Tastsensor;;;LS42921ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339132
+Jung LS42931ST LS 4293 1ST, KNX Tastsensor-Modul Universal, 3fach, F40, Secure, Serie LS;JUNG.LS42931ST;Jung;LS42931ST;;;1;stk;KNX-Tastsensor;;;LS42931ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339170
+Jung LS42941ST LS 4294 1ST, KNX Tastsensor-Modul Universal, 4fach, F40, Secure, Serie LS;JUNG.LS42941ST;Jung;LS42941ST;;;1;stk;KNX-Tastsensor;;;LS42941ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339200
+Jung LS429D1ST LS 429 D 1ST, KNX Raumcontroller-Modul, 3fach, F40, Secure, Serie LS;JUNG.LS429D1ST;Jung;LS429D1ST;;;1;stk;KNX-Modul;;;LS429D1ST;KNX;30 V DC (KNX);;;;;;;;;;4011377339231
+Jung LS52911ST LS 5291 1ST, KNX Tastsensor-Modul Universal, 1fach, F50, Secure, Serie LS;JUNG.LS52911ST;Jung;LS52911ST;;;1;stk;KNX-Tastsensor;;;LS52911ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321311
+Jung LS52921ST LS 5292 1ST, KNX Tastsensor-Modul Universal, 2fach, F50, Secure, Serie LS;JUNG.LS52921ST;Jung;LS52921ST;;;1;stk;KNX-Tastsensor;;;LS52921ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321328
+Jung LS5292D1ST LS 5292 D 1ST, KNX Raumcontroller-Modul, 2fach, F50, Secure, Serie LS;JUNG.LS5292D1ST;Jung;LS5292D1ST;;;1;stk;KNX-Modul;;;LS5292D1ST;KNX;30 V DC (KNX);;;;;;;;;;4011377322622
+Jung LS52931ST LS 5293 1ST, KNX Tastsensor-Modul Universal, 3fach, F50, Secure, Serie LS;JUNG.LS52931ST;Jung;LS52931ST;;;1;stk;KNX-Tastsensor;;;LS52931ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321335
+Jung LS52941ST LS 5294 1ST, KNX Tastsensor-Modul Universal, 4fach, F50, Secure, Serie LS;JUNG.LS52941ST;Jung;LS52941ST;;;1;stk;KNX-Tastsensor;;;LS52941ST;KNX;30 V DC (KNX);;;;;;;;;;4011377321342
+Jung LSCD10911ST LS CD 1091 1ST, KNX Taster Universal, 1fach, F10, Secure, Serie CD/LS;JUNG.LSCD10911ST;Jung;LSCD10911ST;;;1;stk;KNX-Tastsensor;;;LSCD10911ST;KNX;30 V DC (KNX);;;;;;;;;;4011377179233
+Jung LSCD10921ST LS CD 1092 1ST, KNX Taster Universal, 2fach, F10, Secure, Serie CD/LS;JUNG.LSCD10921ST;Jung;LSCD10921ST;;;1;stk;KNX-Tastsensor;;;LSCD10921ST;KNX;30 V DC (KNX);;;;;;;;;;4011377179240
+Jung PM-KAPPE Aufputz-Gehäuse für KNX Präsenzmelder / Automatikschalter, alpinweiß;JUNG.PM-KAPPE;Jung;PM-KAPPE;;;1;stk;KNX-Präsenzmelder;;;PM-KAPPE;KNX;30 V DC (KNX);;;;;;;;;;4011377236158
+Jung PM-KAPPE-1 Aufputz-Gehäuse für KNX Präsenzmelder / Automatikschalter, alpinweiß;JUNG.PM-KAPPE-1;Jung;PM-KAPPE-1;;;1;stk;KNX-Präsenzmelder;;;PM-KAPPE-1;KNX;30 V DC (KNX);;;;;;;;;;4011377096738
+Jung RA23024REGHE RA 23024 REGHE, KNX Raumaktor 110-230 V, REG, 4 TE;JUNG.RA23024REGHE;Jung;RA23024REGHE;;;1;stk;KNX-Modul;;;RA23024REGHE;KNX;230 V AC;;;;72;;;;;;4011377036000

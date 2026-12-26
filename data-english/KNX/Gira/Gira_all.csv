@@ -1,5 +1,35 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Gira 100400 Switch actuator 4f 16 A Hand KNX REG;GIRA.100400;Gira;100400;;;1;pcs;KNX switch actuator;;;100400;KNX;230 V AC;16 A;;;72;;;;;;4010337042174
+Gira 100600 Switch actuator 8f 16 A Hand KNX REG;GIRA.100600;Gira;100600;;;1;pcs;KNX switch actuator;;;100600;KNX;230 V AC;16 A;;;144;;;;;;4010337042181
+Gira 103900 Jal.aktor 4f AC 230 V Hand KNX REG;GIRA.103900;Gira;103900;;;1;pcs;KNX blind actuator;;;103900;KNX;230 V AC;;;;72;;;;;;4010337042211
+Gira 104000 Switch actuator 2f 16 A Hand KNX REG;GIRA.104000;Gira;104000;;;1;pcs;KNX switch actuator;;;104000;KNX;230 V AC;16 A;;;72;;;;;;4010337058359
+Gira 104500 Switch actuator 4f 16 A Hand + Strom C-Last KNX REG;GIRA.104500;Gira;104500;;;1;pcs;KNX switch actuator;;;104500;KNX;230 V AC;16 A;;;72;;;;;;4010337042266
+Gira 104600 Switch actuator 8f 16 A Hand + Strom C-Last KNX REG;GIRA.104600;Gira;104600;;;1;pcs;KNX switch actuator;;;104600;KNX;230 V AC;16 A;;;144;;;;;;4010337042273
+Gira 2034112 Tastsens.3 Komfort 4f KNX Flächenschalter Reinweiß;GIRA.2034112;Gira;2034112;;;1;pcs;KNX push-button sensor;;;2034112;KNX;30 V DC (KNX);;;;;;;;;;4010337081845
+Gira S1 KNX REG;GIRA.208900;Gira;208900;;;1;pcs;KNX server;;;208900;KNX;30 V DC (KNX);;;;36;;;;;;4010337035374
+Gira X1 KNX REG;GIRA.209600;Gira;209600;;;1;pcs;KNX server;;;209600;KNX;30 V DC (KNX);;;;36;;;;;;4010337023647
+Gira 215200 Jal.aktor 2f AC 230 V Hand KNX REG;GIRA.215200;Gira;215200;;;1;pcs;KNX blind actuator;;;215200;KNX;230 V AC;;;;72;;;;;;4010337082231
+Gira 215400 Jal.aktor 4f DC 24 V Hand KNX REG;GIRA.215400;Gira;215400;;;1;pcs;KNX blind actuator;;;215400;KNX;30 V DC (KNX);;;;72;;;;;;4010337082248
+Gira 216100 Jal.aktor 8f AC 230 V Hand KNX REG;GIRA.216100;Gira;216100;;;1;pcs;KNX blind actuator;;;216100;KNX;230 V AC;;;;144;;;;;;4010337059363
+Gira 222000 Präsenzm. Mini Standard KNX;GIRA.222000;Gira;222000;;;1;pcs;KNX presence detector;;;222000;KNX;30 V DC (KNX);;;;;;;;;;4010337014683
+Gira 5004003 Tastsens.4.95 Komfort 4f OneKNX Weiß;GIRA.5004003;Gira;5004003;;;1;pcs;KNX push-button sensor;;;5004003;KNX;30 V DC (KNX);;;;;;;;;;4010337070627
+Gira 501100 Tastsens.4.55 Standard 1f KNX;GIRA.501100;Gira;501100;;;1;pcs;KNX push-button sensor;;;501100;KNX;30 V DC (KNX);;;;;;;;;;4010337110811
+Gira 501200 Tastsens.4.55 Standard 2f KNX;GIRA.501200;Gira;501200;;;1;pcs;KNX push-button sensor;;;501200;KNX;30 V DC (KNX);;;;;;;;;;4010337110828
+Gira 501300 Tastsens.4.55 Standard 3f KNX;GIRA.501300;Gira;501300;;;1;pcs;KNX push-button sensor;;;501300;KNX;30 V DC (KNX);;;;;;;;;;4010337110835
+Gira 502300 Schalt-/Jal.aktor 6f/3f 16 A Std OneKNX REG;GIRA.502300;Gira;502300;;;1;pcs;KNX switch/blind actuator;;;502300;KNX;230 V AC;16 A;;;72;;;;;;4010337061106
+Gira 503000 Schalt-/Jal.aktor 24f/12f 16 A Std OneKNX REG;GIRA.503000;Gira;503000;;;1;pcs;KNX switch/blind actuator;;;503000;KNX;30 V DC (KNX);16 A;;;216;;;;;;4010337060987
+Gira 503300 Schalt-/Jal.aktor 6f/3f 16 A REG Kmf KNX Secure;GIRA.503300;Gira;503300;;;1;pcs;KNX switch/blind actuator;;;503300;KNX;30 V DC (KNX);16 A;;;72;;;;;;4010337061090
+Gira 504000 Schalt-/Jal.aktor 24f/12f 16 A REG Kmf KNX Secure;GIRA.504000;Gira;504000;;;1;pcs;KNX switch/blind actuator;;;504000;KNX;30 V DC (KNX);16 A;;;216;;;;;;4010337060970
+Gira 504300 Tastsens.4.55 Komfort 3f OneKNX;GIRA.504300;Gira;504300;;;1;pcs;KNX push-button sensor;;;504300;KNX;30 V DC (KNX);;;;;;;;;;4010337110804
+Gira 506100 Switch actuator 1f 16 A UP Binäreing. 3f OneKNX;GIRA.506100;Gira;506100;;;1;pcs;KNX switch actuator;;;506100;KNX;230 V AC;16 A;;;;;;;;;4010337099284
+Gira 506200 Schalt-/Jal.aktor 2f/1f 16 A UP OneKNX;GIRA.506200;Gira;506200;;;1;pcs;KNX switch/blind actuator;;;506200;KNX;30 V DC (KNX);16 A;;;;;;;;;4010337099253
+Gira 510300 RF Tastsens. 3f KNX;GIRA.510300;Gira;510300;;;1;pcs;KNX push-button sensor;;;510300;KNX;30 V DC (KNX);;;;;;;;;;4010337017257
+Gira 511300 Tastsens.3 Basis 3f KNX system 55;GIRA.511300;Gira;511300;;;1;pcs;KNX push-button sensor;;;511300;KNX;30 V DC (KNX);;;;;;;;;;4010337086826
+Gira 513100 Tastsens.3 Komfort 1f KNX system 55;GIRA.513100;Gira;513100;;;1;pcs;KNX push-button sensor;;;513100;KNX;30 V DC (KNX);;;;;;;;;;4010337086833
+Gira 513300 Tastsens.3 Komfort 3f KNX system 55;GIRA.513300;Gira;513300;;;1;pcs;KNX push-button sensor;;;513300;KNX;30 V DC (KNX);;;;;;;;;;4010337086857
+Gira 513400 Tastsens.3 Komfort 4f (1+3) KNX system 55;GIRA.513400;Gira;513400;;;1;pcs;KNX push-button sensor;;;513400;KNX;30 V DC (KNX);;;;;;;;;;4010337086864
+Gira 514200 Tastsens.3 Plus 2f KNX system 55;GIRA.514200;Gira;514200;;;1;pcs;KNX push-button sensor;;;514200;KNX;30 V DC (KNX);;;;;;;;;;4010337086888
 Gira 212200 KNX Power supply 320mA with Drossel REG;GIRA.212200;Gira;212200;;;1;pcs;KNX power supply;;;212200;KNX;230V AC;0,32A;;;72;90;65;;;;4010337023227
 Gira 213000 KNX Power supply 640mA with Drossel REG;GIRA.213000;Gira;213000;;;1;pcs;KNX power supply;;;213000;KNX;230V AC;0,64A;;;72;90;65;;;;4010337023234
 Gira 216700 KNX IP-Router Secure 2 mod. REG;GIRA.216700;Gira;216700;;;1;pcs;KNX IP router;;;216700;KNX;30V DC;;;;36;90;65;;;;4010337084440

@@ -1,0 +1,9 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Intesis IN702MEB0100000 protocol converter with M-Bus, Modbus and pulse meters to serial and IP - up to 10 meters;INT.IN702MEB0100000;Intesis;IN702MEB0100000;;;1;stk;Modbus-Gateway;;;IN702MEB0100000;SPS;;;;;;;;;;;
+Intesis INBACMBM1000000 BACnet IP und MS TP Server – Modbus TCP & RTU Master (100 Datenpunkte);INT.INBACMBM1000000;Intesis;INBACMBM1000000;;;1;stk;BACnet-Gateway;;;INBACMBM1000000;SPS;;;;;;;;;;;
+Intesis INBACMBM1K20000 BACnet IP und MS TP Server – Modbus TCP & RTU Master (1200 Datenpunkte);INT.INBACMBM1K20000;Intesis;INBACMBM1K20000;;;1;stk;BACnet-Gateway;;;INBACMBM1K20000;SPS;;;;;;;;;;;
+Intesis INBACMBM3K00000 BACnet IP und MS TP Server – Modbus TCP & RTU Master (3000 Datenpunkte);INT.INBACMBM3K00000;Intesis;INBACMBM3K00000;;;1;stk;BACnet-Gateway;;;INBACMBM3K00000;SPS;;;;;;;;;;;
+Intesis INBACMIT001I000 Mitsubishi Electric to BACnet IP/MSTP Interface - 1 Einheit;INT.INBACMIT001I000;Intesis;INBACMIT001I000;;;1;stk;BACnet-Gateway;;;INBACMIT001I000;SPS;;;;;;;;;;;
+Intesis INMBSLGE001R000 Modbus Interface für LG Klimageräte;INT.INMBSLGE001R000;Intesis;INMBSLGE001R000;;;1;stk;Modbus-Gateway;;;INMBSLGE001R000;SPS;;;;;;;;;;;
+Intesis INMBSMEB0200000 Modbus Server RTU & TCP - M-Bus (20 Geräte, Level Converter integriert);INT.INMBSMEB0200000;Intesis;INMBSMEB0200000;;;1;stk;Modbus-Gateway;;;INMBSMEB0200000;SPS;;;;;;;;;;;

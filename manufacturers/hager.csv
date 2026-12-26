@@ -25,6 +25,37 @@ Hager KJ01A Messingschienen-Distribution block 2-pole 90A DIN rail;HAG.KJ01A;Hag
 Hager KJ01B Messingschienen-Distribution block 4-pole 80A DIN rail;HAG.KJ01B;Hager;KJ01B;;;1;pcs;Distribution block;;;KJ01B;Terminals;400V AC;80A;;;;;;;;;3250613800215
 Hager KJ01C Messingschienen-Distribution block 4-pole 125A DIN rail;HAG.KJ01C;Hager;KJ01C;;;1;pcs;Distribution block;;;KJ01C;Terminals;400V AC;125A;;;;;;;;;3250613800222
 Hager KJ01D Messingschienen-Distribution block 4-pole 160A DIN rail;HAG.KJ01D;Hager;KJ01D;;;1;pcs;Distribution block;;;KJ01D;Terminals;400V AC;160A;;;;;;;;;3250613800253
+Hager TCC510S Einbau KNX presence detector 1 Kanal;HAG.TCC510S;Hager;TCC510S;;;1;pcs;KNX presence detector;;;TCC510S;KNX;30 V DC (KNX);;;;;;;;;;3250617579254
+Hager TCC520E presence detector KNX with Schaltausgang;HAG.TCC520E;Hager;TCC520E;;;1;pcs;KNX presence detector;;;TCC520E;KNX;30 V DC (KNX);;;;;;;;;;3250617579407
+Hager TCC521E Einbau KNX presence detector with DALI Ausgang and Konstantlichtregelung;HAG.TCC521E;Hager;TCC521E;;;1;pcs;KNX/DALI gateway;;;TCC521E;KNX;30 V DC (KNX);;;;;;;;;;3250617579414
+Hager TRM692G Unterputz wireless KNX Blind actuator 1-way/Binary input 2-way 3A;HAG.TRM692G;Hager;TRM692G;;;1;pcs;KNX blind actuator;;;TRM692G;KNX;230 V AC;3 A;;;;;;;;;3250615989031
+Hager TXA111 Power supply KNX with 1 Ausgang and 1 Drossel, 320mA;HAG.TXA111;Hager;TXA111;;;1;pcs;KNX power supply;;;TXA111;KNX;230 V AC;;;;;;;;;;3250616049451
+Hager TXA114 KNX Power supply, 1-for Ausg. with Drossel 320mA and 1-for Ausg. 24VDC 640mA;HAG.TXA114;Hager;TXA114;;;1;pcs;KNX power supply;;;TXA114;KNX;230 V AC;;;;;;;;;;3250616048997
+Hager TXA604D KNX Schalt-/Blind actuator 4/2-way KNX easy, 16A, C-Last, for Jalousiesteuerung;HAG.TXA604D;Hager;TXA604D;;;1;pcs;KNX switch/blind actuator;;;TXA604D;KNX;230 V AC;16 A;;;72;;;;;;3250616048867
+Hager TXA606B KNX Schalt-/Blind actuator 6/3-way KNX easy/ETS, 10A, for Jalousiesteuerung;HAG.TXA606B;Hager;TXA606B;;;1;pcs;KNX switch/blind actuator;;;TXA606B;KNX;230 V AC;10 A;;;;;;;;;3250616048850
+Hager TXA606D KNX Schalt-/Blind actuator 6/3-way KNX easy, 16A, C-Last, for Jalousiesteuerung;HAG.TXA606D;Hager;TXA606D;;;1;pcs;KNX switch/blind actuator;;;TXA606D;KNX;230 V AC;16 A;;;72;;;;;;3250616048843
+Hager TXA610B Schalt-/Jal.aktor 10/5fach KNX easy,10A;HAG.TXA610B;Hager;TXA610B;;;1;pcs;KNX switch/blind actuator;;;TXA610B;KNX;30 V DC (KNX);10 A;;;108;;;;;;3250616048812
+Hager TXA610D KNX Schalt-/Blind actuator 10/5-way KNX easy, 16A, C-Last, for Jalousiesteuerung;HAG.TXA610D;Hager;TXA610D;;;1;pcs;KNX switch/blind actuator;;;TXA610D;KNX;230 V AC;16 A;;;108;;;;;;3250616048805
+Hager TXC513 Aufputz KNX Präsenz-/ motion detector 360°, Erfassung Ø20m;HAG.TXC513;Hager;TXC513;;;1;pcs;KNX presence detector;;;TXC513;KNX;30 V DC (KNX);;;;;;;;;;3250612256280
+Hager TXC515 Aufputz KNX motion detector Korridor  360°, Erfassung 30x5m;HAG.TXC515;Hager;TXC515;;;1;pcs;KNX presence detector;;;TXC515;KNX;30 V DC (KNX);;;;;;;;;;3250612256297
+Hager TXC518 Aufputz motion detector Highbay KNX 360°, Erfassunghöhe 8m, for light control;HAG.TXC518;Hager;TXC518;;;1;pcs;KNX presence detector;;;TXC518;KNX;30 V DC (KNX);;;;;;;;;;3250612256303
+Hager TXD501 Einbau KNX Präsenz-/ motion detector 360°, Erfassung Ø10m;HAG.TXD501;Hager;TXD501;;;1;pcs;KNX presence detector;;;TXD501;KNX;30 V DC (KNX);;;;;;;;;;3250612256310
+Hager TXD503 Einbau KNX Präsenz-/ motion detector 360°, Erfassung Ø20m;HAG.TXD503;Hager;TXD503;;;1;pcs;KNX presence detector;;;TXD503;KNX;30 V DC (KNX);;;;;;;;;;3250612256327
+Hager TXD505 KNX  motion detector Korridor 360°, Einbau, Erfassung 30x5m;HAG.TXD505;Hager;TXD505;;;1;pcs;KNX presence detector;;;TXD505;KNX;30 V DC (KNX);;;;;;;;;;3250612256334
+Hager TYA604A Schalt-/Blind actuator 4/2fach KNX, 4A;HAG.TYA604A;Hager;TYA604A;;;1;pcs;KNX switch/blind actuator;;;TYA604A;KNX;230 V AC;4 A;;;;;;;;;3250616059863
+Hager TYA606C Schalt-/Blind actuator 6/3fach KNX, 16A;HAG.TYA606C;Hager;TYA606C;;;1;pcs;KNX switch/blind actuator;;;TYA606C;KNX;230 V AC;16 A;;;;;;;;;3250616059801
+Hager TYA606E Switch actuator 6fach KNX,16A,C-L.,Stromerk.;HAG.TYA606E;Hager;TYA606E;;;1;pcs;KNX switch actuator;;;TYA606E;KNX;230 V AC;16 A;;;108;;;;;;3250616059917
+Hager TYA610A KNX Schalt-/Blind actuator 10/5fach,4A, for Jalousiesteuerung;HAG.TYA610A;Hager;TYA610A;;;1;pcs;KNX switch/blind actuator;;;TYA610A;KNX;230 V AC;4 A;;;;;;;;;3250616059788
+Hager TYA610B KNX Schalt-/Blind actuator 10/5fach,10A, for Jalousiesteuerung;HAG.TYA610B;Hager;TYA610B;;;1;pcs;KNX switch/blind actuator;;;TYA610B;KNX;230 V AC;10 A;;;;;;;;;3250616059771
+Hager TYA610C KNX Schalt-/Blind actuator 10/5fach,16A, for Jalousiesteuerung;HAG.TYA610C;Hager;TYA610C;;;1;pcs;KNX switch/blind actuator;;;TYA610C;KNX;230 V AC;16 A;;;;;;;;;3250616059764
+Hager TYA610D KNX Schalt-/Blind actuator 10/5-way, 16A, C-Last, for Jalousiesteuerung;HAG.TYA610D;Hager;TYA610D;;;1;pcs;KNX switch/blind actuator;;;TYA610D;KNX;230 V AC;16 A;;;;;;;;;3250616059757
+Hager TYA624C KNX Rollladen-/Blind actuator 4-way, 230V, for Jalousiesteuerung;HAG.TYA624C;Hager;TYA624C;;;1;pcs;KNX blind actuator;;;TYA624C;KNX;230 V AC;;;;;;;;;;3250616059665
+Hager TYAS608D Schalt-/Blind actuator, 8/4-way, KNX Secure, 16 A, C-Last;HAG.TYAS608D;Hager;TYAS608D;;;1;pcs;KNX switch/blind actuator;;;TYAS608D;KNX;230 V AC;16 A;;;;;;;;;3250610050088
+Hager TYAS624C Rolll.-/Jalousieakt. 4fach KNX Sec, 230V;HAG.TYAS624C;Hager;TYAS624C;;;1;pcs;KNX blind actuator;;;TYAS624C;KNX;230 V AC;;;;;;;;;;3250610022030
+Hager TYAS624D Rolll.-/Jalousieakt. 4fach KNX Sec, 24V;HAG.TYAS624D;Hager;TYAS624D;;;1;pcs;KNX blind actuator;;;TYAS624D;KNX;30 V DC (KNX);;;;;;;;;;3250610022047
+Hager TYAS628C Rollladen-/Blind actuator, 8-way, KNX Secure, 230 V;HAG.TYAS628C;Hager;TYAS628C;;;1;pcs;KNX blind actuator;;;TYAS628C;KNX;230 V AC;;;;;;;;;;3250610050095
+Hager TYBS602F Schalt-/Blind actuator, 2/1-way, KNX, 6 A, Unterputz;HAG.TYBS602F;Hager;TYBS602F;;;1;pcs;KNX switch/blind actuator;;;TYBS602F;KNX;230 V AC;6 A;;;;;;;;;3250610050354
+Hager TYMS616D KNX Secure Schalt-/Blind actuator 16/8fach, 16A, C-Last, for Jalousiesteuerung;HAG.TYMS616D;Hager;TYMS616D;;;1;pcs;KNX switch/blind actuator;;;TYMS616D;KNX;230 V AC;16 A;;;;;;;;;3250610050064
 Hager mini gamma GD102N Aufputz-Miniverteiler 1-row 2 PLE IP30;HAG.GD102N;Hager;GD102N;;;1;pcs;Mini distribution box;;;GD102N;Mechanics;;;;;;;;;;;3250612843152
 Hager mini gamma GD104N Aufputz-Miniverteiler 1-row 4 PLE incl. PE/N-clamp IP30;HAG.GD104N;Hager;GD104N;;;1;pcs;Mini distribution box;;;GD104N;Mechanics;;;;;;;;;;;3250612843169
 Hager mini gamma GD106N Aufputz-Miniverteiler 1-row 6 PLE incl. PE/N-clamp IP30;HAG.GD106N;Hager;GD106N;;;1;pcs;Mini distribution box;;;GD106N;Mechanics;;;;;;;;;;;3250612843176

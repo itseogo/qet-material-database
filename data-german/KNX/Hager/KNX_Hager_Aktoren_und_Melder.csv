@@ -1,0 +1,33 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Hager TCC510S Einbau KNX Präsenzmelder 1 Kanal;HAG.TCC510S;Hager;TCC510S;;;1;stk;KNX-Präsenzmelder;;;TCC510S;KNX;30 V DC (KNX);;;;;;;;;;3250617579254
+Hager TCC520E Präsenzmelder KNX mit Schaltausgang;HAG.TCC520E;Hager;TCC520E;;;1;stk;KNX-Präsenzmelder;;;TCC520E;KNX;30 V DC (KNX);;;;;;;;;;3250617579407
+Hager TCC521E Einbau KNX Präsenzmelder mit DALI Ausgang und Konstantlichtregelung;HAG.TCC521E;Hager;TCC521E;;;1;stk;KNX-DALI-Gateway;;;TCC521E;KNX;30 V DC (KNX);;;;;;;;;;3250617579414
+Hager TRM692G Unterputz Funk KNX Jalousieaktor 1-fach/Binäreingang 2-fach 3A;HAG.TRM692G;Hager;TRM692G;;;1;stk;KNX-Jalousieaktor;;;TRM692G;KNX;230 V AC;3 A;;;;;;;;;3250615989031
+Hager TXA111 Spannungsversorgung KNX mit 1 Ausgang und 1 Drossel, 320mA;HAG.TXA111;Hager;TXA111;;;1;stk;KNX-Spannungsversorgung;;;TXA111;KNX;230 V AC;;;;;;;;;;3250616049451
+Hager TXA114 KNX Spannungsversorgung, 1-f. Ausg. mit Drossel 320mA und 1-f. Ausg. 24VDC 640mA;HAG.TXA114;Hager;TXA114;;;1;stk;KNX-Spannungsversorgung;;;TXA114;KNX;230 V AC;;;;;;;;;;3250616048997
+Hager TXA604D KNX Schalt-/Jalousieaktor 4/2-fach KNX easy, 16A, C-Last, für Jalousiesteuerung;HAG.TXA604D;Hager;TXA604D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TXA604D;KNX;230 V AC;16 A;;;72;;;;;;3250616048867
+Hager TXA606B KNX Schalt-/Jalousieaktor 6/3-fach KNX easy/ETS, 10A, für Jalousiesteuerung;HAG.TXA606B;Hager;TXA606B;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TXA606B;KNX;230 V AC;10 A;;;;;;;;;3250616048850
+Hager TXA606D KNX Schalt-/Jalousieaktor 6/3-fach KNX easy, 16A, C-Last, für Jalousiesteuerung;HAG.TXA606D;Hager;TXA606D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TXA606D;KNX;230 V AC;16 A;;;72;;;;;;3250616048843
+Hager TXA610B Schalt-/Jal.aktor 10/5fach KNX easy,10A;HAG.TXA610B;Hager;TXA610B;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TXA610B;KNX;30 V DC (KNX);10 A;;;108;;;;;;3250616048812
+Hager TXA610D KNX Schalt-/Jalousieaktor 10/5-fach KNX easy, 16A, C-Last, für Jalousiesteuerung;HAG.TXA610D;Hager;TXA610D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TXA610D;KNX;230 V AC;16 A;;;108;;;;;;3250616048805
+Hager TXC513 Aufputz KNX Präsenz-/ Bewegungsmelder 360°, Erfassung Ø20m;HAG.TXC513;Hager;TXC513;;;1;stk;KNX-Präsenzmelder;;;TXC513;KNX;30 V DC (KNX);;;;;;;;;;3250612256280
+Hager TXC515 Aufputz KNX Bewegungsmelder Korridor  360°, Erfassung 30x5m;HAG.TXC515;Hager;TXC515;;;1;stk;KNX-Präsenzmelder;;;TXC515;KNX;30 V DC (KNX);;;;;;;;;;3250612256297
+Hager TXC518 Aufputz Bewegungsmelder Highbay KNX 360°, Erfassunghöhe 8m, für Lichtsteuerung;HAG.TXC518;Hager;TXC518;;;1;stk;KNX-Präsenzmelder;;;TXC518;KNX;30 V DC (KNX);;;;;;;;;;3250612256303
+Hager TXD501 Einbau KNX Präsenz-/ Bewegungsmelder 360°, Erfassung Ø10m;HAG.TXD501;Hager;TXD501;;;1;stk;KNX-Präsenzmelder;;;TXD501;KNX;30 V DC (KNX);;;;;;;;;;3250612256310
+Hager TXD503 Einbau KNX Präsenz-/ Bewegungsmelder 360°, Erfassung Ø20m;HAG.TXD503;Hager;TXD503;;;1;stk;KNX-Präsenzmelder;;;TXD503;KNX;30 V DC (KNX);;;;;;;;;;3250612256327
+Hager TXD505 KNX  Bewegungsmelder Korridor 360°, Einbau, Erfassung 30x5m;HAG.TXD505;Hager;TXD505;;;1;stk;KNX-Präsenzmelder;;;TXD505;KNX;30 V DC (KNX);;;;;;;;;;3250612256334
+Hager TYA604A Schalt-/Jalousieaktor 4/2fach KNX, 4A;HAG.TYA604A;Hager;TYA604A;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA604A;KNX;230 V AC;4 A;;;;;;;;;3250616059863
+Hager TYA606C Schalt-/Jalousieaktor 6/3fach KNX, 16A;HAG.TYA606C;Hager;TYA606C;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA606C;KNX;230 V AC;16 A;;;;;;;;;3250616059801
+Hager TYA606E Schaltaktor 6fach KNX,16A,C-L.,Stromerk.;HAG.TYA606E;Hager;TYA606E;;;1;stk;KNX-Schaltaktor;;;TYA606E;KNX;230 V AC;16 A;;;108;;;;;;3250616059917
+Hager TYA610A KNX Schalt-/Jalousieaktor 10/5fach,4A, für Jalousiesteuerung;HAG.TYA610A;Hager;TYA610A;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA610A;KNX;230 V AC;4 A;;;;;;;;;3250616059788
+Hager TYA610B KNX Schalt-/Jalousieaktor 10/5fach,10A, für Jalousiesteuerung;HAG.TYA610B;Hager;TYA610B;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA610B;KNX;230 V AC;10 A;;;;;;;;;3250616059771
+Hager TYA610C KNX Schalt-/Jalousieaktor 10/5fach,16A, für Jalousiesteuerung;HAG.TYA610C;Hager;TYA610C;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA610C;KNX;230 V AC;16 A;;;;;;;;;3250616059764
+Hager TYA610D KNX Schalt-/Jalousieaktor 10/5-fach, 16A, C-Last, für Jalousiesteuerung;HAG.TYA610D;Hager;TYA610D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYA610D;KNX;230 V AC;16 A;;;;;;;;;3250616059757
+Hager TYA624C KNX Rollladen-/Jalousieaktor 4-fach, 230V, für Jalousiesteuerung;HAG.TYA624C;Hager;TYA624C;;;1;stk;KNX-Jalousieaktor;;;TYA624C;KNX;230 V AC;;;;;;;;;;3250616059665
+Hager TYAS608D Schalt-/Jalousieaktor, 8/4-fach, KNX Secure, 16 A, C-Last;HAG.TYAS608D;Hager;TYAS608D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYAS608D;KNX;230 V AC;16 A;;;;;;;;;3250610050088
+Hager TYAS624C Rolll.-/Jalousieakt. 4fach KNX Sec, 230V;HAG.TYAS624C;Hager;TYAS624C;;;1;stk;KNX-Jalousieaktor;;;TYAS624C;KNX;230 V AC;;;;;;;;;;3250610022030
+Hager TYAS624D Rolll.-/Jalousieakt. 4fach KNX Sec, 24V;HAG.TYAS624D;Hager;TYAS624D;;;1;stk;KNX-Jalousieaktor;;;TYAS624D;KNX;30 V DC (KNX);;;;;;;;;;3250610022047
+Hager TYAS628C Rollladen-/Jalousieaktor, 8-fach, KNX Secure, 230 V;HAG.TYAS628C;Hager;TYAS628C;;;1;stk;KNX-Jalousieaktor;;;TYAS628C;KNX;230 V AC;;;;;;;;;;3250610050095
+Hager TYBS602F Schalt-/Jalousieaktor, 2/1-fach, KNX, 6 A, Unterputz;HAG.TYBS602F;Hager;TYBS602F;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYBS602F;KNX;230 V AC;6 A;;;;;;;;;3250610050354
+Hager TYMS616D KNX Secure Schalt-/Jalousieaktor 16/8fach, 16A, C-Last, für Jalousiesteuerung;HAG.TYMS616D;Hager;TYMS616D;;;1;stk;KNX-Schalt-/Jalousieaktor;;;TYMS616D;KNX;230 V AC;16 A;;;;;;;;;3250610050064
