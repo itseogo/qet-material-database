@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T17:11:33Z",
-  "commit": "d0e2e0d",
+  "database_updated": "2026-12-26T17:14:50Z",
+  "commit": "68e7b91",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "b147ac9d4125188c941c54d5688d133cb4635801eaac0a2eb3a2a531d272c6d4",
+  "all_sha256": "4c072fe19150d900431f0e8d6764f3d8442e0d8c4f4667a6770a82bc446e55ed",
   "manufacturers": [
     {
       "id": "abb",
@@ -41,7 +41,7 @@
       "name": "Adolf Thies GmbH & Co. KG",
       "file": "manufacturers/adolf_thies_gmbh_co_kg.csv",
       "items": 10,
-      "updated": "2026-12-26T17:11:33Z",
+      "updated": "2026-12-26T17:11:40Z",
       "sha256": "8d6b189f34a82f4fcc72d602467e95341e20546cf6c054e64b62767e698a05e0"
     },
     {
@@ -493,6 +493,14 @@
       "sha256": "6e19a5fc539727f8cb31c0eddd68ae713f63126b8b44824330d5f2cca22cad1b"
     },
     {
+      "id": "hoermann",
+      "name": "Hörmann",
+      "file": "manufacturers/hoermann.csv",
+      "items": 3,
+      "updated": "2026-12-26T17:14:50Z",
+      "sha256": "4ea48086c7f6a75911505aa74af34b5f05eaadf1a06851f199405165ab215006"
+    },
+    {
       "id": "icotek",
       "name": "icotek",
       "file": "manufacturers/icotek.csv",
@@ -627,6 +635,14 @@
       "items": 495,
       "updated": "2026-12-23T21:41:01Z",
       "sha256": "0c8a6833633b9000ad44b4538f273bb4e423c8da920bd8a5a32f8cbefa26b2ab"
+    },
+    {
+      "id": "lingg_janke",
+      "name": "Lingg & Janke",
+      "file": "manufacturers/lingg_janke.csv",
+      "items": 10,
+      "updated": "2026-12-26T17:14:50Z",
+      "sha256": "3ca541bd456960d323a2aeb31c453c0ffc415db25b20cd8d679632e9349e3132"
     },
     {
       "id": "lucom",
@@ -781,6 +797,14 @@
       "sha256": "71ecba0eb010bd18da8ec6e015a394819033c94ccdcade46de294ea7dc836456"
     },
     {
+      "id": "peaknx",
+      "name": "PEAKnx",
+      "file": "manufacturers/peaknx.csv",
+      "items": 10,
+      "updated": "2026-12-26T17:14:50Z",
+      "sha256": "01051618f25b6b021f3d259d15fb47a8bae2f42dd9e972ae72b50b41ccac2d9a"
+    },
+    {
       "id": "pepperl_fuchs",
       "name": "Pepperl+Fuchs",
       "file": "manufacturers/pepperl_fuchs.csv",
@@ -835,6 +859,14 @@
       "items": 8,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "644859e1fb276aa1c0105d2584688aa52f3189569ef8ec07ca80f365f026a51d"
+    },
+    {
+      "id": "proknx",
+      "name": "ProKNX",
+      "file": "manufacturers/proknx.csv",
+      "items": 3,
+      "updated": "2026-12-26T17:14:50Z",
+      "sha256": "a3a107b772caa9217a07695f717b0c4b5bf7fcd73690ef04481639548746e71e"
     },
     {
       "id": "puls",

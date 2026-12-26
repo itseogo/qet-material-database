@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 9,346 items, English default):**
+> **Direct download – complete database (all 9,372 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (153 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (157 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -201,7 +201,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/Terminals/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, beige/blue/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35), `MultiCard_und_THM_Markierer` (32: DEK/WS/ESG/SM/SF/TM-I MultiCard & THM MT30X/WO/EL/GEW thermal transfer printer markers) |
 | **Wieland** | [`Wieland_all.csv`](data-english/Terminals/Wieland/Wieland_all.csv) | `selos_WTPN_PushIn_Klemmen` (147: WTPN 1.5–6 push-in terminal blocks – feed-through, PE, multi-level, fuse, knife & cutting clamp, sensor, motor connection terminals, 0.5–76 A, 24–1000 V), `selos_WTN_Schraub_Klemmen` (203: WTN screw terminal blocks – feed-through, PE, multi-level, fuse, disconnect, plug-in & initiator terminals, 0.5–415 A), `Europa_Reihenklemmen` (74: Europa terminal strips 2–20-pole, 1.5 mm², 17.5–57 A, 400/500 V), `Sonderklemmen_WRTN_WST_WKIF_WAK` (55: WRTN high-current terminals 76–415 A, WST shield connection terminals, WKIF installation & neutral disconnect terminals, WAK serial terminals) |
 
-#### `data-english/KNX/` (295 items)
+#### `data-english/KNX/` (321 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/KNX/ABB/ABB_all.csv) | `KNX_i-bus_REG` (SV/S 30.640.5.1, IPS/S 3.1.1, SA/S 8.16.2.2, JRA/S 4.230.5.1, UD/S 4.210.2.1) |
@@ -209,10 +209,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **ESYLUX** | [`ESYLUX_all.csv`](data-english/KNX/ESYLUX/ESYLUX_all.csv) | `KNX_Praesenzmelder` (4: PD-C 360i KNX UP presence detectors) |
 | **Gira** | [`Gira_all.csv`](data-english/KNX/Gira/Gira_all.csv) | `KNX_Gira_REG` (212200/213000 power supplies, 216700 IP router, 502800/503800 actuators, 217400 dimmer), `KNX_Gira_Aktoren_Tastsensoren_Server` (30: OneKNX/Secure switch & blind actuators, push-button sensors 3/4, Gira X1/S1, presence detector Mini) |
 | **Hager** | [`Hager_all.csv`](data-english/KNX/Hager/Hager_all.csv) | `KNX_Hager_Aktoren_und_Melder` (31: TYAS/TXA/TRM switch & blind actuators, power supplies, TXC/TXD/TCC KNX presence detectors) |
+| **Hörmann** | [`Hoermann_all.csv`](data-english/KNX/Hoermann/Hoermann_all.csv) | `KNX_Gateway` (3: KNX-Gateway 4511630 for Series 4 HCP2 drives, UAP 1 HCP & HAP 1 HCP adapter boards) |
 | **Intesis** | [`Intesis_all.csv`](data-english/KNX/Intesis/Intesis_all.csv) | `KNX_Intesis_Gateways` (15: IN701KNX multiprotocol, INKNXMBM Modbus, INKNXMEB M-Bus & AC-to-KNX gateways for Daikin/Mitsubishi/Panasonic/Fujitsu) |
 | **Jung** | [`Jung_all.csv`](data-english/KNX/Jung/Jung_all.csv) | `KNX_Jung_REG` (20640 REG, IPS/IPR 300 SREG, 2308.16 REGHM, 2504 REGHE, 3904 REGHE), `KNX_Jung_Aktoren_und_Tastsensoren` (31: switch/blind actuators, F40/F50 push-button sensors, presence detectors) |
+| **Lingg & Janke** | [`Lingg_und_Janke_all.csv`](data-english/KNX/Lingg_und_Janke/Lingg_und_Janke_all.csv) | `KNX_Energiezaehler_und_Geraete` (10: EZ-EMU 3-phase direct 75 A & CT 1/5 A Standard/Superior KNX/Secure energy meters, eHZ KNX interface & REG dimmer) |
 | **MDT** | [`MDT_all.csv`](data-english/KNX/MDT/MDT_all.csv) | `KNX_MDT_REG_UP` (STV-0640.02, SCN-IP000.03, AKI/AKS, JAL, AKD, AKH, BE-08000.02, BE-GT2TW.02; extended with AKK Kompakt & AKI Industrie & AKS Standard switch actuators 2–24-way 10/16 A, STC/STR/STV bus power supplies 160–1280 mA, SCN-IP100.03 IP router, SCN-LK001.03 line coupler, SCN-SAFE.01 safety module, SCN-USBR.02 USB interface, AIO 0-10 V analog actuators; plus older series AMI/AMS-xx16.02 & AZI-xx16.01 with current/active-power measurement and SCN-LOG1.02 logic module) |
 | **MEAN WELL** | [`MEAN_WELL_all.csv`](data-english/KNX/MEAN_WELL/MEAN_WELL_all.csv) | `KNX_MEAN_WELL_REG_LED` (12: KNX-20E-640/40E-1280 power supplies, KAA-8R/4R4V actuators, KSI-01U USB, KSR-01IP IP router, KSC-01L line coupler, KDA-64 DALI gateway, LCM-40/60KN & PWM-60/120KN KNX LED drivers) |
+| **PEAKnx** | [`PEAKnx_all.csv`](data-english/KNX/PEAKnx/PEAKnx_all.csv) | `KNX_Touchpanels` (10: Controlmicro 8" 24 V/PoE, Controlmini 11.6", Control 16 15.6", Controlpro 18.5" KNX touch panels & flush/surface mounting boxes) |
+| **ProKNX** | [`ProKNX_all.csv`](data-english/KNX/ProKNX/ProKNX_all.csv) | `KNX_realKNX_Aragon` (3: realKNX Air server, Aragon Satellite PoE 55×55 mm KNX voice unit & pack-realKNX bundle) |
 | **Siemens** | [`Siemens_all.csv`](data-english/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02), `KNX_GAMMA_Aktoren_und_Gateways` (28: 5WG1 GAMMA instabus switch/blind/dimming actuators, power supplies & DALI gateway), `KNX_Displays_und_Systemgeraete` (23: Touch Control TC5, UP 588/13, UP 227/11, QMX3.P34/P74, RDG200KN/RDF800KN displays & thermostats, UP 258 presence detectors, UP 285/287 pushbuttons, UP 117, N 140/146/152/262/554) |
 | **Theben** | [`Theben_all.csv`](data-english/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec coupler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Weinzierl** | [`Weinzierl_all.csv`](data-english/KNX/Weinzierl/Weinzierl_all.csv) | `KNX_Weinzierl_Schnittstellen_und_Gateways` (17: IP Interface 731/732/740.2, IP Router 751/752, IP BAOS 777, LineMaster 762/762.1, LineCoupler 650, Modbus 716/886, ENO 626, KNX IO 510/511 & USB 332) |
@@ -438,7 +442,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 9.346 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 9.372 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -454,7 +458,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 153 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 157 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -657,7 +661,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/Klemmen/Weidmueller/Weidmueller_all.csv) | `A-Reihe_Durchgangsklemmen` (A2C/A3C/A4C 1.5–16, dunkelbeige/blau/PE), `AITB_Installationsetagenklemmen` (AITB 2.5), `A-Reihe_Mehrstockklemmen` (A2T/A3T 2.5), `A-Reihe_Trennklemmen` (ADT 2.5/4), `A-Reihe_Sicherungsklemmen` (AFS 4), `A-Reihe_Zubehoer` (AEP, ZQV, ZEW 35), `MultiCard_und_THM_Markierer` (32: DEK/WS/ESG/SM/SF/TM-I MultiCard & THM MT30X/WO/EL/GEW Thermotransfer-Druckermarkierer) |
 | **Wieland** | [`Wieland_all.csv`](data-german/Klemmen/Wieland/Wieland_all.csv) | `selos_WTPN_PushIn_Klemmen` (147: WTPN 1.5–6 Push-in-Reihenklemmen – Durchgangs-, Schutzleiter-, Mehrstock-, Sicherungs-, Messer- & Schneidklemm-, Sensor-, Motoranschlussklemmen, 0,5–76 A, 24–1000 V), `selos_WTN_Schraub_Klemmen` (203: WTN Schraub-Reihenklemmen – Durchgangs-, Schutzleiter-, Mehrstock-, Sicherungs-, Trenn-, Steck- & Initiatorklemmen, 0,5–415 A), `Europa_Reihenklemmen` (74: Europa-Reihenklemmen 2–20-polig, 1,5 mm², 17,5–57 A, 400/500 V), `Sonderklemmen_WRTN_WST_WKIF_WAK` (55: WRTN Hochstromklemmen 76–415 A, WST Schirmanschlussklemmen, WKIF Installations- & Neutralleiter-Trennklemmen, WAK Reihenklemmen) |
 
-#### `data-german/KNX/` (295 Artikel)
+#### `data-german/KNX/` (321 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/KNX/ABB/ABB_all.csv) | `KNX_i-bus_REG` (SV/S 30.640.5.1, IPS/S 3.1.1, SA/S 8.16.2.2, JRA/S 4.230.5.1, UD/S 4.210.2.1) |
@@ -665,10 +669,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **ESYLUX** | [`ESYLUX_all.csv`](data-german/KNX/ESYLUX/ESYLUX_all.csv) | `KNX_Praesenzmelder` (4: PD-C 360i KNX UP Präsenzmelder) |
 | **Gira** | [`Gira_all.csv`](data-german/KNX/Gira/Gira_all.csv) | `KNX_Gira_REG` (212200/213000 Spannungsversorgungen, 216700 IP-Router, 502800/503800 Aktoren, 217400 Dimmer), `KNX_Gira_Aktoren_Tastsensoren_Server` (30: OneKNX/Secure Schalt- & Jalousieaktoren, Tastsensoren 3/4, Gira X1/S1, Präsenzmelder Mini) |
 | **Hager** | [`Hager_all.csv`](data-german/KNX/Hager/Hager_all.csv) | `KNX_Hager_Aktoren_und_Melder` (31: TYAS/TXA/TRM Schalt- & Jalousieaktoren, Spannungsversorgungen, TXC/TXD/TCC KNX Präsenzmelder) |
+| **Hörmann** | [`Hoermann_all.csv`](data-german/KNX/Hoermann/Hoermann_all.csv) | `KNX_Gateway` (3: KNX-Gateway 4511630 für Serie-4-Antriebe HCP2, Universaladapterplatine UAP 1 HCP & Adapterplatine HAP 1 HCP) |
 | **Intesis** | [`Intesis_all.csv`](data-german/KNX/Intesis/Intesis_all.csv) | `KNX_Intesis_Gateways` (15: IN701KNX Multiprotokoll-, INKNXMBM Modbus-, INKNXMEB M-Bus- & Klima-KNX-Gateways für Daikin/Mitsubishi/Panasonic/Fujitsu) |
 | **Jung** | [`Jung_all.csv`](data-german/KNX/Jung/Jung_all.csv) | `KNX_Jung_REG` (20640 REG, IPS/IPR 300 SREG, 2308.16 REGHM, 2504 REGHE, 3904 REGHE), `KNX_Jung_Aktoren_und_Tastsensoren` (31: Schalt-/Jalousieaktoren, F40/F50 Tastsensoren, Präsenzmelder) |
+| **Lingg & Janke** | [`Lingg_und_Janke_all.csv`](data-german/KNX/Lingg_und_Janke/Lingg_und_Janke_all.csv) | `KNX_Energiezaehler_und_Geraete` (10: EZ-EMU 3-phasige Direkt- 75 A & Wandler- 1/5 A Standard/Superior KNX/Secure Energiezähler, eHZ KNX-Schnittstelle & REG-Dimmaktor) |
 | **MDT** | [`MDT_all.csv`](data-german/KNX/MDT/MDT_all.csv) | `KNX_MDT_REG_UP` (STV-0640.02, SCN-IP000.03, AKI/AKS, JAL, AKD, AKH, BE-08000.02, BE-GT2TW.02; erweitert um AKK Kompakt & AKI Industrie & AKS Standard Schaltaktoren 2–24-fach 10/16 A, STC/STR/STV Busspannungsversorgungen 160–1280 mA, SCN-IP100.03 IP-Router, SCN-LK001.03 Linienkoppler, SCN-SAFE.01 Sicherheitsmodul, SCN-USBR.02 USB-Interface, AIO 0-10 V Analogaktoren; dazu Alt-Serien AMI/AMS-xx16.02 & AZI-xx16.01 mit Strom-/Wirkleistungsmessung und SCN-LOG1.02 Logikmodul) |
 | **MEAN WELL** | [`MEAN_WELL_all.csv`](data-german/KNX/MEAN_WELL/MEAN_WELL_all.csv) | `KNX_MEAN_WELL_REG_LED` (12: KNX-20E-640/40E-1280 Busspannungsversorgungen, KAA-8R/4R4V Aktoren, KSI-01U USB, KSR-01IP IP-Router, KSC-01L Linienkoppler, KDA-64 DALI-Gateway, LCM-40/60KN & PWM-60/120KN KNX-LED-Treiber) |
+| **PEAKnx** | [`PEAKnx_all.csv`](data-german/KNX/PEAKnx/PEAKnx_all.csv) | `KNX_Touchpanels` (10: Controlmicro 8" 24 V/PoE, Controlmini 11,6", Control 16 15,6", Controlpro 18,5" KNX-Touchpanels sowie Unterputz-/Aufputzzubehör) |
+| **ProKNX** | [`ProKNX_all.csv`](data-german/KNX/ProKNX/ProKNX_all.csv) | `KNX_realKNX_Aragon` (3: realKNX Air Server, Aragon Satellite PoE 55×55 mm KNX-Sprachsteuerung & pack-realKNX Komplettpaket) |
 | **Siemens** | [`Siemens_all.csv`](data-german/KNX/Siemens/Siemens_all.csv) | `KNX_GAMMA_REG` (N 125/22, N 148/23, N 512/12, N 523/02, N 562/02), `KNX_GAMMA_Aktoren_und_Gateways` (28: 5WG1 GAMMA instabus Schalt-/Jalousie-/Dimmaktoren, Spannungsversorgungen & DALI-Gateway), `KNX_Displays_und_Systemgeraete` (23: Touch Control TC5, UP 588/13, UP 227/11, QMX3.P34/P74, RDG200KN/RDF800KN Displays & Raumthermostate, UP 258 Präsenzmelder, UP 285/287 Taster, UP 117, N 140/146/152/262/554) |
 | **Theben** | [`Theben_all.csv`](data-german/KNX/Theben/Theben_all.csv) | `KNX_MIX2_FIX1` (PS 640 mA T, Sec Koppler, RMG/RME, JMG/JME, DMG, HMG, RM 8 T, thePrema/theRonda P360, TA 4.1, Meteodata 140 S) |
 | **Weinzierl** | [`Weinzierl_all.csv`](data-german/KNX/Weinzierl/Weinzierl_all.csv) | `KNX_Weinzierl_Schnittstellen_und_Gateways` (17: IP Interface 731/732/740.2, IP Router 751/752, IP BAOS 777, LineMaster 762/762.1, LineCoupler 650, Modbus 716/886, ENO 626, KNX IO 510/511 & USB 332) |
