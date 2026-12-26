@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T03:29:11Z",
-  "commit": "2ba063d",
+  "database_updated": "2026-12-26T03:29:27Z",
+  "commit": "3a278db",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "cbca2fe15eaefd0803519b9328860c448867ff000f2d3b94f68c6a406313ba6a",
+  "all_sha256": "b39f2e014db3aa8d72932d384f13f2fb82f107a1b3af11e536c3a327186d7763",
   "manufacturers": [
     {
       "id": "abb",
@@ -121,7 +121,7 @@
       "name": "Corning",
       "file": "manufacturers/corning.csv",
       "items": 5,
-      "updated": "2026-12-26T03:29:11Z",
+      "updated": "2026-12-26T03:29:27Z",
       "sha256": "30f4b42993ebca9bc8cb26b3f1bac9c39b64067264454952b849345204280aaa"
     },
     {
@@ -145,7 +145,7 @@
       "name": "DIGITUS",
       "file": "manufacturers/digitus.csv",
       "items": 22,
-      "updated": "2026-12-26T03:29:11Z",
+      "updated": "2026-12-26T03:29:27Z",
       "sha256": "3beb342f755d1d8e28ba6ed7977e157adb0868a209ba5852164dc496b831ae6a"
     },
     {
@@ -169,7 +169,7 @@
       "name": "Draka",
       "file": "manufacturers/draka.csv",
       "items": 27,
-      "updated": "2026-12-26T03:29:11Z",
+      "updated": "2026-12-26T03:29:27Z",
       "sha256": "f3bfc636c58e8d3c16040c6b2315acd11afa250fdb27c43dbf9366a8995ed48c"
     },
     {
@@ -185,7 +185,7 @@
       "name": "Easylan",
       "file": "manufacturers/easylan.csv",
       "items": 8,
-      "updated": "2026-12-26T03:29:11Z",
+      "updated": "2026-12-26T03:29:27Z",
       "sha256": "cf5add98cdb0a6f5aad822bced46c7b2f4cc184b4d4e0076432ce50e76dc77c6"
     },
     {
@@ -201,7 +201,7 @@
       "name": "EFB-Elektronik",
       "file": "manufacturers/efb_elektronik.csv",
       "items": 3,
-      "updated": "2026-12-26T03:29:11Z",
+      "updated": "2026-12-26T03:29:27Z",
       "sha256": "7ca4e07557c294a68a4661d286defcf132a04fdc1e12cb67f00dc1c180c4cca2"
     },
     {
@@ -273,7 +273,7 @@
       "name": "Faber Kabel",
       "file": "manufacturers/faber_kabel.csv",
       "items": 177,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T03:29:27Z",
       "sha256": "c26fb49e35bdc60c10744df1b753b3421fa15b3f31d1c6d292ee66f55f12ffa9"
     },
     {
@@ -449,7 +449,7 @@
       "name": "KERPEN DATACOM",
       "file": "manufacturers/kerpen_datacom.csv",
       "items": 3,
-      "updated": "2026-12-26T03:29:11Z",
+      "updated": "2026-12-26T03:29:27Z",
       "sha256": "0541b682766788d75e6229f35dae695ee6a1dd96b98e281011551c402bfbeb9f"
     },
     {
@@ -473,7 +473,7 @@
       "name": "Lapp",
       "file": "manufacturers/lapp.csv",
       "items": 229,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T03:29:27Z",
       "sha256": "83937246efece5f920cac780bf6d47a624ae6ec252111f59ebc9e75c23a9b434"
     },
     {
@@ -672,9 +672,9 @@
       "id": "rittal",
       "name": "Rittal",
       "file": "manufacturers/rittal.csv",
-      "items": 97,
+      "items": 346,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "95a6bcf737991abca7d1468ceeee4ae299ae2a54dc06c9d567a0e655937e7059"
+      "sha256": "2eae9b7f1e316215a8757d1071ebb8ae6ded8ca7f5eeb2c3f553aa2e728a5ab4"
     },
     {
       "id": "rutenbeck",
@@ -738,7 +738,7 @@
       "file": "manufacturers/siemens.csv",
       "items": 980,
       "updated": "2026-12-24T05:35:11Z",
-      "sha256": "6c8c3bb53a3e76d1ceb3133316048b99b18caac10ddd4c416535090b57c0a4c5"
+      "sha256": "6cc8746db2bf1529a51f696d8521dbbe27e19962591883094b03ee700c3dc72b"
     },
     {
       "id": "sma",
@@ -850,7 +850,7 @@
       "file": "manufacturers/wago.csv",
       "items": 1155,
       "updated": "2026-12-24T02:30:23Z",
-      "sha256": "8164e533aaebe311e5a409cd1084648b3ce7b4487bba9acc7afa01009c12ef30"
+      "sha256": "36d631f0e1de4343ad2005d3233c8dc31933626ff41271abbc8d7f00e737d27c"
     },
     {
       "id": "walther_werke",
