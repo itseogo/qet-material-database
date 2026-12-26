@@ -414,6 +414,8 @@ FUNCTION_TO_EN: dict[str, str] = {
     "Energieverteiler": "Power distributor",
     "Multimediaverteiler": "Multimedia distribution board",
     "Kleinverteiler Hohlwand": "Hollow-wall distribution board",
+    "Isolierstoffgehäuse": "Insulated plastic enclosure",
+    "Zubehör Gehäuse": "Enclosure accessory",
 }
 
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions

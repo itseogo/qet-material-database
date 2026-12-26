@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T04:09:37Z",
-  "commit": "f6c71a3",
+  "database_updated": "2026-12-26T04:10:00Z",
+  "commit": "24403ef",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "b62da195572e216e26220b33cf9cd154baafa60d9a5371852c0fcff27a53b7e4",
+  "all_sha256": "f40cc07a310ff1385521a4ba199559793d382f8b9273125983c43e3af5b698c7",
   "manufacturers": [
     {
       "id": "abb",
@@ -224,9 +224,9 @@
       "id": "eaton",
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
-      "items": 157,
+      "items": 204,
       "updated": "2026-12-26T00:03:20Z",
-      "sha256": "8f8bf3ed60cec2a9e3d6ddb8f3d15393ef50964ee15febb95778dfea2f9d0a35"
+      "sha256": "8cb128c1acd9dd46bdd55ae31444687aa06f6eff1489688285cb26d848804e18"
     },
     {
       "id": "efb_elektronik",
@@ -424,9 +424,9 @@
       "id": "hensel",
       "name": "Hensel",
       "file": "manufacturers_de/hensel.csv",
-      "items": 10,
+      "items": 52,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "bd8a46ff6e95091e407ed6c11fd69f5635b81f24ccf6621ac9c288c7c1727579"
+      "sha256": "5ece211052cac0427d8fb6d96b4055b92632b9ca002eaccbe9a5ab60bcdeb95f"
     },
     {
       "id": "huawei",
@@ -705,7 +705,7 @@
       "name": "Philips",
       "file": "manufacturers_de/philips.csv",
       "items": 28,
-      "updated": "2026-12-26T04:09:37Z",
+      "updated": "2026-12-26T04:10:00Z",
       "sha256": "68d83d72dbcdd0089377718ee4bf320d612c2fa698f1078585bfd33f4424214b"
     },
     {
@@ -801,7 +801,7 @@
       "name": "Schuch",
       "file": "manufacturers_de/schuch.csv",
       "items": 14,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T04:10:00Z",
       "sha256": "6a2c22af868853fcd914888dce3d793e39ce1f1321a31faa8408d4a3855db86e"
     },
     {
@@ -881,7 +881,7 @@
       "name": "Steinel",
       "file": "manufacturers_de/steinel.csv",
       "items": 22,
-      "updated": "2026-12-26T04:09:37Z",
+      "updated": "2026-12-26T04:10:00Z",
       "sha256": "102b96a896169ee5b53d5e39bc43871389b2ec01eefdbf1c37fc061a2098761a"
     },
     {
