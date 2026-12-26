@@ -1234,9 +1234,9 @@ ABB AF09ZB-30-01-21 – Schütz, 4 kW, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBL136061
 ABB OT800U03 – Switch-disconnector 3-pole 800 A, without Gr;ABB.1SCA105635R1001;ABB;1SCA105635R1001;;;1;pcs;Schaltgerät / Relais / Schütz;;;OT800U03;Relays, contactors;;800 A;;;;;;;;;6417019395586
 ABB AF116-30-11-12 – Schütz, 55 kW, 48-130 V 50/60 Hz / DC, K;ABB.1SFL427001R1211;ABB;1SFL427001R1211;;;1;pcs;Schaltgerät / Relais / Schütz;;;AF116-30-11-12;Relays, contactors;130 V;;;;;;;;;;7320500476369
 ABB CT-MFC.21 – Time relay, multifunktional 2We, 12-240V;ABB.1SVR508020R1100;ABB;1SVR508020R1100;;;1;pcs;Schaltgerät / Relais / Schütz;;;CT-MFC.21;Relays, contactors;240V;;;;;;;;;;4013614534324
-ABB BBC-XR-500 – SlimLine XRG Phasenschienenabd. H=500mm;ABB.NHP 407062R0001;ABB;NHP 407062R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;BBC-XR-500;Relays, contactors;;;;;;;;;;;7025840006350
-ABB BBC-XR-1000 – SlimLine XRG Phasenschienenabd. H=1000mm;ABB.NHP 407062R0002;ABB;NHP 407062R0002;;;1;pcs;Schaltgerät / Relais / Schütz;;;BBC-XR-1000;Relays, contactors;;;;;;;;;;;7025840006367
-ABB BBC-XR-1500 – SlimLine XRG Phasenschienenabd. H=1500mm;ABB.NHP 407062R0003;ABB;NHP 407062R0003;;;1;pcs;Schaltgerät / Relais / Schütz;;;BBC-XR-1500;Relays, contactors;;;;;;;;;;;7025840006374
+ABB BBC-XR-500 – SlimLine XRG Phasenschienenabd. H=500mm;ABB.NHP 407062R0001;ABB;NHP 407062R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;BBC-XR-500;Relays, contactors;;;;;;500;;;;;7025840006350
+ABB BBC-XR-1000 – SlimLine XRG Phasenschienenabd. H=1000mm;ABB.NHP 407062R0002;ABB;NHP 407062R0002;;;1;pcs;Schaltgerät / Relais / Schütz;;;BBC-XR-1000;Relays, contactors;;;;;;1000;;;;;7025840006367
+ABB BBC-XR-1500 – SlimLine XRG Phasenschienenabd. H=1500mm;ABB.NHP 407062R0003;ABB;NHP 407062R0003;;;1;pcs;Schaltgerät / Relais / Schütz;;;BBC-XR-1500;Relays, contactors;;;;;;1500;;;;;7025840006374
 ABB ESB25-30N-01 – Installation contactor 25A, 3NO/0NC, 24 V AC/;ABB.1SAE231111R0130;ABB;1SAE231111R0130;;;1;pcs;Schaltgerät / Relais / Schütz;;;ESB25-30N-01;Relays, contactors;24 V AC;25A;;;;;;;;;4013614517655
 ABB ASKI ProfiC Load/Ene – ASKI Controller for Energie- and Lastman;ABB.1SDA127046R1;ABB;1SDA127046R1;;;1;pcs;Schaltgerät / Relais / Schütz;;;ASKI ProfiC Load/Ene;Relays, contactors;;;;;;;;;;;8056221285636
 ABB ASKI EnergyC LMM PV- – Energieleittechnik- Controller;ABB.1SDA127093R1;ABB;1SDA127093R1;;;1;pcs;Schaltgerät / Relais / Schütz;;;ASKI EnergyC LMM PV-;Relays, contactors;;;;;;;;;;;8056221286107
@@ -3385,7 +3385,7 @@ ABB LS35M91B11 – Standard-position switch metal-Gehäus;ABB.1SBV013791R1211;AB
 ABB MP0DAE4 – Löschglied for Schützspulen, Varistor 24;ABB.1SAL100536R9906;ABB;1SAL100536R9906;;;1;pcs;Schaltgerät / Relais / Schütz;;;MP0DAE4;Relays, contactors;;;;;;;;;;;4013614550546
 ABB ZLT190 – Hauptkontaktsatz, 4-pole, for AF190 Sch;ABB.1SFN164804R1000;ABB;1SFN164804R1000;;;1;pcs;Schaltgerät / Relais / Schütz;;;ZLT190;Relays, contactors;;;;;;;;;;;7320500515709
 ABB MS132-20KT – Transformatorschutzschalter MS132 with Pu;ABB.1SAM340010R1013;ABB;1SAM340010R1013;;;1;pcs;Schaltgerät / Relais / Schütz;;;MS132-20KT;Relays, contactors;;;;;;;;;;;4013614535239
-ABB INS-E3-5 – Energiemess-module 5A, 1 mod., 1% Genauigkei;ABB.2CMA268055R1000;ABB;2CMA268055R1000;;;1;pcs;Schaltgerät / Relais / Schütz;;;INS-E3-5;Relays, contactors;;5A;;;;;;;;;8012542680550
+ABB INS-E3-5 – Energiemess-module 5A, 1 mod., 1% Genauigkei;ABB.2CMA268055R1000;ABB;2CMA268055R1000;;;1;pcs;Schaltgerät / Relais / Schütz;;;INS-E3-5;Relays, contactors;;5A;;;18;;;;;;8012542680550
 ABB MC2CB00ATWED-RAIL – Kleinschütz, 4-pole, 2NO+2NC, 33 V DC, Sc;ABB.1SAL102111R9912;ABB;1SAL102111R9912;;;1;pcs;Schaltgerät / Relais / Schütz;;;MC2CB00ATWED-RAIL;Relays, contactors;33 V DC;;;;;;;;;;4013614548291
 ABB LS20M12B11-U01 – position switch metal-enclosure IP67 St;ABB.1SBV015512R2601;ABB;1SBV015512R2601;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS20M12B11-U01;Relays, contactors;;;;;;;;;;;3471522637079
 ABB MP0CAE3 – Löschglied for Schützspulen, Diode 6-250;ABB.1SAL100546R9906;ABB;1SAL100546R9906;;;1;pcs;Schaltgerät / Relais / Schütz;;;MP0CAE3;Relays, contactors;;;;;;;;;;;4013614550539
@@ -5322,7 +5322,7 @@ ABB OHYS3AH – Selektorgriff I-0/ON-OFF red-yellow Wellen;ABB.1SCA105325R1001;A
 ABB E211-16-10 – switch 16 A, 1 NO, 250 V AC;ABB.2CCA703000R0001;ABB;2CCA703000R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;E211-16-10;Relays, contactors;250 V AC;16 A;;;;;;;;;7612270938575
 ABB E215-16-11B – Taster Grau 16 A, 1 NO, 1 NC,;ABB.2CCA703150R0001;ABB;2CCA703150R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;E215-16-11B;Relays, contactors;;16 A;;;;;;;;;7612270938810
 ABB E210-ASV9 – Abschliessvorrichtung for 9 mm Geräte;ABB.2CCA703648R0001;ABB;2CCA703648R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;E210-ASV9;Relays, contactors;;;;;;;;;;;7612271404215
-ABB E210-DH – Empty enclosure, 9 mm width 9 mm width;ABB.2CCA703480R0001;ABB;2CCA703480R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;E210-DH;Relays, contactors;;;;;;;;;;;7612271404208
+ABB E210-DH – Empty enclosure, 9 mm width 9 mm width;ABB.2CCA703480R0001;ABB;2CCA703480R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;E210-DH;Relays, contactors;;;;;9;;;;;;7612271404208
 ABB E211-16-20 – switch 16 A 2NO 250 V AC/400 V AC;ABB.2CCA703005R0001;ABB;2CCA703005R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;E211-16-20;Relays, contactors;250 V AC;16 A;;;;;;;;;7612270938582
 ABB E211-16-30 – switch 16 A 3NO 250 V AC/400 V AC;ABB.2CCA703010R0001;ABB;2CCA703010R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;E211-16-30;Relays, contactors;250 V AC;16 A;;;;;;;;;7612270938599
 ABB E211-16-40 – switch 16 A 4NO 250 V AC/400 V AC;ABB.2CCA703015R0001;ABB;2CCA703015R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;E211-16-40;Relays, contactors;250 V AC;16 A;;;;;;;;;7612270938605
@@ -5912,7 +5912,7 @@ ABB TAL16-30-10 17-32V D – Schütz, 7,5 kW, 17-32 V DC, with Bahnzula;ABB.1SBL
 ABB OXP6X500 – Welle Länge 500 mm Wellen- 6 mm for Pis;ABB.1SCA109416R1001;ABB;1SCA109416R1001;;;1;pcs;Schaltgerät / Relais / Schütz;;;OXP6X500;Relays, contactors;;;;;;;;;;;6417019426068
 ABB OHBS11 – selector handle black 57,5 mm Direktmontag;ABB.1SCA109092R1001;ABB;1SCA109092R1001;;;1;pcs;Schaltgerät / Relais / Schütz;;;OHBS11;Relays, contactors;;;;;;;;;;;6417019424699
 ABB OHB45L6 – Pistolengriff black 45 mm Wellen- 6 m;ABB.1SCA109848R1001;ABB;1SCA109848R1001;;;1;pcs;Schaltgerät / Relais / Schütz;;;OHB45L6;Relays, contactors;;;;;;;;;;;6417019431437
-ABB SM-XLPD0-FS – Side module for XLPD0-FS-E18-3P width 9;ABB.1SEP622389R0001;ABB;1SEP622389R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;SM-XLPD0-FS;Relays, contactors;;;;;;;;;;;6417019809366
+ABB SM-XLPD0-FS – Side module for XLPD0-FS-E18-3P width 9;ABB.1SEP622389R0001;ABB;1SEP622389R0001;;;1;pcs;Schaltgerät / Relais / Schütz;;;SM-XLPD0-FS;Relays, contactors;;;;;9;;;;;;6417019809366
 ABB TF65-53 – Thermisches Überlastrelais, 44-53 A, Aus;ABB.1SAZ811201R1005;ABB;1SAZ811201R1005;;;1;pcs;Schaltgerät / Relais / Schütz;;;TF65-53;Relays, contactors;;53 A;;;;;;;;;4013614482953
 ABB AF370-30-00-13 – Schütz, 200 kW, 100-250 V 50/60 Hz / DC;ABB.1SFL607002R1300;ABB;1SFL607002R1300;;;1;pcs;Schaltgerät / Relais / Schütz;;;AF370-30-00-13;Relays, contactors;250 V;;;;;;;;;;7320500481882
 ABB OTM630E3CM230C – Change-over switch with Motor 3-pole 630 A,;ABB.1SCA103567R1001;ABB;1SCA103567R1001;;;1;pcs;Schaltgerät / Relais / Schütz;;;OTM630E3CM230C;Relays, contactors;;630 A;;;;;;;;;6417019525280

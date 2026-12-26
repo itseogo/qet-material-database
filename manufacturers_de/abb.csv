@@ -78,7 +78,7 @@ ABB SZ-KLB16 – N-/PE-Klemme 4x16qmm 12x10qmm,nicht isol;ABB.GJI2320072R0017;AB
 ABB SZ-KLB24 – N-/PE-Klemme 4x16qmm 20x10qmm,nicht isol;ABB.GJI2320073R0016;ABB;GJI2320073R0016;;;1;stk;Reihenklemme / Anschlussklemme;;;SZ-KLB24;Klemmen;;;;;;;;;;;4012233595501
 ABB PS2/48/16HA – Phasenschiene 2-phasig, 48 Pins, 16mm2;ABB.2CDL220012R1648;ABB;2CDL220012R1648;;;1;stk;Reihenklemme / Anschlussklemme;;;PS2/48/16HA;Klemmen;;;;;;;;;;;4016779584630
 ABB CP-S.1 24/10.0 – Netzteil In:100-240VAC/90-250VDC Out:DC;ABB.1SVR320661R1000;ABB;1SVR320661R1000;;;1;stk;Reihenklemme / Anschlussklemme;;;CP-S.1 24/10.0;Klemmen;240VAC;;;;;;;;;;4013614561115
-ABB PSX1/8N – Phasenschiene FlexLine 1P+N, 8Pins, 4 TE;ABB.2CDL210180R1008;ABB;2CDL210180R1008;;;1;stk;Reihenklemme / Anschlussklemme;;;PSX1/8N;Klemmen;;;;;;;;;;;4053546053913
+ABB PSX1/8N – Phasenschiene FlexLine 1P+N, 8Pins, 4 TE;ABB.2CDL210180R1008;ABB;2CDL210180R1008;;;1;stk;Reihenklemme / Anschlussklemme;;;PSX1/8N;Klemmen;;;;;72;;;;;;4053546053913
 ABB PSX1/12N – Phasenschiene FlexLine 1P+N, 12Pins, 6 T;ABB.2CDL210180R1012;ABB;2CDL210180R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PSX1/12N;Klemmen;;;;;;;;;;;4053546053890
 ABB PSX3/16N – Phasenschiene FlexLine 3P+N, 16Pins, 8 T;ABB.2CDL230180R1016;ABB;2CDL230180R1016;;;1;stk;Reihenklemme / Anschlussklemme;;;PSX3/16N;Klemmen;;;;;;;;;;;4053546053852
 ABB SZ-N11/3C – Neutralleiterklemme 11x16qmm,einseit.ges;ABB.GHV0360876R0012;ABB;GHV0360876R0012;;;1;stk;Reihenklemme / Anschlussklemme;;;SZ-N11/3C;Klemmen;;;;;;;;;;;4016779570961
@@ -151,23 +151,23 @@ ABB AS4I – Anschlussklemme 6 ... 35 mm2, Gabel;ABB.GHV0360501R0005;ABB;GHV0360
 ABB PS1/2 – Phasenschiene 1-phasig, 2 Pins, 10 mm2 P;ABB.2CDL210001R1002;ABB;2CDL210001R1002;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/2;Klemmen;;;;;;;;;;;4016779463003
 ABB PS1/6 – Phasenschiene 1-phasig, 6 Pins, 10 mm2 P;ABB.2CDL210001R1006;ABB;2CDL210001R1006;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/6;Klemmen;;;;;;;;;;;4016779463102
 ABB PS1/9 – Phasenschiene 1-phasig, 9 Pins, 10 mm2 P;ABB.2CDL210001R1009;ABB;2CDL210001R1009;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/9;Klemmen;;;;;;;;;;;4016779463201
-ABB PS1/12 – Phasenschiene 1-phasig, 12 Pins, 12 TE,;ABB.2CDL210001R1012;ABB;2CDL210001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/12;Klemmen;;;;;;;;;;;4016779463300
-ABB PS3/6 – Phasenschiene 3-phasig, 6 Pins, 6 TE, 10;ABB.2CDL231001R1006;ABB;2CDL231001R1006;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/6;Klemmen;;;;;;;;;;;4016779463409
-ABB PS3/9 – Phasenschiene 3-phasig, 9 Pins, 9 TE, 10;ABB.2CDL231001R1009;ABB;2CDL231001R1009;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/9;Klemmen;;;;;;;;;;;4016779463508
-ABB PS3/12 – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL231001R1012;ABB;2CDL231001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12;Klemmen;;;;;;;;;;;4016779463607
-ABB PS3/12FI – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL231002R1012;ABB;2CDL231002R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12FI;Klemmen;;;;;;;;;;;4016779463706
+ABB PS1/12 – Phasenschiene 1-phasig, 12 Pins, 12 TE,;ABB.2CDL210001R1012;ABB;2CDL210001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/12;Klemmen;;;;;216;;;;;;4016779463300
+ABB PS3/6 – Phasenschiene 3-phasig, 6 Pins, 6 TE, 10;ABB.2CDL231001R1006;ABB;2CDL231001R1006;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/6;Klemmen;;;;;108;;;;;;4016779463409
+ABB PS3/9 – Phasenschiene 3-phasig, 9 Pins, 9 TE, 10;ABB.2CDL231001R1009;ABB;2CDL231001R1009;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/9;Klemmen;;;;;162;;;;;;4016779463508
+ABB PS3/12 – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL231001R1012;ABB;2CDL231001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12;Klemmen;;;;;216;;;;;;4016779463607
+ABB PS3/12FI – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL231002R1012;ABB;2CDL231002R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12FI;Klemmen;;;;;216;;;;;;4016779463706
 ABB SZ-N6/3C – Neutralleiterklemme 6x16qmm,einseit.gesc;ABB.GHV0360876R0011;ABB;GHV0360876R0011;;;1;stk;Reihenklemme / Anschlussklemme;;;SZ-N6/3C;Klemmen;;;;;;;;;;;4016779570954
-ABB PS3/60 – Phasenschiene 3-phasig, 60Pins, 60TE, 10;ABB.2CDL230001R1060;ABB;2CDL230001R1060;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/60;Klemmen;;;;;;;;;;;4016779514699
+ABB PS3/60 – Phasenschiene 3-phasig, 60Pins, 60TE, 10;ABB.2CDL230001R1060;ABB;2CDL230001R1060;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/60;Klemmen;;;;;1080;;;;;;4016779514699
 ABB PS-END – Endkappe für Phasenschiene PS2 und PS3;ABB.2CDL200001R0001;ABB;2CDL200001R0001;;;1;stk;Reihenklemme / Anschlussklemme;;;PS-END;Klemmen;;;;;;;;;;;4016779514729
 ABB PS1/60/16 – Phasenschiene 1-phasig, 60 Pins, 16 mm2;ABB.2CDL210001R1660;ABB;2CDL210001R1660;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/60/16;Klemmen;;;;;;;;;;;4016779516655
 ABB PS1/57NA – Phasenschiene 1-phasig, 57 Pins, 10 mm2,;ABB.2CDL210011R1057;ABB;2CDL210011R1057;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/57NA;Klemmen;;;;;;;;;;;4016779579728
 ABB PS-END1 – Endkappe für Phasenschiene PS4;ABB.2CDL200001R0002;ABB;2CDL200001R0002;;;1;stk;Reihenklemme / Anschlussklemme;;;PS-END1;Klemmen;;;;;;;;;;;4016779570114
 ABB PS4/12 – Phasenschiene 4Ph., 12 Pins, 10mm2 Phase;ABB.2CDL240101R1012;ABB;2CDL240101R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/12;Klemmen;;;;;;;;;;;4016779656054
 ABB PS3/60/16 – Phasenschiene 3-phasig, 60 Pins, 16mm2 P;ABB.2CDL230001R1660;ABB;2CDL230001R1660;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/60/16;Klemmen;;;;;;;;;;;4016779514705
-ABB PS3/12 – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL230001R1012;ABB;2CDL230001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12;Klemmen;;;;;;;;;;;4016779576116
+ABB PS3/12 – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL230001R1012;ABB;2CDL230001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12;Klemmen;;;;;216;;;;;;4016779576116
 ABB PS3/39H – Phasenschiene 3-phasig, 39 Pins, 10mm2,;ABB.2CDL230001R1039;ABB;2CDL230001R1039;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/39H;Klemmen;;;;;;;;;;;4016779556590
 ABB PS1/38H – Phasenschiene 1-phasig, 38 Pins, 10 mm2,;ABB.2CDL210001R1038;ABB;2CDL210001R1038;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/38H;Klemmen;;;;;;;;;;;4016779586139
-ABB PS3/12FI – Phasenschiene 3-phasig, 12Pins, 12TE, 10;ABB.2CDL230002R1012;ABB;2CDL230002R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12FI;Klemmen;;;;;;;;;;;4016779571074
+ABB PS3/12FI – Phasenschiene 3-phasig, 12Pins, 12TE, 10;ABB.2CDL230002R1012;ABB;2CDL230002R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12FI;Klemmen;;;;;216;;;;;;4016779571074
 ABB PS2/48H – Phasenschiene 2-phasig, 48 Pins, 10mm2,;ABB.2CDL220001R1048;ABB;2CDL220001R1048;;;1;stk;Reihenklemme / Anschlussklemme;;;PS2/48H;Klemmen;;;;;;;;;;;4016779556538
 ABB PS1/60 – Phasenschiene 1-phasig, 60 Pins, 10 mm2;ABB.2CDL210001R1060;ABB;2CDL210001R1060;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/60;Klemmen;;;;;;;;;;;4016779514668
 ABB PS4/48/16NHA – Phasenschiene 4Ph., 48 Pins, 16mm2, Phas;ABB.2CDL240114R1648;ABB;2CDL240114R1648;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/48/16NHA;Klemmen;;;;;;;;;;;4016779656160
@@ -177,7 +177,7 @@ ABB CP-E 24/1.25 – Netzteil In:100-240VAC Out: 24VDC/1.25A;ABB.1SVR427031R0000
 ABB CP-E 24/2.5 – Netzteil In:100-240VAC Out: 24VDC/2.5A;ABB.1SVR427032R0000;ABB;1SVR427032R0000;;;1;stk;Reihenklemme / Anschlussklemme;;;CP-E 24/2.5;Klemmen;240VAC;2.5A;;;;;;;;;4016779656887
 ABB PS3/18/16BP – Phasenschiene 3-phasig, 18 Pins, 16 mm2;ABB.2CDL230489R1618;ABB;2CDL230489R1618;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/18/16BP;Klemmen;;;;;;;;;;;4016779645041
 ABB PS3/6/16BP – Phasenschiene 3-phasig, 6 Pins, 16mm2 Ph;ABB.2CDL230489R1606;ABB;2CDL230489R1606;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/6/16BP;Klemmen;;;;;;;;;;;4016779645027
-ABB PS4/12NA – Phasenschiene 3-phasig+N, 12 Pins, 12TE,;ABB.2CDL240213R1012;ABB;2CDL240213R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/12NA;Klemmen;;;;;;;;;;;4016779656139
+ABB PS4/12NA – Phasenschiene 3-phasig+N, 12 Pins, 12TE,;ABB.2CDL240213R1012;ABB;2CDL240213R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/12NA;Klemmen;;;;;216;;;;;;4016779656139
 ABB PS4/58N – Phasenschiene 4Ph., 58 Pins, 10mm2 Phase;ABB.2CDL240101R1058;ABB;2CDL240101R1058;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/58N;Klemmen;;;;;;;;;;;4016779656146
 ABB PS4/60 – Phasenschiene 4Ph., 60 Pins, 10mm2 Phase;ABB.2CDL240101R1060;ABB;2CDL240101R1060;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/60;Klemmen;;;;;;;;;;;4016779656085
 ABB CP-D 24/0.42 – Netzteil, Eingang: 100 ... 240 V AC Ausg;ABB.1SVR427041R0000;ABB;1SVR427041R0000;;;1;stk;Reihenklemme / Anschlussklemme;;;CP-D 24/0.42;Klemmen;240 V AC;;;;;;;;;;4016779661164
@@ -2001,9 +2001,9 @@ ABB AF09ZB-30-01-21 – Schütz, 4 kW, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBL136061
 ABB OT800U03 – Lasttrennschalter 3-polig 800 A, ohne Gr;ABB.1SCA105635R1001;ABB;1SCA105635R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT800U03;Relais, Schütze;;800 A;;;;;;;;;6417019395586
 ABB AF116-30-11-12 – Schütz, 55 kW, 48-130 V 50/60 Hz / DC, K;ABB.1SFL427001R1211;ABB;1SFL427001R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116-30-11-12;Relais, Schütze;130 V;;;;;;;;;;7320500476369
 ABB CT-MFC.21 – Zeitrelais, multifunktional 2We, 12-240V;ABB.1SVR508020R1100;ABB;1SVR508020R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MFC.21;Relais, Schütze;240V;;;;;;;;;;4013614534324
-ABB BBC-XR-500 – SlimLine XRG Phasenschienenabd. H=500mm;ABB.NHP 407062R0001;ABB;NHP 407062R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;BBC-XR-500;Relais, Schütze;;;;;;;;;;;7025840006350
-ABB BBC-XR-1000 – SlimLine XRG Phasenschienenabd. H=1000mm;ABB.NHP 407062R0002;ABB;NHP 407062R0002;;;1;stk;Schaltgerät / Relais / Schütz;;;BBC-XR-1000;Relais, Schütze;;;;;;;;;;;7025840006367
-ABB BBC-XR-1500 – SlimLine XRG Phasenschienenabd. H=1500mm;ABB.NHP 407062R0003;ABB;NHP 407062R0003;;;1;stk;Schaltgerät / Relais / Schütz;;;BBC-XR-1500;Relais, Schütze;;;;;;;;;;;7025840006374
+ABB BBC-XR-500 – SlimLine XRG Phasenschienenabd. H=500mm;ABB.NHP 407062R0001;ABB;NHP 407062R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;BBC-XR-500;Relais, Schütze;;;;;;500;;;;;7025840006350
+ABB BBC-XR-1000 – SlimLine XRG Phasenschienenabd. H=1000mm;ABB.NHP 407062R0002;ABB;NHP 407062R0002;;;1;stk;Schaltgerät / Relais / Schütz;;;BBC-XR-1000;Relais, Schütze;;;;;;1000;;;;;7025840006367
+ABB BBC-XR-1500 – SlimLine XRG Phasenschienenabd. H=1500mm;ABB.NHP 407062R0003;ABB;NHP 407062R0003;;;1;stk;Schaltgerät / Relais / Schütz;;;BBC-XR-1500;Relais, Schütze;;;;;;1500;;;;;7025840006374
 ABB ESB25-30N-01 – Installationsschütz 25A, 3S/0Ö, 24 V AC/;ABB.1SAE231111R0130;ABB;1SAE231111R0130;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB25-30N-01;Relais, Schütze;24 V AC;25A;;;;;;;;;4013614517655
 ABB ASKI ProfiC Load/Ene – ASKI Controller für Energie- und Lastman;ABB.1SDA127046R1;ABB;1SDA127046R1;;;1;stk;Schaltgerät / Relais / Schütz;;;ASKI ProfiC Load/Ene;Relais, Schütze;;;;;;;;;;;8056221285636
 ABB ASKI EnergyC LMM PV- – Energieleittechnik- Controller;ABB.1SDA127093R1;ABB;1SDA127093R1;;;1;stk;Schaltgerät / Relais / Schütz;;;ASKI EnergyC LMM PV-;Relais, Schütze;;;;;;;;;;;8056221286107
@@ -4152,7 +4152,7 @@ ABB LS35M91B11 – Standard-Positionsschalter Metall-Gehäus;ABB.1SBV013791R1211
 ABB MP0DAE4 – Löschglied für Schützspulen, Varistor 24;ABB.1SAL100536R9906;ABB;1SAL100536R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MP0DAE4;Relais, Schütze;;;;;;;;;;;4013614550546
 ABB ZLT190 – Hauptkontaktsatz, 4-polig, für AF190 Sch;ABB.1SFN164804R1000;ABB;1SFN164804R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;ZLT190;Relais, Schütze;;;;;;;;;;;7320500515709
 ABB MS132-20KT – Transformatorschutzschalter MS132 mit Pu;ABB.1SAM340010R1013;ABB;1SAM340010R1013;;;1;stk;Schaltgerät / Relais / Schütz;;;MS132-20KT;Relais, Schütze;;;;;;;;;;;4013614535239
-ABB INS-E3-5 – Energiemess-Modul 5A, 1TE, 1% Genauigkei;ABB.2CMA268055R1000;ABB;2CMA268055R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;INS-E3-5;Relais, Schütze;;5A;;;;;;;;;8012542680550
+ABB INS-E3-5 – Energiemess-Modul 5A, 1TE, 1% Genauigkei;ABB.2CMA268055R1000;ABB;2CMA268055R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;INS-E3-5;Relais, Schütze;;5A;;;18;;;;;;8012542680550
 ABB MC2CB00ATWED-RAIL – Kleinschütz, 4-polig, 2S+2Ö, 33 V DC, Sc;ABB.1SAL102111R9912;ABB;1SAL102111R9912;;;1;stk;Schaltgerät / Relais / Schütz;;;MC2CB00ATWED-RAIL;Relais, Schütze;33 V DC;;;;;;;;;;4013614548291
 ABB LS20M12B11-U01 – Positionsschalter Metall-Gehäuse IP67 St;ABB.1SBV015512R2601;ABB;1SBV015512R2601;;;1;stk;Schaltgerät / Relais / Schütz;;;LS20M12B11-U01;Relais, Schütze;;;;;;;;;;;3471522637079
 ABB MP0CAE3 – Löschglied für Schützspulen, Diode 6-250;ABB.1SAL100546R9906;ABB;1SAL100546R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MP0CAE3;Relais, Schütze;;;;;;;;;;;4013614550539
@@ -6089,7 +6089,7 @@ ABB OHYS3AH – Selektorgriff I-0/ON-OFF rot-gelb Wellen;ABB.1SCA105325R1001;ABB
 ABB E211-16-10 – Ausschalter 16 A, 1 Schließer, 250 V AC;ABB.2CCA703000R0001;ABB;2CCA703000R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E211-16-10;Relais, Schütze;250 V AC;16 A;;;;;;;;;7612270938575
 ABB E215-16-11B – Taster Grau 16 A, 1 Schließer, 1 Öffner,;ABB.2CCA703150R0001;ABB;2CCA703150R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E215-16-11B;Relais, Schütze;;16 A;;;;;;;;;7612270938810
 ABB E210-ASV9 – Abschliessvorrichtung für 9 mm Geräte;ABB.2CCA703648R0001;ABB;2CCA703648R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E210-ASV9;Relais, Schütze;;;;;;;;;;;7612271404215
-ABB E210-DH – Leergehäuse, 9 mm Breite 9 mm Breite;ABB.2CCA703480R0001;ABB;2CCA703480R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E210-DH;Relais, Schütze;;;;;;;;;;;7612271404208
+ABB E210-DH – Leergehäuse, 9 mm Breite 9 mm Breite;ABB.2CCA703480R0001;ABB;2CCA703480R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E210-DH;Relais, Schütze;;;;;9;;;;;;7612271404208
 ABB E211-16-20 – Ausschalter 16 A 2S 250 V AC/400 V AC;ABB.2CCA703005R0001;ABB;2CCA703005R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E211-16-20;Relais, Schütze;250 V AC;16 A;;;;;;;;;7612270938582
 ABB E211-16-30 – Ausschalter 16 A 3S 250 V AC/400 V AC;ABB.2CCA703010R0001;ABB;2CCA703010R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E211-16-30;Relais, Schütze;250 V AC;16 A;;;;;;;;;7612270938599
 ABB E211-16-40 – Ausschalter 16 A 4S 250 V AC/400 V AC;ABB.2CCA703015R0001;ABB;2CCA703015R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E211-16-40;Relais, Schütze;250 V AC;16 A;;;;;;;;;7612270938605
@@ -6679,7 +6679,7 @@ ABB TAL16-30-10 17-32V D – Schütz, 7,5 kW, 17-32 V DC, mit Bahnzula;ABB.1SBL1
 ABB OXP6X500 – Welle Länge 500 mm Wellen- 6 mm für Pis;ABB.1SCA109416R1001;ABB;1SCA109416R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OXP6X500;Relais, Schütze;;;;;;;;;;;6417019426068
 ABB OHBS11 – Knebelgriff schwarz 57,5 mm Direktmontag;ABB.1SCA109092R1001;ABB;1SCA109092R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OHBS11;Relais, Schütze;;;;;;;;;;;6417019424699
 ABB OHB45L6 – Pistolengriff schwarz 45 mm Wellen- 6 m;ABB.1SCA109848R1001;ABB;1SCA109848R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OHB45L6;Relais, Schütze;;;;;;;;;;;6417019431437
-ABB SM-XLPD0-FS – Seitenmodul für XLPD0-FS-E18-3P Breite 9;ABB.1SEP622389R0001;ABB;1SEP622389R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;SM-XLPD0-FS;Relais, Schütze;;;;;;;;;;;6417019809366
+ABB SM-XLPD0-FS – Seitenmodul für XLPD0-FS-E18-3P Breite 9;ABB.1SEP622389R0001;ABB;1SEP622389R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;SM-XLPD0-FS;Relais, Schütze;;;;;9;;;;;;6417019809366
 ABB TF65-53 – Thermisches Überlastrelais, 44-53 A, Aus;ABB.1SAZ811201R1005;ABB;1SAZ811201R1005;;;1;stk;Schaltgerät / Relais / Schütz;;;TF65-53;Relais, Schütze;;53 A;;;;;;;;;4013614482953
 ABB AF370-30-00-13 – Schütz, 200 kW, 100-250 V 50/60 Hz / DC;ABB.1SFL607002R1300;ABB;1SFL607002R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF370-30-00-13;Relais, Schütze;250 V;;;;;;;;;;7320500481882
 ABB OTM630E3CM230C – Lastumschalter mit Motor 3-polig 630 A,;ABB.1SCA103567R1001;ABB;1SCA103567R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTM630E3CM230C;Relais, Schütze;;630 A;;;;;;;;;6417019525280
@@ -7217,7 +7217,7 @@ ABB S201-D10NA – Sicherungsautomat D-Char., 6 kA, 10 A, 1;ABB.2CDS251103R0101;
 ABB OVR T2 1N 40-275 P T – SPD Typ 2 für 230/400V TT-1Phasig 1P+N,;ABB.2CTB803972R0500;ABB;2CTB803972R0500;;;1;stk;Schutzeinrichtung;;;OVR T2 1N 40-275 P T;Schutzeinrichtungen;230/400V;;;;;;;;;;3660308519702
 ABB MS132-2.5B – Motorschutzschalter für Bahnanwendungen,;ABB.1SAM350200R1007;ABB;1SAM350200R1007;;;1;stk;Schutzeinrichtung;;;MS132-2.5B;Schutzeinrichtungen;;;;;;;;;;;4013614521379
 ABB ZLS630 – Kontaktstift kurz zur Einspeisung über H;ABB.2CCF002794R0001;ABB;2CCF002794R0001;;;1;stk;Schutzeinrichtung;;;ZLS630;Schutzeinrichtungen;;;;;;;;;;;7612270019526
-ABB DSW4 – DIN-Schiene/Hutprofilschiene 4TE;ABB.GHS2101926R0004;ABB;GHS2101926R0004;;;1;stk;Schutzeinrichtung;;;DSW4;Schutzeinrichtungen;;;;;;;;;;;4012233136100
+ABB DSW4 – DIN-Schiene/Hutprofilschiene 4TE;ABB.GHS2101926R0004;ABB;GHS2101926R0004;;;1;stk;Schutzeinrichtung;;;DSW4;Schutzeinrichtungen;;;;;72;;;;;;4012233136100
 ABB XLPD0-FB-E18/27-3P – D-Sicherungssockel 3-polig 63 A, mit Rah;ABB.1SEP622350R0001;ABB;1SEP622350R0001;;;1;stk;Schutzeinrichtung;;;XLPD0-FB-E18/27-3P;Schutzeinrichtungen;;63 A;;;;;;;;;6417019805122
 ABB DS201 C10 A100 – FI/LS-Schalter 6kA, 1P+N, Typ A, C 10, 1;ABB.2CSR255180R2104;ABB;2CSR255180R2104;;;1;stk;Schutzeinrichtung;;;DS201 C10 A100;Schutzeinrichtungen;;;;;;;;;;;8012542738213
 ABB OVR T2 80-275s P QS – SPD T2 mit Reserve-Varistor 230/400 V 1-;ABB.2CTB815708R1200;ABB;2CTB815708R1200;;;1;stk;Schutzeinrichtung;;;OVR T2 80-275s P QS;Schutzeinrichtungen;230/400 V;;;;;;;;;;3660308525475
@@ -7492,7 +7492,7 @@ ABB XT5N 400 MA 400-5200 – Kompaktleistungsschalter Motorschutz Tma;ABB.1SDA10
 ABB XT5N 630 MA 500-6500 – Kompaktleistungsschalter Motorschutz Tma;ABB.1SDA100366R1;ABB;1SDA100366R1;;;1;stk;Schutzeinrichtung;;;XT5N 630 MA 500-6500;Schutzeinrichtungen;;;;;;;;;;;8056221004435
 ABB XT5N 630 Ekip M Dip – Kompaktleistungsschalter Motorschutz Tma;ABB.1SDA100369R1;ABB;1SDA100369R1;;;1;stk;Schutzeinrichtung;;;XT5N 630 Ekip M Dip;Schutzeinrichtungen;;;;;;;;;;;8056221004466
 ABB DS203NC K10 A30 – FI/LS-Schalter 6kA 3P+N, Typ A, K10, 30m;ABB.2CSR256140R1107;ABB;2CSR256140R1107;;;1;stk;Schutzeinrichtung;;;DS203NC K10 A30;Schutzeinrichtungen;;;;;;;;;;;8012542375920
-ABB S-ARC1 C32 – AFDD+LS, 6 kA, 2 TE 1P+N 32 A C-Char. Fe;ABB.2CSA255901R9324;ABB;2CSA255901R9324;;;1;stk;Schutzeinrichtung;;;S-ARC1 C32;Schutzeinrichtungen;;32 A;;;;;;;;;8012542374015
+ABB S-ARC1 C32 – AFDD+LS, 6 kA, 2 TE 1P+N 32 A C-Char. Fe;ABB.2CSA255901R9324;ABB;2CSA255901R9324;;;1;stk;Schutzeinrichtung;;;S-ARC1 C32;Schutzeinrichtungen;;32 A;;;36;;;;;;8012542374015
 ABB DS203NC K25 A30 – FI/LS-Schalter 6kA 3P+N, Typ A, K25, 30m;ABB.2CSR256140R1257;ABB;2CSR256140R1257;;;1;stk;Schutzeinrichtung;;;DS203NC K25 A30;Schutzeinrichtungen;;;;;;;;;;;8012542375821
 ABB DS203NC K13 A30 – FI/LS-Schalter 6kA 3P+N, Typ A, K13, 30m;ABB.2CSR256140R1137;ABB;2CSR256140R1137;;;1;stk;Schutzeinrichtung;;;DS203NC K13 A30;Schutzeinrichtungen;;;;;;;;;;;8012542779322
 ABB F204 F-40/0.03 – FI-Schalter 4P, Type F, 40A, 30mA;ABB.2CSF204325R1400;ABB;2CSF204325R1400;;;1;stk;Schutzeinrichtung;;;F204 F-40/0.03;Schutzeinrichtungen;;40A;;;;;;;;;8012542993131
@@ -7657,8 +7657,8 @@ ABB S201M-B25UC – Sicherungsautomat B-Char., 10 kA, 25 A,;ABB.2CDS271061R0255;
 ABB S303P-Z4 – Sicherungsautomat Z-Char., 25 kA, 4A, 3P;ABB.2CDS383001R0338;ABB;2CDS383001R0338;;;1;stk;Schutzeinrichtung;;;S303P-Z4;Schutzeinrichtungen;;4A;;;;;;;;;4016779077842
 ABB SX203-C16 – Sicherungsautomat Flexline C-Char., 6kA,;ABB.2CDS253003R0164;ABB;2CDS253003R0164;;;1;stk;Schutzeinrichtung;;;SX203-C16;Schutzeinrichtungen;;;;;;;;;;;4053546052695
 ABB SX201-B25 – Sicherungsautomat Flexline B-Char., 6kA,;ABB.2CDS251003R0255;ABB;2CDS251003R0255;;;1;stk;Schutzeinrichtung;;;SX201-B25;Schutzeinrichtungen;;;;;;;;;;;4053546052589
-ABB DSX301C B16 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165R1165;ABB;2CSR255165R1165;;;1;stk;Schutzeinrichtung;;;DSX301C B16 A30;Schutzeinrichtungen;;;;;;;;;;;8012542418658
-ABB DSX301C C16 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165R1164;ABB;2CSR255165R1164;;;1;stk;Schutzeinrichtung;;;DSX301C C16 A30;Schutzeinrichtungen;;;;;;;;;;;8012542426554
+ABB DSX301C B16 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165R1165;ABB;2CSR255165R1165;;;1;stk;Schutzeinrichtung;;;DSX301C B16 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542418658
+ABB DSX301C C16 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165R1164;ABB;2CSR255165R1164;;;1;stk;Schutzeinrichtung;;;DSX301C C16 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542426554
 ABB SX203-B32 – Sicherungsautomat Flexline B-Char., 6kA,;ABB.2CDS253003R0325;ABB;2CDS253003R0325;;;1;stk;Schutzeinrichtung;;;SX203-B32;Schutzeinrichtungen;;;;;;;;;;;4053546052763
 ABB SX201-B40 – Sicherungsautomat Flexline B-Char., 6kA,;ABB.2CDS251003R0405;ABB;2CDS251003R0405;;;1;stk;Schutzeinrichtung;;;SX201-B40;Schutzeinrichtungen;;;;;;;;;;;4053546052626
 ABB SX203-B40 – Sicherungsautomat Flexline B-Char., 6kA,;ABB.2CDS253003R0405;ABB;2CDS253003R0405;;;1;stk;Schutzeinrichtung;;;SX203-B40;Schutzeinrichtungen;;;;;;;;;;;4053546052787
@@ -8047,18 +8047,18 @@ ABB S201M-C63UC – Sicherungsautomat C-Char., 10 kA, 63 A,;ABB.2CDS271061R0634;
 ABB XT2N 160 Ekip M Dip – Kompaktleistungsschalter Tmax XT2 mit vo;ABB.1SDA067062R1;ABB;1SDA067062R1;;;1;stk;Schutzeinrichtung;;;XT2N 160 Ekip M Dip;Schutzeinrichtungen;;;;;;;;;;;8015644007997
 ABB XT2N 160 TMA 100-100 – Kompaktleistungsschalter Tmax XT2 mit vo;ABB.1SDA067039R1;ABB;1SDA067039R1;;;1;stk;Schutzeinrichtung;;;XT2N 160 TMA 100-100;Schutzeinrichtungen;;;;;;;;;;;8015644009458
 ABB SX203-C25 – Sicherungsautomat Flexline C-Char., 6kA,;ABB.2CDS253003R0254;ABB;2CDS253003R0254;;;1;stk;Schutzeinrichtung;;;SX203-C25;Schutzeinrichtungen;;;;;;;;;;;4053546052732
-ABB DSX301C C20 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165R1204;ABB;2CSR255165R1204;;;1;stk;Schutzeinrichtung;;;DSX301C C20 A30;Schutzeinrichtungen;;;;;;;;;;;8012542428251
-ABB DSX301C C13 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165U1134;ABB;2CSR255165U1134;;;1;stk;Schutzeinrichtung;;;DSX301C C13 A30;Schutzeinrichtungen;;;;;;;;;;;8012542423256
+ABB DSX301C C20 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165R1204;ABB;2CSR255165R1204;;;1;stk;Schutzeinrichtung;;;DSX301C C20 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542428251
+ABB DSX301C C13 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165U1134;ABB;2CSR255165U1134;;;1;stk;Schutzeinrichtung;;;DSX301C C13 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542423256
 ABB SX-ARC1 C10 – AFDD mit Sicherungsautomat C-Char., 6 kA;ABB.2CSA255908R9104;ABB;2CSA255908R9104;;;1;stk;Schutzeinrichtung;;;SX-ARC1 C10;Schutzeinrichtungen;;;;;;;;;;;8012542517757
 ABB SX-ARC1 C20 – AFDD mit Sicherungsautomat C-Char., 6 kA;ABB.2CSA255908R9204;ABB;2CSA255908R9204;;;1;stk;Schutzeinrichtung;;;SX-ARC1 C20;Schutzeinrichtungen;;;;;;;;;;;8012542518051
 ABB SX201-C13 – Sicherungsautomat Flexline C-Char., 6kA,;ABB.2CDS251003R0134;ABB;2CDS251003R0134;;;1;stk;Schutzeinrichtung;;;SX201-C13;Schutzeinrichtungen;;;;;;;;;;;4053546052510
 ABB SX203-B13 – Sicherungsautomat Flexline B-Char., 6kA,;ABB.2CDS253003R0135;ABB;2CDS253003R0135;;;1;stk;Schutzeinrichtung;;;SX203-B13;Schutzeinrichtungen;;;;;;;;;;;4053546052688
-ABB DSX301C C6 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165R1064;ABB;2CSR255165R1064;;;1;stk;Schutzeinrichtung;;;DSX301C C6 A30;Schutzeinrichtungen;;;;;;;;;;;8012542422457
-ABB DSX301C C13 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165R1134;ABB;2CSR255165R1134;;;1;stk;Schutzeinrichtung;;;DSX301C C13 A30;Schutzeinrichtungen;;;;;;;;;;;8012542423157
-ABB DSX301C B6 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165R1065;ABB;2CSR255165R1065;;;1;stk;Schutzeinrichtung;;;DSX301C B6 A30;Schutzeinrichtungen;;;;;;;;;;;8012542418351
+ABB DSX301C C6 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165R1064;ABB;2CSR255165R1064;;;1;stk;Schutzeinrichtung;;;DSX301C C6 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542422457
+ABB DSX301C C13 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165R1134;ABB;2CSR255165R1134;;;1;stk;Schutzeinrichtung;;;DSX301C C13 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542423157
+ABB DSX301C B6 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165R1065;ABB;2CSR255165R1065;;;1;stk;Schutzeinrichtung;;;DSX301C B6 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542418351
 ABB SX201-B6 – Sicherungsautomat Flexline B-Char., 6kA,;ABB.2CDS251003R0065;ABB;2CDS251003R0065;;;1;stk;Schutzeinrichtung;;;SX201-B6;Schutzeinrichtungen;;;;;;;;;;;4053546052480
 ABB SX203-C32 – Sicherungsautomat Flexline C-Char., 6kA,;ABB.2CDS253003R0324;ABB;2CDS253003R0324;;;1;stk;Schutzeinrichtung;;;SX203-C32;Schutzeinrichtungen;;;;;;;;;;;4053546052756
-ABB DSX301C C16 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165U1164;ABB;2CSR255165U1164;;;1;stk;Schutzeinrichtung;;;DSX301C C16 A30;Schutzeinrichtungen;;;;;;;;;;;8012542427858
+ABB DSX301C C16 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165U1164;ABB;2CSR255165U1164;;;1;stk;Schutzeinrichtung;;;DSX301C C16 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542427858
 ABB FX202 A-25/0.03 – Fehlerstrom-Schutzschalter 2P, Typ A, 25;ABB.2CSF202165R1250;ABB;2CSF202165R1250;;;1;stk;Schutzeinrichtung;;;FX202 A-25/0.03;Schutzeinrichtungen;;;;;;;;;;;8012542417651
 ABB SX201-C6 – Sicherungsautomat C-Char.,6kA,6A,1P Flex;ABB.2CDS251003R0064;ABB;2CDS251003R0064;;;1;stk;Schutzeinrichtung;;;SX201-C6;Schutzeinrichtungen;;6A;;;;;;;;;4053546051841
 ABB DSX203NC B13 A30 – FI/LS-Schalter 6kA, 3P+N, Typ A, B 13, 3;ABB.2CSR256192R1135;ABB;2CSR256192R1135;;;1;stk;Schutzeinrichtung;;;DSX203NC B13 A30;Schutzeinrichtungen;;;;;;;;;;;8012542527954
@@ -8072,15 +8072,15 @@ ABB SX-ARC1 C13 – AFDD mit Sicherungsautomat C-Char., 6 kA;ABB.2CSA255908R9134
 ABB SX203-B6 – Sicherungsautomat Flexline B-Char., 6kA,;ABB.2CDS253003R0065;ABB;2CDS253003R0065;;;1;stk;Schutzeinrichtung;;;SX203-B6;Schutzeinrichtungen;;;;;;;;;;;4053546052640
 ABB SX-ARC1 C6 – AFDD mit Sicherungsautomat C-Char., 6 kA;ABB.2CSA255908R9064;ABB;2CSA255908R9064;;;1;stk;Schutzeinrichtung;;;SX-ARC1 C6;Schutzeinrichtungen;;;;;;;;;;;8012542517658
 ABB SX203-B10 – Sicherungsautomat Flexline B-Char., 6kA,;ABB.2CDS253003R0105;ABB;2CDS253003R0105;;;1;stk;Schutzeinrichtung;;;SX203-B10;Schutzeinrichtungen;;;;;;;;;;;4053546052664
-ABB DSX301C B20 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165R1205;ABB;2CSR255165R1205;;;1;stk;Schutzeinrichtung;;;DSX301C B20 A30;Schutzeinrichtungen;;;;;;;;;;;8012542421559
+ABB DSX301C B20 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165R1205;ABB;2CSR255165R1205;;;1;stk;Schutzeinrichtung;;;DSX301C B20 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542421559
 ABB DSX203NC C20 A30 – FI/LS-Schalter 6kA, 3P+N, Typ A, C 20, 3;ABB.2CSR256192R1204;ABB;2CSR256192R1204;;;1;stk;Schutzeinrichtung;;;DSX203NC C20 A30;Schutzeinrichtungen;;;;;;;;;;;8012542528654
 ABB SX201-C20 – Sicherungsautomat Flexline C-Char., 6kA,;ABB.2CDS251003R0204;ABB;2CDS251003R0204;;;1;stk;Schutzeinrichtung;;;SX201-C20;Schutzeinrichtungen;;;;;;;;;;;4053546052558
-ABB DSX301C B16 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165U1165;ABB;2CSR255165U1165;;;1;stk;Schutzeinrichtung;;;DSX301C B16 A30;Schutzeinrichtungen;;;;;;;;;;;8012542421450
+ABB DSX301C B16 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165U1165;ABB;2CSR255165U1165;;;1;stk;Schutzeinrichtung;;;DSX301C B16 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542421450
 ABB SX-ARC1 B10 – AFDD mit Sicherungsautomat B-Char., 6 kA;ABB.2CSA255908R9105;ABB;2CSA255908R9105;;;1;stk;Schutzeinrichtung;;;SX-ARC1 B10;Schutzeinrichtungen;;;;;;;;;;;8012542517252
 ABB SX203-C20 – Sicherungsautomat Flexline C-Char., 6kA,;ABB.2CDS253003R0204;ABB;2CDS253003R0204;;;1;stk;Schutzeinrichtung;;;SX203-C20;Schutzeinrichtungen;;;;;;;;;;;4053546052718
-ABB DSX301C B13 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165R1135;ABB;2CSR255165R1135;;;1;stk;Schutzeinrichtung;;;DSX301C B13 A30;Schutzeinrichtungen;;;;;;;;;;;8012542418559
+ABB DSX301C B13 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165R1135;ABB;2CSR255165R1135;;;1;stk;Schutzeinrichtung;;;DSX301C B13 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542418559
 ABB DSX203NC B6 A30 – FI/LS-Schalter 6kA, 3P+N, Typ A, B 6, 30;ABB.2CSR256192R1065;ABB;2CSR256192R1065;;;1;stk;Schutzeinrichtung;;;DSX203NC B6 A30;Schutzeinrichtungen;;;;;;;;;;;8012542527756
-ABB DSX301C B10 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165R1105;ABB;2CSR255165R1105;;;1;stk;Schutzeinrichtung;;;DSX301C B10 A30;Schutzeinrichtungen;;;;;;;;;;;8012542418450
+ABB DSX301C B10 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, B;ABB.2CSR255165R1105;ABB;2CSR255165R1105;;;1;stk;Schutzeinrichtung;;;DSX301C B10 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542418450
 ABB SX201-C40 – Sicherungsautomat Flexline C-Char., 6kA,;ABB.2CDS251003R0404;ABB;2CDS251003R0404;;;1;stk;Schutzeinrichtung;;;SX201-C40;Schutzeinrichtungen;;;;;;;;;;;4053546052619
 ABB DSX203NC C13 A30 – FI/LS-Schalter 6kA, 3P+N, Typ A, C 13, 3;ABB.2CSR256192R1134;ABB;2CSR256192R1134;;;1;stk;Schutzeinrichtung;;;DSX203NC C13 A30;Schutzeinrichtungen;;;;;;;;;;;8012542528456
 ABB SX201-C25 – Sicherungsautomat Flexline C-Char., 6kA,;ABB.2CDS251003R0254;ABB;2CDS251003R0254;;;1;stk;Schutzeinrichtung;;;SX201-C25;Schutzeinrichtungen;;;;;;;;;;;4053546052572
@@ -8092,7 +8092,7 @@ ABB SX-ARC1 B6 – AFDD mit Sicherungsautomat B-Char., 6 kA;ABB.2CSA255908R9065;
 ABB SX203-C10 – Sicherungsautomat Flexline C-Char., 6kA,;ABB.2CDS253003R0104;ABB;2CDS253003R0104;;;1;stk;Schutzeinrichtung;;;SX203-C10;Schutzeinrichtungen;;;;;;;;;;;4053546052657
 ABB SX201-C10 – Sicherungsautomat Flexline C-Char., 6kA,;ABB.2CDS251003R0104;ABB;2CDS251003R0104;;;1;stk;Schutzeinrichtung;;;SX201-C10;Schutzeinrichtungen;;;;;;;;;;;4053546052497
 ABB DSX203NC C10 A30 – FI/LS-Schalter 6kA, 3P+N, Typ A, C 10, 3;ABB.2CSR256192R1104;ABB;2CSR256192R1104;;;1;stk;Schutzeinrichtung;;;DSX203NC C10 A30;Schutzeinrichtungen;;;;;;;;;;;8012542528357
-ABB DSX301C C10 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165R1104;ABB;2CSR255165R1104;;;1;stk;Schutzeinrichtung;;;DSX301C C10 A30;Schutzeinrichtungen;;;;;;;;;;;8012542422556
+ABB DSX301C C10 A30 – FI/LS-Schalter, 1 TE 6kA, 1P+N, Typ A, C;ABB.2CSR255165R1104;ABB;2CSR255165R1104;;;1;stk;Schutzeinrichtung;;;DSX301C C10 A30;Schutzeinrichtungen;;;;;18;;;;;;8012542422556
 ABB DSX203NC C6 A30 – FI/LS-Schalter 6kA, 3P+N, Typ A, C 6, 30;ABB.2CSR256192R1064;ABB;2CSR256192R1064;;;1;stk;Schutzeinrichtung;;;DSX203NC C6 A30;Schutzeinrichtungen;;;;;;;;;;;8012542528258
 ABB XT1N 125 TMF 20-500 – Kompaktleistungsschalter Tmax XT1 mit vo;ABB.1SDA074635R1;ABB;1SDA074635R1;;;1;stk;Schutzeinrichtung;;;XT1N 125 TMF 20-500;Schutzeinrichtungen;;;;;;;;;;;8015644785024
 ABB S204-C13 – Sicherungsautomat C-Char., 6 kA, 13 A, 4;ABB.2CDS254001R0134;ABB;2CDS254001R0134;;;1;stk;Schutzeinrichtung;;;S204-C13;Schutzeinrichtungen;;13 A;;;;;;;;;4016779529204
@@ -8488,17 +8488,17 @@ ABB S201MT-C10 – Sicherungsautomat C-Char., 10kA, 10 A, 1;ABB.2CDS271445R0104;
 ABB S201MT-C35 – Sicherungsautomat C-Char., 10kA, 35A, 1P;ABB.2CDS271445R0354;ABB;2CDS271445R0354;;;1;stk;Schutzeinrichtung;;;S201MT-C35;Schutzeinrichtungen;;35A;;;;;;;;;4016779123396
 ABB S201MT-C40 – Sicherungsautomat C-Char., 10kA, 40 A, 1;ABB.2CDS271445R0404;ABB;2CDS271445R0404;;;1;stk;Schutzeinrichtung;;;S201MT-C40;Schutzeinrichtungen;;40 A;;;;;;;;;4016779123402
 ABB DS203NC C32 A30 – FI/LS-Schalter 6kA 3P+N Typ A, C 32, 30m;ABB.2CSR256140R1324;ABB;2CSR256140R1324;;;1;stk;Schutzeinrichtung;;;DS203NC C32 A30;Schutzeinrichtungen;;;;;;;;;;;8012542831228
-ABB S-ARC1 B16 – AFDD+LS, 6 kA, 2 TE 1P+N 16 A B-Char. Fe;ABB.2CSA255901R9165;ABB;2CSA255901R9165;;;1;stk;Schutzeinrichtung;;;S-ARC1 B16;Schutzeinrichtungen;;16 A;;;;;;;;;8012542178033
+ABB S-ARC1 B16 – AFDD+LS, 6 kA, 2 TE 1P+N 16 A B-Char. Fe;ABB.2CSA255901R9165;ABB;2CSA255901R9165;;;1;stk;Schutzeinrichtung;;;S-ARC1 B16;Schutzeinrichtungen;;16 A;;;36;;;;;;8012542178033
 ABB F204 A S-63/0.1 – FI-Schutzschalter 4P, Typ A, 63A, 100mA,;ABB.2CSF204201R2630;ABB;2CSF204201R2630;;;1;stk;Schutzeinrichtung;;;F204 A S-63/0.1;Schutzeinrichtungen;;63A;;;;;;;;;8012542823407
-ABB S-ARC1 C16 – AFDD+LS, 6 kA, 2 TE 1P+N 16 A C-Char. Fe;ABB.2CSA255901R9164;ABB;2CSA255901R9164;;;1;stk;Schutzeinrichtung;;;S-ARC1 C16;Schutzeinrichtungen;;16 A;;;;;;;;;8012542886136
-ABB S-ARC1 C10 – AFDD+LS, 6 kA, 2 TE 1P+N 10 A C-Char. Fe;ABB.2CSA255901R9104;ABB;2CSA255901R9104;;;1;stk;Schutzeinrichtung;;;S-ARC1 C10;Schutzeinrichtungen;;10 A;;;;;;;;;8012542749837
-ABB S-ARC1 B20 – AFDD+LS, 6 kA, 2 TE 1P+N 20 A B-Char. Fe;ABB.2CSA255901R9205;ABB;2CSA255901R9205;;;1;stk;Schutzeinrichtung;;;S-ARC1 B20;Schutzeinrichtungen;;20 A;;;;;;;;;8012542749936
-ABB S-ARC1 B6 – AFDD+LS, 6 kA, 2 TE 1P+N 6 A B-Char. Feh;ABB.2CSA255901R9065;ABB;2CSA255901R9065;;;1;stk;Schutzeinrichtung;;;S-ARC1 B6;Schutzeinrichtungen;;6 A;;;;;;;;;8012542750130
-ABB S-ARC1 C6 – AFDD+LS, 6 kA, 2 TE 1P+N 6 A C-Char. Feh;ABB.2CSA255901R9064;ABB;2CSA255901R9064;;;1;stk;Schutzeinrichtung;;;S-ARC1 C6;Schutzeinrichtungen;;6 A;;;;;;;;;8012542177937
-ABB S-ARC1 C20 – AFDD+LS, 6 kA, 2 TE 1P+N 20 A C-Char. Fe;ABB.2CSA255901R9204;ABB;2CSA255901R9204;;;1;stk;Schutzeinrichtung;;;S-ARC1 C20;Schutzeinrichtungen;;20 A;;;;;;;;;8012542175438
-ABB S-ARC1 C13 – AFDD+LS, 6 kA, 2 TE 1P+N 13 A C-Char. Fe;ABB.2CSA255901R9134;ABB;2CSA255901R9134;;;1;stk;Schutzeinrichtung;;;S-ARC1 C13;Schutzeinrichtungen;;13 A;;;;;;;;;8012542500735
-ABB S-ARC1 B13 – AFDD+LS, 6 kA, 2 TE 1P+N 13 A B-Char. Fe;ABB.2CSA255901R9135;ABB;2CSA255901R9135;;;1;stk;Schutzeinrichtung;;;S-ARC1 B13;Schutzeinrichtungen;;13 A;;;;;;;;;8012542750031
-ABB S-ARC1 B10 – AFDD+LS, 6 kA, 2 TE 1P+N 10 A B-Char. Fe;ABB.2CSA255901R9105;ABB;2CSA255901R9105;;;1;stk;Schutzeinrichtung;;;S-ARC1 B10;Schutzeinrichtungen;;10 A;;;;;;;;;8012542178132
+ABB S-ARC1 C16 – AFDD+LS, 6 kA, 2 TE 1P+N 16 A C-Char. Fe;ABB.2CSA255901R9164;ABB;2CSA255901R9164;;;1;stk;Schutzeinrichtung;;;S-ARC1 C16;Schutzeinrichtungen;;16 A;;;36;;;;;;8012542886136
+ABB S-ARC1 C10 – AFDD+LS, 6 kA, 2 TE 1P+N 10 A C-Char. Fe;ABB.2CSA255901R9104;ABB;2CSA255901R9104;;;1;stk;Schutzeinrichtung;;;S-ARC1 C10;Schutzeinrichtungen;;10 A;;;36;;;;;;8012542749837
+ABB S-ARC1 B20 – AFDD+LS, 6 kA, 2 TE 1P+N 20 A B-Char. Fe;ABB.2CSA255901R9205;ABB;2CSA255901R9205;;;1;stk;Schutzeinrichtung;;;S-ARC1 B20;Schutzeinrichtungen;;20 A;;;36;;;;;;8012542749936
+ABB S-ARC1 B6 – AFDD+LS, 6 kA, 2 TE 1P+N 6 A B-Char. Feh;ABB.2CSA255901R9065;ABB;2CSA255901R9065;;;1;stk;Schutzeinrichtung;;;S-ARC1 B6;Schutzeinrichtungen;;6 A;;;36;;;;;;8012542750130
+ABB S-ARC1 C6 – AFDD+LS, 6 kA, 2 TE 1P+N 6 A C-Char. Feh;ABB.2CSA255901R9064;ABB;2CSA255901R9064;;;1;stk;Schutzeinrichtung;;;S-ARC1 C6;Schutzeinrichtungen;;6 A;;;36;;;;;;8012542177937
+ABB S-ARC1 C20 – AFDD+LS, 6 kA, 2 TE 1P+N 20 A C-Char. Fe;ABB.2CSA255901R9204;ABB;2CSA255901R9204;;;1;stk;Schutzeinrichtung;;;S-ARC1 C20;Schutzeinrichtungen;;20 A;;;36;;;;;;8012542175438
+ABB S-ARC1 C13 – AFDD+LS, 6 kA, 2 TE 1P+N 13 A C-Char. Fe;ABB.2CSA255901R9134;ABB;2CSA255901R9134;;;1;stk;Schutzeinrichtung;;;S-ARC1 C13;Schutzeinrichtungen;;13 A;;;36;;;;;;8012542500735
+ABB S-ARC1 B13 – AFDD+LS, 6 kA, 2 TE 1P+N 13 A B-Char. Fe;ABB.2CSA255901R9135;ABB;2CSA255901R9135;;;1;stk;Schutzeinrichtung;;;S-ARC1 B13;Schutzeinrichtungen;;13 A;;;36;;;;;;8012542750031
+ABB S-ARC1 B10 – AFDD+LS, 6 kA, 2 TE 1P+N 10 A B-Char. Fe;ABB.2CSA255901R9105;ABB;2CSA255901R9105;;;1;stk;Schutzeinrichtung;;;S-ARC1 B10;Schutzeinrichtungen;;10 A;;;36;;;;;;8012542178132
 ABB S202M-C20 – Sicherungsautomat C-Char., 10 kA, 20 A,;ABB.2CDS272001R0204;ABB;2CDS272001R0204;;;1;stk;Schutzeinrichtung;;;S202M-C20;Schutzeinrichtungen;;20 A;;;;;;;;;4016779550314
 ABB S401M-UCC13 – Sicherungsautomat C, 13 A, 125 V DC, 1P,;ABB.2CCS571001R1134;ABB;2CCS571001R1134;;;1;stk;Schutzeinrichtung;;;S401M-UCC13;Schutzeinrichtungen;125 V DC;13 A;;;;;;;;;7612270109838
 ABB ZLS964 – SMISSLINE Universaladapter dummy housing;ABB.2CCA180550R0001;ABB;2CCA180550R0001;;;1;stk;Schutzeinrichtung;;;ZLS964;Schutzeinrichtungen;;;;;;;;;;;7612271444556
@@ -8508,7 +8508,7 @@ ABB ZLS971 – SMISSLINE Universaladapter für L1-L2-L3;ABB.2CCA180552R0001;ABB;
 ABB DS203NC C32 A300 – FI/LS-Schalter 6kA 3P+N Typ A, C32, 300m;ABB.2CSR256140R3324;ABB;2CSR256140R3324;;;1;stk;Schutzeinrichtung;;;DS203NC C32 A300;Schutzeinrichtungen;;;;;;;;;;;8012542631620
 ABB F204 A S-40/0.1 – FI-Schutzschalter 4P, Typ A, 40A, 100mA,;ABB.2CSF204201R2400;ABB;2CSF204201R2400;;;1;stk;Schutzeinrichtung;;;F204 A S-40/0.1;Schutzeinrichtungen;;40A;;;;;;;;;8012542823308
 ABB S201M-K1.6UC – Sicherungsautomat K-Char., 10 kA, 1.6 A,;ABB.2CDS271061R0257;ABB;2CDS271061R0257;;;1;stk;Schutzeinrichtung;;;S201M-K1.6UC;Schutzeinrichtungen;;1.6 A;;;;;;;;;4013614430916
-ABB F-ATI4Test A-63/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 63A, 30mA,;ABB.2CSF304130R1630;ABB;2CSF304130R1630;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-63/0.03;Schutzeinrichtungen;;63A;;;;;;;;;8012542289357
+ABB F-ATI4Test A-63/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 63A, 30mA,;ABB.2CSF304130R1630;ABB;2CSF304130R1630;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-63/0.03;Schutzeinrichtungen;;63A;;;126;;;;;;8012542289357
 ABB S203M-K20UC – Sicherungsautomat K-Char., 10 kA, 20 A,;ABB.2CDS273061R0487;ABB;2CDS273061R0487;;;1;stk;Schutzeinrichtung;;;S203M-K20UC;Schutzeinrichtungen;;20 A;;;;;;;;;4013614435461
 ABB S201MT-B13UC – Sicherungsautomat B-Char., 10kA, 13A, 1P;ABB.2CDS271065R0135;ABB;2CDS271065R0135;;;1;stk;Schutzeinrichtung;;;S201MT-B13UC;Schutzeinrichtungen;;13A;;;;;;;;;4013614464935
 ABB S202MT-K4UC – Sicherungsautomat K-Char., 10kA, 4 A, 2P;ABB.2CDS272065R0337;ABB;2CDS272065R0337;;;1;stk;Schutzeinrichtung;;;S202MT-K4UC;Schutzeinrichtungen;;4 A;;;;;;;;;4013614449109
@@ -8540,7 +8540,7 @@ ABB S401M-UCC6 – Sicherungsautomat C, 6 A, 125 V DC, 1P,;ABB.2CCS571001R1064;A
 ABB S401M-UCC10 – Sicherungsautomat C, 10 A, 125 V DC, 1P,;ABB.2CCS571001R1104;ABB;2CCS571001R1104;;;1;stk;Schutzeinrichtung;;;S401M-UCC10;Schutzeinrichtungen;125 V DC;10 A;;;;;;;;;7612270109821
 ABB S401M-UCZ6 – Sicherungsautomat Z-Char., 6 A, 125 V DC;ABB.2CCS571001R1068;ABB;2CCS571001R1068;;;1;stk;Schutzeinrichtung;;;S401M-UCZ6;Schutzeinrichtungen;125 V DC;6 A;;;;;;;;;7612270110148
 ABB S401M-UCZ2 – Sicherungsautomat Z-Char., 2 A, 125 V DC;ABB.2CCS561001R1028;ABB;2CCS561001R1028;;;1;stk;Schutzeinrichtung;;;S401M-UCZ2;Schutzeinrichtungen;125 V DC;2 A;;;;;;;;;7612270110117
-ABB F-ATI2Test A-25/0.03 – FI-Schalter, 5 TE, 2P, Typ A, 25A, 30mA,;ABB.2CSF302130R1250;ABB;2CSF302130R1250;;;1;stk;Schutzeinrichtung;;;F-ATI2Test A-25/0.03;Schutzeinrichtungen;;25A;;;;;;;;;8012542288855
+ABB F-ATI2Test A-25/0.03 – FI-Schalter, 5 TE, 2P, Typ A, 25A, 30mA,;ABB.2CSF302130R1250;ABB;2CSF302130R1250;;;1;stk;Schutzeinrichtung;;;F-ATI2Test A-25/0.03;Schutzeinrichtungen;;25A;;;90;;;;;;8012542288855
 ABB DS202CR M B10 A10 – FI/LS-Schalter 10 kA, 2P, Typ A, B10, 10;ABB.2CSR772140R0105;ABB;2CSR772140R0105;;;1;stk;Schutzeinrichtung;;;DS202CR M B10 A10;Schutzeinrichtungen;;;;;;;;;;;4022903034292
 ABB DS202CR M B13 A10 – FI/LS-Schalter 10 kA, 2P, Typ A, B13, 10;ABB.2CSR772140R0135;ABB;2CSR772140R0135;;;1;stk;Schutzeinrichtung;;;DS202CR M B13 A10;Schutzeinrichtungen;;;;;;;;;;;4022903034315
 ABB XT2N 160 TMG 160-480 – Kompaktleistungsschalter Tmax XT2 mit vo;ABB.1SDA067737R1;ABB;1SDA067737R1;;;1;stk;Schutzeinrichtung;;;XT2N 160 TMG 160-480;Schutzeinrichtungen;;;;;;;;;;;8015644016333
@@ -8594,27 +8594,27 @@ ABB XT2N 160 Ekip Dip LS – Kompaktleistungsschalter Tmax XT2 mit vo;ABB.1SDA06
 ABB XT4N 250 Ekip Dip LS – Kompaktleistungsschalter Tmax XT4 mit vo;ABB.1SDA068126R1;ABB;1SDA068126R1;;;1;stk;Schutzeinrichtung;;;XT4N 250 Ekip Dip LS;Schutzeinrichtungen;;;;;;;;;;;8015644020231
 ABB DS203NC C16 A300 – FI/LS-Schalter 6kA 3P+N Typ A, C16, 300m;ABB.2CSR256140R3164;ABB;2CSR256140R3164;;;1;stk;Schutzeinrichtung;;;DS203NC C16 A300;Schutzeinrichtungen;;;;;;;;;;;8012542768326
 ABB OVR T1-T2 1L 25-255 – Kombi-Ableiter 1P für TNS Netze mit FM 2;ABB.2CTB813251R2300;ABB;2CTB813251R2300;;;1;stk;Schutzeinrichtung;;;OVR T1-T2 1L 25-255;Schutzeinrichtungen;;;;;;;;;;;4053546053371
-ABB DS-ARC1 M B6 A30 – AFDD+FI/LS, 10 kA, 3TE Fehlerlichtbogen-;ABB.2CSA275103R1065;ABB;2CSA275103R1065;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M B6 A30;Schutzeinrichtungen;;;;;;;;;;;8012542734710
+ABB DS-ARC1 M B6 A30 – AFDD+FI/LS, 10 kA, 3TE Fehlerlichtbogen-;ABB.2CSA275103R1065;ABB;2CSA275103R1065;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M B6 A30;Schutzeinrichtungen;;;;;54;;;;;;8012542734710
 ABB F202 A-25/0.03 110V – FI-Schalter Typ A 110V RCCB, 2P, 25A, 30;ABB.2CSF202199R1250;ABB;2CSF202199R1250;;;1;stk;Schutzeinrichtung;;;F202 A-25/0.03 110V;Schutzeinrichtungen;110V;25A;;;;;;;;;8012542343332
-ABB DS-ARC1 M B16 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 16 A B-Char;ABB.2CSA275103R1165;ABB;2CSA275103R1165;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M B16 A30;Schutzeinrichtungen;;16 A;;;;;;;;;8012542733713
-ABB DS-ARC1 C6 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 6 A C-Char. s;ABB.2CSA255103R1064;ABB;2CSA255103R1064;;;1;stk;Schutzeinrichtung;;;DS-ARC1 C6 A30;Schutzeinrichtungen;;6 A;;;;;;;;;8012542736110
+ABB DS-ARC1 M B16 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 16 A B-Char;ABB.2CSA275103R1165;ABB;2CSA275103R1165;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M B16 A30;Schutzeinrichtungen;;16 A;;;54;;;;;;8012542733713
+ABB DS-ARC1 C6 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 6 A C-Char. s;ABB.2CSA255103R1064;ABB;2CSA255103R1064;;;1;stk;Schutzeinrichtung;;;DS-ARC1 C6 A30;Schutzeinrichtungen;;6 A;;;54;;;;;;8012542736110
 ABB DS-ARC1 M C16 A30 – AFDD+RCBO Fehlerlichtbogen-Schutzeinrich;ABB.2CSA275103R1164;ABB;2CSA275103R1164;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M C16 A30;Schutzeinrichtungen;;;;;;;;;;;8012542611011
-ABB DS-ARC1 C20 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 20 A C-Char.;ABB.2CSA255103R1204;ABB;2CSA255103R1204;;;1;stk;Schutzeinrichtung;;;DS-ARC1 C20 A30;Schutzeinrichtungen;;20 A;;;;;;;;;8012542735113
-ABB DS-ARC1 M B13 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 13 A B-Char;ABB.2CSA275103R1135;ABB;2CSA275103R1135;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M B13 A30;Schutzeinrichtungen;;13 A;;;;;;;;;8012542734611
-ABB DS-ARC1 B16 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 16 A B-Char.;ABB.2CSA255103R1165;ABB;2CSA255103R1165;;;1;stk;Schutzeinrichtung;;;DS-ARC1 B16 A30;Schutzeinrichtungen;;16 A;;;;;;;;;8012542735519
-ABB DS-ARC1 M C10 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 10 A C-Char;ABB.2CSA275103R1104;ABB;2CSA275103R1104;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M C10 A30;Schutzeinrichtungen;;10 A;;;;;;;;;8012542733416
-ABB DS-ARC1 M C20 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 20 A C-Char;ABB.2CSA275103R1204;ABB;2CSA275103R1204;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M C20 A30;Schutzeinrichtungen;;20 A;;;;;;;;;8012542748014
-ABB DS-ARC1 B10 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 10 A B-Char.;ABB.2CSA255103R1105;ABB;2CSA255103R1105;;;1;stk;Schutzeinrichtung;;;DS-ARC1 B10 A30;Schutzeinrichtungen;;10 A;;;;;;;;;8012542735618
-ABB DS-ARC1 M B10 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 10 A B-Char;ABB.2CSA275103R1105;ABB;2CSA275103R1105;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M B10 A30;Schutzeinrichtungen;;10 A;;;;;;;;;8012542733812
-ABB DS-ARC1 M B20 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 20 A B-Char;ABB.2CSA275103R1205;ABB;2CSA275103R1205;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M B20 A30;Schutzeinrichtungen;;20 A;;;;;;;;;8012542734512
-ABB DS-ARC1 C13 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 13 A C-Char.;ABB.2CSA255103R1134;ABB;2CSA255103R1134;;;1;stk;Schutzeinrichtung;;;DS-ARC1 C13 A30;Schutzeinrichtungen;;13 A;;;;;;;;;8012542748311
-ABB DS-ARC1 C16 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 16 A C-Char.;ABB.2CSA255103R1164;ABB;2CSA255103R1164;;;1;stk;Schutzeinrichtung;;;DS-ARC1 C16 A30;Schutzeinrichtungen;;16 A;;;;;;;;;8012542611110
-ABB DS-ARC1 B6 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 6 A B-Char. s;ABB.2CSA255103R1065;ABB;2CSA255103R1065;;;1;stk;Schutzeinrichtung;;;DS-ARC1 B6 A30;Schutzeinrichtungen;;6 A;;;;;;;;;8012542736516
-ABB DS-ARC1 B20 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 20 A B-Char.;ABB.2CSA255103R1205;ABB;2CSA255103R1205;;;1;stk;Schutzeinrichtung;;;DS-ARC1 B20 A30;Schutzeinrichtungen;;20 A;;;;;;;;;8012542736318
-ABB DS-ARC1 M C13 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 13 A C-Char;ABB.2CSA275103R1134;ABB;2CSA275103R1134;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M C13 A30;Schutzeinrichtungen;;13 A;;;;;;;;;8012542748113
-ABB DS-ARC1 B13 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 13 A B-Char.;ABB.2CSA255103R1135;ABB;2CSA255103R1135;;;1;stk;Schutzeinrichtung;;;DS-ARC1 B13 A30;Schutzeinrichtungen;;13 A;;;;;;;;;8012542736417
-ABB DS-ARC1 C10 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 10 A C-Char.;ABB.2CSA255103R1104;ABB;2CSA255103R1104;;;1;stk;Schutzeinrichtung;;;DS-ARC1 C10 A30;Schutzeinrichtungen;;10 A;;;;;;;;;8012542735212
-ABB DS-ARC1 M C6 A30 – AFDD+FI/LS 10 kA, 3TE 1P+N AFDD schützt;ABB.2CSA275103R1064;ABB;2CSA275103R1064;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M C6 A30;Schutzeinrichtungen;;;;;;;;;;;8012542734314
+ABB DS-ARC1 C20 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 20 A C-Char.;ABB.2CSA255103R1204;ABB;2CSA255103R1204;;;1;stk;Schutzeinrichtung;;;DS-ARC1 C20 A30;Schutzeinrichtungen;;20 A;;;54;;;;;;8012542735113
+ABB DS-ARC1 M B13 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 13 A B-Char;ABB.2CSA275103R1135;ABB;2CSA275103R1135;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M B13 A30;Schutzeinrichtungen;;13 A;;;54;;;;;;8012542734611
+ABB DS-ARC1 B16 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 16 A B-Char.;ABB.2CSA255103R1165;ABB;2CSA255103R1165;;;1;stk;Schutzeinrichtung;;;DS-ARC1 B16 A30;Schutzeinrichtungen;;16 A;;;54;;;;;;8012542735519
+ABB DS-ARC1 M C10 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 10 A C-Char;ABB.2CSA275103R1104;ABB;2CSA275103R1104;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M C10 A30;Schutzeinrichtungen;;10 A;;;54;;;;;;8012542733416
+ABB DS-ARC1 M C20 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 20 A C-Char;ABB.2CSA275103R1204;ABB;2CSA275103R1204;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M C20 A30;Schutzeinrichtungen;;20 A;;;54;;;;;;8012542748014
+ABB DS-ARC1 B10 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 10 A B-Char.;ABB.2CSA255103R1105;ABB;2CSA255103R1105;;;1;stk;Schutzeinrichtung;;;DS-ARC1 B10 A30;Schutzeinrichtungen;;10 A;;;54;;;;;;8012542735618
+ABB DS-ARC1 M B10 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 10 A B-Char;ABB.2CSA275103R1105;ABB;2CSA275103R1105;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M B10 A30;Schutzeinrichtungen;;10 A;;;54;;;;;;8012542733812
+ABB DS-ARC1 M B20 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 20 A B-Char;ABB.2CSA275103R1205;ABB;2CSA275103R1205;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M B20 A30;Schutzeinrichtungen;;20 A;;;54;;;;;;8012542734512
+ABB DS-ARC1 C13 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 13 A C-Char.;ABB.2CSA255103R1134;ABB;2CSA255103R1134;;;1;stk;Schutzeinrichtung;;;DS-ARC1 C13 A30;Schutzeinrichtungen;;13 A;;;54;;;;;;8012542748311
+ABB DS-ARC1 C16 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 16 A C-Char.;ABB.2CSA255103R1164;ABB;2CSA255103R1164;;;1;stk;Schutzeinrichtung;;;DS-ARC1 C16 A30;Schutzeinrichtungen;;16 A;;;54;;;;;;8012542611110
+ABB DS-ARC1 B6 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 6 A B-Char. s;ABB.2CSA255103R1065;ABB;2CSA255103R1065;;;1;stk;Schutzeinrichtung;;;DS-ARC1 B6 A30;Schutzeinrichtungen;;6 A;;;54;;;;;;8012542736516
+ABB DS-ARC1 B20 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 20 A B-Char.;ABB.2CSA255103R1205;ABB;2CSA255103R1205;;;1;stk;Schutzeinrichtung;;;DS-ARC1 B20 A30;Schutzeinrichtungen;;20 A;;;54;;;;;;8012542736318
+ABB DS-ARC1 M C13 A30 – AFDD+FI/LS, 10 kA, 3 TE 1P+N 13 A C-Char;ABB.2CSA275103R1134;ABB;2CSA275103R1134;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M C13 A30;Schutzeinrichtungen;;13 A;;;54;;;;;;8012542748113
+ABB DS-ARC1 B13 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 13 A B-Char.;ABB.2CSA255103R1135;ABB;2CSA255103R1135;;;1;stk;Schutzeinrichtung;;;DS-ARC1 B13 A30;Schutzeinrichtungen;;13 A;;;54;;;;;;8012542736417
+ABB DS-ARC1 C10 A30 – AFDD+FI/LS 6 kA, 3 TE 1P+N 10 A C-Char.;ABB.2CSA255103R1104;ABB;2CSA255103R1104;;;1;stk;Schutzeinrichtung;;;DS-ARC1 C10 A30;Schutzeinrichtungen;;10 A;;;54;;;;;;8012542735212
+ABB DS-ARC1 M C6 A30 – AFDD+FI/LS 10 kA, 3TE 1P+N AFDD schützt;ABB.2CSA275103R1064;ABB;2CSA275103R1064;;;1;stk;Schutzeinrichtung;;;DS-ARC1 M C6 A30;Schutzeinrichtungen;;;;;54;;;;;;8012542734314
 ABB S403M-C63 – Sicherungsautomat C-Char., 63 A, 10 kA,;ABB.2CCS573001R0634;ABB;2CCS573001R0634;;;1;stk;Schutzeinrichtung;;;S403M-C63;Schutzeinrichtungen;;63 A;;;;;;;;;7612270103027
 ABB ZLS973 – SMISSLINE Universaladapter für L1-L2-L3;ABB.2CCA180556R0001;ABB;2CCA180556R0001;;;1;stk;Schutzeinrichtung;;;ZLS973;Schutzeinrichtungen;;;;;;;;;;;7612271444716
 ABB ZLS972 – SMISSLINE Universaladapter für L1-L2-L3;ABB.2CCA180555R0001;ABB;2CCA180555R0001;;;1;stk;Schutzeinrichtung;;;ZLS972;Schutzeinrichtungen;;;;;;;;;;;7612271444709
@@ -8708,9 +8708,9 @@ ABB DS203NC K16 A30 – FI/LS-Schalter 6kA 3P+N, Typ A, K16, 30m;ABB.2CSR256140R
 ABB F202 F-63/0.03 – FI-Schalter 2P, Type F, 63A, 30mA;ABB.2CSF202325R1630;ABB;2CSF202325R1630;;;1;stk;Schutzeinrichtung;;;F202 F-63/0.03;Schutzeinrichtungen;;63A;;;;;;;;;8012542992936
 ABB F202 F-25/0.03 – FI-Schalter 2P, Type F, 25A, 30mA;ABB.2CSF202325R1250;ABB;2CSF202325R1250;;;1;stk;Schutzeinrichtung;;;F202 F-25/0.03;Schutzeinrichtungen;;25A;;;;;;;;;8012542992738
 ABB F202 F-40/0.03 – FI-Schalter 2P, Type F, 40A, 30mA;ABB.2CSF202325R1400;ABB;2CSF202325R1400;;;1;stk;Schutzeinrichtung;;;F202 F-40/0.03;Schutzeinrichtungen;;40A;;;;;;;;;8012542992837
-ABB S-ARC1 M B6 – AFDD+LS, 10 kA, 2 TE 1P+N 6 A B-Char. Fe;ABB.2CSA275901R9065;ABB;2CSA275901R9065;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B6;Schutzeinrichtungen;;6 A;;;;;;;;;8012542374312
-ABB S-ARC1 M C10 – AFDD+LS, 10 kA, 2 TE 1P+N 10 A C-Char. F;ABB.2CSA275901R9104;ABB;2CSA275901R9104;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C10;Schutzeinrichtungen;;10 A;;;;;;;;;8012542339717
-ABB S-ARC1 M C16 – AFDD+LS, 10 kA, 2 TE 1P+N 16 A C-Char. F;ABB.2CSA275901R9164;ABB;2CSA275901R9164;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C16;Schutzeinrichtungen;;16 A;;;;;;;;;8012542340416
+ABB S-ARC1 M B6 – AFDD+LS, 10 kA, 2 TE 1P+N 6 A B-Char. Fe;ABB.2CSA275901R9065;ABB;2CSA275901R9065;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B6;Schutzeinrichtungen;;6 A;;;36;;;;;;8012542374312
+ABB S-ARC1 M C10 – AFDD+LS, 10 kA, 2 TE 1P+N 10 A C-Char. F;ABB.2CSA275901R9104;ABB;2CSA275901R9104;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C10;Schutzeinrichtungen;;10 A;;;36;;;;;;8012542339717
+ABB S-ARC1 M C16 – AFDD+LS, 10 kA, 2 TE 1P+N 16 A C-Char. F;ABB.2CSA275901R9164;ABB;2CSA275901R9164;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C16;Schutzeinrichtungen;;16 A;;;36;;;;;;8012542340416
 ABB S201MT-Z6 – Sicherungsautomat Z-Char., 10kA, 6 A, 1P;ABB.2CDS271445R0378;ABB;2CDS271445R0378;;;1;stk;Schutzeinrichtung;;;S201MT-Z6;Schutzeinrichtungen;;6 A;;;;;;;;;4016779127318
 ABB DS201 M C16 A30 110V – FI/LS-Schalter 110V UNV 10kA, 1P+N, TypA;ABB.2CSR275189U1164;ABB;2CSR275189U1164;;;1;stk;Schutzeinrichtung;;;DS201 M C16 A30 110V;Schutzeinrichtungen;110V;;;;;;;;;;8012542566519
 ABB DS203NC C20 A300 – FI/LS-Schalter 6kA 3P+N Typ A, C20, 300m;ABB.2CSR256140R3204;ABB;2CSR256140R3204;;;1;stk;Schutzeinrichtung;;;DS203NC C20 A300;Schutzeinrichtungen;;;;;;;;;;;8012542831020
@@ -8777,7 +8777,7 @@ ABB S202MT-B63UC – Sicherungsautomat B-Char., 10kA, 63A, 2P;ABB.2CDS272065R063
 ABB DS201 M B6 A100 – FI/LS-Schalter 10kA, 1P+N, Typ A, B 6, 1;ABB.2CSR275180R2065;ABB;2CSR275180R2065;;;1;stk;Schutzeinrichtung;;;DS201 M B6 A100;Schutzeinrichtungen;;;;;;;;;;;8012542562719
 ABB S201M-D25 – Sicherungsautomat D-Char., 10 kA, 25 A,;ABB.2CDS271001R0251;ABB;2CDS271001R0251;;;1;stk;Schutzeinrichtung;;;S201M-D25;Schutzeinrichtungen;;25 A;;;;;;;;;4016779599498
 ABB S201M-D1 – Sicherungsautomat D-Char., 10 kA, 1 A, 1;ABB.2CDS271001R0011;ABB;2CDS271001R0011;;;1;stk;Schutzeinrichtung;;;S201M-D1;Schutzeinrichtungen;;1 A;;;;;;;;;4016779599313
-ABB S-ARC1 M C20 – AFDD+LS, 10 kA, 2 TE 1P+N 20 A C-Char. F;ABB.2CSA275901R9204;ABB;2CSA275901R9204;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C20;Schutzeinrichtungen;;20 A;;;;;;;;;8012542340317
+ABB S-ARC1 M C20 – AFDD+LS, 10 kA, 2 TE 1P+N 20 A C-Char. F;ABB.2CSA275901R9204;ABB;2CSA275901R9204;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C20;Schutzeinrichtungen;;20 A;;;36;;;;;;8012542340317
 ABB DS202CR C10 A30 – FI/LS-Schalter 6 kA, 2P, Typ A, C10, 30;ABB.2CSR752140R1104;ABB;2CSR752140R1104;;;1;stk;Schutzeinrichtung;;;DS202CR C10 A30;Schutzeinrichtungen;;;;;;;;;;;4022903033677
 ABB FS401E-C16/0.03 – FI/LS-Schalter 1P+N, 6 kA, C-Charak., 16;ABB.2CCG001665R0001;ABB;2CCG001665R0001;;;1;stk;Schutzeinrichtung;;;FS401E-C16/0.03;Schutzeinrichtungen;;;;;;;;;;;7612271521349
 ABB DDA203 A-25/0.3 – FI-Block für S203/S303 3P, Typ A, 25A, 3;ABB.2CSB203101R3250;ABB;2CSB203101R3250;;;1;stk;Schutzeinrichtung;;;DDA203 A-25/0.3;Schutzeinrichtungen;;25A;;;;;;;;;8012542797302
@@ -10770,7 +10770,7 @@ ABB ZLS970N300 – SMISSLINE Universaladapter für N-Leiter;ABB.2CCA180561R0001;
 ABB DS802P-C125/0.3A – FI/LS-Kombination Icu=50 kA, 240/415V AC;ABB.2CCG001311R0001;ABB;2CCG001311R0001;;;1;stk;Schutzeinrichtung;;;DS802P-C125/0.3A;Schutzeinrichtungen;240/415V AC;;;;;;;;;;7612271517809
 ABB ZLS971300 – SMISSLINE Universaladapter für L1-L2-L3;ABB.2CCA180560R0001;ABB;2CCA180560R0001;;;1;stk;Schutzeinrichtung;;;ZLS971300;Schutzeinrichtungen;;;;;;;;;;;7612271444754
 ABB ZLS971N300 – SMISSLINE Universaladapter für N-Leiter;ABB.2CCA180562R0001;ABB;2CCA180562R0001;;;1;stk;Schutzeinrichtung;;;ZLS971N300;Schutzeinrichtungen;;;;;;;;;;;7612271444778
-ABB F-ARI2Test A-63/0.03 – FI-Schalter, 5 TE, 2P, Typ A, 63A, 30mA,;ABB.2CSF302131R1630;ABB;2CSF302131R1630;;;1;stk;Schutzeinrichtung;;;F-ARI2Test A-63/0.03;Schutzeinrichtungen;;63A;;;;;;;;;8012542293453
+ABB F-ARI2Test A-63/0.03 – FI-Schalter, 5 TE, 2P, Typ A, 63A, 30mA,;ABB.2CSF302131R1630;ABB;2CSF302131R1630;;;1;stk;Schutzeinrichtung;;;F-ARI2Test A-63/0.03;Schutzeinrichtungen;;63A;;;90;;;;;;8012542293453
 ABB DS301CT C6 A30 – FI/LS-Schalter 6kA, 1P+N, Typ A, C6, 30m;ABB.2CSR255164R1064;ABB;2CSR255164R1064;;;1;stk;Schutzeinrichtung;;;DS301CT C6 A30;Schutzeinrichtungen;;;;;;;;;;;8012542363057
 ABB ZLS973N300 – SMISSLINE Universaladapter für N-Leiter;ABB.2CCA180566R0001;ABB;2CCA180566R0001;;;1;stk;Schutzeinrichtung;;;ZLS973N300;Schutzeinrichtungen;;;;;;;;;;;7612271444815
 ABB DS802P-D125/1AS – FI/LS-Kombination Icu=50 kA, 240/415V AC;ABB.2CCG001324R0001;ABB;2CCG001324R0001;;;1;stk;Schutzeinrichtung;;;DS802P-D125/1AS;Schutzeinrichtungen;240/415V AC;;;;;;;;;;7612271517939
@@ -10780,10 +10780,10 @@ ABB DS802P-K125/1AS – FI/LS-Kombination Icu=50 kA, 240/415V AC;ABB.2CCG001325R
 ABB ZLS973N – SMISSLINE Universaladapter für N-Leiter;ABB.2CCA180558R0001;ABB;2CCA180558R0001;;;1;stk;Schutzeinrichtung;;;ZLS973N;Schutzeinrichtungen;;;;;;;;;;;7612271444730
 ABB DS802P-K125/0.3A – FI/LS-Kombination Icu=50 kA, 240/415V AC;ABB.2CCG001313R0001;ABB;2CCG001313R0001;;;1;stk;Schutzeinrichtung;;;DS802P-K125/0.3A;Schutzeinrichtungen;240/415V AC;;;;;;;;;;7612271517823
 ABB SU204M-C3 – Sicherungsautomat C-Char., 10kA, 3A, 4P;ABB.2CDS274337R0034;ABB;2CDS274337R0034;;;1;stk;Schutzeinrichtung;;;SU204M-C3;Schutzeinrichtungen;;3A;;;;;;;;;4016779931472
-ABB F-ATI4Test A-25/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 25A, 300mA;ABB.2CSF304130R3250;ABB;2CSF304130R3250;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-25/0.3;Schutzeinrichtungen;;25A;;;;;;;;;8012542289456
+ABB F-ATI4Test A-25/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 25A, 300mA;ABB.2CSF304130R3250;ABB;2CSF304130R3250;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-25/0.3;Schutzeinrichtungen;;25A;;;126;;;;;;8012542289456
 ABB F202 A S-100/0.3 – FI-Schutzschalter 2P, Typ A, 100A, 300mA;ABB.2CSF202201R3900;ABB;2CSF202201R3900;;;1;stk;Schutzeinrichtung;;;F202 A S-100/0.3;Schutzeinrichtungen;;100A;;;;;;;;;8012542916109
 ABB S801S-UCK4 – Hochleistungs-Sicherungsautomat 4A, K, 2;ABB.2CCF019985R0001;ABB;2CCF019985R0001;;;1;stk;Schutzeinrichtung;;;S801S-UCK4;Schutzeinrichtungen;;4A;;;;;;;;;7612271500511
-ABB F-ATI4Test A-40/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 40A, 300mA;ABB.2CSF304130R3400;ABB;2CSF304130R3400;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-40/0.3;Schutzeinrichtungen;;40A;;;;;;;;;8012542289555
+ABB F-ATI4Test A-40/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 40A, 300mA;ABB.2CSF304130R3400;ABB;2CSF304130R3400;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-40/0.3;Schutzeinrichtungen;;40A;;;126;;;;;;8012542289555
 ABB F202 A S-100/0.1 – FI-Schutzschalter 2P, Typ A, 100A, 100mA;ABB.2CSF202201R2900;ABB;2CSF202201R2900;;;1;stk;Schutzeinrichtung;;;F202 A S-100/0.1;Schutzeinrichtungen;;100A;;;;;;;;;8012542916000
 ABB SU204M-C13 – Sicherungsautomat C-Char., 10kA, 13A, 4P;ABB.2CDS274337R0134;ABB;2CDS274337R0134;;;1;stk;Schutzeinrichtung;;;SU204M-C13;Schutzeinrichtungen;;13A;;;;;;;;;4016779931540
 ABB SU204M-K1.6 – Sicherungsautomat K-Char., 10kA, 1,6A, 4;ABB.2CDS274337R0257;ABB;2CDS274337R0257;;;1;stk;Schutzeinrichtung;;;SU204M-K1.6;Schutzeinrichtungen;;1,6A;;;;;;;;;4016779930536
@@ -11180,7 +11180,7 @@ ABB S202MT-C50UC – Sicherungsautomat C-Char., 10kA, 50 A, 2;ABB.2CDS272065R050
 ABB S201MT-C4NA – Sicherungsautomat C-Char., 10kA, 4A, 1P,;ABB.2CDS271446R0044;ABB;2CDS271446R0044;;;1;stk;Schutzeinrichtung;;;S201MT-C4NA;Schutzeinrichtungen;;4A;;;;;;;;;4016779123495
 ABB OVR T2 80-275s P TS – SPD T2 mit Reserve-Varistor 230/400 V 1-;ABB.2CTB815708R0000;ABB;2CTB815708R0000;;;1;stk;Schutzeinrichtung;;;OVR T2 80-275s P TS;Schutzeinrichtungen;230/400 V;;;;;;;;;;3660308525406
 ABB OVR T2 40-440s P TS – SPD T2 mit Reserve-Varistor 400/690 V 1P;ABB.2CTB815704R2900;ABB;2CTB815704R2900;;;1;stk;Schutzeinrichtung;;;OVR T2 40-440s P TS;Schutzeinrichtungen;400/690 V;;;;;;;;;;3660308525369
-ABB S-ARC1 M B20 – AFDD+LS, 10 kA, 2 TE 1P+N 20 A B-Char. F;ABB.2CSA275901R9205;ABB;2CSA275901R9205;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B20;Schutzeinrichtungen;;20 A;;;;;;;;;8012542341215
+ABB S-ARC1 M B20 – AFDD+LS, 10 kA, 2 TE 1P+N 20 A B-Char. F;ABB.2CSA275901R9205;ABB;2CSA275901R9205;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B20;Schutzeinrichtungen;;20 A;;;36;;;;;;8012542341215
 ABB S201MT-C30 – Sicherungsautomat C-Char., 10kA, 30A, 1P;ABB.2CDS271445R0304;ABB;2CDS271445R0304;;;1;stk;Schutzeinrichtung;;;S201MT-C30;Schutzeinrichtungen;;30A;;;;;;;;;4016779123372
 ABB OVR T2 N 80-275s P Q – SPD T2 mit Reserve-Varistor 230/400 V Su;ABB.2CTB815708R2500;ABB;2CTB815708R2500;;;1;stk;Schutzeinrichtung;;;OVR T2 N 80-275s P Q;Schutzeinrichtungen;230/400 V;;;;;;;;;;3660308525536
 ABB OVR T2 N 80-275s C Q – Ersatzmodul, Summenfunkenstrecke T2 Imax;ABB.2CTB815708R2800;ABB;2CTB815708R2800;;;1;stk;Schutzeinrichtung;;;OVR T2 N 80-275s C Q;Schutzeinrichtungen;;;;;;;;;;;3660308525550
@@ -11195,17 +11195,17 @@ ABB S202MT-K0.5UC – Sicherungsautomat K-Char., 10kA, 0,5 A,;ABB.2CDS272065R015
 ABB OVR T2 4L 80-440s P – SPD T2 mit Reserve-Var. 400/690 V TNS 3P;ABB.2CTB815708R4000;ABB;2CTB815708R4000;;;1;stk;Schutzeinrichtung;;;OVR T2 4L 80-440s P;Schutzeinrichtungen;400/690 V;;;;;;;;;;3660308525598
 ABB OVR T2 N3 40-440 P Q – SPD Typ 2 für 400/690 V TT-3Ph. + TN-S N;ABB.2CTB803873R1500;ABB;2CTB803873R1500;;;1;stk;Schutzeinrichtung;;;OVR T2 N3 40-440 P Q;Schutzeinrichtungen;400/690 V;;;;;;;;;;3660308520098
 ABB S201MT-C5NA – Sicherungsautomat C-Char., 10kA, 5A, 1P,;ABB.2CDS271446R0054;ABB;2CDS271446R0054;;;1;stk;Schutzeinrichtung;;;S201MT-C5NA;Schutzeinrichtungen;;5A;;;;;;;;;4016779123501
-ABB S-ARC1 C40 – AFDD+LS, 6 kA, 2 TE 1P+N 40 A C-Char. Fe;ABB.2CSA255901R9404;ABB;2CSA255901R9404;;;1;stk;Schutzeinrichtung;;;S-ARC1 C40;Schutzeinrichtungen;;40 A;;;;;;;;;8012542373919
-ABB S-ARC1 C25 – AFDD+LS, 6 kA, 2 TE 1P+N 25 A C-Char. Fe;ABB.2CSA255901R9254;ABB;2CSA255901R9254;;;1;stk;Schutzeinrichtung;;;S-ARC1 C25;Schutzeinrichtungen;;25 A;;;;;;;;;8012542374114
+ABB S-ARC1 C40 – AFDD+LS, 6 kA, 2 TE 1P+N 40 A C-Char. Fe;ABB.2CSA255901R9404;ABB;2CSA255901R9404;;;1;stk;Schutzeinrichtung;;;S-ARC1 C40;Schutzeinrichtungen;;40 A;;;36;;;;;;8012542373919
+ABB S-ARC1 C25 – AFDD+LS, 6 kA, 2 TE 1P+N 25 A C-Char. Fe;ABB.2CSA255901R9254;ABB;2CSA255901R9254;;;1;stk;Schutzeinrichtung;;;S-ARC1 C25;Schutzeinrichtungen;;25 A;;;36;;;;;;8012542374114
 ABB S201MT-C63NA – Sicherungsautomat C-Char., 10kA, 63A, 1P;ABB.2CDS271446R0634;ABB;2CDS271446R0634;;;1;stk;Schutzeinrichtung;;;S201MT-C63NA;Schutzeinrichtungen;;63A;;;;;;;;;4016779123655
 ABB S202MT-D2 – Sicherungsautomat D-Char., 10kA, 2A, 2P;ABB.2CDS272445R0021;ABB;2CDS272445R0021;;;1;stk;Schutzeinrichtung;;;S202MT-D2;Schutzeinrichtungen;;2A;;;;;;;;;4016779125017
 ABB S201MT-C60NA – Sicherungsautomat C-Char., 10kA, 60A, 1P;ABB.2CDS271446R0604;ABB;2CDS271446R0604;;;1;stk;Schutzeinrichtung;;;S201MT-C60NA;Schutzeinrichtungen;;60A;;;;;;;;;4016779123648
 ABB S202MT-C63 – Sicherungsautomat C-Char., 10kA, 63A, 2P;ABB.2CDS272445R0634;ABB;2CDS272445R0634;;;1;stk;Schutzeinrichtung;;;S202MT-C63;Schutzeinrichtungen;;63A;;;;;;;;;4016779123877
 ABB OVR T2 40-275s P TS – SPD T2 mit Reserve-Varistor 230/400 V 1-;ABB.2CTB815704R0000;ABB;2CTB815704R0000;;;1;stk;Schutzeinrichtung;;;OVR T2 40-275s P TS;Schutzeinrichtungen;230/400 V;;;;;;;;;;3660308525222
 ABB S201MT-C40NA – Sicherungsautomat C-Char., 10kA, 40A, 1P;ABB.2CDS271446R0404;ABB;2CDS271446R0404;;;1;stk;Schutzeinrichtung;;;S201MT-C40NA;Schutzeinrichtungen;;40A;;;;;;;;;4016779123624
-ABB S-ARC1 M B40 – AFDD+LS, 10 kA, 2 TE 1P+N 40 A B-Char. F;ABB.2CSA275901R9405;ABB;2CSA275901R9405;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B40;Schutzeinrichtungen;;40 A;;;;;;;;;8012542339915
+ABB S-ARC1 M B40 – AFDD+LS, 10 kA, 2 TE 1P+N 40 A B-Char. F;ABB.2CSA275901R9405;ABB;2CSA275901R9405;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B40;Schutzeinrichtungen;;40 A;;;36;;;;;;8012542339915
 ABB OVR T2 N1 40-275 P Q – SPD Typ 2 für 230/400V TT-1Phasig N+1P,;ABB.2CTB803872R1100;ABB;2CTB803872R1100;;;1;stk;Schutzeinrichtung;;;OVR T2 N1 40-275 P Q;Schutzeinrichtungen;230/400V;;;;;;;;;;3660308519757
-ABB S-ARC1 M B32 – AFDD+LS, 10 kA, 2 TE 1P+N 32 A B-Char. F;ABB.2CSA275901R9325;ABB;2CSA275901R9325;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B32;Schutzeinrichtungen;;32 A;;;;;;;;;8012542341314
+ABB S-ARC1 M B32 – AFDD+LS, 10 kA, 2 TE 1P+N 32 A B-Char. F;ABB.2CSA275901R9325;ABB;2CSA275901R9325;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B32;Schutzeinrichtungen;;32 A;;;36;;;;;;8012542341314
 ABB S203MT-B13NA – Sicherungsautomat B-Char., 10kA, 13A, 3P;ABB.2CDS273446R0135;ABB;2CDS273446R0135;;;1;stk;Schutzeinrichtung;;;S203MT-B13NA;Schutzeinrichtungen;;13A;;;;;;;;;4016779122900
 ABB S202MT-K0,5 – Sicherungsautomat K-Char., 10kA, 0,5 A,;ABB.2CDS272445R0157;ABB;2CDS272445R0157;;;1;stk;Schutzeinrichtung;;;S202MT-K0,5;Schutzeinrichtungen;;0,5 A;;;;;;;;;4016779126328
 ABB S203MT-B20NA – Sicherungsautomat B-Char., 10kA, 20A, 3P;ABB.2CDS273446R0205;ABB;2CDS273446R0205;;;1;stk;Schutzeinrichtung;;;S203MT-B20NA;Schutzeinrichtungen;;20A;;;;;;;;;4016779122931
@@ -11215,7 +11215,7 @@ ABB S201MT-D1,6NA – Sicherungsautomat D-Char., 10kA, 1,6A, 1;ABB.2CDS271446R09
 ABB S202MT-D16 – Sicherungsautomat D-Char., 10kA, 16A, 2P;ABB.2CDS272445R0161;ABB;2CDS272445R0161;;;1;stk;Schutzeinrichtung;;;S202MT-D16;Schutzeinrichtungen;;16A;;;;;;;;;4016779125109
 ABB S202MT-C5 – Sicherungsautomat C-Char., 10kA, 5A, 2P;ABB.2CDS272445R0054;ABB;2CDS272445R0054;;;1;stk;Schutzeinrichtung;;;S202MT-C5;Schutzeinrichtungen;;5A;;;;;;;;;4016779123723
 ABB S203MT-B13UC – Sicherungsautomat B-Char., 10kA, 13A, 3P;ABB.2CDS273065R0135;ABB;2CDS273065R0135;;;1;stk;Schutzeinrichtung;;;S203MT-B13UC;Schutzeinrichtungen;;13A;;;;;;;;;4013614465536
-ABB S-ARC1 M C13 – AFDD+LS, 10 kA, 2 TE 1P+N 13 A C-Char. F;ABB.2CSA275901R9134;ABB;2CSA275901R9134;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C13;Schutzeinrichtungen;;13 A;;;;;;;;;8012542339618
+ABB S-ARC1 M C13 – AFDD+LS, 10 kA, 2 TE 1P+N 13 A C-Char. F;ABB.2CSA275901R9134;ABB;2CSA275901R9134;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C13;Schutzeinrichtungen;;13 A;;;36;;;;;;8012542339618
 ABB S201MT-C50UC – Sicherungsautomat C-Char., 10kA, 50 A, 1;ABB.2CDS271065R0504;ABB;2CDS271065R0504;;;1;stk;Schutzeinrichtung;;;S201MT-C50UC;Schutzeinrichtungen;;50 A;;;;;;;;;4013614448652
 ABB S203MT-B15NA – Sicherungsautomat B-Char., 10kA, 15A, 3P;ABB.2CDS273446R0155;ABB;2CDS273446R0155;;;1;stk;Schutzeinrichtung;;;S203MT-B15NA;Schutzeinrichtungen;;15A;;;;;;;;;4016779122917
 ABB S202MT-K0.75UC – Sicherungsautomat K-Char., 10kA, 0,75 A,;ABB.2CDS272065R0187;ABB;2CDS272065R0187;;;1;stk;Schutzeinrichtung;;;S202MT-K0.75UC;Schutzeinrichtungen;;0,75 A;;;;;;;;;4013614448980
@@ -11226,8 +11226,8 @@ ABB S202MT-D8 – Sicherungsautomat D-Char., 10kA, 8A, 2P;ABB.2CDS272445R0081;AB
 ABB OVR T2-T3 20-275 P T – SPD Typ 2 für 230/400V 1P, Imax 20kA, In;ABB.2CTB803871R2500;ABB;2CTB803871R2500;;;1;stk;Schutzeinrichtung;;;OVR T2-T3 20-275 P T;Schutzeinrichtungen;230/400V;;;;;;;;;;3660308519573
 ABB OVR T2 N3 40-275 P Q – SPD Typ 2 für 230/400V TT-3Ph. + TN-S N+;ABB.2CTB803873R1100;ABB;2CTB803873R1100;;;1;stk;Schutzeinrichtung;;;OVR T2 N3 40-275 P Q;Schutzeinrichtungen;230/400V;;;;;;;;;;3660308520036
 ABB S202MT-K0.2UC – Sicherungsautomat K-Char., 10kA, 0,2 A,;ABB.2CDS272065R0087;ABB;2CDS272065R0087;;;1;stk;Schutzeinrichtung;;;S202MT-K0.2UC;Schutzeinrichtungen;;0,2 A;;;;;;;;;4013614448911
-ABB S-ARC1 M B25 – AFDD+LS, 10 kA, 2 TE 1P+N 25 A B-Char. F;ABB.2CSA275901R9255;ABB;2CSA275901R9255;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B25;Schutzeinrichtungen;;25 A;;;;;;;;;8012542341413
-ABB S-ARC1 M C32 – AFDD+LS, 10 kA, 2 TE 1P+N 32 A C-Char. F;ABB.2CSA275901R9324;ABB;2CSA275901R9324;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C32;Schutzeinrichtungen;;32 A;;;;;;;;;8012542340119
+ABB S-ARC1 M B25 – AFDD+LS, 10 kA, 2 TE 1P+N 25 A B-Char. F;ABB.2CSA275901R9255;ABB;2CSA275901R9255;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B25;Schutzeinrichtungen;;25 A;;;36;;;;;;8012542341413
+ABB S-ARC1 M C32 – AFDD+LS, 10 kA, 2 TE 1P+N 32 A C-Char. F;ABB.2CSA275901R9324;ABB;2CSA275901R9324;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C32;Schutzeinrichtungen;;32 A;;;36;;;;;;8012542340119
 ABB S203MT-B35 – Sicherungsautomat B-Char., 10kA, 35A, 3P;ABB.2CDS273445R0355;ABB;2CDS273445R0355;;;1;stk;Schutzeinrichtung;;;S203MT-B35;Schutzeinrichtungen;;35A;;;;;;;;;4016779122771
 ABB OVR T2 4L 80-440s P – SPD T2 mit Reserve-Varistor 400/690 V TN;ABB.2CTB815708R5200;ABB;2CTB815708R5200;;;1;stk;Schutzeinrichtung;;;OVR T2 4L 80-440s P;Schutzeinrichtungen;400/690 V;;;;;;;;;;3660308525635
 ABB S201MT-C6NA – Sicherungsautomat C-Char., 10kA, 6A, 1P,;ABB.2CDS271446R0064;ABB;2CDS271446R0064;;;1;stk;Schutzeinrichtung;;;S201MT-C6NA;Schutzeinrichtungen;;6A;;;;;;;;;4016779123518
@@ -11245,7 +11245,7 @@ ABB S204MT-K40 – Sicherungsautomat K-Char., 10kA, 40 A, 4;ABB.2CDS274445R0557;
 ABB S201MT-D2NA – Sicherungsautomat D-Char., 10kA, 2A, 1P,;ABB.2CDS271446R0021;ABB;2CDS271446R0021;;;1;stk;Schutzeinrichtung;;;S201MT-D2NA;Schutzeinrichtungen;;2A;;;;;;;;;4016779124799
 ABB S202MT-D4 – Sicherungsautomat D-Char., 10kA, 4A, 2P;ABB.2CDS272445R0041;ABB;2CDS272445R0041;;;1;stk;Schutzeinrichtung;;;S202MT-D4;Schutzeinrichtungen;;4A;;;;;;;;;4016779125031
 ABB S203MT-B32NA – Sicherungsautomat B-Char., 10kA, 32A, 3P;ABB.2CDS273446R0325;ABB;2CDS273446R0325;;;1;stk;Schutzeinrichtung;;;S203MT-B32NA;Schutzeinrichtungen;;32A;;;;;;;;;4016779122962
-ABB S-ARC1 M C40 – AFDD+LS, 10 kA, 2 TE 1P+N 40 A C-Char. F;ABB.2CSA275901R9404;ABB;2CSA275901R9404;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C40;Schutzeinrichtungen;;40 A;;;;;;;;;8012542340010
+ABB S-ARC1 M C40 – AFDD+LS, 10 kA, 2 TE 1P+N 40 A C-Char. F;ABB.2CSA275901R9404;ABB;2CSA275901R9404;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C40;Schutzeinrichtungen;;40 A;;;36;;;;;;8012542340010
 ABB S202MT-K30UC – Sicherungsautomat K-Char., 10kA, 30 A, 2;ABB.2CDS272065R0527;ABB;2CDS272065R0527;;;1;stk;Schutzeinrichtung;;;S202MT-K30UC;Schutzeinrichtungen;;30 A;;;;;;;;;4013614449321
 ABB OVR T2 N1 40-350 P Q – SPD Typ 2 für 230/400V TT-1Phasig N+1P,;ABB.2CTB803882R1100;ABB;2CTB803882R1100;;;1;stk;Schutzeinrichtung;;;OVR T2 N1 40-350 P Q;Schutzeinrichtungen;230/400V;;;;;;;;;;3660308519795
 ABB S204MT-K50UC – Sicherungsautomat K-Char., 10kA, 50 A, 4;ABB.2CDS274065R0577;ABB;2CDS274065R0577;;;1;stk;Schutzeinrichtung;;;S204MT-K50UC;Schutzeinrichtungen;;50 A;;;;;;;;;4013614447495
@@ -11265,7 +11265,7 @@ ABB S203MT-B60NA – Sicherungsautomat B-Char., 10kA, 60A, 3P;ABB.2CDS273446R060
 ABB S203MT-B25UC – Sicherungsautomat B-Char., 10kA, 25 A, 3;ABB.2CDS273065R0255;ABB;2CDS273065R0255;;;1;stk;Schutzeinrichtung;;;S203MT-B25UC;Schutzeinrichtungen;;25 A;;;;;;;;;4013614465567
 ABB S203MT-B30NA – Sicherungsautomat B-Char., 10kA, 30A, 3P;ABB.2CDS273446R0305;ABB;2CDS273446R0305;;;1;stk;Schutzeinrichtung;;;S203MT-B30NA;Schutzeinrichtungen;;30A;;;;;;;;;4016779122955
 ABB S203MT-B32 – Sicherungsautomat B-Char., 10kA, 32 A, 3;ABB.2CDS273445R0325;ABB;2CDS273445R0325;;;1;stk;Schutzeinrichtung;;;S203MT-B32;Schutzeinrichtungen;;32 A;;;;;;;;;4016779122764
-ABB S-ARC1 M C25 – AFDD+LS, 10 kA, 2 TE 1P+N 25 A C-Char. F;ABB.2CSA275901R9254;ABB;2CSA275901R9254;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C25;Schutzeinrichtungen;;25 A;;;;;;;;;8012542340218
+ABB S-ARC1 M C25 – AFDD+LS, 10 kA, 2 TE 1P+N 25 A C-Char. F;ABB.2CSA275901R9254;ABB;2CSA275901R9254;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C25;Schutzeinrichtungen;;25 A;;;36;;;;;;8012542340218
 ABB OVR T2 N 80-440s C Q – Ersatzmodul, Summenfunkenstrecke T2 mit;ABB.2CTB815708R5700;ABB;2CTB815708R5700;;;1;stk;Schutzeinrichtung;;;OVR T2 N 80-440s C Q;Schutzeinrichtungen;;;;;;;;;;;3660308525666
 ABB S201MT-D16NA – Sicherungsautomat D-Char., 10kA, 16A, 1P;ABB.2CDS271446R0161;ABB;2CDS271446R0161;;;1;stk;Schutzeinrichtung;;;S201MT-D16NA;Schutzeinrichtungen;;16A;;;;;;;;;4016779124881
 ABB S201MT-D6NA – Sicherungsautomat D-Char., 10kA, 6A, 1P,;ABB.2CDS271446R0061;ABB;2CDS271446R0061;;;1;stk;Schutzeinrichtung;;;S201MT-D6NA;Schutzeinrichtungen;;6A;;;;;;;;;4016779124836
@@ -11288,7 +11288,7 @@ ABB S202MT-K25 – Sicherungsautomat K-Char., 10kA, 25 A, 2;ABB.2CDS272445R0517;
 ABB S201MT-K0,5 – Sicherungsautomat K-Char., 10kA, 0,5 A,;ABB.2CDS271445R0157;ABB;2CDS271445R0157;;;1;stk;Schutzeinrichtung;;;S201MT-K0,5;Schutzeinrichtungen;;0,5 A;;;;;;;;;4016779125864
 ABB S202MT-K13UC – Sicherungsautomat K-Char., 10kA, 13A, 2P;ABB.2CDS272065R0447;ABB;2CDS272065R0447;;;1;stk;Schutzeinrichtung;;;S202MT-K13UC;Schutzeinrichtungen;;13A;;;;;;;;;4013614449215
 ABB S204MT-Z32UC – Sicherungsautomat Z-Char., 10kA, 32 A, 4;ABB.2CDS274065R0538;ABB;2CDS274065R0538;;;1;stk;Schutzeinrichtung;;;S204MT-Z32UC;Schutzeinrichtungen;;32 A;;;;;;;;;4013614447440
-ABB S-ARC1 M C6 – AFDD+LS, 10 kA, 2 TE 1P+N 6 A C-Char. Fe;ABB.2CSA275901R9064;ABB;2CSA275901R9064;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C6;Schutzeinrichtungen;;6 A;;;;;;;;;8012542339816
+ABB S-ARC1 M C6 – AFDD+LS, 10 kA, 2 TE 1P+N 6 A C-Char. Fe;ABB.2CSA275901R9064;ABB;2CSA275901R9064;;;1;stk;Schutzeinrichtung;;;S-ARC1 M C6;Schutzeinrichtungen;;6 A;;;36;;;;;;8012542339816
 ABB S202MT-K1 – Sicherungsautomat K-Char., 10kA, 1 A, 2P;ABB.2CDS272445R0217;ABB;2CDS272445R0217;;;1;stk;Schutzeinrichtung;;;S202MT-K1;Schutzeinrichtungen;;1 A;;;;;;;;;4016779126342
 ABB S201MT-D20NA – Sicherungsautomat D-Char., 10kA, 20A, 1P;ABB.2CDS271446R0201;ABB;2CDS271446R0201;;;1;stk;Schutzeinrichtung;;;S201MT-D20NA;Schutzeinrichtungen;;20A;;;;;;;;;4016779124898
 ABB OVR T2-T3 N3 20-440 – SPD Typ 2 für 400/690 V TT-3Ph. + TN-S N;ABB.2CTB803873R1700;ABB;2CTB803873R1700;;;1;stk;Schutzeinrichtung;;;OVR T2-T3 N3 20-440;Schutzeinrichtungen;400/690 V;;;;;;;;;;3660308520722
@@ -11684,7 +11684,7 @@ ABB S204M-B40UC – Sicherungsautomat B-Char., 10 kA, 40 A,;ABB.2CDS274061R0405;
 ABB S203-Z50NA – Sicherungsautomat Z-Char., 6 kA, 50 A, 3;ABB.2CDS253103R0578;ABB;2CDS253103R0578;;;1;stk;Schutzeinrichtung;;;S203-Z50NA;Schutzeinrichtungen;;50 A;;;;;;;;;4016779552141
 ABB S203MT-K0,5 – Sicherungsautomat K-Char., 10kA, 0,5 A,;ABB.2CDS273445R0157;ABB;2CDS273445R0157;;;1;stk;Schutzeinrichtung;;;S203MT-K0,5;Schutzeinrichtungen;;0,5 A;;;;;;;;;4016779126557
 ABB S201-D40 – Sicherungsautomat D-Char., 6 kA, 40 A, 1;ABB.2CDS251001R0401;ABB;2CDS251001R0401;;;1;stk;Schutzeinrichtung;;;S201-D40;Schutzeinrichtungen;;40 A;;;;;;;;;4016779530071
-ABB DSW3 – DIN-Schiene/Hutprofilschiene 3TE;ABB.GHS2101926R0003;ABB;GHS2101926R0003;;;1;stk;Schutzeinrichtung;;;DSW3;Schutzeinrichtungen;;;;;;;;;;;4012233136001
+ABB DSW3 – DIN-Schiene/Hutprofilschiene 3TE;ABB.GHS2101926R0003;ABB;GHS2101926R0003;;;1;stk;Schutzeinrichtung;;;DSW3;Schutzeinrichtungen;;;;;54;;;;;;4012233136001
 ABB S203MT-K0.75UC – Sicherungsautomat K-Char., 10kA, 0,75 A,;ABB.2CDS273065R0187;ABB;2CDS273065R0187;;;1;stk;Schutzeinrichtung;;;S203MT-K0.75UC;Schutzeinrichtungen;;0,75 A;;;;;;;;;4013614447730
 ABB DS201 M C10 A30 – FI/LS-Schalter 10kA 1P+N, Typ A, C 10, 3;ABB.2CSR275180U1104;ABB;2CSR275180U1104;;;1;stk;Schutzeinrichtung;;;DS201 M C10 A30;Schutzeinrichtungen;;;;;;;;;;;8012542581611
 ABB CT1M-S-30 250 – Kabelumbau-Stromwandler S-250/5A, 3.75VA;ABB.2CSG280745R1000;ABB;2CSG280745R1000;;;1;stk;Schutzeinrichtung;;;CT1M-S-30 250;Schutzeinrichtungen;;5A;;;;;;;;;8012542807452
@@ -11715,7 +11715,7 @@ ABB S802N-C8 – Hochleistungs-Sicherungsautomat, 2P, C-C;ABB.2CCS892001R0084;AB
 ABB S802N-B25 – Hochleist.-Sicherungsaut., 25A, B, 400V;ABB.2CCS892001R0255;ABB;2CCS892001R0255;;;1;stk;Schutzeinrichtung;;;S802N-B25;Schutzeinrichtungen;400V;25A;;;;;;;;;7612271203962
 ABB S201MT-Z16 – Sicherungsautomat Z-Char., 10kA, 16 A, 1;ABB.2CDS271445R0468;ABB;2CDS271445R0468;;;1;stk;Schutzeinrichtung;;;S201MT-Z16;Schutzeinrichtungen;;16 A;;;;;;;;;4016779127363
 ABB DS201 M B6 F30 – FI/LS-Schalter 10kA, 1P+N, Typ F, B 6, 3;ABB.2CSR275580R1065;ABB;2CSR275580R1065;;;1;stk;Schutzeinrichtung;;;DS201 M B6 F30;Schutzeinrichtungen;;;;;;;;;;;8012542594413
-ABB DSW6 – DIN-Schiene/Hutprofilschiene 6TE;ABB.GHS2101926R0006;ABB;GHS2101926R0006;;;1;stk;Schutzeinrichtung;;;DSW6;Schutzeinrichtungen;;;;;;;;;;;4012233136209
+ABB DSW6 – DIN-Schiene/Hutprofilschiene 6TE;ABB.GHS2101926R0006;ABB;GHS2101926R0006;;;1;stk;Schutzeinrichtung;;;DSW6;Schutzeinrichtungen;;;;;108;;;;;;4012233136209
 ABB CT1M-S-30 100 – Kabelumbau-Stromwandler S-100/5A, 1.5VA,;ABB.2CSG280725R1000;ABB;2CSG280725R1000;;;1;stk;Schutzeinrichtung;;;CT1M-S-30 100;Schutzeinrichtungen;;5A;;;;;;;;;8012542807254
 ABB S204M-C0.5UC – Sicherungsautomat C-Char., 10 kA, 0.5 A,;ABB.2CDS274061R0984;ABB;2CDS274061R0984;;;1;stk;Schutzeinrichtung;;;S204M-C0.5UC;Schutzeinrichtungen;;0.5 A;;;;;;;;;4013614437359
 ABB S203-Z8NA – Sicherungsautomat Z-Char., 6 kA, 8 A, 3P;ABB.2CDS253103R0408;ABB;2CDS253103R0408;;;1;stk;Schutzeinrichtung;;;S203-Z8NA;Schutzeinrichtungen;;8 A;;;;;;;;;4016779533003
@@ -12222,7 +12222,7 @@ ABB SU203M-K20 – Sicherungsautomat K-Char., 10kA, 20A, 3P;ABB.2CDS273337R0487;
 ABB SU203M-K63 – Sicherungsautomat K-Char., 10kA, 63A, 3P;ABB.2CDS273337R0607;ABB;2CDS273337R0607;;;1;stk;Schutzeinrichtung;;;SU203M-K63;Schutzeinrichtungen;;63A;;;;;;;;;4016779930475
 ABB SU203M-K50 – Sicherungsautomat K-Char., 10kA, 50A, 3P;ABB.2CDS273337R0577;ABB;2CDS273337R0577;;;1;stk;Schutzeinrichtung;;;SU203M-K50;Schutzeinrichtungen;;50A;;;;;;;;;4016779930451
 ABB S201M-Z10UC – Sicherungsautomat Z-Char., 10 kA, 10 A,;ABB.2CDS271061R0428;ABB;2CDS271061R0428;;;1;stk;Schutzeinrichtung;;;S201M-Z10UC;Schutzeinrichtungen;;10 A;;;;;;;;;4013614431203
-ABB F-ATI4Test A-40/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 40A, 30mA,;ABB.2CSF304130R1400;ABB;2CSF304130R1400;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-40/0.03;Schutzeinrichtungen;;40A;;;;;;;;;8012542289258
+ABB F-ATI4Test A-40/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 40A, 30mA,;ABB.2CSF304130R1400;ABB;2CSF304130R1400;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-40/0.03;Schutzeinrichtungen;;40A;;;126;;;;;;8012542289258
 ABB ZLBM2-1P-M12 – Sicherungslasttrennschalter 1-polig scha;ABB.1SEP620012R1000;ABB;1SEP620012R1000;;;1;stk;Schutzeinrichtung;;;ZLBM2-1P-M12;Schutzeinrichtungen;;;;;;;;;;;7025840088271
 ABB ZLBM00-1P-M8 – Sicherungslasttrennschalter 1-polig scha;ABB.1SEP620010R1000;ABB;1SEP620010R1000;;;1;stk;Schutzeinrichtung;;;ZLBM00-1P-M8;Schutzeinrichtungen;;;;;;;;;;;7025840088110
 ABB E 9F14 GG25 – Zylindrische Sicherung 25A, 14 x 51 mm;ABB.2CSM256423R1801;ABB;2CSM256423R1801;;;1;stk;Schutzeinrichtung;;;E 9F14 GG25;Schutzeinrichtungen;;25A;;;;;;;;;8012542564232
@@ -12254,8 +12254,8 @@ ABB FS403MK-C16/0.03 – FI/LS-Schalter 3P+N, 10 A, C-Charak., 16;ABB.2CCG001749
 ABB ZLBM00-3P-NOV – Sicherungslasttrennschalter 3-polig scha;ABB.1SEP620010R3010;ABB;1SEP620010R3010;;;1;stk;Schutzeinrichtung;;;ZLBM00-3P-NOV;Schutzeinrichtungen;;;;;;;;;;;7025840093626
 ABB S802PV-SP20 – Strangsicherung für Photovoltaikanlagen;ABB.2CCF019600R0001;ABB;2CCF019600R0001;;;1;stk;Schutzeinrichtung;;;S802PV-SP20;Schutzeinrichtungen;;;;;;;;;;;7612271471255
 ABB OVR T2 4L 40-440 P Q – SPD T2 4-polig, Uc 440V, TNS Überspannun;ABB.2CTB803873R5100;ABB;2CTB803873R5100;;;1;stk;Schutzeinrichtung;;;OVR T2 4L 40-440 P Q;Schutzeinrichtungen;440V;;;;;;;;;;3660308519894
-ABB F-ARI4Test A-63/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 63A, 30mA,;ABB.2CSF304131R1630;ABB;2CSF304131R1630;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-63/0.03;Schutzeinrichtungen;;63A;;;;;;;;;8012542290155
-ABB ARBus – Modbus-Modul 1 TE für FI autom.Test oder;ABB.2CSF300130R1989;ABB;2CSF300130R1989;;;1;stk;Schutzeinrichtung;;;ARBus;Schutzeinrichtungen;;;;;;;;;;;8012542293354
+ABB F-ARI4Test A-63/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 63A, 30mA,;ABB.2CSF304131R1630;ABB;2CSF304131R1630;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-63/0.03;Schutzeinrichtungen;;63A;;;126;;;;;;8012542290155
+ABB ARBus – Modbus-Modul 1 TE für FI autom.Test oder;ABB.2CSF300130R1989;ABB;2CSF300130R1989;;;1;stk;Schutzeinrichtung;;;ARBus;Schutzeinrichtungen;;;;;18;;;;;;8012542293354
 ABB S401M-K1.6NP – Sicherungsautomat K-Char., 1.6 A, NP, 10;ABB.2CCS571103R8257;ABB;2CCS571103R8257;;;1;stk;Schutzeinrichtung;;;S401M-K1.6NP;Schutzeinrichtungen;;1.6 A;;;;;;;;;7612270103638
 ABB XT4L 250 TMA 250-250 – Kompaktleistungsschalter Tmax XT4 mit vo;ABB.1SDA068378R1;ABB;1SDA068378R1;;;1;stk;Schutzeinrichtung;;;XT4L 250 TMA 250-250;Schutzeinrichtungen;;;;;;;;;;;8015644022846
 ABB XT6N 800 Ekip Dip LI – Kompaktleistungsschalter Tmax XT6 mit vo;ABB.1SDA100728R1;ABB;1SDA100728R1;;;1;stk;Schutzeinrichtung;;;XT6N 800 Ekip Dip LI;Schutzeinrichtungen;;;;;;;;;;;8056221003537
@@ -12266,7 +12266,7 @@ ABB XT6S 800 Ekip Dip LS – Kompaktleistungsschalter Tmax XT6 mit vo;ABB.1SDA10
 ABB OFAF2H400 – NH-Sicherung NH 2 400 A, 500 V gG;ABB.1SCA022627R6270;ABB;1SCA022627R6270;;;1;stk;Schutzeinrichtung;;;OFAF2H400;Schutzeinrichtungen;500 V;400 A;;;;;;;;;6417019206059
 ABB OFAZ2S3 – Sicherungsunterteil 3-polig mit Berührun;ABB.1SCA151169R1001;ABB;1SCA151169R1001;;;1;stk;Schutzeinrichtung;;;OFAZ2S3;Schutzeinrichtungen;;;;;;;;;;;6417019814933
 ABB OFAZ00S3L – Sicherungsunterteil 3-polig Berührungssc;ABB.1SCA151159R1001;ABB;1SCA151159R1001;;;1;stk;Schutzeinrichtung;;;OFAZ00S3L;Schutzeinrichtungen;;;;;;;;;;;6417019814834
-ABB F-ATI4Test A-25/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 25A, 30mA,;ABB.2CSF304130R1250;ABB;2CSF304130R1250;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-25/0.03;Schutzeinrichtungen;;25A;;;;;;;;;8012542289159
+ABB F-ATI4Test A-25/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 25A, 30mA,;ABB.2CSF304130R1250;ABB;2CSF304130R1250;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-25/0.03;Schutzeinrichtungen;;25A;;;126;;;;;;8012542289159
 ABB SU202M-K5 – Sicherungsautomat K-Char., 10kA, 5A, 2P;ABB.2CDS272337R0357;ABB;2CDS272337R0357;;;1;stk;Schutzeinrichtung;;;SU202M-K5;Schutzeinrichtungen;;5A;;;;;;;;;4016779932677
 ABB SU202M-K15 – Sicherungsautomat K-Char., 10kA, 15A, 2P;ABB.2CDS272337R0457;ABB;2CDS272337R0457;;;1;stk;Schutzeinrichtung;;;SU202M-K15;Schutzeinrichtungen;;15A;;;;;;;;;4016779932738
 ABB SU202M-K25 – Sicherungsautomat K-Char., 10kA, 25A, 2P;ABB.2CDS272337R0517;ABB;2CDS272337R0517;;;1;stk;Schutzeinrichtung;;;SU202M-K25;Schutzeinrichtungen;;25A;;;;;;;;;4016779932769
@@ -12433,12 +12433,12 @@ ABB XT2S 160 TMA 100-100 – Kompaktleistungsschalter Tmax XT2 mit vo;ABB.1SDA06
 ABB XT2S 160 TMA 160-160 – Kompaktleistungsschalter Tmax XT2 mit vo;ABB.1SDA067560R1;ABB;1SDA067560R1;;;1;stk;Schutzeinrichtung;;;XT2S 160 TMA 160-160;Schutzeinrichtungen;;;;;;;;;;;8015644014568
 ABB XT2S 160 TMA 63-630 – Kompaktleistungsschalter Tmax XT2 mit vo;ABB.1SDA067556R1;ABB;1SDA067556R1;;;1;stk;Schutzeinrichtung;;;XT2S 160 TMA 63-630;Schutzeinrichtungen;;;;;;;;;;;8015644014520
 ABB SU202M-Z2 – Sicherungsautomat Z-Char., 10kA, 2A, 2P;ABB.2CDS272337R0278;ABB;2CDS272337R0278;;;1;stk;Schutzeinrichtung;;;SU202M-Z2;Schutzeinrichtungen;;2A;;;;;;;;;4016779933100
-ABB F-ATI2Test A-40/0.03 – FI-Schalter, 5 TE 2P, Typ A, 40A, 30mA,;ABB.2CSF302130R1400;ABB;2CSF302130R1400;;;1;stk;Schutzeinrichtung;;;F-ATI2Test A-40/0.03;Schutzeinrichtungen;;40A;;;;;;;;;8012542288954
+ABB F-ATI2Test A-40/0.03 – FI-Schalter, 5 TE 2P, Typ A, 40A, 30mA,;ABB.2CSF302130R1400;ABB;2CSF302130R1400;;;1;stk;Schutzeinrichtung;;;F-ATI2Test A-40/0.03;Schutzeinrichtungen;;40A;;;90;;;;;;8012542288954
 ABB OS60GJ03P – Lasttrennschalter für Sicherungen 3-poli;ABB.1SCA115443R1001;ABB;1SCA115443R1001;;;1;stk;Schutzeinrichtung;;;OS60GJ03P;Schutzeinrichtungen;;;;;;;;;;;6417019478012
 ABB E 9F14 GG16 – Zylindrische Sicherung 16A, 14 x 51 mm;ABB.2CSM258783R1801;ABB;2CSM258783R1801;;;1;stk;Schutzeinrichtung;;;E 9F14 GG16;Schutzeinrichtungen;;16A;;;;;;;;;8012542587835
 ABB XT1B 160 TMD 160-160 – Kompaktleistungsschalter Tmax XT1 mit vo;ABB.1SDA066821R1;ABB;1SDA066821R1;;;1;stk;Schutzeinrichtung;;;XT1B 160 TMD 160-160;Schutzeinrichtungen;;;;;;;;;;;8015644007287
 ABB ZLBM00-3P-V – Sicherungslasttrennschalter 3-polig scha;ABB.1SEP620010R3020;ABB;1SEP620010R3020;;;1;stk;Schutzeinrichtung;;;ZLBM00-3P-V;Schutzeinrichtungen;;;;;;;;;;;7025840088165
-ABB F-ARI4Test A-25/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 25A, 30mA,;ABB.2CSF304131R1250;ABB;2CSF304131R1250;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-25/0.03;Schutzeinrichtungen;;25A;;;;;;;;;8012542289951
+ABB F-ARI4Test A-25/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 25A, 30mA,;ABB.2CSF304131R1250;ABB;2CSF304131R1250;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-25/0.03;Schutzeinrichtungen;;25A;;;126;;;;;;8012542289951
 ABB XT2N 160 Ekip C Dip – Kompaktleistungsschalter Tmax XT2 mit vo;ABB.1SDA067111R1;ABB;1SDA067111R1;;;1;stk;Schutzeinrichtung;;;XT2N 160 Ekip C Dip;Schutzeinrichtungen;;;;;;;;;;;8015644010164
 ABB OVR T2 3N 40-440s P – SPD T2 mit Reserve-Varistor 400/690 V TT;ABB.2CTB815704R3700;ABB;2CTB815704R3700;;;1;stk;Schutzeinrichtung;;;OVR T2 3N 40-440s P;Schutzeinrichtungen;400/690 V;;;;;;;;;;3660308525376
 ABB OFAF1H315 – NH-Sicherung NH 1 315 A, 500 V gG;ABB.1SCA022627R4730;ABB;1SCA022627R4730;;;1;stk;Schutzeinrichtung;;;OFAF1H315;Schutzeinrichtungen;500 V;315 A;;;;;;;;;6417019205878
@@ -12520,9 +12520,9 @@ ABB S802PV-SP32 – Strangsicherung für Photovoltaikanlagen;ABB.2CCF019602R0001
 ABB S802PV-SP50 – Strangsicherung für Photovoltaikanlagen;ABB.2CCF019604R0001;ABB;2CCF019604R0001;;;1;stk;Schutzeinrichtung;;;S802PV-SP50;Schutzeinrichtungen;;;;;;;;;;;7612271471330
 ABB S803S-K16 – Hochleist.-Sicherungsautomat, 16A, K, 40;ABB.2CCS863001R0467;ABB;2CCS863001R0467;;;1;stk;Schutzeinrichtung;;;S803S-K16;Schutzeinrichtungen;;16A;;;;;;;;;7612271201708
 ABB DDA202 B-40/0.03 AP- – FI-Block für S202/S302 2P, allstromsensi;ABB.2CSB202592R1400;ABB;2CSB202592R1400;;;1;stk;Schutzeinrichtung;;;DDA202 B-40/0.03 AP-;Schutzeinrichtungen;;;;;;;;;;;8012542515128
-ABB F-ARI4Test A-40/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 40A, 300mA;ABB.2CSF304131R3400;ABB;2CSF304131R3400;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-40/0.3;Schutzeinrichtungen;;40A;;;;;;;;;8012542290353
-ABB F-ARI2Test A-25/0.03 – FI-Schalter, 5 TE, 2P, Typ A, 25A, 30mA,;ABB.2CSF302131R1250;ABB;2CSF302131R1250;;;1;stk;Schutzeinrichtung;;;F-ARI2Test A-25/0.03;Schutzeinrichtungen;;25A;;;;;;;;;8012542289753
-ABB F-ARI2Test A-40/0.03 – FI-Schalter, 5 TE, 2P, Typ A, 40A, 30mA,;ABB.2CSF302131R1400;ABB;2CSF302131R1400;;;1;stk;Schutzeinrichtung;;;F-ARI2Test A-40/0.03;Schutzeinrichtungen;;40A;;;;;;;;;8012542289852
+ABB F-ARI4Test A-40/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 40A, 300mA;ABB.2CSF304131R3400;ABB;2CSF304131R3400;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-40/0.3;Schutzeinrichtungen;;40A;;;126;;;;;;8012542290353
+ABB F-ARI2Test A-25/0.03 – FI-Schalter, 5 TE, 2P, Typ A, 25A, 30mA,;ABB.2CSF302131R1250;ABB;2CSF302131R1250;;;1;stk;Schutzeinrichtung;;;F-ARI2Test A-25/0.03;Schutzeinrichtungen;;25A;;;90;;;;;;8012542289753
+ABB F-ARI2Test A-40/0.03 – FI-Schalter, 5 TE, 2P, Typ A, 40A, 30mA,;ABB.2CSF302131R1400;ABB;2CSF302131R1400;;;1;stk;Schutzeinrichtung;;;F-ARI2Test A-40/0.03;Schutzeinrichtungen;;40A;;;90;;;;;;8012542289852
 ABB ZLS905E20-3LNLALB – SMISSLINE TP Starterpaket 20 PLE, bestüc;ABB.2CCA183163R0001;ABB;2CCA183163R0001;;;1;stk;Schutzeinrichtung;;;ZLS905E20-3LNLALB;Schutzeinrichtungen;;;;;;;;;;;7612271417215
 ABB S403M-C6 – Sicherungsautomat C-Char., 6 A, 10 kA, 3;ABB.2CCS573001R0064;ABB;2CCS573001R0064;;;1;stk;Schutzeinrichtung;;;S403M-C6;Schutzeinrichtungen;;6 A;;;;;;;;;7612270102921
 ABB S401M-C16NP – Sicherungsautomat C-Char., 16 A, NP, 10;ABB.2CCS571103R8164;ABB;2CCS571103R8164;;;1;stk;Schutzeinrichtung;;;S401M-C16NP;Schutzeinrichtungen;;16 A;;;;;;;;;7612270103454
@@ -12597,7 +12597,7 @@ ABB XLP2-EFM-6BC – Sicherungslasttrennschalter 3-polig 400;ABB.1SEP101892R0012
 ABB XT2N 160 TMA 50-500 – Kompaktleistungsschalter Tmax XT2 mit vo;ABB.1SDA067036R1;ABB;1SDA067036R1;;;1;stk;Schutzeinrichtung;;;XT2N 160 TMA 50-500;Schutzeinrichtungen;;;;;;;;;;;8015644009427
 ABB XT4H-D 250 MCS-UL/CS – Kompaktleistungsschalter Tmax XT4 mit vo;ABB.1SDA075625R1;ABB;1SDA075625R1;;;1;stk;Schutzeinrichtung;;;XT4H-D 250 MCS-UL/CS;Schutzeinrichtungen;;;;;;;;;;;8015644796020
 ABB ZLBM800A-3P-M12 – Sicherungslasttrennschalter 3-polig scha;ABB.1SEP620014R3000;ABB;1SEP620014R3000;;;1;stk;Schutzeinrichtung;;;ZLBM800A-3P-M12;Schutzeinrichtungen;;;;;;;;;;;7025840090144
-ABB F-ATI4Test A-63/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 63A, 300mA;ABB.2CSF304130R3630;ABB;2CSF304130R3630;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-63/0.3;Schutzeinrichtungen;;63A;;;;;;;;;8012542289654
+ABB F-ATI4Test A-63/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 63A, 300mA;ABB.2CSF304130R3630;ABB;2CSF304130R3630;;;1;stk;Schutzeinrichtung;;;F-ATI4Test A-63/0.3;Schutzeinrichtungen;;63A;;;126;;;;;;8012542289654
 ABB XT7H 1250 Ekip Dip L – Kompaktleistungsschalter IEC Baugröße XT;ABB.1SDA101176R1;ABB;1SDA101176R1;;;1;stk;Schutzeinrichtung;;;XT7H 1250 Ekip Dip L;Schutzeinrichtungen;;;;;;;;;;;8056221014793
 ABB E 9F10 GG6 – Zylindrische Sicherung 6A, 10,3 x 38 mm;ABB.2CSM256363R1801;ABB;2CSM256363R1801;;;1;stk;Schutzeinrichtung;;;E 9F10 GG6;Schutzeinrichtungen;;6A;;;;;;;;;8012542563631
 ABB E 91/30 J – Sicherungshalter 30 A In, 1 Pol;ABB.2CSM204822R1801;ABB;2CSM204822R1801;;;1;stk;Schutzeinrichtung;;;E 91/30 J;Schutzeinrichtungen;;30 A;;;;;;;;;8012542345138
@@ -12633,7 +12633,7 @@ ABB S802S-K10 – Hochleist.-Sicherungsautomat, 10A, K, 40;ABB.2CCS862001R0427;A
 ABB S401M-C20 – Sicherungsautomat C-Char., 20 A, 10 kA,;ABB.2CCS571001R0204;ABB;2CCS571001R0204;;;1;stk;Schutzeinrichtung;;;S401M-C20;Schutzeinrichtungen;;20 A;;;;;;;;;7612270101436
 ABB DS203NC C32 APR30 – FI/LS-Schalter 6kA, 3P+N, Typ A, C 32, 3;ABB.2CSR256440R1324;ABB;2CSR256440R1324;;;1;stk;Schutzeinrichtung;;;DS203NC C32 APR30;Schutzeinrichtungen;;;;;;;;;;;8012542261124
 ABB SU202M-Z6 – Sicherungsautomat Z-Char., 10kA, 6A, 2P;ABB.2CDS272337R0378;ABB;2CDS272337R0378;;;1;stk;Schutzeinrichtung;;;SU202M-Z6;Schutzeinrichtungen;;6A;;;;;;;;;4016779933148
-ABB F-ARI4Test A-63/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 63A, 300mA;ABB.2CSF304131R3630;ABB;2CSF304131R3630;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-63/0.3;Schutzeinrichtungen;;63A;;;;;;;;;8012542290452
+ABB F-ARI4Test A-63/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 63A, 300mA;ABB.2CSF304131R3630;ABB;2CSF304131R3630;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-63/0.3;Schutzeinrichtungen;;63A;;;126;;;;;;8012542290452
 ABB SU201M-K2 – Sicherungsautomat K-Char., 10kA, 2A, 1P;ABB.2CDS271337R0277;ABB;2CDS271337R0277;;;1;stk;Schutzeinrichtung;;;SU201M-K2;Schutzeinrichtungen;;2A;;;;;;;;;4016779930024
 ABB SU201M-K16 – Sicherungsautomat K-Char., 10kA, 16A, 1P;ABB.2CDS271337R0467;ABB;2CDS271337R0467;;;1;stk;Schutzeinrichtung;;;SU201M-K16;Schutzeinrichtungen;;16A;;;;;;;;;4016779930123
 ABB SU201M-Z16 – Sicherungsautomat Z-Char., 10kA, 16A, 1P;ABB.2CDS271337R0468;ABB;2CDS271337R0468;;;1;stk;Schutzeinrichtung;;;SU201M-Z16;Schutzeinrichtungen;;16A;;;;;;;;;4016779932974
@@ -12821,9 +12821,9 @@ ABB ZLS924-3LN-R – Einspeiseblock SMISSLINE Standardeinspei;ABB.2CCF181819R000
 ABB XRG00-50/5-3P – Sicherungslasttrennschalter 3-polig NH00;ABB.1SEP204480R1500;ABB;1SEP204480R1500;;;1;stk;Schutzeinrichtung;;;XRG00-50/5-3P;Schutzeinrichtungen;;;;;;;;;;;3800161650314
 ABB OS250D03 – Lasttrennschalter für Sicherungen 3-poli;ABB.1SCA022720R7080;ABB;1SCA022720R7080;;;1;stk;Schutzeinrichtung;;;OS250D03;Schutzeinrichtungen;;;;;;;;;;;6417019231549
 ABB OS400D03 – Lasttrennschalter für Sicherungen 3-poli;ABB.1SCA022753R1000;ABB;1SCA022753R1000;;;1;stk;Schutzeinrichtung;;;OS400D03;Schutzeinrichtungen;;;;;;;;;;;6417019244808
-ABB S-ARC1 B32 – AFDD+LS, 6 kA, 2 TE 1P+N 32 A B-Char. Fe;ABB.2CSA255901R9325;ABB;2CSA255901R9325;;;1;stk;Schutzeinrichtung;;;S-ARC1 B32;Schutzeinrichtungen;;32 A;;;;;;;;;8012542341017
-ABB S-ARC1 B40 – AFDD+LS, 6 kA, 2 TE 1P+N 40 A B-Char. Fe;ABB.2CSA255901R9405;ABB;2CSA255901R9405;;;1;stk;Schutzeinrichtung;;;S-ARC1 B40;Schutzeinrichtungen;;40 A;;;;;;;;;8012542340812
-ABB S-ARC1 B25 – AFDD+LS, 6 kA, 2 TE 1P+N 25 A B-Char. Fe;ABB.2CSA255901R9255;ABB;2CSA255901R9255;;;1;stk;Schutzeinrichtung;;;S-ARC1 B25;Schutzeinrichtungen;;25 A;;;;;;;;;8012542341116
+ABB S-ARC1 B32 – AFDD+LS, 6 kA, 2 TE 1P+N 32 A B-Char. Fe;ABB.2CSA255901R9325;ABB;2CSA255901R9325;;;1;stk;Schutzeinrichtung;;;S-ARC1 B32;Schutzeinrichtungen;;32 A;;;36;;;;;;8012542341017
+ABB S-ARC1 B40 – AFDD+LS, 6 kA, 2 TE 1P+N 40 A B-Char. Fe;ABB.2CSA255901R9405;ABB;2CSA255901R9405;;;1;stk;Schutzeinrichtung;;;S-ARC1 B40;Schutzeinrichtungen;;40 A;;;36;;;;;;8012542340812
+ABB S-ARC1 B25 – AFDD+LS, 6 kA, 2 TE 1P+N 25 A B-Char. Fe;ABB.2CSA255901R9255;ABB;2CSA255901R9255;;;1;stk;Schutzeinrichtung;;;S-ARC1 B25;Schutzeinrichtungen;;25 A;;;36;;;;;;8012542341116
 ABB F202 A-63/0.3 – FI-Schutzschalter 2P, Typ A, 63A, 300mA;ABB.2CSF202101R3630;ABB;2CSF202101R3630;;;1;stk;Schutzeinrichtung;;;F202 A-63/0.3;Schutzeinrichtungen;;63A;;;;;;;;;8012542783008
 ABB F202 A-63/0.03 – FI-Schutzschalter 2P, Typ A, 63A, 30mA;ABB.2CSF202101R1630;ABB;2CSF202101R1630;;;1;stk;Schutzeinrichtung;;;F202 A-63/0.03;Schutzeinrichtungen;;63A;;;;;;;;;8012542782704
 ABB S203M-B50 – Sicherungsautomat B-Char., 10 kA, 50 A,;ABB.2CDS273001R0505;ABB;2CDS273001R0505;;;1;stk;Schutzeinrichtung;;;S203M-B50;Schutzeinrichtungen;;50 A;;;;;;;;;4016779543873
@@ -13095,8 +13095,8 @@ ABB S202-K25 – Sicherungsautomat K-Char., 6 kA, 25 A, 2;ABB.2CDS252001R0517;AB
 ABB S201-C3NA – Sicherungsautomat C-Char., 6 kA, 3 A, 1P;ABB.2CDS251103R0034;ABB;2CDS251103R0034;;;1;stk;Schutzeinrichtung;;;S201-C3NA;Schutzeinrichtungen;;3 A;;;;;;;;;4016779531702
 ABB ILTS-E2D0 – Sich.-Lasttrennschalter D0,2P.,63A;ABB.2CDE102001R1901;ABB;2CDE102001R1901;;;1;stk;Schutzeinrichtung;;;ILTS-E2D0;Schutzeinrichtungen;;63A;;;;;;;;;4016779653480
 ABB F202 A-40/0.03 AP-R – FI-Schutzschalter 2P, Typ A, 40A, 30mA,;ABB.2CSF202401R1400;ABB;2CSF202401R1400;;;1;stk;Schutzeinrichtung;;;F202 A-40/0.03 AP-R;Schutzeinrichtungen;;40A;;;;;;;;;8012542785200
-ABB DSW2 – DIN-Schiene/Hutprofilschiene 2TE;ABB.GHS2101926R0002;ABB;GHS2101926R0002;;;1;stk;Schutzeinrichtung;;;DSW2;Schutzeinrichtungen;;;;;;;;;;;4012233135905
-ABB DSW1 – DIN-Schiene/Hutprofilschiene 1TE;ABB.GHS2101926R0001;ABB;GHS2101926R0001;;;1;stk;Schutzeinrichtung;;;DSW1;Schutzeinrichtungen;;;;;;;;;;;4012233135806
+ABB DSW2 – DIN-Schiene/Hutprofilschiene 2TE;ABB.GHS2101926R0002;ABB;GHS2101926R0002;;;1;stk;Schutzeinrichtung;;;DSW2;Schutzeinrichtungen;;;;;36;;;;;;4012233135905
+ABB DSW1 – DIN-Schiene/Hutprofilschiene 1TE;ABB.GHS2101926R0001;ABB;GHS2101926R0001;;;1;stk;Schutzeinrichtung;;;DSW1;Schutzeinrichtungen;;;;;18;;;;;;4012233135806
 ABB AS400 – Anschlussstützpunkt für LS + FI Links- u;ABB.2CCS500900R0151;ABB;2CCS500900R0151;;;1;stk;Schutzeinrichtung;;;AS400;Schutzeinrichtungen;;;;;;;;;;;7612270100958
 ABB S402M-UCC3 – Sicherungsautomat C, 3 A, 250 V DC, 2P,;ABB.2CCS572001R1034;ABB;2CCS572001R1034;;;1;stk;Schutzeinrichtung;;;S402M-UCC3;Schutzeinrichtungen;250 V DC;3 A;;;;;;;;;7612270109951
 ABB FI F204B+63/0.03 – FI-Schutzschalter 4P, Typ B+, 63 A, 30 m;ABB.2CSF204701R1630;ABB;2CSF204701R1630;;;1;stk;Schutzeinrichtung;;;FI F204B+63/0.03;Schutzeinrichtungen;;63 A;;;;;;;;;8012542042723
@@ -13507,7 +13507,7 @@ ABB S750DR-QA – Quickadapter für S753DR 3P Sammelschiene;ABB.2CDH700902R0001;
 ABB S751DR-E80 – Hauptleitungsschutzschalter SH-Schalter;ABB.2CDH781010R0802;ABB;2CDH781010R0802;;;1;stk;Schutzeinrichtung;;;S751DR-E80;Schutzeinrichtungen;;;;;;;;;;;4016779879040
 ABB XT2S 160 Ekip Dip LS – Kompaktleistungsschalter Tmax XT2 mit vo;ABB.1SDA067836R1;ABB;1SDA067836R1;;;1;stk;Schutzeinrichtung;;;XT2S 160 Ekip Dip LS;Schutzeinrichtungen;;;;;;;;;;;8015644017323
 ABB S802-LINK125 – 2 St. Polverbinder für Spannungen bis 12;ABB.2CCS800900R0562;ABB;2CCS800900R0562;;;1;stk;Schutzeinrichtung;;;S802-LINK125;Schutzeinrichtungen;;;;;;;;;;;7612271419103
-ABB F-ATI2Test A-63/0.03 – FI-Schalter, 5 TE 2P, Typ A, 63A, 30mA,;ABB.2CSF302130R1630;ABB;2CSF302130R1630;;;1;stk;Schutzeinrichtung;;;F-ATI2Test A-63/0.03;Schutzeinrichtungen;;63A;;;;;;;;;8012542289050
+ABB F-ATI2Test A-63/0.03 – FI-Schalter, 5 TE 2P, Typ A, 63A, 30mA,;ABB.2CSF302130R1630;ABB;2CSF302130R1630;;;1;stk;Schutzeinrichtung;;;F-ATI2Test A-63/0.03;Schutzeinrichtungen;;63A;;;90;;;;;;8012542289050
 ABB S204-B50 – Sicherungsautomat B-Char., 6 kA, 50 A, 4;ABB.2CDS254001R0505;ABB;2CDS254001R0505;;;1;stk;Schutzeinrichtung;;;S204-B50;Schutzeinrichtungen;;50 A;;;;;;;;;4016779550987
 ABB ZMS934 – Adapter MS116/132 leer;ABB.2CCA182512R0001;ABB;2CCA182512R0001;;;1;stk;Schutzeinrichtung;;;ZMS934;Schutzeinrichtungen;;;;;;;;;;;7612271414559
 ABB S401M-UCZ10 – Sicherungsautomat Z-Char., 10 A, 125 V D;ABB.2CCS571001R1108;ABB;2CCS571001R1108;;;1;stk;Schutzeinrichtung;;;S401M-UCZ10;Schutzeinrichtungen;125 V;10 A;;;;;;;;;7612270110162
@@ -13624,8 +13624,8 @@ ABB S801S-C20 – Hochleistungs-Sicherungsaut., 20A, C, 40;ABB.2CCS861001R0204;A
 ABB S401M-C25 – Sicherungsautomat C-Char., 25 A, 10 kA,;ABB.2CCS571001R0254;ABB;2CCS571001R0254;;;1;stk;Schutzeinrichtung;;;S401M-C25;Schutzeinrichtungen;;25 A;;;;;;;;;7612270101443
 ABB ZLS924-3LNAB-R – Einspeiseblock SMISSLINE Standardeinspei;ABB.2CCF181821R0001;ABB;2CCF181821R0001;;;1;stk;Schutzeinrichtung;;;ZLS924-3LNAB-R;Schutzeinrichtungen;;;;;;;;;;;7612271503130
 ABB ZLS905E20-3LLALB – SMISSLINE TP Starterpaket 20 PLE, bestüc;ABB.2CCA183162R0001;ABB;2CCA183162R0001;;;1;stk;Schutzeinrichtung;;;ZLS905E20-3LLALB;Schutzeinrichtungen;;;;;;;;;;;7612271416904
-ABB S-ARC1 M B13 – AFDD+LS, 10 kA, 2 TE 1P+N 13 A B-Char. F;ABB.2CSA275901R9135;ABB;2CSA275901R9135;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B13;Schutzeinrichtungen;;13 A;;;;;;;;;8012542342014
-ABB S-ARC1 M B10 – AFDD+LS, 10 kA, 2 TE 1P+N 10 A B-Char. F;ABB.2CSA275901R9105;ABB;2CSA275901R9105;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B10;Schutzeinrichtungen;;10 A;;;;;;;;;8012542342113
+ABB S-ARC1 M B13 – AFDD+LS, 10 kA, 2 TE 1P+N 13 A B-Char. F;ABB.2CSA275901R9135;ABB;2CSA275901R9135;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B13;Schutzeinrichtungen;;13 A;;;36;;;;;;8012542342014
+ABB S-ARC1 M B10 – AFDD+LS, 10 kA, 2 TE 1P+N 10 A B-Char. F;ABB.2CSA275901R9105;ABB;2CSA275901R9105;;;1;stk;Schutzeinrichtung;;;S-ARC1 M B10;Schutzeinrichtungen;;10 A;;;36;;;;;;8012542342113
 ABB SU203MR-K2 – Sicherungsautomat K-Char., 10kA, 2A, 3P,;ABB.2CDS273347R0277;ABB;2CDS273347R0277;;;1;stk;Schutzeinrichtung;;;SU203MR-K2;Schutzeinrichtungen;;2A;;;;;;;;;4016779958295
 ABB XT1N 160 TMD 100-100 – Kompaktleistungsschalter Tmax XT1 mit vo;ABB.1SDA067424R1;ABB;1SDA067424R1;;;1;stk;Schutzeinrichtung;;;XT1N 160 TMD 100-100;Schutzeinrichtungen;;;;;;;;;;;8015644013189
 ABB XT1N 160 TMD 63-630 – Kompaktleistungsschalter Tmax XT1 mit vo;ABB.1SDA067422R1;ABB;1SDA067422R1;;;1;stk;Schutzeinrichtung;;;XT1N 160 TMD 63-630;Schutzeinrichtungen;;;;;;;;;;;8015644013165
@@ -13640,7 +13640,7 @@ ABB OVR T2 40-350 C QS – Ersatzmodul für OVR Typ 2 Imax 40kA, In;ABB.2CTB8038
 ABB OVR T2 N 80-350 C QS – Ersatzmodul für OVR Typ 2 für Summenfunk;ABB.2CTB803886R0000;ABB;2CTB803886R0000;;;1;stk;Schutzeinrichtung;;;OVR T2 N 80-350 C QS;Schutzeinrichtungen;;;;;;;;;;;3660308520951
 ABB S202-Z1.6 – Sicherungsautomat Z-Char., 6 kA, 1.6 A,;ABB.2CDS252001R0258;ABB;2CDS252001R0258;;;1;stk;Schutzeinrichtung;;;S202-Z1.6;Schutzeinrichtungen;;1.6 A;;;;;;;;;4016779530699
 ABB S802S-UCB32 – Hochleistungs-Sicherungsautomat, 32A, B,;ABB.2CCS862001R1325;ABB;2CCS862001R1325;;;1;stk;Schutzeinrichtung;;;S802S-UCB32;Schutzeinrichtungen;;32A;;;;;;;;;7612271203016
-ABB F-ARI4Test A-40/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 40A, 30mA,;ABB.2CSF304131R1400;ABB;2CSF304131R1400;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-40/0.03;Schutzeinrichtungen;;40A;;;;;;;;;8012542290056
+ABB F-ARI4Test A-40/0.03 – FI-Schalter, 7 TE, 4P, Typ A, 40A, 30mA,;ABB.2CSF304131R1400;ABB;2CSF304131R1400;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-40/0.03;Schutzeinrichtungen;;40A;;;126;;;;;;8012542290056
 ABB SN201-C6 – SN201-C6 Sicherungsautomat C-Char., 6 kA;ABB.2CSS255101R0064;ABB;2CSS255101R0064;;;1;stk;Schutzeinrichtung;;;SN201-C6;Schutzeinrichtungen;;;;;;;;;;;8012542091653
 ABB S403M-C13 – Sicherungsautomat C-Char., 13 A, 10 kA,;ABB.2CCS573001R0134;ABB;2CCS573001R0134;;;1;stk;Schutzeinrichtung;;;S403M-C13;Schutzeinrichtungen;;13 A;;;;;;;;;7612270102952
 ABB S403M-C13NP – Sicherungsautomat C-Char., 13 A, NP, 10;ABB.2CCS573103R8134;ABB;2CCS573103R8134;;;1;stk;Schutzeinrichtung;;;S403M-C13NP;Schutzeinrichtungen;;13 A;;;;;;;;;7612270103911
@@ -13691,7 +13691,7 @@ ABB F404B-63/0.03 – Fehlerstrom-Schutzschalter Typ B, 63 A,;ABB.2CCG000054R000
 ABB SU201M-C5 – Sicherungsautomat C-Char., 10kA, 5A, 1P;ABB.2CDS271337R0054;ABB;2CDS271337R0054;;;1;stk;Schutzeinrichtung;;;SU201M-C5;Schutzeinrichtungen;;5A;;;;;;;;;4016779930802
 ABB S203M-K4UC – Sicherungsautomat K-Char., 10 kA, 4 A, 3;ABB.2CDS273061R0337;ABB;2CDS273061R0337;;;1;stk;Schutzeinrichtung;;;S203M-K4UC;Schutzeinrichtungen;;4 A;;;;;;;;;4013614435386
 ABB XT3S 250 TMD 250-250 – Kompaktleistungsschalter Tmax XT3 mit vo;ABB.1SDA068232R1;ABB;1SDA068232R1;;;1;stk;Schutzeinrichtung;;;XT3S 250 TMD 250-250;Schutzeinrichtungen;;;;;;;;;;;8015644021382
-ABB F-ARI4Test A-25/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 25A, 300mA;ABB.2CSF304131R3250;ABB;2CSF304131R3250;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-25/0.3;Schutzeinrichtungen;;25A;;;;;;;;;8012542290254
+ABB F-ARI4Test A-25/0.3 – FI-Schalter, 7 TE, 4P, Typ A, 25A, 300mA;ABB.2CSF304131R3250;ABB;2CSF304131R3250;;;1;stk;Schutzeinrichtung;;;F-ARI4Test A-25/0.3;Schutzeinrichtungen;;25A;;;126;;;;;;8012542290254
 ABB S804S-C4 – Hochleistungs-Sicherungsautomat 4A, C, 4;ABB.2CCF019927R0001;ABB;2CCF019927R0001;;;1;stk;Schutzeinrichtung;;;S804S-C4;Schutzeinrichtungen;;4A;;;;;;;;;7612271499938
 ABB S804S-C2 – Hochleistungs-Sicherungsautomat 2A, C, 4;ABB.2CCF019924R0001;ABB;2CCF019924R0001;;;1;stk;Schutzeinrichtung;;;S804S-C2;Schutzeinrichtungen;;2A;;;;;;;;;7612271499907
 ABB SU204M-Z4 – Sicherungsautomat Z-Char., 10kA, 4A, 4P;ABB.2CDS274337R0338;ABB;2CDS274337R0338;;;1;stk;Schutzeinrichtung;;;SU204M-Z4;Schutzeinrichtungen;;4A;;;;;;;;;4016779933582
@@ -13952,9 +13952,9 @@ ABB CL2-523C – Meldeleuchte klar 230VAC, mit fest integ;ABB.1SFA619403R5238;AB
 ABB CP3-10G-10 – Drucktaster, tastend, hoch, grün, 1 Schl;ABB.1SFA619102R1012;ABB;1SFA619102R1012;;;1;stk;Schalter / Taster / Sensor;;;CP3-10G-10;Sensorik, Schalter und Taster;;;;;;;;;;;7320500552520
 ABB JSM Orion07 – Montagesatz Montage von Lichtvorhängen O;ABB.2TLA022310R0500;ABB;2TLA022310R0500;;;1;stk;Schalter / Taster / Sensor;;;JSM Orion07;Sensorik, Schalter und Taster;;;;;;;;;;;7350024481983
 ABB Orion2-4-K4-120-B – Lichtgitter Base Sender und Empfänger 4;ABB.2TLA022304R0300;ABB;2TLA022304R0300;;;1;stk;Schalter / Taster / Sensor;;;Orion2-4-K4-120-B;Sensorik, Schalter und Taster;;;;;;;;;;;7350024481761
-ABB Orion Stand 165 – Schutzständer H = 1650 mm, passend für L;ABB.2TLA022312R0300;ABB;2TLA022312R0300;;;1;stk;Schalter / Taster / Sensor;;;Orion Stand 165;Sensorik, Schalter und Taster;;;;;;;;;;;7350024482133
+ABB Orion Stand 165 – Schutzständer H = 1650 mm, passend für L;ABB.2TLA022312R0300;ABB;2TLA022312R0300;;;1;stk;Schalter / Taster / Sensor;;;Orion Stand 165;Sensorik, Schalter und Taster;;;;;;1650;;;;;7350024482133
 ABB Orion2-4-K3-080-B – Lichtgitter Base Sender und Empfänger 3;ABB.2TLA022304R0100;ABB;2TLA022304R0100;;;1;stk;Schalter / Taster / Sensor;;;Orion2-4-K3-080-B;Sensorik, Schalter und Taster;;;;;;;;;;;7350024481747
-ABB Orion Stand 120 – Schutzständer H = 1200 mm, passend für L;ABB.2TLA022312R0200;ABB;2TLA022312R0200;;;1;stk;Schalter / Taster / Sensor;;;Orion Stand 120;Sensorik, Schalter und Taster;;;;;;;;;;;7350024482126
+ABB Orion Stand 120 – Schutzständer H = 1200 mm, passend für L;ABB.2TLA022312R0200;ABB;2TLA022312R0200;;;1;stk;Schalter / Taster / Sensor;;;Orion Stand 120;Sensorik, Schalter und Taster;;;;;;1200;;;;;7350024482126
 ABB JSM Orion06 – Montagesatz Montage von Lichtvorhängen O;ABB.2TLA022310R0400;ABB;2TLA022310R0400;;;1;stk;Schalter / Taster / Sensor;;;JSM Orion06;Sensorik, Schalter und Taster;;;;;;;;;;;7350024481976
 ABB JSM Orion01 – Montagesatz für ORION 1 und 2 Satz mit 4;ABB.2TLA022310R0000;ABB;2TLA022310R0000;;;1;stk;Schalter / Taster / Sensor;;;JSM Orion01;Sensorik, Schalter und Taster;;;;;;;;;;;7350024481938
 ABB Orion1-4-30-180-B – Lichtvorhang Base Sender und Empfänger S;ABB.2TLA022302R1100;ABB;2TLA022302R1100;;;1;stk;Schalter / Taster / Sensor;;;Orion1-4-30-180-B;Sensorik, Schalter und Taster;;;;;;;;;;;7350024481617
@@ -14586,8 +14586,8 @@ ABB M3SS4-11C – Leuchtwahlschalter, farblos, 3 Stellunge;ABB.1SFA611213R1108;A
 ABB M3SS1-11C – Leuchtwahlschalter, farblos, 3 Stellunge;ABB.1SFA611210R1108;ABB;1SFA611210R1108;;;1;stk;Schalter / Taster / Sensor;;;M3SS1-11C;Sensorik, Schalter und Taster;;;;;;;;;;;7320500293447
 ABB M3SS5-11C – Leuchtwahlschalter, farblos, beidseitige;ABB.1SFA611214R1108;ABB;1SFA611214R1108;;;1;stk;Schalter / Taster / Sensor;;;M3SS5-11C;Sensorik, Schalter und Taster;;;;;;;;;;;7320500298244
 ABB KA1-8005 – Streulinse für Meldeleuchten, CombiLine-;ABB.1SFA616920R8005;ABB;1SFA616920R8005;;;1;stk;Schalter / Taster / Sensor;;;KA1-8005;Sensorik, Schalter und Taster;;;;;;;;;;;7320500197356
-ABB Orion Stand 100 – Schutzständer H = 1000 mm, passend für L;ABB.2TLA022312R0100;ABB;2TLA022312R0100;;;1;stk;Schalter / Taster / Sensor;;;Orion Stand 100;Sensorik, Schalter und Taster;;;;;;;;;;;7350024482119
-ABB Orion1 Mirror 090 – Umlenkspiegel für Lichtvorhänge bis H=75;ABB.2TLA022311R0200;ABB;2TLA022311R0200;;;1;stk;Schalter / Taster / Sensor;;;Orion1 Mirror 090;Sensorik, Schalter und Taster;;;;;;;;;;;7350024482065
+ABB Orion Stand 100 – Schutzständer H = 1000 mm, passend für L;ABB.2TLA022312R0100;ABB;2TLA022312R0100;;;1;stk;Schalter / Taster / Sensor;;;Orion Stand 100;Sensorik, Schalter und Taster;;;;;;1000;;;;;7350024482119
+ABB Orion1 Mirror 090 – Umlenkspiegel für Lichtvorhänge bis H=75;ABB.2TLA022311R0200;ABB;2TLA022311R0200;;;1;stk;Schalter / Taster / Sensor;;;Orion1 Mirror 090;Sensorik, Schalter und Taster;;;;;;75;;;;;7350024482065
 ABB JSM Orion11 – Montagesatz Montage von Umlenkspiegeln O;ABB.2TLA022310R0900;ABB;2TLA022310R0900;;;1;stk;Schalter / Taster / Sensor;;;JSM Orion11;Sensorik, Schalter und Taster;;;;;;;;;;;7350024482010
 ABB Orion Stand Plate – Plattensatz in alle Richtungen einstellb;ABB.2TLA022312R5000;ABB;2TLA022312R5000;;;1;stk;Schalter / Taster / Sensor;;;Orion Stand Plate;Sensorik, Schalter und Taster;;;;;;;;;;;7350024482195
 ABB Safeball Coat – Schutzhülle für Safeball PC ABB Type Zub;ABB.2TLA020007R1900;ABB;2TLA020007R1900;;;1;stk;Schalter / Taster / Sensor;;;Safeball Coat;Sensorik, Schalter und Taster;;;;;;;;;;;7350024467543

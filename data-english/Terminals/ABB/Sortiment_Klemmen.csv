@@ -61,7 +61,7 @@ ABB SZ-KLB16 – N-/PE-clamp 4x16qmm 12x10qmm,not isol;ABB.GJI2320072R0017;ABB;G
 ABB SZ-KLB24 – N-/PE-clamp 4x16qmm 20x10qmm,not isol;ABB.GJI2320073R0016;ABB;GJI2320073R0016;;;1;pcs;Serial terminal / Anschlussklemme;;;SZ-KLB24;Terminals;;;;;;;;;;;4012233595501
 ABB PS2/48/16HA – Phasenschiene 2-phase, 48 Pins, 16mm2;ABB.2CDL220012R1648;ABB;2CDL220012R1648;;;1;pcs;Serial terminal / Anschlussklemme;;;PS2/48/16HA;Terminals;;;;;;;;;;;4016779584630
 ABB CP-S.1 24/10.0 – Power supply In:100-240VAC/90-250VDC Out:DC;ABB.1SVR320661R1000;ABB;1SVR320661R1000;;;1;pcs;Serial terminal / Anschlussklemme;;;CP-S.1 24/10.0;Terminals;240VAC;;;;;;;;;;4013614561115
-ABB PSX1/8N – Phasenschiene FlexLine 1P+N, 8Pins, 4 mod.;ABB.2CDL210180R1008;ABB;2CDL210180R1008;;;1;pcs;Serial terminal / Anschlussklemme;;;PSX1/8N;Terminals;;;;;;;;;;;4053546053913
+ABB PSX1/8N – Phasenschiene FlexLine 1P+N, 8Pins, 4 mod.;ABB.2CDL210180R1008;ABB;2CDL210180R1008;;;1;pcs;Serial terminal / Anschlussklemme;;;PSX1/8N;Terminals;;;;;72;;;;;;4053546053913
 ABB PSX1/12N – Phasenschiene FlexLine 1P+N, 12Pins, 6 T;ABB.2CDL210180R1012;ABB;2CDL210180R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PSX1/12N;Terminals;;;;;;;;;;;4053546053890
 ABB PSX3/16N – Phasenschiene FlexLine 3P+N, 16Pins, 8 T;ABB.2CDL230180R1016;ABB;2CDL230180R1016;;;1;pcs;Serial terminal / Anschlussklemme;;;PSX3/16N;Terminals;;;;;;;;;;;4053546053852
 ABB SZ-N11/3C – Neutral terminal 11x16qmm,einseit.ges;ABB.GHV0360876R0012;ABB;GHV0360876R0012;;;1;pcs;Serial terminal / Anschlussklemme;;;SZ-N11/3C;Terminals;;;;;;;;;;;4016779570961
@@ -134,23 +134,23 @@ ABB AS4I – Anschlussklemme 6 ... 35 mm2, Gabel;ABB.GHV0360501R0005;ABB;GHV0360
 ABB PS1/2 – Phasenschiene 1-phase, 2 Pins, 10 mm2 P;ABB.2CDL210001R1002;ABB;2CDL210001R1002;;;1;pcs;Serial terminal / Anschlussklemme;;;PS1/2;Terminals;;;;;;;;;;;4016779463003
 ABB PS1/6 – Phasenschiene 1-phase, 6 Pins, 10 mm2 P;ABB.2CDL210001R1006;ABB;2CDL210001R1006;;;1;pcs;Serial terminal / Anschlussklemme;;;PS1/6;Terminals;;;;;;;;;;;4016779463102
 ABB PS1/9 – Phasenschiene 1-phase, 9 Pins, 10 mm2 P;ABB.2CDL210001R1009;ABB;2CDL210001R1009;;;1;pcs;Serial terminal / Anschlussklemme;;;PS1/9;Terminals;;;;;;;;;;;4016779463201
-ABB PS1/12 – Phasenschiene 1-phase, 12 Pins, 12 mod.,;ABB.2CDL210001R1012;ABB;2CDL210001R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS1/12;Terminals;;;;;;;;;;;4016779463300
-ABB PS3/6 – Phasenschiene 3-phase, 6 Pins, 6 mod., 10;ABB.2CDL231001R1006;ABB;2CDL231001R1006;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/6;Terminals;;;;;;;;;;;4016779463409
-ABB PS3/9 – Phasenschiene 3-phase, 9 Pins, 9 mod., 10;ABB.2CDL231001R1009;ABB;2CDL231001R1009;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/9;Terminals;;;;;;;;;;;4016779463508
-ABB PS3/12 – Phasenschiene 3-phase, 12 Pins, 12 mod., 1;ABB.2CDL231001R1012;ABB;2CDL231001R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/12;Terminals;;;;;;;;;;;4016779463607
-ABB PS3/12FI – Phasenschiene 3-phase, 12 Pins, 12 mod., 1;ABB.2CDL231002R1012;ABB;2CDL231002R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/12FI;Terminals;;;;;;;;;;;4016779463706
+ABB PS1/12 – Phasenschiene 1-phase, 12 Pins, 12 mod.,;ABB.2CDL210001R1012;ABB;2CDL210001R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS1/12;Terminals;;;;;216;;;;;;4016779463300
+ABB PS3/6 – Phasenschiene 3-phase, 6 Pins, 6 mod., 10;ABB.2CDL231001R1006;ABB;2CDL231001R1006;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/6;Terminals;;;;;108;;;;;;4016779463409
+ABB PS3/9 – Phasenschiene 3-phase, 9 Pins, 9 mod., 10;ABB.2CDL231001R1009;ABB;2CDL231001R1009;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/9;Terminals;;;;;162;;;;;;4016779463508
+ABB PS3/12 – Phasenschiene 3-phase, 12 Pins, 12 mod., 1;ABB.2CDL231001R1012;ABB;2CDL231001R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/12;Terminals;;;;;216;;;;;;4016779463607
+ABB PS3/12FI – Phasenschiene 3-phase, 12 Pins, 12 mod., 1;ABB.2CDL231002R1012;ABB;2CDL231002R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/12FI;Terminals;;;;;216;;;;;;4016779463706
 ABB SZ-N6/3C – Neutral terminal 6x16qmm,einseit.gesc;ABB.GHV0360876R0011;ABB;GHV0360876R0011;;;1;pcs;Serial terminal / Anschlussklemme;;;SZ-N6/3C;Terminals;;;;;;;;;;;4016779570954
-ABB PS3/60 – Phasenschiene 3-phase, 60Pins, 60 mod., 10;ABB.2CDL230001R1060;ABB;2CDL230001R1060;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/60;Terminals;;;;;;;;;;;4016779514699
+ABB PS3/60 – Phasenschiene 3-phase, 60Pins, 60 mod., 10;ABB.2CDL230001R1060;ABB;2CDL230001R1060;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/60;Terminals;;;;;1080;;;;;;4016779514699
 ABB PS-END – end cap for Phasenschiene PS2 and PS3;ABB.2CDL200001R0001;ABB;2CDL200001R0001;;;1;pcs;Serial terminal / Anschlussklemme;;;PS-END;Terminals;;;;;;;;;;;4016779514729
 ABB PS1/60/16 – Phasenschiene 1-phase, 60 Pins, 16 mm2;ABB.2CDL210001R1660;ABB;2CDL210001R1660;;;1;pcs;Serial terminal / Anschlussklemme;;;PS1/60/16;Terminals;;;;;;;;;;;4016779516655
 ABB PS1/57NA – Phasenschiene 1-phase, 57 Pins, 10 mm2,;ABB.2CDL210011R1057;ABB;2CDL210011R1057;;;1;pcs;Serial terminal / Anschlussklemme;;;PS1/57NA;Terminals;;;;;;;;;;;4016779579728
 ABB PS-END1 – end cap for Phasenschiene PS4;ABB.2CDL200001R0002;ABB;2CDL200001R0002;;;1;pcs;Serial terminal / Anschlussklemme;;;PS-END1;Terminals;;;;;;;;;;;4016779570114
 ABB PS4/12 – Phasenschiene 4Ph., 12 Pins, 10mm2 Phase;ABB.2CDL240101R1012;ABB;2CDL240101R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS4/12;Terminals;;;;;;;;;;;4016779656054
 ABB PS3/60/16 – Phasenschiene 3-phase, 60 Pins, 16mm2 P;ABB.2CDL230001R1660;ABB;2CDL230001R1660;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/60/16;Terminals;;;;;;;;;;;4016779514705
-ABB PS3/12 – Phasenschiene 3-phase, 12 Pins, 12 mod., 1;ABB.2CDL230001R1012;ABB;2CDL230001R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/12;Terminals;;;;;;;;;;;4016779576116
+ABB PS3/12 – Phasenschiene 3-phase, 12 Pins, 12 mod., 1;ABB.2CDL230001R1012;ABB;2CDL230001R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/12;Terminals;;;;;216;;;;;;4016779576116
 ABB PS3/39H – Phasenschiene 3-phase, 39 Pins, 10mm2,;ABB.2CDL230001R1039;ABB;2CDL230001R1039;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/39H;Terminals;;;;;;;;;;;4016779556590
 ABB PS1/38H – Phasenschiene 1-phase, 38 Pins, 10 mm2,;ABB.2CDL210001R1038;ABB;2CDL210001R1038;;;1;pcs;Serial terminal / Anschlussklemme;;;PS1/38H;Terminals;;;;;;;;;;;4016779586139
-ABB PS3/12FI – Phasenschiene 3-phase, 12Pins, 12 mod., 10;ABB.2CDL230002R1012;ABB;2CDL230002R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/12FI;Terminals;;;;;;;;;;;4016779571074
+ABB PS3/12FI – Phasenschiene 3-phase, 12Pins, 12 mod., 10;ABB.2CDL230002R1012;ABB;2CDL230002R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/12FI;Terminals;;;;;216;;;;;;4016779571074
 ABB PS2/48H – Phasenschiene 2-phase, 48 Pins, 10mm2,;ABB.2CDL220001R1048;ABB;2CDL220001R1048;;;1;pcs;Serial terminal / Anschlussklemme;;;PS2/48H;Terminals;;;;;;;;;;;4016779556538
 ABB PS1/60 – Phasenschiene 1-phase, 60 Pins, 10 mm2;ABB.2CDL210001R1060;ABB;2CDL210001R1060;;;1;pcs;Serial terminal / Anschlussklemme;;;PS1/60;Terminals;;;;;;;;;;;4016779514668
 ABB PS4/48/16NHA – Phasenschiene 4Ph., 48 Pins, 16mm2, Phas;ABB.2CDL240114R1648;ABB;2CDL240114R1648;;;1;pcs;Serial terminal / Anschlussklemme;;;PS4/48/16NHA;Terminals;;;;;;;;;;;4016779656160
@@ -160,7 +160,7 @@ ABB CP-E 24/1.25 – Power supply In:100-240VAC Out: 24VDC/1.25A;ABB.1SVR427031R
 ABB CP-E 24/2.5 – Power supply In:100-240VAC Out: 24VDC/2.5A;ABB.1SVR427032R0000;ABB;1SVR427032R0000;;;1;pcs;Serial terminal / Anschlussklemme;;;CP-E 24/2.5;Terminals;240VAC;2.5A;;;;;;;;;4016779656887
 ABB PS3/18/16BP – Phasenschiene 3-phase, 18 Pins, 16 mm2;ABB.2CDL230489R1618;ABB;2CDL230489R1618;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/18/16BP;Terminals;;;;;;;;;;;4016779645041
 ABB PS3/6/16BP – Phasenschiene 3-phase, 6 Pins, 16mm2 Ph;ABB.2CDL230489R1606;ABB;2CDL230489R1606;;;1;pcs;Serial terminal / Anschlussklemme;;;PS3/6/16BP;Terminals;;;;;;;;;;;4016779645027
-ABB PS4/12NA – Phasenschiene 3-phase+N, 12 Pins, 12 mod.,;ABB.2CDL240213R1012;ABB;2CDL240213R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS4/12NA;Terminals;;;;;;;;;;;4016779656139
+ABB PS4/12NA – Phasenschiene 3-phase+N, 12 Pins, 12 mod.,;ABB.2CDL240213R1012;ABB;2CDL240213R1012;;;1;pcs;Serial terminal / Anschlussklemme;;;PS4/12NA;Terminals;;;;;216;;;;;;4016779656139
 ABB PS4/58N – Phasenschiene 4Ph., 58 Pins, 10mm2 Phase;ABB.2CDL240101R1058;ABB;2CDL240101R1058;;;1;pcs;Serial terminal / Anschlussklemme;;;PS4/58N;Terminals;;;;;;;;;;;4016779656146
 ABB PS4/60 – Phasenschiene 4Ph., 60 Pins, 10mm2 Phase;ABB.2CDL240101R1060;ABB;2CDL240101R1060;;;1;pcs;Serial terminal / Anschlussklemme;;;PS4/60;Terminals;;;;;;;;;;;4016779656085
 ABB CP-D 24/0.42 – Power supply, input: 100 ... 240 V AC Ausg;ABB.1SVR427041R0000;ABB;1SVR427041R0000;;;1;pcs;Serial terminal / Anschlussklemme;;;CP-D 24/0.42;Terminals;240 V AC;;;;;;;;;;4016779661164

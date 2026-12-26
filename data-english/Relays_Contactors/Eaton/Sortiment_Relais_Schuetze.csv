@@ -119,9 +119,9 @@ Eaton T3-4-8410/E – Stern-Dreieck-Schalter, 32 A, Einbau, 4;EA.009657;Eaton;00
 Eaton DILER-40-G(24VDC) – Hilfsschütz, 24 V DC, S = NO: 4 S;EA.010223;Eaton;010223;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILER-40-G(24VDC);Relays, contactors;24 V DC;;;;;;;;;;4015080102236
 Eaton DILER-31-G(24VDC) – Hilfsschütz, 24 V DC, S = NO: 3 S;EA.010157;Eaton;010157;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILER-31-G(24VDC);Relays, contactors;24 V DC;;;;;;;;;;4015080101574
 Eaton DILER-22-G(24VDC) – Hilfsschütz, 24 V DC, S = NO: 2 S;EA.010042;Eaton;010042;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILER-22-G(24VDC);Relays, contactors;24 V DC;;;;;;;;;;4015080100423
-Eaton CI-B – Insulated enclosure, HxBxT=149x87x128mm;EA.024315;Eaton;024315;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-B;Relays, contactors;;;;;;;;;;;4015080243151
-Eaton CI-C – Insulated enclosure, HxBxT=165x110x128mm;EA.031434;Eaton;031434;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-C;Relays, contactors;;;;;;;;;;;4015080314349
-Eaton CI-D – Insulated enclosure, 222x110x128mm;EA.038553;Eaton;038553;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-D;Relays, contactors;;;;;;;;;;;4015080385530
+Eaton CI-B – Insulated enclosure, HxBxT=149x87x128mm;EA.024315;Eaton;024315;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-B;Relays, contactors;;;;;149;87;128;;;;4015080243151
+Eaton CI-C – Insulated enclosure, HxBxT=165x110x128mm;EA.031434;Eaton;031434;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-C;Relays, contactors;;;;;165;110;128;;;;4015080314349
+Eaton CI-D – Insulated enclosure, 222x110x128mm;EA.038553;Eaton;038553;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-D;Relays, contactors;;;;;222;110;128;;;;4015080385530
 Eaton MCS4 – Druckwächter, 1 W, 7 bar, 0,2 Bar;EA.019711;Eaton;019711;;;1;pcs;Schaltgerät / Relais / Schütz;;;MCS4;Relays, contactors;;;;;;;;;;;4015080197119
 Eaton MCS11 – Druckwächter, 1CO, 15bar;EA.088527;Eaton;088527;;;1;pcs;Schaltgerät / Relais / Schütz;;;MCS11;Relays, contactors;;;;;;;;;;;4015080885276
 Eaton MCSN4 – Druckwächter, 3 p, 7 bar;EA.057679;Eaton;057679;;;1;pcs;Schaltgerät / Relais / Schütz;;;MCSN4;Relays, contactors;;;;;;;;;;;4015080576792
@@ -1557,7 +1557,7 @@ Eaton DMV-400N/4 – Switch-disconnector, DMV, 400 A, 4-pole,;EA.1814413;Eaton;1
 Eaton DS7-340SX070N0-N – Softstarter, 70 A, 200 - 480 V AC, Us= 2;EA.134918;Eaton;134918;;;1;pcs;Schaltgerät / Relais / Schütz;;;DS7-340SX070N0-N;Relays, contactors;480 V AC;70 A;;;;;;;;;4015081317332
 Eaton CI-K-LASER-* – Insulated enclosure, CI-K, Laserbeschrif;EA.281656;Eaton;281656;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K-LASER-*;Relays, contactors;;;;;;;;;;;
 Eaton DS7-342SX055N0-N – Softstarter, 55 A, 200 - 480 V AC, Us= 1;EA.134935;Eaton;134935;;;1;pcs;Schaltgerät / Relais / Schütz;;;DS7-342SX055N0-N;Relays, contactors;480 V AC;55 A;;;;;;;;;4015081317509
-Eaton PKZM0-XMR – Montageschiene with Tragbügel, B=45mm;EA.239364;Eaton;239364;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XMR;Relays, contactors;;;;;;;;;;;4015082393649
+Eaton PKZM0-XMR – Montageschiene with Tragbügel, B=45mm;EA.239364;Eaton;239364;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XMR;Relays, contactors;;;;;45;;;;;;4015082393649
 Eaton MSC-D-2,5-M7(24VDC)/ – Direktstarter, 380 V 400 V 415 V: 0,75 k;EA.102969;Eaton;102969;;;1;pcs;Schaltgerät / Relais / Schütz;;;MSC-D-2,5-M7(24VDC)/;Relays, contactors;380 V;;;;;;;;;;4015081028085
 Eaton T0-2-15422/I1 – Umschalter, 20 A, surface-mount, 2 Kontakteinhe;EA.207090;Eaton;207090;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-2-15422/I1;Relays, contactors;;20 A;;;;;;;;;4015082070908
 Eaton PKE-XTUCP-65 – Auslöserblock, 30 - 65 A, Anlagenschutz,;EA.168798;Eaton;168798;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKE-XTUCP-65;Relays, contactors;;65 A;;;;;;;;;4015081652891
@@ -1935,7 +1935,7 @@ Eaton DILH1200-XCOVER – Ersatzabdeckung DILH1200;EA.184475;Eaton;184475;;;1;pc
 Eaton T0-3-12/V/SVB – Main switch, T0, 20 A, Zwischenbau, 3;EA.012271;Eaton;012271;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-3-12/V/SVB;Relays, contactors;;20 A;;;;;;;;;4015080122715
 Eaton TM-2-8215/EZ – Umschalter, 10 A, Zentraleinbau, 2 Konta;EA.045481;Eaton;045481;;;1;pcs;Schaltgerät / Relais / Schütz;;;TM-2-8215/EZ;Relays, contactors;;10 A;;;;;;;;;4015080454816
 Eaton N3-4-400-S1-DC – Trennschalter 4p 400 A 1000 V DC;EA.142267;Eaton;142267;;;1;pcs;Schaltgerät / Relais / Schütz;;;N3-4-400-S1-DC;Relays, contactors;1000 V DC;400 A;;;;;;;;;4015081389971
-Eaton CI-BOM – Insulated enclosure, HxBxT=149x87x128mm,;EA.029061;Eaton;029061;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-BOM;Relays, contactors;;;;;;;;;;;4015080290612
+Eaton CI-BOM – Insulated enclosure, HxBxT=149x87x128mm,;EA.029061;Eaton;029061;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-BOM;Relays, contactors;;;;;149;87;128;;;;4015080290612
 Eaton T5-7-8350/V/SVB-SW – Main switch, T5, 100 A, Zwischenbau, 7;EA.094661;Eaton;094661;;;1;pcs;Schaltgerät / Relais / Schütz;;;T5-7-8350/V/SVB-SW;Relays, contactors;;100 A;;;;;;;;;4015080946618
 Eaton NZM2-XRDPL – Plombiervorrichtung, for NZM2-XRD;EA.137305;Eaton;137305;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM2-XRDPL;Relays, contactors;;;;;;;;;;;4015081340675
 Eaton LS-S11D/F – position switch, Kuppenstößel, Grundge;EA.106792;Eaton;106792;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS-S11D/F;Relays, contactors;;;;;;;;;;;4015081065592
@@ -2754,8 +2754,8 @@ Eaton Z5-100/FF250 – Motorschutzrelais, Ir= 70 - 100 A, 1 S,;EA.210071;Eaton;2
 Eaton NZM4-XHB-DAR – Hauptschalterbausatz, +zusätzlicher Grif;EA.119003;Eaton;119003;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM4-XHB-DAR;Relays, contactors;;;;;;;;;;;4015081171408
 Eaton T0-3-15683/I2H/MBS/S – Main switch, T0, 20 A, surface-mount, 3 Bauei;EA.182434;Eaton;182434;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-3-15683/I2H/MBS/S;Relays, contactors;;20 A;;;;;;;;;4015081773602
 Eaton PKZM0-0,16-T – Transformatorschutzschalter, 3p, Ir=0,1-;EA.088907;Eaton;088907;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-0,16-T;Relays, contactors;;;;;;;;;;;4015080889076
-Eaton PKZM0-XC45L/2 – Hutschienenadapterplatte, B=45mm, 2TS;EA.142570;Eaton;142570;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XC45L/2;Relays, contactors;;;;;;;;;;;4015081392599
-Eaton PKZM0-XC45L – Hutschienenadapterplatte, B=45mm, 1TS;EA.142529;Eaton;142529;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XC45L;Relays, contactors;;;;;;;;;;;4015081392582
+Eaton PKZM0-XC45L/2 – Hutschienenadapterplatte, B=45mm, 2TS;EA.142570;Eaton;142570;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XC45L/2;Relays, contactors;;;;;45;;;;;;4015081392599
+Eaton PKZM0-XC45L – Hutschienenadapterplatte, B=45mm, 1TS;EA.142529;Eaton;142529;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XC45L;Relays, contactors;;;;;45;;;;;;4015081392582
 Eaton ZW7-125 – Wandlerrelais, 85-125A, 1NO+1NC;EA.004991;Eaton;004991;;;1;pcs;Schaltgerät / Relais / Schütz;;;ZW7-125;Relays, contactors;;125A;;;;;;;;;4015080049913
 Eaton DILM50(RDC60) – Power contactor, 3-pole, 380 V 400 V 22;EA.277845;Eaton;277845;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILM50(RDC60);Relays, contactors;380 V;;;;;;;;;;4015082778453
 Eaton TM-1-8290/E/SVB-SW – Hilfsstromtrennschalter, TM, 10 A, Einba;EA.215351;Eaton;215351;;;1;pcs;Schaltgerät / Relais / Schütz;;;TM-1-8290/E/SVB-SW;Relays, contactors;;10 A;;;;;;;;;4015082153519
@@ -2844,7 +2844,7 @@ Eaton T0-6-15249/E – Stufenschalter, 20 A, Einbau, 6 Baueinhe;EA.015414;Eaton;
 Eaton NS2-200-BT-NA – Molded Case Switch, 3p, 200A;EA.107579;Eaton;107579;;;1;pcs;Schaltgerät / Relais / Schütz;;;NS2-200-BT-NA;Relays, contactors;;200A;;;;;;;;;4015081072552
 Eaton NZM3-4-XK22X21 – Anschlussklemme, Flachleiter max. 22 x 2;EA.100785;Eaton;100785;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM3-4-XK22X21;Relays, contactors;;;;;;;;;;;4015081006854
 Eaton DMM-160/3/SE4/P-G – Switch-disconnector, DMM, 160 A, 3-pole,;EA.197328;Eaton;197328;;;1;pcs;Schaltgerät / Relais / Schütz;;;DMM-160/3/SE4/P-G;Relays, contactors;;160 A;;;;;;;;;4015081938735
-Eaton PKZM0-XMR72 – Montageschiene with Tragbügel, B=72mm;EA.113912;Eaton;113912;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XMR72;Relays, contactors;;;;;;;;;;;4015081134205
+Eaton PKZM0-XMR72 – Montageschiene with Tragbügel, B=72mm;EA.113912;Eaton;113912;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XMR72;Relays, contactors;;;;;72;;;;;;4015081134205
 Eaton T0-3-15683/I2H/MBS/S – Main switch, T0, 20 A, surface-mount, 3 Bauei;EA.182433;Eaton;182433;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-3-15683/I2H/MBS/S;Relays, contactors;;20 A;;;;;;;;;4015081773596
 Eaton EMR6-AWN280-K-1 – Phasenwächter, multifunktional, 180 - 28;EA.184769;Eaton;184769;;;1;pcs;Schaltgerät / Relais / Schütz;;;EMR6-AWN280-K-1;Relays, contactors;;;;;;;;;;;4015081788057
 Eaton NZM1-XKAM – Tunnelklemme, 3p, 6x16 mm2, + Abdeckung;EA.144112;Eaton;144112;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM1-XKAM;Relays, contactors;;;;;;;;;;;4015081406289
@@ -2884,7 +2884,7 @@ Eaton DILMS12-23(230V50HZ, – Sicherheitsschütz, 380 V 400 V: 5,5 kW,;EA.19174
 Eaton T0-2-8324/I1/SVB-SW – Main switch, T0, 20 A, surface-mount, 2 Bauei;EA.218979;Eaton;218979;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-2-8324/I1/SVB-SW;Relays, contactors;;20 A;;;;;;;;;4015082189792
 Eaton NZM1-XAHIV208-250AC/ – Shunt release, 208-240VAC/DC, +1;EA.259782;Eaton;259782;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM1-XAHIV208-250AC/;Relays, contactors;240VAC;;;;;;;;;;4015082597825
 Eaton DILMS40-22(230V50HZ, – Sicherheitsschütz, 380 V 400 V: 18,5 kW,;EA.191746;Eaton;191746;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILMS40-22(230V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922598
-Eaton CI-K4X-160-M-NA – Insulated enclosure, H x B x T = 240 x 1;EA.231233;Eaton;231233;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4X-160-M-NA;Relays, contactors;;;;;;;;;;;4015082312336
+Eaton CI-K4X-160-M-NA – Insulated enclosure, H x B x T = 240 x 1;EA.231233;Eaton;231233;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4X-160-M-NA;Relays, contactors;;;;;;;240;;;;4015082312336
 Eaton P1-32/I2/SVB-NA – Main switch, P1, 32 A, surface-mount, 3-pole;EA.255891;Eaton;255891;;;1;pcs;Schaltgerät / Relais / Schütz;;;P1-32/I2/SVB-NA;Relays, contactors;;32 A;;;;;;;;;4015082558918
 Eaton LSM-XS – Federstab, metal;EA.266163;Eaton;266163;;;1;pcs;Schaltgerät / Relais / Schütz;;;LSM-XS;Relays, contactors;;;;;;;;;;;4015082661632
 Eaton LSM-XRRM – Stangenhebel, metal, +Metallstange;EA.266162;Eaton;266162;;;1;pcs;Schaltgerät / Relais / Schütz;;;LSM-XRRM;Relays, contactors;;;;;;;;;;;4015082661625
@@ -2913,8 +2913,8 @@ Eaton LSM-11NO/S – Sicherheitspositionsschalter, LS(M)- , F;EA.266139;Eaton;26
 Eaton LS-XS – Federstab;EA.266133;Eaton;266133;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS-XS;Relays, contactors;;;;;;;;;;;4015082661335
 Eaton LS-XRRM – Stangenhebel, Metallstange;EA.266132;Eaton;266132;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS-XRRM;Relays, contactors;;;;;;;;;;;4015082661328
 Eaton LS-XRR – Stangenhebel, Kunststoffstange;EA.266131;Eaton;266131;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS-XRR;Relays, contactors;;;;;;;;;;;4015082661311
-Eaton LS-XRLA40R – Rollenhebel verstellbar, T=40mm, Gummi;EA.266130;Eaton;266130;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS-XRLA40R;Relays, contactors;;;;;;;;;;;4015082661304
-Eaton LS-XRLA40 – Rollenhebel verstellbar, T=40mm;EA.266129;Eaton;266129;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS-XRLA40;Relays, contactors;;;;;;;;;;;4015082661298
+Eaton LS-XRLA40R – Rollenhebel verstellbar, T=40mm, Gummi;EA.266130;Eaton;266130;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS-XRLA40R;Relays, contactors;;;;;;;40;;;;4015082661304
+Eaton LS-XRLA40 – Rollenhebel verstellbar, T=40mm;EA.266129;Eaton;266129;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS-XRLA40;Relays, contactors;;;;;;;40;;;;4015082661298
 Eaton LS-XRLA30 – Rollenhebel verstellbar, d=30mm;EA.266128;Eaton;266128;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS-XRLA30;Relays, contactors;;;;;;;;;;;4015082661281
 Eaton LS-XRLA – Rollenhebel verstellbar, d=18mm;EA.266127;Eaton;266127;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS-XRLA;Relays, contactors;;;;;;;;;;;4015082661274
 Eaton LS-XRL – Schwenkhebel;EA.266126;Eaton;266126;;;1;pcs;Schaltgerät / Relais / Schütz;;;LS-XRL;Relays, contactors;;;;;;;;;;;4015082661267
@@ -2952,7 +2952,7 @@ Eaton NHI-E2-11-PKZ0-PI – Normal-Auxiliary switch NHI-E, 1 S, 1 Ö, fr;EA.EP-4
 Eaton T0-3-8901/I1/SVB – Main switch, 3 pole + N + 1 S + 1 Ö, 2;EA.231934;Eaton;231934;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-3-8901/I1/SVB;Relays, contactors;;;;;;;;;;;4015082319342
 Eaton T3-2-8311/I2 – Stufenschalter, 32 A, surface-mount, 2 Kontakte;EA.222850;Eaton;222850;;;1;pcs;Schaltgerät / Relais / Schütz;;;T3-2-8311/I2;Relays, contactors;;32 A;;;;;;;;;4015082228507
 Eaton SVC(*)-T3 – Vorhängeschloss, T3;EA.907748;Eaton;907748;;;1;pcs;Schaltgerät / Relais / Schütz;;;SVC(*)-T3;Relays, contactors;;;;;;;;;;;
-Eaton CI-K2X-100-TS-NA – Insulated enclosure, H x B x T = 160 x 1;EA.231220;Eaton;231220;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2X-100-TS-NA;Relays, contactors;;;;;;;;;;;4015082312206
+Eaton CI-K2X-100-TS-NA – Insulated enclosure, H x B x T = 160 x 1;EA.231220;Eaton;231220;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2X-100-TS-NA;Relays, contactors;;;;;;;160;;;;4015082312206
 Eaton ZE-12 – Motorschutzrelais, Ir= 9 - 12 A, 1 S, 1;EA.014752;Eaton;014752;;;1;pcs;Schaltgerät / Relais / Schütz;;;ZE-12;Relays, contactors;;12 A;;;;;;;;;4015080147527
 Eaton T3-3-8228/I2 – Wendeschalter, 32 A, surface-mount, 3 Kontaktei;EA.207186;Eaton;207186;;;1;pcs;Schaltgerät / Relais / Schütz;;;T3-3-8228/I2;Relays, contactors;;32 A;;;;;;;;;4015082071868
 Eaton 4K10600MMK3 – Antriebsachse, L=600mm, K3;EA.1319322;Eaton;1319322;;;1;pcs;Schaltgerät / Relais / Schütz;;;4K10600MMK3;Relays, contactors;;;;;;;;;;;8711426105676
@@ -3101,7 +3101,7 @@ Eaton NZM3-XDVG – Drehgriff, black, abschließbar am Grif;EA.165716;Eaton;1657
 Eaton NZM4-XDVG – Drehgriff, black, abschließbar am Grif;EA.165718;Eaton;165718;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM4-XDVG;Relays, contactors;;;;;;;;;;;4015081622368
 Eaton BK25/3-PKZ0 – Anschlusswinkel, 3p, 25 mm2;EA.032720;Eaton;032720;;;1;pcs;Schaltgerät / Relais / Schütz;;;BK25/3-PKZ0;Relays, contactors;;;;;;;;;;;4015080327202
 Eaton H-B3-PKZ0 – Leeranschluss-Abdeckung, berührungssiche;EA.032721;Eaton;032721;;;1;pcs;Schaltgerät / Relais / Schütz;;;H-B3-PKZ0;Relays, contactors;;;;;;;;;;;4015080327219
-Eaton CI-PKZ0-M – Insulated enclosure, HxBxT=158x80x100mm,;EA.267083;Eaton;267083;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-PKZ0-M;Relays, contactors;;;;;;;;;;;4015082670832
+Eaton CI-PKZ0-M – Insulated enclosure, HxBxT=158x80x100mm,;EA.267083;Eaton;267083;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-PKZ0-M;Relays, contactors;;;;;158;80;100;;;;4015082670832
 Eaton NZM3-XIPA – Schutz gegen Berührung with dem Finger, I;EA.266808;Eaton;266808;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM3-XIPA;Relays, contactors;;;;;;;;;;;4015082668082
 Eaton NZM3/4-XSTS – Steuerleitungsanschluss, Schraubverbindu;EA.266797;Eaton;266797;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM3/4-XSTS;Relays, contactors;;;;;;;;;;;4015082667979
 Eaton NZM1-XIPK – Schutz gegen Berührung with dem Finger, I;EA.266744;Eaton;266744;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM1-XIPK;Relays, contactors;;;;;;;;;;;4015082667443
@@ -3149,7 +3149,7 @@ Eaton DILM820-XHI11V-SI – Hilfsschalterbaustein, 2-pole, Ith= 10;EA.208283;Eat
 Eaton T0-6-8370/EZ – Umschalter, 20 A, Zentraleinbau, 6 Konta;EA.029356;Eaton;029356;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-6-8370/EZ;Relays, contactors;;20 A;;;;;;;;;4015080293569
 Eaton +NZM4-4-XT – Erdschlussfreigabe, 4p;EA.266722;Eaton;266722;;;1;pcs;Schaltgerät / Relais / Schütz;;;+NZM4-4-XT;Relays, contactors;;;;;;;;;;;4015082667221
 Eaton T3-5-183/E – Amperemeter-Selector switch, 32 A, Einbau,;EA.004130;Eaton;004130;;;1;pcs;Schaltgerät / Relais / Schütz;;;T3-5-183/E;Relays, contactors;;32 A;;;;;;;;;4015080041306
-Eaton CI-K2-T0-4-NA – Insulated enclosure, H x B x T = 160 x 1;EA.255920;Eaton;255920;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-T0-4-NA;Relays, contactors;;;;;;;;;;;4015082559205
+Eaton CI-K2-T0-4-NA – Insulated enclosure, H x B x T = 160 x 1;EA.255920;Eaton;255920;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-T0-4-NA;Relays, contactors;;;;;;;160;;;;4015082559205
 Eaton BS75X15-SI – Aufschrift, HxW=15x75mm;EA.084480;Eaton;084480;;;1;pcs;Schaltgerät / Relais / Schütz;;;BS75X15-SI;Relays, contactors;;;;;;;;;;;4015080844808
 Eaton T3-4-15700/V/SVB – Main switch, T3, 32 A, Zwischenbau, 4;EA.002682;Eaton;002682;;;1;pcs;Schaltgerät / Relais / Schütz;;;T3-4-15700/V/SVB;Relays, contactors;;32 A;;;;;;;;;4015080026822
 Eaton T0-4-SOND*/I1/SVB-SW – Sonderschalter, T0, 20 A, surface-mount, 4 Baue;EA.207491;Eaton;207491;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-4-SOND*/I1/SVB-SW;Relays, contactors;;20 A;;;;;;;;;
@@ -3189,7 +3189,7 @@ Eaton NZM1-XCI23-TVD – Montageblech-Schirm, Kastengröße H x B x;EA.271522;Ea
 Eaton T0-3-15680/SE1/SVB-S – Main switch, T0, 20 A, surface-mount, 3 Bauei;EA.197445;Eaton;197445;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-3-15680/SE1/SVB-S;Relays, contactors;;20 A;;;;;;;;;4015080896371
 Eaton P1-25/SE1/SVB-SW – Main switch, P1, 25 A, surface-mount, 3-pole;EA.197349;Eaton;197349;;;1;pcs;Schaltgerät / Relais / Schütz;;;P1-25/SE1/SVB-SW;Relays, contactors;;25 A;;;;;;;;;4015080894865
 Eaton R9C3100U-DH – Switch-disconnector, R9, UL98, 100 A, Vert;EA.191861;Eaton;191861;;;1;pcs;Schaltgerät / Relais / Schütz;;;R9C3100U-DH;Relays, contactors;;100 A;;;;;;;;;4015081923823
-Eaton CI-K2H-T3-2 – Insulated enclosure, H x B x T = 160 x 1;EA.269462;Eaton;269462;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2H-T3-2;Relays, contactors;;;;;;;;;;;4015082694623
+Eaton CI-K2H-T3-2 – Insulated enclosure, H x B x T = 160 x 1;EA.269462;Eaton;269462;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2H-T3-2;Relays, contactors;;;;;;;160;;;;4015082694623
 Eaton P1-40/EA/SVB – Main switch, P1, 40 A, Einbau, 3-pole;EA.199894;Eaton;199894;;;1;pcs;Schaltgerät / Relais / Schütz;;;P1-40/EA/SVB;Relays, contactors;;40 A;;;;;;;;;4015082952891
 Eaton T3-6-15898/E – Wende-Stern-Dreieck-Schalter, 32 A, Einb;EA.004350;Eaton;004350;;;1;pcs;Schaltgerät / Relais / Schütz;;;T3-6-15898/E;Relays, contactors;;32 A;;;;;;;;;4015080043508
 Eaton P1-32/SE1/SVB-SW/HI1 – Main switch, P1, 32 A, surface-mount, 3-pole;EA.197358;Eaton;197358;;;1;pcs;Schaltgerät / Relais / Schütz;;;P1-32/SE1/SVB-SW/HI1;Relays, contactors;;32 A;;;;;;;;;4015080896869
@@ -3562,7 +3562,7 @@ Eaton M30C-FWR3 – Selector switch, RMQ-Titan, with Drehknopf,;EA.187090;Eaton;
 Eaton M30C-FWRK3 – Selector switch, RMQ-Titan, with selector handle;EA.187110;Eaton;187110;;;1;pcs;Schaltgerät / Relais / Schütz;;;M30C-FWRK3;Relays, contactors;;;;;;;;;;;4015081821600
 Eaton P3-100/M4/SVB-SW – Main switch, P3, 100 A, Zwischenbau, 3;EA.172819;Eaton;172819;;;1;pcs;Schaltgerät / Relais / Schütz;;;P3-100/M4/SVB-SW;Relays, contactors;;100 A;;;;;;;;;4015081694037
 Eaton T5-4-15682/I5-SI – safety switch, T5, 100 A, 6-pole,;EA.207285;Eaton;207285;;;1;pcs;Schaltgerät / Relais / Schütz;;;T5-4-15682/I5-SI;Relays, contactors;;100 A;;;;;;;;;4015082072858
-Eaton CI-K5X-160-M-NA – Insulated enclosure, H x B x T = 280 x 2;EA.231236;Eaton;231236;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K5X-160-M-NA;Relays, contactors;;;;;;;;;;;4015082312367
+Eaton CI-K5X-160-M-NA – Insulated enclosure, H x B x T = 280 x 2;EA.231236;Eaton;231236;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K5X-160-M-NA;Relays, contactors;;;;;;;280;;;;4015082312367
 Eaton NZM4-XTVDV-60 – door-coupling rotary handle, black, abschlie;EA.271511;Eaton;271511;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM4-XTVDV-60;Relays, contactors;;;;;;;;;;;4015082715113
 Eaton T0-8-15100/E – Polumschalter, 20 A, Einbau, 8 Kontaktei;EA.016074;Eaton;016074;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-8-15100/E;Relays, contactors;;20 A;;;;;;;;;4015080160748
 Eaton DILM80(400V50HZ,440V – Power contactor, 3-pole, 380 V 400 V 37;EA.239404;Eaton;239404;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILM80(400V50HZ,440V;Relays, contactors;380 V;;;;;;;;;;4015082394042
@@ -3685,21 +3685,21 @@ Eaton P3-63/I4/SVB – Main switch, P3, 63 A, surface-mount, 3-pole;EA.207343;Ea
 Eaton P3-63/I4/SVB-SW – Main switch, P3, 63 A, surface-mount, 3-pole;EA.207344;Eaton;207344;;;1;pcs;Schaltgerät / Relais / Schütz;;;P3-63/I4/SVB-SW;Relays, contactors;;63 A;;;;;;;;;4015082073442
 Eaton T0-2-1/I1 – EIN-AUS-Schalter, T0, 20 A, surface-mount, 2 Ba;EA.207081;Eaton;207081;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-2-1/I1;Relays, contactors;;20 A;;;;;;;;;4015082070816
 Eaton C22-WRS-MS1-K11-P65 – Schlüsseltaste, RMQ compact solution, ra;EA.186276;Eaton;186276;;;1;pcs;Schaltgerät / Relais / Schütz;;;C22-WRS-MS1-K11-P65;Relays, contactors;;;;;;;;;;;4015081817771
-Eaton CI-K2-145-TS – Insulated enclosure, H x B x T = 160 x 1;EA.206883;Eaton;206883;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-145-TS;Relays, contactors;;;;;;;;;;;4015082068837
-Eaton CI-K3-160-TS – Insulated enclosure CI-K3, H x B x T = 2;EA.206885;Eaton;206885;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K3-160-TS;Relays, contactors;;;;;;;;;;;4015082068851
-Eaton CI-K4-160-TS – Insulated enclosure CI-K4, H x B x T = 2;EA.206890;Eaton;206890;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-160-TS;Relays, contactors;;;;;;;;;;;4015082068905
-Eaton CI-K5-125-TS – Insulated enclosure CI-K5, H x B x T = 2;EA.206891;Eaton;206891;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K5-125-TS;Relays, contactors;;;;;;;;;;;4015082068912
-Eaton CI-K5-160-TS – Insulated enclosure CI-K5, H x B x T = 2;EA.206892;Eaton;206892;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K5-160-TS;Relays, contactors;;;;;;;;;;;4015082068929
-Eaton CI-K2-145-M – Insulated enclosure CI-K2, H x B x T = 1;EA.206894;Eaton;206894;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-145-M;Relays, contactors;;;;;;;;;;;4015082068943
-Eaton CI-K3-160-M – Insulated enclosure CI-K3, H x B x T = 2;EA.206896;Eaton;206896;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K3-160-M;Relays, contactors;;;;;;;;;;;4015082068967
-Eaton CI-K5-125-M – Insulated enclosure CI-K5, H x B x T = 2;EA.206899;Eaton;206899;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K5-125-M;Relays, contactors;;;;;;;;;;;4015082068998
-Eaton CI-K5-160-M – Insulated enclosure CI-K5, H x B x T = 2;EA.206900;Eaton;206900;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K5-160-M;Relays, contactors;;;;;;;;;;;4015082069001
-Eaton CI-K1-T0-2 – Insulated enclosure, HxBxT=120x80x75 mm,;EA.207435;Eaton;207435;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K1-T0-2;Relays, contactors;;;;;;;;;;;4015082074357
-Eaton CI-K1-T0-4 – Insulated enclosure, HxBxT=120x80x95mm,;EA.207436;Eaton;207436;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K1-T0-4;Relays, contactors;;;;;;;;;;;4015082074364
-Eaton CI-K2-T3-2 – Insulated enclosure, H x B x T = 160 x 1;EA.207437;Eaton;207437;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-T3-2;Relays, contactors;;;;;;;;;;;4015082074371
-Eaton CI-K2-T3-5 – Insulated enclosure, H x B x T = 160 x 1;EA.207438;Eaton;207438;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-T3-5;Relays, contactors;;;;;;;;;;;4015082074388
-Eaton CI-K4-T5B-2 – Insulated enclosure, H x B x T = 240 x 1;EA.207439;Eaton;207439;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-T5B-2;Relays, contactors;;;;;;;;;;;4015082074395
-Eaton CI-K4-T5B-4 – Insulated enclosure, H x B x T = 240 x 1;EA.207440;Eaton;207440;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-T5B-4;Relays, contactors;;;;;;;;;;;4015082074401
+Eaton CI-K2-145-TS – Insulated enclosure, H x B x T = 160 x 1;EA.206883;Eaton;206883;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-145-TS;Relays, contactors;;;;;;;160;;;;4015082068837
+Eaton CI-K3-160-TS – Insulated enclosure CI-K3, H x B x T = 2;EA.206885;Eaton;206885;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K3-160-TS;Relays, contactors;;;;;;;2;;;;4015082068851
+Eaton CI-K4-160-TS – Insulated enclosure CI-K4, H x B x T = 2;EA.206890;Eaton;206890;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-160-TS;Relays, contactors;;;;;;;2;;;;4015082068905
+Eaton CI-K5-125-TS – Insulated enclosure CI-K5, H x B x T = 2;EA.206891;Eaton;206891;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K5-125-TS;Relays, contactors;;;;;;;2;;;;4015082068912
+Eaton CI-K5-160-TS – Insulated enclosure CI-K5, H x B x T = 2;EA.206892;Eaton;206892;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K5-160-TS;Relays, contactors;;;;;;;2;;;;4015082068929
+Eaton CI-K2-145-M – Insulated enclosure CI-K2, H x B x T = 1;EA.206894;Eaton;206894;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-145-M;Relays, contactors;;;;;;;1;;;;4015082068943
+Eaton CI-K3-160-M – Insulated enclosure CI-K3, H x B x T = 2;EA.206896;Eaton;206896;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K3-160-M;Relays, contactors;;;;;;;2;;;;4015082068967
+Eaton CI-K5-125-M – Insulated enclosure CI-K5, H x B x T = 2;EA.206899;Eaton;206899;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K5-125-M;Relays, contactors;;;;;;;2;;;;4015082068998
+Eaton CI-K5-160-M – Insulated enclosure CI-K5, H x B x T = 2;EA.206900;Eaton;206900;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K5-160-M;Relays, contactors;;;;;;;2;;;;4015082069001
+Eaton CI-K1-T0-2 – Insulated enclosure, HxBxT=120x80x75 mm,;EA.207435;Eaton;207435;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K1-T0-2;Relays, contactors;;;;;120;80;75;;;;4015082074357
+Eaton CI-K1-T0-4 – Insulated enclosure, HxBxT=120x80x95mm,;EA.207436;Eaton;207436;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K1-T0-4;Relays, contactors;;;;;120;80;95;;;;4015082074364
+Eaton CI-K2-T3-2 – Insulated enclosure, H x B x T = 160 x 1;EA.207437;Eaton;207437;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-T3-2;Relays, contactors;;;;;;;160;;;;4015082074371
+Eaton CI-K2-T3-5 – Insulated enclosure, H x B x T = 160 x 1;EA.207438;Eaton;207438;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-T3-5;Relays, contactors;;;;;;;160;;;;4015082074388
+Eaton CI-K4-T5B-2 – Insulated enclosure, H x B x T = 240 x 1;EA.207439;Eaton;207439;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-T5B-2;Relays, contactors;;;;;;;240;;;;4015082074395
+Eaton CI-K4-T5B-4 – Insulated enclosure, H x B x T = 240 x 1;EA.207440;Eaton;207440;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-T5B-4;Relays, contactors;;;;;;;240;;;;4015082074401
 Eaton PKZM0-6,3-T – Transformatorschutzschalter, 3p, Ir=4-6,;EA.088915;Eaton;088915;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-6,3-T;Relays, contactors;;;;;;;;;;;4015080889151
 Eaton PKZM0-0,25-T – Transformatorschutzschalter, 3p, Ir=0,16;EA.088908;Eaton;088908;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-0,25-T;Relays, contactors;;;;;;;;;;;4015080889083
 Eaton PKZM0-0,63-T – Transformatorschutzschalter, 3p, Ir=0,4-;EA.088910;Eaton;088910;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-0,63-T;Relays, contactors;;;;;;;;;;;4015080889106
@@ -3748,9 +3748,9 @@ Eaton P3-63/I3/SVB – EIN-AUS-Schalter, P3, 63 A, surface-mount, 3-po;EA.207335
 Eaton P3-63/I3/SVB/HI11 – EIN-AUS-Schalter, P3, 63 A, surface-mount, 3-po;EA.207340;Eaton;207340;;;1;pcs;Schaltgerät / Relais / Schütz;;;P3-63/I3/SVB/HI11;Relays, contactors;;63 A;;;;;;;;;4015082073404
 Eaton P3-63/I3/SVB/N – EIN-AUS-Schalter, P3, 63 A, surface-mount, 3-po;EA.207341;Eaton;207341;;;1;pcs;Schaltgerät / Relais / Schütz;;;P3-63/I3/SVB/N;Relays, contactors;;63 A;;;;;;;;;4015082073411
 Eaton T0-2-8900/E – EIN-AUS-Schalter, 3-pole + N, 20 A, 90;EA.207398;Eaton;207398;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-2-8900/E;Relays, contactors;;20 A;;;;;;;;;4015082073985
-Eaton CI-K2-P1 – Insulated enclosure, H x B x T = 160 x 1;EA.207443;Eaton;207443;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-P1;Relays, contactors;;;;;;;;;;;4015082074432
+Eaton CI-K2-P1 – Insulated enclosure, H x B x T = 160 x 1;EA.207443;Eaton;207443;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-P1;Relays, contactors;;;;;;;160;;;;4015082074432
 Eaton XGKE-GE – Etikettenbogen;EA.207517;Eaton;207517;;;1;pcs;Schaltgerät / Relais / Schütz;;;XGKE-GE;Relays, contactors;;;;;;;;;;;4015082075170
-Eaton CI-K2-145-AD – Insulated enclosure CI-K2, H x B x T = 1;EA.207632;Eaton;207632;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-145-AD;Relays, contactors;;;;;;;;;;;4015082076320
+Eaton CI-K2-145-AD – Insulated enclosure CI-K2, H x B x T = 1;EA.207632;Eaton;207632;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-145-AD;Relays, contactors;;;;;;;1;;;;4015082076320
 Eaton DILM250/22(RA250) – Power contactor, 380 V 400 V 132 kW, 2 S;EA.208201;Eaton;208201;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILM250/22(RA250);Relays, contactors;380 V;;;;;;;;;;4015082082017
 Eaton DILM400/22(RDC48) – Power contactor, 380 V 400 V 212 kW, 2 S;EA.208207;Eaton;208207;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILM400/22(RDC48);Relays, contactors;380 V;;;;;;;;;;4015082082079
 Eaton DILM400/22(RA250) – Power contactor, 380 V 400 V 212 kW, 2 S;EA.208209;Eaton;208209;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILM400/22(RA250);Relays, contactors;380 V;;;;;;;;;;4015082082093
@@ -3774,7 +3774,7 @@ Eaton Z5-125/FF250 – Motorschutzrelais, Ir= 95 - 125 A, 1 S,;EA.210072;Eaton;2
 Eaton Z5-160/FF250 – Motorschutzrelais, Ir= 120 - 160 A, 1 S,;EA.210073;Eaton;210073;;;1;pcs;Schaltgerät / Relais / Schütz;;;Z5-160/FF250;Relays, contactors;;160 A;;;;;;;;;4015082100735
 Eaton Z5-220/FF250 – Motorschutzrelais, Ir= 160 - 220 A, 1 S,;EA.210074;Eaton;210074;;;1;pcs;Schaltgerät / Relais / Schütz;;;Z5-220/FF250;Relays, contactors;;220 A;;;;;;;;;4015082100742
 Eaton TM-2-8292/E/SVB-SW – Hilfsstromtrennschalter, TM, 10 A, Einba;EA.210955;Eaton;210955;;;1;pcs;Schaltgerät / Relais / Schütz;;;TM-2-8292/E/SVB-SW;Relays, contactors;;10 A;;;;;;;;;4015082109554
-Eaton CI-K2-80-A – Insulated enclosure CI-K2, H x B x T = 1;EA.211107;Eaton;211107;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-80-A;Relays, contactors;;;;;;;;;;;4015082111076
+Eaton CI-K2-80-A – Insulated enclosure CI-K2, H x B x T = 1;EA.211107;Eaton;211107;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-80-A;Relays, contactors;;;;;;;1;;;;4015082111076
 Eaton CI-K2-80-K – CI-K2 small enclosures;EA.211108;Eaton;211108;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-80-K;Relays, contactors;;;;;;;;;;;4015082111083
 Eaton T6-3-8212/E/HI12 – Umschalter, T6, 150 A, Einbau, 3 Baueinh;EA.214781;Eaton;214781;;;1;pcs;Schaltgerät / Relais / Schütz;;;T6-3-8212/E/HI12;Relays, contactors;;150 A;;;;;;;;;4015082147815
 Eaton T8-3-8212/E/HI12 – Umschalter, T8, 315 A, Einbau, 3 Kontakt;EA.214782;Eaton;214782;;;1;pcs;Schaltgerät / Relais / Schütz;;;T8-3-8212/E/HI12;Relays, contactors;;315 A;;;;;;;;;4015082147822
@@ -4037,8 +4037,8 @@ Eaton T5B-3-8401/I4 – Wendeschalter, 63 A, surface-mount, 3 Kontaktei;EA.20722
 Eaton T5B-3-8212/I4 – Umschalter, 63 A, surface-mount, 3 Kontakteinhe;EA.207223;Eaton;207223;;;1;pcs;Schaltgerät / Relais / Schütz;;;T5B-3-8212/I4;Relays, contactors;;63 A;;;;;;;;;4015082072230
 Eaton T5B-4-8410/I4 – Stern-Dreieck-Schalter, T5B, 63 A, Aufba;EA.207234;Eaton;207234;;;1;pcs;Schaltgerät / Relais / Schütz;;;T5B-4-8410/I4;Relays, contactors;;63 A;;;;;;;;;4015082072346
 Eaton CI-K2-PKZ0-GV – Insulated enclosure, for PKZ0, +Drehgrif;EA.219657;Eaton;219657;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-PKZ0-GV;Relays, contactors;;;;;;;;;;;4015082196578
-Eaton CI-K4-PKZ4-G – Insulated enclosure CI-K4, H x B x T = 2;EA.225524;Eaton;225524;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-PKZ4-G;Relays, contactors;;;;;;;;;;;4015082255244
-Eaton CI-K4-PKZ4-GR – Insulated enclosure CI-K4, H x B x T = 2;EA.225525;Eaton;225525;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-PKZ4-GR;Relays, contactors;;;;;;;;;;;4015082255251
+Eaton CI-K4-PKZ4-G – Insulated enclosure CI-K4, H x B x T = 2;EA.225524;Eaton;225524;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-PKZ4-G;Relays, contactors;;;;;;;2;;;;4015082255244
+Eaton CI-K4-PKZ4-GR – Insulated enclosure CI-K4, H x B x T = 2;EA.225525;Eaton;225525;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-PKZ4-GR;Relays, contactors;;;;;;;2;;;;4015082255251
 Eaton ZFS61-NZM7 – Externes Warnschild, Deutsch;EA.051089;Eaton;051089;;;1;pcs;Schaltgerät / Relais / Schütz;;;ZFS61-NZM7;Relays, contactors;;;;;;;;;;;4015080510895
 Eaton P3-63/I4/SVB/HI11 – Main switch, P3, 63 A, surface-mount, 3-pole;EA.207348;Eaton;207348;;;1;pcs;Schaltgerät / Relais / Schütz;;;P3-63/I4/SVB/HI11;Relays, contactors;;63 A;;;;;;;;;4015082073480
 Eaton P3-100/I5/SVB/N/HI11 – Main switch, P3, 100 A, surface-mount, 3-poli;EA.207380;Eaton;207380;;;1;pcs;Schaltgerät / Relais / Schütz;;;P3-100/I5/SVB/N/HI11;Relays, contactors;;100 A;;;;;;;;;4015082073800
@@ -4454,7 +4454,7 @@ Eaton BBA0/2TS-L – Sammelschienen-Adapter, 45 mm, Tragschie;EA.101482;Eaton;10
 Eaton BBA4L-63 – Sammelschienen-Adapter, 55 mm, 63 A, Tra;EA.101459;Eaton;101459;;;1;pcs;Schaltgerät / Relais / Schütz;;;BBA4L-63;Relays, contactors;;63 A;;;;;;;;;4015081013791
 Eaton BK25/3-PKZ0-E – Anschlusswinkel, 3p, 25 mm2;EA.262518;Eaton;262518;;;1;pcs;Schaltgerät / Relais / Schütz;;;BK25/3-PKZ0-E;Relays, contactors;;;;;;;;;;;4015082625184
 Eaton BPF-NZM10 – Blitzsymbol + Klemmenmarkierung, for Hau;EA.231363;Eaton;231363;;;1;pcs;Schaltgerät / Relais / Schütz;;;BPF-NZM10;Relays, contactors;;;;;;;;;;;4015082313630
-Eaton CI-K1H-T0-2 – Insulated enclosure, HxBxT=120x80x75 mm,;EA.105854;Eaton;105854;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K1H-T0-2;Relays, contactors;;;;;;;;;;;4015081056316
+Eaton CI-K1H-T0-2 – Insulated enclosure, HxBxT=120x80x75 mm,;EA.105854;Eaton;105854;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K1H-T0-2;Relays, contactors;;;;;120;80;75;;;;4015081056316
 Eaton CI-K2H-100-M – Insulated enclosure CI-K2H, H x B x T =;EA.229306;Eaton;229306;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2H-100-M;Relays, contactors;;;;;;;;;;;4015082293062
 Eaton CI-K2H-145-TS – Insulated enclosure CI-K2H, H x B x T =;EA.229305;Eaton;229305;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2H-145-TS;Relays, contactors;;;;;;;;;;;4015082293055
 Eaton CI-K2H-80-K – Insulated enclosure CI-K2H, H x B x T =;EA.229310;Eaton;229310;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2H-80-K;Relays, contactors;;;;;;;;;;;4015082293109
@@ -4763,7 +4763,7 @@ Eaton PKM0-4 – Kurzschlussschutzschalter, Iu 4 A, Irm 6;EA.072727;Eaton;072727
 Eaton PKM0-6,3 – Kurzschlussschutzschalter, Iu 6,3 A, Irm;EA.072728;Eaton;072728;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKM0-6,3;Relays, contactors;;6,3 A;;;;;;;;;4015080727286
 Eaton PKZ0-XH-MCC – Tuerkupplungsgriff, for MCC-V, 90 Grad,;EA.106136;Eaton;106136;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZ0-XH-MCC;Relays, contactors;;;;;;;;;;;4015081059065
 Eaton PKZ0-XRH – Türkupplungsgriff, suitable for Not-Aus;EA.106133;Eaton;106133;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZ0-XRH;Relays, contactors;;;;;;;;;;;4015081059034
-Eaton PKZM0-XC45 – Hutschienen-Adapter, B=45mm;EA.283132;Eaton;283132;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XC45;Relays, contactors;;;;;;;;;;;4015082831325
+Eaton PKZM0-XC45 – Hutschienen-Adapter, B=45mm;EA.283132;Eaton;283132;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XC45;Relays, contactors;;;;;45;;;;;;4015082831325
 Eaton PN1-4-125 – Trennschalter 4p, 125A;EA.266001;Eaton;266001;;;1;pcs;Schaltgerät / Relais / Schütz;;;PN1-4-125;Relays, contactors;;125A;;;;;;;;;4015082660017
 Eaton PN1-4-160 – Trennschalter 4p, 160A;EA.281253;Eaton;281253;;;1;pcs;Schaltgerät / Relais / Schütz;;;PN1-4-160;Relays, contactors;;160A;;;;;;;;;4015082812539
 Eaton PN1-4-63 – Trennschalter 4p, 63A;EA.265999;Eaton;265999;;;1;pcs;Schaltgerät / Relais / Schütz;;;PN1-4-63;Relays, contactors;;63A;;;;;;;;;4015082659998
@@ -4883,10 +4883,10 @@ Eaton DILEEM-01-G-C(24VDC) – Power contactor, 24 V DC, 3-pole, 380 V;EA.230155
 Eaton P1-32/I1/SVB – Main switch, P1, 32 A, surface-mount, 3-pole;EA.233989;Eaton;233989;;;1;pcs;Schaltgerät / Relais / Schütz;;;P1-32/I1/SVB;Relays, contactors;;32 A;;;;;;;;;4015082339890
 Eaton NZM3-XK300 – Anschlussklemme, 300mm2, 3p;EA.100782;Eaton;100782;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM3-XK300;Relays, contactors;;;;;;;;;;;4015081006823
 Eaton NZM3-XKSAV – Abdeckung, 3p, zur Anschlussverbreiterun;EA.119858;Eaton;119858;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM3-XKSAV;Relays, contactors;;;;;;;;;;;4015081177103
-Eaton CI-K4-P3-63 – Insulated enclosure, H x B x T = 240 x 1;EA.207445;Eaton;207445;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-P3-63;Relays, contactors;;;;;;;;;;;4015082074456
+Eaton CI-K4-P3-63 – Insulated enclosure, H x B x T = 240 x 1;EA.207445;Eaton;207445;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K4-P3-63;Relays, contactors;;;;;;;240;;;;4015082074456
 Eaton DILEM12-01(230V50HZ, – Power contactor, 230 V 50 Hz, 240 V 60 H;EA.127091;Eaton;127091;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILEM12-01(230V50HZ,;Relays, contactors;230 V;;;;;;;;;;4015081246267
 Eaton BBA2-80/2TS-S – Sammelschienen-Adapter, 72 mm, 80 A, Tra;EA.116901;Eaton;116901;;;1;pcs;Schaltgerät / Relais / Schütz;;;BBA2-80/2TS-S;Relays, contactors;;80 A;;;;;;;;;4015081166411
-Eaton PKZM0-XMR54 – Montageschiene with Tragbügel, B=54mm;EA.113911;Eaton;113911;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XMR54;Relays, contactors;;;;;;;;;;;4015081134199
+Eaton PKZM0-XMR54 – Montageschiene with Tragbügel, B=54mm;EA.113911;Eaton;113911;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XMR54;Relays, contactors;;;;;54;;;;;;4015081134199
 Eaton NZM3-XAHIV-230AC-MNS – Shunt release, 230 V AC, +1 Frühs;EA.274141;Eaton;274141;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM3-XAHIV-230AC-MNS;Relays, contactors;230 V AC;;;;;;;;;;4015082741419
 Eaton CI-K2-PKZ0-NA-GR – Insulated enclosure, HxBxT=160x100x 130m;EA.262681;Eaton;262681;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-PKZ0-NA-GR;Relays, contactors;;;;;;;;;;;4015082626815
 Eaton MSC-DEA-12-M9(24VDC) – Direktstarter, 380 V 400 V 415 V: 4 kW,;EA.121756;Eaton;121756;;;1;pcs;Schaltgerät / Relais / Schütz;;;MSC-DEA-12-M9(24VDC);Relays, contactors;380 V;;;;;;;;;;4015081195664
@@ -5139,7 +5139,7 @@ Eaton NZM3-4-XKA1 – Tunnelklemme, 4p, 1 Seite, max. 185 mm2,;EA.271460;Eaton;2
 Eaton DILM150(RAC120) – Power contactor, 3-pole, 380 V 400 V 75;EA.239587;Eaton;239587;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILM150(RAC120);Relays, contactors;380 V;;;;;;;;;;4015082395872
 Eaton C22-D-W-K10-P3 – Pushbutton, flat, momentary, 1 S, white,;EA.181635;Eaton;181635;;;1;pcs;Schaltgerät / Relais / Schütz;;;C22-D-W-K10-P3;Relays, contactors;;;;;;;;;;;4015081765027
 Eaton NZM1-XDA – Drehantrieb, Standard;EA.100721;Eaton;100721;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM1-XDA;Relays, contactors;;;;;;;;;;;4015081006212
-Eaton CI-K2X-100-M-NA – Insulated enclosure, H x B x T = 160 x 1;EA.231228;Eaton;231228;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2X-100-M-NA;Relays, contactors;;;;;;;;;;;4015082312282
+Eaton CI-K2X-100-M-NA – Insulated enclosure, H x B x T = 160 x 1;EA.231228;Eaton;231228;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2X-100-M-NA;Relays, contactors;;;;;;;160;;;;4015082312282
 Eaton M30C-FD-R – Drucktaste, RMQ-Titan, flat, momentary, r;EA.182918;Eaton;182918;;;1;pcs;Schaltgerät / Relais / Schütz;;;M30C-FD-R;Relays, contactors;;;;;;;;;;;4015081778454
 Eaton DILMS65-22(230V50HZ, – Sicherheitsschütz, 380 V 400 V: 30 kW, 2;EA.191748;Eaton;191748;;;1;pcs;Schaltgerät / Relais / Schütz;;;DILMS65-22(230V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922611
 Eaton EMR6-W380-L-1 – Phasenwächter, ansprech- and rückfallver;EA.184777;Eaton;184777;;;1;pcs;Schaltgerät / Relais / Schütz;;;EMR6-W380-L-1;Relays, contactors;;;;;;;;;;;4015081788132
@@ -5657,7 +5657,7 @@ Eaton DILM15-01(230V50/60H – Power contactor, 3-pole, 380 V 400 V 7,;EA.290101
 Eaton RASP5-2404A31-512000 – Drehzahlsteller, 2,4 A, 0,75 kW, Sensor-;EA.198544;Eaton;198544;;;1;pcs;Schaltgerät / Relais / Schütz;;;RASP5-2404A31-512000;Relays, contactors;;2,4 A;;;;;;;;;4015081964192
 Eaton T5B-1-8200/I4/SVB – Main switch, T5B, 63 A, surface-mount, 1 Baue;EA.207240;Eaton;207240;;;1;pcs;Schaltgerät / Relais / Schütz;;;T5B-1-8200/I4/SVB;Relays, contactors;;63 A;;;;;;;;;4015082072407
 Eaton RASP5-4402A31-512000 – Drehzahlsteller, 4,3 A, 1,5 kW, Sensor-E;EA.198555;Eaton;198555;;;1;pcs;Schaltgerät / Relais / Schütz;;;RASP5-4402A31-512000;Relays, contactors;;4,3 A;;;;;;;;;4015081964307
-Eaton CI-K2-T3-4 – Insulated enclosure, H x B x T = 160 x 1;EA.225325;Eaton;225325;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-T3-4;Relays, contactors;;;;;;;;;;;4015082253257
+Eaton CI-K2-T3-4 – Insulated enclosure, H x B x T = 160 x 1;EA.225325;Eaton;225325;;;1;pcs;Schaltgerät / Relais / Schütz;;;CI-K2-T3-4;Relays, contactors;;;;;;;160;;;;4015082253257
 Eaton 04DILE-C – Hilfsschalterbaustein, 4-pole, 4 Ö, Fro;EA.230258;Eaton;230258;;;1;pcs;Schaltgerät / Relais / Schütz;;;04DILE-C;Relays, contactors;;;;;;;;;;;4015082302580
 Eaton V/EA/SVB-SW-T0 – Umbausatz, handle black, for T0-/E-/Z;EA.065011;Eaton;065011;;;1;pcs;Schaltgerät / Relais / Schütz;;;V/EA/SVB-SW-T0;Relays, contactors;;;;;;;;;;;4015080650119
 Eaton T3-5-8345/EA/SVB – Main switch, T3, 32 A, Einbau, 5 Bauei;EA.003170;Eaton;003170;;;1;pcs;Schaltgerät / Relais / Schütz;;;T3-5-8345/EA/SVB;Relays, contactors;;32 A;;;;;;;;;4015080031703
@@ -5665,7 +5665,7 @@ Eaton DILM25-10(RDC12) – Power contactor, 3-pole, 380 V 400 V 11;EA.104812;Eat
 Eaton NZM3-4-XKR13 – Anschlussblock, for Komponentenadapter,;EA.119020;Eaton;119020;;;1;pcs;Schaltgerät / Relais / Schütz;;;NZM3-4-XKR13;Relays, contactors;;;;;;;;;;;4015081171095
 Eaton EMS2-RO-T-9-SWD – Wendestarter, 24 V DC, 1,5 - 7 (AC-53a),;EA.192388;Eaton;192388;;;1;pcs;Schaltgerät / Relais / Schütz;;;EMS2-RO-T-9-SWD;Relays, contactors;24 V DC;;;;;;;;;;4015081930852
 Eaton EMS2-RO-T-3-SWD – Wendestarter, 24 V DC, 0,18 - 3 A, Push-;EA.192384;Eaton;192384;;;1;pcs;Schaltgerät / Relais / Schütz;;;EMS2-RO-T-3-SWD;Relays, contactors;24 V DC;3 A;;;;;;;;;4015081930814
-Eaton PKZM0-XC45-2 – Hutschienenadapterplatte, B=45mm, 2TS;EA.149147;Eaton;149147;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XC45-2;Relays, contactors;;;;;;;;;;;4015081466504
+Eaton PKZM0-XC45-2 – Hutschienenadapterplatte, B=45mm, 2TS;EA.149147;Eaton;149147;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM0-XC45-2;Relays, contactors;;;;;45;;;;;;4015081466504
 Eaton T0-2-15920/IVS – Voltmeterumschalter, 20 A, Montage in In;EA.029452;Eaton;029452;;;1;pcs;Schaltgerät / Relais / Schütz;;;T0-2-15920/IVS;Relays, contactors;;20 A;;;;;;;;;4015080294528
 Eaton PKZM4-XC55/2 – Hutschienenadapterplatte, plastic, B=;EA.101054;Eaton;101054;;;1;pcs;Schaltgerät / Relais / Schütz;;;PKZM4-XC55/2;Relays, contactors;;;;;;;;;;;4015081009497
 Eaton ZW7-63 – Wandlerrelais, 42-63A, 1NO+1NC;EA.000245;Eaton;000245;;;1;pcs;Schaltgerät / Relais / Schütz;;;ZW7-63;Relays, contactors;;63A;;;;;;;;;4015080002451

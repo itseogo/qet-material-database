@@ -61,7 +61,7 @@ ABB SZ-KLB16 – N-/PE-Klemme 4x16qmm 12x10qmm,nicht isol;ABB.GJI2320072R0017;AB
 ABB SZ-KLB24 – N-/PE-Klemme 4x16qmm 20x10qmm,nicht isol;ABB.GJI2320073R0016;ABB;GJI2320073R0016;;;1;stk;Reihenklemme / Anschlussklemme;;;SZ-KLB24;Klemmen;;;;;;;;;;;4012233595501
 ABB PS2/48/16HA – Phasenschiene 2-phasig, 48 Pins, 16mm2;ABB.2CDL220012R1648;ABB;2CDL220012R1648;;;1;stk;Reihenklemme / Anschlussklemme;;;PS2/48/16HA;Klemmen;;;;;;;;;;;4016779584630
 ABB CP-S.1 24/10.0 – Netzteil In:100-240VAC/90-250VDC Out:DC;ABB.1SVR320661R1000;ABB;1SVR320661R1000;;;1;stk;Reihenklemme / Anschlussklemme;;;CP-S.1 24/10.0;Klemmen;240VAC;;;;;;;;;;4013614561115
-ABB PSX1/8N – Phasenschiene FlexLine 1P+N, 8Pins, 4 TE;ABB.2CDL210180R1008;ABB;2CDL210180R1008;;;1;stk;Reihenklemme / Anschlussklemme;;;PSX1/8N;Klemmen;;;;;;;;;;;4053546053913
+ABB PSX1/8N – Phasenschiene FlexLine 1P+N, 8Pins, 4 TE;ABB.2CDL210180R1008;ABB;2CDL210180R1008;;;1;stk;Reihenklemme / Anschlussklemme;;;PSX1/8N;Klemmen;;;;;72;;;;;;4053546053913
 ABB PSX1/12N – Phasenschiene FlexLine 1P+N, 12Pins, 6 T;ABB.2CDL210180R1012;ABB;2CDL210180R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PSX1/12N;Klemmen;;;;;;;;;;;4053546053890
 ABB PSX3/16N – Phasenschiene FlexLine 3P+N, 16Pins, 8 T;ABB.2CDL230180R1016;ABB;2CDL230180R1016;;;1;stk;Reihenklemme / Anschlussklemme;;;PSX3/16N;Klemmen;;;;;;;;;;;4053546053852
 ABB SZ-N11/3C – Neutralleiterklemme 11x16qmm,einseit.ges;ABB.GHV0360876R0012;ABB;GHV0360876R0012;;;1;stk;Reihenklemme / Anschlussklemme;;;SZ-N11/3C;Klemmen;;;;;;;;;;;4016779570961
@@ -134,23 +134,23 @@ ABB AS4I – Anschlussklemme 6 ... 35 mm2, Gabel;ABB.GHV0360501R0005;ABB;GHV0360
 ABB PS1/2 – Phasenschiene 1-phasig, 2 Pins, 10 mm2 P;ABB.2CDL210001R1002;ABB;2CDL210001R1002;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/2;Klemmen;;;;;;;;;;;4016779463003
 ABB PS1/6 – Phasenschiene 1-phasig, 6 Pins, 10 mm2 P;ABB.2CDL210001R1006;ABB;2CDL210001R1006;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/6;Klemmen;;;;;;;;;;;4016779463102
 ABB PS1/9 – Phasenschiene 1-phasig, 9 Pins, 10 mm2 P;ABB.2CDL210001R1009;ABB;2CDL210001R1009;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/9;Klemmen;;;;;;;;;;;4016779463201
-ABB PS1/12 – Phasenschiene 1-phasig, 12 Pins, 12 TE,;ABB.2CDL210001R1012;ABB;2CDL210001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/12;Klemmen;;;;;;;;;;;4016779463300
-ABB PS3/6 – Phasenschiene 3-phasig, 6 Pins, 6 TE, 10;ABB.2CDL231001R1006;ABB;2CDL231001R1006;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/6;Klemmen;;;;;;;;;;;4016779463409
-ABB PS3/9 – Phasenschiene 3-phasig, 9 Pins, 9 TE, 10;ABB.2CDL231001R1009;ABB;2CDL231001R1009;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/9;Klemmen;;;;;;;;;;;4016779463508
-ABB PS3/12 – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL231001R1012;ABB;2CDL231001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12;Klemmen;;;;;;;;;;;4016779463607
-ABB PS3/12FI – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL231002R1012;ABB;2CDL231002R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12FI;Klemmen;;;;;;;;;;;4016779463706
+ABB PS1/12 – Phasenschiene 1-phasig, 12 Pins, 12 TE,;ABB.2CDL210001R1012;ABB;2CDL210001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/12;Klemmen;;;;;216;;;;;;4016779463300
+ABB PS3/6 – Phasenschiene 3-phasig, 6 Pins, 6 TE, 10;ABB.2CDL231001R1006;ABB;2CDL231001R1006;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/6;Klemmen;;;;;108;;;;;;4016779463409
+ABB PS3/9 – Phasenschiene 3-phasig, 9 Pins, 9 TE, 10;ABB.2CDL231001R1009;ABB;2CDL231001R1009;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/9;Klemmen;;;;;162;;;;;;4016779463508
+ABB PS3/12 – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL231001R1012;ABB;2CDL231001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12;Klemmen;;;;;216;;;;;;4016779463607
+ABB PS3/12FI – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL231002R1012;ABB;2CDL231002R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12FI;Klemmen;;;;;216;;;;;;4016779463706
 ABB SZ-N6/3C – Neutralleiterklemme 6x16qmm,einseit.gesc;ABB.GHV0360876R0011;ABB;GHV0360876R0011;;;1;stk;Reihenklemme / Anschlussklemme;;;SZ-N6/3C;Klemmen;;;;;;;;;;;4016779570954
-ABB PS3/60 – Phasenschiene 3-phasig, 60Pins, 60TE, 10;ABB.2CDL230001R1060;ABB;2CDL230001R1060;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/60;Klemmen;;;;;;;;;;;4016779514699
+ABB PS3/60 – Phasenschiene 3-phasig, 60Pins, 60TE, 10;ABB.2CDL230001R1060;ABB;2CDL230001R1060;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/60;Klemmen;;;;;1080;;;;;;4016779514699
 ABB PS-END – Endkappe für Phasenschiene PS2 und PS3;ABB.2CDL200001R0001;ABB;2CDL200001R0001;;;1;stk;Reihenklemme / Anschlussklemme;;;PS-END;Klemmen;;;;;;;;;;;4016779514729
 ABB PS1/60/16 – Phasenschiene 1-phasig, 60 Pins, 16 mm2;ABB.2CDL210001R1660;ABB;2CDL210001R1660;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/60/16;Klemmen;;;;;;;;;;;4016779516655
 ABB PS1/57NA – Phasenschiene 1-phasig, 57 Pins, 10 mm2,;ABB.2CDL210011R1057;ABB;2CDL210011R1057;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/57NA;Klemmen;;;;;;;;;;;4016779579728
 ABB PS-END1 – Endkappe für Phasenschiene PS4;ABB.2CDL200001R0002;ABB;2CDL200001R0002;;;1;stk;Reihenklemme / Anschlussklemme;;;PS-END1;Klemmen;;;;;;;;;;;4016779570114
 ABB PS4/12 – Phasenschiene 4Ph., 12 Pins, 10mm2 Phase;ABB.2CDL240101R1012;ABB;2CDL240101R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/12;Klemmen;;;;;;;;;;;4016779656054
 ABB PS3/60/16 – Phasenschiene 3-phasig, 60 Pins, 16mm2 P;ABB.2CDL230001R1660;ABB;2CDL230001R1660;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/60/16;Klemmen;;;;;;;;;;;4016779514705
-ABB PS3/12 – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL230001R1012;ABB;2CDL230001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12;Klemmen;;;;;;;;;;;4016779576116
+ABB PS3/12 – Phasenschiene 3-phasig, 12 Pins, 12TE, 1;ABB.2CDL230001R1012;ABB;2CDL230001R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12;Klemmen;;;;;216;;;;;;4016779576116
 ABB PS3/39H – Phasenschiene 3-phasig, 39 Pins, 10mm2,;ABB.2CDL230001R1039;ABB;2CDL230001R1039;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/39H;Klemmen;;;;;;;;;;;4016779556590
 ABB PS1/38H – Phasenschiene 1-phasig, 38 Pins, 10 mm2,;ABB.2CDL210001R1038;ABB;2CDL210001R1038;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/38H;Klemmen;;;;;;;;;;;4016779586139
-ABB PS3/12FI – Phasenschiene 3-phasig, 12Pins, 12TE, 10;ABB.2CDL230002R1012;ABB;2CDL230002R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12FI;Klemmen;;;;;;;;;;;4016779571074
+ABB PS3/12FI – Phasenschiene 3-phasig, 12Pins, 12TE, 10;ABB.2CDL230002R1012;ABB;2CDL230002R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/12FI;Klemmen;;;;;216;;;;;;4016779571074
 ABB PS2/48H – Phasenschiene 2-phasig, 48 Pins, 10mm2,;ABB.2CDL220001R1048;ABB;2CDL220001R1048;;;1;stk;Reihenklemme / Anschlussklemme;;;PS2/48H;Klemmen;;;;;;;;;;;4016779556538
 ABB PS1/60 – Phasenschiene 1-phasig, 60 Pins, 10 mm2;ABB.2CDL210001R1060;ABB;2CDL210001R1060;;;1;stk;Reihenklemme / Anschlussklemme;;;PS1/60;Klemmen;;;;;;;;;;;4016779514668
 ABB PS4/48/16NHA – Phasenschiene 4Ph., 48 Pins, 16mm2, Phas;ABB.2CDL240114R1648;ABB;2CDL240114R1648;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/48/16NHA;Klemmen;;;;;;;;;;;4016779656160
@@ -160,7 +160,7 @@ ABB CP-E 24/1.25 – Netzteil In:100-240VAC Out: 24VDC/1.25A;ABB.1SVR427031R0000
 ABB CP-E 24/2.5 – Netzteil In:100-240VAC Out: 24VDC/2.5A;ABB.1SVR427032R0000;ABB;1SVR427032R0000;;;1;stk;Reihenklemme / Anschlussklemme;;;CP-E 24/2.5;Klemmen;240VAC;2.5A;;;;;;;;;4016779656887
 ABB PS3/18/16BP – Phasenschiene 3-phasig, 18 Pins, 16 mm2;ABB.2CDL230489R1618;ABB;2CDL230489R1618;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/18/16BP;Klemmen;;;;;;;;;;;4016779645041
 ABB PS3/6/16BP – Phasenschiene 3-phasig, 6 Pins, 16mm2 Ph;ABB.2CDL230489R1606;ABB;2CDL230489R1606;;;1;stk;Reihenklemme / Anschlussklemme;;;PS3/6/16BP;Klemmen;;;;;;;;;;;4016779645027
-ABB PS4/12NA – Phasenschiene 3-phasig+N, 12 Pins, 12TE,;ABB.2CDL240213R1012;ABB;2CDL240213R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/12NA;Klemmen;;;;;;;;;;;4016779656139
+ABB PS4/12NA – Phasenschiene 3-phasig+N, 12 Pins, 12TE,;ABB.2CDL240213R1012;ABB;2CDL240213R1012;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/12NA;Klemmen;;;;;216;;;;;;4016779656139
 ABB PS4/58N – Phasenschiene 4Ph., 58 Pins, 10mm2 Phase;ABB.2CDL240101R1058;ABB;2CDL240101R1058;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/58N;Klemmen;;;;;;;;;;;4016779656146
 ABB PS4/60 – Phasenschiene 4Ph., 60 Pins, 10mm2 Phase;ABB.2CDL240101R1060;ABB;2CDL240101R1060;;;1;stk;Reihenklemme / Anschlussklemme;;;PS4/60;Klemmen;;;;;;;;;;;4016779656085
 ABB CP-D 24/0.42 – Netzteil, Eingang: 100 ... 240 V AC Ausg;ABB.1SVR427041R0000;ABB;1SVR427041R0000;;;1;stk;Reihenklemme / Anschlussklemme;;;CP-D 24/0.42;Klemmen;240 V AC;;;;;;;;;;4016779661164
