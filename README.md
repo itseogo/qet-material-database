@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,353 items, English default):**
+> **Direct download – complete database (all 8,413 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (131 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (133 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -225,7 +225,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Rittal** | [`Rittal_all.csv`](data-english/Heater/Rittal/Rittal_all.csv) | `SK_Schaltschrankheizungen` (SK 3105.310–370 10–150 W without fan & SK 3105.380–400 250–800 W with fan) |
 | **STEGO** | [`STEGO_all.csv`](data-english/Heater/STEGO/STEGO_all.csv) | `STEGO_Schaltschrankheizungen` (HG 140 15–150 W, CS 060 / CSF 060 touch-safe 50–150 W, HGL 046 250 W & CR 027 550 W fan heaters) |
 
-#### `data-english/Light/` (154 items)
+#### `data-english/Light/` (214 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **DOTLUX** | [`DOTLUX_all.csv`](data-english/Light/DOTLUX/DOTLUX_all.csv) | `LED_Wand_Deckenleuchten_LUNA` (LUNA / LUNAbasic / LUNAsensor / LUNAexit / LUNApioneer / LUNAsilver Ø260–490 mm 12–36 W IP40–IP64), `LED_Einbauleuchten_Downlights` (CIRCLEvario 20–35 W, CIRCLEmini-flat 6 W, UNISIZE 10–22 W, DISCugr Ø400–1000 mm 40–90 W), `LED_Sanierungsleuchten_QUICK-FIXac` (500–1410 mm 10–24 W 4000 K & meat 2800 K), `LED_Stehleuchte_INFINITY` (100 W 13,600 lm), `LED_Rettungsleuchte_EXIT` (3 W 6000 K IP65 with 4 pictograms) |
@@ -234,10 +234,12 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **ESYLUX** | [`ESYLUX_all.csv`](data-english/Light/ESYLUX/ESYLUX_all.csv) | `Notleuchten_SLX` (3: SLX 14 LED escape-sign luminaires) |
 | **icotek** | [`icotek_all.csv`](data-english/Light/icotek/icotek_all.csv) | `ALLIOLiGHT_Schrankleuchten` (ALLIO 24 V/230 V & ALU-LINE LED enclosure lights) |
 | **LEDVANCE** | [`LEDVANCE_all.csv`](data-english/Light/LEDVANCE/LEDVANCE_all.csv) | `LED_Feuchtraumleuchten_Damp_Proof` (23: Damp Proof 1200/1500 IP65/IP66 LED damp-proof luminaires), `LED_Panel_und_Fluter` (21: Panel 600 LED ceiling panels & LED floodlights) |
+| **Philips** | [`Philips_all.csv`](data-english/Light/Philips/Philips_all.csv) | `Ledinaire_und_CoreLine_LED_Strahler` (28: Ledinaire & CoreLine Tempo BVP LED floodlights) |
 | **R. STAHL** | [`R_Stahl_all.csv`](data-english/Light/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 Zone 1/21 LED linear luminaires & EXLUX 6009 emergency luminaires), `EXLUX_6402_6050_6036_LED` (EXLUX 6402 Zone 2/22 LED wall/ceiling luminaires, 6036 tubular & 6050 universal LED luminaires) |
 | **Rittal** | [`Rittal_all.csv`](data-english/Light/Rittal/Rittal_all.csv) | `SZ_LED_Systemleuchten` (SZ 2500.100–310 LED system lights 400–1200 lm) |
 | **RZB** | [`RZB_all.csv`](data-english/Light/RZB/RZB_all.csv) | `RZB_LED_Wand_Deckenleuchten` (Flat Polymero Kreis Slim Ø300–460 mm 3000K/4000K/DALI/HF, Sidelite ECO 300 & Less is more 21) |
-| **Schuch** | [`Schuch_all.csv`](data-english/Light/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Series 161 & 162 H50 damp-proof LED wall/ceiling luminaires 1.2/1.5 m IP65) |
+| **Schuch** | [`Schuch_all.csv`](data-english/Light/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Series 161 & 162 H50 damp-proof LED wall/ceiling luminaires 1.2/1.5 m IP65), `FOCO_LED_Strahler` (10: FOCO LED floodlights) |
+| **Steinel** | [`Steinel_all.csv`](data-english/Light/Steinel/Steinel_all.csv) | `XLED_und_LS_LED_Strahler` (22: XLED & LS 150/300 LED floodlights with & without sensor) |
 
 #### `data-english/Measuring_Instruments/` (163 items)
 | Manufacturer | Combined file | Individual series |
@@ -405,7 +407,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.353 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.413 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -421,7 +423,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 131 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 133 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -643,7 +645,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Rittal** | [`Rittal_all.csv`](data-german/Heizung/Rittal/Rittal_all.csv) | `SK_Schaltschrankheizungen` (SK 3105.310–370 10–150 W ohne Lüfter & SK 3105.380–400 250–800 W mit Lüfter) |
 | **STEGO** | [`STEGO_all.csv`](data-german/Heizung/STEGO/STEGO_all.csv) | `STEGO_Schaltschrankheizungen` (HG 140 15–150 W, CS 060 / CSF 060 berührsicher 50–150 W, HGL 046 250 W & CR 027 550 W Heizgebläse) |
 
-#### `data-german/Leuchte/` (154 Artikel)
+#### `data-german/Leuchte/` (214 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **DOTLUX** | [`DOTLUX_all.csv`](data-german/Leuchte/DOTLUX/DOTLUX_all.csv) | `LED_Wand_Deckenleuchten_LUNA` (LUNA / LUNAbasic / LUNAsensor / LUNAexit / LUNApioneer / LUNAsilver Ø260–490 mm 12–36 W IP40–IP64), `LED_Einbauleuchten_Downlights` (CIRCLEvario 20–35 W, CIRCLEmini-flat 6 W, UNISIZE 10–22 W, DISCugr Ø400–1000 mm 40–90 W), `LED_Sanierungsleuchten_QUICK-FIXac` (500–1410 mm 10–24 W 4000 K & meat 2800 K), `LED_Stehleuchte_INFINITY` (100 W 13.600 lm), `LED_Rettungsleuchte_EXIT` (3 W 6000 K IP65 mit 4 Piktogrammen) |
@@ -652,10 +654,12 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **ESYLUX** | [`ESYLUX_all.csv`](data-german/Leuchte/ESYLUX/ESYLUX_all.csv) | `Notleuchten_SLX` (3: SLX 14 LED-Rettungszeichenleuchten) |
 | **icotek** | [`icotek_all.csv`](data-german/Leuchte/icotek/icotek_all.csv) | `ALLIOLiGHT_Schrankleuchten` (ALLIO 24 V/230 V & ALU-LINE LED-Schaltschrankleuchten) |
 | **LEDVANCE** | [`LEDVANCE_all.csv`](data-german/Leuchte/LEDVANCE/LEDVANCE_all.csv) | `LED_Feuchtraumleuchten_Damp_Proof` (23: Damp Proof 1200/1500 IP65/IP66 LED-Feuchtraumleuchten), `LED_Panel_und_Fluter` (21: Panel 600 LED-Deckenpanels & LED-Fluter) |
+| **Philips** | [`Philips_all.csv`](data-german/Leuchte/Philips/Philips_all.csv) | `Ledinaire_und_CoreLine_LED_Strahler` (28: Ledinaire & CoreLine Tempo BVP LED-Strahler/-Fluter) |
 | **R. STAHL** | [`R_Stahl_all.csv`](data-german/Leuchte/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 ATEX Zone 1/21 LED-Langfeldleuchten & EXLUX 6009 Notleuchten), `EXLUX_6402_6050_6036_LED` (EXLUX 6402 Zone 2/22 LED-Wand-/Deckenleuchten, 6036 Rohrleuchten & 6050 Universalstrahler) |
 | **Rittal** | [`Rittal_all.csv`](data-german/Leuchte/Rittal/Rittal_all.csv) | `SZ_LED_Systemleuchten` (SZ 2500.100–310 LED-Systemleuchten 400–1200 lm) |
 | **RZB** | [`RZB_all.csv`](data-german/Leuchte/RZB/RZB_all.csv) | `RZB_LED_Wand_Deckenleuchten` (Flat Polymero Kreis Slim Ø300–460 mm 3000K/4000K/DALI/HF, Sidelite ECO 300 & Less is more 21) |
-| **Schuch** | [`Schuch_all.csv`](data-german/Leuchte/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Baureihen 161 & 162 H50 Feuchtraum-LED-Wand-/Deckenleuchten 1,2/1,5 m IP65) |
+| **Schuch** | [`Schuch_all.csv`](data-german/Leuchte/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Baureihen 161 & 162 H50 Feuchtraum-LED-Wand-/Deckenleuchten 1,2/1,5 m IP65), `FOCO_LED_Strahler` (10: FOCO LED-Strahler/-Fluter) |
+| **Steinel** | [`Steinel_all.csv`](data-german/Leuchte/Steinel/Steinel_all.csv) | `XLED_und_LS_LED_Strahler` (22: XLED & LS 150/300 LED-Strahler mit & ohne Sensor) |
 
 #### `data-german/Mechanik/` (576 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |

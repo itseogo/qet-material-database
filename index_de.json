@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T04:05:27Z",
-  "commit": "7ca2e84",
+  "database_updated": "2026-12-26T04:09:37Z",
+  "commit": "f6c71a3",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "5c50cebb02aa251d92b0b3b3a8a670aedf2eeccca39438e31898751607bb3e72",
+  "all_sha256": "b62da195572e216e26220b33cf9cd154baafa60d9a5371852c0fcff27a53b7e4",
   "manufacturers": [
     {
       "id": "abb",
@@ -81,7 +81,7 @@
       "name": "Bals",
       "file": "manufacturers_de/bals.csv",
       "items": 39,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T04:08:01Z",
       "sha256": "d7e06f631a9b2cd0d2b1d73ddec421fdcb7cfdf90338cba62b8ed951d55dec07"
     },
     {
@@ -353,7 +353,7 @@
       "name": "GEWISS",
       "file": "manufacturers_de/gewiss.csv",
       "items": 142,
-      "updated": "2026-12-26T00:41:10Z",
+      "updated": "2026-12-26T04:08:01Z",
       "sha256": "2a06967fb2709e26fe0f7d346289009a1dd16f9ea06d8efe525a43a586e7646f"
     },
     {
@@ -385,7 +385,7 @@
       "name": "Hager",
       "file": "manufacturers_de/hager.csv",
       "items": 188,
-      "updated": "2026-12-26T03:56:28Z",
+      "updated": "2026-12-26T04:08:01Z",
       "sha256": "2eaaa2a419d7e1e5706186da208f28b6d8a26612ee9714ca3548604765049367"
     },
     {
@@ -585,7 +585,7 @@
       "name": "Mennekes",
       "file": "manufacturers_de/mennekes.csv",
       "items": 47,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T04:08:01Z",
       "sha256": "e5c82c7c18c9e7178c32784053e599cf0320592056bf44c88ffb0db5bc9d4205"
     },
     {
@@ -701,6 +701,14 @@
       "sha256": "32d5b80973857835d7b98c1ee7475b06015a8eafefaf7b83f3a76b7c214924f0"
     },
     {
+      "id": "philips",
+      "name": "Philips",
+      "file": "manufacturers_de/philips.csv",
+      "items": 28,
+      "updated": "2026-12-26T04:09:37Z",
+      "sha256": "68d83d72dbcdd0089377718ee4bf320d612c2fa698f1078585bfd33f4424214b"
+    },
+    {
       "id": "phoenix_contact",
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
@@ -792,9 +800,9 @@
       "id": "schuch",
       "name": "Schuch",
       "file": "manufacturers_de/schuch.csv",
-      "items": 4,
+      "items": 14,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "02c7831b8799ca966ff29225a9cc711f7c6fe6d95fc9b4caf4d43a9867b1451c"
+      "sha256": "6a2c22af868853fcd914888dce3d793e39ce1f1321a31faa8408d4a3855db86e"
     },
     {
       "id": "sew_eurodrive",
@@ -867,6 +875,14 @@
       "items": 33,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "12da2d8a29c38056273ab16d97089aadb96b02491d0c8183332e5d6d19c39557"
+    },
+    {
+      "id": "steinel",
+      "name": "Steinel",
+      "file": "manufacturers_de/steinel.csv",
+      "items": 22,
+      "updated": "2026-12-26T04:09:37Z",
+      "sha256": "102b96a896169ee5b53d5e39bc43871389b2ec01eefdbf1c37fc061a2098761a"
     },
     {
       "id": "striebel_john",
