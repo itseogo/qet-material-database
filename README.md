@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,600 items, English default):**
+> **Direct download – complete database (all 8,627 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -241,7 +241,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Schuch** | [`Schuch_all.csv`](data-english/Light/Schuch/Schuch_all.csv) | `Schuch_LED_Feuchtraum_Deckenleuchten` (Series 161 & 162 H50 damp-proof LED wall/ceiling luminaires 1.2/1.5 m IP65), `FOCO_LED_Strahler` (10: FOCO LED floodlights) |
 | **Steinel** | [`Steinel_all.csv`](data-english/Light/Steinel/Steinel_all.csv) | `XLED_und_LS_LED_Strahler` (22: XLED & LS 150/300 LED floodlights with & without sensor) |
 
-#### `data-english/Measuring_Instruments/` (163 items)
+#### `data-english/Measuring_Instruments/` (190 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Balluff** | [`Balluff_all.csv`](data-english/Measuring_Instruments/Balluff/Balluff_all.csv) | `Balluff_Induktive_Sensoren` (BES inductive sensors M8/M12/M18, flush & non-flush, Sn 1.5–20 mm, PNP/NPN NO/NC, M8/M12 connector or cable) |
@@ -253,6 +253,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Endress+Hauser** | [`Endress_Hauser_all.csv`](data-english/Measuring_Instruments/Endress_Hauser/Endress_Hauser_all.csv) | `Druck_Fuellstand_Cerabar_Micropilot` (Cerabar PMC21/PMP21/PMC51B/PMP51B pressure, Deltapilot FMB50, Waterpilot FMX21, Micropilot FMR10/10B/20/60B/62B radar), `Analyse_Sauerstoff_NH4_Liquiline` (Oxymax COS61D/51D/81E O2, ISEmax CAS40D & CA80AM NH4+, Liquiline CM442/444/448/442R/444R/CM82 transmitters) |
 | **Oppermann Regelgeräte** | [`Oppermann_all.csv`](data-english/Measuring_Instruments/Oppermann/Oppermann_all.csv) | `Oppermann_HLK_Sensoren_KRM` (PT1000 duct/strap-on/outdoor sensors & KRM-X duct smoke detectors) |
 | **Pepperl+Fuchs** | [`Pepperl_Fuchs_all.csv`](data-english/Measuring_Instruments/Pepperl_Fuchs/Pepperl_Fuchs_all.csv) | `Pepperl_Fuchs_Sensoren_K-System` (NBB/NBN inductive, UC500 ultrasonic, KFD2 Ex i barriers) |
+| **Siemens** | [`Siemens_all.csv`](data-english/Measuring_Instruments/Siemens/Siemens_all.csv) | `SENTRON_PAC_Multifunktionsmessgeraete` (27: SENTRON PAC2200, PAC3120, PAC3220, PAC4200/PAC4220 multifunction power meters & 7KM9300 communication modules) |
 | **Socomec** | [`Socomec_all.csv`](data-english/Measuring_Instruments/Socomec/Socomec_all.csv) | `Energiezaehler_DIRIS` (23: DIRIS multifunction meters & power monitoring devices) |
 | **VEGA** | [`VEGA_all.csv`](data-english/Measuring_Instruments/VEGA/VEGA_all.csv) | `VEGA_Fuellstand_Druck` (VEGAPULS C 11–23, VEGABAR 28/38, VEGAPOINT 21, VEGASWING 51, VEGAMET 841, VEGAWELL 52, VEGABOX 03) |
 | **Wago** | [`Wago_all.csv`](data-english/Measuring_Instruments/Wago/Wago_all.csv) | `WAGO_855_Stromwandler` (Series 855-305/301 plug-on & 855-4001 split-core current transformers 100–600 A), `WAGO_879_Energiezaehler` (Series 879-3000/3020/3040/3001/3021 MID/METAS direct & CT energy meters Modbus/M-Bus), `Energiemesstechnik` (3) |
@@ -409,7 +410,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.600 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.627 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -684,7 +685,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Striebel & John** | [`Striebel_und_John_all.csv`](data-german/Mechanik/Striebel_und_John/Striebel_und_John_all.csv) | `TwinLine_ComfortLine_CombiLine` (34: TwinLine Schränke & Zubehör, ComfortLine Einspeise-/Zählerschränke & CombiLine-Module) |
 | **WISKA** | [`WISKA_all.csv`](data-german/Mechanik/WISKA/WISKA_all.csv) | `COMBI_Kabelabzweigkaesten` (COMBI 108–1210 LG Kabelabzweigkästen IP66/IP67) |
 
-#### `data-german/Messgeraete_Pruefeinrichtungen/` (163 Artikel)
+#### `data-german/Messgeraete_Pruefeinrichtungen/` (190 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Balluff** | [`Balluff_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Balluff/Balluff_all.csv) | `Balluff_Induktive_Sensoren` (BES induktive Sensoren M8/M12/M18, bündig & nicht bündig, Sn 1,5–20 mm, PNP/NPN Schließer/Öffner, M8/M12-Steckverbinder oder Kabel) |
@@ -696,6 +697,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Endress+Hauser** | [`Endress_Hauser_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Endress_Hauser/Endress_Hauser_all.csv) | `Druck_Fuellstand_Cerabar_Micropilot` (Cerabar PMC21/PMP21/PMC51B/PMP51B Druck, Deltapilot FMB50, Waterpilot FMX21, Micropilot FMR10/10B/20/60B/62B Radar), `Analyse_Sauerstoff_NH4_Liquiline` (Oxymax COS61D/51D/81E O2, ISEmax CAS40D & CA80AM NH4+, Liquiline CM442/444/448/442R/444R/CM82 Controller) |
 | **Oppermann Regelgeräte** | [`Oppermann_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Oppermann/Oppermann_all.csv) | `Oppermann_HLK_Sensoren_KRM` (PT1000 Kanal-/Anlege-/Außenfühler & KRM-X Kanalrauchmelder) |
 | **Pepperl+Fuchs** | [`Pepperl_Fuchs_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Pepperl_Fuchs/Pepperl_Fuchs_all.csv) | `Pepperl_Fuchs_Sensoren_K-System` (NBB/NBN Induktiv, UC500 Ultraschall, KFD2 Ex-i-Trennbarrieren) |
+| **Siemens** | [`Siemens_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Siemens/Siemens_all.csv) | `SENTRON_PAC_Multifunktionsmessgeraete` (27: SENTRON PAC2200, PAC3120, PAC3220, PAC4200/PAC4220 Multifunktionsmessgeräte & 7KM9300 Kommunikationsmodule) |
 | **Socomec** | [`Socomec_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Socomec/Socomec_all.csv) | `Energiezaehler_DIRIS` (23: DIRIS Multifunktionsmessgeräte & Energiemessgeräte) |
 | **VEGA** | [`VEGA_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/VEGA/VEGA_all.csv) | `VEGA_Fuellstand_Druck` (VEGAPULS C 11–23, VEGABAR 28/38, VEGAPOINT 21, VEGASWING 51, VEGAMET 841, VEGAWELL 52, VEGABOX 03) |
 | **Wago** | [`Wago_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Wago/Wago_all.csv) | `WAGO_855_Stromwandler` (Serie 855-305/301 Aufsteck- & 855-4001 Kabelumbau-Stromwandler 100–600 A), `WAGO_879_Energiezaehler` (Serie 879-3000/3020/3040/3001/3021 MID/METAS Direkt- & Wandler-Energiezähler Modbus/M-Bus), `Energiemesstechnik` (3) |

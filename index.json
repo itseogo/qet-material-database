@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T04:23:20Z",
-  "commit": "f0cb30b",
+  "database_updated": "2026-12-26T04:23:53Z",
+  "commit": "5d58a6b",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "fdecaf752602fbd26aadba3aa2147eea001355cc6895a5883b3cb957ae3fe15d",
+  "all_sha256": "d7b4417df22023d945169f7d52bf0f7c0216ce34a23acefdcf174f508d1b6cf8",
   "manufacturers": [
     {
       "id": "abb",
@@ -840,9 +840,9 @@
       "id": "siemens",
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
-      "items": 1036,
+      "items": 1063,
       "updated": "2026-12-26T04:21:58Z",
-      "sha256": "3b4e18f03a94c3c06085d2bf35cc57002e473e8f55fcbd23f8be2010bf27f5ad"
+      "sha256": "c69e624f565f10b8faed3b3b9f6d4d1c3aca6e8e6d280165ecef1b15bb7b8740"
     },
     {
       "id": "sma",
@@ -985,7 +985,7 @@
       "name": "Wago",
       "file": "manufacturers/wago.csv",
       "items": 1165,
-      "updated": "2026-12-26T03:56:28Z",
+      "updated": "2026-12-26T04:23:53Z",
       "sha256": "b382cd0c52cc4988bea5026a054b56a890f1daf5f99a3b830a0756f15c9e8414"
     },
     {
@@ -1001,7 +1001,7 @@
       "name": "Waveshare",
       "file": "manufacturers/waveshare.csv",
       "items": 12,
-      "updated": "2026-12-26T04:23:20Z",
+      "updated": "2026-12-26T04:23:53Z",
       "sha256": "1cb5a541654066608b1e16865721702c5d845d516da88e28d75ddd1d2d49ab3f"
     },
     {
@@ -1017,7 +1017,7 @@
       "name": "Weinzierl",
       "file": "manufacturers/weinzierl.csv",
       "items": 17,
-      "updated": "2026-12-26T03:50:12Z",
+      "updated": "2026-12-26T04:23:53Z",
       "sha256": "03e9c274a23826358774c3ce86c46691f0c1e951cc60c3392219b5ea335c8879"
     },
     {
