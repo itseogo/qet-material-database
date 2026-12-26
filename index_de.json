@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:30:12Z",
-  "commit": "b19af86",
+  "database_updated": "2026-12-26T16:31:52Z",
+  "commit": "8af224d",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "488f9f6f4c8e325540e05bf0339b2b5f6ec8fb82ebbb54dc94f5db5d516da8a7",
+  "all_sha256": "75add1762986cec2485a650902c6367dce74c176b80cb99f799afd2ea6e791fb",
   "manufacturers": [
     {
       "id": "abb",
@@ -137,7 +137,7 @@
       "name": "Bürkert GmbH & Co. KG",
       "file": "manufacturers_de/buerkert_gmbh_co_kg.csv",
       "items": 21,
-      "updated": "2026-12-26T16:30:12Z",
+      "updated": "2026-12-26T16:30:18Z",
       "sha256": "18eaafcba19eb99a73c1b788c44a89039d08d14a2e6beb110c1769b18666172d"
     },
     {
@@ -745,7 +745,7 @@
       "name": "Pfannenberg GmbH",
       "file": "manufacturers_de/pfannenberg_gmbh.csv",
       "items": 24,
-      "updated": "2026-12-26T16:30:12Z",
+      "updated": "2026-12-26T16:30:18Z",
       "sha256": "fa27b49c3bb7474887067ce90f6698d5a26e6eef8de77f03e78e7558fbbb2043"
     },
     {
@@ -963,6 +963,14 @@
       "items": 19,
       "updated": "2026-12-26T04:01:12Z",
       "sha256": "1fd70713a8bd52c3ae24f304cc117fa6b10c23e0573f765b1d80597feafc3886"
+    },
+    {
+      "id": "technisat_digital_gmbh",
+      "name": "TechniSat Digital GmbH",
+      "file": "manufacturers_de/technisat_digital_gmbh.csv",
+      "items": 22,
+      "updated": "2026-12-26T16:31:52Z",
+      "sha256": "cbfe775f7892db6beb64649160da56226497098627dc4d8c419daa16a574d71b"
     },
     {
       "id": "telegaertner",

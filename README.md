@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,883 items, English default):**
+> **Direct download – complete database (all 8,905 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (144 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (145 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -65,7 +65,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 
 ### Included Categories & Manufacturers
 
-#### `data-english/General/` (156 items)
+#### `data-english/General/` (176 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Bürkert GmbH & Co. KG** | [`Buerkert_all.csv`](data-english/General/Buerkert/Buerkert_all.csv) | `Magnetventile_6013_6213` (15: Type 6013 direct-acting & Type 6213 EV diaphragm 2/2-way solenoid valves 24 V DC) |
@@ -76,6 +76,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Ritto** | [`Ritto_all.csv`](data-english/General/Ritto/Ritto_all.csv) | `TwinBus_Sprechanlagen` (30: TwinBus indoor intercom stations, IP video sets, power supplies, Entravox & Acero door stations) |
 | **Siedle** | [`Siedle_all.csv`](data-english/General/Siedle/Siedle_all.csv) | `Siedle_Sprechanlagen_und_Netzgeraete` (31: BTS/BTSV 850 bus telephones, BNG 650/NG 602 power supplies, Vario & Compact door stations) |
 | **TCS TürControlSysteme AG** | [`TCS_all.csv`](data-english/General/TCS/TCS_all.csv) | `TCS_Tuersprechanlagen` (18: BVS20-SG/VBVS05-SG power supplies, TASTA/ecoos/sky audio & video indoor stations, ASI/AVU/AVC door stations & FBS/FFL modules) |
+| **TechniSat Digital GmbH** | [`TechniSat_all.csv`](data-english/General/TechniSat/TechniSat_all.csv) | `SAT_Multischalter_LNB_Antennendosen` (20: TechniSwitch, TechniRouter SCR/Unicable & GigaSwitch multiswitches, UNYSAT LNBs, SATMAN 850 & RV 600 antenna outlets) |
 
 #### `data-english/E_Mobility/` (55 items)
 | Manufacturer | Combined file | Individual series |
@@ -164,7 +165,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Rittal** | [`Rittal_all.csv`](data-english/Cable_Entries/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 polyamide cable glands M12–M63 incl. locknut IP68) |
 | **WISKA** | [`WISKA_all.csv`](data-english/Cable_Entries/WISKA/WISKA_all.csv) | `SPRINT_ESKV_Kabelverschraubungen` (SPRINT ESKV 12–63 polyamide cable glands light grey IP68) |
 
-#### `data-english/Cables/` (698 items)
+#### `data-english/Cables/` (700 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Lapp** | [`Lapp_all.csv`](data-english/Cables/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (up to 240 mm²), `H05V-K` (0.5–1.0 mm²), `H07V-K` (1.5–25 mm²), `NSGAFOEU` (1.8/3 kV short-circuit-proof 1.5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `Fernmelde_und_Datenkabel_UNITRONIC` (UNITRONIC LiYCY TP, Li2YCYv TP, BUS LD & A-2YF(L)2Y), `KNX_EIB_Busleitung` (UNITRONIC BUS EIB PVC/H/COMBI), `Cat7_Verlegekabel` (Simplex & Duplex) |
@@ -177,6 +178,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **KERPEN DATACOM** | [`Kerpen_Datacom_all.csv`](data-english/Cables/Kerpen_Datacom/Kerpen_Datacom_all.csv) | `LWL_Universalkabel_GigaLine` (3: GigaLine KL-U-DQ(ZN)BH OS2/OM3 B2ca/Cca/Eca fiber optic universal cables) |
 | **EFB-Elektronik** | [`EFB_Elektronik_all.csv`](data-english/Cables/EFB_Elektronik/EFB_Elektronik_all.csv) | `LWL_Kabel` (3: I-V(ZN)H OS2 zipcord indoor cable & U-DQ(ZN)BH 12F LC/LC pre-terminated fiber optic trunk cables) |
 | **Telegärtner** | [`Telegaertner_all.csv`](data-english/Cables/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0.5 m – 10.0 m, pre-assembled) |
+| **TechniSat Digital GmbH** | [`TechniSat_all.csv`](data-english/Cables/TechniSat/TechniSat_all.csv) | `CoaxSat_Koaxialkabel` (2: CoaxSat 120-4.6 Class A+ 120 dB coaxial cable & F-Quick jumper) |
 | **Balluff** | [`Balluff_all.csv`](data-english/Cables/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC M12/M8 sensor/actuator cordsets: socket straight & 90° angled, open end, M12–M12 & M12–M8 double-ended, 0.6–5 m, 4 A) |
 
 #### `data-english/Terminals/` (1,553 items)
@@ -423,7 +425,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.883 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.905 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -439,7 +441,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 144 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 145 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -479,7 +481,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 
 ### Enthaltene Kategorien & Hersteller
 
-#### `data-german/Allgemeine/` (156 Artikel)
+#### `data-german/Allgemeine/` (176 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Bürkert GmbH & Co. KG** | [`Buerkert_all.csv`](data-german/Allgemeine/Buerkert/Buerkert_all.csv) | `Magnetventile_6013_6213` (15: Typ 6013 direktwirkende & Typ 6213 EV Membran-2/2-Wege-Magnetventile 24 V DC) |
@@ -490,6 +492,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Ritto** | [`Ritto_all.csv`](data-german/Allgemeine/Ritto/Ritto_all.csv) | `TwinBus_Sprechanlagen` (30: TwinBus Wohntelefone, IP Video Sets, Netzgeräte, Entravox & Acero Türstationen) |
 | **Siedle** | [`Siedle_all.csv`](data-german/Allgemeine/Siedle/Siedle_all.csv) | `Siedle_Sprechanlagen_und_Netzgeraete` (31: BTS/BTSV 850 Bus-Telefone, BNG 650/NG 602 Netzgeräte, Vario & Compact Türstationen) |
 | **TCS TürControlSysteme AG** | [`TCS_all.csv`](data-german/Allgemeine/TCS/TCS_all.csv) | `TCS_Tuersprechanlagen` (18: BVS20-SG/VBVS05-SG Versorgungs-/Steuergeräte, TASTA/ecoos/sky Audio-/Video-Innenstationen, ASI/AVU/AVC Türstationen & FBS/FFL-Module) |
+| **TechniSat Digital GmbH** | [`TechniSat_all.csv`](data-german/Allgemeine/TechniSat/TechniSat_all.csv) | `SAT_Multischalter_LNB_Antennendosen` (20: TechniSwitch, TechniRouter SCR/Unicable & GigaSwitch Multischalter, UNYSAT LNBs, SATMAN 850 & RV 600 Antennendosen) |
 
 #### `data-german/Elektromobilitaet/` (55 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
@@ -601,7 +604,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Rittal** | [`Rittal_all.csv`](data-german/Kabeleinfuehrung/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 Polyamid-Kabelverschraubungen M12–M63 inkl. Gegenmutter IP68) |
 | **WISKA** | [`WISKA_all.csv`](data-german/Kabeleinfuehrung/WISKA/WISKA_all.csv) | `SPRINT_ESKV_Kabelverschraubungen` (SPRINT ESKV 12–63 Polyamid-Kabelverschraubungen lichtgrau IP68) |
 
-#### `data-german/Kabel/` (698 Artikel)
+#### `data-german/Kabel/` (700 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Lapp** | [`Lapp_all.csv`](data-german/Kabel/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (bis 240 mm²), `H05V-K` (0,5–1,0 mm²), `H07V-K` (1,5–25 mm²), `NSGAFOEU` (1,8/3 kV kurzschlussfest 1,5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `Fernmelde_und_Datenkabel_UNITRONIC` (UNITRONIC LiYCY TP, Li2YCYv TP, BUS LD & A-2YF(L)2Y), `KNX_EIB_Busleitung` (UNITRONIC BUS EIB PVC/H/COMBI), `Cat7_Verlegekabel` (Simplex & Duplex) |
@@ -614,6 +617,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **KERPEN DATACOM** | [`Kerpen_Datacom_all.csv`](data-german/Kabel/Kerpen_Datacom/Kerpen_Datacom_all.csv) | `LWL_Universalkabel_GigaLine` (3: GigaLine KL-U-DQ(ZN)BH OS2/OM3 B2ca/Cca/Eca LWL-Universalkabel) |
 | **EFB-Elektronik** | [`EFB_Elektronik_all.csv`](data-german/Kabel/EFB_Elektronik/EFB_Elektronik_all.csv) | `LWL_Kabel` (3: I-V(ZN)H OS2 Zipcord-Innenkabel & U-DQ(ZN)BH 12F LC/LC vorkonfektionierte LWL-Trunkkabel) |
 | **Telegärtner** | [`Telegaertner_all.csv`](data-german/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0,5 m – 10,0 m, fertig konfektioniert) |
+| **TechniSat Digital GmbH** | [`TechniSat_all.csv`](data-german/Kabel/TechniSat/TechniSat_all.csv) | `CoaxSat_Koaxialkabel` (2: CoaxSat 120-4.6 Klasse A+ 120 dB Koaxialkabel & F-Quick-Patchkabel) |
 | **Balluff** | [`Balluff_all.csv`](data-german/Kabel/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC Sensor-/Aktor-Leitungen M12/M8: Buchse gerade & gewinkelt 90 Grad, offenes Ende, M12–M12 & M12–M8 beidseitig, 0,6–5 m, 4 A) |
 
 #### `data-german/Klemmen/` (1.553 Artikel)

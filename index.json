@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:30:12Z",
-  "commit": "b19af86",
+  "database_updated": "2026-12-26T16:31:52Z",
+  "commit": "8af224d",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "78f94e009ab7be94cafcf0f1eff18b20fdd8dd8aca4130b81976b614381e2732",
+  "all_sha256": "953554495e100e935761b9d8c5f8c9465f0aa28cf23337b1639d93d808c5fbdb",
   "manufacturers": [
     {
       "id": "abb",
@@ -137,7 +137,7 @@
       "name": "Bürkert GmbH & Co. KG",
       "file": "manufacturers/buerkert_gmbh_co_kg.csv",
       "items": 21,
-      "updated": "2026-12-26T16:30:12Z",
+      "updated": "2026-12-26T16:30:18Z",
       "sha256": "cc80d8b262dde6cc35a4756cdd98f4b4578f86c1a17139f8ce55ce27f598b08b"
     },
     {
@@ -745,7 +745,7 @@
       "name": "Pfannenberg GmbH",
       "file": "manufacturers/pfannenberg_gmbh.csv",
       "items": 24,
-      "updated": "2026-12-26T16:30:12Z",
+      "updated": "2026-12-26T16:30:18Z",
       "sha256": "9edfa84fe356088aa8609fcf7bd412e4599008acbcb1d82d3e32f2c6c4f0940e"
     },
     {
@@ -954,7 +954,7 @@
       "file": "manufacturers/tcs_tuercontrolsysteme_ag.csv",
       "items": 18,
       "updated": "2026-12-26T16:27:40Z",
-      "sha256": "36ef004ab28a7de82c4280d07e0a393e69484e6fc163f34c36aff536c3756398"
+      "sha256": "45968c61fcc6a20aef5e5881bf3dd701803f05cf036b700b11941995e41477e3"
     },
     {
       "id": "tdk_lambda",
@@ -963,6 +963,14 @@
       "items": 19,
       "updated": "2026-12-26T04:01:12Z",
       "sha256": "927e32af4458b030420c52d83b89b52b25f5808ff31e77762039b3022d31c4c8"
+    },
+    {
+      "id": "technisat_digital_gmbh",
+      "name": "TechniSat Digital GmbH",
+      "file": "manufacturers/technisat_digital_gmbh.csv",
+      "items": 22,
+      "updated": "2026-12-26T16:31:52Z",
+      "sha256": "a80fbf76da164b3fd97eedc4f43d8249da6bfc7a9bb06c7c697d8c933e36c6b7"
     },
     {
       "id": "telegaertner",
