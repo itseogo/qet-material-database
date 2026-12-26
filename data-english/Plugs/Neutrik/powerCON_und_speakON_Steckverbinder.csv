@@ -1,0 +1,14 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Neutrik NAC3FCA powerCON 20 A Kabelstecker Power-In blue;NEU.NAC3FCA;Neutrik;NAC3FCA;;;1;pcs;powerCON cable connector;Power-In, Type A;;NAC3FCA;Plugs;250 V AC;20 A;;;;;;;;;
+Neutrik NAC3FCB powerCON 20 A Kabelstecker Power-Out grey;NEU.NAC3FCB;Neutrik;NAC3FCB;;;1;pcs;powerCON cable connector;Power-Out, Type B;;NAC3FCB;Plugs;250 V AC;20 A;;;;;;;;;
+Neutrik NAC3FPX-TOP powerCON TRUE1 TOP Einbaubuchse Power-Out IP65;NEU.NAC3FPX-TOP;Neutrik;NAC3FPX-TOP;;;1;pcs;powerCON chassis connector;TRUE1 TOP, D-Form;;NAC3FPX-TOP;Plugs;250 V AC;16 A;;;;;;;;;
+Neutrik NAC3FX-W-TOP powerCON TRUE1 TOP Kabelkupplung IP65/IP67;NEU.NAC3FX-W-TOP;Neutrik;NAC3FX-W-TOP;;;1;pcs;powerCON cable connector;TRUE1 TOP, unter Last steckbar;;NAC3FX-W-TOP;Plugs;250 V AC;16 A;;;;;;;;;
+Neutrik NAC3MPA-1 powerCON 20 A Einbaustecker Power-In blue D-Norm;NEU.NAC3MPA-1;Neutrik;NAC3MPA-1;;;1;pcs;powerCON chassis connector;Power-In, D-Form;;NAC3MPA-1;Plugs;250 V AC;20 A;;;;;;;;;
+Neutrik NAC3MPB-1 powerCON 20 A Einbaubuchse Power-Out grey D-Norm;NEU.NAC3MPB-1;Neutrik;NAC3MPB-1;;;1;pcs;powerCON chassis connector;Power-Out, D-Form;;NAC3MPB-1;Plugs;250 V AC;20 A;;;;;;;;;
+Neutrik NAC3MPX-TOP powerCON TRUE1 TOP Einbaustecker Power-In IP65;NEU.NAC3MPX-TOP;Neutrik;NAC3MPX-TOP;;;1;pcs;powerCON chassis connector;TRUE1 TOP, D-Form;;NAC3MPX-TOP;Plugs;250 V AC;16 A;;;;;;;;;
+Neutrik NAC3MX-W-TOP powerCON TRUE1 TOP Kabelstecker IP65/IP67;NEU.NAC3MX-W-TOP;Neutrik;NAC3MX-W-TOP;;;1;pcs;powerCON cable connector;TRUE1 TOP, unter Last steckbar;;NAC3MX-W-TOP;Plugs;250 V AC;16 A;;;;;;;;;
+Neutrik NL2FX speakON Lautsprecher-Kabelstecker 2-pole;NEU.NL2FX;Neutrik;NL2FX;;;1;pcs;speakON cable connector;speakON 2-pole;;NL2FX;Plugs;250 V AC;40 A;;;;;;;;;
+Neutrik NL4FX speakON Lautsprecher-Kabelstecker 4-pole;NEU.NL4FX;Neutrik;NL4FX;;;1;pcs;speakON cable connector;speakON 4-pole;;NL4FX;Plugs;250 V AC;40 A;;;;;;;;;
+Neutrik NL4MP speakON Lautsprecher-Einbaubuchse 4-pole D-Norm;NEU.NL4MP;Neutrik;NL4MP;;;1;pcs;speakON chassis connector;speakON 4-pole, D-Form;;NL4MP;Plugs;250 V AC;30 A;;;;;;;;;
+Neutrik NL8FC speakON Lautsprecher-Kabelstecker 8-pole;NEU.NL8FC;Neutrik;NL8FC;;;1;pcs;speakON cable connector;speakON 8-pole;;NL8FC;Plugs;250 V AC;30 A;;;;;;;;;

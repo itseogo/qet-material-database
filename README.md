@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,198 items, English default):**
+> **Direct download – complete database (all 8,234 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (129 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (130 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -112,7 +112,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **STEGO** | [`STEGO_all.csv`](data-english/Sensors_Switches_Pushbuttons/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 NC, KTS 011 NO, ZR 011 twin thermostat, ETF 012 electronic hygrotherm) |
 | **Turck** | [`Turck_all.csv`](data-english/Sensors_Switches_Pushbuttons/Turck/Turck_all.csv) | `Induktive_Sensoren_BI` (23: BI2/BI5 inductive proximity sensors M12/M18) |
 
-#### `data-english/Plugs/` (184 items)
+#### `data-english/Plugs/` (220 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Bals** | [`Bals_all.csv`](data-english/Plugs/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A screw & QUICK-CONNECT) |
@@ -121,6 +121,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Mennekes** | [`Mennekes_all.csv`](data-english/Plugs/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra screw / SafeCONTACT) |
 | **METZ CONNECT** | [`Metz_Connect_all.csv`](data-english/Plugs/Metz_Connect/Metz_Connect_all.csv) | `RJ45_Stecker_REG_Buchsen` (field-terminable Cat.6A RJ45 plugs, E-DAT/C6Amodul RJ45 jacks & REG/REGplus DIN-rail sockets) |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data-english/Plugs/Murrelektronik/Murrelektronik_all.csv) | `M12_Steckverbinder` (M12 A-coded 4/5-pole straight & 90° plugs, screw & IDC termination, IP67) |
+| **Neutrik** | [`Neutrik_all.csv`](data-english/Plugs/Neutrik/Neutrik_all.csv) | `XLR_Steckverbinder` (13: NC3/NC5/NC7 XX & DL XLR plugs/couplers/chassis), `etherCON_USB_HDMI_Steckverbinder` (11: NE8 etherCON RJ45, NAUSB/NAUSB3 USB, NAHDMI-W HDMI & Sub-D D-shape feedthroughs), `powerCON_und_speakON_Steckverbinder` (12: NAC3 powerCON 20 A / TRUE1 TOP & NL2/NL4/NL8 speakON) |
 | **PCE** | [`PCE_all.csv`](data-english/Plugs/PCE/PCE_all.csv) | `SCHUKO_CEE_Shark_PowerTwist` (Taurus2 SCHUKO, SHARK 16/32 A screw & Turbo Twist `tt`, POWER TWIST 63/125 A) |
 | **Rutenbeck** | [`Rutenbeck_all.csv`](data-english/Plugs/Rutenbeck/Rutenbeck_all.csv) | `Netzwerkdosen_UP_Cat6A` (Cat.6A iso & ClassEA iso flush-mount network outlets 8/8 & 8, shielded, IP21), `Patchpanel_19Zoll_Cat6A` (PP-Cat.6A iso-24/1 & PP-ClassEA iso-24/1 19"/1 HE 24-port patch panels), `LWL_Dosen_UP_Montageadapter` (SC-D/LC-Q-MA Up flush-mount fibre adapters 1/2-way, pure white & mouse grey), `LWL_Keystone_Module` (KMK-LC-D & KMK-SC fibre keystone modules, OM3/OM4/OM5/OS2, with & without shutter) |
 | **Walther-Werke** | [`Walther_all.csv`](data-english/Plugs/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO screw `SK` & spring-loaded `CC`, 63/125 A) |
@@ -401,7 +402,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.198 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.234 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -417,7 +418,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 129 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 130 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -525,7 +526,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/SPS/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (26 Artikel: UC20-WL2000-AC, UR20 Feldbuskoppler PROFINET/CANopen/EtherCAT/EtherNet/IP/Modbus TCP/PROFIBUS DP, DI/DO/DIO/AI/AO/RTD/TC, FSoE Safe-DI, IO-Link, Energie-/Schrittmotormodule & UR20-PF-I/16AUX-FE/ES) |
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-german/SPS/Xylem_Flygt/Xylem_Flygt_all.csv) | `Gateways_FPG_CCD_MAS801` (7: FPG 411/412/414 Concertor FU-Gateways, CCD 301 Gateway/Modem, MAS 801 CU/BU/PEM Überwachungsmodule) |
 
-#### `data-german/Stecker/` (184 Artikel)
+#### `data-german/Stecker/` (220 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Bals** | [`Bals_all.csv`](data-german/Stecker/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A Schraub & QUICK-CONNECT) |
@@ -534,6 +535,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Mennekes** | [`Mennekes_all.csv`](data-german/Stecker/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra Schraub / SafeCONTACT) |
 | **METZ CONNECT** | [`Metz_Connect_all.csv`](data-german/Stecker/Metz_Connect/Metz_Connect_all.csv) | `RJ45_Stecker_REG_Buchsen` (feldkonfektionierbare Cat.6A RJ45-Stecker, E-DAT/C6Amodul Buchsen & REG/REGplus Hutschienen-Buchsen) |
 | **Murrelektronik** | [`Murrelektronik_all.csv`](data-german/Stecker/Murrelektronik/Murrelektronik_all.csv) | `M12_Steckverbinder` (M12 A-kodiert 4/5-polig, gerade & gewinkelt, Schraub- & Schneidklemme, IP67) |
+| **Neutrik** | [`Neutrik_all.csv`](data-german/Stecker/Neutrik/Neutrik_all.csv) | `XLR_Steckverbinder` (13: NC3/NC5/NC7 XX & DL XLR-Stecker/-Kupplungen/-Einbaubuchsen), `etherCON_USB_HDMI_Steckverbinder` (11: NE8 etherCON RJ45, NAUSB/NAUSB3 USB, NAHDMI-W HDMI & Sub-D D-Norm Durchführungen), `powerCON_und_speakON_Steckverbinder` (12: NAC3 powerCON 20 A / TRUE1 TOP & NL2/NL4/NL8 speakON) |
 | **PCE** | [`PCE_all.csv`](data-german/Stecker/PCE/PCE_all.csv) | `SCHUKO_CEE_Shark_PowerTwist` (Taurus2 SCHUKO, SHARK 16/32 A Schraub & Turbo Twist `tt`, POWER TWIST 63/125 A) |
 | **Rutenbeck** | [`Rutenbeck_all.csv`](data-german/Stecker/Rutenbeck/Rutenbeck_all.csv) | `Netzwerkdosen_UP_Cat6A` (Cat.6A iso & ClassEA iso Netzwerkdosen Unterputz 8/8 & 8, geschirmt, IP21), `Patchpanel_19Zoll_Cat6A` (PP-Cat.6A iso-24/1 & PP-ClassEA iso-24/1 19"/1 HE 24-Port Patchpanel), `LWL_Dosen_UP_Montageadapter` (SC-D/LC-Q-MA Up Montageadapter 1/2-fach für LWL-Keystonemodul, reinweiß & mausgrau), `LWL_Keystone_Module` (KMK-LC-D & KMK-SC LWL-Keystonemodule OM3/OM4/OM5/OS2, mit & ohne Shutter) |
 | **Walther-Werke** | [`Walther_all.csv`](data-german/Stecker/Walther/Walther_all.csv) | `CEE_NEO` (CEE 400 V 16/32 A NEO Schraub `SK` & Federzug `CC`, 63/125 A) |

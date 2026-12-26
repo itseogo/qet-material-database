@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T04:00:44Z",
-  "commit": "b8b22ae",
+  "database_updated": "2026-12-26T04:03:06Z",
+  "commit": "b26f5ba",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "d5546cc93507fed45c5c251d15047e0de20a129a1e7a39330ccc4588090bd839",
+  "all_sha256": "c7cb0fa6542e94416bfc81ebf110a39ea7d1238fd4bcbfdd15f62c61328cefea",
   "manufacturers": [
     {
       "id": "abb",
@@ -637,6 +637,14 @@
       "sha256": "36a6216e2515ec751eddc515d1ab96bc4107e5f3a7cc6eaf01850dce8623aeae"
     },
     {
+      "id": "neutrik",
+      "name": "Neutrik",
+      "file": "manufacturers/neutrik.csv",
+      "items": 36,
+      "updated": "2026-12-26T04:03:06Z",
+      "sha256": "a9721003eb1e55a7ba65d9006da13e32f254f6826029feb9eb3af6da35de38d6"
+    },
+    {
       "id": "nzr",
       "name": "NZR",
       "file": "manufacturers/nzr.csv",
@@ -873,7 +881,7 @@
       "name": "TDK-Lambda",
       "file": "manufacturers/tdk_lambda.csv",
       "items": 19,
-      "updated": "2026-12-26T04:00:44Z",
+      "updated": "2026-12-26T04:01:12Z",
       "sha256": "927e32af4458b030420c52d83b89b52b25f5808ff31e77762039b3022d31c4c8"
     },
     {

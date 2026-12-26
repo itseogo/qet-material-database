@@ -395,6 +395,21 @@ FUNCTION_TO_EN: dict[str, str] = {
     "Zubehör Relais": "Relay accessory",
     "Grenztaster": "Precision limit switch",
     "Reihen-Grenztaster": "Multiple limit switch",
+    "XLR-Stecker": "XLR plug",
+    "XLR-Kupplung": "XLR coupler",
+    "XLR-Einbaustecker": "XLR chassis plug",
+    "XLR-Einbaubuchse": "XLR chassis receptacle",
+    "XLR-Steckverbinder": "XLR connector",
+    "RJ45-Stecker": "RJ45 plug",
+    "RJ45-Einbaubuchse": "RJ45 chassis receptacle",
+    "USB-Einbaubuchse": "USB chassis feedthrough",
+    "HDMI-Einbaubuchse": "HDMI chassis feedthrough",
+    "powerCON-Stecker": "powerCON cable connector",
+    "powerCON-Einbaubuchse": "powerCON chassis connector",
+    "powerCON-Steckverbinder": "powerCON connector",
+    "speakON-Stecker": "speakON cable connector",
+    "speakON-Einbaubuchse": "speakON chassis connector",
+    "speakON-Steckverbinder": "speakON connector",
 }
 
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions
