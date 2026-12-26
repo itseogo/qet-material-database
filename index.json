@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T00:56:42Z",
-  "commit": "24a6567",
+  "database_updated": "2026-12-26T03:29:11Z",
+  "commit": "2ba063d",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "3266b1011321d5cba5783e8af3c3f01c05bd02237613d355f7d023dd8a6b5142",
+  "all_sha256": "cbca2fe15eaefd0803519b9328860c448867ff000f2d3b94f68c6a406313ba6a",
   "manufacturers": [
     {
       "id": "abb",
@@ -41,7 +41,7 @@
       "name": "Allen-Bradley",
       "file": "manufacturers/allen_bradley.csv",
       "items": 43,
-      "updated": "2026-12-26T00:10:09Z",
+      "updated": "2026-12-26T03:22:14Z",
       "sha256": "54a0efb07a85909cb1c570d21ec932918ff0533d4b8c9d1873d72a99b7e3d8cc"
     },
     {
@@ -117,6 +117,14 @@
       "sha256": "033e7d54de45de3e0192f2df848d386e6aafd8ff153ea92bc52770e4a7583f02"
     },
     {
+      "id": "corning",
+      "name": "Corning",
+      "file": "manufacturers/corning.csv",
+      "items": 5,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "30f4b42993ebca9bc8cb26b3f1bac9c39b64067264454952b849345204280aaa"
+    },
+    {
       "id": "danfoss",
       "name": "Danfoss",
       "file": "manufacturers/danfoss.csv",
@@ -131,6 +139,14 @@
       "items": 22,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "8e9c04b3efcf5c6a3075445ac27d35c4d9a74228ea8c95d25c4f6689713b4950"
+    },
+    {
+      "id": "digitus",
+      "name": "DIGITUS",
+      "file": "manufacturers/digitus.csv",
+      "items": 22,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "3beb342f755d1d8e28ba6ed7977e157adb0868a209ba5852164dc496b831ae6a"
     },
     {
       "id": "doepke_schaltgeraete_gmbh",
@@ -149,6 +165,14 @@
       "sha256": "14a879d5aa5eb4d29851b2cb441947098b3a9595f18b231f96a44b1cb2bda7bc"
     },
     {
+      "id": "draka",
+      "name": "Draka",
+      "file": "manufacturers/draka.csv",
+      "items": 27,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "f3bfc636c58e8d3c16040c6b2315acd11afa250fdb27c43dbf9366a8995ed48c"
+    },
+    {
       "id": "e_dold_soehne_gmbh_co_kg",
       "name": "E. Dold & Söhne GmbH & Co. KG",
       "file": "manufacturers/e_dold_soehne_gmbh_co_kg.csv",
@@ -157,12 +181,28 @@
       "sha256": "6cfa9eccbee56977013328bf963ad5babc69aa50ddacd24bd73d056de52ba1e5"
     },
     {
+      "id": "easylan",
+      "name": "Easylan",
+      "file": "manufacturers/easylan.csv",
+      "items": 8,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "cf5add98cdb0a6f5aad822bced46c7b2f4cc184b4d4e0076432ce50e76dc77c6"
+    },
+    {
       "id": "eaton",
       "name": "Eaton",
       "file": "manufacturers/eaton.csv",
       "items": 157,
       "updated": "2026-12-26T00:03:20Z",
       "sha256": "f3852ee7eb69635b8822535921449e332dbb8091a1bf88635e04fa370ad9e79f"
+    },
+    {
+      "id": "efb_elektronik",
+      "name": "EFB-Elektronik",
+      "file": "manufacturers/efb_elektronik.csv",
+      "items": 3,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "7ca4e07557c294a68a4661d286defcf132a04fdc1e12cb67f00dc1c180c4cca2"
     },
     {
       "id": "elmeko",
@@ -232,9 +272,9 @@
       "id": "faber_kabel",
       "name": "Faber Kabel",
       "file": "manufacturers/faber_kabel.csv",
-      "items": 119,
+      "items": 177,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "9226932a9ed2b39b2ea12204eef35feef1c77cffbfe0cad8b9e18f10a0a03e8d"
+      "sha256": "c26fb49e35bdc60c10744df1b753b3421fa15b3f31d1c6d292ee66f55f12ffa9"
     },
     {
       "id": "finder",
@@ -330,7 +370,7 @@
       "file": "manufacturers/helukabel.csv",
       "items": 167,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "7eec53dfe7e2bda13672bd0118f7f651c36f3154b7c5eccb155adde0b2e6eaa0"
+      "sha256": "a83b1062935fe881c217adcd352297ee52f80444ef87ce8149d9332bb7639fe6"
     },
     {
       "id": "hensel",
@@ -405,6 +445,14 @@
       "sha256": "133f0474419c928f7d6d67f8d020685132867c281d6df780f245e5d3ccf2404c"
     },
     {
+      "id": "kerpen_datacom",
+      "name": "KERPEN DATACOM",
+      "file": "manufacturers/kerpen_datacom.csv",
+      "items": 3,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "0541b682766788d75e6229f35dae695ee6a1dd96b98e281011551c402bfbeb9f"
+    },
+    {
       "id": "kleinhuis",
       "name": "Kleinhuis",
       "file": "manufacturers/kleinhuis.csv",
@@ -424,9 +472,9 @@
       "id": "lapp",
       "name": "Lapp",
       "file": "manufacturers/lapp.csv",
-      "items": 222,
+      "items": 229,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "fc91136e198a31a5a876f55c534d50b1a75563c16617d84aedb4e4f445c03491"
+      "sha256": "83937246efece5f920cac780bf6d47a624ae6ec252111f59ebc9e75c23a9b434"
     },
     {
       "id": "ledvance",
@@ -473,7 +521,7 @@
       "name": "MEAN WELL",
       "file": "manufacturers/mean_well.csv",
       "items": 34,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T03:22:14Z",
       "sha256": "466223489b933b5c2110ee4ced24dbefc8a4b87cefe645ec573e1c2983d93bc8"
     },
     {

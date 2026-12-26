@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 7,246 items, English default):**
+> **Direct download – complete database (all 7,379 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (109 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (115 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -157,12 +157,18 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Rittal** | [`Rittal_all.csv`](data-english/Cable_Entries/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 polyamide cable glands M12–M63 incl. locknut IP68) |
 | **WISKA** | [`WISKA_all.csv`](data-english/Cable_Entries/WISKA/WISKA_all.csv) | `SPRINT_ESKV_Kabelverschraubungen` (SPRINT ESKV 12–63 polyamide cable glands light grey IP68) |
 
-#### `data-english/Cables/` (553 items)
+#### `data-english/Cables/` (686 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **Lapp** | [`Lapp_all.csv`](data-english/Cables/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (up to 240 mm²), `H05V-K` (0.5–1.0 mm²), `H07V-K` (1.5–25 mm²), `NSGAFOEU` (1.8/3 kV short-circuit-proof 1.5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (UNITRONIC BUS EIB PVC/H/COMBI), `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Lapp** | [`Lapp_all.csv`](data-english/Cables/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (up to 240 mm²), `H05V-K` (0.5–1.0 mm²), `H07V-K` (1.5–25 mm²), `NSGAFOEU` (1.8/3 kV short-circuit-proof 1.5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `Fernmelde_und_Datenkabel_UNITRONIC` (UNITRONIC LiYCY TP, Li2YCYv TP, BUS LD & A-2YF(L)2Y), `KNX_EIB_Busleitung` (UNITRONIC BUS EIB PVC/H/COMBI), `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Helukabel** | [`Helukabel_all.csv`](data-english/Cables/Helukabel/Helukabel_all.csv) | `NYM-J`, `NYY-J`, `JZ-500_OZ-500`, `Y-CY-JZ_Y-CY-OZ`, `H07RN-F` (up to 300 mm²), `NSGAFOEU` (1.8/3 kV short-circuit-proof 1.5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (E-BUS KNX PVC/FRNC/PE), `Cat7_Verlegekabel` |
-| **Faber Kabel** | [`Faber_Kabel_all.csv`](data-english/Cables/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (EIB KNX PVC/FRNC/PE), `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Faber Kabel** | [`Faber_Kabel_all.csv`](data-english/Cables/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (up to 300 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `Fernmeldekabel_J-HStH` (halogen-free J-H(St)H), `Brandmeldekabel_J-YStY_J-HStH_JE-HStH` (J-Y(St)Y BMK red, J-H(St)H BMK red, JE-H(St)H FE180/E30–E90 orange), `Halogenfreie_Kabel_NHXMH_N2XH_NHXH` (NHXMH-J, N2XH-J, (N)HXH-J FE180/E30 & E90), `KNX_EIB_Busleitung` (EIB KNX PVC/FRNC/PE), `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Draka** | [`Draka_all.csv`](data-english/Cables/Draka/Draka_all.csv) | `LWL_Universalkabel_und_Aussenkabel` (27: UCFibre U-DQ(ZN)BH universal, A-DQ(ZN)B2Y outdoor, I-V(ZN)H & UC home fibre I-DH indoor fiber optic cables, OS2/OM1–OM5) |
+| **DIGITUS** | [`DIGITUS_all.csv`](data-english/Cables/DIGITUS/DIGITUS_all.csv) | `LWL_Patchkabel` (22: LSZH OM4 & OS2 LC/LC, SC/LC duplex & LC-APC simplex fiber optic patch cables, 1–15 m) |
+| **Easylan** | [`Easylan_all.csv`](data-english/Cables/Easylan/Easylan_all.csv) | `LWL_Universalkabel_U-DQZNBH` (8: U-DQ(ZN)BH 4–48F OS2/OM3/OM4 halogen-free fiber optic universal cables) |
+| **Corning** | [`Corning_all.csv`](data-english/Cables/Corning/Corning_all.csv) | `LWL_Universalkabel_und_Aussenkabel` (5: U-DQ(ZN)BH OM3/OM4 universal & A-DQ(ZN)2Y 48–96F OS2 outdoor fiber optic cables) |
+| **KERPEN DATACOM** | [`Kerpen_Datacom_all.csv`](data-english/Cables/Kerpen_Datacom/Kerpen_Datacom_all.csv) | `LWL_Universalkabel_GigaLine` (3: GigaLine KL-U-DQ(ZN)BH OS2/OM3 B2ca/Cca/Eca fiber optic universal cables) |
+| **EFB-Elektronik** | [`EFB_Elektronik_all.csv`](data-english/Cables/EFB_Elektronik/EFB_Elektronik_all.csv) | `LWL_Kabel` (3: I-V(ZN)H OS2 zipcord indoor cable & U-DQ(ZN)BH 12F LC/LC pre-terminated fiber optic trunk cables) |
 | **Telegärtner** | [`Telegaertner_all.csv`](data-english/Cables/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0.5 m – 10.0 m, pre-assembled) |
 | **Balluff** | [`Balluff_all.csv`](data-english/Cables/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC M12/M8 sensor/actuator cordsets: socket straight & 90° angled, open end, M12–M12 & M12–M8 double-ended, 0.6–5 m, 4 A) |
 
@@ -377,7 +383,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 7.246 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 7.379 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -393,7 +399,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 109 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 115 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -545,12 +551,18 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Rittal** | [`Rittal_all.csv`](data-german/Kabeleinfuehrung/Rittal/Rittal_all.csv) | `SZ_Kabelverschraubungen_Polyamid` (SZ 2411.601–671 Polyamid-Kabelverschraubungen M12–M63 inkl. Gegenmutter IP68) |
 | **WISKA** | [`WISKA_all.csv`](data-german/Kabeleinfuehrung/WISKA/WISKA_all.csv) | `SPRINT_ESKV_Kabelverschraubungen` (SPRINT ESKV 12–63 Polyamid-Kabelverschraubungen lichtgrau IP68) |
 
-#### `data-german/Kabel/` (553 Artikel)
+#### `data-german/Kabel/` (686 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **Lapp** | [`Lapp_all.csv`](data-german/Kabel/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (bis 240 mm²), `H05V-K` (0,5–1,0 mm²), `H07V-K` (1,5–25 mm²), `NSGAFOEU` (1,8/3 kV kurzschlussfest 1,5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (UNITRONIC BUS EIB PVC/H/COMBI), `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Lapp** | [`Lapp_all.csv`](data-german/Kabel/Lapp/Lapp_all.csv) | `NYM-J`, `NYY-J`, `OELFLEX_CLASSIC_110`, `OELFLEX_CLASSIC_110_CY`, `H07RN-F` (bis 240 mm²), `H05V-K` (0,5–1,0 mm²), `H07V-K` (1,5–25 mm²), `NSGAFOEU` (1,8/3 kV kurzschlussfest 1,5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `Fernmelde_und_Datenkabel_UNITRONIC` (UNITRONIC LiYCY TP, Li2YCYv TP, BUS LD & A-2YF(L)2Y), `KNX_EIB_Busleitung` (UNITRONIC BUS EIB PVC/H/COMBI), `Cat7_Verlegekabel` (Simplex & Duplex) |
 | **Helukabel** | [`Helukabel_all.csv`](data-german/Kabel/Helukabel/Helukabel_all.csv) | `NYM-J`, `NYY-J`, `JZ-500_OZ-500`, `Y-CY-JZ_Y-CY-OZ`, `H07RN-F` (bis 300 mm²), `NSGAFOEU` (1,8/3 kV kurzschlussfest 1,5–240 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (E-BUS KNX PVC/FRNC/PE), `Cat7_Verlegekabel` |
-| **Faber Kabel** | [`Faber_Kabel_all.csv`](data-german/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (bis 300 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `KNX_EIB_Busleitung` (EIB KNX PVC/FRNC/PE), `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Faber Kabel** | [`Faber_Kabel_all.csv`](data-german/Kabel/Faber_Kabel/Faber_Kabel_all.csv) | `NYM-J`, `NYY-J`, `YSLY-JZ_YSLY-OZ`, `YSLYCY-JZ_YSLYCY-OZ`, `H07RN-F` (bis 300 mm²), `LiYCY`, `A-2YL2Y`, `J-YStY`, `Fernmeldekabel_J-HStH` (halogenfreies J-H(St)H), `Brandmeldekabel_J-YStY_J-HStH_JE-HStH` (J-Y(St)Y BMK rot, J-H(St)H BMK rot, JE-H(St)H FE180/E30–E90 orange), `Halogenfreie_Kabel_NHXMH_N2XH_NHXH` (NHXMH-J, N2XH-J, (N)HXH-J FE180/E30 & E90), `KNX_EIB_Busleitung` (EIB KNX PVC/FRNC/PE), `Cat7_Verlegekabel` (Simplex & Duplex) |
+| **Draka** | [`Draka_all.csv`](data-german/Kabel/Draka/Draka_all.csv) | `LWL_Universalkabel_und_Aussenkabel` (27: UCFibre U-DQ(ZN)BH Universal-, A-DQ(ZN)B2Y Außen-, I-V(ZN)H & UC home fibre I-DH Innen-LWL-Kabel, OS2/OM1–OM5) |
+| **DIGITUS** | [`DIGITUS_all.csv`](data-german/Kabel/DIGITUS/DIGITUS_all.csv) | `LWL_Patchkabel` (22: LSZH OM4 & OS2 LC/LC, SC/LC Duplex & LC-APC Simplex LWL-Patchkabel, 1–15 m) |
+| **Easylan** | [`Easylan_all.csv`](data-german/Kabel/Easylan/Easylan_all.csv) | `LWL_Universalkabel_U-DQZNBH` (8: U-DQ(ZN)BH 4–48F OS2/OM3/OM4 halogenfreie LWL-Universalkabel) |
+| **Corning** | [`Corning_all.csv`](data-german/Kabel/Corning/Corning_all.csv) | `LWL_Universalkabel_und_Aussenkabel` (5: U-DQ(ZN)BH OM3/OM4 Universal- & A-DQ(ZN)2Y 48–96F OS2 LWL-Außenkabel) |
+| **KERPEN DATACOM** | [`Kerpen_Datacom_all.csv`](data-german/Kabel/Kerpen_Datacom/Kerpen_Datacom_all.csv) | `LWL_Universalkabel_GigaLine` (3: GigaLine KL-U-DQ(ZN)BH OS2/OM3 B2ca/Cca/Eca LWL-Universalkabel) |
+| **EFB-Elektronik** | [`EFB_Elektronik_all.csv`](data-german/Kabel/EFB_Elektronik/EFB_Elektronik_all.csv) | `LWL_Kabel` (3: I-V(ZN)H OS2 Zipcord-Innenkabel & U-DQ(ZN)BH 12F LC/LC vorkonfektionierte LWL-Trunkkabel) |
 | **Telegärtner** | [`Telegaertner_all.csv`](data-german/Kabel/Telegaertner/Telegaertner_all.csv) | `Patchkabel_RJ45` (Cat.6A S/FTP, 0,5 m – 10,0 m, fertig konfektioniert) |
 | **Balluff** | [`Balluff_all.csv`](data-german/Kabel/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC Sensor-/Aktor-Leitungen M12/M8: Buchse gerade & gewinkelt 90 Grad, offenes Ende, M12–M12 & M12–M8 beidseitig, 0,6–5 m, 4 A) |
 

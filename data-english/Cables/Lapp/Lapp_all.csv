@@ -1,15 +1,22 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Lapp A-2Y(L)2Y St III Bd 2x2x0,6 Outdoor telecom cable Underground cable;LAPP.1591050;Lapp;1591050;;;1;m;Telecom cable;;;A-2Y(L)2Y 2x2x0,6;Cable;;;;;8,5;;;;4;VDE 0816;4044773105872
-Lapp A-2Y(L)2Y St III Bd 4x2x0,6 Outdoor telecom cable Underground cable;LAPP.1591051;Lapp;1591051;;;1;m;Telecom cable;;;A-2Y(L)2Y 4x2x0,6;Cable;;;;;10,5;;;;8;VDE 0816;
-Lapp A-2Y(L)2Y St III Bd 6x2x0,6 Outdoor telecom cable Underground cable;LAPP.1591052;Lapp;1591052;;;1;m;Telecom cable;;;A-2Y(L)2Y 6x2x0,6;Cable;;;;;11,5;;;;12;VDE 0816;4044774745374
-Lapp A-2Y(L)2Y St III Bd 10x2x0,6 Outdoor telecom cable Underground cable;LAPP.1591053;Lapp;1591053;;;1;m;Telecom cable;;;A-2Y(L)2Y 10x2x0,6;Cable;;;;;13,0;;;;20;VDE 0816;4044774745435
-Lapp A-2Y(L)2Y St III Bd 2x2x0,8 Outdoor telecom cable Underground cable;LAPP.1591150;Lapp;1591150;;;1;m;Telecom cable;;;A-2Y(L)2Y 2x2x0,8;Cable;;;;;9,5;;;;4;VDE 0816;4044773104479
-Lapp A-2Y(L)2Y St III Bd 4x2x0,8 Outdoor telecom cable Underground cable;LAPP.1591151;Lapp;1591151;;;1;m;Telecom cable;;;A-2Y(L)2Y 4x2x0,8;Cable;;;;;12,0;;;;8;VDE 0816;4044773104448
-Lapp A-2Y(L)2Y St III Bd 6x2x0,8 Outdoor telecom cable Underground cable;LAPP.1591152;Lapp;1591152;;;1;m;Telecom cable;;;A-2Y(L)2Y 6x2x0,8;Cable;;;;;13,5;;;;12;VDE 0816;4044774745855
-Lapp A-2Y(L)2Y St III Bd 10x2x0,8 Outdoor telecom cable Underground cable;LAPP.1591153;Lapp;1591153;;;1;m;Telecom cable;;;A-2Y(L)2Y 10x2x0,8;Cable;;;;;15,5;;;;20;VDE 0816;4044774745893
+Lapp A-2Y(L)2Y St III Bd 2x2x0,6 telecom outdoor cable Underground cable;LAPP.1591050;Lapp;1591050;;;1;m;Telecom cable;;;A-2Y(L)2Y 2x2x0,6;Cable;;;;;8,5;;;;4;VDE 0816;4044773105872
+Lapp A-2Y(L)2Y St III Bd 4x2x0,6 telecom outdoor cable Underground cable;LAPP.1591051;Lapp;1591051;;;1;m;Telecom cable;;;A-2Y(L)2Y 4x2x0,6;Cable;;;;;10,5;;;;8;VDE 0816;
+Lapp A-2Y(L)2Y St III Bd 6x2x0,6 telecom outdoor cable Underground cable;LAPP.1591052;Lapp;1591052;;;1;m;Telecom cable;;;A-2Y(L)2Y 6x2x0,6;Cable;;;;;11,5;;;;12;VDE 0816;4044774745374
+Lapp A-2Y(L)2Y St III Bd 10x2x0,6 telecom outdoor cable Underground cable;LAPP.1591053;Lapp;1591053;;;1;m;Telecom cable;;;A-2Y(L)2Y 10x2x0,6;Cable;;;;;13,0;;;;20;VDE 0816;4044774745435
+Lapp A-2Y(L)2Y St III Bd 2x2x0,8 telecom outdoor cable Underground cable;LAPP.1591150;Lapp;1591150;;;1;m;Telecom cable;;;A-2Y(L)2Y 2x2x0,8;Cable;;;;;9,5;;;;4;VDE 0816;4044773104479
+Lapp A-2Y(L)2Y St III Bd 4x2x0,8 telecom outdoor cable Underground cable;LAPP.1591151;Lapp;1591151;;;1;m;Telecom cable;;;A-2Y(L)2Y 4x2x0,8;Cable;;;;;12,0;;;;8;VDE 0816;4044773104448
+Lapp A-2Y(L)2Y St III Bd 6x2x0,8 telecom outdoor cable Underground cable;LAPP.1591152;Lapp;1591152;;;1;m;Telecom cable;;;A-2Y(L)2Y 6x2x0,8;Cable;;;;;13,5;;;;12;VDE 0816;4044774745855
+Lapp A-2Y(L)2Y St III Bd 10x2x0,8 telecom outdoor cable Underground cable;LAPP.1591153;Lapp;1591153;;;1;m;Telecom cable;;;A-2Y(L)2Y 10x2x0,8;Cable;;;;;15,5;;;;20;VDE 0816;4044774745893
 UNITRONIC LAN 1000 Cat.7 Simplex 4x2xAWG23 S/FTP;LAPP.2170614;Lapp;2170614;;;1;m;;;;Cat.7 Simplex;Cable;;;;;7,8;;;;8;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4044773117295
 UNITRONIC LAN 1000 Cat.7A Duplex 2x(4x2xAWG23) S/FTP;LAPP.2170981;Lapp;2170981;;;1;m;;;;Cat.7A Duplex;Cable;;;;;15,6;7,8;;;16;WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN,WHOG,OG,WHGN,BU,WHBU,GN,WHBN,BN;4064727974149
+Lapp UNITRONIC LiYCY (TP) 2x2x0,25 data cable shielded twisted pair;LAPP.0035800;Lapp;0035800;;;1;m;Telecom cable;;;UNITRONIC LiYCY (TP) 2x2x0,25;Cable;;;;;;;;;4;DIN 47100;4044773019056
+Lapp UNITRONIC LiYCY (TP) 2x2x0,5 data cable shielded twisted pair;LAPP.0035810;Lapp;0035810;;;1;m;Telecom cable;;;UNITRONIC LiYCY (TP) 2x2x0,5;Cable;;;;;;;;;4;DIN 47100;4044773018660
+Lapp UNITRONIC LiYCY (TP) 2x2x0,75 data cable shielded twisted pair;LAPP.0035820;Lapp;0035820;;;1;m;Telecom cable;;;UNITRONIC LiYCY (TP) 2x2x0,75;Cable;;;;;;;;;4;DIN 47100;4044773018172
+Lapp UNITRONIC Li2YCYv (TP) 2x2x0,5 data cable shielded reinforced sheath black;LAPP.0031360;Lapp;0031360;;;1;m;Telecom cable;;;UNITRONIC Li2YCYv (TP) 2x2x0,5;Cable;;;;;;;;;4;DIN 47100;4044773015232
+Lapp UNITRONIC Li2YCYv (TP) 4x2x0,5 data cable shielded reinforced sheath black;LAPP.0031362;Lapp;0031362;;;1;m;Telecom cable;;;UNITRONIC Li2YCYv (TP) 4x2x0,5;Cable;;;;;;;;;8;DIN 47100;4044773015096
+Lapp UNITRONIC BUS LD 2x2x0,22 bus and telecom cable shielded violet;LAPP.2170204;Lapp;2170204;;;1;m;Telecom cable;;;UNITRONIC BUS LD 2x2x0,22;Cable;;;;;;;;;4;DIN 47100;4044773125702
+Lapp A-2YF(L)2Y St III Bd 10x2x0,8 telecom outdoor cable longitudinally watertight Underground cable;LAPP.1591222;Lapp;1591222;;;1;m;Telecom cable;;;A-2YF(L)2Y 10x2x0,8;Cable;;;;;;;;;20;VDE 0816;4044773103298
 H05V-K 1x0,5 green/yellow;LAPP.4510001;Lapp;4510001;;;1;m;Hook-up wire;;;H05V-K 0,5 GNYE;Cable;300/500V;;;;2,5;;;;1;GNYE;
 H05V-K 1x0,5 black;LAPP.4510011;Lapp;4510011;;;1;m;Hook-up wire;;;H05V-K 0,5 BK;Cable;300/500V;;;;2,5;;;;1;BK;4044773397550
 H05V-K 1x0,5 blue;LAPP.4510021;Lapp;4510021;;;1;m;Hook-up wire;;;H05V-K 0,5 BU;Cable;300/500V;;;;2,5;;;;1;BU;4044774699158
@@ -61,11 +68,11 @@ H07V-K 1x16 green/yellow;LAPP.4520006;Lapp;4520006;;;1;m;Single-core wire;;;H07V
 H07V-K 1x16 black;LAPP.4520016;Lapp;4520016;;;1;m;Single-core wire;;;H07V-K 16 BK;Cable;450/750V;;;;8,1;;;;1;BK;
 H07V-K 1x16 blue;LAPP.4520026;Lapp;4520026;;;1;m;Single-core wire;;;H07V-K 16 BU;Cable;450/750V;;;;8,1;;;;1;BU;
 H07V-K 1x25 black;LAPP.4521011;Lapp;4521011;;;1;m;Single-core wire;;;H07V-K 25 BK;Cable;450/750V;;;;10,2;;;;1;BK;
-Lapp J-Y(St)Y Lg 2x2x0,6 Indoor telecom cable grey;LAPP.1591301;Lapp;1591301;;;1;m;Telecom cable;;;J-Y(St)Y 2x2x0,6;Cable;;;;;5,0;;;;4;RD,BU,WH,YE;4044774746579
-Lapp J-Y(St)Y Lg 2x2x0,8 Indoor telecom cable grey;LAPP.1591501;Lapp;1591501;;;1;m;Telecom cable;;;J-Y(St)Y 2x2x0,8;Cable;;;;;6,0;;;;4;RD,BU,WH,YE;4044774747248
-Lapp J-Y(St)Y Lg 4x2x0,8 Indoor telecom cable grey;LAPP.1591503;Lapp;1591503;;;1;m;Telecom cable;;;J-Y(St)Y 4x2x0,8;Cable;;;;;8,5;;;;8;VDE 0815;4044774747330
-Lapp J-Y(St)Y Lg 6x2x0,8 Indoor telecom cable grey;LAPP.1591505;Lapp;1591505;;;1;m;Telecom cable;;;J-Y(St)Y 6x2x0,8;Cable;;;;;10,0;;;;12;VDE 0815;4044774747415
-Lapp J-Y(St)Y Lg 10x2x0,8 Indoor telecom cable grey;LAPP.1591507;Lapp;1591507;;;1;m;Telecom cable;;;J-Y(St)Y 10x2x0,8;Cable;;;;;12,0;;;;20;VDE 0815;4044774747484
+Lapp J-Y(St)Y Lg 2x2x0,6 telecom installation cable grey;LAPP.1591301;Lapp;1591301;;;1;m;Telecom cable;;;J-Y(St)Y 2x2x0,6;Cable;;;;;5,0;;;;4;RD,BU,WH,YE;4044774746579
+Lapp J-Y(St)Y Lg 2x2x0,8 telecom installation cable grey;LAPP.1591501;Lapp;1591501;;;1;m;Telecom cable;;;J-Y(St)Y 2x2x0,8;Cable;;;;;6,0;;;;4;RD,BU,WH,YE;4044774747248
+Lapp J-Y(St)Y Lg 4x2x0,8 telecom installation cable grey;LAPP.1591503;Lapp;1591503;;;1;m;Telecom cable;;;J-Y(St)Y 4x2x0,8;Cable;;;;;8,5;;;;8;VDE 0815;4044774747330
+Lapp J-Y(St)Y Lg 6x2x0,8 telecom installation cable grey;LAPP.1591505;Lapp;1591505;;;1;m;Telecom cable;;;J-Y(St)Y 6x2x0,8;Cable;;;;;10,0;;;;12;VDE 0815;4044774747415
+Lapp J-Y(St)Y Lg 10x2x0,8 telecom installation cable grey;LAPP.1591507;Lapp;1591507;;;1;m;Telecom cable;;;J-Y(St)Y 10x2x0,8;Cable;;;;;12,0;;;;20;VDE 0815;4044774747484
 Lapp UNITRONIC BUS EIB KNX bus cable 2x2x0,8 PVC green;LAPP.2170240;Lapp;2170240;;;1;m;KNX bus cable;;;UNITRONIC BUS EIB 2x2x0,8;Cable;30V DC;;;;6,1;;;;4;RD,BK,WH,YE;4044773123449
 Lapp UNITRONIC BUS EIB H KNX bus cable 2x2x0,8 halogen-free LSZH green;LAPP.2170241;Lapp;2170241;;;1;m;KNX bus cable;;;UNITRONIC BUS EIB H 2x2x0,8;Cable;30V DC;;;;6,1;;;;4;RD,BK,WH,YE;4044773123425
 Lapp UNITRONIC BUS EIB COMBI KNX bus cable 2x2x0,8 + 3x1,5mm² green;LAPP.2170242;Lapp;2170242;;;1;m;KNX bus cable;;;UNITRONIC BUS EIB COMBI;Cable;300V AC;;;;11,4;;;;7;RD,BK,WH,YE,BN,BU,GNYE;4044773123418

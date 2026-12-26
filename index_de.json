@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T00:56:42Z",
-  "commit": "24a6567",
+  "database_updated": "2026-12-26T03:29:11Z",
+  "commit": "2ba063d",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "8fa3dc9145621563d8570a49ea99452e44c39f7d76539a1619fc6aae361db8b9",
+  "all_sha256": "ac640ce7d6e7888c87cca460d03e0d1d613048094963d44f844a9393bf099e31",
   "manufacturers": [
     {
       "id": "abb",
@@ -41,7 +41,7 @@
       "name": "Allen-Bradley",
       "file": "manufacturers_de/allen_bradley.csv",
       "items": 43,
-      "updated": "2026-12-26T00:10:09Z",
+      "updated": "2026-12-26T03:22:14Z",
       "sha256": "eb23512f180372666886e842166940c4d879c617fd497221639924fbf09f31ec"
     },
     {
@@ -117,6 +117,14 @@
       "sha256": "d28ecc2e6fa31d7ada09a71e5c360961426987e672518d98b09356290129ed70"
     },
     {
+      "id": "corning",
+      "name": "Corning",
+      "file": "manufacturers_de/corning.csv",
+      "items": 5,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "88cf8109ec9fa9747ce9acc930d2c56726aa5c1a72cb65acc45773cfa1327f02"
+    },
+    {
       "id": "danfoss",
       "name": "Danfoss",
       "file": "manufacturers_de/danfoss.csv",
@@ -131,6 +139,14 @@
       "items": 22,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "0afec1da62f36c474c6464d0408b303f56e046e5a3d6e0f738e9817fbbce87f3"
+    },
+    {
+      "id": "digitus",
+      "name": "DIGITUS",
+      "file": "manufacturers_de/digitus.csv",
+      "items": 22,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "539838ed215573b8c0eec6502f04d5ace72d9f6462b2c1d36fc5ba87263955b3"
     },
     {
       "id": "doepke_schaltgeraete_gmbh",
@@ -149,6 +165,14 @@
       "sha256": "8d7eeabe957978741b860e863838229d73de367b99da1c336cc9e5a599560751"
     },
     {
+      "id": "draka",
+      "name": "Draka",
+      "file": "manufacturers_de/draka.csv",
+      "items": 27,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "6cedbbef5a6a7a019ec6c03a62c21cc2d40548f9506620a4e9b698edf96e8fb5"
+    },
+    {
       "id": "e_dold_soehne_gmbh_co_kg",
       "name": "E. Dold & Söhne GmbH & Co. KG",
       "file": "manufacturers_de/e_dold_soehne_gmbh_co_kg.csv",
@@ -157,12 +181,28 @@
       "sha256": "d1b569780279f78790a332e68075ff03567e2ad156387c84f49d46c02a31ec31"
     },
     {
+      "id": "easylan",
+      "name": "Easylan",
+      "file": "manufacturers_de/easylan.csv",
+      "items": 8,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "2d4fe5e77062dd67f2d3c65ef9cbceedc6b3edbff68997734b4e10bb6e818e23"
+    },
+    {
       "id": "eaton",
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
       "items": 157,
       "updated": "2026-12-26T00:03:20Z",
       "sha256": "8f8bf3ed60cec2a9e3d6ddb8f3d15393ef50964ee15febb95778dfea2f9d0a35"
+    },
+    {
+      "id": "efb_elektronik",
+      "name": "EFB-Elektronik",
+      "file": "manufacturers_de/efb_elektronik.csv",
+      "items": 3,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "518ccb097a2f21c6ce6d84af4c74086ed6adf99903b46849f141ffbce6c3827e"
     },
     {
       "id": "elmeko",
@@ -232,9 +272,9 @@
       "id": "faber_kabel",
       "name": "Faber Kabel",
       "file": "manufacturers_de/faber_kabel.csv",
-      "items": 119,
+      "items": 177,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "3884a59618a2c4c5e82343dd546c2d02290d9a8e9586a82796af4073e7752beb"
+      "sha256": "4566091d7340db3eb416174346f675d54aa06b901937446d97a91398b02ee0a4"
     },
     {
       "id": "finder",
@@ -405,6 +445,14 @@
       "sha256": "2ac8b6e369110f648d5362c4e9368945a342bcd751f4b036533fec1237115d07"
     },
     {
+      "id": "kerpen_datacom",
+      "name": "KERPEN DATACOM",
+      "file": "manufacturers_de/kerpen_datacom.csv",
+      "items": 3,
+      "updated": "2026-12-26T03:29:11Z",
+      "sha256": "6f687d746a35555dc1abf64240887b07880acb0e1126e491f85cd400767f52c9"
+    },
+    {
       "id": "kleinhuis",
       "name": "Kleinhuis",
       "file": "manufacturers_de/kleinhuis.csv",
@@ -424,9 +472,9 @@
       "id": "lapp",
       "name": "Lapp",
       "file": "manufacturers_de/lapp.csv",
-      "items": 222,
+      "items": 229,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "c1b62354b121330444a643ab95f8daa46e2a4af8a6d4c1ca20c8937defaf711e"
+      "sha256": "c4cc27e66e96b38042f816794641957d8bda171099cf64179b5052e8dc4bf78a"
     },
     {
       "id": "ledvance",
@@ -473,7 +521,7 @@
       "name": "MEAN WELL",
       "file": "manufacturers_de/mean_well.csv",
       "items": 34,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T03:22:14Z",
       "sha256": "cb9096db5bc7897ac8928c0f9502f740e0e5991ef026e13b1f13d9aa79c06bb6"
     },
     {
