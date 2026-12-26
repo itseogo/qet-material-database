@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:27:33Z",
-  "commit": "c7f1d98",
+  "database_updated": "2026-12-26T16:30:12Z",
+  "commit": "b19af86",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "816817724fb51474c7371a3cec37608439e56a00b0320780fe447797e4e5f41b",
+  "all_sha256": "78f94e009ab7be94cafcf0f1eff18b20fdd8dd8aca4130b81976b614381e2732",
   "manufacturers": [
     {
       "id": "abb",
@@ -131,6 +131,14 @@
       "items": 9,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "5672b4d5de4f7c93a4bf59ca93b7cf23a9fb9ec5dde08da0e3d348cdb6e287d1"
+    },
+    {
+      "id": "buerkert_gmbh_co_kg",
+      "name": "Bürkert GmbH & Co. KG",
+      "file": "manufacturers/buerkert_gmbh_co_kg.csv",
+      "items": 21,
+      "updated": "2026-12-26T16:30:12Z",
+      "sha256": "cc80d8b262dde6cc35a4756cdd98f4b4578f86c1a17139f8ce55ce27f598b08b"
     },
     {
       "id": "chr_mayr_gmbh_co_kg",
@@ -733,6 +741,14 @@
       "sha256": "3587d40723bc108198a48053effc2c95638904404204d834052a794885f689f1"
     },
     {
+      "id": "pfannenberg_gmbh",
+      "name": "Pfannenberg GmbH",
+      "file": "manufacturers/pfannenberg_gmbh.csv",
+      "items": 24,
+      "updated": "2026-12-26T16:30:12Z",
+      "sha256": "9edfa84fe356088aa8609fcf7bd412e4599008acbcb1d82d3e32f2c6c4f0940e"
+    },
+    {
       "id": "philips",
       "name": "Philips",
       "file": "manufacturers/philips.csv",
@@ -761,7 +777,7 @@
       "name": "Pollmann",
       "file": "manufacturers/pollmann.csv",
       "items": 17,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T16:27:40Z",
       "sha256": "9d057df6df1f6f283fd4f06ab0b61bb2fdf7bf829a38888076f04809af2e8c01"
     },
     {
@@ -937,7 +953,7 @@
       "name": "TCS TürControlSysteme AG",
       "file": "manufacturers/tcs_tuercontrolsysteme_ag.csv",
       "items": 18,
-      "updated": "2026-12-26T16:27:33Z",
+      "updated": "2026-12-26T16:27:40Z",
       "sha256": "36ef004ab28a7de82c4280d07e0a393e69484e6fc163f34c36aff536c3756398"
     },
     {

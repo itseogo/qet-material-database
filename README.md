@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,838 items, English default):**
+> **Direct download – complete database (all 8,883 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (142 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (144 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -65,9 +65,10 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 
 ### Included Categories & Manufacturers
 
-#### `data-english/General/` (141 items)
+#### `data-english/General/` (156 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
+| **Bürkert GmbH & Co. KG** | [`Buerkert_all.csv`](data-english/General/Buerkert/Buerkert_all.csv) | `Magnetventile_6013_6213` (15: Type 6013 direct-acting & Type 6213 EV diaphragm 2/2-way solenoid valves 24 V DC) |
 | **ekey biometric systems** | [`ekey_all.csv`](data-english/General/ekey/ekey_all.csv) | `ekey_Fingerprint_Zutrittskontrolle` (9: ekey dLine, xLine & sLine fingerprint scanners & REG/dLine controllers) |
 | **FRITZ!** | [`FRITZ_all.csv`](data-english/General/FRITZ/FRITZ_all.csv) | `FRITZ_Box_Router` (FRITZ!Box 7690, 5690 Pro, 5590 Fiber, 6690 Cable, 7590 AX, 7530 AX, 4050, 6860 5G, 4690 – Wi-Fi 6/7, DSL/fibre/cable/5G), `FRITZ_Repeater` (Repeater 1200 AX, 6000, 3000 AX), `FRITZ_Powerline` (Powerline 1240 AX WLAN Set, 1260 WLAN Set), `FRITZ_Smart_Home` (Smart Gateway Zigbee/Matter, Smart Energy 250 power sensor) |
 | **Hager** | [`Hager_all.csv`](data-english/General/Hager/Hager_all.csv) | `Zaehlerplatz_APZ_EnWG14a_Lastmanagement` (APZ/RfZ power supply kits `ZY3N2LS`/`ZY3N1LS`/`ZY5N2LS`, `ZZ45ZP6`/`ZZ45DS500`, § 14a EnWG kits `ZY14AEHZ`/`ZY14A3P`, load management CT sets `ZY1255LM`/`ZY2505LM`/`ZY4005LM`, `XEM470`/`XEM510` & `EC370`) |
@@ -209,7 +210,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Weinzierl** | [`Weinzierl_all.csv`](data-english/KNX/Weinzierl/Weinzierl_all.csv) | `KNX_Weinzierl_Schnittstellen_und_Gateways` (17: IP Interface 731/732/740.2, IP Router 751/752, IP BAOS 777, LineMaster 762/762.1, LineCoupler 650, Modbus 716/886, ENO 626, KNX IO 510/511 & USB 332) |
 | **Zennio** | [`Zennio_all.csv`](data-english/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
 
-#### `data-english/Climate_Control/` (219 items)
+#### `data-english/Climate_Control/` (235 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Bosch** | [`Bosch_all.csv`](data-english/Climate_Control/Bosch/Bosch_all.csv) | `Climate_Split_Klimageraete` (24: Climate 3000i/3200i/5000i/7000i split & multi-split AC indoor & outdoor units) |
@@ -217,18 +218,20 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-english/Climate_Control/Fuhrmeister/Fuhrmeister_all.csv) | `FC-IND_Filterluefter` (Series D FC-IND filter fans 230 V AC / 24 V DC & exhaust filters F112–F325 IP54) |
 | **Helios** | [`Helios_all.csv`](data-english/Climate_Control/Helios/Helios_all.csv) | `Kleinraumventilatoren_MiniVent_M1` (16: MiniVent M1/100, M1/120, M1/150 two-stage small room fans incl. F, N/C, P and black variants, 9/5–4.5/8 W, 90–260 m³/h, IP45), `Kleinraumventilatoren_Wand_Decke_Fenster` (10: GX 225/300, GX EC 150, HR 90 KE/KEZ, HV 200/4 R, HV 250/4 R, HVR 150/2 E/RE, HVR 150/4 E, 30–125 W, 95–1650 m³/h, IP44–IP54), `Rohreinschubventilatoren` (4: REW 90 K, REW 150/2, REW 200/2, REW 200/4), `Aussenwandventilatoren` (4: AV 100/125/150/200), `Deckenventilatoren` (4: DVW 90/140, DVAM 130, DVAW 130), `Heizluefter` (4: STH 3/5/9 T/15 T fan heaters 3–15 kW, 230/400 V AC) |
 | **Maico** | [`Maico_all.csv`](data-english/Climate_Control/Maico/Maico_all.csv) | `Kleinraumventilatoren_ECA_ipro_piano` (29: ECA 100/150 ipro, ECA piano & AKE 100/150 small room fans), `Einbau_und_Aufputzventilatoren_ER` (31: ER 60/100 fan inserts & ER-AP/APB 60/100 surface-mount fans), `Radial_Rohrventilatoren_ERR` (16: ERR AC & EC centrifugal duct fans DN 100–315) |
+| **Pfannenberg GmbH** | [`Pfannenberg_all.csv`](data-english/Climate_Control/Pfannenberg/Pfannenberg_all.csv) | `PF_PFA_Filterluefter` (16: PF 11000–65000 filter fans 230 V AC IP54/IP55 & PFA 10000–40000 exhaust filters) |
 | **Rittal** | [`Rittal_all.csv`](data-english/Climate_Control/Rittal/Rittal_all.csv) | `TopTherm_Filterluefter` (SK 3237.100–3244.100 filter fans & SK 3237.200–3243.200 exhaust filters), `Blue_e_Plus_Kuehlgeraete` (SK 3185–3189 Blue e+ wall-mounted cooling units 1.6–5.5 kW), `TopTherm_und_Blue_e_Kuehlgeraete` (26: Blue e+ S/roof/IT & TopTherm/Blue e wall- and roof-mounted cooling units 0.5–3 kW & VX IT fan module) |
 | **STEGO** | [`STEGO_all.csv`](data-english/Climate_Control/STEGO/STEGO_all.csv) | `FPI_018_Filterluefter` (FPI 018 Filter Fan Plus sizes 1–5 230 V AC & FPI 118 exhaust filters sizes 1–5) |
 
-#### `data-english/Heater/` (39 items)
+#### `data-english/Heater/` (42 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-english/Heater/Fuhrmeister/Fuhrmeister_all.csv) | `FH_Schaltschrankheizungen` (FH-AM0 15–100 W, FH-AT0 touch-safe 25/50 W, FH-AL0 fan heaters 150/300 W) |
+| **Pfannenberg GmbH** | [`Pfannenberg_all.csv`](data-english/Heater/Pfannenberg/Pfannenberg_all.csv) | `FLH_Schaltschrankheizungen` (3: FLH 100 enclosure radiant heaters 100 W AC/DC) |
 | **Rittal** | [`Rittal_all.csv`](data-english/Heater/Rittal/Rittal_all.csv) | `SK_Schaltschrankheizungen` (SK 3105.310–370 10–150 W without fan & SK 3105.380–400 250–800 W with fan) |
 | **STEGO** | [`STEGO_all.csv`](data-english/Heater/STEGO/STEGO_all.csv) | `STEGO_Schaltschrankheizungen` (HG 140 15–150 W, CS 060 / CSF 060 touch-safe 50–150 W, HGL 046 250 W & CR 027 550 W fan heaters) |
 | **Vaillant Deutschland** | [`Vaillant_all.csv`](data-english/Heater/Vaillant/Vaillant_all.csv) | `aroTHERM_uniTOWER_VED_Heiztechnik` (8: aroTHERM plus R290 heat pumps 5–12 kW, uniTOWER plus, sensoCOMFORT VRC 720/3, myVAILLANT connect VR 940f & electronicVED 21 kW) |
 
-#### `data-english/Light/` (235 items)
+#### `data-english/Light/` (240 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **DOTLUX** | [`DOTLUX_all.csv`](data-english/Light/DOTLUX/DOTLUX_all.csv) | `LED_Wand_Deckenleuchten_LUNA` (LUNA / LUNAbasic / LUNAsensor / LUNAexit / LUNApioneer / LUNAsilver Ø260–490 mm 12–36 W IP40–IP64), `LED_Einbauleuchten_Downlights` (CIRCLEvario 20–35 W, CIRCLEmini-flat 6 W, UNISIZE 10–22 W, DISCugr Ø400–1000 mm 40–90 W), `LED_Sanierungsleuchten_QUICK-FIXac` (500–1410 mm 10–24 W 4000 K & meat 2800 K), `LED_Stehleuchte_INFINITY` (100 W 13,600 lm), `LED_Rettungsleuchte_EXIT` (3 W 6000 K IP65 with 4 pictograms) |
@@ -237,6 +240,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **ESYLUX** | [`ESYLUX_all.csv`](data-english/Light/ESYLUX/ESYLUX_all.csv) | `Notleuchten_SLX` (3: SLX 14 LED escape-sign luminaires) |
 | **icotek** | [`icotek_all.csv`](data-english/Light/icotek/icotek_all.csv) | `ALLIOLiGHT_Schrankleuchten` (ALLIO 24 V/230 V & ALU-LINE LED enclosure lights) |
 | **LEDVANCE** | [`LEDVANCE_all.csv`](data-english/Light/LEDVANCE/LEDVANCE_all.csv) | `LED_Feuchtraumleuchten_Damp_Proof` (23: Damp Proof 1200/1500 IP65/IP66 LED damp-proof luminaires), `LED_Panel_und_Fluter` (21: Panel 600 LED ceiling panels & LED floodlights) |
+| **Pfannenberg GmbH** | [`Pfannenberg_all.csv`](data-english/Light/Pfannenberg/Pfannenberg_all.csv) | `PATROL_Signalgeber` (5: PATROL PA 1 electronic sounders 105 dB DC/AC) |
 | **Philips** | [`Philips_all.csv`](data-english/Light/Philips/Philips_all.csv) | `Ledinaire_und_CoreLine_LED_Strahler` (28: Ledinaire & CoreLine Tempo BVP LED floodlights) |
 | **R. STAHL** | [`R_Stahl_all.csv`](data-english/Light/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 Zone 1/21 LED linear luminaires & EXLUX 6009 emergency luminaires), `EXLUX_6402_6050_6036_LED` (EXLUX 6402 Zone 2/22 LED wall/ceiling luminaires, 6036 tubular & 6050 universal LED luminaires) |
 | **Rittal** | [`Rittal_all.csv`](data-english/Light/Rittal/Rittal_all.csv) | `SZ_LED_Systemleuchten` (SZ 2500.100–310 LED system lights 400–1200 lm) |
@@ -246,10 +250,11 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **TRILUX GmbH** | [`TRILUX_all.csv`](data-english/Light/TRILUX/TRILUX_all.csv) | `Oleveon_Arimo_Mirona_LED` (10: Oleveon Fit IP66 damp-proof, Arimo Fit recessed & Mirona Fit IP65 high-bay LED luminaires) |
 | **WERMA Signaltechnik** | [`WERMA_all.csv`](data-english/Light/WERMA/WERMA_all.csv) | `KombiSIGN_eSIGN_Signalsaeulen` (11: KombiSIGN 71/72 LED & buzzer elements, terminal bases, eSIGN signal towers & Midi beacon) |
 
-#### `data-english/Measuring_Instruments/` (210 items)
+#### `data-english/Measuring_Instruments/` (216 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Balluff** | [`Balluff_all.csv`](data-english/Measuring_Instruments/Balluff/Balluff_all.csv) | `Balluff_Induktive_Sensoren` (BES inductive sensors M8/M12/M18, flush & non-flush, Sn 1.5–20 mm, PNP/NPN NO/NC, M8/M12 connector or cable) |
+| **Bürkert GmbH & Co. KG** | [`Buerkert_all.csv`](data-english/Measuring_Instruments/Buerkert/Buerkert_all.csv) | `Durchflussmesser_8025_8030_8045` (6: Type 8025/8030 paddlewheel flow transmitters & sensors, Type 8045 electromagnetic flowmeters) |
 | **Eltako** | [`Eltako_all.csv`](data-english/Measuring_Instruments/Eltako/Eltako_all.csv) | `Eltako_Stromzaehler` (WSZ15D 32/65 A, DSZ15D/DE/DM 80 A, DSZ15WD 5 A, Series 16 WSZ16D/DE/DZ/DZE 63 A, DSZ16D/DE/DZ/DZE 100 A, DSZ16WD 5 A Modbus RTU/S0 & ZGW16WL-IP gateway) |
 | **EMU Electronic** | [`EMU_all.csv`](data-english/Measuring_Instruments/EMU/EMU_all.csv) | `EMU_EMCT_Stromwandler` (EMCT 31 100/250/400/5 A current transformers) |
 | **ifm electronic** | [`ifm_all.csv`](data-english/Measuring_Instruments/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |
@@ -418,7 +423,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.838 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.883 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -434,7 +439,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 142 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 144 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -474,9 +479,10 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 
 ### Enthaltene Kategorien & Hersteller
 
-#### `data-german/Allgemeine/` (141 Artikel)
+#### `data-german/Allgemeine/` (156 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
+| **Bürkert GmbH & Co. KG** | [`Buerkert_all.csv`](data-german/Allgemeine/Buerkert/Buerkert_all.csv) | `Magnetventile_6013_6213` (15: Typ 6013 direktwirkende & Typ 6213 EV Membran-2/2-Wege-Magnetventile 24 V DC) |
 | **ekey biometric systems** | [`ekey_all.csv`](data-german/Allgemeine/ekey/ekey_all.csv) | `ekey_Fingerprint_Zutrittskontrolle` (9: ekey dLine, xLine & sLine Fingerscanner & REG-/dLine-Controller) |
 | **FRITZ!** | [`FRITZ_all.csv`](data-german/Allgemeine/FRITZ/FRITZ_all.csv) | `FRITZ_Box_Router` (FRITZ!Box 7690, 5690 Pro, 5590 Fiber, 6690 Cable, 7590 AX, 7530 AX, 4050, 6860 5G, 4690 – Wi-Fi 6/7, DSL/Glasfaser/Kabel/5G), `FRITZ_Repeater` (Repeater 1200 AX, 6000, 3000 AX), `FRITZ_Powerline` (Powerline 1240 AX WLAN Set, 1260 WLAN Set), `FRITZ_Smart_Home` (Smart Gateway Zigbee/Matter, Smart Energy 250 Stromsensor) |
 | **Hager** | [`Hager_all.csv`](data-german/Allgemeine/Hager/Hager_all.csv) | `Zaehlerplatz_APZ_EnWG14a_Lastmanagement` (APZ/RfZ-Bestückungspakete `ZY3N2LS`/`ZY3N1LS`/`ZY5N2LS`, `ZZ45ZP6`/`ZZ45DS500`, § 14a EnWG-Pakete `ZY14AEHZ`/`ZY14A3P`, Lastmanagement-Wandler-Sets `ZY1255LM`/`ZY2505LM`/`ZY4005LM`, `XEM470`/`XEM510` & `EC370`) |
@@ -641,7 +647,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Weinzierl** | [`Weinzierl_all.csv`](data-german/KNX/Weinzierl/Weinzierl_all.csv) | `KNX_Weinzierl_Schnittstellen_und_Gateways` (17: IP Interface 731/732/740.2, IP Router 751/752, IP BAOS 777, LineMaster 762/762.1, LineCoupler 650, Modbus 716/886, ENO 626, KNX IO 510/511 & USB 332) |
 | **Zennio** | [`Zennio_all.csv`](data-german/KNX/Zennio/Zennio_all.csv) | `KNX_Zennio` (ZPSU640, KIPI SC, MAXinBOX 8/16/24, DIMinBOX DX2/DX4/1-10V, HeatingBOX 2X/6X/8X, RailQUAD 8, Z41 Pro/Z35/Z50) |
 
-#### `data-german/Klimatisierung/` (219 Artikel)
+#### `data-german/Klimatisierung/` (235 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Bosch** | [`Bosch_all.csv`](data-german/Klimatisierung/Bosch/Bosch_all.csv) | `Climate_Split_Klimageraete` (24: Climate 3000i/3200i/5000i/7000i Split- & Multisplit-Klimageräte Innen- & Außeneinheiten) |
@@ -649,18 +655,20 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-german/Klimatisierung/Fuhrmeister/Fuhrmeister_all.csv) | `FC-IND_Filterluefter` (Serie D FC-IND Filterlüfter 230 V AC / 24 V DC & Austrittsfilter F112–F325 IP54) |
 | **Helios** | [`Helios_all.csv`](data-german/Klimatisierung/Helios/Helios_all.csv) | `Kleinraumventilatoren_MiniVent_M1` (16: MiniVent M1/100, M1/120, M1/150 zweistufige Kleinraumventilatoren inkl. F-, N/C-, P- und black-Varianten, 9/5–4,5/8 W, 90–260 m³/h, IP45), `Kleinraumventilatoren_Wand_Decke_Fenster` (10: GX 225/300, GX EC 150, HR 90 KE/KEZ, HV 200/4 R, HV 250/4 R, HVR 150/2 E/RE, HVR 150/4 E, 30–125 W, 95–1650 m³/h, IP44–IP54), `Rohreinschubventilatoren` (4: REW 90 K, REW 150/2, REW 200/2, REW 200/4), `Aussenwandventilatoren` (4: AV 100/125/150/200), `Deckenventilatoren` (4: DVW 90/140, DVAM 130, DVAW 130), `Heizluefter` (4: STH 3/5/9 T/15 T Heizlüfter 3–15 kW, 230/400 V AC) |
 | **Maico** | [`Maico_all.csv`](data-german/Klimatisierung/Maico/Maico_all.csv) | `Kleinraumventilatoren_ECA_ipro_piano` (29: ECA 100/150 ipro, ECA piano & AKE 100/150 Kleinraumventilatoren), `Einbau_und_Aufputzventilatoren_ER` (31: ER 60/100 Ventilatoreinsätze & ER-AP/APB 60/100 Aufputzventilatoren), `Radial_Rohrventilatoren_ERR` (16: ERR AC & EC Radial-Rohrventilatoren DN 100–315) |
+| **Pfannenberg GmbH** | [`Pfannenberg_all.csv`](data-german/Klimatisierung/Pfannenberg/Pfannenberg_all.csv) | `PF_PFA_Filterluefter` (16: PF 11000–65000 Filterlüfter 230 V AC IP54/IP55 & PFA 10000–40000 Austrittsfilter) |
 | **Rittal** | [`Rittal_all.csv`](data-german/Klimatisierung/Rittal/Rittal_all.csv) | `TopTherm_Filterluefter` (SK 3237.100–3244.100 Filterlüfter & SK 3237.200–3243.200 Austrittsfilter), `Blue_e_Plus_Kuehlgeraete` (SK 3185–3189 Blue e+ Wandanbau-Kühlgeräte 1,6–5,5 kW), `TopTherm_und_Blue_e_Kuehlgeraete` (26: Blue e+ S/Dach/IT & TopTherm/Blue e Wand- & Dachaufbau-Kühlgeräte 0,5–3 kW & VX IT Lüftermodul) |
 | **STEGO** | [`STEGO_all.csv`](data-german/Klimatisierung/STEGO/STEGO_all.csv) | `FPI_018_Filterluefter` (FPI 018 Filterlüfter Plus Gr. 1–5 230 V AC & FPI 118 Austrittsfilter Gr. 1–5) |
 
-#### `data-german/Heizung/` (39 Artikel)
+#### `data-german/Heizung/` (42 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-german/Heizung/Fuhrmeister/Fuhrmeister_all.csv) | `FH_Schaltschrankheizungen` (FH-AM0 15–100 W, FH-AT0 mit Berührungsschutz 25/50 W, FH-AL0 Heizgebläse 150/300 W) |
+| **Pfannenberg GmbH** | [`Pfannenberg_all.csv`](data-german/Heizung/Pfannenberg/Pfannenberg_all.csv) | `FLH_Schaltschrankheizungen` (3: FLH 100 Schaltschrankheizungen 100 W AC/DC) |
 | **Rittal** | [`Rittal_all.csv`](data-german/Heizung/Rittal/Rittal_all.csv) | `SK_Schaltschrankheizungen` (SK 3105.310–370 10–150 W ohne Lüfter & SK 3105.380–400 250–800 W mit Lüfter) |
 | **STEGO** | [`STEGO_all.csv`](data-german/Heizung/STEGO/STEGO_all.csv) | `STEGO_Schaltschrankheizungen` (HG 140 15–150 W, CS 060 / CSF 060 berührsicher 50–150 W, HGL 046 250 W & CR 027 550 W Heizgebläse) |
 | **Vaillant Deutschland** | [`Vaillant_all.csv`](data-german/Heizung/Vaillant/Vaillant_all.csv) | `aroTHERM_uniTOWER_VED_Heiztechnik` (8: aroTHERM plus R290 Wärmepumpen 5–12 kW, uniTOWER plus, sensoCOMFORT VRC 720/3, myVAILLANT connect VR 940f & electronicVED 21 kW) |
 
-#### `data-german/Leuchte/` (235 Artikel)
+#### `data-german/Leuchte/` (240 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **DOTLUX** | [`DOTLUX_all.csv`](data-german/Leuchte/DOTLUX/DOTLUX_all.csv) | `LED_Wand_Deckenleuchten_LUNA` (LUNA / LUNAbasic / LUNAsensor / LUNAexit / LUNApioneer / LUNAsilver Ø260–490 mm 12–36 W IP40–IP64), `LED_Einbauleuchten_Downlights` (CIRCLEvario 20–35 W, CIRCLEmini-flat 6 W, UNISIZE 10–22 W, DISCugr Ø400–1000 mm 40–90 W), `LED_Sanierungsleuchten_QUICK-FIXac` (500–1410 mm 10–24 W 4000 K & meat 2800 K), `LED_Stehleuchte_INFINITY` (100 W 13.600 lm), `LED_Rettungsleuchte_EXIT` (3 W 6000 K IP65 mit 4 Piktogrammen) |
@@ -669,6 +677,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **ESYLUX** | [`ESYLUX_all.csv`](data-german/Leuchte/ESYLUX/ESYLUX_all.csv) | `Notleuchten_SLX` (3: SLX 14 LED-Rettungszeichenleuchten) |
 | **icotek** | [`icotek_all.csv`](data-german/Leuchte/icotek/icotek_all.csv) | `ALLIOLiGHT_Schrankleuchten` (ALLIO 24 V/230 V & ALU-LINE LED-Schaltschrankleuchten) |
 | **LEDVANCE** | [`LEDVANCE_all.csv`](data-german/Leuchte/LEDVANCE/LEDVANCE_all.csv) | `LED_Feuchtraumleuchten_Damp_Proof` (23: Damp Proof 1200/1500 IP65/IP66 LED-Feuchtraumleuchten), `LED_Panel_und_Fluter` (21: Panel 600 LED-Deckenpanels & LED-Fluter) |
+| **Pfannenberg GmbH** | [`Pfannenberg_all.csv`](data-german/Leuchte/Pfannenberg/Pfannenberg_all.csv) | `PATROL_Signalgeber` (5: PATROL PA 1 elektronische Schallgeber 105 dB DC/AC) |
 | **Philips** | [`Philips_all.csv`](data-german/Leuchte/Philips/Philips_all.csv) | `Ledinaire_und_CoreLine_LED_Strahler` (28: Ledinaire & CoreLine Tempo BVP LED-Strahler/-Fluter) |
 | **R. STAHL** | [`R_Stahl_all.csv`](data-german/Leuchte/R_Stahl/R_Stahl_all.csv) | `EXLUX_ATEX_LED` (EXLUX 6002 ATEX Zone 1/21 LED-Langfeldleuchten & EXLUX 6009 Notleuchten), `EXLUX_6402_6050_6036_LED` (EXLUX 6402 Zone 2/22 LED-Wand-/Deckenleuchten, 6036 Rohrleuchten & 6050 Universalstrahler) |
 | **Rittal** | [`Rittal_all.csv`](data-german/Leuchte/Rittal/Rittal_all.csv) | `SZ_LED_Systemleuchten` (SZ 2500.100–310 LED-Systemleuchten 400–1200 lm) |
@@ -698,10 +707,11 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Striebel & John** | [`Striebel_und_John_all.csv`](data-german/Mechanik/Striebel_und_John/Striebel_und_John_all.csv) | `TwinLine_ComfortLine_CombiLine` (34: TwinLine Schränke & Zubehör, ComfortLine Einspeise-/Zählerschränke & CombiLine-Module) |
 | **WISKA** | [`WISKA_all.csv`](data-german/Mechanik/WISKA/WISKA_all.csv) | `COMBI_Kabelabzweigkaesten` (COMBI 108–1210 LG Kabelabzweigkästen IP66/IP67) |
 
-#### `data-german/Messgeraete_Pruefeinrichtungen/` (210 Artikel)
+#### `data-german/Messgeraete_Pruefeinrichtungen/` (216 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Balluff** | [`Balluff_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Balluff/Balluff_all.csv) | `Balluff_Induktive_Sensoren` (BES induktive Sensoren M8/M12/M18, bündig & nicht bündig, Sn 1,5–20 mm, PNP/NPN Schließer/Öffner, M8/M12-Steckverbinder oder Kabel) |
+| **Bürkert GmbH & Co. KG** | [`Buerkert_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Buerkert/Buerkert_all.csv) | `Durchflussmesser_8025_8030_8045` (6: Typ 8025/8030 Flügelrad-Durchflussmessgeräte/-sensoren & Typ 8045 magnetisch-induktive Durchflussmesser) |
 | **Eltako** | [`Eltako_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/Eltako/Eltako_all.csv) | `Eltako_Stromzaehler` (WSZ15D 32/65 A, DSZ15D/DE/DM 80 A, DSZ15WD 5 A, Baureihe 16 WSZ16D/DE/DZ/DZE 63 A, DSZ16D/DE/DZ/DZE 100 A, DSZ16WD 5 A Modbus RTU/S0 & ZGW16WL-IP Gateway) |
 | **EMU Electronic** | [`EMU_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/EMU/EMU_all.csv) | `EMU_EMCT_Stromwandler` (EMCT 31 100/250/400/5 A Aufsteck-Stromwandler) |
 | **ifm electronic** | [`ifm_all.csv`](data-german/Messgeraete_Pruefeinrichtungen/ifm/ifm_all.csv) | `ifm_Sensoren_IOLink` (IFS204/IGS204, PN7094/PN2094, TN2511, SM6000/SM8000, LK8122, O5D100, AL1100) |

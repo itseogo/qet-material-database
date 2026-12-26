@@ -128,6 +128,7 @@ FUNCTION_TO_EN: dict[str, str] = {
     "Potentialausgleichsschiene": "Equipotential bonding bar",
     "Sammelschienenklemme": "Busbar terminal clamp",
     "Erdungsschelle": "Earthing clamp",
+    "Magnetventil": "Solenoid valve",
     "Pegelsonde": "Hydrostatic level probe",
     "Radar-Füllstandssensor": "Radar level sensor",
     "Sauerstoffsensor": "Dissolved oxygen sensor",
@@ -1452,6 +1453,16 @@ DESC_REPLACEMENTS: list[tuple[str, str]] = [
     ("Erdungsbandschelle", "earthing pipe clamp"),
     ("zweireihig", "2-row"),
     ("Aufputz", "surface-mount"),
+    ("Hochtemperatur-Magnetventil", "high-temperature solenoid valve"),
+    ("Membran-Magnetventil", "diaphragm solenoid valve"),
+    ("Magnetventil", "solenoid valve"),
+    ("direktwirkend", "direct-acting"),
+    ("zwangsgesteuert", "servo-assisted"),
+    ("Flügelrad-Durchflussmessgerät", "paddlewheel flowmeter"),
+    ("Inline-Flügelrad-Durchflusssensor", "inline paddlewheel flow sensor"),
+    ("Magnetisch-induktiver Durchflussmesser", "electromagnetic flowmeter"),
+    ("Elektronischer Schallgeber", "electronic sounder"),
+    ("Klemmleiste", "terminal strip"),
 ]
 
 # Pre-compile regex patterns for speed and accuracy
