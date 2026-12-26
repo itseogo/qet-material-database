@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T00:48:59Z",
-  "commit": "d8ae06c",
+  "database_updated": "2026-12-26T00:52:17Z",
+  "commit": "973ff67",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "0a28edbd7237e76c34e686f232c4e6e9993cd5ee5efcb818a0132c7631e91d4e",
+  "all_sha256": "0d53bc1914bf6569f9c1458320769e8fe461e49a4f73c0d4051f15449b4496e1",
   "manufacturers": [
     {
       "id": "abb",
@@ -81,7 +81,7 @@
       "name": "Berker",
       "file": "manufacturers_de/berker.csv",
       "items": 41,
-      "updated": "2026-12-26T00:48:59Z",
+      "updated": "2026-12-26T00:49:30Z",
       "sha256": "ed9a43295311219fb33e37dd0441002d47d581f7f2c79acaada8fbfcc11c4287"
     },
     {
@@ -97,7 +97,7 @@
       "name": "Busch-Jaeger",
       "file": "manufacturers_de/busch_jaeger.csv",
       "items": 30,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T00:49:30Z",
       "sha256": "3d145aa494b2e2c9d389eac43ecc1e2edf135d493286ca448bf7f0bb5862fe17"
     },
     {
@@ -205,6 +205,14 @@
       "sha256": "69b29a160cef91d83aa5224319f363737d2ff2189b8eb75f62a256ea71d7b444"
     },
     {
+      "id": "esylux",
+      "name": "ESYLUX",
+      "file": "manufacturers_de/esylux.csv",
+      "items": 32,
+      "updated": "2026-12-26T00:52:17Z",
+      "sha256": "81a28f09aa69b180805288a061dff24e2147ae5f07fe5951275bc4df861d0d8f"
+    },
+    {
       "id": "euchner_gmbh_co_kg",
       "name": "EUCHNER GmbH + Co. KG",
       "file": "manufacturers_de/euchner_gmbh_co_kg.csv",
@@ -273,7 +281,7 @@
       "name": "Gira",
       "file": "manufacturers_de/gira.csv",
       "items": 19,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T00:49:30Z",
       "sha256": "48ecc68408fe2761a88293f70a9560fd72f7ab55d3cc126d480d3cedc8d86bca"
     },
     {
@@ -291,6 +299,14 @@
       "items": 124,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "c14729a64814f7acbb4581b7b2762af06f3280eb63d3cded07e2276e6819d3ee"
+    },
+    {
+      "id": "hans_turck_gmbh_co_kg",
+      "name": "Hans Turck GmbH & Co. KG",
+      "file": "manufacturers_de/hans_turck_gmbh_co_kg.csv",
+      "items": 47,
+      "updated": "2026-12-26T00:52:17Z",
+      "sha256": "e283eced65894dda4a4d9a642f870a642e5c0b9ce05232540b9bd3f3a9858afa"
     },
     {
       "id": "harting",
@@ -413,6 +429,14 @@
       "sha256": "c1b62354b121330444a643ab95f8daa46e2a4af8a6d4c1ca20c8937defaf711e"
     },
     {
+      "id": "ledvance",
+      "name": "LEDVANCE",
+      "file": "manufacturers_de/ledvance.csv",
+      "items": 44,
+      "updated": "2026-12-26T00:52:17Z",
+      "sha256": "665bb24eef5ec66df809f6c4c86a0cab0a50fa7c9d08f561993de00446472cdd"
+    },
+    {
       "id": "legrand",
       "name": "Legrand",
       "file": "manufacturers_de/legrand.csv",
@@ -473,7 +497,7 @@
       "name": "Merten",
       "file": "manufacturers_de/merten.csv",
       "items": 6,
-      "updated": "2026-12-26T00:48:59Z",
+      "updated": "2026-12-26T00:49:30Z",
       "sha256": "2fe3b6a2349eaee0aef022067ff1d3880ef33a9badb6092242e254d1d644aaa5"
     },
     {
@@ -651,6 +675,14 @@
       "items": 38,
       "updated": "2026-12-24T03:47:11Z",
       "sha256": "abd05df0e2e71660e0b2c65a073f40bdadd873bdd7bb5e395ee7cfb3f5430f06"
+    },
+    {
+      "id": "sick_ag",
+      "name": "SICK AG",
+      "file": "manufacturers_de/sick_ag.csv",
+      "items": 43,
+      "updated": "2026-12-26T00:52:17Z",
+      "sha256": "cdb47b1bcbd0d10f2a2d2aa09c56d977ce2ab14eb9740ff75dc91743d22ab07f"
     },
     {
       "id": "siemens",
