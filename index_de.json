@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T04:23:53Z",
-  "commit": "5d58a6b",
+  "database_updated": "2026-12-26T15:32:04Z",
+  "commit": "aa02887",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "075e9528975aa7f2af52671651988ad281aa1cdf9278d11e6b9a6911ce99d2d9",
+  "all_sha256": "d82fbe15895da3fbbe03decaca7e17b5808bb691e44db3d86cddb6c672ba2a1e",
   "manufacturers": [
     {
       "id": "abb",
@@ -469,6 +469,14 @@
       "sha256": "176ac98b5a2914085f63a78deb96b18819f6ce633c5bce61175ba4fd7d99b091"
     },
     {
+      "id": "j_schneider_elektrotechnik",
+      "name": "J. Schneider Elektrotechnik",
+      "file": "manufacturers_de/j_schneider_elektrotechnik.csv",
+      "items": 21,
+      "updated": "2026-12-26T15:32:04Z",
+      "sha256": "d9dec3ede376484d35d2a5d1e8532278864b5fee42a6ae05e5d3256bc7f8542d"
+    },
+    {
       "id": "janitza",
       "name": "Janitza",
       "file": "manufacturers_de/janitza.csv",
@@ -841,7 +849,7 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 1063,
-      "updated": "2026-12-26T04:21:58Z",
+      "updated": "2026-12-26T04:26:19Z",
       "sha256": "1be69e3616ac69cbf5464ce3e6f186d247b4ad4e4cbe0c050b493c4bdeec88f7"
     },
     {

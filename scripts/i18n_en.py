@@ -1289,6 +1289,12 @@ DESC_REPLACEMENTS: list[tuple[str, str]] = [
     ("Reiter", "busbar-mounted"),
     ("rückseitiger", "rear"),
     ("auf", "to"),
+    ("Hutschienen-Schaltnetzteil", "DIN-rail switching power supply"),
+    ("Batterie-Lademodul", "battery charging module"),
+    ("Ultrakondensator", "ultracapacitor"),
+    ("wartungsfrei", "maintenance-free"),
+    ("Batterie", "battery"),
+    ("Eingang", "input"),
 ]
 
 # Pre-compile regex patterns for speed and accuracy
