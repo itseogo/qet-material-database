@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T15:32:11Z",
-  "commit": "0d95d0a",
+  "database_updated": "2026-12-26T15:34:05Z",
+  "commit": "7a5f1a9",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "6fd0642f5fd7db2902167d502814c10a44841a62968401bbf0eb870c9e75d0ad",
+  "all_sha256": "3db5bec2857e5d6df3126733a20ca1f6e2c01bb6f11b71b8939986185416d287",
   "manufacturers": [
     {
       "id": "abb",
@@ -160,9 +160,9 @@
       "id": "dehn",
       "name": "DEHN",
       "file": "manufacturers/dehn.csv",
-      "items": 22,
+      "items": 47,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "8e9c04b3efcf5c6a3075445ac27d35c4d9a74228ea8c95d25c4f6689713b4950"
+      "sha256": "4eb9af36c7c6d1be0ea97f9020cfdeff0f9fa5c5ff677ba7df61d64db27393c4"
     },
     {
       "id": "digitus",
@@ -473,7 +473,7 @@
       "name": "J. Schneider Elektrotechnik",
       "file": "manufacturers/j_schneider_elektrotechnik.csv",
       "items": 30,
-      "updated": "2026-12-26T15:32:11Z",
+      "updated": "2026-12-26T15:34:05Z",
       "sha256": "1bdfecaa0882345688a5b0a9301f1cbcfb5caa27ee7ce635fbc8bb391cde1b6f"
     },
     {
@@ -720,9 +720,9 @@
       "id": "phoenix_contact",
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
-      "items": 191,
+      "items": 220,
       "updated": "2026-12-26T03:56:28Z",
-      "sha256": "aae79f214ff5e846117a5dc1ea6806c7f5e9b175d7d222421cc56e0a089ac237"
+      "sha256": "0b1d4025e184a8c55ce71898b409152f53b5c8f2f7f62c340cc6e72293a3ee39"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -970,7 +970,7 @@
       "file": "manufacturers/vega.csv",
       "items": 13,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "9d2317d7cee346b1bda6379765b62eaed0ebfcfd6ec330689e584c1b8293a6e7"
+      "sha256": "65dfd0780ee59a8649a933e146d2d7fcd69168e5a423da3954e744fc3b02c1e3"
     },
     {
       "id": "victron_energy_b_v",
@@ -994,7 +994,7 @@
       "file": "manufacturers/wago.csv",
       "items": 1165,
       "updated": "2026-12-26T04:23:53Z",
-      "sha256": "0cb33de5d02e3f7850b4e9f998ee4f09da9dd00d8597191ce0e2abadb44286f8"
+      "sha256": "5c0231bfc62287db715502364f0b23f9a916b0dc6fbf7e0f95598d1863343968"
     },
     {
       "id": "walther_werke",

@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T15:32:11Z",
-  "commit": "0d95d0a",
+  "database_updated": "2026-12-26T15:34:05Z",
+  "commit": "7a5f1a9",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "6749ed8c9f661081312fbe48e87422729ab9ac641c2c16fb5c00dfbb8d0ec437",
+  "all_sha256": "a24f8e65ffae629f8cd49b54dd5597b441c968811dc226abcb5bcebca78501c5",
   "manufacturers": [
     {
       "id": "abb",
@@ -160,9 +160,9 @@
       "id": "dehn",
       "name": "DEHN",
       "file": "manufacturers_de/dehn.csv",
-      "items": 22,
+      "items": 47,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "0afec1da62f36c474c6464d0408b303f56e046e5a3d6e0f738e9817fbbce87f3"
+      "sha256": "9e60d4468ec276fb3e1aaf8f548f205f4b0c0ecaacea03072b285507e4c2d6b6"
     },
     {
       "id": "digitus",
@@ -473,7 +473,7 @@
       "name": "J. Schneider Elektrotechnik",
       "file": "manufacturers_de/j_schneider_elektrotechnik.csv",
       "items": 30,
-      "updated": "2026-12-26T15:32:11Z",
+      "updated": "2026-12-26T15:34:05Z",
       "sha256": "6c0b87d718c544548cbedc9d60105df9513c8462d61c175d7785b2286ffe840b"
     },
     {
@@ -720,9 +720,9 @@
       "id": "phoenix_contact",
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
-      "items": 191,
+      "items": 220,
       "updated": "2026-12-26T03:56:28Z",
-      "sha256": "d6a14a61ebb875c3707c020908c09f9012e5e31eef21b17c1f664eb3bb414451"
+      "sha256": "b18445d08972025817e34705f17f67308ebdcf326012f9cd50ac2f8f5a6abecd"
     },
     {
       "id": "pilz_gmbh_co_kg",
