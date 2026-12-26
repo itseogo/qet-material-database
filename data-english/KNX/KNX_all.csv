@@ -256,6 +256,7 @@ Weinzierl 5451 KNX LineCoupler 650.1 secure (TP line coupler);WZ.5451;Weinzierl;
 Weinzierl 5465 KNX Power supply 640 mA with KNX IP Router;WZ.5465;Weinzierl;5465;;;1;pcs;KNX power supply;;;5465;KNX;230 V AC;;;;;;;;;;4260262774651
 Weinzierl 5498 KNX Modbus RTU Gateway 886.1 secure;WZ.5498;Weinzierl;5498;;;1;pcs;KNX gateway;;;5498;KNX;30 V DC (KNX);;;;;;;;;;
 Weinzierl 5537 KNX IP INTERFACE 740.2 Wireless Secure;WZ.5537;Weinzierl;5537;;;1;pcs;KNX IP interface;;;5537;KNX;30 V DC (KNX);;;;;;;;;;
+Weinzierl 5269 KNX ENO 626 secure EnOcean-Gateway Unterputz;WZ.5269;Weinzierl;5269;;;1;pcs;KNX gateway;EnOcean 868 MHz, KNX Secure;;626;KNX;30 V DC (KNX);;;;;;;;;;
 Zennio ZPSU640 KNX Power supply 640mA with Hilfsspannung 4,5 mod. REG;ZEN.ZPSU640;Zennio;ZPSU640;;;1;pcs;KNX power supply;;;ZPSU640;KNX;230V AC;0,64A;;;67;90;79;;;;8411080793874
 Zennio KIPI SC KNX IP-Interface Secure 2 mod. REG;ZEN.ZSYKIPISC;Zennio;ZSYKIPISC;;;1;pcs;KNX IP interface;;;KIPI SC;KNX;30V DC;;;;35;90;60;;;;8411080793881
 Zennio MAXinBOX 8 v4 KNX Multifunktionsaktor 8-way 16A 4,5 mod. REG;ZEN.ZIOMB8V4;Zennio;ZIOMB8V4;;;1;pcs;KNX switch actuator;;;MAXinBOX 8 v4;KNX;230V AC;16A;;;81;90;60;;;;8411080789167

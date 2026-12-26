@@ -418,6 +418,7 @@ FUNCTION_TO_EN: dict[str, str] = {
     "Zubehör Gehäuse": "Enclosure accessory",
     "Thermisches Überlastrelais": "Thermal overload relay",
     "Thermistor-Motorschutzrelais": "Thermistor motor protection relay",
+    "Modbus-Relaismodul": "Modbus relay module",
 }
 
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions

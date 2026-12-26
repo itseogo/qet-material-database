@@ -466,6 +466,7 @@ Systemeinspeisung, DC 24 V;WAGO.750-613;Wago;750-613;;Wago;1;stk;;;;750-613;SPS;
 Vor-/Rückwärtszähler, Eigensicher;WAGO.750-633;Wago;750-633;;Wago;1;stk;;;;750-633;SPS;;;;;24;100;67,8;;;;4050821386926
 Vor-/Rückwärtszähler;WAGO.750-404;Wago;750-404;;Wago;1;stk;;;;750-404;SPS;;;;;12;100;69,8;;;;4045454429737
 Vor-/Rückwärtszähler;WAGO.753-404;Wago;753-404;;Wago;1;stk;;;;753-404;SPS;;;;;12;100;69,8;;;;4045454430061
+WAGO 750-653 Serielle Schnittstelle RS-485 (Modbus RTU);WAGO.750-653;Wago;750-653;;;1;stk;Kommunikationsmodul;RS-485;;750-653;SPS;24 V DC;;;;;;;;;;
 WAGO 2757-1101 Home Relay,1DI/1DO,16 A,weiß;WAGO.2757-1101;Wago;2757-1101;;;1;stk;Schaltaktor;;;2757-1101;SPS;230 V AC;16 A;;;;;;;;;4066966801743
 WAGO 2757-1102 Home Relay,1DI/1DO,16 A,weiß;WAGO.2757-1102;Wago;2757-1102;;;1;stk;Schaltaktor;;;2757-1102;SPS;230 V AC;16 A;;;;;;;;;4066966801682
 WAGO 2757-1105 Home Blind Control,2DI/2DO,3 A,weiß;WAGO.2757-1105;Wago;2757-1105;;;1;stk;Jalousieaktor;;;2757-1105;SPS;230 V AC;3 A;;;;;;;;;4066966801750
@@ -488,6 +489,18 @@ WAGO 750-555 4-Kanal Analogausgangsklemme 4-20mA;WAGO.750-555;Wago;750-555;;;1;s
 WAGO 750-461 2-Kanal Analogeingangsklemme RTD Pt100;WAGO.750-461;Wago;750-461;;;1;stk;SPS Temperaturmodul;;;750-461;SPS;24V DC;;;;12;100;69,8;;;;4045454486679
 WAGO 750-602 Potenzialeinspeiseklemme 24V DC;WAGO.750-602;Wago;750-602;;;1;stk;SPS-Einspeisung;;;750-602;SPS;24V DC;;;;12;100;69,8;;;;4045454393731
 WAGO 750-600 Endklemme Bus-Endmodul;WAGO.750-600;Wago;750-600;;;1;stk;SPS-Zubehör;;;750-600;SPS;24V DC;;;;12;100;69,8;;;;4045454073985
+Waveshare Modbus RTU Relay 8-Kanal RS485 Relaismodul Hutschiene isoliert;WS.17658;Waveshare;17658;;;1;stk;Modbus-Relaismodul;8 Relais 10 A, RS485, galvanisch getrennt;;Modbus RTU Relay 8CH;SPS;5 V DC;;;;;;;;;;
+Waveshare RS485 TO ETH (B) Industrielles RS485 zu Ethernet Modbus-Gateway Hutschiene;WS.20978;Waveshare;20978;;;1;stk;Modbus-Gateway;Modbus TCP/RTU, MQTT, JSON;;RS485 TO ETH (B);SPS;9-24 V DC;;;;;;;;;;
+Waveshare RS485 TO WIFI/ETH Industrielles RS485 zu WLAN/Ethernet Modbus-Gateway Hutschiene;WS.21968;Waveshare;21968;;;1;stk;Modbus-Gateway;WLAN + Ethernet, Modbus TCP/RTU;;RS485 TO WIFI/ETH;SPS;5-36 V DC;;;;;;;;;;
+Waveshare RS485 TO POE ETH (B) Industrielles RS485 zu PoE Ethernet Modbus-Gateway Hutschiene;WS.23273;Waveshare;23273;;;1;stk;Modbus-Gateway;PoE IEEE 802.3af, Modbus TCP/RTU;;RS485 TO POE ETH (B);SPS;PoE / 6-36 V DC;;;;;;;;;;
+Waveshare RS232/485/422 TO POE ETH (B) RS232/485/422 zu PoE Ethernet Modbus-Gateway Hutschiene;WS.23626;Waveshare;23626;;;1;stk;Modbus-Gateway;RS232/485/422, PoE, isoliert;;RS232/485/422 TO POE ETH (B);SPS;PoE / 6-36 V DC;;;;;;;;;;
+Waveshare 2-CH RS485 TO ETH (B) 2-Kanal RS485 zu Ethernet Modbus-Gateway Hutschiene;WS.24962;Waveshare;24962;;;1;stk;Modbus-Gateway;2x RS485, Dual Ethernet, Modbus TCP/RTU;;2-CH RS485 TO ETH (B);SPS;6-45 V DC;;;;;;;;;;
+Waveshare 2-CH RS485 TO POE ETH (B) 2-Kanal RS485 zu PoE Ethernet Modbus-Gateway Hutschiene;WS.24963;Waveshare;24963;;;1;stk;Modbus-Gateway;2x RS485, PoE, Modbus TCP/RTU;;2-CH RS485 TO POE ETH (B);SPS;PoE / 6-45 V DC;;;;;;;;;;
+Waveshare Modbus POE ETH Relay 8-Kanal Modbus TCP/RTU PoE Ethernet Relaismodul Hutschiene;WS.24964;Waveshare;24964;;;1;stk;Modbus-Relaismodul;8 Relais 10 A, PoE, Modbus TCP/RTU;;Modbus POE ETH Relay 8CH;SPS;PoE / 7-36 V DC;;;;;;;;;;
+Waveshare 4-CH RS485 TO ETH (B) 4-Kanal RS485 zu Ethernet Modbus-Gateway Hutschiene;WS.26360;Waveshare;26360;;;1;stk;Modbus-Gateway;4x RS485, Dual Ethernet, Modbus TCP/RTU;;4-CH RS485 TO ETH (B);SPS;6-45 V DC;;;;;;;;;;
+Waveshare 4-CH RS485 TO POE ETH (B) 4-Kanal RS485 zu PoE Ethernet Modbus-Gateway Hutschiene;WS.26361;Waveshare;26361;;;1;stk;Modbus-Gateway;4x RS485, PoE, Modbus TCP/RTU;;4-CH RS485 TO POE ETH (B);SPS;PoE / 6-45 V DC;;;;;;;;;;
+Waveshare Modbus POE ETH Relay (B) 8-Kanal Modbus TCP/RTU PoE Relaismodul mit Digitaleingängen;WS.27876;Waveshare;27876;;;1;stk;Modbus-Relaismodul;8 Relais + 8 DI, PoE, Modbus TCP/RTU;;Modbus POE ETH Relay (B);SPS;PoE / 7-36 V DC;;;;;;;;;;
+Waveshare Modbus POE ETH Relay (C) 8-Kanal Modbus TCP/RTU PoE Dual-Ethernet Relaismodul;WS.30544;Waveshare;30544;;;1;stk;Modbus-Relaismodul;8 Relais, Dual-Ethernet, PoE;;Modbus POE ETH Relay (C);SPS;PoE / 7-36 V DC;;;;;;;;;;
 Weidmüller UC20-WL2000-AC u-control 2000 Web Controller;WDM.1334950000;Weidmüller;1334950000;;;1;stk;SPS CPU;;;UC20-WL2000-AC;SPS;24V DC;;;;52;120;76;;;;4050118138351
 Weidmüller UR20-FBC-PN-IRT-V2 u-remote Feldbuskoppler PROFINET IRT;WDM.2566380000;Weidmüller;2566380000;;;1;stk;Feldbuskoppler;;;UR20-FBC-PN-IRT-V2;SPS;24V DC;;;;52;120;76;;;;4050118576030
 Weidmüller UR20-8DI-P-2W u-remote Digitaleingangsmodul 8x 24V DC;WDM.1315180000;Weidmüller;1315180000;;;1;stk;SPS Eingangsmodul;;;UR20-8DI-P-2W;SPS;24V DC;;;;11.5;120;76;;;;4050118118155
