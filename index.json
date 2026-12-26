@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T03:51:08Z",
-  "commit": "ad9adca",
+  "database_updated": "2026-12-26T03:54:01Z",
+  "commit": "e350964",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "7e2a5a844ba72ff73ea52396cbcfec0a1faac330f3e2e8f9bded5e03abcf71f3",
+  "all_sha256": "11b3fb1b61f3617af0fc9b95d71c55334fea596a870d5a038001da9bcb6d9817",
   "manufacturers": [
     {
       "id": "abb",
@@ -37,6 +37,14 @@
       "sha256": "59291b3d56bedb719c1fb6592260c584ee358acf189ee321ccd92e439245af88"
     },
     {
+      "id": "aeg",
+      "name": "AEG",
+      "file": "manufacturers/aeg.csv",
+      "items": 18,
+      "updated": "2026-12-26T03:54:01Z",
+      "sha256": "9b33091688ca5631670759a156a6effd6f8dfbfbcf0165b8263363ab5cec202c"
+    },
+    {
       "id": "allen_bradley",
       "name": "Allen-Bradley",
       "file": "manufacturers/allen_bradley.csv",
@@ -49,7 +57,7 @@
       "name": "APC",
       "file": "manufacturers/apc.csv",
       "items": 24,
-      "updated": "2026-12-26T03:51:08Z",
+      "updated": "2026-12-26T03:51:31Z",
       "sha256": "dc0575b901f4324c50529e1c77115c86303b92fbdaf53a646ef0ecb3925cc160"
     },
     {
@@ -97,7 +105,7 @@
       "name": "Bosch",
       "file": "manufacturers/bosch.csv",
       "items": 24,
-      "updated": "2026-12-26T03:51:08Z",
+      "updated": "2026-12-26T03:51:31Z",
       "sha256": "da711f579f092e285fb6ea8c91ad9a4e36b5175d6185fc1a4c7980d5ff8bbf5b"
     },
     {
@@ -189,6 +197,14 @@
       "sha256": "f3bfc636c58e8d3c16040c6b2315acd11afa250fdb27c43dbf9366a8995ed48c"
     },
     {
+      "id": "e_t_a",
+      "name": "E-T-A",
+      "file": "manufacturers/e_t_a.csv",
+      "items": 13,
+      "updated": "2026-12-26T03:54:01Z",
+      "sha256": "80f81fe5136d499666b06abb08d2e891f28537143d4dc11ee6c25686b94f6c44"
+    },
+    {
       "id": "e_dold_soehne_gmbh_co_kg",
       "name": "E. Dold & Söhne GmbH & Co. KG",
       "file": "manufacturers/e_dold_soehne_gmbh_co_kg.csv",
@@ -232,9 +248,9 @@
       "id": "eltako",
       "name": "Eltako",
       "file": "manufacturers/eltako.csv",
-      "items": 26,
+      "items": 34,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "ddbb5b32ce9359925d87305f03af4af956f7b6b5353880a2ad393683bf5355fe"
+      "sha256": "b33fb739f6a0d628cc3e15c6292d3028170f7a5fb0081b714e6373bae48284ff"
     },
     {
       "id": "emu_electronic",
@@ -267,6 +283,14 @@
       "items": 32,
       "updated": "2026-12-26T00:53:00Z",
       "sha256": "35e8af91371829474a18181c8f55179cd70aa35081b8e2c2165d3171e55d2c78"
+    },
+    {
+      "id": "eti",
+      "name": "ETI",
+      "file": "manufacturers/eti.csv",
+      "items": 9,
+      "updated": "2026-12-26T03:54:01Z",
+      "sha256": "61b70eb6fc7a2c2337d1a2cd3a81e0b30c170c054e382b066b484e013f12bf69"
     },
     {
       "id": "euchner_gmbh_co_kg",
@@ -349,12 +373,20 @@
       "sha256": "37076329b5d71f4c2487eb731a03147afa6f52ac200a2431ec9172192909f8c8"
     },
     {
+      "id": "goodwe",
+      "name": "GoodWe",
+      "file": "manufacturers/goodwe.csv",
+      "items": 1,
+      "updated": "2026-12-26T03:54:01Z",
+      "sha256": "783ef1b81c0f4d90fab12ac6bd4caddeee76f3fae207b210da873dc161a5701b"
+    },
+    {
       "id": "hager",
       "name": "Hager",
       "file": "manufacturers/hager.csv",
-      "items": 155,
+      "items": 167,
       "updated": "2026-12-26T03:50:12Z",
-      "sha256": "962c794e278cd44a29f61ceddbed5cb569db6b05d82f4079c0280b05621c22dc"
+      "sha256": "7a395858282f06fccf2fa035d27b87c835ac10698f11c63d33b392909022b010"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -585,7 +617,7 @@
       "name": "Mobotix",
       "file": "manufacturers/mobotix.csv",
       "items": 24,
-      "updated": "2026-12-26T03:51:08Z",
+      "updated": "2026-12-26T03:51:31Z",
       "sha256": "de56548a42aefa60f11eb4832ed10dd74351acc1a988cc6331b0fe51a3c4e544"
     },
     {
@@ -656,9 +688,9 @@
       "id": "phoenix_contact",
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
-      "items": 169,
+      "items": 191,
       "updated": "2026-12-26T00:03:20Z",
-      "sha256": "91a32bb1cd23818c8099678aea4c373bd2497fd06e0ef9e06b942ba0a044d993"
+      "sha256": "aae79f214ff5e846117a5dc1ea6806c7f5e9b175d7d222421cc56e0a089ac237"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -713,7 +745,7 @@
       "name": "Ritto",
       "file": "manufacturers/ritto.csv",
       "items": 30,
-      "updated": "2026-12-26T03:51:08Z",
+      "updated": "2026-12-26T03:51:31Z",
       "sha256": "bbc084f8b891aaeed10cb61badf613744d612a004c86d8927957621cdfdf4879"
     },
     {
@@ -777,7 +809,7 @@
       "name": "Siedle",
       "file": "manufacturers/siedle.csv",
       "items": 31,
-      "updated": "2026-12-26T03:51:08Z",
+      "updated": "2026-12-26T03:51:31Z",
       "sha256": "25ca860f4245875ee14070d0d61ccd727e1ee7ae5b955ab609ac885aab940f29"
     },
     {
@@ -819,6 +851,22 @@
       "items": 33,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "c9e251dd1421bd934d280ce099a8e31896d95d397f2ce134f6770b46bfc7a31a"
+    },
+    {
+      "id": "striebel_john",
+      "name": "Striebel & John",
+      "file": "manufacturers/striebel_john.csv",
+      "items": 34,
+      "updated": "2026-12-26T03:54:01Z",
+      "sha256": "e3b811b2c6e155fda43ba57e495eb3bbfb47cc5cee7f4e2b40445366c3e5fc25"
+    },
+    {
+      "id": "sungrow",
+      "name": "Sungrow",
+      "file": "manufacturers/sungrow.csv",
+      "items": 6,
+      "updated": "2026-12-26T03:54:01Z",
+      "sha256": "8fab0c36a5d05375c67e91a4b32566e906227761199d806cf9db7ad832c54f43"
     },
     {
       "id": "telegaertner",
@@ -896,9 +944,9 @@
       "id": "wago",
       "name": "Wago",
       "file": "manufacturers/wago.csv",
-      "items": 1155,
+      "items": 1164,
       "updated": "2026-12-24T02:30:23Z",
-      "sha256": "36d631f0e1de4343ad2005d3233c8dc31933626ff41271abbc8d7f00e737d27c"
+      "sha256": "58473c5c4a3958115ae8e8140b2ca81df3911bffb731e498f0949dac970767b1"
     },
     {
       "id": "walther_werke",
@@ -912,9 +960,9 @@
       "id": "weidmueller",
       "name": "Weidmüller",
       "file": "manufacturers/weidmueller.csv",
-      "items": 117,
+      "items": 141,
       "updated": "2026-12-26T00:03:20Z",
-      "sha256": "ea168b8454c8b020429331f2302d5f17e6c090e42538500768e866542f268cc5"
+      "sha256": "fddf4d61a6d2696b9aec4259bcb96b83a8ffc2e3c6f4032b4cdc4203c655f53c"
     },
     {
       "id": "weinzierl",

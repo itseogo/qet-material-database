@@ -1,0 +1,11 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+ETI EFI-P4 A 40/0.03 Residual current circuit breaker (RCCB) 4-pole 40 A 30 mA Type A 10 kA;ETI.002061512;ETI;002061512;;;1;pcs;RCCB;;;EFI-P4 A 40/0.03;Protection devices;400 V AC;40 A;;;72;;;;;;3838895851417
+ETI EFI-P4 A 63/0.03 Residual current circuit breaker (RCCB) 4-pole 63 A 30 mA Type A 10 kA;ETI.002061513;ETI;002061513;;;1;pcs;RCCB;;;EFI-P4 A 63/0.03;Protection devices;400 V AC;63 A;;;72;;;;;;
+ETI EFI-4 A 63/0.03 Residual current circuit breaker (RCCB) 4-pole 63 A 30 mA Type A 10 kA;ETI.002062544;ETI;002062544;;;1;pcs;RCCB;;;EFI-4 A 63/0.03;Protection devices;400 V AC;63 A;;;72;;;;;;
+ETI ETIMAT 6 1p B10 Miniature circuit breaker 1-pole B 10 A 6 kA;ETI.002111514;ETI;002111514;;;1;pcs;Miniature circuit breaker (MCB);;;ETIMAT 6 1p B10;Protection devices;230 V AC;10 A;;;18;;;;;;
+ETI ETIMAT 6 1p B16 Miniature circuit breaker 1-pole B 16 A 6 kA;ETI.002111516;ETI;002111516;;;1;pcs;Miniature circuit breaker (MCB);;;ETIMAT 6 1p B16;Protection devices;230 V AC;16 A;;;18;;;;;;
+ETI ETIMAT 6 3p B16 Miniature circuit breaker 3-pole B 16 A 6 kA;ETI.002115516;ETI;002115516;;;1;pcs;Miniature circuit breaker (MCB);;;ETIMAT 6 3p B16;Protection devices;400 V AC;16 A;;;54;;;;;;
+ETI ETIMAT 6 1p C16 Miniature circuit breaker 1-pole C 16 A 6 kA;ETI.002141516;ETI;002141516;;;1;pcs;Miniature circuit breaker (MCB);;;ETIMAT 6 1p C16;Protection devices;230 V AC;16 A;;;18;;;;;;
+ETI ETIMAT 6 3p C16 Miniature circuit breaker 3-pole C 16 A 6 kA;ETI.002145516;ETI;002145516;;;1;pcs;Miniature circuit breaker (MCB);;;ETIMAT 6 3p C16;Protection devices;400 V AC;16 A;;;54;;;;;;
+ETI ETIMAT 6 3p C32 Miniature circuit breaker 3-pole C 32 A 6 kA;ETI.002145519;ETI;002145519;;;1;pcs;Miniature circuit breaker (MCB);;;ETIMAT 6 3p C32;Protection devices;400 V AC;32 A;;;54;;;;;;

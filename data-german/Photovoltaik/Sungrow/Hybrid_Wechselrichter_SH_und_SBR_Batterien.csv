@@ -1,0 +1,8 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Sungrow SBR096 Hochvolt-Batteriespeicher 9,6 kWh LFP (3 Module);SGR.SBR096;Sungrow;SBR096;;;1;stk;Batteriespeicher;;;SBR096;Photovoltaik;192 V DC;;;;;;;;;;
+Sungrow SBR128 Hochvolt-Batteriespeicher 12,8 kWh LFP (4 Module);SGR.SBR128;Sungrow;SBR128;;;1;stk;Batteriespeicher;;;SBR128;Photovoltaik;256 V DC;;;;;;;;;;
+Sungrow SBR160 Hochvolt-Batteriespeicher 16,0 kWh LFP (5 Module);SGR.SBR160;Sungrow;SBR160;;;1;stk;Batteriespeicher;;;SBR160;Photovoltaik;320 V DC;;;;;;;;;;
+Sungrow SH10RT Hybrid-Wechselrichter 10 kW 3-phasig;SGR.SH10RT;Sungrow;SH10RT;;;1;stk;Hybrid-Wechselrichter;;;SH10RT;Photovoltaik;400 V AC;;;;;;;;;;
+Sungrow SH6.0RT Hybrid-Wechselrichter 6 kW 3-phasig;SGR.SH6.0RT;Sungrow;SH6.0RT;;;1;stk;Hybrid-Wechselrichter;;;SH6.0RT;Photovoltaik;400 V AC;;;;;;;;;;
+Sungrow SH8.0RT Hybrid-Wechselrichter 8 kW 3-phasig;SGR.SH8.0RT;Sungrow;SH8.0RT;;;1;stk;Hybrid-Wechselrichter;;;SH8.0RT;Photovoltaik;400 V AC;;;;;;;;;;

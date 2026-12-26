@@ -385,6 +385,14 @@ FUNCTION_TO_EN: dict[str, str] = {
     "Split-Klimagerät Inneneinheit": "Split air conditioner indoor unit",
     "Split-Klimagerät Außeneinheit": "Split air conditioner outdoor unit",
     "Zubehör Klimagerät": "Air conditioner accessory",
+    "CombiLine-Modul": "CombiLine module",
+    "Sockel": "Plinth",
+    "Geräteschutzschalter": "Equipment circuit breaker",
+    "DALI-Master": "DALI master",
+    "EnOcean-Gateway": "EnOcean gateway",
+    "Bus-Gateway": "Bus gateway",
+    "Funktaster": "Wireless pushbutton",
+    "Zubehör Relais": "Relay accessory",
 }
 
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions

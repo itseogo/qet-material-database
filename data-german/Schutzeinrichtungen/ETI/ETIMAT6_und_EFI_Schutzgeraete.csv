@@ -1,0 +1,11 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+ETI EFI-P4 A 40/0.03 FI-Schutzschalter 4-polig 40 A 30 mA Typ A 10 kA;ETI.002061512;ETI;002061512;;;1;stk;FI-Schalter;;;EFI-P4 A 40/0.03;Schutzeinrichtungen;400 V AC;40 A;;;72;;;;;;3838895851417
+ETI EFI-P4 A 63/0.03 FI-Schutzschalter 4-polig 63 A 30 mA Typ A 10 kA;ETI.002061513;ETI;002061513;;;1;stk;FI-Schalter;;;EFI-P4 A 63/0.03;Schutzeinrichtungen;400 V AC;63 A;;;72;;;;;;
+ETI EFI-4 A 63/0.03 FI-Schutzschalter 4-polig 63 A 30 mA Typ A 10 kA;ETI.002062544;ETI;002062544;;;1;stk;FI-Schalter;;;EFI-4 A 63/0.03;Schutzeinrichtungen;400 V AC;63 A;;;72;;;;;;
+ETI ETIMAT 6 1p B10 Leitungsschutzschalter 1-polig B 10 A 6 kA;ETI.002111514;ETI;002111514;;;1;stk;LS-Schalter;;;ETIMAT 6 1p B10;Schutzeinrichtungen;230 V AC;10 A;;;18;;;;;;
+ETI ETIMAT 6 1p B16 Leitungsschutzschalter 1-polig B 16 A 6 kA;ETI.002111516;ETI;002111516;;;1;stk;LS-Schalter;;;ETIMAT 6 1p B16;Schutzeinrichtungen;230 V AC;16 A;;;18;;;;;;
+ETI ETIMAT 6 3p B16 Leitungsschutzschalter 3-polig B 16 A 6 kA;ETI.002115516;ETI;002115516;;;1;stk;LS-Schalter;;;ETIMAT 6 3p B16;Schutzeinrichtungen;400 V AC;16 A;;;54;;;;;;
+ETI ETIMAT 6 1p C16 Leitungsschutzschalter 1-polig C 16 A 6 kA;ETI.002141516;ETI;002141516;;;1;stk;LS-Schalter;;;ETIMAT 6 1p C16;Schutzeinrichtungen;230 V AC;16 A;;;18;;;;;;
+ETI ETIMAT 6 3p C16 Leitungsschutzschalter 3-polig C 16 A 6 kA;ETI.002145516;ETI;002145516;;;1;stk;LS-Schalter;;;ETIMAT 6 3p C16;Schutzeinrichtungen;400 V AC;16 A;;;54;;;;;;
+ETI ETIMAT 6 3p C32 Leitungsschutzschalter 3-polig C 32 A 6 kA;ETI.002145519;ETI;002145519;;;1;stk;LS-Schalter;;;ETIMAT 6 3p C32;Schutzeinrichtungen;400 V AC;32 A;;;54;;;;;;
