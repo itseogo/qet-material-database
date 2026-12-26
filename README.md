@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,990 items, English default):**
+> **Direct download – complete database (all 9,020 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (148 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (150 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -310,7 +310,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **SMA** | [`SMA_all.csv`](data-english/Photovoltaics/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 | **Sungrow** | [`Sungrow_all.csv`](data-english/Photovoltaics/Sungrow/Sungrow_all.csv) | `Hybrid_Wechselrichter_SH_und_SBR_Batterien` (6: SH6.0RT/SH8.0RT/SH10RT hybrid inverters & SBR096/SBR128/SBR160 HV LFP batteries) |
 
-#### `data-english/PLC/` (534 items)
+#### `data-english/PLC/` (564 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-english/PLC/Allen_Bradley/Allen_Bradley_all.csv) | `POINT_IO_1734` (12: POINT I/O 1734-AENT, 1734-IB4/IB8S/OB4E/OB8S/IR2/OE2V/OW2/EP24DC/TB modules), `CompactLogix_1769_Micro800_2080` (7: CompactLogix 1769 & Micro800 2080 modules) |
@@ -318,11 +318,12 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Beckhoff** | [`Beckhoff_all.csv`](data-english/PLC/Beckhoff/Beckhoff_all.csv) | `Beckhoff_EtherCAT_IO` (29 items: EtherCAT couplers EK1814/EK1818/EK1828/EK1914, terminals EL1008/EL2008/EL2872/EL2904/EL2911/EL2912/EL4132/EL6021/EL6900/EL6910/EL6930/EL9012/EL9410, EtherCAT boxes EP1008/EP1918/EPP1008/EPP2339) |
 | **Brainboxes** | [`Brainboxes_all.csv`](data-english/PLC/Brainboxes/Brainboxes_all.csv) | `Ethernet_IO_Module` (ED-538 Ethernet to 4 relays & 8 digital inputs + serial gateway, 5–30 V DC) |
 | **Eaton** | [`Eaton_all.csv`](data-english/PLC/Eaton/Eaton_all.csv) | `easyE4_Steuerrelais` (13 items: easyE4 control relays UC/DC/AC-12RC1/12TC1/12RC1P, digital & analog I/O expansions 8RE1/16RE1/8TE1/16TE1/6AE1/4PE1 & SmartWire-DT module EASY-COM-SWD-C1) |
+| **FlexDSL** | [`FlexDSL_all.csv`](data-english/PLC/FlexDSL/FlexDSL_all.csv) | `Orion3_MiniFlex_SHDSL_Modems` (10: MiniFlex 2N-2Eth & Orion3 RAIL2N/RAIL4N SHDSL.bis DIN-rail modems 12/24/48 V DC & 230 V AC) |
 | **Intesis** | [`Intesis_all.csv`](data-english/PLC/Intesis/Intesis_all.csv) | `Intesis_BACnet_Modbus_Gateways` (7: BACnet/Modbus/M-Bus/LG AC protocol converter gateways) |
 | **Moxa** | [`Moxa_all.csv`](data-english/PLC/Moxa/Moxa_all.csv) | `EDS_Switches` (EDS-2005/2008-EL, EDS-G2005/G2008-EL Gigabit, EDS-208A) |
 | **Omron** | [`Omron_all.csv`](data-english/PLC/Omron/Omron_all.csv) | `CJ1W_IO_Module` (CJ1W-ID232 32-channel 24 V DC digital input module) |
 | **Panasonic** | [`Panasonic_all.csv`](data-english/PLC/Panasonic/Panasonic_all.csv) | `FP0H_FP0R_FPXH_FP7_SPS` (17: FP0H/FP0R/FP-XH compact PLCs & FP7 modular CPUs/I/O/PSU), `GT_HMI_Bedienpanels` (5: GT02G/GT05/GT12G/GT32/GT707 touch HMI panels) |
-| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-english/PLC/Phoenix_Contact/Phoenix_Contact_all.csv) | `PLCnext_Axioline_F` (AXC F 2152/3152, AXL F BK PN, DI/DO/AI/AO/RTD), `FL_SWITCH` (FL SWITCH 1005N/1008N/1016N unmanaged & 2005/2008 managed) |
+| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-english/PLC/Phoenix_Contact/Phoenix_Contact_all.csv) | `PLCnext_Axioline_F` (AXC F 2152/3152, AXL F BK PN, DI/DO/AI/AO/RTD), `FL_SWITCH` (FL SWITCH 1005N/1008N/1016N unmanaged & 2005/2008 managed), `SHDSL_Ethernet_Extender` (8: TC EXTENDER 2001/4001/6004, PT-IQ-1S/2S surge plugs & PSI-MODEM-SHDSL ETH/PB/SERIAL) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-english/PLC/Schneider_Electric/Schneider_Electric_all.csv) | `Modicon_M262_TM3_STB` (10 items: Modicon M262 controller `TM262L10MESE8T`, TM3 I/O `TM3DI32K`/`TM3DQ8RG`/`TM3TI4G`, STB I/O kits `STBACI1400K`/`STBACO1225K`/`STBAVO1255K`/`STBDDI3725KC`/`STBDDO3605K`/`STBDDO3705KC`) |
 | **Siemens** | [`Siemens_all.csv`](data-english/PLC/Siemens/Siemens_all.csv) | `LOGO_8` (12/24RCE, 230RCE, DM8, AM2), `SIMATIC_S7-1200` (CPU 1211C–1217C, SM1221/1222/1223/1231/1234, PM 1207), `SIMATIC_S7-1500` (CPU 1511–1515, DI/DQ/AI), `SIMATIC_ET200SP` (IM155-6 PN, DI/DQ/AI, BaseUnits), `SIMATIC_HMI_Basic_Panels` (KTP700 Basic color PN), `SCALANCE_Switches` (XB005/XB008/XC208, CSM 1277), `AS_Interface_3RK1` (AS-i IP67 I/O modules: K60 4I/4O 2 A, K45 4I) |
 | **Trendnet** | [`Trendnet_all.csv`](data-english/PLC/Trendnet/Trendnet_all.csv) | `Industrie_Switches` (TI-G80 unmanaged industrial Gigabit DIN-rail switch, 8x RJ45, IP50, 12–56 V DC) |
@@ -331,6 +332,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](data-english/PLC/Wago/Wago_all.csv) | `WAGO_IO_750_PFC200` (PFC200 750-8212/8210, CC100 751-9301, 750-375 PN, DI/DO/AI/AO/RTD), `Industrial_Switches_852` (852-111/112 ECO, 852-1102 Gigabit, 852-1305 Managed), `Smart_Home_2757_und_750` (9: 2757 Home Relay/Dimmer/Blind Control & 750-940 EnOcean gateway), `Modbus_Gateways_750` (750-653 RS-485 serial interface), `IO_Systeme` (168), `Controller` (32), `Industrial_Switches` (10), `Edge_Devices` (4) |
 | **Waveshare** | [`Waveshare_all.csv`](data-english/PLC/Waveshare/Waveshare_all.csv) | `Modbus_Gateways_und_Relaismodule` (12: RS485/2-CH/4-CH/RS232-485-422 to Ethernet/PoE/Wi-Fi Modbus gateways & Modbus RTU/PoE ETH 8-channel relay modules) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/PLC/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (26 items: UC20-WL2000-AC, UR20 fieldbus couplers PROFINET/CANopen/EtherCAT/EtherNet/IP/Modbus TCP/PROFIBUS DP, DI/DO/DIO/AI/AO/RTD/TC, FSoE safe DI, IO-Link, energy/stepper modules & UR20-PF-I/16AUX-FE/ES) |
+| **Westermo** | [`Westermo_all.csv`](data-english/PLC/Westermo/Westermo_all.csv) | `Wolverine_SHDSL_Extender` (12: Wolverine DDW-120, DDW-142, DDW-242, DDW-225 & DDW-226 industrial SHDSL Ethernet extenders) |
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-english/PLC/Xylem_Flygt/Xylem_Flygt_all.csv) | `Gateways_FPG_CCD_MAS801` (7: FPG 411/412/414 Concertor VFD gateways, CCD 301 gateway/modem, MAS 801 CU/BU/PEM monitoring modules) |
 
 #### `data-english/Voltage_Source_Generator/` (248 items)
@@ -431,7 +433,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.990 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 9.020 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -447,7 +449,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 148 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 150 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -541,7 +543,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **STEGO** | [`STEGO_all.csv`](data-german/Sensorik_Schalter_Taster/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 Öffner, KTS 011 Schließer, ZR 011 Zwillings-Thermostat, ETF 012 elektronischer Hygrotherm) |
 | **Turck** | [`Turck_all.csv`](data-german/Sensorik_Schalter_Taster/Turck/Turck_all.csv) | `Induktive_Sensoren_BI` (23: BI2/BI5 induktive Näherungssensoren M12/M18) |
 
-#### `data-german/SPS/` (534 Artikel)
+#### `data-german/SPS/` (564 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-german/SPS/Allen_Bradley/Allen_Bradley_all.csv) | `POINT_IO_1734` (12: POINT I/O 1734-AENT, 1734-IB4/IB8S/OB4E/OB8S/IR2/OE2V/OW2/EP24DC/TB Module), `CompactLogix_1769_Micro800_2080` (7: CompactLogix 1769 & Micro800 2080 Module) |
@@ -549,11 +551,12 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Beckhoff** | [`Beckhoff_all.csv`](data-german/SPS/Beckhoff/Beckhoff_all.csv) | `Beckhoff_EtherCAT_IO` (29 Artikel: EtherCAT-Koppler EK1814/EK1818/EK1828/EK1914, Klemmen EL1008/EL2008/EL2872/EL2904/EL2911/EL2912/EL4132/EL6021/EL6900/EL6910/EL6930/EL9012/EL9410, EtherCAT-Boxen EP1008/EP1918/EPP1008/EPP2339) |
 | **Brainboxes** | [`Brainboxes_all.csv`](data-german/SPS/Brainboxes/Brainboxes_all.csv) | `Ethernet_IO_Module` (ED-538 Ethernet auf 4 Relais & 8 digitale Eingänge + Serial Gateway, 5–30 V DC) |
 | **Eaton** | [`Eaton_all.csv`](data-german/SPS/Eaton/Eaton_all.csv) | `easyE4_Steuerrelais` (13 Artikel: easyE4 Steuerrelais UC/DC/AC-12RC1/12TC1/12RC1P, Digital-/Analog-Erweiterungen 8RE1/16RE1/8TE1/16TE1/6AE1/4PE1 & SmartWire-DT Kommunikationsmodul EASY-COM-SWD-C1) |
+| **FlexDSL** | [`FlexDSL_all.csv`](data-german/SPS/FlexDSL/FlexDSL_all.csv) | `Orion3_MiniFlex_SHDSL_Modems` (10: MiniFlex 2N-2Eth & Orion3 RAIL2N/RAIL4N SHDSL.bis Hutschienen-Modems 12/24/48 V DC & 230 V AC) |
 | **Intesis** | [`Intesis_all.csv`](data-german/SPS/Intesis/Intesis_all.csv) | `Intesis_BACnet_Modbus_Gateways` (7: BACnet/Modbus/M-Bus/LG-Klima Protokoll-Gateways) |
 | **Moxa** | [`Moxa_all.csv`](data-german/SPS/Moxa/Moxa_all.csv) | `EDS_Switches` (EDS-2005/2008-EL, EDS-G2005/G2008-EL Gigabit, EDS-208A) |
 | **Omron** | [`Omron_all.csv`](data-german/SPS/Omron/Omron_all.csv) | `CJ1W_IO_Module` (CJ1W-ID232 32-Kanal 24 V DC Digitaleingangsmodul) |
 | **Panasonic** | [`Panasonic_all.csv`](data-german/SPS/Panasonic/Panasonic_all.csv) | `FP0H_FP0R_FPXH_FP7_SPS` (17: FP0H/FP0R/FP-XH Kompakt-SPS & FP7 Modular-CPUs/E/A/Netzteil), `GT_HMI_Bedienpanels` (5: GT02G/GT05/GT12G/GT32/GT707 Touch-HMI-Bedienpanels) |
-| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/SPS/Phoenix_Contact/Phoenix_Contact_all.csv) | `PLCnext_Axioline_F` (AXC F 2152/3152, AXL F BK PN, DI/DO/AI/AO/RTD), `FL_SWITCH` (FL SWITCH 1005N/1008N/1016N Unmanaged & 2005/2008 Managed) |
+| **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/SPS/Phoenix_Contact/Phoenix_Contact_all.csv) | `PLCnext_Axioline_F` (AXC F 2152/3152, AXL F BK PN, DI/DO/AI/AO/RTD), `FL_SWITCH` (FL SWITCH 1005N/1008N/1016N Unmanaged & 2005/2008 Managed), `SHDSL_Ethernet_Extender` (8: TC EXTENDER 2001/4001/6004, PT-IQ-1S/2S Schutzstecker & PSI-MODEM-SHDSL ETH/PB/SERIAL) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-german/SPS/Schneider_Electric/Schneider_Electric_all.csv) | `Modicon_M262_TM3_STB` (10 Artikel: Modicon M262 Steuerung `TM262L10MESE8T`, TM3 E/A `TM3DI32K`/`TM3DQ8RG`/`TM3TI4G`, STB E/A-Kits `STBACI1400K`/`STBACO1225K`/`STBAVO1255K`/`STBDDI3725KC`/`STBDDO3605K`/`STBDDO3705KC`) |
 | **Siemens** | [`Siemens_all.csv`](data-german/SPS/Siemens/Siemens_all.csv) | `LOGO_8` (12/24RCE, 230RCE, DM8, AM2), `SIMATIC_S7-1200` (CPU 1211C–1217C, SM1221/1222/1223/1231/1234, PM 1207), `SIMATIC_S7-1500` (CPU 1511–1515, DI/DQ/AI), `SIMATIC_ET200SP` (IM155-6 PN, DI/DQ/AI, BaseUnits), `SIMATIC_HMI_Basic_Panels` (KTP700 Basic color PN), `SCALANCE_Switches` (XB005/XB008/XC208, CSM 1277), `AS_Interface_3RK1` (AS-i IP67 E/A-Module: K60 4E/4A 2 A, K45 4E) |
 | **Trendnet** | [`Trendnet_all.csv`](data-german/SPS/Trendnet/Trendnet_all.csv) | `Industrie_Switches` (TI-G80 unmanaged Industrial Gigabit DIN-Rail-Switch, 8x RJ45, IP50, 12–56 V DC) |
@@ -562,6 +565,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Wago** | [`Wago_all.csv`](data-german/SPS/Wago/Wago_all.csv) | `WAGO_IO_750_PFC200` (PFC200 750-8212/8210, CC100 751-9301, 750-375 PN, DI/DO/AI/AO/RTD), `Industrial_Switches_852` (852-111/112 ECO, 852-1102 Gigabit, 852-1305 Managed), `Smart_Home_2757_und_750` (9: 2757 Home Relay/Dimmer/Blind Control & 750-940 EnOcean-Gateway), `Modbus_Gateways_750` (750-653 RS-485 Schnittstelle), `IO_Systeme` (168), `Controller` (32), `Industrial_Switches` (10), `Edge_Devices` (4) |
 | **Waveshare** | [`Waveshare_all.csv`](data-german/SPS/Waveshare/Waveshare_all.csv) | `Modbus_Gateways_und_Relaismodule` (12: RS485/2-CH/4-CH/RS232-485-422 auf Ethernet/PoE/WLAN Modbus-Gateways & Modbus RTU/PoE ETH 8-Kanal Relaismodule) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/SPS/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (26 Artikel: UC20-WL2000-AC, UR20 Feldbuskoppler PROFINET/CANopen/EtherCAT/EtherNet/IP/Modbus TCP/PROFIBUS DP, DI/DO/DIO/AI/AO/RTD/TC, FSoE Safe-DI, IO-Link, Energie-/Schrittmotormodule & UR20-PF-I/16AUX-FE/ES) |
+| **Westermo** | [`Westermo_all.csv`](data-german/SPS/Westermo/Westermo_all.csv) | `Wolverine_SHDSL_Extender` (12: Wolverine DDW-120, DDW-142, DDW-242, DDW-225 & DDW-226 industrielle SHDSL Ethernet-Extender) |
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-german/SPS/Xylem_Flygt/Xylem_Flygt_all.csv) | `Gateways_FPG_CCD_MAS801` (7: FPG 411/412/414 Concertor FU-Gateways, CCD 301 Gateway/Modem, MAS 801 CU/BU/PEM Überwachungsmodule) |
 
 #### `data-german/Stecker/` (231 Artikel)

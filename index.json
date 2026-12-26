@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:39:30Z",
-  "commit": "fe93fd0",
+  "database_updated": "2026-12-26T16:42:45Z",
+  "commit": "6a8a42d",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "de343b2a616bc2d75cb13253f410e6d0856e384a1c1dd1373d56d0e59684ac20",
+  "all_sha256": "295655289b868f5508aed6a2be90aa9bc7774e04550d01240890202b491f6cb4",
   "manufacturers": [
     {
       "id": "abb",
@@ -153,7 +153,7 @@
       "name": "CobiNet GmbH",
       "file": "manufacturers/cobinet_gmbh.csv",
       "items": 22,
-      "updated": "2026-12-26T16:39:30Z",
+      "updated": "2026-12-26T16:39:36Z",
       "sha256": "056a9f0f757ead370d4c16e240ba7d63b2b616f4ade66aca2839ab330e5b3b00"
     },
     {
@@ -355,6 +355,14 @@
       "items": 27,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "c9eff802e0138f59de4c898d414d18bcd3da49c0f51d82c97f1a945b450d4c51"
+    },
+    {
+      "id": "flexdsl",
+      "name": "FlexDSL",
+      "file": "manufacturers/flexdsl.csv",
+      "items": 10,
+      "updated": "2026-12-26T16:42:45Z",
+      "sha256": "a7ed9d3b998ad4fe9b964ff2af950d73c2aec90a0332f9e17d0b51c52d6a3050"
     },
     {
       "id": "fritz_gmbh",
@@ -784,9 +792,9 @@
       "id": "phoenix_contact",
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
-      "items": 220,
+      "items": 228,
       "updated": "2026-12-26T15:36:53Z",
-      "sha256": "0b1d4025e184a8c55ce71898b409152f53b5c8f2f7f62c340cc6e72293a3ee39"
+      "sha256": "9bb34918050c65ab1e778e8d7a18fda28477479add585f707a2f6d039b5a2ce4"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -1131,6 +1139,14 @@
       "items": 11,
       "updated": "2026-12-26T16:23:51Z",
       "sha256": "3311d00067e82516c0ae0b90f7d43542f280807eff26a1e1a30595d4eeb12253"
+    },
+    {
+      "id": "westermo",
+      "name": "Westermo",
+      "file": "manufacturers/westermo.csv",
+      "items": 12,
+      "updated": "2026-12-26T16:42:45Z",
+      "sha256": "a6e14b86a696e41087e2e600fbdd05ca54c52f239f122083fa2077e2d3345e50"
     },
     {
       "id": "wieland_electric_gmbh",
