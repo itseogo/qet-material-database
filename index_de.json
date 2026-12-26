@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:54:34Z",
-  "commit": "dec4afd",
+  "database_updated": "2026-12-26T16:56:43Z",
+  "commit": "d3de3d8",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "6f8ccdac9d4ec51cf11153cab9d933a9c7a77364d45cb7bc669631fb77051e71",
+  "all_sha256": "e8a8d684e1f5f136701462d6a1c3cc762f76dc9a4dd46792dcb10c01ec53db56",
   "manufacturers": [
     {
       "id": "abb",
@@ -424,9 +424,9 @@
       "id": "hager",
       "name": "Hager",
       "file": "manufacturers_de/hager.csv",
-      "items": 270,
-      "updated": "2026-12-26T16:54:34Z",
-      "sha256": "ca1f638de116d5d3dbfbe34e44fa44912849edc1cd897178fe15dda3e1e48de0"
+      "items": 300,
+      "updated": "2026-12-26T16:56:43Z",
+      "sha256": "8bec471dd91322af9b6757c0ea10ec9a05d1131969a44d0d6d2bc39dc00e890a"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
