@@ -1,5 +1,33 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Bals 1010 1010/Kombi-Wandsteckdose 16A400V6h5pIP44, Kombinierte Wandsteckdose 16A 5p 400V 6h, IP44;BALS.1010;Bals;1010;;;1;stk;Steckdosenkombination;;;1010;Mechanik;400 V AC;16 A;;;;;;;;;4024941010108
+Bals 5401343 5401343/CEE-Steckdosen-Kombination IP54, MODBOX IP54;BALS.5401343;Bals;5401343;;;1;stk;Steckdosenkombination;;;5401343;Mechanik;400 V AC;;;;300;420;200;;;;4024941948616
+Bals 5401453 5401453/CEE-Steckdosen-Kombination IP44, MODBOX IP44;BALS.5401453;Bals;5401453;;;1;stk;Steckdosenkombination;;;5401453;Mechanik;400 V AC;;;;300;420;175;;;;4024941209250
+Bals 5401884 5401884/CEE-Steckdosen-Kombination IP44, MODBOX - MIDI IP44;BALS.5401884;Bals;5401884;;;1;stk;Steckdosenkombination;;;5401884;Mechanik;400 V AC;;;;255;384;148;;;;4024941005456
+Bals 5401892 5401892/CEE-Steckdosen-Kombination IP44, MODBOX - MIDI IP44;BALS.5401892;Bals;5401892;;;1;stk;Steckdosenkombination;;;5401892;Mechanik;400 V AC;;;;255;384;135;;;;4024941003582
+Bals 5402775 5402775/CEE-Steckdosen-Kombination IP44, MODBOX - MIDI IP44;BALS.5402775;Bals;5402775;;;1;stk;Steckdosenkombination;;;5402775;Mechanik;400 V AC;;;;255;384;149;;;;4024941979603
+Bals 5403386 MODBOX - MIDI II, Vollgummi-Wandsteckdosen-Kombination MODBOX MIDI II IP54;BALS.5403386;Bals;5403386;;;1;stk;Energieverteiler;;;5403386;Mechanik;230 V AC;;;;305;384;154;;;;4024941396271
+Bals 5403430 5403430/CEE-Steckdosen-Kombination IP54, MODBOX IP54;BALS.5403430;Bals;5403430;;;1;stk;Steckdosenkombination;;;5403430;Mechanik;400 V AC;;;;330;455;200;;;;4024941400213
+Bals 5403432 5403432/CEE-Steckdosen-Kombination IP54, MODBOX IP54;BALS.5403432;Bals;5403432;;;1;stk;Steckdosenkombination;;;5403432;Mechanik;400 V AC;;;;330;455;200;;;;4024941400237
+Bals 5403461 5403461/CEE-Steckdosen-Kombination IP67, Steckdosenkombination MODBOX IP67;BALS.5403461;Bals;5403461;;;1;stk;Steckdosenkombination;;;5403461;Mechanik;400 V AC;;;;330;455;200;;;;4024941401647
+Bals 57092 57092/CEE-Steckdosen-Kombination IP54, UNI - BLOCK, abhängbar IP54;BALS.57092;Bals;57092;;;1;stk;Steckdosenkombination;;;57092;Mechanik;400 V AC;;;;140;140;140;;;;4024941570923
+Bals 89004 89004/CEE-Steckdosen-Kombination IP44, Bals IP44;BALS.89004;Bals;89004;;;1;stk;Steckdosenkombination;;;89004;Mechanik;400 V AC;;;;230;130;145;;;;4024941205375
+Bals 89010 89010/CEE-Steckdosen-Kombination IP44, Bals IP44;BALS.89010;Bals;89010;;;1;stk;Steckdosenkombination;;;89010;Mechanik;400 V AC;;;;;;;;;;4024941847193
+Bals 89013 89013/CEE-Steckdosen-Kombination IP44, Bals IP44;BALS.89013;Bals;89013;;;1;stk;Steckdosenkombination;;;89013;Mechanik;400 V AC;;;;230;260;145;;;;4024941205467
+Bals 89066 89066/CEE-Steckdosen-Kombination IP44, Bals IP44;BALS.89066;Bals;89066;;;1;stk;Steckdosenkombination;;;89066;Mechanik;400 V AC;;;;230;390;145;;;;4024941205993
+Bals 89075 89075/CEE-Steckdosen-Kombination IP44, Bals IP44;BALS.89075;Bals;89075;;;1;stk;Steckdosenkombination;;;89075;Mechanik;400 V AC;;;;;;;;;;4024941206082
+Bals 89076 89076/CEE-Steckdosen-Kombination IP44, Bals - L IP44;BALS.89076;Bals;89076;;;1;stk;Steckdosenkombination;;;89076;Mechanik;400 V AC;;;;;;;;;;4024941206099
+Bals 890764 VARIABOX-L - 890764;BALS.890764;Bals;890764;;;1;stk;Steckdosenkombination;;;890764;Mechanik;230 V AC;;;;;;;;;;4024941853651
+Bals 89077 89077/CEE-Steckdosen-Kombination IP44, Bals IP44;BALS.89077;Bals;89077;;;1;stk;Steckdosenkombination;;;89077;Mechanik;400 V AC;;;;230;390;145;;;;4024941206105
+Bals 89082 89082/CEE-Steckdosen-Kombination IP44, Bals IP44;BALS.89082;Bals;89082;;;1;stk;Steckdosenkombination;;;89082;Mechanik;400 V AC;;;;230;390;145;;;;4024941206150
+Bals 89084 89084/CEE-Steckdosen-Kombination IP44, Bals IP44;BALS.89084;Bals;89084;;;1;stk;Steckdosenkombination;;;89084;Mechanik;400 V AC;;;;230;390;145;;;;4024941206174
+Bals 89101 89101/CEE-Steckdosen-Kombination IP44, Bals IP44;BALS.89101;Bals;89101;;;1;stk;Steckdosenkombination;;;89101;Mechanik;400 V AC;;;;230;520;145;;;;4024941206815
+Bals 89116 89116/CEE-Steckdosen-Kombination IP44, Bals IP44;BALS.89116;Bals;89116;;;1;stk;Steckdosenkombination;;;89116;Mechanik;400 V AC;;;;;;;;;;4024941206488
+Bals 894282 894282/CEE-Steckdosen-Kombination IP44, Steckdosenkombination VARIABOX IP44;BALS.894282;Bals;894282;;;1;stk;Steckdosenkombination;;;894282;Mechanik;400 V AC;;;;230;650;145;;;;4024941858762
+Bals 894918 894918/CEE-Steckdosen-Kombination IP44, Steckdosenkombination VARIABOX IP44;BALS.894918;Bals;894918;;;1;stk;Steckdosenkombination;;;894918;Mechanik;400 V AC;;;;230;390;145;;;;4024941875820
+Bals 899048 VARIABOX-XL, VARIABOX-XL;BALS.899048;Bals;899048;;;1;stk;Steckdosenkombination;;;899048;Mechanik;230 V AC;;;;;;;;;;
+Bals 899049 VARIABOX-XL, VARIABOX-XL;BALS.899049;Bals;899049;;;1;stk;Steckdosenkombination;;;899049;Mechanik;230 V AC;;;;;;;;;;
+Bals 899051 VARIABOX-L, VARIABOX-L;BALS.899051;Bals;899051;;;1;stk;Steckdosenkombination;;;899051;Mechanik;230 V AC;;;;;;;;;;
 SCHUKO-Stecker Vollgummi 16A, 230V, IP44, Schraubanschluss;BALS.7306;Bals;7306;;Bals;1;stk;;;;7306;Stecker;230 V;16 A;;;;;;;;;4024941073066
 SCHUKO-Kupplung Vollgummi 16A, 230V, IP44, Schraubanschluss;BALS.7307;Bals;7307;;Bals;1;stk;;;;7307;Stecker;230 V;16 A;;;;;;;;;
 CEE-Stecker 16A, 5p, 400V, 6h, IP44, Schraubanschluss;BALS.215;Bals;215;;Bals;1;stk;;;;215;Stecker;400 V;16 A;;;;;;;;;4024941345910

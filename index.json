@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T04:05:01Z",
-  "commit": "6bdd6aa",
+  "database_updated": "2026-12-26T04:05:27Z",
+  "commit": "7ca2e84",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "d8b835f21a5f11b531d679e68bc2e7853f2eee42d58aea9673e537a6968f8692",
+  "all_sha256": "b5dcd0b3ba303573ab6c050c44ca7fe2239d98a81c173224a4579d9dce61f473",
   "manufacturers": [
     {
       "id": "abb",
@@ -80,9 +80,9 @@
       "id": "bals",
       "name": "Bals",
       "file": "manufacturers/bals.csv",
-      "items": 11,
+      "items": 39,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "6bbdda851d71b78f65fa311d9084bb17660f2e38a29ff2e8b058e92f67523dc8"
+      "sha256": "d92464ccad44697107e1ff962cf04784c5a643b011bba18ec28c962f0876d37a"
     },
     {
       "id": "beckhoff_automation",
@@ -352,9 +352,9 @@
       "id": "gewiss",
       "name": "GEWISS",
       "file": "manufacturers/gewiss.csv",
-      "items": 122,
+      "items": 142,
       "updated": "2026-12-26T00:41:10Z",
-      "sha256": "26f92c3ceb012e200fe49273c9033696c421de76f1682804f0377fbad08accd8"
+      "sha256": "91b922349e84ec0d11882bca1c0644fbe44c784f54ca5cf653217a20d6be17fe"
     },
     {
       "id": "gira",
@@ -384,9 +384,9 @@
       "id": "hager",
       "name": "Hager",
       "file": "manufacturers/hager.csv",
-      "items": 167,
+      "items": 188,
       "updated": "2026-12-26T03:56:28Z",
-      "sha256": "7a395858282f06fccf2fa035d27b87c835ac10698f11c63d33b392909022b010"
+      "sha256": "f764d4dfa4d94c11f9a10aed2cdb55835789ea44294bf44fb1c5cafda4a396b6"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -584,9 +584,9 @@
       "id": "mennekes",
       "name": "Mennekes",
       "file": "manufacturers/mennekes.csv",
-      "items": 19,
+      "items": 47,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "6dde3296c35518d50b9e43fced0c5e6de7a4b3028ca868ad8054a4ba0b7ab707"
+      "sha256": "c78dc91003570a0a0a7a73eff5764c59e29042f7ee8e52d61afdf8486ac48875"
     },
     {
       "id": "mersen",
@@ -681,7 +681,7 @@
       "name": "Panasonic",
       "file": "manufacturers/panasonic.csv",
       "items": 22,
-      "updated": "2026-12-26T04:05:01Z",
+      "updated": "2026-12-26T04:05:27Z",
       "sha256": "3279b6f80555f66dd368f664aa253effd6e885306fe03785c6de5f23c0fb4b25"
     },
     {

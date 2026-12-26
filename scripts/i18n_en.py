@@ -410,6 +410,10 @@ FUNCTION_TO_EN: dict[str, str] = {
     "speakON-Stecker": "speakON cable connector",
     "speakON-Einbaubuchse": "speakON chassis connector",
     "speakON-Steckverbinder": "speakON connector",
+    "Steckdosenkombination": "Socket outlet combination",
+    "Energieverteiler": "Power distributor",
+    "Multimediaverteiler": "Multimedia distribution board",
+    "Kleinverteiler Hohlwand": "Hollow-wall distribution board",
 }
 
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions
