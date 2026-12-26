@@ -1,0 +1,999 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Phoenix Contact EMD-BL-C-10 – Überwachungsrelais;PHX.2903521;Phoenix Contact;2903521;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-BL-C-10;Relais, Schütze;;;;;;;;;;;4046356747257
+Phoenix Contact CAPAROC PM IOL – Einspeisemodul;PHX.1115670;Phoenix Contact;1115670;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC PM IOL;Relais, Schütze;;;;;;;;;;;4063151040901
+Phoenix Contact CSS 0.55-3/3-EMC – Drehzahlstarter;PHX.1201828;Phoenix Contact;1201828;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.55-3/3-EMC;Relais, Schütze;;;;;;;;;;;4063151266219
+Phoenix Contact CSS 1.5-3/3 – Drehzahlstarter;PHX.1201650;Phoenix Contact;1201650;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 1.5-3/3;Relais, Schütze;;;;;;;;;;;4063151266011
+Phoenix Contact PSR-M-EF2-SDI16-SC – Erweiterungsmodul;PHX.1104888;Phoenix Contact;1104888;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-EF2-SDI16-SC;Relais, Schütze;;;;;;;;;;;4055626973302
+Phoenix Contact PSR-M-B2-SDI8-SDO4-D – Sicherheitsmodul;PHX.1104974;Phoenix Contact;1104974;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-B2-SDI8-SDO4-D;Relais, Schütze;;;;;;;;;;;4055626973258
+Phoenix Contact PSR-M-EF6-SDOR4-SC – Erweiterungsmodul;PHX.1104982;Phoenix Contact;1104982;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-EF6-SDOR4-SC;Relais, Schütze;;;;;;;;;;;4055626971278
+Phoenix Contact ELR H3-IES-PT- 24DC/ – Hybridmotorstarter;PHX.2909557;Phoenix Contact;2909557;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-PT- 24DC/;Relais, Schütze;;;;;;;;;;;4055626406077
+Phoenix Contact EC 1 12DC/2A S-R – Elektronischer Geräteschutzschalter;PHX.3000761;Phoenix Contact;3000761;;;1;stk;Schaltgerät / Relais / Schütz;;;EC 1 12DC/2A S-R;Relais, Schütze;;;;;;;;;;;4046356708555
+Phoenix Contact PLC-BSC-230UC/21HC – Relaissockel;PHX.2967824;Phoenix Contact;2967824;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC-230UC/21HC;Relais, Schütze;;;;;;;;;;;4017918174231
+Phoenix Contact PSR-MC37-3NO-1NC-24D – Sicherheitsrelais;PHX.2702411;Phoenix Contact;2702411;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC37-3NO-1NC-24D;Relais, Schütze;;;;;;;;;;;4055626276960
+Phoenix Contact PLC-OPT- 24DC/230AC/ – Solid-State-Relaismodul;PHX.2904632;Phoenix Contact;2904632;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/230AC/;Relais, Schütze;;;;;;;;;;;4046356867788
+Phoenix Contact PLC-HSC-24DC/220DC/1 – Solid-State-Relais;PHX.2905495;Phoenix Contact;2905495;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-HSC-24DC/220DC/1;Relais, Schütze;;;;;;;;;;;4046356957120
+Phoenix Contact PSR-MM30-2NO-2DO-24D – Sicherheitsschaltgerät;PHX.2702357;Phoenix Contact;2702357;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MM30-2NO-2DO-24D;Relais, Schütze;;;;;;;;;;;4055626133225
+Phoenix Contact CAPAROC CR CON – Metallteil;PHX.1270955;Phoenix Contact;1270955;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC CR CON;Relais, Schütze;;;;;;;;;;;4063151462499
+Phoenix Contact MACX-TR-1T-MUL – MSR-Technik, Zeitrelais;PHX.1096429;Phoenix Contact;1096429;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-TR-1T-MUL;Relais, Schütze;;;;;;;;;;;4055626931791
+Phoenix Contact ST-REL2-KG 24/2 – Relais, Relaisstecker;PHX.2823670;Phoenix Contact;2823670;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL2-KG 24/2;Relais, Schütze;;;;;;;;;;;4017918077501
+Phoenix Contact PLC-RSC- 24DC/ 1IC/A – Relaismodul;PHX.2967604;Phoenix Contact;2967604;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/ 1IC/A;Relais, Schütze;;;;;;;;;;;4017918169794
+Phoenix Contact PLC-RSC- 24DC/21-21A – Relaismodul;PHX.2967125;Phoenix Contact;2967125;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/21-21A;Relais, Schütze;;;;;;;;;;;4017918156428
+Phoenix Contact PLC-RSC-230UC/21-21A – Relaismodul;PHX.2967141;Phoenix Contact;2967141;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-230UC/21-21A;Relais, Schütze;;;;;;;;;;;4017918156510
+Phoenix Contact PLC-OPT- 48DC/ 24DC/ – Solid-State-Relaismodul;PHX.2900365;Phoenix Contact;2900365;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 48DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356506809
+Phoenix Contact PSR-M-B2-SDI8-SDO4-D – Sicherheitsmodul;PHX.1104975;Phoenix Contact;1104975;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-B2-SDI8-SDO4-D;Relais, Schütze;;;;;;;;;;;4055626974750
+Phoenix Contact CBB 08 2X4RC-PT – Potenzialverteiler;PHX.2905240;Phoenix Contact;2905240;;;1;stk;Schaltgerät / Relais / Schütz;;;CBB 08 2X4RC-PT;Relais, Schütze;;;;;;;;;;;4046356934459
+Phoenix Contact DEK-OV- 24DC/ 24DC/ – Solid-State-Relaisklemme;PHX.2964322;Phoenix Contact;2964322;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OV- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918893194
+Phoenix Contact MACX-MR-3V-690 – Überwachungsrelais;PHX.1336410;Phoenix Contact;1336410;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-3V-690;Relais, Schütze;;;;;;;;;;;4063151636289
+Phoenix Contact MACX-MR-PH-690 – Überwachungsrelais;PHX.1336404;Phoenix Contact;1336404;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-PH-690;Relais, Schütze;;;;;;;;;;;4063151636623
+Phoenix Contact MACX-MR-PH-690-PT – Überwachungsrelais;PHX.1336408;Phoenix Contact;1336408;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-PH-690-PT;Relais, Schütze;;;;;;;;;;;4063151636630
+Phoenix Contact MACX-MR-3V-900-PT – Überwachungsrelais;PHX.1336547;Phoenix Contact;1336547;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-3V-900-PT;Relais, Schütze;;;;;;;;;;;4063151636579
+Phoenix Contact PSR-M-B1-SDI8-SDO2-D – Sicherheitsmodul;PHX.1104972;Phoenix Contact;1104972;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-B1-SDI8-SDO2-D;Relais, Schütze;;;;;;;;;;;4055626967592
+Phoenix Contact REL-PR3- 24AC/3X21 – Einzelrelais;PHX.2903703;Phoenix Contact;2903703;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-PR3- 24AC/3X21;Relais, Schütze;;;;;;;;;;;4046356759151
+Phoenix Contact REL-OR3/LDP-24DC/3X2 – Einzelrelais;PHX.2903693;Phoenix Contact;2903693;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-OR3/LDP-24DC/3X2;Relais, Schütze;;;;;;;;;;;4046356759069
+Phoenix Contact TCP 3A – Thermischer Geräteschutzschalter;PHX.712233;Phoenix Contact;712233;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 3A;Relais, Schütze;;;;;;;;;;;4017918848378
+Phoenix Contact TCP 2A – Thermischer Geräteschutzschalter;PHX.712217;Phoenix Contact;712217;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 2A;Relais, Schütze;;;;;;;;;;;4017918848361
+Phoenix Contact TCP 4A – Thermischer Geräteschutzschalter;PHX.712259;Phoenix Contact;712259;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 4A;Relais, Schütze;;;;;;;;;;;4017918848385
+Phoenix Contact PLC-OSC- 5DC/ 24DC/ – Solid-State-Relaismodul;PHX.2980144;Phoenix Contact;2980144;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 5DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918727499
+Phoenix Contact DEK-OE- 5DC/ 24DC/1 – Solid-State-Relaisklemme;PHX.2964555;Phoenix Contact;2964555;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE- 5DC/ 24DC/1;Relais, Schütze;;;;;;;;;;;4017918130992
+Phoenix Contact RIF-0-RPT-12DC/21AU – Relaismodul;PHX.2903369;Phoenix Contact;2903369;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-RPT-12DC/21AU;Relais, Schütze;;;;;;;;;;;4046356732970
+Phoenix Contact MACX-TR-2T-MUL – MSR-Technik, Zeitrelais;PHX.1103345;Phoenix Contact;1103345;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-TR-2T-MUL;Relais, Schütze;;;;;;;;;;;4055626966038
+Phoenix Contact TCP 1A – Thermischer Geräteschutzschalter;PHX.712194;Phoenix Contact;712194;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 1A;Relais, Schütze;;;;;;;;;;;4017918848354
+Phoenix Contact TCP 8A – Thermischer Geräteschutzschalter;PHX.712291;Phoenix Contact;712291;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 8A;Relais, Schütze;;;;;;;;;;;4017918848408
+Phoenix Contact DB 50- 90 GY – Drahtbrücke;PHX.2820929;Phoenix Contact;2820929;;;1;stk;Schaltgerät / Relais / Schütz;;;DB 50- 90 GY;Relais, Schütze;;;;;;;;;;;4017918076900
+Phoenix Contact MP 2 – Kennzeichnungsschildchen;PHX.2833644;Phoenix Contact;2833644;;;1;stk;Schaltgerät / Relais / Schütz;;;MP 2;Relais, Schütze;;;;;;;;;;;4017918933722
+Phoenix Contact EMD-FL-V-300 – Überwachungsrelais;PHX.2866048;Phoenix Contact;2866048;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-FL-V-300;Relais, Schütze;;;;;;;;;;;4017918975012
+Phoenix Contact ST-REL7-HG220/4X21 – Relais, Relaisstecker;PHX.2892465;Phoenix Contact;2892465;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL7-HG220/4X21;Relais, Schütze;;;;;;;;;;;4017918078713
+Phoenix Contact EMG 17-REL/KSR-120/2 – Relaismodul;PHX.2940427;Phoenix Contact;2940427;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-REL/KSR-120/2;Relais, Schütze;;;;;;;;;;;4017918080099
+Phoenix Contact DEK-OE-120AC/ 48DC/1 – Solid-State-Relaisklemme;PHX.2941659;Phoenix Contact;2941659;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE-120AC/ 48DC/1;Relais, Schütze;;;;;;;;;;;4017918080563
+Phoenix Contact REL-MR-110DC/21-21 – Einzelrelais;PHX.2961202;Phoenix Contact;2961202;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-110DC/21-21;Relais, Schütze;;;;;;;;;;;4017918158002
+Phoenix Contact REL-MR- 60DC/21-21 – Einzelrelais;PHX.2961273;Phoenix Contact;2961273;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 60DC/21-21;Relais, Schütze;;;;;;;;;;;4017918164034
+Phoenix Contact PSR-SCP- 24UC/URM/5X – Koppelrelais;PHX.2963747;Phoenix Contact;2963747;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/URM/5X;Relais, Schütze;;;;;;;;;;;4017918482145
+Phoenix Contact PSR-SCP- 24UC/ESA4/2 – Sicherheitsrelais;PHX.2963750;Phoenix Contact;2963750;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/ESA4/2;Relais, Schütze;;;;;;;;;;;4017918823634
+Phoenix Contact PSR-SPP- 24UC/ESA4/3 – Sicherheitsrelais;PHX.2963941;Phoenix Contact;2963941;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/ESA4/3;Relais, Schütze;;;;;;;;;;;4017918904784
+Phoenix Contact DEK-OE-230AC/ 48DC/1 – Solid-State-Relaisklemme;PHX.2964678;Phoenix Contact;2964678;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE-230AC/ 48DC/1;Relais, Schütze;;;;;;;;;;;4017918131067
+Phoenix Contact PLC-RSC- 60DC/21 – Relaismodul;PHX.2966139;Phoenix Contact;2966139;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 60DC/21;Relais, Schütze;;;;;;;;;;;4017918162047
+Phoenix Contact PLC-RSC- 60DC/21AU – Relaismodul;PHX.2966142;Phoenix Contact;2966142;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 60DC/21AU;Relais, Schütze;;;;;;;;;;;4017918162054
+Phoenix Contact PLC-RSC-120UC/21AU – Relaismodul;PHX.2966281;Phoenix Contact;2966281;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-120UC/21AU;Relais, Schütze;;;;;;;;;;;4017918131012
+Phoenix Contact PLC-RSC- 24DC/ 1AU/S – Relaismodul;PHX.2966317;Phoenix Contact;2966317;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/ 1AU/S;Relais, Schütze;;;;;;;;;;;4017918130800
+Phoenix Contact PLC-OSC-120UC/ 48DC/ – Solid-State-Relaismodul;PHX.2966744;Phoenix Contact;2966744;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC-120UC/ 48DC/;Relais, Schütze;;;;;;;;;;;4017918130572
+Phoenix Contact PLC-RSC-120UC/21-21 – Relaismodul;PHX.2967086;Phoenix Contact;2967086;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-120UC/21-21;Relais, Schütze;;;;;;;;;;;4017918156398
+Phoenix Contact PLC-RSC- 60DC/21-21 – Relaismodul;PHX.2967293;Phoenix Contact;2967293;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 60DC/21-21;Relais, Schütze;;;;;;;;;;;4017918164072
+Phoenix Contact PLC-OSC- 60DC/ 48DC/ – Solid-State-Relaismodul;PHX.2967455;Phoenix Contact;2967455;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 60DC/ 48DC/;Relais, Schütze;;;;;;;;;;;4017918165772
+Phoenix Contact OPT-24DC/230AC/ 1 – Miniatur-Solid-State-Relais;PHX.2967950;Phoenix Contact;2967950;;;1;stk;Schaltgerät / Relais / Schütz;;;OPT-24DC/230AC/ 1;Relais, Schütze;;;;;;;;;;;4017918190538
+Phoenix Contact OPT- 5DC/ 48DC/100 – Miniatur-Solid-State-Relais;PHX.2967992;Phoenix Contact;2967992;;;1;stk;Schaltgerät / Relais / Schütz;;;OPT- 5DC/ 48DC/100;Relais, Schütze;;;;;;;;;;;4017918820749
+Phoenix Contact PLC-OSC- 24DC/300DC/ – Solid-State-Relaismodul;PHX.2980678;Phoenix Contact;2980678;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/300DC/;Relais, Schütze;;;;;;;;;;;4046356051415
+Phoenix Contact PSR-SCP- 24DC/ESP4/2 – Sicherheitsrelais;PHX.2981020;Phoenix Contact;2981020;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24DC/ESP4/2;Relais, Schütze;;;;;;;;;;;4017918911065
+Phoenix Contact CAPAROC E4 12-24DC/1 – Elektronischer Geräteschutzschalter;PHX.1115657;Phoenix Contact;1115657;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC E4 12-24DC/1;Relais, Schütze;;;;;;;;;;;4063151040185
+Phoenix Contact PLC-RPT- 24UC/2X21/F – Relaismodul;PHX.2910539;Phoenix Contact;2910539;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/2X21/F;Relais, Schütze;;;;;;;;;;;4055626486062
+Phoenix Contact PSR-MM35-1NO-1DO-24D – Sicherheitsschaltgerät;PHX.1249515;Phoenix Contact;1249515;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MM35-1NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4063151353643
+Phoenix Contact BRIDGE- 2-1M – Brücke;PHX.2901542;Phoenix Contact;2901542;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 2-1M;Relais, Schütze;;;;;;;;;;;4046356610315
+Phoenix Contact BRIDGE- 6-1M – Brücke;PHX.2901649;Phoenix Contact;2901649;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 6-1M;Relais, Schütze;;;;;;;;;;;4046356620420
+Phoenix Contact PLC-OPT-230AC/300DC/ – Solid-State-Relaismodul;PHX.2900389;Phoenix Contact;2900389;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT-230AC/300DC/;Relais, Schütze;;;;;;;;;;;4046356506922
+Phoenix Contact CB TM1 16A F1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800867;Phoenix Contact;2800867;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 16A F1 P;Relais, Schütze;;;;;;;;;;;4046356690195
+Phoenix Contact PSR-SCP- 24DC/FSP2/2 – Koppelrelais;PHX.2986575;Phoenix Contact;2986575;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24DC/FSP2/2;Relais, Schütze;;;;;;;;;;;4046356553322
+Phoenix Contact RIF-0-OPT-24DC/48DC/ – Solid-State-Relaismodul;PHX.2905294;Phoenix Contact;2905294;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-OPT-24DC/48DC/;Relais, Schütze;;;;;;;;;;;4046356945424
+Phoenix Contact RIF-1-RPT-LDP-24DC/1 – Relaismodul;PHX.2903342;Phoenix Contact;2903342;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LDP-24DC/1;Relais, Schütze;;;;;;;;;;;4046356732246
+Phoenix Contact PLC-BPT- 24DC/21 – Relaissockel;PHX.2900445;Phoenix Contact;2900445;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT- 24DC/21;Relais, Schütze;;;;;;;;;;;4046356507592
+Phoenix Contact CB TM1 10A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800854;Phoenix Contact;2800854;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 10A M1 P;Relais, Schütze;;;;;;;;;;;4046356690058
+Phoenix Contact TCP 10/16A – Thermischer Geräteschutzschalter;PHX.1324402;Phoenix Contact;1324402;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 10/16A;Relais, Schütze;;;;;;;;;;;4063151614263
+Phoenix Contact EMG 30-S2/16A – MSR-Technik, Schaltmodul;PHX.2944533;Phoenix Contact;2944533;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 30-S2/16A;Relais, Schütze;;;;;;;;;;;4017918278939
+Phoenix Contact ELR H3-IES-SC-230AC/ – Hybridmotorstarter;PHX.2900568;Phoenix Contact;2900568;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-SC-230AC/;Relais, Schütze;;;;;;;;;;;4046356526142
+Phoenix Contact CB TM1 0.5A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800846;Phoenix Contact;2800846;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 0.5A M1 P;Relais, Schütze;;;;;;;;;;;4046356689977
+Phoenix Contact CB TM1 4A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800850;Phoenix Contact;2800850;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 4A M1 P;Relais, Schütze;;;;;;;;;;;4046356690010
+Phoenix Contact RIF-1-RPT-LV-24AC/2X – Relaismodul;PHX.2903329;Phoenix Contact;2903329;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LV-24AC/2X;Relais, Schütze;;;;;;;;;;;4046356732338
+Phoenix Contact RIF-0-RPT-24DC/21 – Relaismodul;PHX.2903370;Phoenix Contact;2903370;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-RPT-24DC/21;Relais, Schütze;;;;;;;;;;;4046356731942
+Phoenix Contact PLC-OPT-LPE-24DC/48D – Zeitbaustein;PHX.2903173;Phoenix Contact;2903173;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT-LPE-24DC/48D;Relais, Schütze;;;;;;;;;;;4046356727860
+Phoenix Contact PLC-OSC- 24DC/ 24DC/ – Optokoppler;PHX.5603260;Phoenix Contact;5603260;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356686129
+Phoenix Contact PLC-RPT- 60DC/21-21 – Relaismodul;PHX.2900334;Phoenix Contact;2900334;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 60DC/21-21;Relais, Schütze;;;;;;;;;;;4046356509923
+Phoenix Contact ELR H5-I-SC-24DC/500 – Relais, Hybridmotorstarter;PHX.2904678;Phoenix Contact;2904678;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-I-SC-24DC/500;Relais, Schütze;;;;;;;;;;;4046356871792
+Phoenix Contact RIF-2-RPT-LV-120AC/2 – Relaismodul;PHX.2903311;Phoenix Contact;2903311;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-2-RPT-LV-120AC/2;Relais, Schütze;;;;;;;;;;;4046356732512
+Phoenix Contact RIF-2-RPT-LV-24AC/2X – Relaismodul;PHX.2903313;Phoenix Contact;2903313;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-2-RPT-LV-24AC/2X;Relais, Schütze;;;;;;;;;;;4046356732505
+Phoenix Contact RIF-RH-3 – Haltebügel;PHX.2900955;Phoenix Contact;2900955;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RH-3;Relais, Schütze;;;;;;;;;;;4046356733113
+Phoenix Contact CSS 1.5-3/3-EMC – Drehzahlstarter;PHX.1201696;Phoenix Contact;1201696;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 1.5-3/3-EMC;Relais, Schütze;;;;;;;;;;;4063151265625
+Phoenix Contact CB TM1 12A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800855;Phoenix Contact;2800855;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 12A M1 P;Relais, Schütze;;;;;;;;;;;4046356690065
+Phoenix Contact CB TM2 12A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800888;Phoenix Contact;2800888;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 12A M1 P;Relais, Schütze;;;;;;;;;;;4046356690492
+Phoenix Contact RIF-LV-120-230 AC/11 – Steckmodul;PHX.2900944;Phoenix Contact;2900944;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-LV-120-230 AC/11;Relais, Schütze;;;;;;;;;;;4046356733250
+Phoenix Contact EC-E 12A DC24V – Elektronischer Geräteschutzschalter;PHX.903049;Phoenix Contact;903049;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E 12A DC24V;Relais, Schütze;;;;;;;;;;;4046356466950
+Phoenix Contact PSR-MC30-2NO-1DO-24D – Sicherheitsrelais;PHX.2700499;Phoenix Contact;2700499;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC30-2NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356912877
+Phoenix Contact RIF-1-RPT-LV-24AC/1X – Relaismodul;PHX.2903341;Phoenix Contact;2903341;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LV-24AC/1X;Relais, Schütze;;;;;;;;;;;4046356732253
+Phoenix Contact RIF-0-BPT/1 – Relaissockel;PHX.2901873;Phoenix Contact;2901873;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-BPT/1;Relais, Schütze;;;;;;;;;;;4046356733120
+Phoenix Contact PLC-OPT- 24DC/ 24DC/ – Solid-State-Relaismodul;PHX.2900398;Phoenix Contact;2900398;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356506960
+Phoenix Contact PSR-MC40-3NO-1DO-24D – Sicherheitsrelais;PHX.2700570;Phoenix Contact;2700570;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC40-3NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356912532
+Phoenix Contact RIF-1-RPT-LV-120AC/2 – Relaismodul;PHX.2903328;Phoenix Contact;2903328;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LV-120AC/2;Relais, Schütze;;;;;;;;;;;4046356732321
+Phoenix Contact BRIDGE- 9-3M – Brücke;PHX.2901701;Phoenix Contact;2901701;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 9-3M;Relais, Schütze;;;;;;;;;;;4046356624701
+Phoenix Contact EC-E 6A DC24V – Elektronischer Geräteschutzschalter;PHX.903046;Phoenix Contact;903046;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E 6A DC24V;Relais, Schütze;;;;;;;;;;;4046356466929
+Phoenix Contact PLC-RSC-230UC/ 2AU/S – Relaismodul;PHX.2966443;Phoenix Contact;2966443;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-230UC/ 2AU/S;Relais, Schütze;;;;;;;;;;;4017918160128
+Phoenix Contact RIF-LV-48-60 UC – Steckmodul;PHX.2900943;Phoenix Contact;2900943;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-LV-48-60 UC;Relais, Schütze;;;;;;;;;;;4046356733243
+Phoenix Contact PLC-BPT- 24DC/ 1/SEN – Relaissockel;PHX.2900262;Phoenix Contact;2900262;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT- 24DC/ 1/SEN;Relais, Schütze;;;;;;;;;;;4046356512404
+Phoenix Contact BRIDGE- 7-3M – Brücke;PHX.2901698;Phoenix Contact;2901698;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 7-3M;Relais, Schütze;;;;;;;;;;;4046356624633
+Phoenix Contact ELR W3- 24DC/500AC- – Relais, Hybridmotorstarter;PHX.2297109;Phoenix Contact;2297109;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR W3- 24DC/500AC-;Relais, Schütze;;;;;;;;;;;4046356428347
+Phoenix Contact PLC-BSC- 24DC/ 1- 1/ – Relaissockel;PHX.2967057;Phoenix Contact;2967057;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 24DC/ 1- 1/;Relais, Schütze;;;;;;;;;;;4017918156497
+Phoenix Contact ETD-BL-1T-230 – Zeitrelais;PHX.2905813;Phoenix Contact;2905813;;;1;stk;Schaltgerät / Relais / Schütz;;;ETD-BL-1T-230;Relais, Schütze;;;;;;;;;;;4055626003351
+Phoenix Contact RIF-1-RPT-LV-120AC/2 – Relaismodul;PHX.2903332;Phoenix Contact;2903332;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LV-120AC/2;Relais, Schütze;;;;;;;;;;;4046356732291
+Phoenix Contact PLC-OPT- 24DC/ 48DC/ – Solid-State-Relaismodul;PHX.2900378;Phoenix Contact;2900378;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/ 48DC/;Relais, Schütze;;;;;;;;;;;4046356506977
+Phoenix Contact RIF-RH-1 – Haltebügel;PHX.2900953;Phoenix Contact;2900953;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RH-1;Relais, Schütze;;;;;;;;;;;4046356733274
+Phoenix Contact PSR-SPP- 24DC/FSP/2X – Koppelrelais;PHX.2986957;Phoenix Contact;2986957;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24DC/FSP/2X;Relais, Schütze;;;;;;;;;;;4046356520928
+Phoenix Contact EC-E 2A DC24V – Elektronischer Geräteschutzschalter;PHX.903043;Phoenix Contact;903043;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E 2A DC24V;Relais, Schütze;;;;;;;;;;;4046356466899
+Phoenix Contact CB TM1 2A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800848;Phoenix Contact;2800848;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 2A M1 P;Relais, Schütze;;;;;;;;;;;4046356689991
+Phoenix Contact RIF-LV-12-24 UC – Steckmodul;PHX.2900942;Phoenix Contact;2900942;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-LV-12-24 UC;Relais, Schütze;;;;;;;;;;;4046356733229
+Phoenix Contact PSR-PS40-1NO-1DO-24D – Koppelrelais;PHX.2700398;Phoenix Contact;2700398;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PS40-1NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356912884
+Phoenix Contact PLC-RPT- 24DC/21AU – Relaismodul;PHX.2900306;Phoenix Contact;2900306;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/21AU;Relais, Schütze;;;;;;;;;;;4046356507028
+Phoenix Contact PLC-RPT- 24DC/21-21A – Relaismodul;PHX.2900338;Phoenix Contact;2900338;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/21-21A;Relais, Schütze;;;;;;;;;;;4046356507356
+Phoenix Contact EMD-SL-PH-690 – Überwachungsrelais;PHX.2905597;Phoenix Contact;2905597;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-SL-PH-690;Relais, Schütze;;;;;;;;;;;4046356967198
+Phoenix Contact RIF-LDP-12-24 DC – Steckmodul;PHX.2900939;Phoenix Contact;2900939;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-LDP-12-24 DC;Relais, Schütze;;;;;;;;;;;4046356733069
+Phoenix Contact PLC-OPT- 5DC/ 5DC/1 – Solid-State-Relaismodul;PHX.2902971;Phoenix Contact;2902971;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 5DC/ 5DC/1;Relais, Schütze;;;;;;;;;;;4046356702775
+Phoenix Contact PLC-RPT-230UC/21 – Relaismodul;PHX.2900305;Phoenix Contact;2900305;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-230UC/21;Relais, Schütze;;;;;;;;;;;4046356507004
+Phoenix Contact RIF-1-RPT-LDP-24DC/2 – Relaismodul;PHX.2903330;Phoenix Contact;2903330;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LDP-24DC/2;Relais, Schütze;;;;;;;;;;;4046356732314
+Phoenix Contact PLC-RPT- 24UC/21 – Relaismodul;PHX.2900300;Phoenix Contact;2900300;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/21;Relais, Schütze;;;;;;;;;;;4046356509008
+Phoenix Contact PLC-BPT- 24DC/21-21 – Relaissockel;PHX.2900283;Phoenix Contact;2900283;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT- 24DC/21-21;Relais, Schütze;;;;;;;;;;;4046356510165
+Phoenix Contact PLC-OSC-LPE-24DC/48D – Zeitbaustein;PHX.2903171;Phoenix Contact;2903171;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC-LPE-24DC/48D;Relais, Schütze;;;;;;;;;;;4046356727853
+Phoenix Contact RIF-RH-2 – Haltebügel;PHX.2900954;Phoenix Contact;2900954;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RH-2;Relais, Schütze;;;;;;;;;;;4046356733267
+Phoenix Contact PSR-MS30-1NO-24DC-SC – Sicherheitsrelais;PHX.2904952;Phoenix Contact;2904952;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MS30-1NO-24DC-SC;Relais, Schütze;;;;;;;;;;;4046356905008
+Phoenix Contact PLC-BSC-120UC/21 – Relaissockel;PHX.2966032;Phoenix Contact;2966032;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC-120UC/21;Relais, Schütze;;;;;;;;;;;4017918130770
+Phoenix Contact PSR-MS25-1NO-1DO-24D – Sicherheitsrelais;PHX.2904951;Phoenix Contact;2904951;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MS25-1NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356904995
+Phoenix Contact PSR-MS40-1NO-1DO-24D – Sicherheitsrelais;PHX.2904954;Phoenix Contact;2904954;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MS40-1NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356905039
+Phoenix Contact RIF-2-BPT/4X21 – Relaissockel;PHX.2900934;Phoenix Contact;2900934;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-2-BPT/4X21;Relais, Schütze;;;;;;;;;;;4046356733175
+Phoenix Contact RIF-RC-120-230 UC – Steckmodul;PHX.2900951;Phoenix Contact;2900951;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RC-120-230 UC;Relais, Schütze;;;;;;;;;;;4046356733281
+Phoenix Contact PSR-SPP- 24DC/FSP/1X – Koppelrelais;PHX.2981981;Phoenix Contact;2981981;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24DC/FSP/1X;Relais, Schütze;;;;;;;;;;;4046356448345
+Phoenix Contact REL-IR4/L-120AC/4X21 – Einzelrelais;PHX.2903684;Phoenix Contact;2903684;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR4/L-120AC/4X21;Relais, Schütze;;;;;;;;;;;4046356758970
+Phoenix Contact CB TM1 6A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800852;Phoenix Contact;2800852;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 6A M1 P;Relais, Schütze;;;;;;;;;;;4046356690034
+Phoenix Contact RIF-T3-24UC – Zeitbaustein;PHX.2902647;Phoenix Contact;2902647;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-T3-24UC;Relais, Schütze;;;;;;;;;;;4046356668880
+Phoenix Contact PSR-PS21-1NO-1NC-24D – Koppelrelais;PHX.2700357;Phoenix Contact;2700357;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PS21-1NO-1NC-24D;Relais, Schütze;;;;;;;;;;;4046356912907
+Phoenix Contact RIF-1-RPT-LV-24AC/2X – Relaismodul;PHX.2903333;Phoenix Contact;2903333;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LV-24AC/2X;Relais, Schütze;;;;;;;;;;;4046356732284
+Phoenix Contact CB RC BRIDGE – Brücke;PHX.2801616;Phoenix Contact;2801616;;;1;stk;Schaltgerät / Relais / Schütz;;;CB RC BRIDGE;Relais, Schütze;;;;;;;;;;;4046356894821
+Phoenix Contact CB TM1 10A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800843;Phoenix Contact;2800843;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 10A SFB P;Relais, Schütze;;;;;;;;;;;4046356689946
+Phoenix Contact ELR H3-I-SC- 24DC/50 – Hybridmotorstarter;PHX.2900545;Phoenix Contact;2900545;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-I-SC- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356527705
+Phoenix Contact CBB 04 2X2RC-PT – Potenzialverteiler;PHX.2905238;Phoenix Contact;2905238;;;1;stk;Schaltgerät / Relais / Schütz;;;CBB 04 2X2RC-PT;Relais, Schütze;;;;;;;;;;;4046356935388
+Phoenix Contact REL-IR4/L- 24AC/4X21 – Einzelrelais;PHX.2903683;Phoenix Contact;2903683;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR4/L- 24AC/4X21;Relais, Schütze;;;;;;;;;;;4046356758963
+Phoenix Contact PLC-BSC- 24DC/21/SO4 – Relaissockel;PHX.2980458;Phoenix Contact;2980458;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 24DC/21/SO4;Relais, Schütze;;;;;;;;;;;4017918930219
+Phoenix Contact PSR-SCP-230AC/ESAM2/ – Sicherheitsrelais;PHX.2901430;Phoenix Contact;2901430;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP-230AC/ESAM2/;Relais, Schütze;;;;;;;;;;;4046356592185
+Phoenix Contact RIF-1-RPT-LV-230AC/2 – Relaismodul;PHX.2903327;Phoenix Contact;2903327;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LV-230AC/2;Relais, Schütze;;;;;;;;;;;4046356732239
+Phoenix Contact RIF-1-RPT-LV-230AC/1 – Relaismodul;PHX.2903339;Phoenix Contact;2903339;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LV-230AC/1;Relais, Schütze;;;;;;;;;;;4046356732758
+Phoenix Contact PSR-PS20-1NO-1NC-24D – Koppelrelais;PHX.2700356;Phoenix Contact;2700356;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PS20-1NO-1NC-24D;Relais, Schütze;;;;;;;;;;;4046356912891
+Phoenix Contact RIF-1-RPT-LV-120AC/1 – Relaismodul;PHX.2903340;Phoenix Contact;2903340;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LV-120AC/1;Relais, Schütze;;;;;;;;;;;4046356732260
+Phoenix Contact CB TM1 6A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800841;Phoenix Contact;2800841;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 6A SFB P;Relais, Schütze;;;;;;;;;;;4046356689922
+Phoenix Contact PLC-RPT- 24UC/21-21 – Relaismodul;PHX.2900332;Phoenix Contact;2900332;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/21-21;Relais, Schütze;;;;;;;;;;;4046356509909
+Phoenix Contact ELR H5-IES-PT/500AC- – Hybridmotorstarter;PHX.2908670;Phoenix Contact;2908670;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-PT/500AC-;Relais, Schütze;;;;;;;;;;;4055626321257
+Phoenix Contact EMD-BL-3V-400 – Überwachungsrelais;PHX.2903525;Phoenix Contact;2903525;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-BL-3V-400;Relais, Schütze;;;;;;;;;;;4046356747219
+Phoenix Contact PLC-RPT-12DC/21/EX – Relaismodul;PHX.2909527;Phoenix Contact;2909527;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-12DC/21/EX;Relais, Schütze;;;;;;;;;;;4055626363646
+Phoenix Contact ST-OE3-60DC/ 48DC/10 – Solid-State-Relais;PHX.2911045;Phoenix Contact;2911045;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-OE3-60DC/ 48DC/10;Relais, Schütze;;;;;;;;;;;
+Phoenix Contact PSR-SPP-230AC/ESAM2/ – Sicherheitsrelais;PHX.2901431;Phoenix Contact;2901431;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP-230AC/ESAM2/;Relais, Schütze;;;;;;;;;;;4046356592178
+Phoenix Contact REL-PR1-110DC/1/MB – Einzelrelais;PHX.2908044;Phoenix Contact;2908044;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-PR1-110DC/1/MB;Relais, Schütze;;;;;;;;;;;4055626266770
+Phoenix Contact REL-PR1-220DC/1/MB – Einzelrelais;PHX.2908046;Phoenix Contact;2908046;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-PR1-220DC/1/MB;Relais, Schütze;;;;;;;;;;;4055626266909
+Phoenix Contact RIF-LDM-12-24 DC – Steckmodul;PHX.2907057;Phoenix Contact;2907057;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-LDM-12-24 DC;Relais, Schütze;;;;;;;;;;;4055626181172
+Phoenix Contact REL-OR3/LDP-220DC/3X – Einzelrelais;PHX.2907027;Phoenix Contact;2907027;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-OR3/LDP-220DC/3X;Relais, Schütze;;;;;;;;;;;4055626159959
+Phoenix Contact REL-PR1-24DC/1/MB – Einzelrelais;PHX.2908040;Phoenix Contact;2908040;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-PR1-24DC/1/MB;Relais, Schütze;;;;;;;;;;;4055626266473
+Phoenix Contact REL-PR1-230AC/1/MB – Einzelrelais;PHX.2908047;Phoenix Contact;2908047;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-PR1-230AC/1/MB;Relais, Schütze;;;;;;;;;;;4055626266916
+Phoenix Contact EC 1 12DC/3A S-R – Elektronischer Geräteschutzschalter;PHX.3000762;Phoenix Contact;3000762;;;1;stk;Schaltgerät / Relais / Schütz;;;EC 1 12DC/3A S-R;Relais, Schütze;;;;;;;;;;;4046356708579
+Phoenix Contact EC 1 12DC/4A S-R – Elektronischer Geräteschutzschalter;PHX.3000763;Phoenix Contact;3000763;;;1;stk;Schaltgerät / Relais / Schütz;;;EC 1 12DC/4A S-R;Relais, Schütze;;;;;;;;;;;4046356708593
+Phoenix Contact RIF-LDP-48-60 DC – Steckmodul;PHX.2900940;Phoenix Contact;2900940;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-LDP-48-60 DC;Relais, Schütze;;;;;;;;;;;4046356733205
+Phoenix Contact PLC-HSC-24DC/230AC/1 – Solid-State-Relais;PHX.2905214;Phoenix Contact;2905214;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-HSC-24DC/230AC/1;Relais, Schütze;;;;;;;;;;;4046356927567
+Phoenix Contact PLC-RPT- 60DC/21 – Relaismodul;PHX.2900303;Phoenix Contact;2900303;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 60DC/21;Relais, Schütze;;;;;;;;;;;4046356507158
+Phoenix Contact MACX-MR-PTC – MSR-Technik, Überwachungsrelais;PHX.1336523;Phoenix Contact;1336523;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-PTC;Relais, Schütze;;;;;;;;;;;4063151637118
+Phoenix Contact REL-MR- 24DC/21/MS – Einzelrelais;PHX.2909642;Phoenix Contact;2909642;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24DC/21/MS;Relais, Schütze;;;;;;;;;;;4055626377674
+Phoenix Contact PTCB E1 24DC/1-8A NO – Elektronischer Geräteschutzschalter;PHX.1388391;Phoenix Contact;1388391;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/1-8A NO;Relais, Schütze;;;;;;;;;;;4063151766757
+Phoenix Contact PSR-CT-C-SEN-1-8 – Sicherheitsschalter Sensor;PHX.2702972;Phoenix Contact;2702972;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-CT-C-SEN-1-8;Relais, Schütze;;;;;;;;;;;4055626446899
+Phoenix Contact BRIDGE- 3-1M – Brücke;PHX.2901655;Phoenix Contact;2901655;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 3-1M;Relais, Schütze;;;;;;;;;;;4046356622776
+Phoenix Contact RIF-1-RPT-LDP-24DC/1 – Relaismodul;PHX.2905289;Phoenix Contact;2905289;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LDP-24DC/1;Relais, Schütze;;;;;;;;;;;4046356945448
+Phoenix Contact PSR-MS35-1NO-24DC-SC – Sicherheitsrelais;PHX.2904953;Phoenix Contact;2904953;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MS35-1NO-24DC-SC;Relais, Schütze;;;;;;;;;;;4046356905015
+Phoenix Contact ELR H5-IES-PT- 24DC/ – Hybridmotorstarter;PHX.2903902;Phoenix Contact;2903902;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-PT- 24DC/;Relais, Schütze;;;;;;;;;;;4046356770552
+Phoenix Contact ELR H5-IES-PT- 24DC/ – Hybridmotorstarter;PHX.2903906;Phoenix Contact;2903906;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-PT- 24DC/;Relais, Schütze;;;;;;;;;;;4046356771290
+Phoenix Contact PLC-RPT- 48DC/21 – Relaismodul;PHX.2900301;Phoenix Contact;2900301;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 48DC/21;Relais, Schütze;;;;;;;;;;;4046356507141
+Phoenix Contact ELR H5-IES-PT- 24DC/ – Hybridmotorstarter;PHX.2903904;Phoenix Contact;2903904;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-PT- 24DC/;Relais, Schütze;;;;;;;;;;;4046356771276
+Phoenix Contact PLC-RPT-230UC/21-21A – Relaismodul;PHX.2900345;Phoenix Contact;2900345;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-230UC/21-21A;Relais, Schütze;;;;;;;;;;;4046356507547
+Phoenix Contact PLC-OPT- 5DC/ 24DC/ – Solid-State-Relaismodul;PHX.2900375;Phoenix Contact;2900375;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 5DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356506861
+Phoenix Contact PLC-BPT-230UC/21-21 – Relaissockel;PHX.2900288;Phoenix Contact;2900288;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT-230UC/21-21;Relais, Schütze;;;;;;;;;;;4046356507721
+Phoenix Contact ELR DCR-PT-24DC-10 – Wendelastrelais;PHX.1291655;Phoenix Contact;1291655;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR DCR-PT-24DC-10;Relais, Schütze;;;;;;;;;;;4063151524142
+Phoenix Contact RIF-RH-4 – Haltebügel;PHX.2900956;Phoenix Contact;2900956;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RH-4;Relais, Schütze;;;;;;;;;;;4046356733144
+Phoenix Contact CSS 0.55-3/3 – Drehzahlstarter;PHX.1201694;Phoenix Contact;1201694;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.55-3/3;Relais, Schütze;;;;;;;;;;;4063151265861
+Phoenix Contact CSS 0.75-1/3-EMC – Drehzahlstarter;PHX.1201613;Phoenix Contact;1201613;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.75-1/3-EMC;Relais, Schütze;;;;;;;;;;;4063151265779
+Phoenix Contact PLC-RPT-120UC/21-21A – Relaismodul;PHX.2900342;Phoenix Contact;2900342;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-120UC/21-21A;Relais, Schütze;;;;;;;;;;;4046356509985
+Phoenix Contact PLC-OPT- 12DC/300DC/ – Solid-State-Relaismodul;PHX.2900382;Phoenix Contact;2900382;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 12DC/300DC/;Relais, Schütze;;;;;;;;;;;4046356508896
+Phoenix Contact PLC-OPT- 5DC/300DC/ – Solid-State-Relaismodul;PHX.2900381;Phoenix Contact;2900381;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 5DC/300DC/;Relais, Schütze;;;;;;;;;;;4046356508841
+Phoenix Contact PLC-RPT- 24UC/21HC – Relaismodul;PHX.2900293;Phoenix Contact;2900293;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/21HC;Relais, Schütze;;;;;;;;;;;4046356509879
+Phoenix Contact PLC-OPT- 24DC/TTL – Solid-State-Relaismodul;PHX.2900363;Phoenix Contact;2900363;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/TTL;Relais, Schütze;;;;;;;;;;;4046356508995
+Phoenix Contact PLC-RPT- 24UC/ 1/S/H – Schalter;PHX.2900328;Phoenix Contact;2900328;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/ 1/S/H;Relais, Schütze;;;;;;;;;;;4046356507554
+Phoenix Contact CSS 0.25-3/3 – Drehzahlstarter;PHX.1201679;Phoenix Contact;1201679;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.25-3/3;Relais, Schütze;;;;;;;;;;;4063151265618
+Phoenix Contact BRIDGE-PT 7 – Brücke;PHX.2904495;Phoenix Contact;2904495;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-PT 7;Relais, Schütze;;;;;;;;;;;4046356842617
+Phoenix Contact CB TM1 16A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800856;Phoenix Contact;2800856;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 16A M1 P;Relais, Schütze;;;;;;;;;;;4046356690171
+Phoenix Contact CB TM1 4A F1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800861;Phoenix Contact;2800861;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 4A F1 P;Relais, Schütze;;;;;;;;;;;4046356690218
+Phoenix Contact PSR-CT-M-SEN-1-8 – Sicherheitsschalter Sensor;PHX.2702975;Phoenix Contact;2702975;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-CT-M-SEN-1-8;Relais, Schütze;;;;;;;;;;;4055626447025
+Phoenix Contact PLC-RPT- 24UC/21-21A – Relaismodul;PHX.2900349;Phoenix Contact;2900349;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/21-21A;Relais, Schütze;;;;;;;;;;;4046356507530
+Phoenix Contact RIF-V-120-230 UC – Steckmodul;PHX.2900948;Phoenix Contact;2900948;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-V-120-230 UC;Relais, Schütze;;;;;;;;;;;4046356733090
+Phoenix Contact EC-E1 0,5A – Elektronischer Geräteschutzschalter;PHX.903022;Phoenix Contact;903022;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E1 0,5A;Relais, Schütze;;;;;;;;;;;4046356450287
+Phoenix Contact FBST 500 TMC-N GY – Endlossteckbrücke;PHX.901028;Phoenix Contact;901028;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 500 TMC-N GY;Relais, Schütze;;;;;;;;;;;4046356318006
+Phoenix Contact CB TM2 3A F1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800893;Phoenix Contact;2800893;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 3A F1 P;Relais, Schütze;;;;;;;;;;;4046356690546
+Phoenix Contact CB TM1 5A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800851;Phoenix Contact;2800851;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 5A M1 P;Relais, Schütze;;;;;;;;;;;4046356690027
+Phoenix Contact CB TM2 3A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800882;Phoenix Contact;2800882;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 3A M1 P;Relais, Schütze;;;;;;;;;;;4046356690430
+Phoenix Contact CB TM1 8A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800853;Phoenix Contact;2800853;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 8A M1 P;Relais, Schütze;;;;;;;;;;;4046356690041
+Phoenix Contact CB TM1 1A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800847;Phoenix Contact;2800847;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 1A M1 P;Relais, Schütze;;;;;;;;;;;4046356689984
+Phoenix Contact CB TM2 4A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800883;Phoenix Contact;2800883;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 4A M1 P;Relais, Schütze;;;;;;;;;;;4046356690447
+Phoenix Contact CB TM1 3A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800849;Phoenix Contact;2800849;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 3A M1 P;Relais, Schütze;;;;;;;;;;;4046356690003
+Phoenix Contact PLC-BPT- 24UC/21 – Relaissockel;PHX.2900446;Phoenix Contact;2900446;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT- 24UC/21;Relais, Schütze;;;;;;;;;;;4046356507608
+Phoenix Contact CB TM1 1A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800836;Phoenix Contact;2800836;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 1A SFB P;Relais, Schütze;;;;;;;;;;;4046356689878
+Phoenix Contact PLC-BPT- 24UC/21-21 – Relaissockel;PHX.2900284;Phoenix Contact;2900284;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT- 24UC/21-21;Relais, Schütze;;;;;;;;;;;4046356510578
+Phoenix Contact PTCB E1 24DC/1-8A NO – Elektronischer Geräteschutzschalter;PHX.2908262;Phoenix Contact;2908262;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/1-8A NO;Relais, Schütze;;;;;;;;;;;4055626323763
+Phoenix Contact PLC-BPT- 24DC/ 1/ACT – Relaissockel;PHX.2900449;Phoenix Contact;2900449;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT- 24DC/ 1/ACT;Relais, Schütze;;;;;;;;;;;4046356507745
+Phoenix Contact PSR-SPP-42-230UC/URM – Erweiterungsmodul;PHX.2702925;Phoenix Contact;2702925;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP-42-230UC/URM;Relais, Schütze;;;;;;;;;;;4055626428895
+Phoenix Contact IFS-CONFSTICK-L – Speicherbaustein;PHX.2901103;Phoenix Contact;2901103;;;1;stk;Schaltgerät / Relais / Schütz;;;IFS-CONFSTICK-L;Relais, Schütze;;;;;;;;;;;4046356570992
+Phoenix Contact PLC-RSC- 24DC/21/MS – Relaismodul;PHX.2909649;Phoenix Contact;2909649;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/21/MS;Relais, Schütze;;;;;;;;;;;4055626377841
+Phoenix Contact PSR-PS22-1NO-1NC-24V – Koppelrelais;PHX.2702524;Phoenix Contact;2702524;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PS22-1NO-1NC-24V;Relais, Schütze;;;;;;;;;;;4055626280240
+Phoenix Contact PLC-OPT-230UC/ 48DC/ – Solid-State-Relaismodul;PHX.2900356;Phoenix Contact;2900356;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT-230UC/ 48DC/;Relais, Schütze;;;;;;;;;;;4046356506793
+Phoenix Contact PLC-RPT-110UC/21/RW – Relaismodul;PHX.2900320;Phoenix Contact;2900320;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-110UC/21/RW;Relais, Schütze;;;;;;;;;;;4046356510035
+Phoenix Contact PLC-OPT- 48DC/110DC/ – Solid-State-Relaismodul;PHX.2900393;Phoenix Contact;2900393;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 48DC/110DC/;Relais, Schütze;;;;;;;;;;;4046356508988
+Phoenix Contact RIF-2-RPT-LV-120AC/4 – Relaismodul;PHX.2903305;Phoenix Contact;2903305;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-2-RPT-LV-120AC/4;Relais, Schütze;;;;;;;;;;;4046356732123
+Phoenix Contact PLC-RPT-230UC/21HC – Relaismodul;PHX.2900297;Phoenix Contact;2900297;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-230UC/21HC;Relais, Schütze;;;;;;;;;;;4046356507189
+Phoenix Contact PLC-BPT- 24UC/ 1/ACT – Relaissockel;PHX.2900450;Phoenix Contact;2900450;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT- 24UC/ 1/ACT;Relais, Schütze;;;;;;;;;;;4046356512381
+Phoenix Contact PLC-RPT- 24DC/ 1/ACT – Relaismodul;PHX.2900312;Phoenix Contact;2900312;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/ 1/ACT;Relais, Schütze;;;;;;;;;;;4046356510004
+Phoenix Contact REL-IR4/LDP- 12DC/4X – Einzelrelais;PHX.2903676;Phoenix Contact;2903676;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR4/LDP- 12DC/4X;Relais, Schütze;;;;;;;;;;;4046356758895
+Phoenix Contact PLC-BPT- 24DC/ 1IC/A – Relaissockel;PHX.2900260;Phoenix Contact;2900260;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT- 24DC/ 1IC/A;Relais, Schütze;;;;;;;;;;;4046356512398
+Phoenix Contact PLC-RPT-120UC/21-21 – Relaismodul;PHX.2900335;Phoenix Contact;2900335;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-120UC/21-21;Relais, Schütze;;;;;;;;;;;4046356507288
+Phoenix Contact PLC-BPT-TTL/1 – Relaissockel;PHX.2900458;Phoenix Contact;2900458;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT-TTL/1;Relais, Schütze;;;;;;;;;;;4046356507783
+Phoenix Contact PLC-RPT- 72UC/21/RW – Relaismodul;PHX.2900319;Phoenix Contact;2900319;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 72UC/21/RW;Relais, Schütze;;;;;;;;;;;4046356507417
+Phoenix Contact PLC-RPT- 12DC/21AU – Relaismodul;PHX.2900317;Phoenix Contact;2900317;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 12DC/21AU;Relais, Schütze;;;;;;;;;;;4046356507011
+Phoenix Contact PLC-RPT-230UC/21-21 – Relaismodul;PHX.2900336;Phoenix Contact;2900336;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-230UC/21-21;Relais, Schütze;;;;;;;;;;;4046356507295
+Phoenix Contact PLC-OPT- 24DC/300DC/ – Solid-State-Relaismodul;PHX.2900383;Phoenix Contact;2900383;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/300DC/;Relais, Schütze;;;;;;;;;;;4046356508919
+Phoenix Contact REL-IR4/LDP- 48DC/4X – Einzelrelais;PHX.2903671;Phoenix Contact;2903671;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR4/LDP- 48DC/4X;Relais, Schütze;;;;;;;;;;;4046356758840
+Phoenix Contact PLC-RPT- 72UC/21-21A – Relaismodul;PHX.2900350;Phoenix Contact;2900350;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 72UC/21-21A;Relais, Schütze;;;;;;;;;;;4046356510080
+Phoenix Contact PLC-RPT-110UC/21-21/ – Relaismodul;PHX.2900348;Phoenix Contact;2900348;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-110UC/21-21/;Relais, Schütze;;;;;;;;;;;4046356507523
+Phoenix Contact PLC-PT-EIK 1-SVN 24P – Solid-State-Relaismodul;PHX.2900397;Phoenix Contact;2900397;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-PT-EIK 1-SVN 24P;Relais, Schütze;;;;;;;;;;;4046356506779
+Phoenix Contact PLC-OPT- 24DC/110DC/ – Solid-State-Relaismodul;PHX.2900391;Phoenix Contact;2900391;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/110DC/;Relais, Schütze;;;;;;;;;;;4046356508964
+Phoenix Contact PLC-RPT- 24UC/21-21A – Relaismodul;PHX.2900339;Phoenix Contact;2900339;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/21-21A;Relais, Schütze;;;;;;;;;;;4046356507363
+Phoenix Contact REL-IR4/LDP-125DC/4X – Einzelrelais;PHX.2903681;Phoenix Contact;2903681;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR4/LDP-125DC/4X;Relais, Schütze;;;;;;;;;;;4046356758949
+Phoenix Contact RIF-RH-1-H – Haltebügel;PHX.2904468;Phoenix Contact;2904468;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RH-1-H;Relais, Schütze;;;;;;;;;;;4046356816670
+Phoenix Contact PLC-RPT- 12DC/21-21 – Relaismodul;PHX.2900329;Phoenix Contact;2900329;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 12DC/21-21;Relais, Schütze;;;;;;;;;;;4046356507196
+Phoenix Contact PLC-RPT-110UC/21AU/R – Relaismodul;PHX.2900323;Phoenix Contact;2900323;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-110UC/21AU/R;Relais, Schütze;;;;;;;;;;;4046356510066
+Phoenix Contact PLC-RPT- 24UC/21HC/R – Relaismodul;PHX.2900324;Phoenix Contact;2900324;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/21HC/R;Relais, Schütze;;;;;;;;;;;4046356510073
+Phoenix Contact PLC-RPT- 72UC/21-21/ – Relaismodul;PHX.2900347;Phoenix Contact;2900347;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 72UC/21-21/;Relais, Schütze;;;;;;;;;;;4046356507516
+Phoenix Contact PLC-2RPT-24DC/1 – Relaismodul;PHX.2901639;Phoenix Contact;2901639;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-2RPT-24DC/1;Relais, Schütze;;;;;;;;;;;4046356620376
+Phoenix Contact REL-OR3/L-120AC/3X21 – Einzelrelais;PHX.2903695;Phoenix Contact;2903695;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-OR3/L-120AC/3X21;Relais, Schütze;;;;;;;;;;;4046356759083
+Phoenix Contact REL-IR4/LDP- 60DC/4X – Einzelrelais;PHX.2903672;Phoenix Contact;2903672;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR4/LDP- 60DC/4X;Relais, Schütze;;;;;;;;;;;4046356758857
+Phoenix Contact PLC-BPT-230UC/21/SO4 – Relaissockel;PHX.2900455;Phoenix Contact;2900455;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT-230UC/21/SO4;Relais, Schütze;;;;;;;;;;;4046356507752
+Phoenix Contact PLC-OPT- 72DC/110DC/ – Solid-State-Relaismodul;PHX.2900394;Phoenix Contact;2900394;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 72DC/110DC/;Relais, Schütze;;;;;;;;;;;4046356581547
+Phoenix Contact PLC-RPT- 24UC/21-21/ – Relaismodul;PHX.2900346;Phoenix Contact;2900346;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/21-21/;Relais, Schütze;;;;;;;;;;;4046356507509
+Phoenix Contact PLC-OPT-110DC/ 24DC/ – Solid-State-Relaismodul;PHX.2900380;Phoenix Contact;2900380;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT-110DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356508940
+Phoenix Contact PLC-RPT-120UC/21AU – Relaismodul;PHX.2900310;Phoenix Contact;2900310;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-120UC/21AU;Relais, Schütze;;;;;;;;;;;4046356509596
+Phoenix Contact PLC-BPT- 24DC/21HC – Relaissockel;PHX.2900254;Phoenix Contact;2900254;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT- 24DC/21HC;Relais, Schütze;;;;;;;;;;;4046356510134
+Phoenix Contact REL-OR3/L- 24AC/3X21 – Einzelrelais;PHX.2903694;Phoenix Contact;2903694;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-OR3/L- 24AC/3X21;Relais, Schütze;;;;;;;;;;;4046356759076
+Phoenix Contact PLC-OPT- 24DC/ 48DC/ – Solid-State-Relaismodul;PHX.2900352;Phoenix Contact;2900352;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/ 48DC/;Relais, Schütze;;;;;;;;;;;4046356508636
+Phoenix Contact RIF-1-RSC-LDP-24DC/2 – Relaismodul;PHX.2903346;Phoenix Contact;2903346;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RSC-LDP-24DC/2;Relais, Schütze;;;;;;;;;;;4046356732796
+Phoenix Contact PLC-OPT- 24DC/ 24DC/ – Solid-State-Relaismodul;PHX.2900376;Phoenix Contact;2900376;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356506878
+Phoenix Contact PLC-RPT- 24UC/21AU/R – Relaismodul;PHX.2900321;Phoenix Contact;2900321;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/21AU/R;Relais, Schütze;;;;;;;;;;;4046356510042
+Phoenix Contact PLC-OPT-110DC/110DC/ – Solid-State-Relaismodul;PHX.2900396;Phoenix Contact;2900396;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT-110DC/110DC/;Relais, Schütze;;;;;;;;;;;4046356506953
+Phoenix Contact PLC-BPT-230UC/ 1/SEN – Relaissockel;PHX.2900457;Phoenix Contact;2900457;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT-230UC/ 1/SEN;Relais, Schütze;;;;;;;;;;;4046356507776
+Phoenix Contact PLC-OPT- 36DC/110DC/ – Solid-State-Relaismodul;PHX.2900392;Phoenix Contact;2900392;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 36DC/110DC/;Relais, Schütze;;;;;;;;;;;4046356508971
+Phoenix Contact REL-IR2/LDP- 60DC/2X – Einzelrelais;PHX.2903662;Phoenix Contact;2903662;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR2/LDP- 60DC/2X;Relais, Schütze;;;;;;;;;;;4046356758154
+Phoenix Contact PLC-OPT- 24DC/ 24DC/ – Solid-State-Relaismodul;PHX.2900379;Phoenix Contact;2900379;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356506939
+Phoenix Contact PLC-OPT-230UC/ 24DC/ – Solid-State-Relaismodul;PHX.2900368;Phoenix Contact;2900368;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT-230UC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356506830
+Phoenix Contact PLC-RPT- 72UC/21AU/R – Relaismodul;PHX.2900322;Phoenix Contact;2900322;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 72UC/21AU/R;Relais, Schütze;;;;;;;;;;;4046356510059
+Phoenix Contact REL-IR2/L-230AC/2X21 – Einzelrelais;PHX.2903668;Phoenix Contact;2903668;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR2/L-230AC/2X21;Relais, Schütze;;;;;;;;;;;4046356758215
+Phoenix Contact REL-IR2/L-120AC/2X21 – Einzelrelais;PHX.2903667;Phoenix Contact;2903667;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR2/L-120AC/2X21;Relais, Schütze;;;;;;;;;;;4046356758208
+Phoenix Contact PLC-RPT- 24DC/ 1IC/A – Relaismodul;PHX.2900298;Phoenix Contact;2900298;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/ 1IC/A;Relais, Schütze;;;;;;;;;;;4046356507370
+Phoenix Contact REL-IR4/L-120AC/4X21 – Einzelrelais;PHX.2903687;Phoenix Contact;2903687;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR4/L-120AC/4X21;Relais, Schütze;;;;;;;;;;;4046356759007
+Phoenix Contact PLC-BPT- 24DC/21RW – Relaissockel;PHX.2900261;Phoenix Contact;2900261;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT- 24DC/21RW;Relais, Schütze;;;;;;;;;;;4046356512916
+Phoenix Contact PLC-RPT- 24UC/21AU – Relaismodul;PHX.2900307;Phoenix Contact;2900307;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/21AU;Relais, Schütze;;;;;;;;;;;4046356507035
+Phoenix Contact PLC-RPT- 12DC/21 – Relaismodul;PHX.2900316;Phoenix Contact;2900316;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 12DC/21;Relais, Schütze;;;;;;;;;;;4046356506984
+Phoenix Contact PLC-OPT-230UC/230AC/ – Solid-State-Relaismodul;PHX.2900374;Phoenix Contact;2900374;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT-230UC/230AC/;Relais, Schütze;;;;;;;;;;;4046356525640
+Phoenix Contact PLC-RPT-120UC/21 – Relaismodul;PHX.2900304;Phoenix Contact;2900304;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-120UC/21;Relais, Schütze;;;;;;;;;;;4046356507165
+Phoenix Contact PLC-BPT-120UC/21/SO4 – Relaissockel;PHX.2900453;Phoenix Contact;2900453;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT-120UC/21/SO4;Relais, Schütze;;;;;;;;;;;4046356512886
+Phoenix Contact PLC-OPT-120UC/ 48DC/ – Solid-State-Relaismodul;PHX.2900355;Phoenix Contact;2900355;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT-120UC/ 48DC/;Relais, Schütze;;;;;;;;;;;4046356506786
+Phoenix Contact REL-OR3/L-230AC/3X21 – Einzelrelais;PHX.2903696;Phoenix Contact;2903696;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-OR3/L-230AC/3X21;Relais, Schütze;;;;;;;;;;;4046356759090
+Phoenix Contact REL-IR2/L- 24AC/2X21 – Einzelrelais;PHX.2903666;Phoenix Contact;2903666;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR2/L- 24AC/2X21;Relais, Schütze;;;;;;;;;;;4046356758192
+Phoenix Contact PTCB E1 24DC/1-3A NO – Elektronischer Geräteschutzschalter;PHX.2909909;Phoenix Contact;2909909;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/1-3A NO;Relais, Schütze;;;;;;;;;;;4055626408767
+Phoenix Contact PTCB E1 24DC/6A NO – Elektronischer Geräteschutzschalter;PHX.2909908;Phoenix Contact;2909908;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/6A NO;Relais, Schütze;;;;;;;;;;;4055626408750
+Phoenix Contact CBMC E4 24DC/1-10A I – Elektronischer Geräteschutzschalter;PHX.2910411;Phoenix Contact;2910411;;;1;stk;Schaltgerät / Relais / Schütz;;;CBMC E4 24DC/1-10A I;Relais, Schütze;;;;;;;;;;;4055626448572
+Phoenix Contact PTCB E1 24DC/3A NO – Elektronischer Geräteschutzschalter;PHX.2909904;Phoenix Contact;2909904;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/3A NO;Relais, Schütze;;;;;;;;;;;4055626408729
+Phoenix Contact PTCB E1 24DC/1-4A NO – Elektronischer Geräteschutzschalter;PHX.2908261;Phoenix Contact;2908261;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/1-4A NO;Relais, Schütze;;;;;;;;;;;4055626323756
+Phoenix Contact PTCB E1 24DC/4A NO – Elektronischer Geräteschutzschalter;PHX.2909906;Phoenix Contact;2909906;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/4A NO;Relais, Schütze;;;;;;;;;;;4055626408736
+Phoenix Contact PTCB E1 24DC/2A NO – Elektronischer Geräteschutzschalter;PHX.2909903;Phoenix Contact;2909903;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/2A NO;Relais, Schütze;;;;;;;;;;;4055626408712
+Phoenix Contact CBMC E4 24DC/1-4A+ I – Elektronischer Geräteschutzschalter;PHX.2910410;Phoenix Contact;2910410;;;1;stk;Schaltgerät / Relais / Schütz;;;CBMC E4 24DC/1-4A+ I;Relais, Schütze;;;;;;;;;;;4055626448558
+Phoenix Contact ELR H3-IES-PT/500AC- – Hybridmotorstarter;PHX.2908671;Phoenix Contact;2908671;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-PT/500AC-;Relais, Schütze;;;;;;;;;;;4055626321264
+Phoenix Contact RIF-0-RPT-24DC/21/MS – Relaismodul;PHX.1550107;Phoenix Contact;1550107;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-RPT-24DC/21/MS;Relais, Schütze;;;;;;;;;;;4067923025950
+Phoenix Contact CABLE-25/8/250/PSR-M – Adapterkabel;PHX.1574602;Phoenix Contact;1574602;;;1;stk;Schaltgerät / Relais / Schütz;;;CABLE-25/8/250/PSR-M;Relais, Schütze;;;;;;;;;;;4067923064218
+Phoenix Contact PSR-PE60-3NO-24DC-SC – Koppelrelais;PHX.1436353;Phoenix Contact;1436353;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PE60-3NO-24DC-SC;Relais, Schütze;;;;;;;;;;;4063151813055
+Phoenix Contact CABLE-25/8/250/PSR-M – Adapterkabel;PHX.1571214;Phoenix Contact;1571214;;;1;stk;Schaltgerät / Relais / Schütz;;;CABLE-25/8/250/PSR-M;Relais, Schütze;;;;;;;;;;;4067923059047
+Phoenix Contact PSR-PE60-3NO-24DC-SC – Koppelrelais;PHX.1496313;Phoenix Contact;1496313;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PE60-3NO-24DC-SC;Relais, Schütze;;;;;;;;;;;4063151944773
+Phoenix Contact PSR-ME30-4NO-1NC-24D – Sicherheitsrelais;PHX.1397657;Phoenix Contact;1397657;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-ME30-4NO-1NC-24D;Relais, Schütze;;;;;;;;;;;4063151783259
+Phoenix Contact PLC-RSC- 24DC/1/CB1- – Relaismodul;PHX.1328357;Phoenix Contact;1328357;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/1/CB1-;Relais, Schütze;;;;;;;;;;;4063151620974
+Phoenix Contact PLC-RPT- 24DC/1/CB1- – Relaismodul;PHX.1328360;Phoenix Contact;1328360;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/1/CB1-;Relais, Schütze;;;;;;;;;;;4063151621940
+Phoenix Contact PSR-ME30-4NO-1NC-24D – Sicherheitsrelais;PHX.1397656;Phoenix Contact;1397656;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-ME30-4NO-1NC-24D;Relais, Schütze;;;;;;;;;;;4063151782450
+Phoenix Contact PSR-ME40-4NO-2NC-24D – Sicherheitsrelais;PHX.1397654;Phoenix Contact;1397654;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-ME40-4NO-2NC-24D;Relais, Schütze;;;;;;;;;;;4063151783242
+Phoenix Contact PSR-ME40-4NO-2NC-24D – Sicherheitsrelais;PHX.1397653;Phoenix Contact;1397653;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-ME40-4NO-2NC-24D;Relais, Schütze;;;;;;;;;;;4063151782443
+Phoenix Contact PLC-PT-TR/INV – Schaltverstärker;PHX.1395232;Phoenix Contact;1395232;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-PT-TR/INV;Relais, Schütze;;;;;;;;;;;4063151776879
+Phoenix Contact PLC-SC-TR/INV – Schaltverstärker;PHX.1395229;Phoenix Contact;1395229;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-SC-TR/INV;Relais, Schütze;;;;;;;;;;;4063151778408
+Phoenix Contact MACX-MR-3V-690-R-PT – Überwachungsrelais;PHX.1487448;Phoenix Contact;1487448;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-3V-690-R-PT;Relais, Schütze;;;;;;;;;;;4063151930950
+Phoenix Contact CAPAROC PM EIP – Einspeisemodul;PHX.1393553;Phoenix Contact;1393553;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC PM EIP;Relais, Schütze;;;;;;;;;;;4063151774912
+Phoenix Contact TCP 32DC/25A M – Thermischer Geräteschutzschalter;PHX.1499972;Phoenix Contact;1499972;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/25A M;Relais, Schütze;;;;;;;;;;;4063151956332
+Phoenix Contact TCP 32DC/20A M – Thermischer Geräteschutzschalter;PHX.1499969;Phoenix Contact;1499969;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/20A M;Relais, Schütze;;;;;;;;;;;4063151956134
+Phoenix Contact TCP 32DC/30A M – Thermischer Geräteschutzschalter;PHX.1499987;Phoenix Contact;1499987;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/30A M;Relais, Schütze;;;;;;;;;;;4063151956509
+Phoenix Contact PSR-SCP- 24DC/URM4/5 – Erweiterungsmodul;PHX.1442344;Phoenix Contact;1442344;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24DC/URM4/5;Relais, Schütze;;;;;;;;;;;4063151823566
+Phoenix Contact PSR-SCP- 24DC/URM4/5 – Erweiterungsmodul;PHX.1442021;Phoenix Contact;1442021;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24DC/URM4/5;Relais, Schütze;;;;;;;;;;;4063151824303
+Phoenix Contact TCP 32DC/15A M – Thermischer Geräteschutzschalter;PHX.1499968;Phoenix Contact;1499968;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/15A M;Relais, Schütze;;;;;;;;;;;4063151955687
+Phoenix Contact TCP 32DC/15A F – Thermischer Geräteschutzschalter;PHX.1499943;Phoenix Contact;1499943;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/15A F;Relais, Schütze;;;;;;;;;;;4063151955571
+Phoenix Contact TCP 32DC/6A F – Thermischer Geräteschutzschalter;PHX.1499940;Phoenix Contact;1499940;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/6A F;Relais, Schütze;;;;;;;;;;;4063151955489
+Phoenix Contact PSR-SPP- 24DC/URM4/5 – Erweiterungsmodul;PHX.1442342;Phoenix Contact;1442342;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24DC/URM4/5;Relais, Schütze;;;;;;;;;;;4063151824723
+Phoenix Contact TCP 32DC/7,5A M – Thermischer Geräteschutzschalter;PHX.1499966;Phoenix Contact;1499966;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/7,5A M;Relais, Schütze;;;;;;;;;;;4063151955885
+Phoenix Contact PSR-SPP- 24DC/URM4/5 – Erweiterungsmodul;PHX.1442026;Phoenix Contact;1442026;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24DC/URM4/5;Relais, Schütze;;;;;;;;;;;4063151822996
+Phoenix Contact TCP 32DC/40A F – Thermischer Geräteschutzschalter;PHX.1499947;Phoenix Contact;1499947;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/40A F;Relais, Schütze;;;;;;;;;;;4063151956318
+Phoenix Contact TCP 32DC/30A F – Thermischer Geräteschutzschalter;PHX.1499946;Phoenix Contact;1499946;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/30A F;Relais, Schütze;;;;;;;;;;;4063151955786
+Phoenix Contact TCP 32DC/20A F – Thermischer Geräteschutzschalter;PHX.1499944;Phoenix Contact;1499944;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/20A F;Relais, Schütze;;;;;;;;;;;4063151956301
+Phoenix Contact TCP 32DC/25A F – Thermischer Geräteschutzschalter;PHX.1499945;Phoenix Contact;1499945;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/25A F;Relais, Schütze;;;;;;;;;;;4063151955496
+Phoenix Contact TCP 32DC/7,5A F – Thermischer Geräteschutzschalter;PHX.1499941;Phoenix Contact;1499941;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/7,5A F;Relais, Schütze;;;;;;;;;;;4063151955878
+Phoenix Contact TCP 10/12A – Thermischer Geräteschutzschalter;PHX.1538627;Phoenix Contact;1538627;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 10/12A;Relais, Schütze;;;;;;;;;;;4067923010628
+Phoenix Contact TCP 5A – Thermischer Geräteschutzschalter;PHX.1538622;Phoenix Contact;1538622;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 5A;Relais, Schütze;;;;;;;;;;;4067923010086
+Phoenix Contact TCP 32DC/10A M – Thermischer Geräteschutzschalter;PHX.1499967;Phoenix Contact;1499967;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/10A M;Relais, Schütze;;;;;;;;;;;4063151955274
+Phoenix Contact TCP 32DC/5A F – Thermischer Geräteschutzschalter;PHX.1499939;Phoenix Contact;1499939;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/5A F;Relais, Schütze;;;;;;;;;;;4063151955977
+Phoenix Contact TCP 32DC/6A M – Thermischer Geräteschutzschalter;PHX.1499965;Phoenix Contact;1499965;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/6A M;Relais, Schütze;;;;;;;;;;;4063151956400
+Phoenix Contact TCP 32DC/10A F – Thermischer Geräteschutzschalter;PHX.1499942;Phoenix Contact;1499942;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 32DC/10A F;Relais, Schütze;;;;;;;;;;;4063151955083
+Phoenix Contact PLC-RPT- 24DC/ 1- 1/ – Relaismodul;PHX.1176847;Phoenix Contact;1176847;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/ 1- 1/;Relais, Schütze;;;;;;;;;;;4063151207779
+Phoenix Contact EM-PSAFE-GATEWAY-IFS – Datenschnittstelle;PHX.1188207;Phoenix Contact;1188207;;;1;stk;Schaltgerät / Relais / Schütz;;;EM-PSAFE-GATEWAY-IFS;Relais, Schütze;;;;;;;;;;;4063151231675
+Phoenix Contact PLC-OPT- 24DC/230AC/ – Solid-State-Relaismodul;PHX.1176854;Phoenix Contact;1176854;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/230AC/;Relais, Schütze;;;;;;;;;;;4063151209704
+Phoenix Contact ELR DCR-PT-24DC-3 – Wendelastrelais;PHX.1291615;Phoenix Contact;1291615;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR DCR-PT-24DC-3;Relais, Schütze;;;;;;;;;;;4063151523985
+Phoenix Contact PTCB E1 48DC/2A NO – Elektronischer Geräteschutzschalter;PHX.1471918;Phoenix Contact;1471918;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 48DC/2A NO;Relais, Schütze;;;;;;;;;;;4063151881146
+Phoenix Contact PTCB E1 48DC/1-6A NO – Elektronischer Geräteschutzschalter;PHX.1471917;Phoenix Contact;1471917;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 48DC/1-6A NO;Relais, Schütze;;;;;;;;;;;4063151880552
+Phoenix Contact PLC-RPT- 24UC/21/MS – Relaismodul;PHX.2909668;Phoenix Contact;2909668;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24UC/21/MS;Relais, Schütze;;;;;;;;;;;4055626378015
+Phoenix Contact RIF-1-RPT-LDP-24DC/1 – Relaismodul;PHX.2909884;Phoenix Contact;2909884;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LDP-24DC/1;Relais, Schütze;;;;;;;;;;;4055626405216
+Phoenix Contact PLC-RSC- 24DC/21-21A – Relaismodul;PHX.2910507;Phoenix Contact;2910507;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/21-21A;Relais, Schütze;;;;;;;;;;;4055626486628
+Phoenix Contact RIF-0-RPT-M-24DC/21 – Relaismodul;PHX.2908327;Phoenix Contact;2908327;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-RPT-M-24DC/21;Relais, Schütze;;;;;;;;;;;4055626291079
+Phoenix Contact PLC-RPT- 24DC/ 1/MS/ – Relaismodul;PHX.2909677;Phoenix Contact;2909677;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/ 1/MS/;Relais, Schütze;;;;;;;;;;;4055626378091
+Phoenix Contact RIF-1-RPT-LV-230AC/1 – Relaismodul;PHX.2905290;Phoenix Contact;2905290;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LV-230AC/1;Relais, Schütze;;;;;;;;;;;4046356944663
+Phoenix Contact PLC-RSC-230UC/21/SO4 – Relaismodul;PHX.2980490;Phoenix Contact;2980490;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-230UC/21/SO4;Relais, Schütze;;;;;;;;;;;4017918944650
+Phoenix Contact PLC-RSC- 24DC/ 1ICT/ – Relaismodul;PHX.1078680;Phoenix Contact;1078680;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/ 1ICT/;Relais, Schütze;;;;;;;;;;;4055626794600
+Phoenix Contact PSR-MC50-3NO-1DO-24D – Sicherheitsrelais;PHX.2700553;Phoenix Contact;2700553;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC50-3NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356912747
+Phoenix Contact PLC-OPT-120AC/300DC/ – Solid-State-Relaismodul;PHX.2900388;Phoenix Contact;2900388;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT-120AC/300DC/;Relais, Schütze;;;;;;;;;;;4046356506915
+Phoenix Contact RIF-0-OPT-24DC/24DC/ – Solid-State-Relaismodul;PHX.2905293;Phoenix Contact;2905293;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-OPT-24DC/24DC/;Relais, Schütze;;;;;;;;;;;4046356945417
+Phoenix Contact CB TM1 2A F1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800859;Phoenix Contact;2800859;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 2A F1 P;Relais, Schütze;;;;;;;;;;;4046356690287
+Phoenix Contact RIF-1-RPT-LDP-24DC/2 – Relaismodul;PHX.2905291;Phoenix Contact;2905291;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LDP-24DC/2;Relais, Schütze;;;;;;;;;;;4046356945370
+Phoenix Contact ELR H5-IES-PT/500AC- – Hybridmotorstarter;PHX.2905139;Phoenix Contact;2905139;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-PT/500AC-;Relais, Schütze;;;;;;;;;;;4046356919548
+Phoenix Contact FBST 50-PLC GY – Einzelsteckbrücke;PHX.1081053;Phoenix Contact;1081053;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 50-PLC GY;Relais, Schütze;;;;;;;;;;;4055626807911
+Phoenix Contact PSR-M-EF2-SDI16-PI – Erweiterungsmodul;PHX.1104887;Phoenix Contact;1104887;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-EF2-SDI16-PI;Relais, Schütze;;;;;;;;;;;4055626971841
+Phoenix Contact PSR-M-E2-DO16-PI – Erweiterungsmodul;PHX.1105136;Phoenix Contact;1105136;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-E2-DO16-PI;Relais, Schütze;;;;;;;;;;;4055626975900
+Phoenix Contact BRIDGE-PT-3-2M/0,3M – Brücke;PHX.1107650;Phoenix Contact;1107650;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-PT-3-2M/0,3M;Relais, Schütze;;;;;;;;;;;4063151009069
+Phoenix Contact ELR H3-IS-PT- 24DC/5 – Hybridmotorstarter;PHX.2909570;Phoenix Contact;2909570;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IS-PT- 24DC/5;Relais, Schütze;;;;;;;;;;;4055626426273
+Phoenix Contact ELR H3-I-PT- 24DC/50 – Hybridmotorstarter;PHX.2909563;Phoenix Contact;2909563;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-I-PT- 24DC/50;Relais, Schütze;;;;;;;;;;;4055626406633
+Phoenix Contact ELR H5-IES-PT- 24DC/ – Hybridmotorstarter;PHX.2909556;Phoenix Contact;2909556;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-PT- 24DC/;Relais, Schütze;;;;;;;;;;;4055626406060
+Phoenix Contact ELR H5-IS-PT- 24DC/5 – Hybridmotorstarter;PHX.2909567;Phoenix Contact;2909567;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IS-PT- 24DC/5;Relais, Schütze;;;;;;;;;;;4055626425498
+Phoenix Contact CBMC E4 24DC/1-4A S- – Elektronischer Geräteschutzschalter;PHX.1065727;Phoenix Contact;1065727;;;1;stk;Schaltgerät / Relais / Schütz;;;CBMC E4 24DC/1-4A S-;Relais, Schütze;;;;;;;;;;;4055626728780
+Phoenix Contact CSS 0.37-3/3-EMC – Drehzahlstarter;PHX.1201825;Phoenix Contact;1201825;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.37-3/3-EMC;Relais, Schütze;;;;;;;;;;;4063151265250
+Phoenix Contact CSS 0.37-3/3 – Drehzahlstarter;PHX.1201683;Phoenix Contact;1201683;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.37-3/3;Relais, Schütze;;;;;;;;;;;4063151265380
+Phoenix Contact PSR-PLC21-2CO-24DC-S – Koppelrelais;PHX.1480226;Phoenix Contact;1480226;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PLC21-2CO-24DC-S;Relais, Schütze;;;;;;;;;;;4063151897741
+Phoenix Contact REL-SR- 24DC/2X1AU/2 – Sicherheitsrelais;PHX.1158056;Phoenix Contact;1158056;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-SR- 24DC/2X1AU/2;Relais, Schütze;;;;;;;;;;;4063151164010
+Phoenix Contact PSR-UNI-L-1X4NO-1DO- – Sicherheitsrelais;PHX.1487648;Phoenix Contact;1487648;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-UNI-L-1X4NO-1DO-;Relais, Schütze;;;;;;;;;;;4063151930998
+Phoenix Contact CB TM2 5A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800884;Phoenix Contact;2800884;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 5A M1 P;Relais, Schütze;;;;;;;;;;;4046356690454
+Phoenix Contact ELR H5-I-PT- 24DC/50 – Hybridmotorstarter;PHX.2909560;Phoenix Contact;2909560;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-I-PT- 24DC/50;Relais, Schütze;;;;;;;;;;;4055626406602
+Phoenix Contact CSS 0.25-3/3-EMC – Drehzahlstarter;PHX.1201713;Phoenix Contact;1201713;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.25-3/3-EMC;Relais, Schütze;;;;;;;;;;;4063151265786
+Phoenix Contact PLC-OPT- 24DC/24DC/1 – Solid-State-Relaismodul;PHX.2902974;Phoenix Contact;2902974;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/24DC/1;Relais, Schütze;;;;;;;;;;;4046356702782
+Phoenix Contact ELR W3-230AC/500AC- – Hybridmotorstarter;PHX.2297060;Phoenix Contact;2297060;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR W3-230AC/500AC-;Relais, Schütze;;;;;;;;;;;4046356170598
+Phoenix Contact ELR W3- 24DC/500AC- – Hybridmotorstarter;PHX.2297057;Phoenix Contact;2297057;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR W3- 24DC/500AC-;Relais, Schütze;;;;;;;;;;;4046356170581
+Phoenix Contact ELR W3-230AC/500AC- – Hybridmotorstarter;PHX.2297044;Phoenix Contact;2297044;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR W3-230AC/500AC-;Relais, Schütze;;;;;;;;;;;4046356170574
+Phoenix Contact ELR W3- 24DC/500AC- – Hybridmotorstarter;PHX.2297031;Phoenix Contact;2297031;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR W3- 24DC/500AC-;Relais, Schütze;;;;;;;;;;;4046356167864
+Phoenix Contact PLC-RSC- 24DC/21-21/ – Relaismodul;PHX.2909509;Phoenix Contact;2909509;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/21-21/;Relais, Schütze;;;;;;;;;;;4055626363134
+Phoenix Contact PSR-FTB/20/86 – Filterklemme;PHX.2904477;Phoenix Contact;2904477;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-FTB/20/86;Relais, Schütze;;;;;;;;;;;4046356831512
+Phoenix Contact PSR-M-B3-XC-SDI8-SDO – Sicherheitsmodul;PHX.1337855;Phoenix Contact;1337855;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-B3-XC-SDI8-SDO;Relais, Schütze;;;;;;;;;;;4063151640927
+Phoenix Contact PSR-M-EF7-SAI4-PI – Erweiterungsmodul;PHX.1104986;Phoenix Contact;1104986;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-EF7-SAI4-PI;Relais, Schütze;;;;;;;;;;;4055626974804
+Phoenix Contact PTCB E1 24DC/8A NO – Elektronischer Geräteschutzschalter;PHX.2909910;Phoenix Contact;2909910;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/8A NO;Relais, Schütze;;;;;;;;;;;4055626408774
+Phoenix Contact EMG 17-OV- 12DC/240A – Solid-State-Relaismodul;PHX.2954222;Phoenix Contact;2954222;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-OV- 12DC/240A;Relais, Schütze;;;;;;;;;;;4017918084882
+Phoenix Contact REL-MR-230AC/21HC AU – Einzelrelais;PHX.2961529;Phoenix Contact;2961529;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-230AC/21HC AU;Relais, Schütze;;;;;;;;;;;4017918937928
+Phoenix Contact MACX-MR-C-10 – Überwachungsrelais;PHX.1336510;Phoenix Contact;1336510;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-C-10;Relais, Schütze;;;;;;;;;;;4063151637057
+Phoenix Contact CAPAROC E2 12-24DC/1 – Elektronischer Geräteschutzschalter;PHX.1344361;Phoenix Contact;1344361;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC E2 12-24DC/1;Relais, Schütze;;;;;;;;;;;4063151658113
+Phoenix Contact ST-REL4-KG 24/21-21/ – Relais, Relaisstecker;PHX.2829551;Phoenix Contact;2829551;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL4-KG 24/21-21/;Relais, Schütze;;;;;;;;;;;4017918078508
+Phoenix Contact PSR-MC50-3NO-1DO-24D – Sicherheitsrelais;PHX.2700564;Phoenix Contact;2700564;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC50-3NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356912679
+Phoenix Contact PLC-BSC-120UC/21-21 – Relaissockel;PHX.2967031;Phoenix Contact;2967031;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC-120UC/21-21;Relais, Schütze;;;;;;;;;;;4017918156473
+Phoenix Contact PSR-M-EF1-XC-SDI8-SD – Erweiterungsmodul;PHX.1337850;Phoenix Contact;1337850;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-EF1-XC-SDI8-SD;Relais, Schütze;;;;;;;;;;;4063151640583
+Phoenix Contact CSS 0.37-1/3-EMC – Drehzahlstarter;PHX.1201600;Phoenix Contact;1201600;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.37-1/3-EMC;Relais, Schütze;;;;;;;;;;;4063151265915
+Phoenix Contact EM-CSS-SHIELDING-SET – Schirmanschluss;PHX.1451206;Phoenix Contact;1451206;;;1;stk;Schaltgerät / Relais / Schütz;;;EM-CSS-SHIELDING-SET;Relais, Schütze;;;;;;;;;;;4063151837976
+Phoenix Contact PSR-PLC21-2CO-24DC-P – Koppelrelais;PHX.1480212;Phoenix Contact;1480212;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PLC21-2CO-24DC-P;Relais, Schütze;;;;;;;;;;;4063151898809
+Phoenix Contact PTCB E1 24DC/0.5A NO – Elektronischer Geräteschutzschalter;PHX.1361051;Phoenix Contact;1361051;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/0.5A NO;Relais, Schütze;;;;;;;;;;;4063151696566
+Phoenix Contact MACX-MR-C-10-R-PT – Überwachungsrelais;PHX.1487466;Phoenix Contact;1487466;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-C-10-R-PT;Relais, Schütze;;;;;;;;;;;4063151931742
+Phoenix Contact CB PT BRIDGE – Brücke;PHX.2801014;Phoenix Contact;2801014;;;1;stk;Schaltgerät / Relais / Schütz;;;CB PT BRIDGE;Relais, Schütze;;;;;;;;;;;4046356690621
+Phoenix Contact ELR H51-IES-24DC500A – Hybridmotorstarter;PHX.1151587;Phoenix Contact;1151587;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H51-IES-24DC500A;Relais, Schütze;;;;;;;;;;;4063151149444
+Phoenix Contact CAPAROC E1 12-24DC/1 – Elektronischer Geräteschutzschalter;PHX.1115663;Phoenix Contact;1115663;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC E1 12-24DC/1;Relais, Schütze;;;;;;;;;;;4063151040574
+Phoenix Contact EMG 90-DIO 32P – Diodenbaustein;PHX.2954918;Phoenix Contact;2954918;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 90-DIO 32P;Relais, Schütze;;;;;;;;;;;4017918085186
+Phoenix Contact REL-PR3-220DC/3X21 – Einzelrelais;PHX.2909055;Phoenix Contact;2909055;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-PR3-220DC/3X21;Relais, Schütze;;;;;;;;;;;4055626358789
+Phoenix Contact PSR-MC45-3NO-1DO-24D – Sicherheitsrelais;PHX.1082024;Phoenix Contact;1082024;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC45-3NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4055626812144
+Phoenix Contact PSR-MM35-1NO-1DO-24D – Sicherheitsschaltgerät;PHX.1249516;Phoenix Contact;1249516;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MM35-1NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4063151354688
+Phoenix Contact REL-SR- 24DC/3X1AU/1 – Sicherheitsrelais;PHX.1157954;Phoenix Contact;1157954;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-SR- 24DC/3X1AU/1;Relais, Schütze;;;;;;;;;;;4063151163617
+Phoenix Contact REL-SR- 24DC/2X21/FG – Sicherheitsrelais;PHX.1473564;Phoenix Contact;1473564;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-SR- 24DC/2X21/FG;Relais, Schütze;;;;;;;;;;;4063151885700
+Phoenix Contact CB TM1 0.5A F1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800857;Phoenix Contact;2800857;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 0.5A F1 P;Relais, Schütze;;;;;;;;;;;4046356690263
+Phoenix Contact PLC-OPT-120UC/ 24DC/ – Solid-State-Relaismodul;PHX.2900367;Phoenix Contact;2900367;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT-120UC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356506816
+Phoenix Contact PLC-RSC- 24DC/2X21/F – Relaismodul;PHX.2910535;Phoenix Contact;2910535;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/2X21/F;Relais, Schütze;;;;;;;;;;;4055626486864
+Phoenix Contact D-DEK 1,5 GN – Trennplatte;PHX.2716949;Phoenix Contact;2716949;;;1;stk;Schaltgerät / Relais / Schütz;;;D-DEK 1,5 GN;Relais, Schütze;;;;;;;;;;;4017918062033
+Phoenix Contact D-UDK-RELG – Reihenklemmen, Abschlussdeckel;PHX.2777027;Phoenix Contact;2777027;;;1;stk;Schaltgerät / Relais / Schütz;;;D-UDK-RELG;Relais, Schütze;;;;;;;;;;;4017918068615
+Phoenix Contact UDK-RELG 2 – Relais, Grundklemme;PHX.2777030;Phoenix Contact;2777030;;;1;stk;Schaltgerät / Relais / Schütz;;;UDK-RELG 2;Relais, Schütze;;;;;;;;;;;4017918068622
+Phoenix Contact UDK-RELG 3 – Relais, Grundklemme;PHX.2777043;Phoenix Contact;2777043;;;1;stk;Schaltgerät / Relais / Schütz;;;UDK-RELG 3;Relais, Schütze;;;;;;;;;;;4017918068639
+Phoenix Contact UDK-RELG 7 – Relais, Grundklemme;PHX.2777069;Phoenix Contact;2777069;;;1;stk;Schaltgerät / Relais / Schütz;;;UDK-RELG 7;Relais, Schütze;;;;;;;;;;;4017918068653
+Phoenix Contact URELG 3 – Relais, Grundklemme;PHX.2820136;Phoenix Contact;2820136;;;1;stk;Schaltgerät / Relais / Schütz;;;URELG 3;Relais, Schütze;;;;;;;;;;;4017918076788
+Phoenix Contact URELG 4 – Relais, Grundklemme;PHX.2820149;Phoenix Contact;2820149;;;1;stk;Schaltgerät / Relais / Schütz;;;URELG 4;Relais, Schütze;;;;;;;;;;;4017918076795
+Phoenix Contact URELG 7 – Grundklemme;PHX.2820178;Phoenix Contact;2820178;;;1;stk;Schaltgerät / Relais / Schütz;;;URELG 7;Relais, Schütze;;;;;;;;;;;4017918076801
+Phoenix Contact URELG 2 – Relais, Grundklemme;PHX.2820262;Phoenix Contact;2820262;;;1;stk;Schaltgerät / Relais / Schütz;;;URELG 2;Relais, Schütze;;;;;;;;;;;4017918076818
+Phoenix Contact URELG 3-PMTK – Relais, Grundklemme;PHX.2820709;Phoenix Contact;2820709;;;1;stk;Schaltgerät / Relais / Schütz;;;URELG 3-PMTK;Relais, Schütze;;;;;;;;;;;4017918076832
+Phoenix Contact DB 50- 90 BK – Drahtbrücke;PHX.2820916;Phoenix Contact;2820916;;;1;stk;Schaltgerät / Relais / Schütz;;;DB 50- 90 BK;Relais, Schütze;;;;;;;;;;;4017918076894
+Phoenix Contact ST-REL4-KG230/21-21 – Relais, Relaisstecker;PHX.2822419;Phoenix Contact;2822419;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL4-KG230/21-21;Relais, Schütze;;;;;;;;;;;4017918077273
+Phoenix Contact ST-REL4-KG230/ 1- 1 – Relaisstecker;PHX.2822422;Phoenix Contact;2822422;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL4-KG230/ 1- 1;Relais, Schütze;;;;;;;;;;;4017918077280
+Phoenix Contact ST-REL4-KG 24/21-21 – Relais, Relaisstecker;PHX.2823308;Phoenix Contact;2823308;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL4-KG 24/21-21;Relais, Schütze;;;;;;;;;;;4017918077334
+Phoenix Contact ST-REL4-HG 24/21-21 – Relais, Relaisstecker;PHX.2823405;Phoenix Contact;2823405;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL4-HG 24/21-21;Relais, Schütze;;;;;;;;;;;4017918077372
+Phoenix Contact ST-REL2-KG 24/1 – Relais, Relaisstecker;PHX.2823625;Phoenix Contact;2823625;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL2-KG 24/1;Relais, Schütze;;;;;;;;;;;4017918077464
+Phoenix Contact ST-REL3-SG-B 24/21/P – Relais, Relaisstecker;PHX.2824255;Phoenix Contact;2824255;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL3-SG-B 24/21/P;Relais, Schütze;;;;;;;;;;;4017918077631
+Phoenix Contact ST-REL2-KG230AC/1AU – Relaisstecker;PHX.2826486;Phoenix Contact;2826486;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL2-KG230AC/1AU;Relais, Schütze;;;;;;;;;;;4017918077952
+Phoenix Contact ST-REL7-HG 24/4X21 – Relais, Relaisstecker;PHX.2827139;Phoenix Contact;2827139;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL7-HG 24/4X21;Relais, Schütze;;;;;;;;;;;4017918078140
+Phoenix Contact ST-REL3-KG 24/21 – Relais, Relaisstecker;PHX.2861014;Phoenix Contact;2861014;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL3-KG 24/21;Relais, Schütze;;;;;;;;;;;4017918078676
+Phoenix Contact ST-OV3- 24DC/ 60DC/3 – Relais, Solid-State-Relais;PHX.2903228;Phoenix Contact;2903228;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-OV3- 24DC/ 60DC/3;Relais, Schütze;;;;;;;;;;;4017918079000
+Phoenix Contact ST-OV2- 24DC/ 60DC/1 – Relais, Solid-State-Relais;PHX.2905035;Phoenix Contact;2905035;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-OV2- 24DC/ 60DC/1;Relais, Schütze;;;;;;;;;;;4017918079178
+Phoenix Contact ST-OV2- 24DC/ 24DC/5 – Relais, Solid-State-Relais;PHX.2905491;Phoenix Contact;2905491;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-OV2- 24DC/ 24DC/5;Relais, Schütze;;;;;;;;;;;4017918079444
+Phoenix Contact EMG 10-REL/KSR-G 24/ – Relaismodul;PHX.2940087;Phoenix Contact;2940087;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-REL/KSR-G 24/;Relais, Schütze;;;;;;;;;;;4017918079857
+Phoenix Contact DEK-REL- 24/I/1 – Relaismodul;PHX.2940171;Phoenix Contact;2940171;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-REL- 24/I/1;Relais, Schütze;;;;;;;;;;;4017918079895
+Phoenix Contact DEK-OE- 24DC/ 48DC/1 – Solid-State-Relaisklemme;PHX.2940207;Phoenix Contact;2940207;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE- 24DC/ 48DC/1;Relais, Schütze;;;;;;;;;;;4017918079901
+Phoenix Contact DEK-OE- 5DC/ 48DC/1 – Solid-State-Relaisklemme;PHX.2940223;Phoenix Contact;2940223;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE- 5DC/ 48DC/1;Relais, Schütze;;;;;;;;;;;4017918079925
+Phoenix Contact EMG 10-REL/KSR-G 24/ – Relaismodul;PHX.2940359;Phoenix Contact;2940359;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-REL/KSR-G 24/;Relais, Schütze;;;;;;;;;;;4017918080051
+Phoenix Contact EMG 17-REL/KSR- 24/2 – Relaismodul;PHX.2940391;Phoenix Contact;2940391;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-REL/KSR- 24/2;Relais, Schütze;;;;;;;;;;;4017918080068
+Phoenix Contact EMG 17-REL/KSR- 60/2 – Relaismodul;PHX.2940414;Phoenix Contact;2940414;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-REL/KSR- 60/2;Relais, Schütze;;;;;;;;;;;4017918080082
+Phoenix Contact EMG 17-REL/KSR-W230/ – Relaismodul;PHX.2940430;Phoenix Contact;2940430;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-REL/KSR-W230/;Relais, Schütze;;;;;;;;;;;4017918080105
+Phoenix Contact EIK1-SVN-24P – Solid-State-Relaismodul;PHX.2940799;Phoenix Contact;2940799;;;1;stk;Schaltgerät / Relais / Schütz;;;EIK1-SVN-24P;Relais, Schütze;;;;;;;;;;;4017918080242
+Phoenix Contact DEK-REL- 24/O/1 – Relaismodul;PHX.2941154;Phoenix Contact;2941154;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-REL- 24/O/1;Relais, Schütze;;;;;;;;;;;4017918080310
+Phoenix Contact DEK-REL- 5/I/1 – Relaismodul;PHX.2941183;Phoenix Contact;2941183;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-REL- 5/I/1;Relais, Schütze;;;;;;;;;;;4017918080334
+Phoenix Contact DEK-OV- 5DC/ 24DC/ – Solid-State-Relaisklemme;PHX.2941361;Phoenix Contact;2941361;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OV- 5DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918080389
+Phoenix Contact DEK-OV- 24DC/ 24DC/ – Solid-State-Relaisklemme;PHX.2941374;Phoenix Contact;2941374;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OV- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918080396
+Phoenix Contact DEK-OV- 12DC/ 24DC/ – Solid-State-Relaisklemme;PHX.2941387;Phoenix Contact;2941387;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OV- 12DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918080402
+Phoenix Contact EMG 17-REL/KSR- 24/2 – Relaismodul;PHX.2941439;Phoenix Contact;2941439;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-REL/KSR- 24/2;Relais, Schütze;;;;;;;;;;;4017918080433
+Phoenix Contact EMG 17-REL/KSR-W230/ – Relaismodul;PHX.2941468;Phoenix Contact;2941468;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-REL/KSR-W230/;Relais, Schütze;;;;;;;;;;;4017918080464
+Phoenix Contact EMG 17-REL/KSR-G 24/ – Relais;PHX.2941646;Phoenix Contact;2941646;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-REL/KSR-G 24/;Relais, Schütze;;;;;;;;;;;4017918080556
+Phoenix Contact EMG 10-REL/KSR-G 24/ – Relaismodul;PHX.2942108;Phoenix Contact;2942108;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-REL/KSR-G 24/;Relais, Schütze;;;;;;;;;;;4017918080594
+Phoenix Contact EMG 10-REL/KSR-G 24/ – Relaismodul;PHX.2942153;Phoenix Contact;2942153;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-REL/KSR-G 24/;Relais, Schütze;;;;;;;;;;;4017918080648
+Phoenix Contact EMG 10-REL/KSR- 24/2 – Relaismodul;PHX.2942658;Phoenix Contact;2942658;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-REL/KSR- 24/2;Relais, Schütze;;;;;;;;;;;4017918080808
+Phoenix Contact EMG 10-REL/KSR-G 24/ – Relaismodul;PHX.2942807;Phoenix Contact;2942807;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-REL/KSR-G 24/;Relais, Schütze;;;;;;;;;;;4017918080853
+Phoenix Contact EMG 17-OV-TTL/ 24DC/ – Solid-State-Relaismodul;PHX.2943259;Phoenix Contact;2943259;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-OV-TTL/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918107543
+Phoenix Contact EMG 10-OV- 5DC/24DC – Solid-State-Relaismodul;PHX.2944203;Phoenix Contact;2944203;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-OV- 5DC/24DC;Relais, Schütze;;;;;;;;;;;4017918081508
+Phoenix Contact EMG 10-OV- 12DC/24DC – Solid-State-Relaismodul;PHX.2944216;Phoenix Contact;2944216;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-OV- 12DC/24DC;Relais, Schütze;;;;;;;;;;;4017918081515
+Phoenix Contact EMG 10-OV- 24DC/24DC – Solid-State-Relaismodul;PHX.2944229;Phoenix Contact;2944229;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-OV- 24DC/24DC;Relais, Schütze;;;;;;;;;;;4017918081522
+Phoenix Contact EMG 10-OV-230AC/24DC – Solid-State-Relaismodul;PHX.2944274;Phoenix Contact;2944274;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-OV-230AC/24DC;Relais, Schütze;;;;;;;;;;;4017918081577
+Phoenix Contact EMG 22-REL/KSR-W230/ – Relais, Relaismodul;PHX.2944795;Phoenix Contact;2944795;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-REL/KSR-W230/;Relais, Schütze;;;;;;;;;;;4017918081713
+Phoenix Contact EMG 17-REL/KSR- 24/2 – Relais, Relaismodul;PHX.2946366;Phoenix Contact;2946366;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-REL/KSR- 24/2;Relais, Schütze;;;;;;;;;;;4017918082284
+Phoenix Contact EMG 17-OV- 24DC/ 24D – Solid-State-Relaismodul;PHX.2946803;Phoenix Contact;2946803;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-OV- 24DC/ 24D;Relais, Schütze;;;;;;;;;;;4017918082444
+Phoenix Contact EMG 22-REL/KSR- 24/2 – Relaismodul;PHX.2947721;Phoenix Contact;2947721;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-REL/KSR- 24/2;Relais, Schütze;;;;;;;;;;;4017918082840
+Phoenix Contact EMG 12-OV- 24DC/ 60D – Solid-State-Relaismodul;PHX.2948746;Phoenix Contact;2948746;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 12-OV- 24DC/ 60D;Relais, Schütze;;;;;;;;;;;4017918083410
+Phoenix Contact EMG 12-OV- 24DC/240A – Solid-State-Relaismodul;PHX.2948827;Phoenix Contact;2948827;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 12-OV- 24DC/240A;Relais, Schütze;;;;;;;;;;;4017918083496
+Phoenix Contact EMG 10-OE- 24DC/ 48D – Solid-State-Relaismodul;PHX.2948908;Phoenix Contact;2948908;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-OE- 24DC/ 48D;Relais, Schütze;;;;;;;;;;;4017918083571
+Phoenix Contact EMG 12-REL/KSR- 24/1 – Relais, Relaismodul;PHX.2949240;Phoenix Contact;2949240;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 12-REL/KSR- 24/1;Relais, Schütze;;;;;;;;;;;4017918083748
+Phoenix Contact EMG 45-DIO 8E-1N5408 – Diodenbaustein;PHX.2949389;Phoenix Contact;2949389;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 45-DIO 8E-1N5408;Relais, Schütze;;;;;;;;;;;4017918083779
+Phoenix Contact EMG 22-DIO 4E – Diodenbaustein;PHX.2950048;Phoenix Contact;2950048;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-DIO 4E;Relais, Schütze;;;;;;;;;;;4017918083922
+Phoenix Contact EMG 22-DIO 7P – Diodenbaustein;PHX.2950064;Phoenix Contact;2950064;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-DIO 7P;Relais, Schütze;;;;;;;;;;;4017918083939
+Phoenix Contact EMG 22-DIO 7M – Diodenbaustein;PHX.2950077;Phoenix Contact;2950077;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-DIO 7M;Relais, Schütze;;;;;;;;;;;4017918083946
+Phoenix Contact EMG 45-DIO 8E – Diodenbaustein;PHX.2950103;Phoenix Contact;2950103;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 45-DIO 8E;Relais, Schütze;;;;;;;;;;;4017918083953
+Phoenix Contact EMG 45-DIO14P – Diodenbaustein;PHX.2950116;Phoenix Contact;2950116;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 45-DIO14P;Relais, Schütze;;;;;;;;;;;4017918083960
+Phoenix Contact EMG 45-DIO14M – Diodenbaustein;PHX.2950129;Phoenix Contact;2950129;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 45-DIO14M;Relais, Schütze;;;;;;;;;;;4017918083977
+Phoenix Contact EMG 45-DIO14M/LP – Diodenbaustein;PHX.2950132;Phoenix Contact;2950132;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 45-DIO14M/LP;Relais, Schütze;;;;;;;;;;;4017918083984
+Phoenix Contact EMG 22-REL/KSR- 24/2 – Relais, Relaismodul;PHX.2950323;Phoenix Contact;2950323;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-REL/KSR- 24/2;Relais, Schütze;;;;;;;;;;;4017918083991
+Phoenix Contact EMG 22-REL/KSR- 24/2 – Relaismodul;PHX.2951885;Phoenix Contact;2951885;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-REL/KSR- 24/2;Relais, Schütze;;;;;;;;;;;4017918084295
+Phoenix Contact EMG 22-REL/KSR-G 24/ – Hybridrelais;PHX.2952350;Phoenix Contact;2952350;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-REL/KSR-G 24/;Relais, Schütze;;;;;;;;;;;4017918084455
+Phoenix Contact EMG 22-DIO 4E-1N5408 – Diodenbaustein;PHX.2952790;Phoenix Contact;2952790;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-DIO 4E-1N5408;Relais, Schütze;;;;;;;;;;;4017918084486
+Phoenix Contact EMG 22-REL/KSR-230/2 – Relaismodul;PHX.2952855;Phoenix Contact;2952855;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-REL/KSR-230/2;Relais, Schütze;;;;;;;;;;;4017918084493
+Phoenix Contact EMG 17-REL/KSR- 24/2 – Relais, Relaismodul;PHX.2953854;Phoenix Contact;2953854;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-REL/KSR- 24/2;Relais, Schütze;;;;;;;;;;;4017918084622
+Phoenix Contact EMG 17-OV- 24DC/ 60D – Solid-State-Relaismodul;PHX.2954154;Phoenix Contact;2954154;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-OV- 24DC/ 60D;Relais, Schütze;;;;;;;;;;;4017918084813
+Phoenix Contact EMG 17-OV- 24DC/240A – Solid-State-Relaismodul;PHX.2954235;Phoenix Contact;2954235;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-OV- 24DC/240A;Relais, Schütze;;;;;;;;;;;4017918084899
+Phoenix Contact EMG 17-OV-230AC/240A – Solid-State-Relaismodul;PHX.2954280;Phoenix Contact;2954280;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-OV-230AC/240A;Relais, Schütze;;;;;;;;;;;4017918084943
+Phoenix Contact EMG 90-DIO 32M/LP – Diodenbaustein;PHX.2954785;Phoenix Contact;2954785;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 90-DIO 32M/LP;Relais, Schütze;;;;;;;;;;;4017918085124
+Phoenix Contact EMG 45-DIO 8E/LP – Diodenbaustein;PHX.2954798;Phoenix Contact;2954798;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 45-DIO 8E/LP;Relais, Schütze;;;;;;;;;;;4017918085131
+Phoenix Contact EMG 90-DIO 16E/LP – Diodenbaustein;PHX.2954808;Phoenix Contact;2954808;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 90-DIO 16E/LP;Relais, Schütze;;;;;;;;;;;4017918085148
+Phoenix Contact EMG 90-DIO 17E – Diodenbaustein;PHX.2954895;Phoenix Contact;2954895;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 90-DIO 17E;Relais, Schütze;;;;;;;;;;;4017918085179
+Phoenix Contact EMG 90-DIO 32M – Diodenbaustein;PHX.2954934;Phoenix Contact;2954934;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 90-DIO 32M;Relais, Schütze;;;;;;;;;;;4017918085193
+Phoenix Contact EMG 17-REL/SG-B 24/2 – Relaismodul;PHX.2956411;Phoenix Contact;2956411;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-REL/SG-B 24/2;Relais, Schütze;;;;;;;;;;;4017918085773
+Phoenix Contact REL-MR-G 24/1 – Relais, Einzelrelais;PHX.2961037;Phoenix Contact;2961037;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-G 24/1;Relais, Schütze;;;;;;;;;;;4017918087074
+Phoenix Contact DEK-REL- 24/1/SEN – Relaismodul;PHX.2964050;Phoenix Contact;2964050;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-REL- 24/1/SEN;Relais, Schütze;;;;;;;;;;;4017918099367
+Phoenix Contact DEK-REL- 24/1/AKT – Relaismodul;PHX.2964063;Phoenix Contact;2964063;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-REL- 24/1/AKT;Relais, Schütze;;;;;;;;;;;4017918099374
+Phoenix Contact DEK-REL- 24/1/S – Relaismodul;PHX.2964131;Phoenix Contact;2964131;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-REL- 24/1/S;Relais, Schütze;;;;;;;;;;;4017918101015
+Phoenix Contact ELR W3/ 9-500 – Wendelastrelais;PHX.2964186;Phoenix Contact;2964186;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR W3/ 9-500;Relais, Schütze;;;;;;;;;;;4017918099398
+Phoenix Contact DEK-OE- 24DC/ 24DC/1 – Solid-State-Relaisklemme;PHX.2964283;Phoenix Contact;2964283;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE- 24DC/ 24DC/1;Relais, Schütze;;;;;;;;;;;4017918107413
+Phoenix Contact DEK-OV- 24DC/ 24DC/ – Solid-State-Relaisklemme;PHX.2964296;Phoenix Contact;2964296;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OV- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918104191
+Phoenix Contact DEK-OE- 24DC/ 24DC/1 – Solid-State-Relaisklemme;PHX.2964348;Phoenix Contact;2964348;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE- 24DC/ 24DC/1;Relais, Schütze;;;;;;;;;;;4017918107420
+Phoenix Contact EMG 10-REL/KSR-230/2 – Relaismodul;PHX.2964393;Phoenix Contact;2964393;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-REL/KSR-230/2;Relais, Schütze;;;;;;;;;;;4017918107451
+Phoenix Contact DEK-REL-G24/21 – Relaismodul;PHX.2964500;Phoenix Contact;2964500;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-REL-G24/21;Relais, Schütze;;;;;;;;;;;4017918117733
+Phoenix Contact UMK-16 RM 24DC/MKDS – Mehrfachrelaisbaustein;PHX.2972990;Phoenix Contact;2972990;;;1;stk;Schaltgerät / Relais / Schütz;;;UMK-16 RM 24DC/MKDS;Relais, Schütze;;;;;;;;;;;4017918088910
+Phoenix Contact TMC 1 M1 100 2,0A – Thermomagnetischer Geräteschutzschalter;PHX.914455;Phoenix Contact;914455;;;1;stk;Schaltgerät / Relais / Schütz;;;TMC 1 M1 100 2,0A;Relais, Schütze;;;;;;;;;;;4017918009137
+Phoenix Contact TMC 1 M1 100 5,0A – Thermomagnetischer Geräteschutzschalter;PHX.914497;Phoenix Contact;914497;;;1;stk;Schaltgerät / Relais / Schütz;;;TMC 1 M1 100 5,0A;Relais, Schütze;;;;;;;;;;;4017918009175
+Phoenix Contact TMC 1 M1 100 6,0A – Thermomagnetischer Geräteschutzschalter;PHX.914507;Phoenix Contact;914507;;;1;stk;Schaltgerät / Relais / Schütz;;;TMC 1 M1 100 6,0A;Relais, Schütze;;;;;;;;;;;4017918009182
+Phoenix Contact TMC 1 M1 100 16,0A – Thermomagnetischer Geräteschutzschalter;PHX.914549;Phoenix Contact;914549;;;1;stk;Schaltgerät / Relais / Schütz;;;TMC 1 M1 100 16,0A;Relais, Schütze;;;;;;;;;;;4017918009229
+Phoenix Contact TMC 1 M1 200 2,0A – Thermomagnetischer Geräteschutzschalter;PHX.914633;Phoenix Contact;914633;;;1;stk;Schaltgerät / Relais / Schütz;;;TMC 1 M1 200 2,0A;Relais, Schütze;;;;;;;;;;;4017918009311
+Phoenix Contact RIF-2-RPT-LV-24AC/4X – Relaismodul;PHX.2903306;Phoenix Contact;2903306;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-2-RPT-LV-24AC/4X;Relais, Schütze;;;;;;;;;;;4046356732147
+Phoenix Contact ELR H3-SC- 24DC/500A – Hybridmotorstarter;PHX.2900530;Phoenix Contact;2900530;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-SC- 24DC/500A;Relais, Schütze;;;;;;;;;;;4046356526012
+Phoenix Contact EM-PNET-GATEWAY-IFS – Datenschnittstelle;PHX.2904472;Phoenix Contact;2904472;;;1;stk;Schaltgerät / Relais / Schütz;;;EM-PNET-GATEWAY-IFS;Relais, Schütze;;;;;;;;;;;4046356826471
+Phoenix Contact EMD-BL-3V-400-PT – Überwachungsrelais;PHX.2903526;Phoenix Contact;2903526;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-BL-3V-400-PT;Relais, Schütze;;;;;;;;;;;4046356747226
+Phoenix Contact ELR H5-SC- 24DC/500A – Hybridmotorstarter;PHX.2900538;Phoenix Contact;2900538;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-SC- 24DC/500A;Relais, Schütze;;;;;;;;;;;4046356526104
+Phoenix Contact RIF-0-BPT/21 – Relaissockel;PHX.2900958;Phoenix Contact;2900958;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-BPT/21;Relais, Schütze;;;;;;;;;;;4046356733014
+Phoenix Contact REL-MR- 24DC/21AU/MS – Einzelrelais;PHX.2909645;Phoenix Contact;2909645;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24DC/21AU/MS;Relais, Schütze;;;;;;;;;;;4055626377803
+Phoenix Contact REL-PR3- 24DC/3X1 – Einzelrelais;PHX.2903706;Phoenix Contact;2903706;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-PR3- 24DC/3X1;Relais, Schütze;;;;;;;;;;;4046356759182
+Phoenix Contact MACX-MR-V-600-PT – Überwachungsrelais;PHX.1336507;Phoenix Contact;1336507;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-V-600-PT;Relais, Schütze;;;;;;;;;;;4063151636562
+Phoenix Contact MACX-MR-3V-690-PT – Überwachungsrelais;PHX.1336412;Phoenix Contact;1336412;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-3V-690-PT;Relais, Schütze;;;;;;;;;;;4063151636777
+Phoenix Contact MACX-MR-C-10-PT – Überwachungsrelais;PHX.1336512;Phoenix Contact;1336512;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-C-10-PT;Relais, Schütze;;;;;;;;;;;4063151636784
+Phoenix Contact MACX-MR-PTC-PT – MSR-Technik, Überwachungsrelais;PHX.1336527;Phoenix Contact;1336527;;;1;stk;Schaltgerät / Relais / Schütz;;;MACX-MR-PTC-PT;Relais, Schütze;;;;;;;;;;;4063151637712
+Phoenix Contact REL-MR- 24DC/21 – Einzelrelais;PHX.2961105;Phoenix Contact;2961105;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24DC/21;Relais, Schütze;;;;;;;;;;;4017918130893
+Phoenix Contact REL-MR- 60DC/21 – Einzelrelais;PHX.2961118;Phoenix Contact;2961118;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 60DC/21;Relais, Schütze;;;;;;;;;;;4017918130886
+Phoenix Contact REL-MR- 24DC/21AU – Einzelrelais;PHX.2961121;Phoenix Contact;2961121;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24DC/21AU;Relais, Schütze;;;;;;;;;;;4017918130879
+Phoenix Contact REL-MR- 60DC/21AU – Einzelrelais;PHX.2961134;Phoenix Contact;2961134;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 60DC/21AU;Relais, Schütze;;;;;;;;;;;4017918130848
+Phoenix Contact DEK-OV- 24DC/240AC/8 – Solid-State-Relaisklemme;PHX.2964649;Phoenix Contact;2964649;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OV- 24DC/240AC/8;Relais, Schütze;;;;;;;;;;;4017918131043
+Phoenix Contact PLC-BSC- 24DC/21 – Relaissockel;PHX.2966016;Phoenix Contact;2966016;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 24DC/21;Relais, Schütze;;;;;;;;;;;4017918130794
+Phoenix Contact PLC-BSC- 24UC/21 – Relaissockel;PHX.2966029;Phoenix Contact;2966029;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 24UC/21;Relais, Schütze;;;;;;;;;;;4017918139216
+Phoenix Contact PLC-BSC-230UC/21 – Relaissockel;PHX.2966045;Phoenix Contact;2966045;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC-230UC/21;Relais, Schütze;;;;;;;;;;;4017918130824
+Phoenix Contact PLC-BSC- 24DC/ 1/ACT – Relaissockel;PHX.2966058;Phoenix Contact;2966058;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 24DC/ 1/ACT;Relais, Schütze;;;;;;;;;;;4017918130817
+Phoenix Contact PLC-BSC- 24DC/ 1/SEN – Relaissockel;PHX.2966061;Phoenix Contact;2966061;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 24DC/ 1/SEN;Relais, Schütze;;;;;;;;;;;4017918130831
+Phoenix Contact PLC-RSC- 24DC/21 – Relaismodul;PHX.2966171;Phoenix Contact;2966171;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/21;Relais, Schütze;;;;;;;;;;;4017918130732
+Phoenix Contact PLC-RSC- 24UC/21 – Relaismodul;PHX.2966184;Phoenix Contact;2966184;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24UC/21;Relais, Schütze;;;;;;;;;;;4017918130725
+Phoenix Contact PLC-RSC-120UC/21 – Relaismodul;PHX.2966197;Phoenix Contact;2966197;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-120UC/21;Relais, Schütze;;;;;;;;;;;4017918130718
+Phoenix Contact PLC-RSC-230UC/21 – Relaismodul;PHX.2966207;Phoenix Contact;2966207;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-230UC/21;Relais, Schütze;;;;;;;;;;;4017918130695
+Phoenix Contact PLC-RSC- 24DC/ 1/ACT – Relaismodul;PHX.2966210;Phoenix Contact;2966210;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/ 1/ACT;Relais, Schütze;;;;;;;;;;;4017918130671
+Phoenix Contact FBST 6-PLC RD – Einzelsteckbrücke;PHX.2966236;Phoenix Contact;2966236;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 6-PLC RD;Relais, Schütze;;;;;;;;;;;4017918130862
+Phoenix Contact PLC-RSC- 24DC/21AU – Relaismodul;PHX.2966265;Phoenix Contact;2966265;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/21AU;Relais, Schütze;;;;;;;;;;;4017918131036
+Phoenix Contact PLC-RSC- 24UC/21AU – Relaismodul;PHX.2966278;Phoenix Contact;2966278;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24UC/21AU;Relais, Schütze;;;;;;;;;;;4017918131029
+Phoenix Contact PLC-RSC-230UC/21AU – Relaismodul;PHX.2966294;Phoenix Contact;2966294;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-230UC/21AU;Relais, Schütze;;;;;;;;;;;4017918130787
+Phoenix Contact OPT-24DC/ 24DC/ 2 – Miniatur-Solid-State-Relais;PHX.2966595;Phoenix Contact;2966595;;;1;stk;Schaltgerät / Relais / Schütz;;;OPT-24DC/ 24DC/ 2;Relais, Schütze;;;;;;;;;;;4017918130947
+Phoenix Contact OPT-24DC/ 48DC/100 – Miniatur-Solid-State-Relais;PHX.2966618;Phoenix Contact;2966618;;;1;stk;Schaltgerät / Relais / Schütz;;;OPT-24DC/ 48DC/100;Relais, Schütze;;;;;;;;;;;4017918130466
+Phoenix Contact PLC-OSC- 24DC/ 24DC/ – Solid-State-Relaismodul;PHX.2966634;Phoenix Contact;2966634;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918130480
+Phoenix Contact PLC-OSC-230UC/ 24DC/ – Solid-State-Relaismodul;PHX.2966663;Phoenix Contact;2966663;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC-230UC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918130503
+Phoenix Contact PLC-OSC- 24DC/ 24DC/ – Solid-State-Relaismodul;PHX.2966676;Phoenix Contact;2966676;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918130510
+Phoenix Contact FBST 500-PLC BU – Endlossteckbrücke;PHX.2966692;Phoenix Contact;2966692;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 500-PLC BU;Relais, Schütze;;;;;;;;;;;4017918130534
+Phoenix Contact PLC-OSC- 24DC/ 48DC/ – Solid-State-Relaismodul;PHX.2966728;Phoenix Contact;2966728;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/ 48DC/;Relais, Schütze;;;;;;;;;;;4017918130565
+Phoenix Contact PLC-OSC-230UC/ 48DC/ – Solid-State-Relaismodul;PHX.2966757;Phoenix Contact;2966757;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC-230UC/ 48DC/;Relais, Schütze;;;;;;;;;;;4017918130589
+Phoenix Contact PLC-OSC- 24DC/ 48DC/ – Solid-State-Relaismodul;PHX.2966773;Phoenix Contact;2966773;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/ 48DC/;Relais, Schütze;;;;;;;;;;;4017918130596
+Phoenix Contact FBST 500-PLC RD – Endlossteckbrücke;PHX.2966786;Phoenix Contact;2966786;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 500-PLC RD;Relais, Schütze;;;;;;;;;;;4017918130602
+Phoenix Contact FBST 6-PLC BU – Einzelsteckbrücke;PHX.2966812;Phoenix Contact;2966812;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 6-PLC BU;Relais, Schütze;;;;;;;;;;;4017918130633
+Phoenix Contact FBST 6-PLC GY – Einzelsteckbrücke;PHX.2966825;Phoenix Contact;2966825;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 6-PLC GY;Relais, Schütze;;;;;;;;;;;4017918130640
+Phoenix Contact FBST 500-PLC GY – Endlossteckbrücke;PHX.2966838;Phoenix Contact;2966838;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 500-PLC GY;Relais, Schütze;;;;;;;;;;;4017918130657
+Phoenix Contact PLC-ATP BK – Trennplatte;PHX.2966841;Phoenix Contact;2966841;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-ATP BK;Relais, Schütze;;;;;;;;;;;4017918130664
+Phoenix Contact CSS 0.75-3/3-EMC – Drehzahlstarter;PHX.1201829;Phoenix Contact;1201829;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.75-3/3-EMC;Relais, Schütze;;;;;;;;;;;4063151265397
+Phoenix Contact CSS 1.5-1/3-EMC – Drehzahlstarter;PHX.1201642;Phoenix Contact;1201642;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 1.5-1/3-EMC;Relais, Schütze;;;;;;;;;;;4063151264994
+Phoenix Contact CSS 0.55-1/3-EMC – Drehzahlstarter;PHX.1201602;Phoenix Contact;1201602;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.55-1/3-EMC;Relais, Schütze;;;;;;;;;;;4063151265571
+Phoenix Contact CSS 0.75-1/3 – Drehzahlstarter;PHX.1201509;Phoenix Contact;1201509;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.75-1/3;Relais, Schütze;;;;;;;;;;;4063151265373
+Phoenix Contact CSS 0.55-1/3 – Drehzahlstarter;PHX.1201494;Phoenix Contact;1201494;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.55-1/3;Relais, Schütze;;;;;;;;;;;4063151265199
+Phoenix Contact CSS 0.37-1/3 – Drehzahlstarter;PHX.1201135;Phoenix Contact;1201135;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.37-1/3;Relais, Schütze;;;;;;;;;;;4063151263454
+Phoenix Contact CSS 0.25-1/3 – Drehzahlstarter;PHX.1201132;Phoenix Contact;1201132;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.25-1/3;Relais, Schütze;;;;;;;;;;;4063151263966
+Phoenix Contact REL-IR4/LDP-220DC/4X – Einzelrelais;PHX.2903675;Phoenix Contact;2903675;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR4/LDP-220DC/4X;Relais, Schütze;;;;;;;;;;;4046356758888
+Phoenix Contact PTCB E1 24DC/0.5A SI – Elektronischer Geräteschutzschalter;PHX.1361043;Phoenix Contact;1361043;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/0.5A SI;Relais, Schütze;;;;;;;;;;;4063151697099
+Phoenix Contact PTCB TM1 1A M1 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1575557;Phoenix Contact;1575557;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 1A M1 NO P;Relais, Schütze;;;;;;;;;;;4067923064829
+Phoenix Contact PTCB TM1 0.5A M1 NO – Thermomagnetischer Geräteschutzschalter;PHX.1575555;Phoenix Contact;1575555;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 0.5A M1 NO;Relais, Schütze;;;;;;;;;;;4067923063754
+Phoenix Contact PSR-SPP- 24DC/FSP2/2 – Koppelrelais;PHX.2986588;Phoenix Contact;2986588;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24DC/FSP2/2;Relais, Schütze;;;;;;;;;;;4046356553339
+Phoenix Contact ETD-BL-2T-I-230 – Zeitrelais;PHX.2907713;Phoenix Contact;2907713;;;1;stk;Schaltgerät / Relais / Schütz;;;ETD-BL-2T-I-230;Relais, Schütze;;;;;;;;;;;4055626220758
+Phoenix Contact PSR-MM25-1NO-2DO-24D – Sicherheitsschaltgerät;PHX.2702356;Phoenix Contact;2702356;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MM25-1NO-2DO-24D;Relais, Schütze;;;;;;;;;;;4055626133218
+Phoenix Contact REL-IR/L-230AC/4X21/ – Einzelrelais;PHX.1819324;Phoenix Contact;1819324;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR/L-230AC/4X21/;Relais, Schütze;;;;;;;;;;;4067923448889
+Phoenix Contact REL-SR- 24DC/2X21/FG – Sicherheitsrelais;PHX.2908777;Phoenix Contact;2908777;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-SR- 24DC/2X21/FG;Relais, Schütze;;;;;;;;;;;4055626338651
+Phoenix Contact PSR-MC72-2NO-1DO-24D – Sicherheitsrelais;PHX.2702097;Phoenix Contact;2702097;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC72-2NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356952491
+Phoenix Contact ELR 1-SC-24DC/600AC- – Halbleiterschütz;PHX.1032926;Phoenix Contact;1032926;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR 1-SC-24DC/600AC-;Relais, Schütze;;;;;;;;;;;4055626536897
+Phoenix Contact EMD-BL-PH-480 – Überwachungsrelais;PHX.2903527;Phoenix Contact;2903527;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-BL-PH-480;Relais, Schütze;;;;;;;;;;;4046356747233
+Phoenix Contact CBB TM 12 2X6RC P-PT – Potenzialverteiler;PHX.2801483;Phoenix Contact;2801483;;;1;stk;Schaltgerät / Relais / Schütz;;;CBB TM 12 2X6RC P-PT;Relais, Schütze;;;;;;;;;;;4046356782333
+Phoenix Contact CBL-SC-24UC/20/32A – Installationsschütz;PHX.1791348;Phoenix Contact;1791348;;;1;stk;Schaltgerät / Relais / Schütz;;;CBL-SC-24UC/20/32A;Relais, Schütze;;;;;;;;;;;4067923411210
+Phoenix Contact REL-MR-BL-24DC/21HC/ – Einzelrelais;PHX.2908180;Phoenix Contact;2908180;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-BL-24DC/21HC/;Relais, Schütze;;;;;;;;;;;4055626277899
+Phoenix Contact PTCB BE PT 6 – Basiselement;PHX.1567576;Phoenix Contact;1567576;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB BE PT 6;Relais, Schütze;;;;;;;;;;;4067923054332
+Phoenix Contact PTCB TM1 2A F2 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1509520;Phoenix Contact;1509520;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 2A F2 NO P;Relais, Schütze;;;;;;;;;;;4063151970444
+Phoenix Contact PTCB TM2 6A M1 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1575624;Phoenix Contact;1575624;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM2 6A M1 NO P;Relais, Schütze;;;;;;;;;;;4067923064676
+Phoenix Contact PSR-M-B4-SDI16-SDO4- – Sicherheitsmodul;PHX.1738572;Phoenix Contact;1738572;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-B4-SDI16-SDO4-;Relais, Schütze;;;;;;;;;;;4067923301719
+Phoenix Contact FBST 50-PLC BU – Einzelsteckbrücke;PHX.1081051;Phoenix Contact;1081051;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 50-PLC BU;Relais, Schütze;;;;;;;;;;;4055626807072
+Phoenix Contact PLC-BSC-120UC/ 1/SEN – Relaissockel;PHX.2966074;Phoenix Contact;2966074;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC-120UC/ 1/SEN;Relais, Schütze;;;;;;;;;;;4017918130756
+Phoenix Contact PLC-RSC-120UC/ 1AU/S – Relaismodul;PHX.2966320;Phoenix Contact;2966320;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-120UC/ 1AU/S;Relais, Schütze;;;;;;;;;;;4017918130688
+Phoenix Contact PLC-RPT-230AC/21HC/S – Relaismodul;PHX.1079404;Phoenix Contact;1079404;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-230AC/21HC/S;Relais, Schütze;;;;;;;;;;;4055626798677
+Phoenix Contact PSR-PC20-1NO-1NC-24D – Koppelrelais;PHX.2700578;Phoenix Contact;2700578;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PC20-1NO-1NC-24D;Relais, Schütze;;;;;;;;;;;4046356916400
+Phoenix Contact PSR-MS45-1NO-1DO-24D – Sicherheitsrelais;PHX.2904955;Phoenix Contact;2904955;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MS45-1NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356904056
+Phoenix Contact PSR-MS20-1NO-1DO-24D – Sicherheitsrelais;PHX.2904950;Phoenix Contact;2904950;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MS20-1NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356904988
+Phoenix Contact CB TM1 3A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800838;Phoenix Contact;2800838;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 3A SFB P;Relais, Schütze;;;;;;;;;;;4046356689892
+Phoenix Contact CB TM1 5A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800840;Phoenix Contact;2800840;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 5A SFB P;Relais, Schütze;;;;;;;;;;;4046356689915
+Phoenix Contact ELR H3-IES-PT- 24DC/ – Hybridmotorstarter;PHX.2903918;Phoenix Contact;2903918;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-PT- 24DC/;Relais, Schütze;;;;;;;;;;;4046356771412
+Phoenix Contact RIF-0-RPT-12DC/21 – Relaismodul;PHX.2903371;Phoenix Contact;2903371;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-RPT-12DC/21;Relais, Schütze;;;;;;;;;;;4046356731928
+Phoenix Contact PLC-TR-1T-MUL-300M – Zeitrelais;PHX.2910140;Phoenix Contact;2910140;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-TR-1T-MUL-300M;Relais, Schütze;;;;;;;;;;;4055626430492
+Phoenix Contact ELR 1-SC-230AC/600AC – Halbleiterschütz;PHX.1032920;Phoenix Contact;1032920;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR 1-SC-230AC/600AC;Relais, Schütze;;;;;;;;;;;4055626537849
+Phoenix Contact ELR 1-SC-230AC/600AC – Halbleiterschütz;PHX.1032922;Phoenix Contact;1032922;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR 1-SC-230AC/600AC;Relais, Schütze;;;;;;;;;;;4055626536477
+Phoenix Contact PLC-TR-1T-MUL-300M-P – Zeitrelais;PHX.2910141;Phoenix Contact;2910141;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-TR-1T-MUL-300M-P;Relais, Schütze;;;;;;;;;;;4055626430607
+Phoenix Contact ELR 1-SC-230AC/600AC – Halbleiterschütz;PHX.1032927;Phoenix Contact;1032927;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR 1-SC-230AC/600AC;Relais, Schütze;;;;;;;;;;;4055626538105
+Phoenix Contact EMD-BL-PTC – Überwachungsrelais;PHX.2906252;Phoenix Contact;2906252;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-BL-PTC;Relais, Schütze;;;;;;;;;;;4055626053738
+Phoenix Contact ELR 1-SC-24DC/600AC- – Halbleiterschütz;PHX.1032921;Phoenix Contact;1032921;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR 1-SC-24DC/600AC-;Relais, Schütze;;;;;;;;;;;4055626537924
+Phoenix Contact ELR 1-SC-24DC/600AC- – Halbleiterschütz;PHX.1032919;Phoenix Contact;1032919;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR 1-SC-24DC/600AC-;Relais, Schütze;;;;;;;;;;;4055626537726
+Phoenix Contact RIF-1-RPT-LDP-24DC/2 – Relaismodul;PHX.2908215;Phoenix Contact;2908215;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LDP-24DC/2;Relais, Schütze;;;;;;;;;;;4055626289151
+Phoenix Contact FBST 50-PLC RD – Einzelsteckbrücke;PHX.1081050;Phoenix Contact;1081050;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 50-PLC RD;Relais, Schütze;;;;;;;;;;;4055626807812
+Phoenix Contact EMD 12-REL/KSR-G 24/ – Relais, Relaismodul;PHX.2946560;Phoenix Contact;2946560;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD 12-REL/KSR-G 24/;Relais, Schütze;;;;;;;;;;;4017918082307
+Phoenix Contact REL-MR- 24DC/21HC – Einzelrelais;PHX.2961312;Phoenix Contact;2961312;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24DC/21HC;Relais, Schütze;;;;;;;;;;;4017918187576
+Phoenix Contact PLC-RSC- 12DC/21 – Relaismodul;PHX.2966906;Phoenix Contact;2966906;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 12DC/21;Relais, Schütze;;;;;;;;;;;4017918159580
+Phoenix Contact PLC-BSC- 24UC/21-21 – Relaissockel;PHX.2967028;Phoenix Contact;2967028;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 24UC/21-21;Relais, Schütze;;;;;;;;;;;4017918156466
+Phoenix Contact FBST 500-PLC BN – Endlossteckbrücke;PHX.2967976;Phoenix Contact;2967976;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 500-PLC BN;Relais, Schütze;;;;;;;;;;;4017918188788
+Phoenix Contact OPT- 5DC/ 24DC/ 2 – Miniatur-Solid-State-Relais;PHX.2967989;Phoenix Contact;2967989;;;1;stk;Schaltgerät / Relais / Schütz;;;OPT- 5DC/ 24DC/ 2;Relais, Schütze;;;;;;;;;;;4017918820763
+Phoenix Contact PSR-SPP- 24DC/SDC4/2 – Sicherheitsrelais;PHX.2981499;Phoenix Contact;2981499;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24DC/SDC4/2;Relais, Schütze;;;;;;;;;;;4046356051699
+Phoenix Contact PSR-SPP- 24DC/URM4/4 – Erweiterungsmodul;PHX.2981680;Phoenix Contact;2981680;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24DC/URM4/4;Relais, Schütze;;;;;;;;;;;4046356081542
+Phoenix Contact FBST 21-PLC GY – Einzelsteckbrücke;PHX.901015;Phoenix Contact;901015;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 21-PLC GY;Relais, Schütze;;;;;;;;;;;4046356317993
+Phoenix Contact ETD-BL-1T-230-PT – Zeitrelais;PHX.2905814;Phoenix Contact;2905814;;;1;stk;Schaltgerät / Relais / Schütz;;;ETD-BL-1T-230-PT;Relais, Schütze;;;;;;;;;;;4055626003344
+Phoenix Contact PSR-SCP-24DC/URML4/3 – Erweiterungsmodul;PHX.2903583;Phoenix Contact;2903583;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP-24DC/URML4/3;Relais, Schütze;;;;;;;;;;;4046356751698
+Phoenix Contact BRIDGE COVER – Abdeckhaube;PHX.2906240;Phoenix Contact;2906240;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE COVER;Relais, Schütze;;;;;;;;;;;4055626049076
+Phoenix Contact REL-IR/L-230AC/4X21A – Einzelrelais;PHX.1819320;Phoenix Contact;1819320;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR/L-230AC/4X21A;Relais, Schütze;;;;;;;;;;;4067923449893
+Phoenix Contact CMU-DC-20A-S/UDM – Stromüberwachung;PHX.1761792;Phoenix Contact;1761792;;;1;stk;Schaltgerät / Relais / Schütz;;;CMU-DC-20A-S/UDM;Relais, Schütze;;;;;;;;;;;4067923370180
+Phoenix Contact PTCB BE PT 6/10 – Basiselement;PHX.1760600;Phoenix Contact;1760600;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB BE PT 6/10;Relais, Schütze;;;;;;;;;;;4067923369603
+Phoenix Contact PSR-UNI-L-2X2NO-2DO- – Sicherheitsrelais;PHX.1487644;Phoenix Contact;1487644;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-UNI-L-2X2NO-2DO-;Relais, Schütze;;;;;;;;;;;4063151932404
+Phoenix Contact TMC 2 M1 120 4,0A – Thermomagnetischer Geräteschutzschalter;PHX.0915027;Phoenix Contact;0915027;;;1;stk;Schaltgerät / Relais / Schütz;;;TMC 2 M1 120 4,0A;Relais, Schütze;;;;;;;;;;;4017918009700
+Phoenix Contact PTCB TM1 4A M1 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1575566;Phoenix Contact;1575566;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 4A M1 NO P;Relais, Schütze;;;;;;;;;;;4067923064553
+Phoenix Contact PTCB TM1 12A M1 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1575581;Phoenix Contact;1575581;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 12A M1 NO P;Relais, Schütze;;;;;;;;;;;4067923064669
+Phoenix Contact PLC-RSC-230UC/21HC – Relaismodul;PHX.2967675;Phoenix Contact;2967675;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-230UC/21HC;Relais, Schütze;;;;;;;;;;;4017918171650
+Phoenix Contact PTCB TM1 8A M1 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1575573;Phoenix Contact;1575573;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 8A M1 NO P;Relais, Schütze;;;;;;;;;;;4067923064928
+Phoenix Contact PTCB TM1 5A M1 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1575571;Phoenix Contact;1575571;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 5A M1 NO P;Relais, Schütze;;;;;;;;;;;4067923064560
+Phoenix Contact REL-IR/L- 24AC/4X21/ – Einzelrelais;PHX.1819321;Phoenix Contact;1819321;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR/L- 24AC/4X21/;Relais, Schütze;;;;;;;;;;;4067923450134
+Phoenix Contact PTCB TM1 4A F2 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1509524;Phoenix Contact;1509524;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 4A F2 NO P;Relais, Schütze;;;;;;;;;;;4063151971533
+Phoenix Contact CAPAROC PM EC – Einspeisemodul;PHX.1687560;Phoenix Contact;1687560;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC PM EC;Relais, Schütze;;;;;;;;;;;4067923247703
+Phoenix Contact REL-IR/24DC/4X21/MS – Einzelrelais;PHX.1819388;Phoenix Contact;1819388;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR/24DC/4X21/MS;Relais, Schütze;;;;;;;;;;;4067923450332
+Phoenix Contact PTCB TM1 6A M1 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1575572;Phoenix Contact;1575572;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 6A M1 NO P;Relais, Schütze;;;;;;;;;;;4067923064713
+Phoenix Contact DEK-OV- 12DC/ 24DC/ – Solid-State-Relaisklemme;PHX.2961749;Phoenix Contact;2961749;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OV- 12DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918927943
+Phoenix Contact REL-IR/LDP- 24DC/4X2 – Einzelrelais;PHX.1819091;Phoenix Contact;1819091;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR/LDP- 24DC/4X2;Relais, Schütze;;;;;;;;;;;4067923449626
+Phoenix Contact REL-OR3/LDP-12DC/3X2 – Einzelrelais;PHX.2909211;Phoenix Contact;2909211;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-OR3/LDP-12DC/3X2;Relais, Schütze;;;;;;;;;;;4055626360218
+Phoenix Contact ELR H5-I-PT- 24DC/50 – Hybridmotorstarter;PHX.2903912;Phoenix Contact;2903912;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-I-PT- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356771351
+Phoenix Contact ELR H3-I-PT- 24DC/50 – Hybridmotorstarter;PHX.2903924;Phoenix Contact;2903924;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-I-PT- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356771672
+Phoenix Contact PSR-MS60-2NO-24DC-SC – Sicherheitsrelais;PHX.2904958;Phoenix Contact;2904958;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MS60-2NO-24DC-SC;Relais, Schütze;;;;;;;;;;;4046356904889
+Phoenix Contact PSR-MC82-5NO-1NC-1DO – Erweiterungsmodul;PHX.2702382;Phoenix Contact;2702382;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC82-5NO-1NC-1DO;Relais, Schütze;;;;;;;;;;;4055626145471
+Phoenix Contact PSR-MC30-2NO-1DO-24D – Sicherheitsrelais;PHX.2700498;Phoenix Contact;2700498;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC30-2NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356912860
+Phoenix Contact PSR-MC40-3NO-1DO-24D – Sicherheitsrelais;PHX.2700569;Phoenix Contact;2700569;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC40-3NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356912570
+Phoenix Contact PSR-MM25-1NO-2DO-24D – Sicherheitsschaltgerät;PHX.2702355;Phoenix Contact;2702355;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MM25-1NO-2DO-24D;Relais, Schütze;;;;;;;;;;;4055626133201
+Phoenix Contact CBB TM 08 2X4RC P-PT – Potenzialverteiler;PHX.2801482;Phoenix Contact;2801482;;;1;stk;Schaltgerät / Relais / Schütz;;;CBB TM 08 2X4RC P-PT;Relais, Schütze;;;;;;;;;;;4046356782326
+Phoenix Contact RIF-1-RPT-LV-230AC/2 – Relaismodul;PHX.2905292;Phoenix Contact;2905292;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LV-230AC/2;Relais, Schütze;;;;;;;;;;;4046356945387
+Phoenix Contact PSR-MC38-2NO-1DO-24D – Sicherheitsrelais;PHX.1009832;Phoenix Contact;1009832;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC38-2NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4055626482712
+Phoenix Contact ELR H5-IS-PT- 24DC/5 – Hybridmotorstarter;PHX.2909569;Phoenix Contact;2909569;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IS-PT- 24DC/5;Relais, Schütze;;;;;;;;;;;4055626426266
+Phoenix Contact PSR-SCP-230UC/ESAM4/ – Sicherheitsrelais;PHX.2901428;Phoenix Contact;2901428;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP-230UC/ESAM4/;Relais, Schütze;;;;;;;;;;;4046356592062
+Phoenix Contact PTCB TM1 1A F2 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1509519;Phoenix Contact;1509519;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 1A F2 NO P;Relais, Schütze;;;;;;;;;;;4063151970840
+Phoenix Contact PTCB TM1 10A F2 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1509535;Phoenix Contact;1509535;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 10A F2 NO P;Relais, Schütze;;;;;;;;;;;4063151971250
+Phoenix Contact PTCB TM1 3A M1 NO P – Thermomagnetischer Geräteschutzschalter;PHX.1575565;Phoenix Contact;1575565;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB TM1 3A M1 NO P;Relais, Schütze;;;;;;;;;;;4067923064478
+Phoenix Contact EC-E 3A DC24V – Elektronischer Geräteschutzschalter;PHX.0903044;Phoenix Contact;0903044;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E 3A DC24V;Relais, Schütze;;;;;;;;;;;4046356466905
+Phoenix Contact PSR-ME20-3NO-1NC-24D – Sicherheitsrelais;PHX.1301402;Phoenix Contact;1301402;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-ME20-3NO-1NC-24D;Relais, Schütze;;;;;;;;;;;4063151545338
+Phoenix Contact ELR H3-I-PT- 24DC/50 – Hybridmotorstarter;PHX.2903922;Phoenix Contact;2903922;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-I-PT- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356771450
+Phoenix Contact ELR H3-I-PT- 24DC/50 – Hybridmotorstarter;PHX.2903920;Phoenix Contact;2903920;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-I-PT- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356771436
+Phoenix Contact BRIDGE-PT 5 – Brücke;PHX.2904493;Phoenix Contact;2904493;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-PT 5;Relais, Schütze;;;;;;;;;;;4046356845281
+Phoenix Contact PTCB E1 24DC/0.1-0.6 – Elektronischer Geräteschutzschalter;PHX.1441495;Phoenix Contact;1441495;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/0.1-0.6;Relais, Schütze;;;;;;;;;;;4063151823214
+Phoenix Contact CB TM1 12A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800844;Phoenix Contact;2800844;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 12A SFB P;Relais, Schütze;;;;;;;;;;;4046356689953
+Phoenix Contact CB TM1 16A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800845;Phoenix Contact;2800845;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 16A SFB P;Relais, Schütze;;;;;;;;;;;4046356689960
+Phoenix Contact PLC-HPT-24DC/230AC/1 – Solid-State-Relais;PHX.2905215;Phoenix Contact;2905215;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-HPT-24DC/230AC/1;Relais, Schütze;;;;;;;;;;;4046356927307
+Phoenix Contact PLC-RPT- 24DC/2X21/F – Relaismodul;PHX.2910537;Phoenix Contact;2910537;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/2X21/F;Relais, Schütze;;;;;;;;;;;4055626486055
+Phoenix Contact PLC-RPT-230UC/21/MS – Relaismodul;PHX.2909670;Phoenix Contact;2909670;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-230UC/21/MS;Relais, Schütze;;;;;;;;;;;4055626378039
+Phoenix Contact PSR-PC21-2NO-2NC-24D – Koppelrelais;PHX.1086945;Phoenix Contact;1086945;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PC21-2NO-2NC-24D;Relais, Schütze;;;;;;;;;;;4055626881904
+Phoenix Contact CBMC E4 24DC/1-10A S – Elektronischer Geräteschutzschalter;PHX.1065729;Phoenix Contact;1065729;;;1;stk;Schaltgerät / Relais / Schütz;;;CBMC E4 24DC/1-10A S;Relais, Schütze;;;;;;;;;;;4055626728810
+Phoenix Contact PSR-MC20-3NO-1DO-24D – Sicherheitsrelais;PHX.2700466;Phoenix Contact;2700466;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC20-3NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356912730
+Phoenix Contact BRIDGE- 4-3M – Brücke;PHX.2901659;Phoenix Contact;2901659;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 4-3M;Relais, Schütze;;;;;;;;;;;4046356622783
+Phoenix Contact PLC-RPT-110UC/21-21A – Relaismodul;PHX.2900351;Phoenix Contact;2900351;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-110UC/21-21A;Relais, Schütze;;;;;;;;;;;4046356510097
+Phoenix Contact PLC-RPT- 24DC/21/MS – Relaismodul;PHX.2909667;Phoenix Contact;2909667;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/21/MS;Relais, Schütze;;;;;;;;;;;4055626378008
+Phoenix Contact PLC-RPT- 48DC/21-21 – Relaismodul;PHX.2900333;Phoenix Contact;2900333;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 48DC/21-21;Relais, Schütze;;;;;;;;;;;4046356509916
+Phoenix Contact CB TM2 8A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800886;Phoenix Contact;2800886;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 8A M1 P;Relais, Schütze;;;;;;;;;;;4046356690461
+Phoenix Contact PSR-SCP- 24UC/ESA2/4 – Sicherheitsrelais;PHX.2963802;Phoenix Contact;2963802;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/ESA2/4;Relais, Schütze;;;;;;;;;;;4017918892661
+Phoenix Contact REL-MR- 4,5DC/21 – Einzelrelais;PHX.2961367;Phoenix Contact;2961367;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 4,5DC/21;Relais, Schütze;;;;;;;;;;;4017918730840
+Phoenix Contact PSR-SPP- 24UC/URM/5X – Koppelrelais;PHX.2963970;Phoenix Contact;2963970;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/URM/5X;Relais, Schütze;;;;;;;;;;;4017918904791
+Phoenix Contact PSR-SPF-24UC/URM/4X1 – Koppelrelais;PHX.2981457;Phoenix Contact;2981457;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPF-24UC/URM/4X1;Relais, Schütze;;;;;;;;;;;4017918987794
+Phoenix Contact DEK-OE- 24DC/ 5DC/1 – Solid-State-Relaisklemme;PHX.2964364;Phoenix Contact;2964364;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE- 24DC/ 5DC/1;Relais, Schütze;;;;;;;;;;;4017918107437
+Phoenix Contact PLC-ESK GY – Einspeiseklemme;PHX.2966508;Phoenix Contact;2966508;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-ESK GY;Relais, Schütze;;;;;;;;;;;4017918147600
+Phoenix Contact PLC-RSC- 24DC/21-21 – Relaismodul;PHX.2967060;Phoenix Contact;2967060;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/21-21;Relais, Schütze;;;;;;;;;;;4017918156374
+Phoenix Contact PLC-RSC- 24UC/21-21 – Relaismodul;PHX.2967073;Phoenix Contact;2967073;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24UC/21-21;Relais, Schütze;;;;;;;;;;;4017918156381
+Phoenix Contact PLC-RSC-230UC/21-21 – Relaismodul;PHX.2967099;Phoenix Contact;2967099;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-230UC/21-21;Relais, Schütze;;;;;;;;;;;4017918156503
+Phoenix Contact REL-MR-24DC/21-21/AT – Einzelrelais;PHX.2906213;Phoenix Contact;2906213;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-24DC/21-21/AT;Relais, Schütze;;;;;;;;;;;4055626047409
+Phoenix Contact PLC-RPT-24DC/21/EX – Relaismodul;PHX.2909528;Phoenix Contact;2909528;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-24DC/21/EX;Relais, Schütze;;;;;;;;;;;4055626363653
+Phoenix Contact PLC-RPT- 24DC/21HC/M – Relaismodul;PHX.2910530;Phoenix Contact;2910530;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/21HC/M;Relais, Schütze;;;;;;;;;;;4055626486819
+Phoenix Contact PSR-MC72-2NO-1DO-24D – Sicherheitsrelais;PHX.2702096;Phoenix Contact;2702096;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC72-2NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356952484
+Phoenix Contact PSR-PC21-2NO-2NC-24D – Koppelrelais;PHX.1086946;Phoenix Contact;1086946;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PC21-2NO-2NC-24D;Relais, Schütze;;;;;;;;;;;4055626881669
+Phoenix Contact CB TM2 6A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800885;Phoenix Contact;2800885;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 6A M1 P;Relais, Schütze;;;;;;;;;;;4046356690478
+Phoenix Contact ELR H5-IES-PT-24DC/5 – Hybridmotorstarter;PHX.2906059;Phoenix Contact;2906059;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-PT-24DC/5;Relais, Schütze;;;;;;;;;;;4055626024608
+Phoenix Contact RIF-0-RPT-24DC/ 1AU – Relaismodul;PHX.2903359;Phoenix Contact;2903359;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-RPT-24DC/ 1AU;Relais, Schütze;;;;;;;;;;;4046356732925
+Phoenix Contact PSR-PC40-2NO-1DO-24D – Koppelrelais;PHX.2700588;Phoenix Contact;2700588;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PC40-2NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356916158
+Phoenix Contact PLC-BSC- 24DC/ 1IC/A – Relaissockel;PHX.2967837;Phoenix Contact;2967837;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 24DC/ 1IC/A;Relais, Schütze;;;;;;;;;;;4017918174170
+Phoenix Contact REL-MR- 24DC/1IC – Einzelrelais;PHX.2961341;Phoenix Contact;2961341;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24DC/1IC;Relais, Schütze;;;;;;;;;;;4017918187569
+Phoenix Contact BRIDGE-PT 2 – Brücke;PHX.2904490;Phoenix Contact;2904490;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-PT 2;Relais, Schütze;;;;;;;;;;;4046356842655
+Phoenix Contact BRIDGE-PT 6 – Brücke;PHX.2904494;Phoenix Contact;2904494;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-PT 6;Relais, Schütze;;;;;;;;;;;4046356845298
+Phoenix Contact BRIDGE-PT 8 – Brücke;PHX.2904496;Phoenix Contact;2904496;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-PT 8;Relais, Schütze;;;;;;;;;;;4046356842624
+Phoenix Contact BRIDGE-PT 9 – Brücke;PHX.2904497;Phoenix Contact;2904497;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-PT 9;Relais, Schütze;;;;;;;;;;;4046356842631
+Phoenix Contact BRIDGE-PT 10 – Brücke;PHX.2904498;Phoenix Contact;2904498;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-PT 10;Relais, Schütze;;;;;;;;;;;4046356842648
+Phoenix Contact OV-24DC/ 60DC/4 – Relais, Halbleiterrelais;PHX.2982647;Phoenix Contact;2982647;;;1;stk;Schaltgerät / Relais / Schütz;;;OV-24DC/ 60DC/4;Relais, Schütze;;;;;;;;;;;4046356131971
+Phoenix Contact RIF-2-RPT-LDP-24DC/4 – Relaismodul;PHX.2908332;Phoenix Contact;2908332;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-2-RPT-LDP-24DC/4;Relais, Schütze;;;;;;;;;;;4055626293011
+Phoenix Contact PLC-BSC- 24DC/21-21 – Relaissockel;PHX.2967015;Phoenix Contact;2967015;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 24DC/21-21;Relais, Schütze;;;;;;;;;;;4017918156459
+Phoenix Contact REL-MR- 24DC/21-21 – Einzelrelais;PHX.2961192;Phoenix Contact;2961192;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24DC/21-21;Relais, Schütze;;;;;;;;;;;4017918158019
+Phoenix Contact EC 1 12DC/6A S-R – Elektronischer Geräteschutzschalter;PHX.3000765;Phoenix Contact;3000765;;;1;stk;Schaltgerät / Relais / Schütz;;;EC 1 12DC/6A S-R;Relais, Schütze;;;;;;;;;;;4046356708609
+Phoenix Contact RIF-1-RPT-LDP-12DC/2 – Relaismodul;PHX.2906223;Phoenix Contact;2906223;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LDP-12DC/2;Relais, Schütze;;;;;;;;;;;4055626047805
+Phoenix Contact RIF-0-RPT-12DC/ 1 – Relaismodul;PHX.2903362;Phoenix Contact;2903362;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-RPT-12DC/ 1;Relais, Schütze;;;;;;;;;;;4046356731959
+Phoenix Contact ELR H3-IES-PT-24DC/5 – Hybridmotorstarter;PHX.2906061;Phoenix Contact;2906061;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-PT-24DC/5;Relais, Schütze;;;;;;;;;;;4055626024707
+Phoenix Contact RIF-0-RPT-24DC/21AU – Relaismodul;PHX.2903368;Phoenix Contact;2903368;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-RPT-24DC/21AU;Relais, Schütze;;;;;;;;;;;4046356732963
+Phoenix Contact EMD-BL-PH-480-PT – Überwachungsrelais;PHX.2903528;Phoenix Contact;2903528;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-BL-PH-480-PT;Relais, Schütze;;;;;;;;;;;4046356747240
+Phoenix Contact RIF-RHM-2 – Relaishaltebügel;PHX.2905984;Phoenix Contact;2905984;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RHM-2;Relais, Schütze;;;;;;;;;;;4055626013329
+Phoenix Contact EMG 17-REL/KSR-230/2 – Relais, Relaismodul;PHX.2946353;Phoenix Contact;2946353;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-REL/KSR-230/2;Relais, Schütze;;;;;;;;;;;4017918082277
+Phoenix Contact PSR-SCP- 24UC/ESA4/3 – Relais, Sicherheitsrelais;PHX.2963763;Phoenix Contact;2963763;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/ESA4/3;Relais, Schütze;;;;;;;;;;;4017918878085
+Phoenix Contact REL-MR- 18DC/21AU – Einzelrelais;PHX.2961493;Phoenix Contact;2961493;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 18DC/21AU;Relais, Schütze;;;;;;;;;;;4017918936525
+Phoenix Contact REL-MR- 12DC/21 – Einzelrelais;PHX.2961150;Phoenix Contact;2961150;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 12DC/21;Relais, Schütze;;;;;;;;;;;4017918159566
+Phoenix Contact PLC-OSC- 24DC/ 48DC/ – Optokoppler;PHX.5603261;Phoenix Contact;5603261;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/ 48DC/;Relais, Schütze;;;;;;;;;;;4046356687379
+Phoenix Contact PLC-RSC- 24DC/21HC – Relaismodul;PHX.2967620;Phoenix Contact;2967620;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/21HC;Relais, Schütze;;;;;;;;;;;4017918171643
+Phoenix Contact LV-120-230AC/110DC – Steckmodul;PHX.2833738;Phoenix Contact;2833738;;;1;stk;Schaltgerät / Relais / Schütz;;;LV-120-230AC/110DC;Relais, Schütze;;;;;;;;;;;4017918933920
+Phoenix Contact LV- 12- 24UC – Steckmodul;PHX.2833712;Phoenix Contact;2833712;;;1;stk;Schaltgerät / Relais / Schütz;;;LV- 12- 24UC;Relais, Schütze;;;;;;;;;;;4017918933906
+Phoenix Contact EMD-FL-3V-400 – Überwachungsrelais;PHX.2866064;Phoenix Contact;2866064;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-FL-3V-400;Relais, Schütze;;;;;;;;;;;4017918975029
+Phoenix Contact EMD-FL-C-10 – Überwachungsrelais;PHX.2866022;Phoenix Contact;2866022;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-FL-C-10;Relais, Schütze;;;;;;;;;;;4017918975005
+Phoenix Contact EMD-SL-PS- 24DC – Powermodul;PHX.2885359;Phoenix Contact;2885359;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-SL-PS- 24DC;Relais, Schütze;;;;;;;;;;;4046356049887
+Phoenix Contact DEK-OE- 5DC/ 24DC/1 – Solid-State-Relaisklemme;PHX.2964270;Phoenix Contact;2964270;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE- 5DC/ 24DC/1;Relais, Schütze;;;;;;;;;;;4017918107406
+Phoenix Contact OV-24DC/480AC/5 – Relais, Halbleiterrelais;PHX.2982650;Phoenix Contact;2982650;;;1;stk;Schaltgerät / Relais / Schütz;;;OV-24DC/480AC/5;Relais, Schütze;;;;;;;;;;;4046356131667
+Phoenix Contact PLC-OSC- 24DC/ 24DC/ – Solid-State-Relaismodul;PHX.2982702;Phoenix Contact;2982702;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356155748
+Phoenix Contact TCP 0,25A – Thermischer Geräteschutzschalter;PHX.712123;Phoenix Contact;712123;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 0,25A;Relais, Schütze;;;;;;;;;;;4017918848422
+Phoenix Contact TCP 0,5A – Thermischer Geräteschutzschalter;PHX.712152;Phoenix Contact;712152;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 0,5A;Relais, Schütze;;;;;;;;;;;4017918848347
+Phoenix Contact TCP 6A – Thermischer Geräteschutzschalter;PHX.712275;Phoenix Contact;712275;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 6A;Relais, Schütze;;;;;;;;;;;4017918848392
+Phoenix Contact TCP 10A – Thermischer Geräteschutzschalter;PHX.712314;Phoenix Contact;712314;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 10A;Relais, Schütze;;;;;;;;;;;4017918848415
+Phoenix Contact EC-E1 1A – Elektronischer Geräteschutzschalter;PHX.903023;Phoenix Contact;903023;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E1 1A;Relais, Schütze;;;;;;;;;;;4046356327992
+Phoenix Contact EC-E1 2A – Elektronischer Geräteschutzschalter;PHX.903024;Phoenix Contact;903024;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E1 2A;Relais, Schütze;;;;;;;;;;;4046356328005
+Phoenix Contact EC-E1 4A – Elektronischer Geräteschutzschalter;PHX.903026;Phoenix Contact;903026;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E1 4A;Relais, Schütze;;;;;;;;;;;4046356328029
+Phoenix Contact EC-E1 6A – Elektronischer Geräteschutzschalter;PHX.903028;Phoenix Contact;903028;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E1 6A;Relais, Schütze;;;;;;;;;;;4046356328036
+Phoenix Contact EC-E1 10A – Elektronischer Geräteschutzschalter;PHX.903030;Phoenix Contact;903030;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E1 10A;Relais, Schütze;;;;;;;;;;;4046356328050
+Phoenix Contact EC-E1 12A – Elektronischer Geräteschutzschalter;PHX.903031;Phoenix Contact;903031;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E1 12A;Relais, Schütze;;;;;;;;;;;4046356328067
+Phoenix Contact EC-E4 1A – Elektronischer Geräteschutzschalter;PHX.903032;Phoenix Contact;903032;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E4 1A;Relais, Schütze;;;;;;;;;;;4046356328074
+Phoenix Contact EC-E4 2A – Elektronischer Geräteschutzschalter;PHX.903033;Phoenix Contact;903033;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E4 2A;Relais, Schütze;;;;;;;;;;;4046356328081
+Phoenix Contact EC-E4 4A – Elektronischer Geräteschutzschalter;PHX.903035;Phoenix Contact;903035;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E4 4A;Relais, Schütze;;;;;;;;;;;4046356328104
+Phoenix Contact EC-E4 6A – Elektronischer Geräteschutzschalter;PHX.903036;Phoenix Contact;903036;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E4 6A;Relais, Schütze;;;;;;;;;;;4046356328111
+Phoenix Contact EC-E4 10A – Elektronischer Geräteschutzschalter;PHX.903038;Phoenix Contact;903038;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E4 10A;Relais, Schütze;;;;;;;;;;;4046356328135
+Phoenix Contact UT 6-TMC M 0,5A – Thermomagnetischer Geräteschutzschalter;PHX.916603;Phoenix Contact;916603;;;1;stk;Schaltgerät / Relais / Schütz;;;UT 6-TMC M 0,5A;Relais, Schütze;;;;;;;;;;;4046356448994
+Phoenix Contact UT 6-TMC M 1A – Thermomagnetischer Geräteschutzschalter;PHX.916604;Phoenix Contact;916604;;;1;stk;Schaltgerät / Relais / Schütz;;;UT 6-TMC M 1A;Relais, Schütze;;;;;;;;;;;4046356449007
+Phoenix Contact UT 6-TMC M 2A – Thermomagnetischer Geräteschutzschalter;PHX.916605;Phoenix Contact;916605;;;1;stk;Schaltgerät / Relais / Schütz;;;UT 6-TMC M 2A;Relais, Schütze;;;;;;;;;;;4046356449014
+Phoenix Contact UT 6-TMC M 4A – Thermomagnetischer Geräteschutzschalter;PHX.916606;Phoenix Contact;916606;;;1;stk;Schaltgerät / Relais / Schütz;;;UT 6-TMC M 4A;Relais, Schütze;;;;;;;;;;;4046356449021
+Phoenix Contact UT 6-TMC M 5A – Thermomagnetischer Geräteschutzschalter;PHX.916607;Phoenix Contact;916607;;;1;stk;Schaltgerät / Relais / Schütz;;;UT 6-TMC M 5A;Relais, Schütze;;;;;;;;;;;4046356449038
+Phoenix Contact UT 6-TMC M 6A – Thermomagnetischer Geräteschutzschalter;PHX.916608;Phoenix Contact;916608;;;1;stk;Schaltgerät / Relais / Schütz;;;UT 6-TMC M 6A;Relais, Schütze;;;;;;;;;;;4046356449045
+Phoenix Contact UT 6-TMC M 10A – Thermomagnetischer Geräteschutzschalter;PHX.916610;Phoenix Contact;916610;;;1;stk;Schaltgerät / Relais / Schütz;;;UT 6-TMC M 10A;Relais, Schütze;;;;;;;;;;;4046356449069
+Phoenix Contact UT 6-TMC M 12A – Thermomagnetischer Geräteschutzschalter;PHX.916611;Phoenix Contact;916611;;;1;stk;Schaltgerät / Relais / Schütz;;;UT 6-TMC M 12A;Relais, Schütze;;;;;;;;;;;4046356449472
+Phoenix Contact UT 6-TMC M 16A – Thermomagnetischer Geräteschutzschalter;PHX.916613;Phoenix Contact;916613;;;1;stk;Schaltgerät / Relais / Schütz;;;UT 6-TMC M 16A;Relais, Schütze;;;;;;;;;;;4046356449496
+Phoenix Contact ELR W3- 24DC/500AC- – Halbleiterwendeschütz;PHX.2297293;Phoenix Contact;2297293;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR W3- 24DC/500AC-;Relais, Schütze;;;;;;;;;;;4046356175654
+Phoenix Contact EM-PB-GATEWAY-IFS – Datenschnittstelle;PHX.2297620;Phoenix Contact;2297620;;;1;stk;Schaltgerät / Relais / Schütz;;;EM-PB-GATEWAY-IFS;Relais, Schütze;;;;;;;;;;;4046356319652
+Phoenix Contact ST-REL3-KG230/21/AU/ – Relaisstecker;PHX.2826266;Phoenix Contact;2826266;;;1;stk;Schaltgerät / Relais / Schütz;;;ST-REL3-KG230/21/AU/;Relais, Schütze;;;;;;;;;;;4017918077877
+Phoenix Contact EL3-M52 – Relaishaltebügel;PHX.2833628;Phoenix Contact;2833628;;;1;stk;Schaltgerät / Relais / Schütz;;;EL3-M52;Relais, Schütze;;;;;;;;;;;4017918933753
+Phoenix Contact EMD-FL-3V-230 – Überwachungsrelais;PHX.2885773;Phoenix Contact;2885773;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-FL-3V-230;Relais, Schütze;;;;;;;;;;;4046356100786
+Phoenix Contact EMG 22-REL/KSR-230/2 – Relaismodul;PHX.2940061;Phoenix Contact;2940061;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-REL/KSR-230/2;Relais, Schütze;;;;;;;;;;;4017918079840
+Phoenix Contact DEK-OE-230AC/ 48DC/1 – Solid-State-Relaisklemme;PHX.2940210;Phoenix Contact;2940210;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE-230AC/ 48DC/1;Relais, Schütze;;;;;;;;;;;4017918079918
+Phoenix Contact DEK-REL- 5/O/1 – Relaismodul;PHX.2941170;Phoenix Contact;2941170;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-REL- 5/O/1;Relais, Schütze;;;;;;;;;;;4017918080327
+Phoenix Contact EMG 10-REL/KSR-G 24/ – Relaismodul;PHX.2942111;Phoenix Contact;2942111;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-REL/KSR-G 24/;Relais, Schütze;;;;;;;;;;;4017918080600
+Phoenix Contact EMG 17-OV- 24DC/ 48D – Solid-State-Relaismodul;PHX.2942810;Phoenix Contact;2942810;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-OV- 24DC/ 48D;Relais, Schütze;;;;;;;;;;;4017918080860
+Phoenix Contact EMG 10-OV-220DC/24DC – Solid-State-Relaismodul;PHX.2944258;Phoenix Contact;2944258;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-OV-220DC/24DC;Relais, Schütze;;;;;;;;;;;4017918081553
+Phoenix Contact EMG 10-OE- 5DC/ 48D – Solid-State-Relaismodul;PHX.2948885;Phoenix Contact;2948885;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-OE- 5DC/ 48D;Relais, Schütze;;;;;;;;;;;4017918083557
+Phoenix Contact EMG 10-OE- 12DC/ 48D – Solid-State-Relaismodul;PHX.2948898;Phoenix Contact;2948898;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-OE- 12DC/ 48D;Relais, Schütze;;;;;;;;;;;4017918083564
+Phoenix Contact EMG 10-OE-230AC/ 48D – Solid-State-Relaismodul;PHX.2948953;Phoenix Contact;2948953;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-OE-230AC/ 48D;Relais, Schütze;;;;;;;;;;;4017918083625
+Phoenix Contact EMG 22-REL/KSR-G 24/ – Hybridrelais;PHX.2949787;Phoenix Contact;2949787;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-REL/KSR-G 24/;Relais, Schütze;;;;;;;;;;;4017918083861
+Phoenix Contact EMG 22-REL/KSR-G 24/ – Hybridrelais;PHX.2952363;Phoenix Contact;2952363;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-REL/KSR-G 24/;Relais, Schütze;;;;;;;;;;;4017918084462
+Phoenix Contact EMG 17-OV- 12DC/ 60D – Solid-State-Relaismodul;PHX.2954141;Phoenix Contact;2954141;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 17-OV- 12DC/ 60D;Relais, Schütze;;;;;;;;;;;4017918084806
+Phoenix Contact EMG 45-DIO 8P-1N5408 – Diodenbaustein;PHX.2954879;Phoenix Contact;2954879;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 45-DIO 8P-1N5408;Relais, Schütze;;;;;;;;;;;4017918085155
+Phoenix Contact EMG 45-DIO 8M-1N5408 – Diodenbaustein;PHX.2954882;Phoenix Contact;2954882;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 45-DIO 8M-1N5408;Relais, Schütze;;;;;;;;;;;4017918085162
+Phoenix Contact EMG 10-REL/KSR-230/ – Relaismodul;PHX.2964416;Phoenix Contact;2964416;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 10-REL/KSR-230/;Relais, Schütze;;;;;;;;;;;4017918107475
+Phoenix Contact DEK-OE- 12DC/ 48DC/1 – Solid-State-Relaisklemme;PHX.2964487;Phoenix Contact;2964487;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE- 12DC/ 48DC/1;Relais, Schütze;;;;;;;;;;;4017918125141
+Phoenix Contact OPT-60DC/ 48DC/100 – Miniatur-Solid-State-Relais;PHX.2966621;Phoenix Contact;2966621;;;1;stk;Schaltgerät / Relais / Schütz;;;OPT-60DC/ 48DC/100;Relais, Schütze;;;;;;;;;;;4017918130473
+Phoenix Contact PLC-OSC-120UC/ 24DC/ – Solid-State-Relaismodul;PHX.2966650;Phoenix Contact;2966650;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC-120UC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918130497
+Phoenix Contact PLC-OSC-230UC/ 48DC/ – Solid-State-Relaismodul;PHX.2966809;Phoenix Contact;2966809;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC-230UC/ 48DC/;Relais, Schütze;;;;;;;;;;;4017918130626
+Phoenix Contact PLC-RSC-230UC/ 1AU/S – Relaismodul;PHX.2966333;Phoenix Contact;2966333;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-230UC/ 1AU/S;Relais, Schütze;;;;;;;;;;;4017918130763
+Phoenix Contact DEK-OV- 5DC/240AC/8 – Solid-State-Relaisklemme;PHX.2964623;Phoenix Contact;2964623;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OV- 5DC/240AC/8;Relais, Schütze;;;;;;;;;;;4017918130909
+Phoenix Contact OPT-60DC/ 24DC/ 2 – Miniatur-Solid-State-Relais;PHX.2966605;Phoenix Contact;2966605;;;1;stk;Schaltgerät / Relais / Schütz;;;OPT-60DC/ 24DC/ 2;Relais, Schütze;;;;;;;;;;;4017918130923
+Phoenix Contact DEK-OE- 5DC/ 5DC/1 – Solid-State-Relaisklemme;PHX.2964542;Phoenix Contact;2964542;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OE- 5DC/ 5DC/1;Relais, Schütze;;;;;;;;;;;4017918131005
+Phoenix Contact REL-MR- 12DC/21AU – Einzelrelais;PHX.2961163;Phoenix Contact;2961163;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 12DC/21AU;Relais, Schütze;;;;;;;;;;;4017918146870
+Phoenix Contact PLC-RSC- 24DC/ 1- 1/ – Relaismodul;PHX.2967109;Phoenix Contact;2967109;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/ 1- 1/;Relais, Schütze;;;;;;;;;;;4017918156404
+Phoenix Contact PLC-RSC- 24UC/21-21A – Relaismodul;PHX.2967112;Phoenix Contact;2967112;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24UC/21-21A;Relais, Schütze;;;;;;;;;;;4017918156411
+Phoenix Contact REL-MR-110DC/21-21AU – Einzelrelais;PHX.2961228;Phoenix Contact;2961228;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-110DC/21-21AU;Relais, Schütze;;;;;;;;;;;4017918157982
+Phoenix Contact REL-MR- 24DC/21-21AU – Einzelrelais;PHX.2961215;Phoenix Contact;2961215;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24DC/21-21AU;Relais, Schütze;;;;;;;;;;;4017918157999
+Phoenix Contact PLC-RSC- 12DC/21AU – Relaismodul;PHX.2966919;Phoenix Contact;2966919;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 12DC/21AU;Relais, Schütze;;;;;;;;;;;4017918159597
+Phoenix Contact PLC-RSC- 48DC/21 – Relaismodul;PHX.2966113;Phoenix Contact;2966113;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 48DC/21;Relais, Schütze;;;;;;;;;;;4017918161972
+Phoenix Contact PLC-RSC- 12DC/21-21 – Relaismodul;PHX.2967235;Phoenix Contact;2967235;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 12DC/21-21;Relais, Schütze;;;;;;;;;;;4017918163501
+Phoenix Contact REL-MR- 12DC/21-21 – Einzelrelais;PHX.2961257;Phoenix Contact;2961257;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 12DC/21-21;Relais, Schütze;;;;;;;;;;;4017918163525
+Phoenix Contact REL-MR- 12DC/21-21AU – Einzelrelais;PHX.2961299;Phoenix Contact;2961299;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 12DC/21-21AU;Relais, Schütze;;;;;;;;;;;4017918164041
+Phoenix Contact REL-MR- 60DC/21-21AU – Einzelrelais;PHX.2961286;Phoenix Contact;2961286;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 60DC/21-21AU;Relais, Schütze;;;;;;;;;;;4017918164058
+Phoenix Contact PLC-RSC- 60DC/21-21A – Relaismodul;PHX.2967303;Phoenix Contact;2967303;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 60DC/21-21A;Relais, Schütze;;;;;;;;;;;4017918164089
+Phoenix Contact PLC-OSC- 48DC/ 24DC/ – Solid-State-Relaismodul;PHX.2967002;Phoenix Contact;2967002;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 48DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918165857
+Phoenix Contact PLC-RSC- 24UC/21HC – Relaismodul;PHX.2967633;Phoenix Contact;2967633;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24UC/21HC;Relais, Schütze;;;;;;;;;;;4017918171629
+Phoenix Contact PLC-RSC-120UC/21HC – Relaismodul;PHX.2967662;Phoenix Contact;2967662;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC-120UC/21HC;Relais, Schütze;;;;;;;;;;;4017918171636
+Phoenix Contact PLC-BSC- 24DC/21HC – Relaissockel;PHX.2967772;Phoenix Contact;2967772;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 24DC/21HC;Relais, Schütze;;;;;;;;;;;4017918174194
+Phoenix Contact FBST 8-PLC GY – Einzelsteckbrücke;PHX.2967688;Phoenix Contact;2967688;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 8-PLC GY;Relais, Schütze;;;;;;;;;;;4017918174460
+Phoenix Contact FBST 14-PLC BK – Einzelsteckbrücke;PHX.2967691;Phoenix Contact;2967691;;;1;stk;Schaltgerät / Relais / Schütz;;;FBST 14-PLC BK;Relais, Schütze;;;;;;;;;;;4017918174477
+Phoenix Contact DEK-TR/INV – Schaltverstärker;PHX.2964319;Phoenix Contact;2964319;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-TR/INV;Relais, Schütze;;;;;;;;;;;4017918176068
+Phoenix Contact REL-MR- 12DC/21HC – Einzelrelais;PHX.2961309;Phoenix Contact;2961309;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 12DC/21HC;Relais, Schütze;;;;;;;;;;;4017918187552
+Phoenix Contact REL-MR- 60DC/21HC – Einzelrelais;PHX.2961325;Phoenix Contact;2961325;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 60DC/21HC;Relais, Schütze;;;;;;;;;;;4017918187583
+Phoenix Contact REL-MR-110DC/21HC – Einzelrelais;PHX.2961338;Phoenix Contact;2961338;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-110DC/21HC;Relais, Schütze;;;;;;;;;;;4017918187590
+Phoenix Contact OPT-60DC/230AC/ 1 – Miniatur-Solid-State-Relais;PHX.2967963;Phoenix Contact;2967963;;;1;stk;Schaltgerät / Relais / Schütz;;;OPT-60DC/230AC/ 1;Relais, Schütze;;;;;;;;;;;4017918190521
+Phoenix Contact PLC-OSC-230UC/230AC/ – Solid-State-Relaismodul;PHX.2967882;Phoenix Contact;2967882;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC-230UC/230AC/;Relais, Schütze;;;;;;;;;;;4017918190576
+Phoenix Contact PLC-OSC- 24DC/230AC/ – Solid-State-Relaismodul;PHX.2967947;Phoenix Contact;2967947;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/230AC/;Relais, Schütze;;;;;;;;;;;4017918190637
+Phoenix Contact PLC-OSC- 24DC/230AC/ – Solid-State-Relaismodul;PHX.2967840;Phoenix Contact;2967840;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/230AC/;Relais, Schütze;;;;;;;;;;;4017918190644
+Phoenix Contact PSR-SCP- 24UC/ESM4/2 – Sicherheitsrelais;PHX.2963718;Phoenix Contact;2963718;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/ESM4/2;Relais, Schütze;;;;;;;;;;;4017918599379
+Phoenix Contact REL-MR- 4,5DC/21AU – Einzelrelais;PHX.2961370;Phoenix Contact;2961370;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 4,5DC/21AU;Relais, Schütze;;;;;;;;;;;4017918730857
+Phoenix Contact PSR-SCP- 24UC/THC4/2 – Sicherheitsrelais;PHX.2963721;Phoenix Contact;2963721;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/THC4/2;Relais, Schütze;;;;;;;;;;;4017918818692
+Phoenix Contact PSR-SCP- 24UC/ESM4/3 – Sicherheitsrelais;PHX.2963776;Phoenix Contact;2963776;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/ESM4/3;Relais, Schütze;;;;;;;;;;;4017918823627
+Phoenix Contact PSR-SCP- 24UC/ESAM4/ – Sicherheitsrelais;PHX.2963912;Phoenix Contact;2963912;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/ESAM4/;Relais, Schütze;;;;;;;;;;;4017918899707
+Phoenix Contact PSR-SPP- 24UC/ESM4/2 – Sicherheitsrelais;PHX.2963705;Phoenix Contact;2963705;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/ESM4/2;Relais, Schütze;;;;;;;;;;;4017918904753
+Phoenix Contact PSR-SPP- 24UC/ESM4/3 – Sicherheitsrelais;PHX.2963925;Phoenix Contact;2963925;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/ESM4/3;Relais, Schütze;;;;;;;;;;;4017918904760
+Phoenix Contact PSR-SPP- 24UC/ESA4/2 – Sicherheitsrelais;PHX.2963938;Phoenix Contact;2963938;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/ESA4/2;Relais, Schütze;;;;;;;;;;;4017918904777
+Phoenix Contact PSR-SPP- 24UC/THC4/2 – Sicherheitsrelais;PHX.2963983;Phoenix Contact;2963983;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/THC4/2;Relais, Schütze;;;;;;;;;;;4017918904807
+Phoenix Contact PSR-SPP-24UC/ESAM4/8 – Sicherheitsrelais;PHX.2963996;Phoenix Contact;2963996;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP-24UC/ESAM4/8;Relais, Schütze;;;;;;;;;;;4017918904814
+Phoenix Contact PSR-SPP- 24UC/ESA2/4 – Sicherheitsrelais;PHX.2963954;Phoenix Contact;2963954;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/ESA2/4;Relais, Schütze;;;;;;;;;;;4017918904821
+Phoenix Contact DEK-OV- 5DC/ 24DC/ – Solid-State-Relaisklemme;PHX.2961752;Phoenix Contact;2961752;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-OV- 5DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4017918927950
+Phoenix Contact REL-MR- 18DC/21 – Einzelrelais;PHX.2961383;Phoenix Contact;2961383;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 18DC/21;Relais, Schütze;;;;;;;;;;;4017918936419
+Phoenix Contact REL-MR-230AC/21HC – Einzelrelais;PHX.2961422;Phoenix Contact;2961422;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-230AC/21HC;Relais, Schütze;;;;;;;;;;;4017918937836
+Phoenix Contact REL-MR- 24AC/21-21 – Einzelrelais;PHX.2961435;Phoenix Contact;2961435;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24AC/21-21;Relais, Schütze;;;;;;;;;;;4017918937843
+Phoenix Contact REL-MR-230AC/21-21 – Einzelrelais;PHX.2961451;Phoenix Contact;2961451;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-230AC/21-21;Relais, Schütze;;;;;;;;;;;4017918937867
+Phoenix Contact REL-MR-230AC/21-21AU – Einzelrelais;PHX.2961480;Phoenix Contact;2961480;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-230AC/21-21AU;Relais, Schütze;;;;;;;;;;;4017918937898
+Phoenix Contact REL-MR- 24DC/21HC AU – Einzelrelais;PHX.2961545;Phoenix Contact;2961545;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24DC/21HC AU;Relais, Schütze;;;;;;;;;;;4017918937942
+Phoenix Contact PLC-BSC-230UC/21/SO4 – Relaissockel;PHX.2980335;Phoenix Contact;2980335;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC-230UC/21/SO4;Relais, Schütze;;;;;;;;;;;4017918895723
+Phoenix Contact PSR-SPP- 24DC/ESP4/2 – Sicherheitsrelais;PHX.2981017;Phoenix Contact;2981017;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24DC/ESP4/2;Relais, Schütze;;;;;;;;;;;4017918911072
+Phoenix Contact PLC-BSC-230UC/21-21/ – Relaissockel;PHX.2980429;Phoenix Contact;2980429;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC-230UC/21-21/;Relais, Schütze;;;;;;;;;;;4017918921231
+Phoenix Contact PLC-BSC-230UC/21HC/S – Relaissockel;PHX.2980445;Phoenix Contact;2980445;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC-230UC/21HC/S;Relais, Schütze;;;;;;;;;;;4017918921248
+Phoenix Contact PSR-SPP- 24UC/ESL4/3 – Sicherheitsrelais;PHX.2981062;Phoenix Contact;2981062;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/ESL4/3;Relais, Schütze;;;;;;;;;;;4017918927196
+Phoenix Contact PSR-SCP- 24UC/ESL4/3 – Sicherheitsrelais;PHX.2981059;Phoenix Contact;2981059;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/ESL4/3;Relais, Schütze;;;;;;;;;;;4017918927202
+Phoenix Contact OPT-24DC/ 24DC/ 5 – Miniatur-Solid-State-Relais;PHX.2982100;Phoenix Contact;2982100;;;1;stk;Schaltgerät / Relais / Schütz;;;OPT-24DC/ 24DC/ 5;Relais, Schütze;;;;;;;;;;;4017918937492
+Phoenix Contact PSR-SCF- 24UC/URM/2X – Koppelrelais;PHX.2981363;Phoenix Contact;2981363;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCF- 24UC/URM/2X;Relais, Schütze;;;;;;;;;;;4017918946906
+Phoenix Contact PSR-SCF-120UC/URM/2X – Koppelrelais;PHX.2981376;Phoenix Contact;2981376;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCF-120UC/URM/2X;Relais, Schütze;;;;;;;;;;;4017918952907
+Phoenix Contact PSR-SCP-24DC/ESD/5X1 – Sicherheitsrelais;PHX.2981428;Phoenix Contact;2981428;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP-24DC/ESD/5X1;Relais, Schütze;;;;;;;;;;;4017918975227
+Phoenix Contact PSR-SPP-24DC/ESD/5X1 – Sicherheitsrelais;PHX.2981431;Phoenix Contact;2981431;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP-24DC/ESD/5X1;Relais, Schütze;;;;;;;;;;;4017918975234
+Phoenix Contact PSR-SCF- 24UC/URM/4X – Koppelrelais;PHX.2981444;Phoenix Contact;2981444;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCF- 24UC/URM/4X;Relais, Schütze;;;;;;;;;;;4017918987787
+Phoenix Contact PSR-SCP- 24DC/URD3/4 – Erweiterungsmodul;PHX.2981512;Phoenix Contact;2981512;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24DC/URD3/4;Relais, Schütze;;;;;;;;;;;4017918996802
+Phoenix Contact CABLE-25/8/250/RSM/S – Adapterkabel;PHX.2981583;Phoenix Contact;2981583;;;1;stk;Schaltgerät / Relais / Schütz;;;CABLE-25/8/250/RSM/S;Relais, Schütze;;;;;;;;;;;4017918996871
+Phoenix Contact CABLE-15/8/250/RSM/S – Adapterkabel;PHX.2981606;Phoenix Contact;2981606;;;1;stk;Schaltgerät / Relais / Schütz;;;CABLE-15/8/250/RSM/S;Relais, Schütze;;;;;;;;;;;4017918996895
+Phoenix Contact OPT-24DC/230AC/ 2 – Miniatur-Solid-State-Relais;PHX.2982171;Phoenix Contact;2982171;;;1;stk;Schaltgerät / Relais / Schütz;;;OPT-24DC/230AC/ 2;Relais, Schütze;;;;;;;;;;;4017918996970
+Phoenix Contact PLC-SC-ELR W1/ 2-24D – Wendelastrelais;PHX.2980539;Phoenix Contact;2980539;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-SC-ELR W1/ 2-24D;Relais, Schütze;;;;;;;;;;;4046356051309
+Phoenix Contact PLC-OSC- 24DC/ 48DC/ – Solid-State-Relaismodul;PHX.2980636;Phoenix Contact;2980636;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/ 48DC/;Relais, Schütze;;;;;;;;;;;4046356051378
+Phoenix Contact PLC-OSC- 12DC/300DC/ – Solid-State-Relaismodul;PHX.2980665;Phoenix Contact;2980665;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 12DC/300DC/;Relais, Schütze;;;;;;;;;;;4046356051408
+Phoenix Contact PLC-OSC- 60DC/300DC/ – Solid-State-Relaismodul;PHX.2980681;Phoenix Contact;2980681;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 60DC/300DC/;Relais, Schütze;;;;;;;;;;;4046356051422
+Phoenix Contact PLC-OSC-220DC/300DC/ – Solid-State-Relaismodul;PHX.2980704;Phoenix Contact;2980704;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC-220DC/300DC/;Relais, Schütze;;;;;;;;;;;4046356051446
+Phoenix Contact PLC-OSC-120AC/300DC/ – Solid-State-Relaismodul;PHX.2980717;Phoenix Contact;2980717;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC-120AC/300DC/;Relais, Schütze;;;;;;;;;;;4046356051453
+Phoenix Contact PSR-SCP- 24DC/SDC4/2 – Sicherheitsrelais;PHX.2981486;Phoenix Contact;2981486;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24DC/SDC4/2;Relais, Schütze;;;;;;;;;;;4046356051682
+Phoenix Contact PSR-SCP- 24DC/URM4/4 – Erweiterungsmodul;PHX.2981677;Phoenix Contact;2981677;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24DC/URM4/4;Relais, Schütze;;;;;;;;;;;4046356081535
+Phoenix Contact PSR-SPP- 24DC/ESD/4X – Sicherheitsrelais;PHX.2981813;Phoenix Contact;2981813;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24DC/ESD/4X;Relais, Schütze;;;;;;;;;;;4046356117265
+Phoenix Contact PSR-SCP- 24DC/ESD/4X – Sicherheitsrelais;PHX.2981800;Phoenix Contact;2981800;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24DC/ESD/4X;Relais, Schütze;;;;;;;;;;;4046356117968
+Phoenix Contact PSR-SCP- 24UC/URM/3X – Koppelrelais;PHX.2981839;Phoenix Contact;2981839;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/URM/3X;Relais, Schütze;;;;;;;;;;;4046356138604
+Phoenix Contact PSR-SPP- 24UC/URM/3X – Koppelrelais;PHX.2981842;Phoenix Contact;2981842;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/URM/3X;Relais, Schütze;;;;;;;;;;;4046356138611
+Phoenix Contact PLC-SC-EIK 1-SVN 24P – Solid-State-Relaismodul;PHX.2982663;Phoenix Contact;2982663;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-SC-EIK 1-SVN 24P;Relais, Schütze;;;;;;;;;;;4046356147330
+Phoenix Contact PLC-BSC-TTL/1 – Relaissockel;PHX.2982689;Phoenix Contact;2982689;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC-TTL/1;Relais, Schütze;;;;;;;;;;;4046356155212
+Phoenix Contact PLC-OSC- 24DC/TTL – Solid-State-Relaismodul;PHX.2982728;Phoenix Contact;2982728;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/TTL;Relais, Schütze;;;;;;;;;;;4046356170604
+Phoenix Contact PSR-SCP- 24UC/URM/5X – Koppelrelais;PHX.2981952;Phoenix Contact;2981952;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/URM/5X;Relais, Schütze;;;;;;;;;;;4046356343343
+Phoenix Contact PSR-SPP- 24UC/URM/5X – Koppelrelais;PHX.2981965;Phoenix Contact;2981965;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/URM/5X;Relais, Schütze;;;;;;;;;;;4046356343572
+Phoenix Contact IFS-CONFSTICK – Speicherbaustein;PHX.2986122;Phoenix Contact;2986122;;;1;stk;Schaltgerät / Relais / Schütz;;;IFS-CONFSTICK;Relais, Schütze;;;;;;;;;;;4046356346993
+Phoenix Contact PLC-BSC- 24UC/ 1/ACT – Relaissockel;PHX.2982799;Phoenix Contact;2982799;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 24UC/ 1/ACT;Relais, Schütze;;;;;;;;;;;4046356409803
+Phoenix Contact CABLE-USB/MINI-USB-3 – USB-Kabel;PHX.2986135;Phoenix Contact;2986135;;;1;stk;Schaltgerät / Relais / Schütz;;;CABLE-USB/MINI-USB-3;Relais, Schütze;;;;;;;;;;;4046356435963
+Phoenix Contact REL-MR- 24DC/21-21/M – Einzelrelais;PHX.2987943;Phoenix Contact;2987943;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24DC/21-21/M;Relais, Schütze;;;;;;;;;;;4046356480659
+Phoenix Contact REL-MR- 24AC/21-21/M – Einzelrelais;PHX.2987956;Phoenix Contact;2987956;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24AC/21-21/M;Relais, Schütze;;;;;;;;;;;4046356480666
+Phoenix Contact REL-MR-230AC/21-21/M – Einzelrelais;PHX.2987972;Phoenix Contact;2987972;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-230AC/21-21/M;Relais, Schütze;;;;;;;;;;;4046356480987
+Phoenix Contact REL-MR-230AC/21-21AU – Einzelrelais;PHX.2987998;Phoenix Contact;2987998;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-230AC/21-21AU;Relais, Schütze;;;;;;;;;;;4046356481007
+Phoenix Contact REL-MR- 24DC/21HC/MS – Einzelrelais;PHX.2987888;Phoenix Contact;2987888;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR- 24DC/21HC/MS;Relais, Schütze;;;;;;;;;;;4046356481014
+Phoenix Contact REL-MR-230AC/21HC/MS – Einzelrelais;PHX.2987914;Phoenix Contact;2987914;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-MR-230AC/21HC/MS;Relais, Schütze;;;;;;;;;;;4046356481045
+Phoenix Contact ELR H5-IES-SC- 24DC/ – Hybridmotorstarter;PHX.2900414;Phoenix Contact;2900414;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-SC- 24DC/;Relais, Schütze;;;;;;;;;;;4046356504058
+Phoenix Contact ELR H5-IES-SC-230AC/ – Hybridmotorstarter;PHX.2900420;Phoenix Contact;2900420;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-SC-230AC/;Relais, Schütze;;;;;;;;;;;4046356504065
+Phoenix Contact ELR H5-IES-SC- 24DC/ – Hybridmotorstarter;PHX.2900421;Phoenix Contact;2900421;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-SC- 24DC/;Relais, Schütze;;;;;;;;;;;4046356504676
+Phoenix Contact ELR H5-IES-SC-230AC/ – Hybridmotorstarter;PHX.2900422;Phoenix Contact;2900422;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-SC-230AC/;Relais, Schütze;;;;;;;;;;;4046356504683
+Phoenix Contact BRIDGE- 2 – Brücke;PHX.2900746;Phoenix Contact;2900746;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 2;Relais, Schütze;;;;;;;;;;;4046356528238
+Phoenix Contact BRIDGE- 3 – Brücke;PHX.2900747;Phoenix Contact;2900747;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 3;Relais, Schütze;;;;;;;;;;;4046356528252
+Phoenix Contact BRIDGE- 4 – Brücke;PHX.2900748;Phoenix Contact;2900748;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 4;Relais, Schütze;;;;;;;;;;;4046356528245
+Phoenix Contact BRIDGE- 5 – Brücke;PHX.2900749;Phoenix Contact;2900749;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 5;Relais, Schütze;;;;;;;;;;;4046356528474
+Phoenix Contact BRIDGE- 7 – Brücke;PHX.2900751;Phoenix Contact;2900751;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 7;Relais, Schütze;;;;;;;;;;;4046356528481
+Phoenix Contact BRIDGE- 8 – Brücke;PHX.2900752;Phoenix Contact;2900752;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 8;Relais, Schütze;;;;;;;;;;;4046356528498
+Phoenix Contact BRIDGE- 9 – Brücke;PHX.2900753;Phoenix Contact;2900753;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 9;Relais, Schütze;;;;;;;;;;;4046356528511
+Phoenix Contact BRIDGE-10 – Brücke;PHX.2900754;Phoenix Contact;2900754;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-10;Relais, Schütze;;;;;;;;;;;4046356528504
+Phoenix Contact ELR H5-IES-SC- 24DC/ – Hybridmotorstarter;PHX.2900582;Phoenix Contact;2900582;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-SC- 24DC/;Relais, Schütze;;;;;;;;;;;4046356526289
+Phoenix Contact PSR-SCP- 24UC/ESAM4/ – Sicherheitsrelais;PHX.2900525;Phoenix Contact;2900525;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/ESAM4/;Relais, Schütze;;;;;;;;;;;4046356515658
+Phoenix Contact ELR H3-IES-SC- 24DC/ – Hybridmotorstarter;PHX.2900567;Phoenix Contact;2900567;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-SC- 24DC/;Relais, Schütze;;;;;;;;;;;4046356526135
+Phoenix Contact ELR H3-I-SC- 24DC/50 – Hybridmotorstarter;PHX.2900543;Phoenix Contact;2900543;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-I-SC- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356527682
+Phoenix Contact ELR H3-IES-SC- 24DC/ – Hybridmotorstarter;PHX.2900566;Phoenix Contact;2900566;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-SC- 24DC/;Relais, Schütze;;;;;;;;;;;4046356526128
+Phoenix Contact PSR-SPP- 24UC/ESAM4/ – Sicherheitsrelais;PHX.2900510;Phoenix Contact;2900510;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/ESAM4/;Relais, Schütze;;;;;;;;;;;4046356513784
+Phoenix Contact ELR H5-I-SC- 24DC/50 – Hybridmotorstarter;PHX.2900573;Phoenix Contact;2900573;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-I-SC- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356527859
+Phoenix Contact ELR H5-I-SC- 24DC/50 – Hybridmotorstarter;PHX.2900574;Phoenix Contact;2900574;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-I-SC- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356527866
+Phoenix Contact ELR H5-I-SC- 24DC/50 – Hybridmotorstarter;PHX.2900576;Phoenix Contact;2900576;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-I-SC- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356528184
+Phoenix Contact PLC-BSC-230UC/21-21 – Relaissockel;PHX.2967044;Phoenix Contact;2967044;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC-230UC/21-21;Relais, Schütze;;;;;;;;;;;4017918156480
+Phoenix Contact PLC-BSC- 5DC/21 – Relaissockel;PHX.2980225;Phoenix Contact;2980225;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BSC- 5DC/21;Relais, Schütze;;;;;;;;;;;4017918820756
+Phoenix Contact DEK-REL- 24/1/SEN/SO – Relais, Relaisklemme;PHX.2964940;Phoenix Contact;2964940;;;1;stk;Schaltgerät / Relais / Schütz;;;DEK-REL- 24/1/SEN/SO;Relais, Schütze;;;;;;;;;;;4017918415686
+Phoenix Contact PLC-RPT- 24DC/21 – Relaismodul;PHX.2900299;Phoenix Contact;2900299;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/21;Relais, Schütze;;;;;;;;;;;4046356506991
+Phoenix Contact CB 1/10-1/10 UT-BE – Basiselement;PHX.2801305;Phoenix Contact;2801305;;;1;stk;Schaltgerät / Relais / Schütz;;;CB 1/10-1/10 UT-BE;Relais, Schütze;;;;;;;;;;;4046356769198
+Phoenix Contact CB TM1 0.5A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800835;Phoenix Contact;2800835;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 0.5A SFB P;Relais, Schütze;;;;;;;;;;;4046356689663
+Phoenix Contact CB TM1 4A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800839;Phoenix Contact;2800839;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 4A SFB P;Relais, Schütze;;;;;;;;;;;4046356689908
+Phoenix Contact CB TM1 8A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800842;Phoenix Contact;2800842;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 8A SFB P;Relais, Schütze;;;;;;;;;;;4046356689939
+Phoenix Contact EMD-BL-V-230 – Überwachungsrelais;PHX.2903523;Phoenix Contact;2903523;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-BL-V-230;Relais, Schütze;;;;;;;;;;;4046356747271
+Phoenix Contact EMD-BL-V-230-PT – Überwachungsrelais;PHX.2903524;Phoenix Contact;2903524;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-BL-V-230-PT;Relais, Schütze;;;;;;;;;;;4046356747288
+Phoenix Contact TCP 0,1A – Thermischer Geräteschutzschalter;PHX.712107;Phoenix Contact;712107;;;1;stk;Schaltgerät / Relais / Schütz;;;TCP 0,1A;Relais, Schütze;;;;;;;;;;;4017918980337
+Phoenix Contact PSR-SCP- 24UC/ESAM4/ – Sicherheitsrelais;PHX.2900509;Phoenix Contact;2900509;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24UC/ESAM4/;Relais, Schütze;;;;;;;;;;;4046356513579
+Phoenix Contact ELR H3-IES-PT- 24DC/ – Hybridmotorstarter;PHX.2903916;Phoenix Contact;2903916;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-PT- 24DC/;Relais, Schütze;;;;;;;;;;;4046356771399
+Phoenix Contact PLC-RSC- 24DC/PMC T2 – Relais, Zeitrelais;PHX.2307293;Phoenix Contact;2307293;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RSC- 24DC/PMC T2;Relais, Schütze;;;;;;;;;;;4017918992743
+Phoenix Contact D-URELG – Relais, Abschlussdeckel;PHX.2820864;Phoenix Contact;2820864;;;1;stk;Schaltgerät / Relais / Schütz;;;D-URELG;Relais, Schütze;;;;;;;;;;;4017918076887
+Phoenix Contact PLC-OSC- 24DC/ 24DC/ – Solid-State-Relaismodul;PHX.2982786;Phoenix Contact;2982786;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356342841
+Phoenix Contact PLC-OPT- 24DC/ 24DC/ – Solid-State-Relaismodul;PHX.2900364;Phoenix Contact;2900364;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356508780
+Phoenix Contact PLC-OPT- 24DC/230AC/ – Solid-State-Relaismodul;PHX.2900369;Phoenix Contact;2900369;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/230AC/;Relais, Schütze;;;;;;;;;;;4046356506885
+Phoenix Contact ELR H3-IES-SC- 24DC/ – Hybridmotorstarter;PHX.2900569;Phoenix Contact;2900569;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-SC- 24DC/;Relais, Schütze;;;;;;;;;;;4046356526159
+Phoenix Contact PSR-SCP- 24DC/FSP/1X – Koppelrelais;PHX.2981978;Phoenix Contact;2981978;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24DC/FSP/1X;Relais, Schütze;;;;;;;;;;;4046356448352
+Phoenix Contact PSR-SCP- 24DC/FSP/2X – Sicherheitsrelais;PHX.2986960;Phoenix Contact;2986960;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP- 24DC/FSP/2X;Relais, Schütze;;;;;;;;;;;4046356520911
+Phoenix Contact ELR H5-ES-SC- 24DC/5 – Hybridmotorstarter;PHX.2900561;Phoenix Contact;2900561;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-ES-SC- 24DC/5;Relais, Schütze;;;;;;;;;;;4046356527842
+Phoenix Contact PLC-RPT- 24DC/21HC – Relaismodul;PHX.2900291;Phoenix Contact;2900291;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/21HC;Relais, Schütze;;;;;;;;;;;4046356509268
+Phoenix Contact BRIDGE- 8-3M – Brücke;PHX.2901700;Phoenix Contact;2901700;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 8-3M;Relais, Schütze;;;;;;;;;;;4046356624695
+Phoenix Contact CB TM1 2A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800837;Phoenix Contact;2800837;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 2A SFB P;Relais, Schütze;;;;;;;;;;;4046356689885
+Phoenix Contact CB 1/6-2/4 PT-BE – Basiselement;PHX.2800929;Phoenix Contact;2800929;;;1;stk;Schaltgerät / Relais / Schütz;;;CB 1/6-2/4 PT-BE;Relais, Schütze;;;;;;;;;;;4046356690638
+Phoenix Contact ELR H51-IESSC-24DC50 – Hybridmotorstarter;PHX.2902744;Phoenix Contact;2902744;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H51-IESSC-24DC50;Relais, Schütze;;;;;;;;;;;4046356674539
+Phoenix Contact ELR H51-IESSC-24DC50 – Hybridmotorstarter;PHX.2902745;Phoenix Contact;2902745;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H51-IESSC-24DC50;Relais, Schütze;;;;;;;;;;;4046356673631
+Phoenix Contact CBB TM 04 2X2RC P-PT – Potenzialverteiler;PHX.2801481;Phoenix Contact;2801481;;;1;stk;Schaltgerät / Relais / Schütz;;;CBB TM 04 2X2RC P-PT;Relais, Schütze;;;;;;;;;;;4046356782319
+Phoenix Contact RIF-1-BPT/2X21 – Relaissockel;PHX.2900931;Phoenix Contact;2900931;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-BPT/2X21;Relais, Schütze;;;;;;;;;;;4046356733151
+Phoenix Contact RIF-0-RPT-24DC/ 1 – Relaismodul;PHX.2903361;Phoenix Contact;2903361;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-RPT-24DC/ 1;Relais, Schütze;;;;;;;;;;;4046356731997
+Phoenix Contact REL-IR4/LDP-110DC/4X – Einzelrelais;PHX.2903673;Phoenix Contact;2903673;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR4/LDP-110DC/4X;Relais, Schütze;;;;;;;;;;;4046356758864
+Phoenix Contact CB TM2 6A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800874;Phoenix Contact;2800874;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 6A SFB P;Relais, Schütze;;;;;;;;;;;4046356690393
+Phoenix Contact CB TM2 10A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800876;Phoenix Contact;2800876;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 10A SFB P;Relais, Schütze;;;;;;;;;;;4046356690300
+Phoenix Contact CB TM2 2A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800870;Phoenix Contact;2800870;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 2A SFB P;Relais, Schütze;;;;;;;;;;;4046356690355
+Phoenix Contact CB TM2 1A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800869;Phoenix Contact;2800869;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 1A SFB P;Relais, Schütze;;;;;;;;;;;4046356690348
+Phoenix Contact CB TM2 4A SFB P – Thermomagnetischer Geräteschutzschalter;PHX.2800872;Phoenix Contact;2800872;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 4A SFB P;Relais, Schütze;;;;;;;;;;;4046356690379
+Phoenix Contact EMG 22-DIO 4M-1N5408 – Diodenbaustein;PHX.2952211;Phoenix Contact;2952211;;;1;stk;Schaltgerät / Relais / Schütz;;;EMG 22-DIO 4M-1N5408;Relais, Schütze;;;;;;;;;;;4017918084370
+Phoenix Contact RIF-RHM-1-H – Relaishaltebügel;PHX.2905985;Phoenix Contact;2905985;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RHM-1-H;Relais, Schütze;;;;;;;;;;;4055626013343
+Phoenix Contact PLC-OPT- 24DC/ 24DC/ – Solid-State-Relaismodul;PHX.1194158;Phoenix Contact;1194158;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4063151248895
+Phoenix Contact RIF-4-RPT-LV-230AC/3 – Relaismodul;PHX.2903276;Phoenix Contact;2903276;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-4-RPT-LV-230AC/3;Relais, Schütze;;;;;;;;;;;4046356731638
+Phoenix Contact BRIDGE-PT 3 – Brücke;PHX.2904491;Phoenix Contact;2904491;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-PT 3;Relais, Schütze;;;;;;;;;;;4046356842662
+Phoenix Contact RIF-1-RPT-LV-24AC/2X – Relaismodul;PHX.1049232;Phoenix Contact;1049232;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-1-RPT-LV-24AC/2X;Relais, Schütze;;;;;;;;;;;4055626661018
+Phoenix Contact PLC-OSC- 24DC/230AC/ – Solid-State-Relaismodul;PHX.2982760;Phoenix Contact;2982760;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 24DC/230AC/;Relais, Schütze;;;;;;;;;;;4046356342612
+Phoenix Contact RIF-0-OPT-24DC/230AC – Solid-State-Relaismodul;PHX.2905295;Phoenix Contact;2905295;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-0-OPT-24DC/230AC;Relais, Schütze;;;;;;;;;;;4046356945431
+Phoenix Contact PSR-MM30-2NO-2DO-24D – Sicherheitsschaltgerät;PHX.2702358;Phoenix Contact;2702358;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MM30-2NO-2DO-24D;Relais, Schütze;;;;;;;;;;;4055626133232
+Phoenix Contact CAPAROC CR EXT20 – Stromschiene;PHX.1115674;Phoenix Contact;1115674;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC CR EXT20;Relais, Schütze;;;;;;;;;;;4063151040642
+Phoenix Contact CAPAROC E2 12-24DC/2 – Elektronischer Geräteschutzschalter;PHX.1110984;Phoenix Contact;1110984;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC E2 12-24DC/2;Relais, Schütze;;;;;;;;;;;4063151028831
+Phoenix Contact CAPAROC E2 12-24DC/1 – Elektronischer Geräteschutzschalter;PHX.1115655;Phoenix Contact;1115655;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC E2 12-24DC/1;Relais, Schütze;;;;;;;;;;;4063151040567
+Phoenix Contact CAPAROC CR 8 – Stromschiene;PHX.1115672;Phoenix Contact;1115672;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC CR 8;Relais, Schütze;;;;;;;;;;;4063151040918
+Phoenix Contact CAPAROC CR EXT4 – Stromschiene;PHX.1110991;Phoenix Contact;1110991;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC CR EXT4;Relais, Schütze;;;;;;;;;;;4063151029135
+Phoenix Contact CAPAROC CR EXT8 – Stromschiene;PHX.1110990;Phoenix Contact;1110990;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC CR EXT8;Relais, Schütze;;;;;;;;;;;4063151029449
+Phoenix Contact CAPAROC CR 20 – Stromschiene;PHX.1110989;Phoenix Contact;1110989;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC CR 20;Relais, Schütze;;;;;;;;;;;4063151024697
+Phoenix Contact CAPAROC PM PN – Einspeisemodul;PHX.1110986;Phoenix Contact;1110986;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC PM PN;Relais, Schütze;;;;;;;;;;;4063151020071
+Phoenix Contact PSR-SCP-42-230UC/URM – Erweiterungsmodul;PHX.2702924;Phoenix Contact;2702924;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP-42-230UC/URM;Relais, Schütze;;;;;;;;;;;4055626429106
+Phoenix Contact PSR-SPP- 24UC/ESAM4/ – Sicherheitsrelais;PHX.2900526;Phoenix Contact;2900526;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24UC/ESAM4/;Relais, Schütze;;;;;;;;;;;4046356515665
+Phoenix Contact CB TM1 1A F1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800858;Phoenix Contact;2800858;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 1A F1 P;Relais, Schütze;;;;;;;;;;;4046356690270
+Phoenix Contact EMD-BL-C-10-PT – Überwachungsrelais;PHX.2903522;Phoenix Contact;2903522;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-BL-C-10-PT;Relais, Schütze;;;;;;;;;;;4046356747264
+Phoenix Contact CBMC EG4 24DC/1-8A N – Elektronischer Geräteschutzschalter;PHX.1065730;Phoenix Contact;1065730;;;1;stk;Schaltgerät / Relais / Schütz;;;CBMC EG4 24DC/1-8A N;Relais, Schütze;;;;;;;;;;;4055626729312
+Phoenix Contact ELR H3-IES-PT- 24DC/ – Hybridmotorstarter;PHX.2903914;Phoenix Contact;2903914;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-PT- 24DC/;Relais, Schütze;;;;;;;;;;;4046356771375
+Phoenix Contact ELR H3-IES-SC-230AC/ – Hybridmotorstarter;PHX.2900570;Phoenix Contact;2900570;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-SC-230AC/;Relais, Schütze;;;;;;;;;;;4046356526166
+Phoenix Contact ELR H5-I-PT- 24DC/50 – Hybridmotorstarter;PHX.2903908;Phoenix Contact;2903908;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-I-PT- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356771313
+Phoenix Contact BRIDGE-PT 4 – Brücke;PHX.2904492;Phoenix Contact;2904492;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-PT 4;Relais, Schütze;;;;;;;;;;;4046356845274
+Phoenix Contact ELR H5-IES-PT/500AC- – Hybridmotorstarter;PHX.2905138;Phoenix Contact;2905138;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-PT/500AC-;Relais, Schütze;;;;;;;;;;;4046356919531
+Phoenix Contact ELR H5-IES-PT/500AC- – Hybridmotorstarter;PHX.2905140;Phoenix Contact;2905140;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-PT/500AC-;Relais, Schütze;;;;;;;;;;;4046356920483
+Phoenix Contact EM RD-ADAPTER – Adapter;PHX.2902747;Phoenix Contact;2902747;;;1;stk;Schaltgerät / Relais / Schütz;;;EM RD-ADAPTER;Relais, Schütze;;;;;;;;;;;4046356673617
+Phoenix Contact TMC 2 M1 120 6,0A – Thermomagnetischer Geräteschutzschalter;PHX.915043;Phoenix Contact;915043;;;1;stk;Schaltgerät / Relais / Schütz;;;TMC 2 M1 120 6,0A;Relais, Schütze;;;;;;;;;;;4017918009724
+Phoenix Contact RIF-4-RPT-LDP-24DC/3 – Relaismodul;PHX.2903278;Phoenix Contact;2903278;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-4-RPT-LDP-24DC/3;Relais, Schütze;;;;;;;;;;;4046356731652
+Phoenix Contact PLC-OSC- 5DC/ 24DC/ – Solid-State-Relaismodul;PHX.2902967;Phoenix Contact;2902967;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OSC- 5DC/ 24DC/;Relais, Schütze;;;;;;;;;;;4046356702034
+Phoenix Contact PLC-RPT- 24DC/ 1ICT/ – Relaismodul;PHX.1078683;Phoenix Contact;1078683;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT- 24DC/ 1ICT/;Relais, Schütze;;;;;;;;;;;4055626794259
+Phoenix Contact PLC-OPT- 5DC/24DC/1 – Solid-State-Relaismodul;PHX.2902973;Phoenix Contact;2902973;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 5DC/24DC/1;Relais, Schütze;;;;;;;;;;;4046356702799
+Phoenix Contact PLC-OPT- 48DC/230AC/ – Solid-State-Relaismodul;PHX.2900370;Phoenix Contact;2900370;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 48DC/230AC/;Relais, Schütze;;;;;;;;;;;4046356508810
+Phoenix Contact PTCB E1 24DC/1A NO – Elektronischer Geräteschutzschalter;PHX.2909902;Phoenix Contact;2909902;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/1A NO;Relais, Schütze;;;;;;;;;;;4055626408705
+Phoenix Contact PLC-OPT-220DC/300DC/ – Solid-State-Relaismodul;PHX.2900387;Phoenix Contact;2900387;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT-220DC/300DC/;Relais, Schütze;;;;;;;;;;;4046356506908
+Phoenix Contact PSR-FTB/1.5/11.5 – Filterklemme;PHX.2904476;Phoenix Contact;2904476;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-FTB/1.5/11.5;Relais, Schütze;;;;;;;;;;;4046356831505
+Phoenix Contact PLC-PT-ELR W1/ 2-24D – Wendelastrelais;PHX.1069556;Phoenix Contact;1069556;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-PT-ELR W1/ 2-24D;Relais, Schütze;;;;;;;;;;;4055626744865
+Phoenix Contact PSR-MS21-1NO-1DO-24D – Sicherheitsrelais;PHX.2702192;Phoenix Contact;2702192;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MS21-1NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4055626010199
+Phoenix Contact PSR-MC20-3NO-1DO-24D – Sicherheitsrelais;PHX.2700467;Phoenix Contact;2700467;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC20-3NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356912754
+Phoenix Contact PTCB E1 24DC/1-8A SI – Elektronischer Geräteschutzschalter;PHX.1135752;Phoenix Contact;1135752;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/1-8A SI;Relais, Schütze;;;;;;;;;;;4063151068554
+Phoenix Contact BRIDGE- 5-3M – Brücke;PHX.2901545;Phoenix Contact;2901545;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 5-3M;Relais, Schütze;;;;;;;;;;;4046356610285
+Phoenix Contact BRIDGE- 3-3M – Brücke;PHX.2901656;Phoenix Contact;2901656;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 3-3M;Relais, Schütze;;;;;;;;;;;4046356621854
+Phoenix Contact BRIDGE- 6-3M – Brücke;PHX.2901697;Phoenix Contact;2901697;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 6-3M;Relais, Schütze;;;;;;;;;;;4046356624626
+Phoenix Contact BRIDGE-10-3M – Brücke;PHX.2901702;Phoenix Contact;2901702;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE-10-3M;Relais, Schütze;;;;;;;;;;;4046356624978
+Phoenix Contact PSR-CT-C-ACT – Sicherheitsschalter Betätiger;PHX.2702973;Phoenix Contact;2702973;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-CT-C-ACT;Relais, Schütze;;;;;;;;;;;4055626447001
+Phoenix Contact RIF-RC-12-24 UC – Steckmodul;PHX.2900949;Phoenix Contact;2900949;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RC-12-24 UC;Relais, Schütze;;;;;;;;;;;4046356733106
+Phoenix Contact ELR H3-IES-PT/500AC- – Hybridmotorstarter;PHX.2905142;Phoenix Contact;2905142;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-IES-PT/500AC-;Relais, Schütze;;;;;;;;;;;4046356920476
+Phoenix Contact PSR-PC20-1NO-1NC-24D – Koppelrelais;PHX.2700577;Phoenix Contact;2700577;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PC20-1NO-1NC-24D;Relais, Schütze;;;;;;;;;;;4046356916417
+Phoenix Contact ELR H5-IES-PT/500AC- – Hybridmotorstarter;PHX.2908669;Phoenix Contact;2908669;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-PT/500AC-;Relais, Schütze;;;;;;;;;;;4055626321240
+Phoenix Contact PTCB E1 24DC/1-4A SI – Elektronischer Geräteschutzschalter;PHX.1135753;Phoenix Contact;1135753;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/1-4A SI;Relais, Schütze;;;;;;;;;;;4063151069759
+Phoenix Contact EM-CSS-MOTORSHIELD-3 – Schirmanschluss;PHX.1276914;Phoenix Contact;1276914;;;1;stk;Schaltgerät / Relais / Schütz;;;EM-CSS-MOTORSHIELD-3;Relais, Schütze;;;;;;;;;;;4063151470647
+Phoenix Contact PTCB E1 24DC/4A SI-R – Elektronischer Geräteschutzschalter;PHX.1135745;Phoenix Contact;1135745;;;1;stk;Schaltgerät / Relais / Schütz;;;PTCB E1 24DC/4A SI-R;Relais, Schütze;;;;;;;;;;;4063151069575
+Phoenix Contact ELR H5-I-PT- 24DC/50 – Hybridmotorstarter;PHX.2903910;Phoenix Contact;2903910;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-I-PT- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356771337
+Phoenix Contact PSR-M-B1-SDI8-SDO2-D – Sicherheitsmodul;PHX.1104981;Phoenix Contact;1104981;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-B1-SDI8-SDO2-D;Relais, Schütze;;;;;;;;;;;4055626971865
+Phoenix Contact PSR-M-EF1-SDI8-SDO4- – Erweiterungsmodul;PHX.1104890;Phoenix Contact;1104890;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-EF1-SDI8-SDO4-;Relais, Schütze;;;;;;;;;;;4055626973401
+Phoenix Contact PSR-M-EF6-SDOR4-PI – Erweiterungsmodul;PHX.1104983;Phoenix Contact;1104983;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-EF6-SDOR4-PI;Relais, Schütze;;;;;;;;;;;4055626973425
+Phoenix Contact PSR-M-MEMORY – Konfigurationsspeicher;PHX.1105142;Phoenix Contact;1105142;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-M-MEMORY;Relais, Schütze;;;;;;;;;;;4055626975634
+Phoenix Contact PSR-PS23-1NO-1NC-24V – Relais, Koppelrelais;PHX.2702663;Phoenix Contact;2702663;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PS23-1NO-1NC-24V;Relais, Schütze;;;;;;;;;;;4055626280233
+Phoenix Contact PLC-BPT-230UC/21 – Relaissockel;PHX.2900281;Phoenix Contact;2900281;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT-230UC/21;Relais, Schütze;;;;;;;;;;;4046356510127
+Phoenix Contact ELR H5-IES-PT-24DC/5 – Hybridmotorstarter;PHX.2906060;Phoenix Contact;2906060;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-IES-PT-24DC/5;Relais, Schütze;;;;;;;;;;;4055626024592
+Phoenix Contact REL-PR3- 24DC/3X21 – Einzelrelais;PHX.2903702;Phoenix Contact;2903702;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-PR3- 24DC/3X21;Relais, Schütze;;;;;;;;;;;4046356759144
+Phoenix Contact REL-PR3-230AC/3X21 – Einzelrelais;PHX.2903705;Phoenix Contact;2903705;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-PR3-230AC/3X21;Relais, Schütze;;;;;;;;;;;4046356759175
+Phoenix Contact RIF-4-BPT/3X21 – Relaissockel;PHX.2900961;Phoenix Contact;2900961;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-4-BPT/3X21;Relais, Schütze;;;;;;;;;;;4046356733199
+Phoenix Contact BRIDGE- 4-1M – Brücke;PHX.2901658;Phoenix Contact;2901658;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 4-1M;Relais, Schütze;;;;;;;;;;;4046356621861
+Phoenix Contact REL-IR4/LDP- 60DC/4X – Einzelrelais;PHX.2903679;Phoenix Contact;2903679;;;1;stk;Schaltgerät / Relais / Schütz;;;REL-IR4/LDP- 60DC/4X;Relais, Schütze;;;;;;;;;;;4046356758925
+Phoenix Contact CSS 0.25-1/3-EMC – Drehzahlstarter;PHX.1201520;Phoenix Contact;1201520;;;1;stk;Schaltgerät / Relais / Schütz;;;CSS 0.25-1/3-EMC;Relais, Schütze;;;;;;;;;;;4063151265236
+Phoenix Contact PSR-MC32-3NO-1NC-24- – Sicherheitsrelais;PHX.2700524;Phoenix Contact;2700524;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC32-3NO-1NC-24-;Relais, Schütze;;;;;;;;;;;4046356912693
+Phoenix Contact PSR-SCP-24DC/ESD/4X1 – Sicherheitsrelais;PHX.1217839;Phoenix Contact;1217839;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SCP-24DC/ESD/4X1;Relais, Schütze;;;;;;;;;;;4063151300982
+Phoenix Contact CB TM2 1A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800880;Phoenix Contact;2800880;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 1A M1 P;Relais, Schütze;;;;;;;;;;;4046356690416
+Phoenix Contact CB TM2 2A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800881;Phoenix Contact;2800881;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 2A M1 P;Relais, Schütze;;;;;;;;;;;4046356690423
+Phoenix Contact CAPAROC PM S-R – Einspeisemodul;PHX.1115661;Phoenix Contact;1115661;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC PM S-R;Relais, Schütze;;;;;;;;;;;4063151040635
+Phoenix Contact CAPAROC PD 0V – Potenzialverteiler;PHX.1110987;Phoenix Contact;1110987;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC PD 0V;Relais, Schütze;;;;;;;;;;;4063151029395
+Phoenix Contact CAPAROC E4 12-24DC/1 – Elektronischer Geräteschutzschalter;PHX.1115658;Phoenix Contact;1115658;;;1;stk;Schaltgerät / Relais / Schütz;;;CAPAROC E4 12-24DC/1;Relais, Schütze;;;;;;;;;;;4063151040192
+Phoenix Contact EC-E 0,5A DC24V – Elektronischer Geräteschutzschalter;PHX.903041;Phoenix Contact;903041;;;1;stk;Schaltgerät / Relais / Schütz;;;EC-E 0,5A DC24V;Relais, Schütze;;;;;;;;;;;4046356466875
+Phoenix Contact CB TM2 0.5A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800879;Phoenix Contact;2800879;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 0.5A M1 P;Relais, Schütze;;;;;;;;;;;4046356690409
+Phoenix Contact CB TM2 10A M1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800887;Phoenix Contact;2800887;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM2 10A M1 P;Relais, Schütze;;;;;;;;;;;4046356690485
+Phoenix Contact PSR-MC45-3NO-1DO-24D – Sicherheitsrelais;PHX.1082029;Phoenix Contact;1082029;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-MC45-3NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4055626811956
+Phoenix Contact RIF-RHM-1 – Relaishaltebügel;PHX.2905986;Phoenix Contact;2905986;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RHM-1;Relais, Schütze;;;;;;;;;;;4055626013336
+Phoenix Contact RIF-RPT-LDP-24DC/1X2 – Relaismodul;PHX.1148703;Phoenix Contact;1148703;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RPT-LDP-24DC/1X2;Relais, Schütze;;;;;;;;;;;4063151142513
+Phoenix Contact PLC-OPT- 24DC/ 48DC/ – Solid-State-Relaismodul;PHX.2900358;Phoenix Contact;2900358;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-OPT- 24DC/ 48DC/;Relais, Schütze;;;;;;;;;;;4046356506847
+Phoenix Contact PLC-BPT- 5DC/21 – Relaissockel;PHX.2900443;Phoenix Contact;2900443;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-BPT- 5DC/21;Relais, Schütze;;;;;;;;;;;4046356507585
+Phoenix Contact CBB 12 2X6RC-PT – Potenzialverteiler;PHX.2905241;Phoenix Contact;2905241;;;1;stk;Schaltgerät / Relais / Schütz;;;CBB 12 2X6RC-PT;Relais, Schütze;;;;;;;;;;;4046356935371
+Phoenix Contact ELR H5-I-SC-24DC/500 – Hybridmotorstarter;PHX.2905513;Phoenix Contact;2905513;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H5-I-SC-24DC/500;Relais, Schütze;;;;;;;;;;;4046356964715
+Phoenix Contact CB TM1 8A F1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800864;Phoenix Contact;2800864;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 8A F1 P;Relais, Schütze;;;;;;;;;;;4046356690249
+Phoenix Contact CB TM1 6A F1 P – Thermomagnetischer Geräteschutzschalter;PHX.2800863;Phoenix Contact;2800863;;;1;stk;Schaltgerät / Relais / Schütz;;;CB TM1 6A F1 P;Relais, Schütze;;;;;;;;;;;4046356690232
+Phoenix Contact ELR H51-IESSC-24DC50 – Hybridmotorstarter;PHX.2902746;Phoenix Contact;2902746;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H51-IESSC-24DC50;Relais, Schütze;;;;;;;;;;;4046356673624
+Phoenix Contact PLC-RPT-230AC/21-21/ – Relaismodul;PHX.1079389;Phoenix Contact;1079389;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-230AC/21-21/;Relais, Schütze;;;;;;;;;;;4055626797380
+Phoenix Contact EMUG 45- 4REL/KSR-G – Relais, Mehrfachrelaisbaustein;PHX.2943767;Phoenix Contact;2943767;;;1;stk;Schaltgerät / Relais / Schütz;;;EMUG 45- 4REL/KSR-G;Relais, Schütze;;;;;;;;;;;4017918081317
+Phoenix Contact RIF-RPT-LDP-24DC/2X2 – Relaismodul;PHX.1148699;Phoenix Contact;1148699;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-RPT-LDP-24DC/2X2;Relais, Schütze;;;;;;;;;;;4063151142704
+Phoenix Contact PSR-PC40-2NO-1DO-24D – Koppelrelais;PHX.2700589;Phoenix Contact;2700589;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PC40-2NO-1DO-24D;Relais, Schütze;;;;;;;;;;;4046356916141
+Phoenix Contact PLC-RPT-230UC/ 1AU/S – Relaismodul;PHX.2900315;Phoenix Contact;2900315;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-230UC/ 1AU/S;Relais, Schütze;;;;;;;;;;;4046356507387
+Phoenix Contact PSR-SPP- 24DC/ESD/5X – Sicherheitsrelais;PHX.2981509;Phoenix Contact;2981509;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP- 24DC/ESD/5X;Relais, Schütze;;;;;;;;;;;4017918981105
+Phoenix Contact ELR H3-I-SC- 24DC/50 – Hybridmotorstarter;PHX.2900542;Phoenix Contact;2900542;;;1;stk;Schaltgerät / Relais / Schütz;;;ELR H3-I-SC- 24DC/50;Relais, Schütze;;;;;;;;;;;4046356527675
+Phoenix Contact PSR-PC32-2NO-1NC-24- – Koppelrelais;PHX.2700581;Phoenix Contact;2700581;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-PC32-2NO-1NC-24-;Relais, Schütze;;;;;;;;;;;4046356916066
+Phoenix Contact PSR-SPP-24DC/URML4/3 – Erweiterungsmodul;PHX.2903584;Phoenix Contact;2903584;;;1;stk;Schaltgerät / Relais / Schütz;;;PSR-SPP-24DC/URML4/3;Relais, Schütze;;;;;;;;;;;4046356751704
+Phoenix Contact BRIDGE- 2-3M – Brücke;PHX.2901543;Phoenix Contact;2901543;;;1;stk;Schaltgerät / Relais / Schütz;;;BRIDGE- 2-3M;Relais, Schütze;;;;;;;;;;;4046356610308
+Phoenix Contact EMD-BL-PTC-PT – Überwachungsrelais;PHX.2906253;Phoenix Contact;2906253;;;1;stk;Schaltgerät / Relais / Schütz;;;EMD-BL-PTC-PT;Relais, Schütze;;;;;;;;;;;4055626053745
+Phoenix Contact PLC-RPT-230UC/21/SO4 – Relaismodul;PHX.2910110;Phoenix Contact;2910110;;;1;stk;Schaltgerät / Relais / Schütz;;;PLC-RPT-230UC/21/SO4;Relais, Schütze;;;;;;;;;;;4055626426808
+Phoenix Contact RIF-V-12-24 UC – Steckmodul;PHX.2900945;Phoenix Contact;2900945;;;1;stk;Schaltgerät / Relais / Schütz;;;RIF-V-12-24 UC;Relais, Schütze;;;;;;;;;;;4046356733076

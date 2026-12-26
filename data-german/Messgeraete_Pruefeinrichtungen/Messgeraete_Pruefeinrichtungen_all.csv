@@ -1,5 +1,141 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+ABB A44 112-100 – Messwandlerzähler, RS485 Stahl , 3 Phas;ABB.2CMA100248R1000;ABB;2CMA100248R1000;;;1;stk;Messgerät / Stromwandler;;;A44 112-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696002486
+ABB A44 113-100 – Messwandlerzähler, M-Bus Stahl , 3 Phas;ABB.2CMA100249R1000;ABB;2CMA100249R1000;;;1;stk;Messgerät / Stromwandler;;;A44 113-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696002493
+ABB CM-CT 500/5 – Stromwandler 5VA, Klasse 1, 500A/5A;ABB.1SVR450117R5300;ABB;1SVR450117R5300;;;1;stk;Messgerät / Stromwandler;;;CM-CT 500/5;Messgeräte, Prüfeinrichtungen;;500A;;;;;;;;;4013614376948
+ABB CT-ZHBM00-150/1-1 – ZHBM00 Stromwandler ASKL 19.34 Verhält.;ABB.1SEP619876P0001;ABB;1SEP619876P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM00-150/1-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840090755
+ABB CT-ZHBM123-250/1-1 – ZHBM123 Stromwandler ASKL 31.34 Verhält.;ABB.1SEP619897P0001;ABB;1SEP619897P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM123-250/1-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840090960
+ABB CT-ZHBM123-300/1-1 – ZHBM123 Stromwandler ASKL 31.34 Verhält.;ABB.1SEP619900P0001;ABB;1SEP619900P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM123-300/1-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840090991
+ABB CT-ZHBM123-400/1-1 – ZHBM123 Stromwandler ASKL 31.34 Verhält.;ABB.1SEP619903P0001;ABB;1SEP619903P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM123-400/1-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840091028
+ABB E233-24 – Betriebsstundenzähler 24 V, 50 Hz;ABB.2CDE400000R1601;ABB;2CDE400000R1601;;;1;stk;Messgerät / Stromwandler;;;E233-24;Messgeräte, Prüfeinrichtungen;24 V;;;;;;;;;;4012233630103
+ABB E233-12/48 – Betriebsstundenzähler 12...48 V DC;ABB.2CDE300010R1601;ABB;2CDE300010R1601;;;1;stk;Messgerät / Stromwandler;;;E233-12/48;Messgeräte, Prüfeinrichtungen;48 V DC;;;;;;;;;;4012233630202
+ABB E233-230 – Betriebsstundenzähler 230 V, 50 Hz;ABB.2CDE100000R1601;ABB;2CDE100000R1601;;;1;stk;Messgerät / Stromwandler;;;E233-230;Messgeräte, Prüfeinrichtungen;230 V;;;;;;;;;;4012233630004
+ABB CM-CT 150/1 – Stromwandler 2,5VA, Klasse 1, 150A/1A;ABB.1SVR450116R1300;ABB;1SVR450116R1300;;;1;stk;Messgerät / Stromwandler;;;CM-CT 150/1;Messgeräte, Prüfeinrichtungen;;150A;;;;;;;;;4013614376818
+ABB CM-CT 200/1 – Stromwandler 2,5VA, Klasse 1, 200A/1A;ABB.1SVR450116R1400;ABB;1SVR450116R1400;;;1;stk;Messgerät / Stromwandler;;;CM-CT 200/1;Messgeräte, Prüfeinrichtungen;;200A;;;;;;;;;4013614376825
+ABB TRFM/400 – Modularer Stromwandler /5 A Hutschienenm;ABB.2CSM100140R1111;ABB;2CSM100140R1111;;;1;stk;Messgerät / Stromwandler;;;TRFM/400;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542047407
+ABB CM-CT 75/5 – Stromwandler 1,5VA, Klasse 1, 75A/5A;ABB.1SVR450116R5100;ABB;1SVR450116R5100;;;1;stk;Messgerät / Stromwandler;;;CM-CT 75/5;Messgeräte, Prüfeinrichtungen;;75A;;;;;;;;;4013614376849
+ABB CM-CT 500/1 – Stromwandler 5VA, Klasse 1, 500A/1A;ABB.1SVR450117R1300;ABB;1SVR450117R1300;;;1;stk;Messgerät / Stromwandler;;;CM-CT 500/1;Messgeräte, Prüfeinrichtungen;;500A;;;;;;;;;4013614376900
+ABB CM-CT 400/1 – Stromwandler 5VA, Klasse 1, 400A/1A;ABB.1SVR450117R1200;ABB;1SVR450117R1200;;;1;stk;Messgerät / Stromwandler;;;CM-CT 400/1;Messgeräte, Prüfeinrichtungen;;400A;;;;;;;;;4013614376894
+ABB CM-CT 300/1 – Stromwandler 5VA, Klasse 1, 300A/1A;ABB.1SVR450117R1100;ABB;1SVR450117R1100;;;1;stk;Messgerät / Stromwandler;;;CM-CT 300/1;Messgeräte, Prüfeinrichtungen;;300A;;;;;;;;;4013614376887
+ABB CM-CT 600/1 – Stromwandler 5VA, Klasse 1, 600A/1A;ABB.1SVR450117R1400;ABB;1SVR450117R1400;;;1;stk;Messgerät / Stromwandler;;;CM-CT 600/1;Messgeräte, Prüfeinrichtungen;;600A;;;;;;;;;4013614376917
+ABB CM-CT 50/1 – Stromwandler 1VA, Klasse 1, 50A/1A;ABB.1SVR450116R1000;ABB;1SVR450116R1000;;;1;stk;Messgerät / Stromwandler;;;CM-CT 50/1;Messgeräte, Prüfeinrichtungen;;50A;;;;;;;;;4013614376788
+ABB CM-CT 50/5 – Stromwandler 1VA, Klasse 1, 50A/5A;ABB.1SVR450116R5000;ABB;1SVR450116R5000;;;1;stk;Messgerät / Stromwandler;;;CM-CT 50/5;Messgeräte, Prüfeinrichtungen;;50A;;;;;;;;;4013614376832
+ABB CT-ZHBM123-600/1-0.5 – ZHBM123 Stromwandler ASKL 31.34 Verhält.;ABB.1SEP619907P0001;ABB;1SEP619907P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM123-600/1-0.5;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840091066
+ABB CT-ZHBM00-150/1-0.5 – ZHBM00 Stromwandler ASKL 19.34 Verhält.;ABB.1SEP619874P0001;ABB;1SEP619874P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM00-150/1-0.5;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840090731
+ABB CT-ZHBM123-400/1-0.5 – ZHBM123 Stromwandler ASKL 31.34 Verhält.;ABB.1SEP619901P0001;ABB;1SEP619901P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM123-400/1-0.5;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840091004
+ABB A43 113-100 – Drehstromzähler, M-Bus Stahl , 3 Phasen;ABB.2CMA100245R1000;ABB;2CMA100245R1000;;;1;stk;Messgerät / Stromwandler;;;A43 113-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696002455
+ABB CM-CT 150/5 – Stromwandler 5VA, Klasse 1, 150A/5A;ABB.1SVR450116R5300;ABB;1SVR450116R5300;;;1;stk;Messgerät / Stromwandler;;;CM-CT 150/5;Messgeräte, Prüfeinrichtungen;;150A;;;;;;;;;4013614376863
+ABB B24 353-100 – Messwandlerzähler, M-Bus Silber , 3 Pha;ABB.2CMA100184R1000;ABB;2CMA100184R1000;;;1;stk;Messgerät / Stromwandler;;;B24 353-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696001847
+ABB B24 352-100 – Messwandlerzähler, RS485 Silber , 3 Pha;ABB.2CMA100183R1000;ABB;2CMA100183R1000;;;1;stk;Messgerät / Stromwandler;;;B24 352-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696001830
+ABB CM-CT 100/1 – Stromwandler 2,5VA, Klasse 1, 100A/1A;ABB.1SVR450116R1200;ABB;1SVR450116R1200;;;1;stk;Messgerät / Stromwandler;;;CM-CT 100/1;Messgeräte, Prüfeinrichtungen;;100A;;;;;;;;;4013614376801
+ABB B24 212-100 – Messwandlerzähler, RS485 Bronze , 3 Pha;ABB.2CMA100180R1000;ABB;2CMA100180R1000;;;1;stk;Messgerät / Stromwandler;;;B24 212-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696001809
+ABB XR/SR-2/3 Current tr – XR2/3 Stromwandler ASK 41.4 Verhält. 400;ABB.NHSN718047P1040;ABB;NHSN718047P1040;;;1;stk;Messgerät / Stromwandler;;;XR/SR-2/3 Current tr;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840021889
+ABB CT-XR2/3-400/1-0.5 – Stromwandler ASK 41.4 Verhält. 400/1A 10;ABB.NHSN718056P1040;ABB;NHSN718056P1040;;;1;stk;Messgerät / Stromwandler;;;CT-XR2/3-400/1-0.5;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;7025840077985
+ABB CT-XR2/3-400/5-0.5 – Stromwandler ASK 41.4 Verhält. 400/5A 10;ABB.NHSN718056P5040;ABB;NHSN718056P5040;;;1;stk;Messgerät / Stromwandler;;;CT-XR2/3-400/5-0.5;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;7025840078036
+ABB CT-XR2/3-400/5-0.2S – XR2/3 Stromwandler ASK 41.4 Verhält. 400;ABB.NHSN718053P5040;ABB;NHSN718053P5040;;;1;stk;Messgerät / Stromwandler;;;CT-XR2/3-400/5-0.2S;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840067566
+ABB CT-ZHBM123-400/5-1 – ZHBM123 Stromwandler ASKL 31.34 Verhält.;ABB.1SEP619513P0001;ABB;1SEP619513P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM123-400/5-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840089735
+ABB CT-ZHBM00-160/1-1 – ZHBM00 Stromwandler ASKL 19.34 Verhält.;ABB.1SEP619879P0001;ABB;1SEP619879P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM00-160/1-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840090786
+ABB D13 15-M 65 – Drehstromzähler 65A, MID, 1DO+1DI;ABB.2CMA241695R1000;ABB;2CMA241695R1000;;;1;stk;Messgerät / Stromwandler;;;D13 15-M 65;Messgeräte, Prüfeinrichtungen;;65A;;;;;;;;;8012542635956
+ABB D11 15-M 40 – Wechselstromzähler 40A, MID, 1DO+1DI;ABB.2CMA241645R1000;ABB;2CMA241645R1000;;;1;stk;Messgerät / Stromwandler;;;D11 15-M 40;Messgeräte, Prüfeinrichtungen;;40A;;;;;;;;;8012542635451
+ABB D11 15-M 40 Modbus – Wechselstromzähler 40A, Modbus RTU, MID,;ABB.2CMA241665R1000;ABB;2CMA241665R1000;;;1;stk;Messgerät / Stromwandler;;;D11 15-M 40 Modbus;Messgeräte, Prüfeinrichtungen;;40A;;;;;;;;;8012542635659
+ABB D13 15-M 65 Modbus – Drehstromzähler 65 A, Modbus RTU, MID, 1;ABB.2CMA241765R1000;ABB;2CMA241765R1000;;;1;stk;Messgerät / Stromwandler;;;D13 15-M 65 Modbus;Messgeräte, Prüfeinrichtungen;;65 A;;;;;;;;;8012542636151
+ABB D13 15-M 65 Mbus – Drehstromzähler 65A, Mbus, MID, 1DO+1DI;ABB.2CMA241845R1000;ABB;2CMA241845R1000;;;1;stk;Messgerät / Stromwandler;;;D13 15-M 65 Mbus;Messgeräte, Prüfeinrichtungen;;65A;;;;;;;;;8012542636359
+ABB D11 15-M 40 Mbus – Wechselstromzähler 40A, Mbus, MID, 1DO+1;ABB.2CMA241685R1000;ABB;2CMA241685R1000;;;1;stk;Messgerät / Stromwandler;;;D11 15-M 40 Mbus;Messgeräte, Prüfeinrichtungen;;40A;;;;;;;;;8012542635857
+ABB CT-ZHBM00-120/1-0.5 – ZHBM00 Stromwandler ASKL 19.34 Verhält.;ABB.1SEP619868P0001;ABB;1SEP619868P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM00-120/1-0.5;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840090670
+ABB MT-150B – Potentiometer 50 kOhm, Frontring Kunstst;ABB.1SFA611410R1506;ABB;1SFA611410R1506;;;1;stk;Messgerät / Stromwandler;;;MT-150B;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7320500376133
+ABB CT-XR1-250/1-1 – XR1 Stromwandler ASR 20.3 Verhält. 250/1;ABB.NHSN718054P1025;ABB;NHSN718054P1025;;;1;stk;Messgerät / Stromwandler;;;CT-XR1-250/1-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840067511
+ABB D1M 15 – Multimeter, Klasse 0,5;ABB.2TAZ665050R2000;ABB;2TAZ665050R2000;;;1;stk;Messgerät / Stromwandler;;;D1M 15;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;6941593481156
+ABB ASKI connection 8xM- – Datenerfassung für 8 Zähler M-Bus, Modbu;ABB.1SDA127106R1;ABB;1SDA127106R1;;;1;stk;Messgerät / Stromwandler;;;ASKI connection 8xM-;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8056221286237
+ABB CT-XR2/3-600/5-0.5 – Stromwandler ASK 41.4 Verhält. 600/5A 10;ABB.NHSN718056P5060;ABB;NHSN718056P5060;;;1;stk;Messgerät / Stromwandler;;;CT-XR2/3-600/5-0.5;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;7025840078050
+ABB CTS-1-20 – InSite teilbarer Stromwandler 20A, Klass;ABB.2CCG001154R0001;ABB;2CCG001154R0001;;;1;stk;Messgerät / Stromwandler;;;CTS-1-20;Messgeräte, Prüfeinrichtungen;;20A;;;;;;;;;7612271516437
+ABB TRFM/150 – Modularer Stromwandler /5 A Hutschienenm;ABB.2CSM100100R1111;ABB;2CSM100100R1111;;;1;stk;Messgerät / Stromwandler;;;TRFM/150;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542047209
+ABB TR5 – 210 mm Ringkern-Stromwandler TR nur für;ABB.2CSG210100R1211;ABB;2CSG210100R1211;;;1;stk;Messgerät / Stromwandler;;;TR5;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8012542024804
+ABB TRFM/60 – Modularer Stromwandler /5 A Hutschienenm;ABB.2CSM100070R1111;ABB;2CSM100070R1111;;;1;stk;Messgerät / Stromwandler;;;TRFM/60;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542047001
+ABB TRFM/100 – Modularer Stromwandler /5 A Hutschienenm;ABB.2CSM100090R1111;ABB;2CSM100090R1111;;;1;stk;Messgerät / Stromwandler;;;TRFM/100;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542047100
+ABB TRFM/600 – Modularer Stromwandler /5 A Hutschienenm;ABB.2CSM100160R1111;ABB;2CSM100160R1111;;;1;stk;Messgerät / Stromwandler;;;TRFM/600;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542047506
+ABB TRFM/40 – Modularer Stromwandler /5A Hutschienenm;ABB.2CSM100050R1111;ABB;2CSM100050R1111;;;1;stk;Messgerät / Stromwandler;;;TRFM/40;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;8012542046905
+ABB ASKI SW Data exchang – ASKI PV-Fernwirkanbindung Zähler für Onl;ABB.1SDA127029R1;ABB;1SDA127029R1;;;1;stk;Messgerät / Stromwandler;;;ASKI SW Data exchang;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8056221285469
+ABB TR160 – 160 mm Ringkern-Stromwandler TR nur für;ABB.2CSG160100R1211;ABB;2CSG160100R1211;;;1;stk;Messgerät / Stromwandler;;;TR160;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8012542743507
+ABB TR 6 – 300 mm Ringkern-Stromwandler TR nur für;ABB.2CSG300100R1211;ABB;2CSG300100R1211;;;1;stk;Messgerät / Stromwandler;;;TR 6;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8012542185413
+ABB TR2 – 60 mm Ringkern-Stromwandler TR nur für D;ABB.2CSG060100R1211;ABB;2CSG060100R1211;;;1;stk;Messgerät / Stromwandler;;;TR2;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8012542020400
+ABB TR3 – 80 mm Ringkern-Stromwandler TR nur für D;ABB.2CSG080100R1211;ABB;2CSG080100R1211;;;1;stk;Messgerät / Stromwandler;;;TR3;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8012542020509
+ABB ASKI connection 20xM – Datenerfassung für 20 Zähler M-Bus, Modb;ABB.1SDA127107R1;ABB;1SDA127107R1;;;1;stk;Messgerät / Stromwandler;;;ASKI connection 20xM;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8056221286244
+ABB ASKI connection 1xM- – Datenerfassung für 1 Zähler M-Bus, Modbu;ABB.1SDA127105R1;ABB;1SDA127105R1;;;1;stk;Messgerät / Stromwandler;;;ASKI connection 1xM-;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8056221286220
+ABB ASKI connection 40xM – Datenerfassung für 40 Zähler M-Bus, Modb;ABB.1SDA127108R1;ABB;1SDA127108R1;;;1;stk;Messgerät / Stromwandler;;;ASKI connection 40xM;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8056221286251
+ABB E233-120/60HZ – Betriebsstundenzähler 120 V, 60 Hz;ABB.2CDE600021R1601;ABB;2CDE600021R1601;;;1;stk;Messgerät / Stromwandler;;;E233-120/60HZ;Messgeräte, Prüfeinrichtungen;120 V;;;;;;;;;;4016779366007
+ABB CTA/100 – Messstromwandler 100/5 A 5 VA 0,5% Hutsc;ABB.2CSG111120R1141;ABB;2CSG111120R1141;;;1;stk;Messgerät / Stromwandler;;;CTA/100;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542662204
+ABB CTA/20 – Messstromwandler 20/5 A 5 VA 0,5% Hutsch;ABB.2CSG111050R1141;ABB;2CSG111050R1141;;;1;stk;Messgerät / Stromwandler;;;CTA/20;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542661603
+ABB CTA/10 – Messstromwandler 10/5 A 5 VA 0,5% Hutsch;ABB.2CSG111030R1141;ABB;2CSG111030R1141;;;1;stk;Messgerät / Stromwandler;;;CTA/10;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542661405
+ABB CTA/25 – Messstromwandler 25/5 A 5 VA 0,5% Hutsch;ABB.2CSG111060R1141;ABB;2CSG111060R1141;;;1;stk;Messgerät / Stromwandler;;;CTA/25;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542661702
+ABB CTS-1-50 – InSite teilbarer Stromwandler 50A, Klass;ABB.2CCG001155R0001;ABB;2CCG001155R0001;;;1;stk;Messgerät / Stromwandler;;;CTS-1-50;Messgeräte, Prüfeinrichtungen;;50A;;;;;;;;;7612271516444
+ABB CTA/60 – Messstromwandler 60/5 A 5 VA 0,5% Hutsch;ABB.2CSG111100R1141;ABB;2CSG111100R1141;;;1;stk;Messgerät / Stromwandler;;;CTA/60;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542662006
+ABB CTA/80 – Messstromwandler 80/5 A 5 VA 0,5% Hutsch;ABB.2CSG111110R1141;ABB;2CSG111110R1141;;;1;stk;Messgerät / Stromwandler;;;CTA/80;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542662105
+ABB CTS-1-80 – InSite teilbarer Stromwandler 80A, Klass;ABB.2CCG001156R0001;ABB;2CCG001156R0001;;;1;stk;Messgerät / Stromwandler;;;CTS-1-80;Messgeräte, Prüfeinrichtungen;;80A;;;;;;;;;7612271516451
+ABB CTA/50 – Messstromwandler 50/5 A 5 VA 0,5% Hutsch;ABB.2CSG111090R1141;ABB;2CSG111090R1141;;;1;stk;Messgerät / Stromwandler;;;CTA/50;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542661900
+ABB D1D 15-ME 200 Modbus – DC-Energiezähler für die Hutschiene MID;ABB.2TAZ666012R2001;ABB;2TAZ666012R2001;;;1;stk;Messgerät / Stromwandler;;;D1D 15-ME 200 Modbus;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;6925897514437
+ABB D1M 15 Modbus – Multimeter Modbus RTU, Klasse 0,5;ABB.2TAZ665052R2000;ABB;2TAZ665052R2000;;;1;stk;Messgerät / Stromwandler;;;D1M 15 Modbus;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;6941593481163
+ABB D1M 20 Ethernet – Multimeter, Modbus TCP, Klasse 0,5 2 DI,;ABB.2TAZ665054R2000;ABB;2TAZ665054R2000;;;1;stk;Messgerät / Stromwandler;;;D1M 20 Ethernet;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;6941593481187
+ABB D1M 20 Modbus – Multimeter, Klasse 0,5 2 DI, 2 DO, LCD-D;ABB.2TAZ665052R2001;ABB;2TAZ665052R2001;;;1;stk;Messgerät / Stromwandler;;;D1M 20 Modbus;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;6941593481170
+ABB D1D 15-ME 650 Modbus – DC-Energiezähler für die Hutschiene MID;ABB.2TAZ666012R2000;ABB;2TAZ666012R2000;;;1;stk;Messgerät / Stromwandler;;;D1D 15-ME 650 Modbus;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;6925897514420
+ABB CT-XR2/3-600/5-1 – XR2/3 Stromwandler ASK 41.4 Verhält. 600;ABB.NHSN718047P5060;ABB;NHSN718047P5060;;;1;stk;Messgerät / Stromwandler;;;CT-XR2/3-600/5-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840021940
+ABB CM-CT 300/5 – Stromwandler 5VA, Klasse 1, 300A/5A;ABB.1SVR450117R5100;ABB;1SVR450117R5100;;;1;stk;Messgerät / Stromwandler;;;CM-CT 300/5;Messgeräte, Prüfeinrichtungen;;300A;;;;;;;;;4013614376924
+ABB TR4 – 110 mm Ringkern-Stromwandler TR nur für;ABB.2CSG110100R1211;ABB;2CSG110100R1211;;;1;stk;Messgerät / Stromwandler;;;TR4;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8012542020608
+ABB CT-ZHBM00-80/1-1 – ZHBM00 Stromwandler ASKL 19.34 Verhält.;ABB.1SEP619864P0001;ABB;1SEP619864P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM00-80/1-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840090632
+ABB CT-XR00/1-150/5-1 – XR00 Stromwandler ASR 20.3 Verhält. 150/;ABB.NHSN718054P5015;ABB;NHSN718054P5015;;;1;stk;Messgerät / Stromwandler;;;CT-XR00/1-150/5-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840067504
+ABB CT-XR1-250/5-1 – XR1 Stromwandler ASR 20.3 Verhält. 250/5;ABB.NHSN718054P5025;ABB;NHSN718054P5025;;;1;stk;Messgerät / Stromwandler;;;CT-XR1-250/5-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840067528
+ABB CT-XR2/3-400/5-1 – XR2/3 Stromwandler ASK 41.4 Verhält. 400;ABB.NHSN718047P5040;ABB;NHSN718047P5040;;;1;stk;Messgerät / Stromwandler;;;CT-XR2/3-400/5-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840021926
+ABB E233-240/60HZ – Betriebsstundenzähler 240 V, 60 Hz;ABB.2CDE100021R1601;ABB;2CDE100021R1601;;;1;stk;Messgerät / Stromwandler;;;E233-240/60HZ;Messgeräte, Prüfeinrichtungen;240 V;;;;;;;;;;4016779365901
+ABB CT-ZHBM00-150/5-1 – ZHBM00 Stromwandler ASKL 19.34 Verhält.;ABB.1SEP619511P0001;ABB;1SEP619511P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM00-150/5-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840089711
+ABB CT-ZHBM123-250/5-1 – ZHBM123 Stromwandler ASKL 31.34 Verhält.;ABB.1SEP619512P0001;ABB;1SEP619512P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM123-250/5-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840089728
+ABB CT-ZHBM00-160/5-1 – ZHBM00 Stromwandler ASKL 19.34 Verhält.;ABB.1SEP619894P0001;ABB;1SEP619894P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM00-160/5-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840090939
+ABB A43 313-100 – Drehstromzähler, M-Bus Silber , 3 Phase;ABB.2CMA170526R1000;ABB;2CMA170526R1000;;;1;stk;Messgerät / Stromwandler;;;A43 313-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705264
+ABB MT-250B – Potentiometer 50 kOhm, Frontring Kunstst;ABB.1SFA611410R2506;ABB;1SFA611410R2506;;;1;stk;Messgerät / Stromwandler;;;MT-250B;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7320500376119
+ABB CM-CT 100/5 – Stromwandler 2,5VA, Klasse 1, 100A/5A;ABB.1SVR450116R5200;ABB;1SVR450116R5200;;;1;stk;Messgerät / Stromwandler;;;CM-CT 100/5;Messgeräte, Prüfeinrichtungen;;100A;;;;;;;;;4013614376856
+ABB A41 111-100 – Wechselstromzähler Stahl , 1 Phase, Dir;ABB.2CMA170554R1000;ABB;2CMA170554R1000;;;1;stk;Messgerät / Stromwandler;;;A41 111-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705547
+ABB A41 313-100 – Wechselstromzähler, M-Bus Silber , 1 Ph;ABB.2CMA170504R1000;ABB;2CMA170504R1000;;;1;stk;Messgerät / Stromwandler;;;A41 313-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705042
+ABB A41 412-100 – Wechselstromzähler, RS485 Gold , 1 Phas;ABB.2CMA170505R1000;ABB;2CMA170505R1000;;;1;stk;Messgerät / Stromwandler;;;A41 412-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705059
+ABB A42 111-100 – Messwandlerzähler Stahl , 1 Phase, Wand;ABB.2CMA170555R1000;ABB;2CMA170555R1000;;;1;stk;Messgerät / Stromwandler;;;A42 111-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705554
+ABB A42 112-100 – Messwandlerzähler, RS485 Stahl , 1 Phas;ABB.2CMA170510R1000;ABB;2CMA170510R1000;;;1;stk;Messgerät / Stromwandler;;;A42 112-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705103
+ABB A42 312-100 – Messwandlerzähler, RS485 Silber , 1 Pha;ABB.2CMA170512R1000;ABB;2CMA170512R1000;;;1;stk;Messgerät / Stromwandler;;;A42 312-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705127
+ABB A42 552-120 – Messwandlerzähler, RS485 Platin , 1 Pha;ABB.2CMA170518R1000;ABB;2CMA170518R1000;;;1;stk;Messgerät / Stromwandler;;;A42 552-120;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705189
+ABB A43 111-100 – Drehstromzähler Stahl , 3 Phasen, Direk;ABB.2CMA170520R1000;ABB;2CMA170520R1000;;;1;stk;Messgerät / Stromwandler;;;A43 111-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705202
+ABB A43 212-100 – Drehstromzähler, RS485 Bronze , 3 Phase;ABB.2CMA170522R1000;ABB;2CMA170522R1000;;;1;stk;Messgerät / Stromwandler;;;A43 212-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705226
+ABB A43 213-100 – Drehstromzähler, M-Bus Bronze , 3 Phase;ABB.2CMA170523R1000;ABB;2CMA170523R1000;;;1;stk;Messgerät / Stromwandler;;;A43 213-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705233
+ABB A43 312-100 – Drehstromzähler, RS485 Silber , 3 Phase;ABB.2CMA170525R1000;ABB;2CMA170525R1000;;;1;stk;Messgerät / Stromwandler;;;A43 312-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705257
+ABB A43 512-100 – Drehstromzähler, RS485 Platin , 3 Phase;ABB.2CMA170531R1000;ABB;2CMA170531R1000;;;1;stk;Messgerät / Stromwandler;;;A43 512-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705318
+ABB A43 513-100 – Drehstromzähler, M-Bus Platin , 3 Phase;ABB.2CMA170532R1000;ABB;2CMA170532R1000;;;1;stk;Messgerät / Stromwandler;;;A43 513-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705325
+ABB A44 111-100 – Messwandlerzähler Stahl , 3 Phasen, Wan;ABB.2CMA170533R1000;ABB;2CMA170533R1000;;;1;stk;Messgerät / Stromwandler;;;A44 111-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705332
+ABB A44 211-100 – Messwandlerzähler Bronze , 3 Phasen, Wa;ABB.2CMA100013R1000;ABB;2CMA100013R1000;;;1;stk;Messgerät / Stromwandler;;;A44 211-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696000130
+ABB A44 212-100 – Messwandlerzähler, RS485 Bronze , 3 Pha;ABB.2CMA170534R1000;ABB;2CMA170534R1000;;;1;stk;Messgerät / Stromwandler;;;A44 212-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705349
+ABB A44 213-100 – Messwandlerzähler, M-Bus Bronze , 3 Pha;ABB.2CMA170535R1000;ABB;2CMA170535R1000;;;1;stk;Messgerät / Stromwandler;;;A44 213-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705356
+ABB A44 311-100 – Messwandlerzähler Silber , 3 Phasen, Wa;ABB.2CMA170536R1000;ABB;2CMA170536R1000;;;1;stk;Messgerät / Stromwandler;;;A44 311-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705363
+ABB A44 352-100 – Messwandlerzähler, RS485 Silber , 3 Pha;ABB.2CMA170537R1000;ABB;2CMA170537R1000;;;1;stk;Messgerät / Stromwandler;;;A44 352-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705370
+ABB A44 353-100 – Messwandlerzähler, M-Bus Silber , 3 Pha;ABB.2CMA170538R1000;ABB;2CMA170538R1000;;;1;stk;Messgerät / Stromwandler;;;A44 353-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705387
+ABB A44 452-100 – Messwandlerzähler, RS485 Gold , 3 Phase;ABB.2CMA170540R1000;ABB;2CMA170540R1000;;;1;stk;Messgerät / Stromwandler;;;A44 452-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705400
+ABB A44 552-100 – Messwandlerzähler, RS485 Platin , 3 Pha;ABB.2CMA170545R1000;ABB;2CMA170545R1000;;;1;stk;Messgerät / Stromwandler;;;A44 552-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705455
+ABB A44 552-110 – Messwandlerzähler, RS485 Platin , 3 Pha;ABB.2CMA170549R1000;ABB;2CMA170549R1000;;;1;stk;Messgerät / Stromwandler;;;A44 552-110;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705493
+ABB A44 553-100 – Messwandlerzähler, M-Bus Platin , 3 Pha;ABB.2CMA170546R1000;ABB;2CMA170546R1000;;;1;stk;Messgerät / Stromwandler;;;A44 553-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705462
+ABB A44 553-110 – Messwandlerzähler, M-Bus Platin , 3 Pha;ABB.2CMA170548R1000;ABB;2CMA170548R1000;;;1;stk;Messgerät / Stromwandler;;;A44 553-110;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696705486
+ABB MT-110B – Potentiometer 10 kOhm, Frontring Kunstst;ABB.1SFA611410R1106;ABB;1SFA611410R1106;;;1;stk;Messgerät / Stromwandler;;;MT-110B;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7320500376157
+ABB B24 111-100 – Messwandlerzähler Stahl , 3 Phasen, Wan;ABB.2CMA100177R1000;ABB;2CMA100177R1000;;;1;stk;Messgerät / Stromwandler;;;B24 111-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696001779
+ABB B24 113-100 – Messwandlerzähler, M-Bus Stahl , 3 Phas;ABB.2CMA100179R1000;ABB;2CMA100179R1000;;;1;stk;Messgerät / Stromwandler;;;B24 113-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696001793
+ABB CM-CT 200/5 – Stromwandler 5VA, Klasse 1, 200A/5A;ABB.1SVR450116R5400;ABB;1SVR450116R5400;;;1;stk;Messgerät / Stromwandler;;;CM-CT 200/5;Messgeräte, Prüfeinrichtungen;;200A;;;;;;;;;4013614376870
+ABB MT-105B – Potentiometer 5 kOhm, Frontring Kunststo;ABB.1SFA611410R1056;ABB;1SFA611410R1056;;;1;stk;Messgerät / Stromwandler;;;MT-105B;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7320500376102
+ABB CM-CT 75/1 – Stromwandler 1,5VA, Klasse 1, 75A/1A;ABB.1SVR450116R1100;ABB;1SVR450116R1100;;;1;stk;Messgerät / Stromwandler;;;CM-CT 75/1;Messgeräte, Prüfeinrichtungen;;75A;;;;;;;;;4013614376795
+ABB CT-ZHBM123-600/5-1 – ZHBM123 Stromwandler ASKL 31.34 Verhält.;ABB.1SEP619514P0001;ABB;1SEP619514P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM123-600/5-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840089742
+ABB CM-CT 400/5 – Stromwandler 5VA, Klasse 1, 400A/5A;ABB.1SVR450117R5200;ABB;1SVR450117R5200;;;1;stk;Messgerät / Stromwandler;;;CM-CT 400/5;Messgeräte, Prüfeinrichtungen;;400A;;;;;;;;;4013614376931
+ABB MT-210B – Potentiometer 10 kOhm, Frontring Kunstst;ABB.1SFA611410R2106;ABB;1SFA611410R2106;;;1;stk;Messgerät / Stromwandler;;;MT-210B;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7320500376188
+ABB CM-CT 600/5 – Stromwandler 5VA, Klasse 1, 600A/5A;ABB.1SVR450117R5400;ABB;1SVR450117R5400;;;1;stk;Messgerät / Stromwandler;;;CM-CT 600/5;Messgeräte, Prüfeinrichtungen;;600A;;;;;;;;;4013614376955
+ABB CT-ZHBM123-500/5-0.5 – ZHBM123 Stromwandler ASKL 31.34 Verhält.;ABB.1SEP619917P0001;ABB;1SEP619917P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM123-500/5-0.5;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840091165
+ABB TR1 – 35 mm Ringkern-Stromwandler TR nur für D;ABB.2CSG035100R1211;ABB;2CSG035100R1211;;;1;stk;Messgerät / Stromwandler;;;TR1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8012542020301
+ABB CT-ZHBM00-160/5-0.5 – ZHBM00 Stromwandler ASKL 19.34 Verhält.;ABB.1SEP619892P0001;ABB;1SEP619892P0001;;;1;stk;Messgerät / Stromwandler;;;CT-ZHBM00-160/5-0.5;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7025840090915
+ABB A43 112-100 – Drehstromzähler, RS485 Stahl , 3 Phasen;ABB.2CMA100244R1000;ABB;2CMA100244R1000;;;1;stk;Messgerät / Stromwandler;;;A43 112-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696002448
+ABB B24 112-100 – Messwandlerzähler, RS485 Stahl , 3 Phas;ABB.2CMA100178R1000;ABB;2CMA100178R1000;;;1;stk;Messgerät / Stromwandler;;;B24 112-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696001786
+ABB TRFM/250 – Modularer Stromwandler /5 A Hutschienenm;ABB.2CSM100120R1111;ABB;2CSM100120R1111;;;1;stk;Messgerät / Stromwandler;;;TRFM/250;Messgeräte, Prüfeinrichtungen;;5 A;;;;;;;;;8012542047308
+ABB B23 312-100 – Drehstromzähler, RS485 Silber , 3 Phase;ABB.2CMA100169R1000;ABB;2CMA100169R1000;;;1;stk;Messgerät / Stromwandler;;;B23 312-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696001694
+ABB CT PRO XT 250 SELV – Durchsteckstromwandler CT PRO XT 250 SEL;ABB.2CSG225915R1101;ABB;2CSG225915R1101;;;1;stk;Messgerät / Stromwandler;;;CT PRO XT 250 SELV;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;8012542259152
+ABB A41 113-100 – Wechselstromzähler, M-Bus Stahl , 1 Pha;ABB.2CMA100240R1000;ABB;2CMA100240R1000;;;1;stk;Messgerät / Stromwandler;;;A41 113-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696002400
+ABB A42 113-100 – Messwandlerzähler, M-Bus Stahl , 1 Phas;ABB.2CMA100242R1000;ABB;2CMA100242R1000;;;1;stk;Messgerät / Stromwandler;;;A42 113-100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;7392696002424
 Adolf Thies WSC11 Wetterstation Compact RS485 ASCII GPS IP65;THIES.4.9056.10.000;Adolf Thies GmbH & Co. KG;4.9056.10.000;;;1;stk;Wetterstation;Wind, Helligkeit N/O/S/W, Dämmerung, Regen, Temp., Feuchte, Druck, GPS, RS485 ASCII;;WSC11;Messgeräte, Prüfeinrichtungen;24 V DC;;;;130;68;130;;;;
 Adolf Thies WSC11 Wetterstation Compact RS485 Modbus RTU GPS IP65;THIES.4.9056.10.001;Adolf Thies GmbH & Co. KG;4.9056.10.001;;;1;stk;Wetterstation;Wind, Helligkeit N/O/S/W, Dämmerung, Regen, Temp., Feuchte, Druck, GPS, Modbus RTU;;WSC11 Modbus;Messgeräte, Prüfeinrichtungen;24 V DC;;;;130;68;130;;;;
 Adolf Thies WSC11 Wetterstation Compact Gebäudeautomation RS485 Modbus RTU IP65;THIES.4.9056.11.001;Adolf Thies GmbH & Co. KG;4.9056.11.001;;;1;stk;Wetterstation;Wetterstation für Gebäudeautomation / KNX-Gateway-Anbindung, RS485 Modbus RTU;;WSC11 GA;Messgeräte, Prüfeinrichtungen;24 V DC;;;;130;68;130;;;;
@@ -28,6 +164,31 @@ Bürkert Typ 8030 Inline-Flügelrad-Durchflusssensor Hall 12-36 V DC NPN/PNP;BUE
 Bürkert Typ 8030 Inline-Flügelrad-Durchflusssensor Hall Low Power;BUERKERT.423914;Bürkert GmbH & Co. KG;423914;;;1;stk;Durchflusssensor;Hall Low Power für Anschluss an Transmitter Typ 8025;;Typ 8030 423914;Messgeräte, Prüfeinrichtungen;12-36 V DC;;;;;;;;;;
 Bürkert Typ 8045 Magnetisch-induktiver Durchflussmesser MID mit Display Edelstahl/PPA;BUERKERT.449671;Bürkert GmbH & Co. KG;449671;;;1;stk;Durchflusssensor;Insertion-MID, langer Edelstahlsensor, Display, M20;;Typ 8045 449671;Messgeräte, Prüfeinrichtungen;18-36 V DC;;;;;;;;;;
 Bürkert Typ 8045 Magnetisch-induktiver Durchflussmesser MID 18-36 V DC mit Display;BUERKERT.449673;Bürkert GmbH & Co. KG;449673;;;1;stk;Durchflusssensor;Insertion-MID, Display, 18-36 V DC;;Typ 8045 449673;Messgeräte, Prüfeinrichtungen;18-36 V DC;;;;;;;;;;
+Eaton EMI3P-Y2C0 – Meter, 3P, DIN/Panel, ModB, 1/5A CT;EA.EMI3P-Y2C0;Eaton;EMI3P-Y2C0;;;1;stk;Messgerät / Stromwandler;;;EMI3P-Y2C0;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;9010238043466
+Eaton M22S-R47K – Potentiometer, klassisch, M22, 22,5 mm,;EA.232234;Eaton;232234;;;1;stk;Messgerät / Stromwandler;;;M22S-R47K;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082322342
+Eaton M22-R1K – Potentiometer, klassisch, M22, 22,5 mm,;EA.229489;Eaton;229489;;;1;stk;Messgerät / Stromwandler;;;M22-R1K;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082294892
+Eaton M22S-R470K – Potentiometer, klassisch, M22, 22,5 mm,;EA.232236;Eaton;232236;;;1;stk;Messgerät / Stromwandler;;;M22S-R470K;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082322366
+Eaton EMI3P-DISPLAY – Display für EMI3P Meter;EA.EMI3P-DISPLAY;Eaton;EMI3P-DISPLAY;;;1;stk;Messgerät / Stromwandler;;;EMI3P-DISPLAY;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;9010238044609
+Eaton ELR-XCT70 – Stromwandler 70mm;EA.193762;Eaton;193762;;;1;stk;Messgerät / Stromwandler;;;ELR-XCT70;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;9010238038431
+Eaton ELR-XCT35 – Stromwandler 35mm;EA.193761;Eaton;193761;;;1;stk;Messgerät / Stromwandler;;;ELR-XCT35;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;9010238038424
+Eaton ELR-XCT210 – Stromwandler 210mm;EA.193764;Eaton;193764;;;1;stk;Messgerät / Stromwandler;;;ELR-XCT210;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;9010238038455
+Eaton ELR-XCT120 – Stromwandler 120mm;EA.193763;Eaton;193763;;;1;stk;Messgerät / Stromwandler;;;ELR-XCT120;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;9010238038448
+Eaton M22-R2K2 – Potentiometer, klassisch, M22, 22,5 mm,;EA.171157;Eaton;171157;;;1;stk;Messgerät / Stromwandler;;;M22-R2K2;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015081676477
+Eaton EMI3P-Y2R0 – Meter, 3P, DIN/Panel, ModB, Rog;EA.EMI3P-Y2R0;Eaton;EMI3P-Y2R0;;;1;stk;Messgerät / Stromwandler;;;EMI3P-Y2R0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;9010238043473
+Eaton EMI3P-ADAPTER96 – Adapter 96 mm x 96 mm für EMI3P-Zähler;EA.EMI3P-ADAPTER96;Eaton;EMI3P-ADAPTER96;;;1;stk;Messgerät / Stromwandler;;;EMI3P-ADAPTER96;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;9010238044265
+Eaton M22-R10K – Potentiometer, klassisch, M22, 22,5 mm,;EA.229491;Eaton;229491;;;1;stk;Messgerät / Stromwandler;;;M22-R10K;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082294915
+Eaton M22-R4K7 – Potentiometer, klassisch, M22, 22,5 mm,;EA.229490;Eaton;229490;;;1;stk;Messgerät / Stromwandler;;;M22-R4K7;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082294908
+Eaton M22-R470K – Potentiometer, klassisch, M22, 22,5 mm,;EA.229494;Eaton;229494;;;1;stk;Messgerät / Stromwandler;;;M22-R470K;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082294946
+Eaton M22S-R4K7 – Potentiometer, klassisch, M22, 22,5 mm,;EA.232232;Eaton;232232;;;1;stk;Messgerät / Stromwandler;;;M22S-R4K7;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082322328
+Eaton M22-R*-* – Potentiometer, klassisch, M22, 22,5 mm,;EA.263371;Eaton;263371;;;1;stk;Messgerät / Stromwandler;;;M22-R*-*;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;
+Eaton M22-R*-*-RH – Potentiometer, klassisch, M22, 22,5 mm,;EA.288863;Eaton;288863;;;1;stk;Messgerät / Stromwandler;;;M22-R*-*-RH;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;
+Eaton M22-R100K – Potentiometer, klassisch, M22, 22,5 mm,;EA.229493;Eaton;229493;;;1;stk;Messgerät / Stromwandler;;;M22-R100K;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082294939
+Eaton M22-R47K – Potentiometer, klassisch, M22, 22,5 mm,;EA.229492;Eaton;229492;;;1;stk;Messgerät / Stromwandler;;;M22-R47K;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082294922
+Eaton M22S-R100K – Potentiometer, klassisch, M22, 22,5 mm,;EA.232235;Eaton;232235;;;1;stk;Messgerät / Stromwandler;;;M22S-R100K;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082322359
+Eaton M22S-R10K – Potentiometer, klassisch, M22, 22,5 mm,;EA.232233;Eaton;232233;;;1;stk;Messgerät / Stromwandler;;;M22S-R10K;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082322335
+Eaton M22S-R1K – Potentiometer, klassisch, M22, 22,5 mm,;EA.232231;Eaton;232231;;;1;stk;Messgerät / Stromwandler;;;M22S-R1K;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015082322311
+Eaton M22S-R*-* – Potentiometer, klassisch, M22, 22,5 mm,;EA.263372;Eaton;263372;;;1;stk;Messgerät / Stromwandler;;;M22S-R*-*;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;
+Eaton +IZMX-OC-1 – Schaltspielzähler;EA.184128;Eaton;184128;;;1;stk;Messgerät / Stromwandler;;;+IZMX-OC-1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4015081796533
 Eltako WSZ15D-32A Wechselstromzähler 1-phasig 32A MID geeicht S0-Schnittstelle 1TE;ELT.28032015;Eltako;28032015;;;1;stk;Energiezähler;;;WSZ15D-32A;Messgeräte, Prüfeinrichtungen;230V AC;32A;;;;;;;;;4010312501627
 Eltako WSZ15D-65A Wechselstromzähler 1-phasig 65A MID geeicht S0-Schnittstelle 2TE;ELT.28065615;Eltako;28065615;;;1;stk;Energiezähler;;;WSZ15D-65A;Messgeräte, Prüfeinrichtungen;230V AC;65A;;;;;;;;;4010312501696
 Eltako DSZ15D-3x80A Drehstromzähler 3-phasig 80A MID geeicht S0-Schnittstelle 4TE;ELT.28380015;Eltako;28380015;;;1;stk;Energiezähler;;;DSZ15D-3x80A;Messgeräte, Prüfeinrichtungen;230/400V AC;80A;;;;;;;;;4010312501634
@@ -69,6 +230,158 @@ Endress+Hauser Micropilot FMR10B Radar-Füllstandssensor 80GHz 4-20mA Bluetooth 
 Endress+Hauser Micropilot FMR20 Radar-Füllstandssensor 26GHz 4-20mA HART Bluetooth IP66/68;EH.FMR20;Endress+Hauser;FMR20;;;1;stk;Radar-Füllstandssensor;26 GHz berührungslos, bis 20m, Wasser/Abwasser, 4-20mA HART;;Micropilot FMR20;Messgeräte, Prüfeinrichtungen;24V DC;;;;;;;;;;
 Endress+Hauser Micropilot FMR60B Radar-Füllstandssensor 80GHz 4-20mA HART SIL2/3;EH.FMR60B;Endress+Hauser;FMR60B;;;1;stk;Radar-Füllstandssensor;80 GHz berührungslos, Flüssigkeiten, 4-20mA HART, Bluetooth, SIL2/3;;Micropilot FMR60B;Messgeräte, Prüfeinrichtungen;24V DC;;;;;;;;;;
 Endress+Hauser Micropilot FMR62B Radar-Füllstandssensor 80GHz PTFE-beschichtet 4-20mA HART;EH.FMR62B;Endress+Hauser;FMR62B;;;1;stk;Radar-Füllstandssensor;80 GHz aggressive Medien, 4-20mA HART, Bluetooth, SIL2/3;;Micropilot FMR62B;Messgeräte, Prüfeinrichtungen;24V DC;;;;;;;;;;
+Hager SRA00505 – SW BG 213 50/5A 1,5VA Kl.1;HG.SRA00505;Hager;SRA00505;;;1;stk;Messgerät / Stromwandler;;;SRA00505;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857063857
+Hager SRA02505 – Durchsteckstromwandler für Schiene und K;HG.SRA02505;Hager;SRA02505;;;1;stk;Messgerät / Stromwandler;;;SRA02505;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4049857139354
+Hager HTG465H – Modbus-Kabel 3 m mit RJ45-Stecker;HG.HTG465H;Hager;HTG465H;;;1;stk;Messgerät / Stromwandler;;;HTG465H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613138820
+Hager HTG485H – Modbus-Kabel 25 m;HG.HTG485H;Hager;HTG485H;;;1;stk;Messgerät / Stromwandler;;;HTG485H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613114473
+Hager EC700 – Impulseingang 7fach JBUS/MODBUS;HG.EC700;Hager;EC700;;;1;stk;Messgerät / Stromwandler;;;EC700;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250616127005
+Hager HTG411H – Energiemonitoringserver agardio.manager;HG.HTG411H;Hager;HTG411H;;;1;stk;Messgerät / Stromwandler;;;HTG411H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613113902
+Hager HTG457H – Schnittstellenadapter USB zu Ethernet;HG.HTG457H;Hager;HTG457H;;;1;stk;Messgerät / Stromwandler;;;HTG457H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613138806
+Hager HTG450H – MicroSD-Card Industrial 4GB;HG.HTG450H;Hager;HTG450H;;;1;stk;Messgerät / Stromwandler;;;HTG450H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613138783
+Hager SRA00605 – SW BG 113 60/5A 1VA Kl.1;HG.SRA00605;Hager;SRA00605;;;1;stk;Messgerät / Stromwandler;;;SRA00605;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139279
+Hager SM101E – Multimessgerät, 3phasig, über Wandler;HG.SM101E;Hager;SM101E;;;1;stk;Messgerät / Stromwandler;;;SM101E;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615631015
+Hager SM103E – Multifunktionsmessgerät Komfort, LCD-Anz;HG.SM103E;Hager;SM103E;;;1;stk;Messgerät / Stromwandler;;;SM103E;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615639981
+Hager SM102E – Multifunktionsmessgerät;HG.SM102E;Hager;SM102E;;;1;stk;Messgerät / Stromwandler;;;SM102E;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615639998
+Hager SRE10005 – SW BG 417.1 1000/5A 5VA Kl.1;HG.SRE10005;Hager;SRE10005;;;1;stk;Messgerät / Stromwandler;;;SRE10005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139408
+Hager SRI03005 – SW BG 413 300/5A 5VA Kl.1;HG.SRI03005;Hager;SRI03005;;;1;stk;Messgerät / Stromwandler;;;SRI03005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857063864
+Hager SM101C – Multimessgerät, 3phasig, Wandler, RS485;HG.SM101C;Hager;SM101C;;;1;stk;Messgerät / Stromwandler;;;SM101C;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615631022
+Hager SRA01255 – SW BG 113 125/5A 2,5VA Kl.1;HG.SRA01255;Hager;SRA01255;;;1;stk;Messgerät / Stromwandler;;;SRA01255;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139323
+Hager SRA02005 – SW BG 113 200/5A 2,5VA Kl.1;HG.SRA02005;Hager;SRA02005;;;1;stk;Messgerät / Stromwandler;;;SRA02005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139347
+Hager SRA01505 – SW BG 113 150/5A 2,5VA Kl.1;HG.SRA01505;Hager;SRA01505;;;1;stk;Messgerät / Stromwandler;;;SRA01505;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139330
+Hager SM201 – Impulsausgang für SM103E;HG.SM201;Hager;SM201;;;1;stk;Messgerät / Stromwandler;;;SM201;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615632012
+Hager SRD15005 – SW BG 613 1500/5A 5VA Kl.1;HG.SRD15005;Hager;SRD15005;;;1;stk;Messgerät / Stromwandler;;;SRD15005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857063888
+Hager SRZH01 – SW DIN-Schienenmontage Zub. für BG xx3;HG.SRZH01;Hager;SRZH01;;;1;stk;Messgerät / Stromwandler;;;SRZH01;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4049857063710
+Hager ECA180T – Energiezähler 1ph,direkt 3x 80A, AGARDIO;HG.ECA180T;Hager;ECA180T;;;1;stk;Messgerät / Stromwandler;;;ECA180T;Messgeräte, Prüfeinrichtungen;;80A;;;;;;;;;3250612230327
+Hager ECA180D – Energiezähler 1ph,direkt 80A,AGARDIO,MID;HG.ECA180D;Hager;ECA180D;;;1;stk;Messgerät / Stromwandler;;;ECA180D;Messgeräte, Prüfeinrichtungen;;80A;;;;;;;;;3250612231256
+Hager ECN140D – Energiezähler 1phasig,direkt 40A;HG.ECN140D;Hager;ECN140D;;;1;stk;Messgerät / Stromwandler;;;ECN140D;Messgeräte, Prüfeinrichtungen;;40A;;;;;;;;;3250612231355
+Hager ECM140D – Energiezähler 1ph,direkt 40A, MBUS, MID;HG.ECM140D;Hager;ECM140D;;;1;stk;Messgerät / Stromwandler;;;ECM140D;Messgeräte, Prüfeinrichtungen;;40A;;;;;;;;;3250612231294
+Hager ECM180D – Energiezähler 1ph,direkt 80A, MBUS, MID;HG.ECM180D;Hager;ECM180D;;;1;stk;Messgerät / Stromwandler;;;ECM180D;Messgeräte, Prüfeinrichtungen;;80A;;;;;;;;;3250612231317
+Hager ECP140D – Energiezähler 1phasig,direkt 40A, S0,MID;HG.ECP140D;Hager;ECP140D;;;1;stk;Messgerät / Stromwandler;;;ECP140D;Messgeräte, Prüfeinrichtungen;;40A;;;;;;;;;3250612231362
+Hager ECR180D – Energiezähler 1ph,direkt 80A, MODBUS,MID;HG.ECR180D;Hager;ECR180D;;;1;stk;Messgerät / Stromwandler;;;ECR180D;Messgeräte, Prüfeinrichtungen;;80A;;;;;;;;;3250612231447
+Hager ECR140D – Energiezähler 1ph,direkt 40A, MODBUS,MID;HG.ECR140D;Hager;ECR140D;;;1;stk;Messgerät / Stromwandler;;;ECR140D;Messgeräte, Prüfeinrichtungen;;40A;;;;;;;;;3250612231423
+Hager ECP180D – Energiezähler 1phasig,direkt 80A, S0,MID;HG.ECP180D;Hager;ECP180D;;;1;stk;Messgerät / Stromwandler;;;ECP180D;Messgeräte, Prüfeinrichtungen;;80A;;;;;;;;;3250612231386
+Hager HXS120H – Schaltzykluszähler h3+ Energy;HG.HXS120H;Hager;HXS120H;;;1;stk;Messgerät / Stromwandler;;;HXS120H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613151560
+Hager MZ532N – Drehknebel abschließbar für Motorschutz.;HG.MZ532N;Hager;MZ532N;;;1;stk;Messgerät / Stromwandler;;;MZ532N;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250614560231
+Hager ECA382D – Energiezähler 3-phasig, direkt 80 A, 4M,;HG.ECA382D;Hager;ECA382D;;;1;stk;Messgerät / Stromwandler;;;ECA382D;Messgeräte, Prüfeinrichtungen;;80 A;;;;;;;;;3250610008102
+Hager ECP312D – Energiezähler 3-phasig, direkt 125 A, 6M;HG.ECP312D;Hager;ECP312D;;;1;stk;Messgerät / Stromwandler;;;ECP312D;Messgeräte, Prüfeinrichtungen;;125 A;;;;;;;;;3250610008157
+Hager ECM302C – Energiezähler 3-phasig für Wandlerverhäl;HG.ECM302C;Hager;ECM302C;;;1;stk;Messgerät / Stromwandler;;;ECM302C;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250610008119
+Hager ECM312D – Energiezähler 3-phasig, direkt 125 A, 6M;HG.ECM312D;Hager;ECM312D;;;1;stk;Messgerät / Stromwandler;;;ECM312D;Messgeräte, Prüfeinrichtungen;;125 A;;;;;;;;;3250610008126
+Hager ECA302C – Energiezähler 3ph,indirekt, AGARDIO,MID;HG.ECA302C;Hager;ECA302C;;;1;stk;Messgerät / Stromwandler;;;ECA302C;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250610008089
+Hager ECR302C – Energiezähler 3-phasig für Wandlerverhäl;HG.ECR302C;Hager;ECR302C;;;1;stk;Messgerät / Stromwandler;;;ECR302C;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250610008171
+Hager ECM382D – Energiezähler 3-phasig, direkt 80 A, 4M,;HG.ECM382D;Hager;ECM382D;;;1;stk;Messgerät / Stromwandler;;;ECM382D;Messgeräte, Prüfeinrichtungen;;80 A;;;;;;;;;3250610008133
+Hager ECP382D – Energiezähler 3-phasig, direkt 80 A, 4M,;HG.ECP382D;Hager;ECP382D;;;1;stk;Messgerät / Stromwandler;;;ECP382D;Messgeräte, Prüfeinrichtungen;;80 A;;;;;;;;;3250610008164
+Hager ECR382D – Energiezähler 3-phasig, direkt 80 A, 4M,;HG.ECR382D;Hager;ECR382D;;;1;stk;Messgerät / Stromwandler;;;ECR382D;Messgeräte, Prüfeinrichtungen;;80 A;;;;;;;;;3250610008195
+Hager ECA312D – Energiezähler 3ph,direkt 125A,AGARD,MID;HG.ECA312D;Hager;ECA312D;;;1;stk;Messgerät / Stromwandler;;;ECA312D;Messgeräte, Prüfeinrichtungen;;125A;;;;;;;;;3250610008096
+Hager ECP302C – Energiezähler 3-phasig für Wandlerverhäl;HG.ECP302C;Hager;ECP302C;;;1;stk;Messgerät / Stromwandler;;;ECP302C;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250610008140
+Hager ECR312D – Energiezähler 3ph,direkt 125A,MODBUS,MID;HG.ECR312D;Hager;ECR312D;;;1;stk;Messgerät / Stromwandler;;;ECR312D;Messgeräte, Prüfeinrichtungen;;125A;;;;;;;;;3250610008188
+Hager EK083 – Temperaturfühler universal, als Sonde;HG.EK083;Hager;EK083;;;1;stk;Messgerät / Stromwandler;;;EK083;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612310838
+Hager EK086 – Temperaturfühler, Aussentemp, AP, IP65;HG.EK086;Hager;EK086;;;1;stk;Messgerät / Stromwandler;;;EK086;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612310869
+Hager SRR02505A – SW SC1 18mm 250/5A 0.6VA Kl.1;HG.SRR02505A;Hager;SRR02505A;;;1;stk;Messgerät / Stromwandler;;;SRR02505A;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;3250610018361
+Hager SRR02005A – SW SC1 18mm 200/5A 0.6VA Kl.1;HG.SRR02005A;Hager;SRR02005A;;;1;stk;Messgerät / Stromwandler;;;SRR02005A;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;3250610018354
+Hager SRR00635A – SW SC1 18mm 063/5A 0.6VA Kl.3;HG.SRR00635A;Hager;SRR00635A;;;1;stk;Messgerät / Stromwandler;;;SRR00635A;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;3250610018309
+Hager SRR04005B – SW SC2 28mm 400/5A 2.2VA Kl.1;HG.SRR04005B;Hager;SRR04005B;;;1;stk;Messgerät / Stromwandler;;;SRR04005B;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;3250610018378
+Hager SRR00805A – SW SC1 18mm 080/5A 0.6VA Kl.3;HG.SRR00805A;Hager;SRR00805A;;;1;stk;Messgerät / Stromwandler;;;SRR00805A;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;3250610018316
+Hager SRR01605A – SW SC1 18mm 160/5A 0.3VA Kl.1;HG.SRR01605A;Hager;SRR01605A;;;1;stk;Messgerät / Stromwandler;;;SRR01605A;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;3250610022412
+Hager SRR01255A – SW SC1 18mm 125/5A 0.2VA Kl.1;HG.SRR01255A;Hager;SRR01255A;;;1;stk;Messgerät / Stromwandler;;;SRR01255A;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;3250610018330
+Hager SRR05005B – SW SC2 28mm 500/5A 2.2VA Kl.1;HG.SRR05005B;Hager;SRR05005B;;;1;stk;Messgerät / Stromwandler;;;SRR05005B;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;3250610018385
+Hager SRR01005A – SW SC1 18mm 100/5A 0.2VA Kl.1;HG.SRR01005A;Hager;SRR01005A;;;1;stk;Messgerät / Stromwandler;;;SRR01005A;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;3250610018323
+Hager SMC120R – Abschlusswiderstand für MODBUS RTU;HG.SMC120R;Hager;SMC120R;;;1;stk;Messgerät / Stromwandler;;;SMC120R;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615630032
+Hager SRI06005 – SW BG 413 600/5A 5VA Kl.1;HG.SRI06005;Hager;SRI06005;;;1;stk;Messgerät / Stromwandler;;;SRI06005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857063871
+Hager EU400 – Spannungsrelais und Frequenzrelais, NA S;HG.EU400;Hager;EU400;;;1;stk;Messgerät / Stromwandler;;;EU400;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612230235
+Hager SRE16005 – SW BG 814 1600/5A 15VA Kl.1;HG.SRE16005;Hager;SRE16005;;;1;stk;Messgerät / Stromwandler;;;SRE16005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139422
+Hager HTG472H – Modbus-Kabel RJ45-RJ45 + Schirmerdung 2m;HG.HTG472H;Hager;HTG472H;;;1;stk;Messgerät / Stromwandler;;;HTG472H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613152437
+Hager EC100 – Betriebsstundenzähler;HG.EC100;Hager;EC100;;;1;stk;Messgerät / Stromwandler;;;EC100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612231003
+Hager MM501N – Motorschutzschalter Gr.1, 0.1-0.16A 2.5M;HG.MM501N;Hager;MM501N;;;1;stk;Messgerät / Stromwandler;;;MM501N;Messgeräte, Prüfeinrichtungen;;0.16A;;;;;;;;;3250614435140
+Hager MM502N – Motorschutzschalter Gr.1,0.16-0.25A 2.5M;HG.MM502N;Hager;MM502N;;;1;stk;Messgerät / Stromwandler;;;MM502N;Messgeräte, Prüfeinrichtungen;;0.25A;;;;;;;;;3250614435157
+Hager MM503N – Motorschutzschalter Gr.1, 0.25-0.4A 2.5M;HG.MM503N;Hager;MM503N;;;1;stk;Messgerät / Stromwandler;;;MM503N;Messgeräte, Prüfeinrichtungen;;0.4A;;;;;;;;;3250614435164
+Hager MM504N – Motorschutzschalter Gr.1, 0.4-0.63A 2.5M;HG.MM504N;Hager;MM504N;;;1;stk;Messgerät / Stromwandler;;;MM504N;Messgeräte, Prüfeinrichtungen;;0.63A;;;;;;;;;3250614435171
+Hager MM505N – Motorschutzschalter Gr.1, 0.63-1A 2.5M;HG.MM505N;Hager;MM505N;;;1;stk;Messgerät / Stromwandler;;;MM505N;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;3250614435188
+Hager MM506N – Motorschutzschalter Gr.1, 1-1.6A 2.5M;HG.MM506N;Hager;MM506N;;;1;stk;Messgerät / Stromwandler;;;MM506N;Messgeräte, Prüfeinrichtungen;;1.6A;;;;;;;;;3250614435195
+Hager MM507N – Motorschutzschalter Gr.1, 1.6-2.5A 2.5M;HG.MM507N;Hager;MM507N;;;1;stk;Messgerät / Stromwandler;;;MM507N;Messgeräte, Prüfeinrichtungen;;2.5A;;;;;;;;;3250614435201
+Hager MM508N – Motorschutzschalter Gr.1, 2.5-4A 2.5M;HG.MM508N;Hager;MM508N;;;1;stk;Messgerät / Stromwandler;;;MM508N;Messgeräte, Prüfeinrichtungen;;4A;;;;;;;;;3250614435218
+Hager MM509N – Motorschutzschalter Gr.1, 4-6.3A 2.5M;HG.MM509N;Hager;MM509N;;;1;stk;Messgerät / Stromwandler;;;MM509N;Messgeräte, Prüfeinrichtungen;;6.3A;;;;;;;;;3250614435225
+Hager MM510N – Motorschutzschalter Gr.1, 6.3-10A 2.5M;HG.MM510N;Hager;MM510N;;;1;stk;Messgerät / Stromwandler;;;MM510N;Messgeräte, Prüfeinrichtungen;;10A;;;;;;;;;3250614435232
+Hager MM511N – Motorschutzschalter Gr.1, 10-16A 2.5M;HG.MM511N;Hager;MM511N;;;1;stk;Messgerät / Stromwandler;;;MM511N;Messgeräte, Prüfeinrichtungen;;16A;;;;;;;;;3250614435249
+Hager MM513N – Motorschutzschalter Gr.1, 20-25A 2.5M;HG.MM513N;Hager;MM513N;;;1;stk;Messgerät / Stromwandler;;;MM513N;Messgeräte, Prüfeinrichtungen;;25A;;;;;;;;;3250614435263
+Hager MZ520N – Hilfskontakt Motorschutz.1S+1Ö 3,5A 230V;HG.MZ520N;Hager;MZ520N;;;1;stk;Messgerät / Stromwandler;;;MZ520N;Messgeräte, Prüfeinrichtungen;230V;3,5A;;;;;;;;;3250614565106
+Hager MZ521N – AP-Gehäuse für Motorschutzschalter IP54;HG.MZ521N;Hager;MZ521N;;;1;stk;Messgerät / Stromwandler;;;MZ521N;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250614565168
+Hager MZ527N – Signalkontakt 2 S 3A AC1 220/500V;HG.MZ527N;Hager;MZ527N;;;1;stk;Messgerät / Stromwandler;;;MZ527N;Messgeräte, Prüfeinrichtungen;220/500V;3A;;;;;;;;;3250614565120
+Hager EK051 – Raumthermostat,Bimetall,Schließer,E/A;HG.EK051;Hager;EK051;;;1;stk;Messgerät / Stromwandler;;;EK051;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612310517
+Hager EK054 – Raumthermostat,Bimetall,m.Schließerkont.;HG.EK054;Hager;EK054;;;1;stk;Messgerät / Stromwandler;;;EK054;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612310548
+Hager EK003 – Raumthermostat,elektronisch;HG.EK003;Hager;EK003;;;1;stk;Messgerät / Stromwandler;;;EK003;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612310036
+Hager SRI04005 – SW BG 413 400/5A 5VA Kl.1;HG.SRI04005;Hager;SRI04005;;;1;stk;Messgerät / Stromwandler;;;SRI04005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857250004
+Hager SRA00755 – SW BG 113 75/5A 1,5VA Kl.1;HG.SRA00755;Hager;SRA00755;;;1;stk;Messgerät / Stromwandler;;;SRA00755;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139293
+Hager SRD08005 – SW BG 613 800/5A 5VA Kl.1;HG.SRD08005;Hager;SRD08005;;;1;stk;Messgerät / Stromwandler;;;SRD08005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139385
+Hager EE701 – Dämmerungsschalter Kompakt AP-Montage;HG.EE701;Hager;EE701;;;1;stk;Messgerät / Stromwandler;;;EE701;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612257010
+Hager EE850 – Außenbewegungsm. Komf. 140 IP55 weiß;HG.EE850;Hager;EE850;;;1;stk;Messgerät / Stromwandler;;;EE850;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258505
+Hager EE860 – Außenbewegungsm. Komf. 220 IP55 weiss;HG.EE860;Hager;EE860;;;1;stk;Messgerät / Stromwandler;;;EE860;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258604
+Hager EE861 – Außenbewegungsm.Komf. 220 IP55 anth.;HG.EE861;Hager;EE861;;;1;stk;Messgerät / Stromwandler;;;EE861;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258642
+Hager EE870 – Außenbewegungsm.Komf. 220/360 IP55 weiß;HG.EE870;Hager;EE870;;;1;stk;Messgerät / Stromwandler;;;EE870;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258703
+Hager EE871 – Außenbewegungsm.Komf. 220/360 IP55 anth.;HG.EE871;Hager;EE871;;;1;stk;Messgerät / Stromwandler;;;EE871;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258710
+Hager EE806 – Fernbedienung BWM EE8xxx/TRE600/WYW5xxC;HG.EE806;Hager;EE806;;;1;stk;Messgerät / Stromwandler;;;EE806;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258062
+Hager SM002 – Tür-Einbaurahmen,Mehrfach-Messgerät;HG.SM002;Hager;SM002;;;1;stk;Messgerät / Stromwandler;;;SM002;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615630025
+Hager MM512N – Motorschutzschalter Gr.1, 16-20A 2.5M;HG.MM512N;Hager;MM512N;;;1;stk;Messgerät / Stromwandler;;;MM512N;Messgeräte, Prüfeinrichtungen;;20A;;;;;;;;;3250614435256
+Hager MZ528N – Unterspannungsauslöser 230V AC;HG.MZ528N;Hager;MZ528N;;;1;stk;Messgerät / Stromwandler;;;MZ528N;Messgeräte, Prüfeinrichtungen;230V AC;;;;;;;;;;3250614565144
+Hager MZ529N – Unterspannungsauslöser 400V AC;HG.MZ529N;Hager;MZ529N;;;1;stk;Messgerät / Stromwandler;;;MZ529N;Messgeräte, Prüfeinrichtungen;400V AC;;;;;;;;;;3250614565151
+Hager EE702 – Dämmerungsschalter Komfort AP-Montage;HG.EE702;Hager;EE702;;;1;stk;Messgerät / Stromwandler;;;EE702;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612257027
+Hager EK053 – Raumthermostat,Bimetall,m.Schließer+LED;HG.EK053;Hager;EK053;;;1;stk;Messgerät / Stromwandler;;;EK053;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612310531
+Hager EK052 – Raumthermostat,Bimetall,m.Wechselkontakt;HG.EK052;Hager;EK052;;;1;stk;Messgerät / Stromwandler;;;EK052;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612310524
+Hager EE825 – Außen-BWM Eckadapter EE820/830 weiß;HG.EE825;Hager;EE825;;;1;stk;Messgerät / Stromwandler;;;EE825;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258253
+Hager EE826 – Außen-BWM Eckadapter EE821/831 anth.;HG.EE826;Hager;EE826;;;1;stk;Messgerät / Stromwandler;;;EE826;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258260
+Hager EE827 – Außen-BWM Deckenadapt. EE820/830 weiß;HG.EE827;Hager;EE827;;;1;stk;Messgerät / Stromwandler;;;EE827;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258277
+Hager EE828 – Außen-BwM Deckenadapt. EE821/831 anth.;HG.EE828;Hager;EE828;;;1;stk;Messgerät / Stromwandler;;;EE828;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258284
+Hager EE855 – Außen-BWM Eckadapt. EE8x0,TRE5x0, weiß;HG.EE855;Hager;EE855;;;1;stk;Messgerät / Stromwandler;;;EE855;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258550
+Hager EE856 – Außen-BWM Eckadapt. EE8x1,TRE5x1, anth.;HG.EE856;Hager;EE856;;;1;stk;Messgerät / Stromwandler;;;EE856;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250612258567
+Hager EE807 – Fernbedienung Präsenzm. Einbau Einstell.;HG.EE807;Hager;EE807;;;1;stk;Messgerät / Stromwandler;;;EE807;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250617579179
+Hager EE808 – Fernbedienung Präsenzm. Einbau An/Aus;HG.EE808;Hager;EE808;;;1;stk;Messgerät / Stromwandler;;;EE808;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250617579186
+Hager EVN002 – Ferndimmer, Dimmer Universal 500W LED/ES;HG.EVN002;Hager;EVN002;;;1;stk;Messgerät / Stromwandler;;;EVN002;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250617573931
+Hager EVN004 – Ferndimmer, Dimmer 500W Universal Komfor;HG.EVN004;Hager;EVN004;;;1;stk;Messgerät / Stromwandler;;;EVN004;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250617573979
+Hager EVN011 – Ferndimmer Universal 230V AC 300W LED/ES;HG.EVN011;Hager;EVN011;;;1;stk;Messgerät / Stromwandler;;;EVN011;Messgeräte, Prüfeinrichtungen;230V AC;;;;;;;;;;3250617573917
+Hager EVN012 – Ferndimmer, Dimmer 300W Universal Komfor;HG.EVN012;Hager;EVN012;;;1;stk;Messgerät / Stromwandler;;;EVN012;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250617573924
+Hager SM204 – Speicher Modul für SM103E;HG.SM204;Hager;SM204;;;1;stk;Messgerät / Stromwandler;;;SM204;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615632043
+Hager SM205 – Modul T C für SM103E;HG.SM205;Hager;SM205;;;1;stk;Messgerät / Stromwandler;;;SM205;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615632050
+Hager SM210 – Modul RS485 Jbus/Modbus für SM102E;HG.SM210;Hager;SM210;;;1;stk;Messgerät / Stromwandler;;;SM210;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615632104
+Hager SM211 – Modul RS485 Jbus/Modbus für SM103E;HG.SM211;Hager;SM211;;;1;stk;Messgerät / Stromwandler;;;SM211;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615632111
+Hager SM213 – Modul Ethernet Jbus/Modbus für SM103E;HG.SM213;Hager;SM213;;;1;stk;Messgerät / Stromwandler;;;SM213;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615632135
+Hager SM214 – Mod.Ethernet+RS485 Jbus/Modbus SM103E;HG.SM214;Hager;SM214;;;1;stk;Messgerät / Stromwandler;;;SM214;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615632142
+Hager EEN100 – Dämmerungsschalter Set mit Dämmerungssen;HG.EEN100;Hager;EEN100;;;1;stk;Messgerät / Stromwandler;;;EEN100;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250617579308
+Hager EEK006 – Schutzkäfig für EE883;HG.EEK006;Hager;EEK006;;;1;stk;Messgerät / Stromwandler;;;EEK006;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250617579476
+Hager EEN002 – Einbaufüh f.Uhr EGNx/Däm.schalter;HG.EEN002;Hager;EEN002;;;1;stk;Messgerät / Stromwandler;;;EEN002;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250617579322
+Hager EEN003 – Aufbaufüh f.Uhr EGNx/Däm.schalter EEN10x;HG.EEN003;Hager;EEN003;;;1;stk;Messgerät / Stromwandler;;;EEN003;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250617579339
+Hager SRA01005 – SW BG 113 100/5A 2,5VA Kl.1;HG.SRA01005;Hager;SRA01005;;;1;stk;Messgerät / Stromwandler;;;SRA01005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139316
+Hager SRC04005 – SW BG 113 400/5A 5VA Kl.1;HG.SRC04005;Hager;SRC04005;;;1;stk;Messgerät / Stromwandler;;;SRC04005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139361
+Hager SRC06005 – SW BG 113 600/5A 5VA Kl.1;HG.SRC06005;Hager;SRC06005;;;1;stk;Messgerät / Stromwandler;;;SRC06005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139378
+Hager SRE12505 – SW BG 814 1250/5A 15VA Kl.1;HG.SRE12505;Hager;SRE12505;;;1;stk;Messgerät / Stromwandler;;;SRE12505;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139415
+Hager SRB00605 – SW BG 115 60/5A 1,5VA Kl.1;HG.SRB00605;Hager;SRB00605;;;1;stk;Messgerät / Stromwandler;;;SRB00605;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139286
+Hager HTG480H – Modbus-Kabel RJ45 - RJ45 0,2m;HG.HTG480H;Hager;HTG480H;;;1;stk;Messgerät / Stromwandler;;;HTG480H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613138851
+Hager HTG474H – Modbus-Kabel RJ45-RJ45 + Schirmerdung 5m;HG.HTG474H;Hager;HTG474H;;;1;stk;Messgerät / Stromwandler;;;HTG474H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613152444
+Hager HTG469H – T RJ45 Modbus Steckverbinder;HG.HTG469H;Hager;HTG469H;;;1;stk;Messgerät / Stromwandler;;;HTG469H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613138844
+Hager HTG481H – Modbus-Kabel RJ45 - RJ45 1m;HG.HTG481H;Hager;HTG481H;;;1;stk;Messgerät / Stromwandler;;;HTG481H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613138868
+Hager HTG468H – RJ45 2 Buchsenstecker-Adern;HG.HTG468H;Hager;HTG468H;;;1;stk;Messgerät / Stromwandler;;;HTG468H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613138004
+Hager HTG482H – Modbus-Kabel RJ45 - RJ45 2m;HG.HTG482H;Hager;HTG482H;;;1;stk;Messgerät / Stromwandler;;;HTG482H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613138875
+Hager HTG484H – Modbus-Kabel RJ45 - RJ45 5m;HG.HTG484H;Hager;HTG484H;;;1;stk;Messgerät / Stromwandler;;;HTG484H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613152451
+Hager SRE20005 – SW BG 814 2000/5A 15VA Kl.1;HG.SRE20005;Hager;SRE20005;;;1;stk;Messgerät / Stromwandler;;;SRE20005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139439
+Hager SRF20005 – SW BG 1034 2000/5A 30VA Kl.1;HG.SRF20005;Hager;SRF20005;;;1;stk;Messgerät / Stromwandler;;;SRF20005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139460
+Hager SRG40005 – SW BG 1254 4000/5A 15VA Kl.1;HG.SRG40005;Hager;SRG40005;;;1;stk;Messgerät / Stromwandler;;;SRG40005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139491
+Hager SRH30005 – SW BG 1274 3000/5A 15VA Kl.1;HG.SRH30005;Hager;SRH30005;;;1;stk;Messgerät / Stromwandler;;;SRH30005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139507
+Hager SRS210 – SW BGSS2 2x5/5A 10VA Kl.1;HG.SRS210;Hager;SRS210;;;1;stk;Messgerät / Stromwandler;;;SRS210;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857064410
+Hager SRS215 – SW BGSS2 2x5/5A 15VA Kl.1;HG.SRS215;Hager;SRS215;;;1;stk;Messgerät / Stromwandler;;;SRS215;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857064427
+Hager SM200 – Impulsausgang für SM102E;HG.SM200;Hager;SM200;;;1;stk;Messgerät / Stromwandler;;;SM200;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615632005
+Hager SRF16005 – SW BG 1034 1600/5A 30VA Kl.1;HG.SRF16005;Hager;SRF16005;;;1;stk;Messgerät / Stromwandler;;;SRF16005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139453
+Hager SRG30005 – SW BG 1254 3000/5A 15VA Kl.1;HG.SRG30005;Hager;SRG30005;;;1;stk;Messgerät / Stromwandler;;;SRG30005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139484
+Hager HTG471H – Modbus-Kabel RJ45-RJ45 + Schirmerdung 1m;HG.HTG471H;Hager;HTG471H;;;1;stk;Messgerät / Stromwandler;;;HTG471H;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250613152420
+Hager SRD10005 – SW BG 613 1000/5A 5VA Kl.1;HG.SRD10005;Hager;SRD10005;;;1;stk;Messgerät / Stromwandler;;;SRD10005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139392
+Hager SRS510 – SW BGGSU5 5x5/5A 10VA Kl.1;HG.SRS510;Hager;SRS510;;;1;stk;Messgerät / Stromwandler;;;SRS510;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857064458
+Hager SRF12505 – SW BG 1034 1250/5A 15VA Kl.1;HG.SRF12505;Hager;SRF12505;;;1;stk;Messgerät / Stromwandler;;;SRF12505;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139446
+Hager SRF25005 – SW BG 1034 2500/5A 30VA Kl.1;HG.SRF25005;Hager;SRF25005;;;1;stk;Messgerät / Stromwandler;;;SRF25005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139477
+Hager SRH40005 – SW BG 1274 4000/5A 15VA Kl.1;HG.SRH40005;Hager;SRH40005;;;1;stk;Messgerät / Stromwandler;;;SRH40005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139514
+Hager SRS310 – SW BGGSU3 3x5/5A 10VA Kl.1;HG.SRS310;Hager;SRS310;;;1;stk;Messgerät / Stromwandler;;;SRS310;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857064434
+Hager SRS410 – SW BGGSU4 4x5/5A 10VA Kl.1;HG.SRS410;Hager;SRS410;;;1;stk;Messgerät / Stromwandler;;;SRS410;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857064441
+Hager SM202 – 2 Eingänge / 2 Ausgänge für SM103E;HG.SM202;Hager;SM202;;;1;stk;Messgerät / Stromwandler;;;SM202;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615632029
+Hager SRJ06005 – SW BG 513 600/5A 5VA Kl.1;HG.SRJ06005;Hager;SRJ06005;;;1;stk;Messgerät / Stromwandler;;;SRJ06005;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857250011
+Hager SRB00755 – SW BG 115 75/5A 2,5VA Kl.1;HG.SRB00755;Hager;SRB00755;;;1;stk;Messgerät / Stromwandler;;;SRB00755;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857139309
+Hager SM203 – Analogausgänge für SM103E;HG.SM203;Hager;SM203;;;1;stk;Messgerät / Stromwandler;;;SM203;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;3250615632036
+Hager SRS205 – SW BGSS2 2x5/5A 5VA Kl.1;HG.SRS205;Hager;SRS205;;;1;stk;Messgerät / Stromwandler;;;SRS205;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4049857064403
 ifm IFS204 Induktiver Sensor M12 kurz Sn=4mm PNP NO;IFM.IFS204;ifm electronic;IFS204;;;1;stk;Induktiver Sensor;;;IFS204;Messgeräte, Prüfeinrichtungen;10-30V DC;;;;;;;;;;4021179086790
 ifm IGS204 Induktiver Sensor M18 Sn=8mm PNP NO;IFM.IGS204;ifm electronic;IGS204;;;1;stk;Induktiver Sensor;;;IGS204;Messgeräte, Prüfeinrichtungen;10-30V DC;;;;;;;;;;4021179102049
 ifm PN7094 Elektronischer Drucksensor -1..10 bar Display 2x Schaltausgang IO-Link;IFM.PN7094;ifm electronic;PN7094;;;1;stk;Drucksensor;;;PN7094;Messgeräte, Prüfeinrichtungen;18-30V DC;;;;;;;;;;4021179188876
@@ -87,8 +400,8 @@ Janitza KUW1/40 Kabelumbau-Stromwandler 250/5A Kl.0.5 1VA Ø18mm;JAN.1503331;Jan
 Janitza KUW2/40 Kabelumbau-Stromwandler 250/5A Kl.1 1VA Ø28mm;JAN.1503353;Janitza;1503353;;;1;stk;Stromwandler;;;KUW2/40 250/5A;Messgeräte, Prüfeinrichtungen;;250A;;;;;;;;;4251861100972
 Janitza KUW2/40 Kabelumbau-Stromwandler 300/5A Kl.1 1VA Ø28mm;JAN.1503355;Janitza;1503355;;;1;stk;Stromwandler;;;KUW2/40 300/5A;Messgeräte, Prüfeinrichtungen;;300A;;;;;;;;;4251861100965
 Janitza KUW2/40 Kabelumbau-Stromwandler 400/5A Kl.1 1VA Ø28mm;JAN.1503357;Janitza;1503357;;;1;stk;Stromwandler;;;KUW2/40 400/5A;Messgeräte, Prüfeinrichtungen;;400A;;;;;;;;;4251861100958
-Janitza KUW2/40 Kabelumbau-Stromwandler 500/5A Kl.1 1VA Ø28mm;JAN.1503359;Janitza;1503359;;;1;stk;Stromwandler;;;KUW2/40 500/5A;Messgeräte, Prüfeinrichtungen;;500A;;;;;;;;;
-Janitza KUW4/60 Kabelumbau-Stromwandler 400/5A Kl.1 0.5VA Ø42mm;JAN.1503369;Janitza;1503369;;;1;stk;Stromwandler;;;KUW4/60 400/5A;Messgeräte, Prüfeinrichtungen;;400A;;;;;;;;;
+Janitza KUW2/40 Kabelumbau-Stromwandler 500/5A Kl.1 1VA Ø28mm;JAN.1503359;Janitza;1503359;;;1;stk;Stromwandler;;;KUW2/40 500/5A;Messgeräte, Prüfeinrichtungen;;500A;;;;;;;;;4251861100941
+Janitza KUW4/60 Kabelumbau-Stromwandler 400/5A Kl.1 0.5VA Ø42mm;JAN.1503369;Janitza;1503369;;;1;stk;Stromwandler;;;KUW4/60 400/5A;Messgeräte, Prüfeinrichtungen;;400A;;;;;;;;;4251861101344
 Janitza KUW4/60 Kabelumbau-Stromwandler 600/5A Kl.0.5 0.5VA Ø42mm;JAN.1503373;Janitza;1503373;;;1;stk;Stromwandler;;;KUW4/60 600/5A;Messgeräte, Prüfeinrichtungen;;600A;;;;;;;;;4251861101320
 Janitza UMG 103-CBM Universalmessgerät Hutschiene Modbus RTU 4MB Speicher;JAN.5228001;Janitza;5228001;;;1;stk;Energiezähler;;;UMG 103-CBM;Messgeräte, Prüfeinrichtungen;230/400V AC;5A;;;;;;;;;4251861100194
 Janitza UMG 604E-PRO Netzanalysator Hutschiene 230V Ethernet/Webserver;JAN.5216202;Janitza;5216202;;;1;stk;Energiezähler;;;UMG 604E-PRO;Messgeräte, Prüfeinrichtungen;230V AC;5A;;;;;;;;;4251861102181
@@ -142,6 +455,119 @@ Pepperl+Fuchs NBN8-18GM50-E2-V1 Induktiver Sensor M18 nicht bündig Sn=8mm PNP N
 Pepperl+Fuchs UC500-30GM-IUR2-V15 Ultraschallsensor M30 30-500mm 4-20mA/0-10V;PF.104092;Pepperl+Fuchs;104092;;;1;stk;Ultraschallsensor;;;UC500-30GM-IUR2-V15;Messgeräte, Prüfeinrichtungen;10-30V DC;;;;;;;;;;4050143000272
 Pepperl+Fuchs KFD2-SR2-Ex1.W Trennschaltverstärker Ex i 1-kanalig Relais 24V DC;PF.132958;Pepperl+Fuchs;132958;;;1;stk;Ex-Trennbarriere;;;KFD2-SR2-Ex1.W;Messgeräte, Prüfeinrichtungen;24V DC;;;;20;115;115;;;;4050143000043
 Pepperl+Fuchs KFD2-STC5-Ex1 SMART-Transmitterspeisegerät Ex i 4-20mA HART SIL2;PF.70124109;Pepperl+Fuchs;70124109;;;1;stk;Ex-Trennbarriere;;;KFD2-STC5-Ex1;Messgeräte, Prüfeinrichtungen;24V DC;;;;20;115;115;;;;4050143433445
+Phoenix Contact EEM-MB370-PN – Messgerät;PHX.2907984;Phoenix Contact;2907984;;;1;stk;Messgerät / Stromwandler;;;EEM-MB370-PN;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626260525
+Phoenix Contact MCR-SL-CUC-300-U – Universalstrommessumformer;PHX.2308302;Phoenix Contact;2308302;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-CUC-300-U;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356569750
+Phoenix Contact PACT MCR-V2-5012- 85 – Stromwandler;PHX.2276159;Phoenix Contact;2276159;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-5012- 85;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356502467
+Phoenix Contact EEM-EM377-CLP – Messgerät;PHX.1345314;Phoenix Contact;1345314;;;1;stk;Messgerät / Stromwandler;;;EEM-EM377-CLP;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151658878
+Phoenix Contact EEM-MA370-24DC – Messgerät;PHX.1127059;Phoenix Contact;1127059;;;1;stk;Messgerät / Stromwandler;;;EEM-MA370-24DC;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151055240
+Phoenix Contact MCR-SL-CUC-500-I – Universalstrommessumformer;PHX.2308085;Phoenix Contact;2308085;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-CUC-500-I;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356566971
+Phoenix Contact MCR-SL-CUC-200-I – Universalstrommessumformer;PHX.2308030;Phoenix Contact;2308030;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-CUC-200-I;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356434058
+Phoenix Contact MACX MCR-SL-CAC- 5-I – Strommessumformer;PHX.2810612;Phoenix Contact;2810612;;;1;stk;Messgerät / Stromwandler;;;MACX MCR-SL-CAC- 5-I;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356153775
+Phoenix Contact MACX MCR-SL-CAC- 5-I – Strommessumformer;PHX.2810625;Phoenix Contact;2810625;;;1;stk;Messgerät / Stromwandler;;;MACX MCR-SL-CAC- 5-I;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356153782
+Phoenix Contact MACX MCR-VDC-PT – Spannungsmessumformer;PHX.2906243;Phoenix Contact;2906243;;;1;stk;Messgerät / Stromwandler;;;MACX MCR-VDC-PT;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626050935
+Phoenix Contact EEM-MA770-24DC – Messgerät;PHX.1127052;Phoenix Contact;1127052;;;1;stk;Messgerät / Stromwandler;;;EEM-MA770-24DC;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151055226
+Phoenix Contact SCK-C-MODBUS – PV-String-Überwachungsmodul;PHX.2901674;Phoenix Contact;2901674;;;1;stk;Messgerät / Stromwandler;;;SCK-C-MODBUS;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356623919
+Phoenix Contact MACX MCR-SL-CAC-12-I – Strommessumformer;PHX.2810638;Phoenix Contact;2810638;;;1;stk;Messgerät / Stromwandler;;;MACX MCR-SL-CAC-12-I;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356510356
+Phoenix Contact MCR-SL-CUC-300-I – Universalstrommessumformer;PHX.2308043;Phoenix Contact;2308043;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-CUC-300-I;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356434041
+Phoenix Contact PACT RCP-4000A-1A-D1 – Stromwandler;PHX.2904922;Phoenix Contact;2904922;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-4000A-1A-D1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356900959
+Phoenix Contact MACX MCR-VDC – Spannungsmessumformer;PHX.2906242;Phoenix Contact;2906242;;;1;stk;Messgerät / Stromwandler;;;MACX MCR-VDC;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626050928
+Phoenix Contact PACT RCP-4000A-UIRO- – Stromwandler;PHX.2906231;Phoenix Contact;2906231;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-4000A-UIRO-;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626048147
+Phoenix Contact PACT RCP-4000A-1A-D9 – Stromwandler;PHX.2904921;Phoenix Contact;2904921;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-4000A-1A-D9;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356900966
+Phoenix Contact PACT RCP-CLAMP – Halterung;PHX.2904895;Phoenix Contact;2904895;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-CLAMP;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356898157
+Phoenix Contact PACT RCP-4000A-UIRO- – Stromwandler;PHX.2906234;Phoenix Contact;2906234;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-4000A-UIRO-;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626048284
+Phoenix Contact MCR-SL-CUC-400-I – Universalstrommessumformer;PHX.2308072;Phoenix Contact;2308072;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-CUC-400-I;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356566568
+Phoenix Contact SCK-M-U-1500V – PV-String-Überwachungsmodul;PHX.2903591;Phoenix Contact;2903591;;;1;stk;Messgerät / Stromwandler;;;SCK-M-U-1500V;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356752398
+Phoenix Contact PACT MCR-V2-5012- 85 – Stromwandler;PHX.2276133;Phoenix Contact;2276133;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-5012- 85;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356502764
+Phoenix Contact PACT MCR-V2-6015- 85 – Stromwandler;PHX.2277967;Phoenix Contact;2277967;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-6015- 85;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356502337
+Phoenix Contact PACT RCP-4000A-1A-D1 – Stromwandler;PHX.2904923;Phoenix Contact;2904923;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-4000A-1A-D1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356900935
+Phoenix Contact PACT RCP-4000A-1A-D1 – Stromwandler;PHX.1033483;Phoenix Contact;1033483;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-4000A-1A-D1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626539218
+Phoenix Contact PACT RCP-4000A-1A-D9 – Stromwandler;PHX.2910326;Phoenix Contact;2910326;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-4000A-1A-D9;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626437651
+Phoenix Contact PACT RCP-4000A-1A-D1 – Stromwandler;PHX.2910327;Phoenix Contact;2910327;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-4000A-1A-D1;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626437668
+Phoenix Contact PACT MCR-V2-6015- 85 – Stromwandler;PHX.2277909;Phoenix Contact;2277909;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-6015- 85;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356502313
+Phoenix Contact PACT MCR-V2-6015- 85 – Stromwandler;PHX.2277873;Phoenix Contact;2277873;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-6015- 85;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356502498
+Phoenix Contact EEM-PM157-SLP – Messgerät;PHX.1269236;Phoenix Contact;1269236;;;1;stk;Messgerät / Stromwandler;;;EEM-PM157-SLP;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151421748
+Phoenix Contact EEM-RS485-PCM – Programmieradapter;PHX.1551889;Phoenix Contact;1551889;;;1;stk;Messgerät / Stromwandler;;;EEM-RS485-PCM;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4067923029361
+Phoenix Contact ECM-UC-100A-UI-REL – Strommessumformer;PHX.1698172;Phoenix Contact;1698172;;;1;stk;Messgerät / Stromwandler;;;ECM-UC-100A-UI-REL;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4067923263055
+Phoenix Contact ECM-UC-10A-UI-REL – Strommessumformer;PHX.1698164;Phoenix Contact;1698164;;;1;stk;Messgerät / Stromwandler;;;ECM-UC-10A-UI-REL;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4067923262850
+Phoenix Contact ECM-UC-100A-MRTU – Strommessumformer;PHX.1191986;Phoenix Contact;1191986;;;1;stk;Messgerät / Stromwandler;;;ECM-UC-100A-MRTU;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151244200
+Phoenix Contact ECM-UC-10A-MRTU – Strommessumformer;PHX.1191969;Phoenix Contact;1191969;;;1;stk;Messgerät / Stromwandler;;;ECM-UC-10A-MRTU;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151243258
+Phoenix Contact ECM-UC-100A-MTCP – Strommessumformer;PHX.1191984;Phoenix Contact;1191984;;;1;stk;Messgerät / Stromwandler;;;ECM-UC-100A-MTCP;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151243531
+Phoenix Contact ECM-UC-10A-MTCP – Strommessumformer;PHX.1191970;Phoenix Contact;1191970;;;1;stk;Messgerät / Stromwandler;;;ECM-UC-10A-MTCP;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151243753
+Phoenix Contact ECM-UC-10A-UI – Strommessumformer;PHX.1136504;Phoenix Contact;1136504;;;1;stk;Messgerät / Stromwandler;;;ECM-UC-10A-UI;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151073107
+Phoenix Contact ECM-UC-100A-UI – Strommessumformer;PHX.1136513;Phoenix Contact;1136513;;;1;stk;Messgerät / Stromwandler;;;ECM-UC-100A-UI;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151072810
+Phoenix Contact EEM-MB371 – Messgerät;PHX.2907955;Phoenix Contact;2907955;;;1;stk;Messgerät / Stromwandler;;;EEM-MB371;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626498348
+Phoenix Contact SCK-M-I-4S-20A – PV-String-Überwachungsmodul;PHX.2903242;Phoenix Contact;2903242;;;1;stk;Messgerät / Stromwandler;;;SCK-M-I-4S-20A;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356729697
+Phoenix Contact PACT MCR-V1-21-44-12 – Stromwandler;PHX.2277763;Phoenix Contact;2277763;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V1-21-44-12;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356502054
+Phoenix Contact SCK-M-I-8S-20A – PV-String-Überwachungsmodul;PHX.2903241;Phoenix Contact;2903241;;;1;stk;Messgerät / Stromwandler;;;SCK-M-I-8S-20A;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356729703
+Phoenix Contact EEM-MB371-PN – Messgerät;PHX.2908308;Phoenix Contact;2908308;;;1;stk;Messgerät / Stromwandler;;;EEM-MB371-PN;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626471976
+Phoenix Contact PACT RCP-D190 – MSR-Technik, Spule;PHX.2904892;Phoenix Contact;2904892;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-D190;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356898195
+Phoenix Contact PACT MCR-V2-5012- 85 – Stromwandler;PHX.2277190;Phoenix Contact;2277190;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-5012- 85;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356304627
+Phoenix Contact PACT SPC-20-1A-D13 – Stromwandler;PHX.1382378;Phoenix Contact;1382378;;;1;stk;Messgerät / Stromwandler;;;PACT SPC-20-1A-D13;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151755614
+Phoenix Contact EEM-XM377 – Messgerät;PHX.1674501;Phoenix Contact;1674501;;;1;stk;Messgerät / Stromwandler;;;EEM-XM377;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4067923225121
+Phoenix Contact PACT MCR-V2-4012-70- – Stromwandler;PHX.2905879;Phoenix Contact;2905879;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-4012-70-;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626004853
+Phoenix Contact PACT RCP-4000A-1A-D9 – Stromwandler;PHX.2910325;Phoenix Contact;2910325;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-4000A-1A-D9;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626437644
+Phoenix Contact PACT RCP-4000A-1A – MSR-Technik, Messumformer;PHX.2902990;Phoenix Contact;2902990;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-4000A-1A;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356703734
+Phoenix Contact EEM-MA770-R – Messgerät;PHX.2907944;Phoenix Contact;2907944;;;1;stk;Messgerät / Stromwandler;;;EEM-MA770-R;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626261089
+Phoenix Contact PACT V1-21-44-100-5A – Stromwandler;PHX.2902548;Phoenix Contact;2902548;;;1;stk;Messgerät / Stromwandler;;;PACT V1-21-44-100-5A;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356662970
+Phoenix Contact EEM-MA770 – Messgerät;PHX.2907945;Phoenix Contact;2907945;;;1;stk;Messgerät / Stromwandler;;;EEM-MA770;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626260389
+Phoenix Contact EEM-MA370-R – Messgerät;PHX.2907980;Phoenix Contact;2907980;;;1;stk;Messgerät / Stromwandler;;;EEM-MA370-R;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626260570
+Phoenix Contact PACT MCR-V2-3015- 60 – Stromwandler;PHX.2277860;Phoenix Contact;2277860;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-3015- 60;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356502177
+Phoenix Contact EEM-MA370 – Messgerät;PHX.2907983;Phoenix Contact;2907983;;;1;stk;Messgerät / Stromwandler;;;EEM-MA370;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626260532
+Phoenix Contact MACX MCR-VAC – Spannungsmessumformer;PHX.2906239;Phoenix Contact;2906239;;;1;stk;Messgerät / Stromwandler;;;MACX MCR-VAC;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626051000
+Phoenix Contact PACT MCR-V1-21-44-20 – Stromwandler;PHX.2277776;Phoenix Contact;2277776;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V1-21-44-20;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356502115
+Phoenix Contact PACT RCP-D95 – Spule;PHX.2904890;Phoenix Contact;2904890;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-D95;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356898171
+Phoenix Contact EEM-XM357 – Messgerät;PHX.1674511;Phoenix Contact;1674511;;;1;stk;Messgerät / Stromwandler;;;EEM-XM357;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4067923225138
+Phoenix Contact EEM-EM355 – Messgerät;PHX.2908578;Phoenix Contact;2908578;;;1;stk;Messgerät / Stromwandler;;;EEM-EM355;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626338231
+Phoenix Contact PACT MCR-V2-3015- 60 – Stromwandler;PHX.2277815;Phoenix Contact;2277815;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-3015- 60;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356502160
+Phoenix Contact EEM-MB371-EIP – Messgerät;PHX.2907976;Phoenix Contact;2907976;;;1;stk;Messgerät / Stromwandler;;;EEM-MB371-EIP;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626718156
+Phoenix Contact EEM-MB370-24DC – Messgerät;PHX.1127061;Phoenix Contact;1127061;;;1;stk;Messgerät / Stromwandler;;;EEM-MB370-24DC;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151055332
+Phoenix Contact PACT MCR-V1-21-44- 5 – Stromwandler;PHX.2277019;Phoenix Contact;2277019;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V1-21-44- 5;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305129
+Phoenix Contact PACT MCR-V1-21-44-10 – Stromwandler;PHX.2277022;Phoenix Contact;2277022;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V1-21-44-10;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305143
+Phoenix Contact PACT MCR-V1-21-44-15 – Stromwandler;PHX.2277035;Phoenix Contact;2277035;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V1-21-44-15;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305112
+Phoenix Contact PACT MCR-V1-21-44-25 – Stromwandler;PHX.2277048;Phoenix Contact;2277048;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V1-21-44-25;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305105
+Phoenix Contact PACT MCR-V2-3015- 60 – Stromwandler;PHX.2277064;Phoenix Contact;2277064;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-3015- 60;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305273
+Phoenix Contact PACT MCR-V2-3015- 60 – Stromwandler;PHX.2277077;Phoenix Contact;2277077;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-3015- 60;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305099
+Phoenix Contact PACT MCR-V2-3015- 60 – Stromwandler;PHX.2277080;Phoenix Contact;2277080;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-3015- 60;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305280
+Phoenix Contact PACT MCR-V2-3015- 60 – Stromwandler;PHX.2277093;Phoenix Contact;2277093;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-3015- 60;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305297
+Phoenix Contact PACT MCR-V2-3015- 60 – Stromwandler;PHX.2277103;Phoenix Contact;2277103;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-3015- 60;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305303
+Phoenix Contact PACT MCR-V2-4012- 70 – Stromwandler;PHX.2277116;Phoenix Contact;2277116;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-4012- 70;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305082
+Phoenix Contact PACT MCR-V2-4012- 70 – Stromwandler;PHX.2277129;Phoenix Contact;2277129;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-4012- 70;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305075
+Phoenix Contact PACT MCR-V2-4012- 70 – Stromwandler;PHX.2277132;Phoenix Contact;2277132;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-4012- 70;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305310
+Phoenix Contact PACT MCR-V2-4012- 70 – Stromwandler;PHX.2277145;Phoenix Contact;2277145;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-4012- 70;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305068
+Phoenix Contact PACT MCR-V2-4012- 70 – Stromwandler;PHX.2277158;Phoenix Contact;2277158;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-4012- 70;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305051
+Phoenix Contact PACT MCR-V2-5012- 85 – Stromwandler;PHX.2277174;Phoenix Contact;2277174;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-5012- 85;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356304610
+Phoenix Contact PACT MCR-V2-5012- 85 – Stromwandler;PHX.2277187;Phoenix Contact;2277187;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-5012- 85;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356305044
+Phoenix Contact PACT MCR-RA – Tragschienenadapter;PHX.2277598;Phoenix Contact;2277598;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-RA;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356304979
+Phoenix Contact PACT MCR-V1-21-44- 7 – Stromwandler;PHX.2277611;Phoenix Contact;2277611;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V1-21-44- 7;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356460293
+Phoenix Contact PACT MCR-V2-3015- 60 – Stromwandler;PHX.2277624;Phoenix Contact;2277624;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-3015- 60;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356460286
+Phoenix Contact PACT MCR-V2-3015- 60 – Stromwandler;PHX.2277637;Phoenix Contact;2277637;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-3015- 60;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356460200
+Phoenix Contact PACT MCR-V2-3015- 60 – Stromwandler;PHX.2277640;Phoenix Contact;2277640;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-3015- 60;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356459648
+Phoenix Contact PACT MCR-V2-3015- 60 – Stromwandler;PHX.2277666;Phoenix Contact;2277666;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-3015- 60;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356460194
+Phoenix Contact PACT MCR-V2-4012- 70 – Stromwandler;PHX.2277682;Phoenix Contact;2277682;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-4012- 70;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356459655
+Phoenix Contact MCR-SLP-1-5-UI-0 – Strommessumformer;PHX.2814359;Phoenix Contact;2814359;;;1;stk;Messgerät / Stromwandler;;;MCR-SLP-1-5-UI-0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4017918148447
+Phoenix Contact MCR-SL-S-100-U – Strommessumformer;PHX.2813457;Phoenix Contact;2813457;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-S-100-U;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356043632
+Phoenix Contact MCR-SL-S-200-U – Strommessumformer;PHX.2813460;Phoenix Contact;2813460;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-S-200-U;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356043649
+Phoenix Contact MCR-SL-S-400-U – Strommessumformer;PHX.2813473;Phoenix Contact;2813473;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-S-400-U;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356043656
+Phoenix Contact MCR-SL-S-100-I-LP – Strommessumformer;PHX.2813486;Phoenix Contact;2813486;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-S-100-I-LP;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356043663
+Phoenix Contact MCR-SL-S-200-I-LP – Strommessumformer;PHX.2813499;Phoenix Contact;2813499;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-S-200-I-LP;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356043670
+Phoenix Contact MCR-SL-S-400-I-LP – Strommessumformer;PHX.2813509;Phoenix Contact;2813509;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-S-400-I-LP;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356043687
+Phoenix Contact MCR-SL-CUC-100-U – Universalstrommessumformer;PHX.2308108;Phoenix Contact;2308108;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-CUC-100-U;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356569736
+Phoenix Contact MCR-SL-CUC-100-I – Universalstrommessumformer;PHX.2308027;Phoenix Contact;2308027;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-CUC-100-I;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356433808
+Phoenix Contact EEM-MA770-PN – Messgerät;PHX.2907946;Phoenix Contact;2907946;;;1;stk;Messgerät / Stromwandler;;;EEM-MA770-PN;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626260372
+Phoenix Contact MCR-SL-CUC-200-U – Universalstrommessumformer;PHX.2308205;Phoenix Contact;2308205;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-CUC-200-U;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356569743
+Phoenix Contact EEM-MKT-DRA – Tragschienenadapter;PHX.2902078;Phoenix Contact;2902078;;;1;stk;Messgerät / Stromwandler;;;EEM-MKT-DRA;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626000978
+Phoenix Contact MACX MCR-VAC-PT – Spannungsmessumformer;PHX.2906244;Phoenix Contact;2906244;;;1;stk;Messgerät / Stromwandler;;;MACX MCR-VAC-PT;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626050911
+Phoenix Contact PACT MCR-V2-5012- 85 – Stromwandler;PHX.2276188;Phoenix Contact;2276188;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-5012- 85;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356502481
+Phoenix Contact EEM-MA770-EIP – Messgerät;PHX.2907953;Phoenix Contact;2907953;;;1;stk;Messgerät / Stromwandler;;;EEM-MA770-EIP;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626261096
+Phoenix Contact PACT MCR-V2-5012- 85 – Stromwandler;PHX.2276117;Phoenix Contact;2276117;;;1;stk;Messgerät / Stromwandler;;;PACT MCR-V2-5012- 85;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356502443
+Phoenix Contact MCR-SL-CUC-600-I – Universalstrommessumformer;PHX.2308098;Phoenix Contact;2308098;;;1;stk;Messgerät / Stromwandler;;;MCR-SL-CUC-600-I;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4046356566988
+Phoenix Contact PACT RCP-D140-10M – Spule;PHX.1033482;Phoenix Contact;1033482;;;1;stk;Messgerät / Stromwandler;;;PACT RCP-D140-10M;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626539041
+Phoenix Contact EEM-MA771-PN – Messgerät;PHX.2908301;Phoenix Contact;2908301;;;1;stk;Messgerät / Stromwandler;;;EEM-MA771-PN;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626369044
+Phoenix Contact EEM-MA371 – Messgerät;PHX.2908307;Phoenix Contact;2908307;;;1;stk;Messgerät / Stromwandler;;;EEM-MA371;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626471983
+Phoenix Contact EEM-MA771-24DC – Messgerät;PHX.1127060;Phoenix Contact;1127060;;;1;stk;Messgerät / Stromwandler;;;EEM-MA771-24DC;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4063151054779
+Phoenix Contact EEM-MB370 – Messgerät;PHX.2907954;Phoenix Contact;2907954;;;1;stk;Messgerät / Stromwandler;;;EEM-MB370;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626498331
+Phoenix Contact EEM-MA371-R – Messgerät;PHX.2907985;Phoenix Contact;2907985;;;1;stk;Messgerät / Stromwandler;;;EEM-MA371-R;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626476094
+Phoenix Contact EEM-MB370-EIP – Messgerät;PHX.2907971;Phoenix Contact;2907971;;;1;stk;Messgerät / Stromwandler;;;EEM-MB370-EIP;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4055626260921
 Siemens 7KM22002EA001JB1 7KM2200-2EA00-1JB1, SENTRON Messgerät 7KM PAC2200, 3-phasig, 5 A, Hutschiene, Modbus TCP, MID, CLP;SIE.7KM22002EA001JB1;Siemens;7KM22002EA001JB1;;;1;stk;Energiezähler;;;PAC2200;Messgeräte, Prüfeinrichtungen;100-250 V AC/DC;;;;;;;;;;4001869576817
 Siemens 7KM22002EA301CA1 7KM2200-2EA30-1CA1, SENTRON Messgerät 7KM PAC2200, 3-phasig, 5 A, Hutschiene, M-Bus;SIE.7KM22002EA301CA1;Siemens;7KM22002EA301CA1;;;1;stk;Energiezähler;;;PAC2200;Messgeräte, Prüfeinrichtungen;100-250 V AC/DC;;;;;;;;;;4001869538518
 Siemens 7KM22002EA301DA1 7KM2200-2EA30-1DA1, SENTRON Messgerät 7KM PAC2200, 3-phasig, 5 A, Hutschiene, Modbus RTU;SIE.7KM22002EA301DA1;Siemens;7KM22002EA301DA1;;;1;stk;Energiezähler;;;PAC2200;Messgeräte, Prüfeinrichtungen;100-250 V AC/DC;;;;;;;;;;4001869538525
@@ -169,6 +595,239 @@ Siemens 7KM93000AB010AA0 7KM9300-0AB01-0AA0, Erweiterungsmodul PROFIBUS DP, stec
 Siemens 7KM93000AE020AA0 7KM9300-0AE02-0AA0, Erweiterungsmodul Switched Ethernet PROFINET V3, steckbar, für 7KM PAC3200;SIE.7KM93000AE020AA0;Siemens;7KM93000AE020AA0;;;1;stk;Kommunikationsmodul;;;PAC3200;Messgeräte, Prüfeinrichtungen;100-250 V AC/DC;;;;0,043;0,063;0,022;;;;4001869565873
 Siemens 7KM93000AM000AA0 7KM9300-0AM00-0AA0, Erweiterungsmodul RS485, steckbar, für 7KM PAC3200 / 4200 / 3VA COM100 / 800;SIE.7KM93000AM000AA0;Siemens;7KM93000AM000AA0;;;1;stk;Kommunikationsmodul;;;PAC3200;Messgeräte, Prüfeinrichtungen;100-250 V AC/DC;;;;43;63;22;;;;4011209761605
 Siemens 7KM99000XA000AA0 7KM9900-0XA00-0AA0, Adapter für Hutschienenmontage, Display nach vorne gerichtet, für 7KM PAC;SIE.7KM99000XA000AA0;Siemens;7KM99000XA000AA0;;;1;stk;Multifunktionsmessgerät;;;7KM99000XA000AA0;Messgeräte, Prüfeinrichtungen;100-250 V AC/DC;;;;;;;;;;4011209893474
+Siemens 3RB2956-2TG2 – Stromwandler 20-200A für 3RB22/23/24 S6;SI.3RB29562TG2;Siemens;3RB29562TG2;;;1;stk;Messgerät / Stromwandler;;;3RB2956-2TG2;Messgeräte, Prüfeinrichtungen;;200A;;;;;;;;;4011209632745
+Siemens 7KG9661-1FA00-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96611FA001AA;Siemens;7KG96611FA001AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-1FA00-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515637943
+Siemens 7KG8551-0AA31-2AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85510AA312AA;Siemens;7KG85510AA312AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA31-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616443
+Siemens 7KT5833 – elektronischer Impulszähler DC 12-150V,;SI.7KT5833;Siemens;7KT5833;;;1;stk;Messgerät / Stromwandler;;;7KT5833;Messgeräte, Prüfeinrichtungen;150V;;;;;;;;;;4001869311081
+Siemens 3UL2304-1A – Differenzstromwandler zur Fehlerstromübe;SI.3UL23041A;Siemens;3UL23041A;;;1;stk;Messgerät / Stromwandler;;;3UL2304-1A;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4011209897526
+Siemens 7KT1260 – Datenmanager, 3-phasiges Messgerät, max.;SI.7KT1260;Siemens;7KT1260;;;1;stk;Messgerät / Stromwandler;;;7KT1260;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869528632
+Siemens 3UL2303-1A – Differenzstromwandler zur Fehlerstromübe;SI.3UL23031A;Siemens;3UL23031A;;;1;stk;Messgerät / Stromwandler;;;3UL2303-1A;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4011209897519
+Siemens 3UL2306-1A – Differenzstromwandler zur Fehlerstromübe;SI.3UL23061A;Siemens;3UL23061A;;;1;stk;Messgerät / Stromwandler;;;3UL2306-1A;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4011209897540
+Siemens 4NC5225-2CE21 – Stromwandler 400/5A, 5VA KL1,0;SI.4NC52252CE21;Siemens;4NC52252CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5225-2CE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559223
+Siemens 4NC5123-2CE21 – Stromwandler 250/5A, 5VA KL1,0;SI.4NC51232CE21;Siemens;4NC51232CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5123-2CE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559025
+Siemens 4NC5327-2CE21 – Stromwandler 600/5A, 5VA KL1,0;SI.4NC53272CE21;Siemens;4NC53272CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5327-2CE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559384
+Siemens 3RB2956-2TH2 – Stromwandler 20-200A für 3RB22/23/24 S6;SI.3RB29562TH2;Siemens;3RB29562TH2;;;1;stk;Messgerät / Stromwandler;;;3RB2956-2TH2;Messgeräte, Prüfeinrichtungen;;200A;;;;;;;;;4011209632738
+Siemens 4NC5121-2CC21 – Stromwandler 150/5A, 2,5VA KL1,0;SI.4NC51212CC21;Siemens;4NC51212CC21;;;1;stk;Messgerät / Stromwandler;;;4NC5121-2CC21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869558929
+Siemens 3NJ6930-3DE00 – Stromwandlerschiene für 1 Sromwandler, f;SI.3NJ69303DE00;Siemens;3NJ69303DE00;;;1;stk;Messgerät / Stromwandler;;;3NJ6930-3DE00;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869582474
+Siemens 7KG8551-0AA32-2AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85510AA322AA;Siemens;7KG85510AA322AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA32-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616467
+Siemens 7KG8550-0AA10-2AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85500AA102AA;Siemens;7KG85500AA102AA;;;1;stk;Messgerät / Stromwandler;;;7KG8550-0AA10-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616320
+Siemens 7KG8551-0AA01-0AA0 – SICAM P855 Multifunktionsmessgerät, und;SI.7KG85510AA010AA;Siemens;7KG85510AA010AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA01-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616351
+Siemens 7KG8550-0AA30-0AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85500AA300AA;Siemens;7KG85500AA300AA;;;1;stk;Messgerät / Stromwandler;;;7KG8550-0AA30-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616337
+Siemens 3VA9077-0NA10 – Externer Stromwandler für N-Leiter Zubeh;SI.3VA90770NA10;Siemens;3VA90770NA10;;;1;stk;Messgerät / Stromwandler;;;3VA9077-0NA10;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949017608
+Siemens 7KG8551-0AA12-0AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85510AA120AA;Siemens;7KG85510AA120AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA12-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616412
+Siemens 7KG8551-0AA11-2AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85510AA112AA;Siemens;7KG85510AA112AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA11-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616405
+Siemens 7KG8551-0AA31-0AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85510AA310AA;Siemens;7KG85510AA310AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA31-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616436
+Siemens 7KG8550-0AA00-0AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85500AA000AA;Siemens;7KG85500AA000AA;;;1;stk;Messgerät / Stromwandler;;;7KG8550-0AA00-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616290
+Siemens 7KG8550-0AA30-2AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85500AA302AA;Siemens;7KG85500AA302AA;;;1;stk;Messgerät / Stromwandler;;;7KG8550-0AA30-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616344
+Siemens 7KG8551-0AA02-2AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85510AA022AA;Siemens;7KG85510AA022AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA02-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616382
+Siemens 7KG8551-0AA32-0AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85510AA320AA;Siemens;7KG85510AA320AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA32-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616450
+Siemens 7KG8551-0AA12-2AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85510AA122AA;Siemens;7KG85510AA122AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA12-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616429
+Siemens 7KG8551-0AA02-0AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85510AA020AA;Siemens;7KG85510AA020AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA02-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616375
+Siemens 7KG8550-0AA00-2AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85500AA002AA;Siemens;7KG85500AA002AA;;;1;stk;Messgerät / Stromwandler;;;7KG8550-0AA00-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616306
+Siemens 7KG8550-0AA10-0AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85500AA100AA;Siemens;7KG85500AA100AA;;;1;stk;Messgerät / Stromwandler;;;7KG8550-0AA10-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616313
+Siemens 7KG8551-0AA01-2AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85510AA012AA;Siemens;7KG85510AA012AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA01-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616368
+Siemens 7KG8551-0AA11-0AA0 – SICAM P855 Multifunktionsmessgerät und P;SI.7KG85510AA110AA;Siemens;7KG85510AA110AA;;;1;stk;Messgerät / Stromwandler;;;7KG8551-0AA11-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616399
+Siemens 3NJ6930-3DF00 – Stromwandlerschienen für 3 Sromwandler,;SI.3NJ69303DF00;Siemens;3NJ69303DF00;;;1;stk;Messgerät / Stromwandler;;;3NJ6930-3DF00;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869582481
+Siemens 3VA9377-0NA10 – Externer Stromwandler für N-Leiter für 3;SI.3VA93770NA10;Siemens;3VA93770NA10;;;1;stk;Messgerät / Stromwandler;;;3VA9377-0NA10;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949004257
+Siemens 3VA9177-0NA10 – Externer Stromwandler für N-Leiter für 3;SI.3VA91770NA10;Siemens;3VA91770NA10;;;1;stk;Messgerät / Stromwandler;;;3VA9177-0NA10;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949004240
+Siemens 3VA9677-0NA11 – Externer Stromwandler für N-Leiter für 3;SI.3VA96770NA11;Siemens;3VA96770NA11;;;1;stk;Messgerät / Stromwandler;;;3VA9677-0NA11;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4047624577309
+Siemens 7KT1666-0EE01-0EE0 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT16660EE010EE;Siemens;7KT16660EE010EE;;;1;stk;Messgerät / Stromwandler;;;7KT1666-0EE01-0EE0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4047624426133
+Siemens 3VA9877-0NA10 – Externer Stromwandler für N-Leiter Zubeh;SI.3VA98770NA10;Siemens;3VA98770NA10;;;1;stk;Messgerät / Stromwandler;;;3VA9877-0NA10;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869601434
+Siemens 7KG9661-2AA30-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96612AA301AA;Siemens;7KG96612AA301AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-2AA30-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515717072
+Siemens 7KG9661-1AA00-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96611AA001AA;Siemens;7KG96611AA001AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-1AA00-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515637936
+Siemens 7KG9661-1AA10-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96611AA101AA;Siemens;7KG96611AA101AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-1AA10-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515717034
+Siemens 7KG9661-2AA10-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96612AA101AA;Siemens;7KG96612AA101AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-2AA10-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515717065
+Siemens 7KG9661-2AA00-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96612AA001AA;Siemens;7KG96612AA001AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-2AA00-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515717058
+Siemens 7KG9661-2FA10-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96612FA101AA;Siemens;7KG96612FA101AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-2FA10-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515717096
+Siemens 7KG9662-2AA00-2AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96622AA002AA;Siemens;7KG96622AA002AA;;;1;stk;Messgerät / Stromwandler;;;7KG9662-2AA00-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515717119
+Siemens 7KG9661-1FA30-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96611FA301AA;Siemens;7KG96611FA301AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-1FA30-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515637967
+Siemens 7KG9662-2FA00-2AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96622FA002AA;Siemens;7KG96622FA002AA;;;1;stk;Messgerät / Stromwandler;;;7KG9662-2FA00-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515717126
+Siemens 7KG9662-1FA00-2AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96621FA002AA;Siemens;7KG96621FA002AA;;;1;stk;Messgerät / Stromwandler;;;7KG9662-1FA00-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515637981
+Siemens 7KG9661-1FA10-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96611FA101AA;Siemens;7KG96611FA101AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-1FA10-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515637950
+Siemens 7KG9662-1AA00-2AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96621AA002AA;Siemens;7KG96621AA002AA;;;1;stk;Messgerät / Stromwandler;;;7KG9662-1AA00-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515637974
+Siemens 7KG9661-2FA30-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96612FA301AA;Siemens;7KG96612FA301AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-2FA30-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515717102
+Siemens 7KG9661-1AA30-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96611AA301AA;Siemens;7KG96611AA301AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-1AA30-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515717041
+Siemens 7KG9661-2FA00-1AA0 – Digitales Messgerät Messumformer SICAM T;SI.7KG96612FA001AA;Siemens;7KG96612FA001AA;;;1;stk;Messgerät / Stromwandler;;;7KG9661-2FA00-1AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515717089
+Siemens 7KG8501-0AA12-0AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA120AA;Siemens;7KG85010AA120AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA12-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616238
+Siemens 7KG8500-0AA30-0AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85000AA300AA;Siemens;7KG85000AA300AA;;;1;stk;Messgerät / Stromwandler;;;7KG8500-0AA30-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616153
+Siemens 7KG8500-0AA30-2AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85000AA302AA;Siemens;7KG85000AA302AA;;;1;stk;Messgerät / Stromwandler;;;7KG8500-0AA30-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616160
+Siemens 7KG8501-0AA01-0AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA010AA;Siemens;7KG85010AA010AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA01-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616177
+Siemens 7KG8501-0AA02-0AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA020AA;Siemens;7KG85010AA020AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA02-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616191
+Siemens 7KG8501-0AA32-2AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA322AA;Siemens;7KG85010AA322AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA32-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616283
+Siemens 7KG8500-0AA00-2AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85000AA002AA;Siemens;7KG85000AA002AA;;;1;stk;Messgerät / Stromwandler;;;7KG8500-0AA00-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616122
+Siemens 7KG8500-0AA10-2AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85000AA102AA;Siemens;7KG85000AA102AA;;;1;stk;Messgerät / Stromwandler;;;7KG8500-0AA10-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616146
+Siemens 7KG8501-0AA12-2AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA122AA;Siemens;7KG85010AA122AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA12-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616245
+Siemens 7KG8501-0AA31-2AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA312AA;Siemens;7KG85010AA312AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA31-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616269
+Siemens 7KG8501-0AA32-0AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA320AA;Siemens;7KG85010AA320AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA32-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616276
+Siemens 7KG8501-0AA11-2AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA112AA;Siemens;7KG85010AA112AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA11-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616221
+Siemens 7KG8500-0AA00-0AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85000AA000AA;Siemens;7KG85000AA000AA;;;1;stk;Messgerät / Stromwandler;;;7KG8500-0AA00-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616474
+Siemens 7KG8500-0AA10-0AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85000AA100AA;Siemens;7KG85000AA100AA;;;1;stk;Messgerät / Stromwandler;;;7KG8500-0AA10-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616139
+Siemens 7KG8501-0AA01-2AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA012AA;Siemens;7KG85010AA012AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA01-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616184
+Siemens 7KG8501-0AA31-0AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA310AA;Siemens;7KG85010AA310AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA31-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616252
+Siemens 7KG8501-0AA02-2AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA022AA;Siemens;7KG85010AA022AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA02-2AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616207
+Siemens 4NC5117-0CC21 – Stromwandler 100/1A, 2,5VA KL1,0;SI.4NC51170CC21;Siemens;4NC51170CC21;;;1;stk;Messgerät / Stromwandler;;;4NC5117-0CC21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869558868
+Siemens 4NC5223-2CE21 – Stromwandler 250/5A, 5VA KL1,0;SI.4NC52232CE21;Siemens;4NC52232CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5223-2CE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559148
+Siemens 4NC5222-2CE21 – Stromwandler 200/5A, 5VA KL1,0;SI.4NC52222CE21;Siemens;4NC52222CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5222-2CE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559100
+Siemens 4NC5115-2CC21 – Stromwandler 75/5A, 2,5VA KL1,0;SI.4NC51152CC21;Siemens;4NC51152CC21;;;1;stk;Messgerät / Stromwandler;;;4NC5115-2CC21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869558851
+Siemens 4NC5330-0CE21 – Stromwandler 750/1A, 5VA KL1,0;SI.4NC53300CE21;Siemens;4NC53300CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5330-0CE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559407
+Siemens 4NC5122-0CE21 – Stromwandler 200/1A, 5VA KL1,0;SI.4NC51220CE21;Siemens;4NC51220CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5122-0CE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869558950
+Siemens 4NC5326-2CE21 – Stromwandler 500/5A, 5VA KL1,0;SI.4NC53262CE21;Siemens;4NC53262CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5326-2CE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559346
+Siemens 4NC5223-0CE21 – Stromwandler 250/1A, 5VA KL1,0;SI.4NC52230CE21;Siemens;4NC52230CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5223-0CE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559124
+Siemens 4NC5122-2CE21 – Stromwandler 200/5A, 5VA KL1,0;SI.4NC51222CE21;Siemens;4NC51222CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5122-2CE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869558974
+Siemens 4NC5327-0CE21 – Stromwandler 600/1A, 5VA KL1,0;SI.4NC53270CE21;Siemens;4NC53270CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5327-0CE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559360
+Siemens 4NC5117-2CC21 – Stromwandler 100/5A, 2,5VA KL1,0;SI.4NC51172CC21;Siemens;4NC51172CC21;;;1;stk;Messgerät / Stromwandler;;;4NC5117-2CC21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869558882
+Siemens 4NC5435-0CH21 – Stromwandler 1500/1A, 10VA KL1,0;SI.4NC54350CH21;Siemens;4NC54350CH21;;;1;stk;Messgerät / Stromwandler;;;4NC5435-0CH21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559575
+Siemens 4NC5115-0CC21 – Stromwandler 75/1A, 2,5VA KL1,0;SI.4NC51150CC21;Siemens;4NC51150CC21;;;1;stk;Messgerät / Stromwandler;;;4NC5115-0CC21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869558844
+Siemens 3UL2305-1A – Differenzstromwandler zur Fehlerstromübe;SI.3UL23051A;Siemens;3UL23051A;;;1;stk;Messgerät / Stromwandler;;;3UL2305-1A;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4011209897533
+Siemens 3UL2302-1A – Differenzstromwandler zur Fehlerstromübe;SI.3UL23021A;Siemens;3UL23021A;;;1;stk;Messgerät / Stromwandler;;;3UL2302-1A;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4011209910027
+Siemens 3UL2307-1A – Differenzstromwandler zur Fehlerstromübe;SI.3UL23071A;Siemens;3UL23071A;;;1;stk;Messgerät / Stromwandler;;;3UL2307-1A;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4011209897557
+Siemens 7KT5814 – mech.anischer Impulszähler 230V, 50Hz;SI.7KT5814;Siemens;7KT5814;;;1;stk;Messgerät / Stromwandler;;;7KT5814;Messgeräte, Prüfeinrichtungen;230V;;;;;;;;;;4001869311043
+Siemens 7KT5802 – Zeitzähler, mech.anisch, 24V, 50Hz;SI.7KT5802;Siemens;7KT5802;;;1;stk;Messgerät / Stromwandler;;;7KT5802;Messgeräte, Prüfeinrichtungen;24V;;;;;;;;;;4001869310978
+Siemens 7KT5801 – Zeitzähler, mech.anisch, 10-27V DC;SI.7KT5801;Siemens;7KT5801;;;1;stk;Messgerät / Stromwandler;;;7KT5801;Messgeräte, Prüfeinrichtungen;27V DC;;;;;;;;;;4001869310961
+Siemens 3VW9011-0AH07 – mechanischer Schaltspielzähler MOC Zubeh;SI.3VW90110AH07;Siemens;3VW90110AH07;;;1;stk;Messgerät / Stromwandler;;;3VW9011-0AH07;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042948819043
+Siemens 3VA9987-0HX10 – Schaltspielzähler Zubehör für: SEO520;SI.3VA99870HX10;Siemens;3VA99870HX10;;;1;stk;Messgerät / Stromwandler;;;3VA9987-0HX10;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949002321
+Siemens 3UF1868-3GA00 – Stromwandler, 3-ph. für Schützanbau und;SI.3UF18683GA00;Siemens;3UF18683GA00;;;1;stk;Messgerät / Stromwandler;;;3UF1868-3GA00;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4011209065000
+Siemens 3VA9677-0NA10 – Externer Stromwandler für N-Leiter Zubeh;SI.3VA96770NA10;Siemens;3VA96770NA10;;;1;stk;Messgerät / Stromwandler;;;3VA9677-0NA10;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949019404
+Siemens 3VW9011-0GF30 – Stromwandler für Transformatorsternpunkt;SI.3VW90110GF30;Siemens;3VW90110GF30;;;1;stk;Messgerät / Stromwandler;;;3VW9011-0GF30;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949063414
+Siemens 3VW9011-0AA30 – Externer Stromwandler für N-Leiter für 3;SI.3VW90110AA30;Siemens;3VW90110AA30;;;1;stk;Messgerät / Stromwandler;;;3VW9011-0AA30;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949059233
+Siemens 3VW9011-0GF31 – Stromwandler für Transformatorsternpunkt;SI.3VW90110GF31;Siemens;3VW90110GF31;;;1;stk;Messgerät / Stromwandler;;;3VW9011-0GF31;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949065500
+Siemens 3VW9011-0RC30 – Summenstromwandler Rc CT Differenzstromm;SI.3VW90110RC30;Siemens;3VW90110RC30;;;1;stk;Messgerät / Stromwandler;;;3VW9011-0RC30;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949061328
+Siemens 4NC5432-2DH21 – Stromwandler 1000/5A 10VA KL0,5;SI.4NC54322DH21;Siemens;4NC54322DH21;;;1;stk;Messgerät / Stromwandler;;;4NC5432-2DH21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559520
+Siemens 4NC5112-0CB21 – Stromwandler 50/1A, 1,2VA KL1,0;SI.4NC51120CB21;Siemens;4NC51120CB21;;;1;stk;Messgerät / Stromwandler;;;4NC5112-0CB21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869558806
+Siemens 4NC5330-2DE21 – Stromwandler 750/5A 5VA KL0,5;SI.4NC53302DE21;Siemens;4NC53302DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5330-2DE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559438
+Siemens 4NC5434-2CH21 – Stromwandler 1250/5A, 10VA KL1,0;SI.4NC54342CH21;Siemens;4NC54342CH21;;;1;stk;Messgerät / Stromwandler;;;4NC5434-2CH21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559568
+Siemens 4NC5224-2CE21 – Stromwandler 300/5A, 5VA KL1,0;SI.4NC52242CE21;Siemens;4NC52242CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5224-2CE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559186
+Siemens 4NC5222-0DE21 – Stromwandler 200/1A 5VA KL0,5;SI.4NC52220DE21;Siemens;4NC52220DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5222-0DE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559094
+Siemens 4NC5438-2DL21 – Stromwandler 2000/5A 20VA KL0,5;SI.4NC54382DL21;Siemens;4NC54382DL21;;;1;stk;Messgerät / Stromwandler;;;4NC5438-2DL21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559650
+Siemens 4NC5325-0CE21 – Stromwandler 400/1A, 5VA KL1,0;SI.4NC53250CE21;Siemens;4NC53250CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5325-0CE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559285
+Siemens 4NC5440-2CJ21 – Stromwandler 2500/5A 12,5VA KL1,0;SI.4NC54402CJ21;Siemens;4NC54402CJ21;;;1;stk;Messgerät / Stromwandler;;;4NC5440-2CJ21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559681
+Siemens 4NC5117-0DA21 – Stromwandler 100/1A 1VA KL0,5;SI.4NC51170DA21;Siemens;4NC51170DA21;;;1;stk;Messgerät / Stromwandler;;;4NC5117-0DA21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869558875
+Siemens 4NC5224-2DE21 – Stromwandler 300/5A 5VA KL0,5;SI.4NC52242DE21;Siemens;4NC52242DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5224-2DE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559193
+Siemens 4NC5126-2FE21 – Stromwandler 500/5A 5VA KL0,2s;SI.4NC51262FE21;Siemens;4NC51262FE21;;;1;stk;Messgerät / Stromwandler;;;4NC5126-2FE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559070
+Siemens 4NC5122-0DE21 – Stromwandler 200/1A 5VA KL0,5;SI.4NC51220DE21;Siemens;4NC51220DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5122-0DE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869558967
+Siemens 4NC5122-2DE21 – Stromwandler 200/5A 5VA KL0,5;SI.4NC51222DE21;Siemens;4NC51222DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5122-2DE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869558981
+Siemens 4NC5224-0CE21 – Stromwandler 300/1A, 5VA KL1,0;SI.4NC52240CE21;Siemens;4NC52240CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5224-0CE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559162
+Siemens 4NC5433-0DH21 – Stromwandler 1200/1A, 10VA KL1,0;SI.4NC54330DH21;Siemens;4NC54330DH21;;;1;stk;Messgerät / Stromwandler;;;4NC5433-0DH21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559827
+Siemens 4NC5438-0CJ21 – Stromwandler 2000/1A 12,5VA KL1,0;SI.4NC54380CJ21;Siemens;4NC54380CJ21;;;1;stk;Messgerät / Stromwandler;;;4NC5438-0CJ21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559629
+Siemens 4NC5222-0CE21 – Stromwandler 200/1A, 5VA KL1,0;SI.4NC52220CE21;Siemens;4NC52220CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5222-0CE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559087
+Siemens 4NC5124-2FE21 – Stromwandler 300/5A 5VA KL0,2s;SI.4NC51242FE21;Siemens;4NC51242FE21;;;1;stk;Messgerät / Stromwandler;;;4NC5124-2FE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559056
+Siemens 4NC5327-0DE21 – Stromwandler 600/1A 5VA KL0,5;SI.4NC53270DE21;Siemens;4NC53270DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5327-0DE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559377
+Siemens 4NC5331-2DE21 – Stromwandler 800/5A 5VA KL0,5;SI.4NC53312DE21;Siemens;4NC53312DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5331-2DE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559445
+Siemens 4NC5435-2DH21 – Stromwandler 1500/5A 10VA KL0,5;SI.4NC54352DH21;Siemens;4NC54352DH21;;;1;stk;Messgerät / Stromwandler;;;4NC5435-2DH21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559605
+Siemens 4NC5223-2DE21 – Stromwandler 250/5A 5VA KL0,5;SI.4NC52232DE21;Siemens;4NC52232DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5223-2DE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559155
+Siemens 4NC5113-0CB21 – Stromwandler 60/1A, 1,2VA KL1,0;SI.4NC51130CB21;Siemens;4NC51130CB21;;;1;stk;Messgerät / Stromwandler;;;4NC5113-0CB21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869558820
+Siemens 4NC5122-2FC21 – Stromwandler 200/5A 2,5VA KL0,2s;SI.4NC51222FC21;Siemens;4NC51222FC21;;;1;stk;Messgerät / Stromwandler;;;4NC5122-2FC21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869558998
+Siemens 4NC5326-0DE21 – Stromwandler 500/1A 5VA KL0,5;SI.4NC53260DE21;Siemens;4NC53260DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5326-0DE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559339
+Siemens 4NC5112-2CB21 – Stromwandler 50/5A, 1,2VA KL1,0;SI.4NC51122CB21;Siemens;4NC51122CB21;;;1;stk;Messgerät / Stromwandler;;;4NC5112-2CB21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869558813
+Siemens 4NC5432-2CH21 – Stromwandler 1000/5A, 10VA KL1,0;SI.4NC54322CH21;Siemens;4NC54322CH21;;;1;stk;Messgerät / Stromwandler;;;4NC5432-2CH21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559513
+Siemens 4NC5440-2DM21 – Stromwandler 2500/5A 25VA KL0,5;SI.4NC54402DM21;Siemens;4NC54402DM21;;;1;stk;Messgerät / Stromwandler;;;4NC5440-2DM21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559698
+Siemens 4NC5431-0CH21 – Stromwandler 800/1A, 10VA KL1,0;SI.4NC54310CH21;Siemens;4NC54310CH21;;;1;stk;Messgerät / Stromwandler;;;4NC5431-0CH21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559452
+Siemens 4NC5123-0DE21 – Stromwandler 250/1A 5VA KL0,5;SI.4NC51230DE21;Siemens;4NC51230DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5123-0DE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559018
+Siemens 4NC5325-0DE21 – Stromwandler 400/1A 5VA KL0,5;SI.4NC53250DE21;Siemens;4NC53250DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5325-0DE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559292
+Siemens 4NC5121-0DC21 – Stromwandler 150/1A 2,5VA KL0,5;SI.4NC51210DC21;Siemens;4NC51210DC21;;;1;stk;Messgerät / Stromwandler;;;4NC5121-0DC21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869558912
+Siemens 4NC5125-2FE21 – Stromwandler 400/5A 5VA KL0,2s;SI.4NC51252FE21;Siemens;4NC51252FE21;;;1;stk;Messgerät / Stromwandler;;;4NC5125-2FE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559063
+Siemens 4NC5123-0CE21 – Stromwandler 250/1A, 5VA KL1,0;SI.4NC51230CE21;Siemens;4NC51230CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5123-0CE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559001
+Siemens 7KT5601 – Zeitzähler 72x 72mm AC 115V 50Hz ohne Kl;SI.7KT5601;Siemens;7KT5601;;;1;stk;Messgerät / Stromwandler;;;7KT5601;Messgeräte, Prüfeinrichtungen;115V;;;;;;;;;;4001869198477
+Siemens 7KT1665 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1665;Siemens;7KT1665;;;1;stk;Messgerät / Stromwandler;;;7KT1665;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563602
+Siemens 4NC5432-0CH21 – Stromwandler 1000/1A, 10VA KL1,0;SI.4NC54320CH21;Siemens;4NC54320CH21;;;1;stk;Messgerät / Stromwandler;;;4NC5432-0CH21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559490
+Siemens 4NC5225-2DE21 – Stromwandler 400/5A 5VA KL0,5;SI.4NC52252DE21;Siemens;4NC52252DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5225-2DE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559230
+Siemens 4NC5326-0CE21 – Stromwandler 500/1A, 5VA KL1,0;SI.4NC53260CE21;Siemens;4NC53260CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5326-0CE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559322
+Siemens 4NC5435-2CH21 – Stromwandler 1500/5A, 10VA KL1,0;SI.4NC54352CH21;Siemens;4NC54352CH21;;;1;stk;Messgerät / Stromwandler;;;4NC5435-2CH21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559599
+Siemens 4NC5123-2DE21 – Stromwandler 250/5A 5VA KL0,5;SI.4NC51232DE21;Siemens;4NC51232DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5123-2DE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559032
+Siemens 4NC5325-2DE21 – Stromwandler 400/5A 5VA KL0,5;SI.4NC53252DE21;Siemens;4NC53252DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5325-2DE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559315
+Siemens 4NC5431-0DH21 – Stromwandler 800A/1A 10VA KL0,5;SI.4NC54310DH21;Siemens;4NC54310DH21;;;1;stk;Messgerät / Stromwandler;;;4NC5431-0DH21;Messgeräte, Prüfeinrichtungen;;800A;;;;;;;;;4001869559469
+Siemens 4NC5433-2DH21 – Stromwandler 1200/5A 10VA KL0,5;SI.4NC54332DH21;Siemens;4NC54332DH21;;;1;stk;Messgerät / Stromwandler;;;4NC5433-2DH21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559537
+Siemens 4NC5225-0DE21 – Stromwandler 400/1A 5VA KL0,5;SI.4NC52250DE21;Siemens;4NC52250DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5225-0DE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559216
+Siemens 4NC5232-2FE21 – Stromwandler 1000/5A 5VA KL0,2s;SI.4NC52322FE21;Siemens;4NC52322FE21;;;1;stk;Messgerät / Stromwandler;;;4NC5232-2FE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559278
+Siemens 4NC5435-0DH21 – Stromwandler 1500A/1A 10VA KL0,5;SI.4NC54350DH21;Siemens;4NC54350DH21;;;1;stk;Messgerät / Stromwandler;;;4NC5435-0DH21;Messgeräte, Prüfeinrichtungen;;1500A;;;;;;;;;4001869559582
+Siemens 4NC5121-2DC21 – Stromwandler 150/5A 2,5VA KL0,5;SI.4NC51212DC21;Siemens;4NC51212DC21;;;1;stk;Messgerät / Stromwandler;;;4NC5121-2DC21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869558936
+Siemens 4NC5227-2FE21 – Stromwandler 600/5A 5VA KL0,2s;SI.4NC52272FE21;Siemens;4NC52272FE21;;;1;stk;Messgerät / Stromwandler;;;4NC5227-2FE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559247
+Siemens 4NC5440-0CJ21 – Stromwandler 2500/1A 12,5VA KL1,0;SI.4NC54400CJ21;Siemens;4NC54400CJ21;;;1;stk;Messgerät / Stromwandler;;;4NC5440-0CJ21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559667
+Siemens 4NC5438-2CJ21 – Stromwandler 2000/5A 12,5VA KL1,0;SI.4NC54382CJ21;Siemens;4NC54382CJ21;;;1;stk;Messgerät / Stromwandler;;;4NC5438-2CJ21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559643
+Siemens 4NC5231-2FE21 – Stromwandler 800/5A 5VA KL0,2s;SI.4NC52312FE21;Siemens;4NC52312FE21;;;1;stk;Messgerät / Stromwandler;;;4NC5231-2FE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559261
+Siemens 4NC5330-0DE21 – Stromwandler 750/1A 5VA KL0,5;SI.4NC53300DE21;Siemens;4NC53300DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5330-0DE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559414
+Siemens 4NC5441-2CN21 – Stromwandler 3000/5A 30VA KL1,0;SI.4NC54412CN21;Siemens;4NC54412CN21;;;1;stk;Messgerät / Stromwandler;;;4NC5441-2CN21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559704
+Siemens 4NC5121-2FA21 – Stromwandler 150/5A 1,0VA KL0,2s;SI.4NC51212FA21;Siemens;4NC51212FA21;;;1;stk;Messgerät / Stromwandler;;;4NC5121-2FA21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869558943
+Siemens 4NC5434-0CH21 – Stromwandler 1250/1A, 10VA KL1,0;SI.4NC54340CH21;Siemens;4NC54340CH21;;;1;stk;Messgerät / Stromwandler;;;4NC5434-0CH21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559544
+Siemens 4NC5436-2DK21 – Stromwandler 1600/5A 15VA KL0,5;SI.4NC54362DK21;Siemens;4NC54362DK21;;;1;stk;Messgerät / Stromwandler;;;4NC5436-2DK21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559612
+Siemens 4NC5330-2CE21 – Stromwandler 750/5A, 5VA KL1,0;SI.4NC53302CE21;Siemens;4NC53302CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5330-2CE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559421
+Siemens 4NC5123-2FC21 – Stromwandler 250/5A 2,5VA KL0,2s;SI.4NC51232FC21;Siemens;4NC51232FC21;;;1;stk;Messgerät / Stromwandler;;;4NC5123-2FC21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559049
+Siemens 4NC5432-0DH21 – Stromwandler 1000/1A 10VA KL0,5;SI.4NC54320DH21;Siemens;4NC54320DH21;;;1;stk;Messgerät / Stromwandler;;;4NC5432-0DH21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559506
+Siemens 4NC5223-0DE21 – Stromwandler 250/1A 5VA KL0,5;SI.4NC52230DE21;Siemens;4NC52230DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5223-0DE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559131
+Siemens 4NC5441-2DN21 – Stromwandler 3000/5A 30VA KL0,5;SI.4NC54412DN21;Siemens;4NC54412DN21;;;1;stk;Messgerät / Stromwandler;;;4NC5441-2DN21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559711
+Siemens 7KT5812 – mech.anischer Impulszähler 24V, 50Hz;SI.7KT5812;Siemens;7KT5812;;;1;stk;Messgerät / Stromwandler;;;7KT5812;Messgeräte, Prüfeinrichtungen;24V;;;;;;;;;;4001869311036
+Siemens 7KT5822 – elektronischer Zeitzähler DC 12-150V, 24;SI.7KT5822;Siemens;7KT5822;;;1;stk;Messgerät / Stromwandler;;;7KT5822;Messgeräte, Prüfeinrichtungen;150V;;;;;;;;;;4001869311067
+Siemens 7KT1662 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1662;Siemens;7KT1662;;;1;stk;Messgerät / Stromwandler;;;7KT1662;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563572
+Siemens 7KT1670 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1670;Siemens;7KT1670;;;1;stk;Messgerät / Stromwandler;;;7KT1670;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563640
+Siemens 7KT1653 – SENTRON Messgerät 7KT PAC1600, 1-phasig,;SI.7KT1653;Siemens;7KT1653;;;1;stk;Messgerät / Stromwandler;;;7KT1653;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563527
+Siemens 7KT1671 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1671;Siemens;7KT1671;;;1;stk;Messgerät / Stromwandler;;;7KT1671;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563657
+Siemens 7KT1672 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1672;Siemens;7KT1672;;;1;stk;Messgerät / Stromwandler;;;7KT1672;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563664
+Siemens 7KT1666 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1666;Siemens;7KT1666;;;1;stk;Messgerät / Stromwandler;;;7KT1666;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563619
+Siemens 4NC5431-2CH21 – Stromwandler 800/5A 10VA KL1,0;SI.4NC54312CH21;Siemens;4NC54312CH21;;;1;stk;Messgerät / Stromwandler;;;4NC5431-2CH21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559476
+Siemens 4NC5113-2CB21 – Stromwandler 60/5A, 1,2VA KL1,0;SI.4NC51132CB21;Siemens;4NC51132CB21;;;1;stk;Messgerät / Stromwandler;;;4NC5113-2CB21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869558837
+Siemens 4NC5225-0CE21 – Stromwandler 400/1A, 5VA KL1,0;SI.4NC52250CE21;Siemens;4NC52250CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5225-0CE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559209
+Siemens 4NC5325-2CE21 – Stromwandler 400/5A, 5VA KL1,0;SI.4NC53252CE21;Siemens;4NC53252CE21;;;1;stk;Messgerät / Stromwandler;;;4NC5325-2CE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559308
+Siemens 4NC5222-2DE21 – Stromwandler 200/5A 5VA KL0,5;SI.4NC52222DE21;Siemens;4NC52222DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5222-2DE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559117
+Siemens 4NC5224-0DE21 – Stromwandler 300/1A 5VA KL0,5;SI.4NC52240DE21;Siemens;4NC52240DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5224-0DE21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869559179
+Siemens 4NC5117-2DA21 – Stromwandler 100/5A 1,0VA KL0,5;SI.4NC51172DA21;Siemens;4NC51172DA21;;;1;stk;Messgerät / Stromwandler;;;4NC5117-2DA21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559810
+Siemens 4NC5228-2FE21 – Stromwandler 700/5A 5VA KL0,2s;SI.4NC52282FE21;Siemens;4NC52282FE21;;;1;stk;Messgerät / Stromwandler;;;4NC5228-2FE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559254
+Siemens 4NC5121-0CC21 – Stromwandler 150/1A, 2,5VA KL1,0;SI.4NC51210CC21;Siemens;4NC51210CC21;;;1;stk;Messgerät / Stromwandler;;;4NC5121-0CC21;Messgeräte, Prüfeinrichtungen;;1A;;;;;;;;;4001869558905
+Siemens 4NC5327-2DE21 – Stromwandler 600/5A 5VA KL0,5;SI.4NC53272DE21;Siemens;4NC53272DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5327-2DE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559391
+Siemens 4NC5431-2DH21 – Stromwandler 800/5A 10VA KL0,5;SI.4NC54312DH21;Siemens;4NC54312DH21;;;1;stk;Messgerät / Stromwandler;;;4NC5431-2DH21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559483
+Siemens 4NC5326-2DE21 – Stromwandler 500/5A 5VA KL0,5;SI.4NC53262DE21;Siemens;4NC53262DE21;;;1;stk;Messgerät / Stromwandler;;;4NC5326-2DE21;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869559353
+Siemens 7KT5603 – Zeitzähler 72x 72mm AC 115V 60Hz ohne Kl;SI.7KT5603;Siemens;7KT5603;;;1;stk;Messgerät / Stromwandler;;;7KT5603;Messgeräte, Prüfeinrichtungen;115V;;;;;;;;;;4001869198491
+Siemens 7KT1668 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1668;Siemens;7KT1668;;;1;stk;Messgerät / Stromwandler;;;7KT1668;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563633
+Siemens 3VA9007-0NA10 – Externer Stromwandler für N-Leiter Zubeh;SI.3VA90070NA10;Siemens;3VA90070NA10;;;1;stk;Messgerät / Stromwandler;;;3VA9007-0NA10;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949012016
+Siemens 7KT5803 – Zeitzähler, mech.anisch, 115V, 50Hz;SI.7KT5803;Siemens;7KT5803;;;1;stk;Messgerät / Stromwandler;;;7KT5803;Messgeräte, Prüfeinrichtungen;115V;;;;;;;;;;4001869310985
+Siemens 7KT1663 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1663;Siemens;7KT1663;;;1;stk;Messgerät / Stromwandler;;;7KT1663;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563589
+Siemens 7KT1667 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1667;Siemens;7KT1667;;;1;stk;Messgerät / Stromwandler;;;7KT1667;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563626
+Siemens 7KT1652 – SENTRON Messgerät 7KT PAC1600, 1-phasig,;SI.7KT1652;Siemens;7KT1652;;;1;stk;Messgerät / Stromwandler;;;7KT1652;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563510
+Siemens 7KT1656 – SENTRON Messgerät 7KT PAC1600, 1-phasig,;SI.7KT1656;Siemens;7KT1656;;;1;stk;Messgerät / Stromwandler;;;7KT1656;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563558
+Siemens 7KT5806 – Zeitzähler, mech.anisch, 115V, 60Hz;SI.7KT5806;Siemens;7KT5806;;;1;stk;Messgerät / Stromwandler;;;7KT5806;Messgeräte, Prüfeinrichtungen;115V;;;;;;;;;;4001869311005
+Siemens 3VA9107-0NA10 – Externer Stromwandler für N-Leiter Zubeh;SI.3VA91070NA10;Siemens;3VA91070NA10;;;1;stk;Messgerät / Stromwandler;;;3VA9107-0NA10;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949004226
+Siemens 7KT1655 – SENTRON Messgerät 7KT PAC1600, 1-phasig,;SI.7KT1655;Siemens;7KT1655;;;1;stk;Messgerät / Stromwandler;;;7KT1655;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563541
+Siemens 7KT1664 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1664;Siemens;7KT1664;;;1;stk;Messgerät / Stromwandler;;;7KT1664;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563596
+Siemens 7KT1681 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1681;Siemens;7KT1681;;;1;stk;Messgerät / Stromwandler;;;7KT1681;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563688
+Siemens 7KT1682 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1682;Siemens;7KT1682;;;1;stk;Messgerät / Stromwandler;;;7KT1682;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563695
+Siemens 7KT1673 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1673;Siemens;7KT1673;;;1;stk;Messgerät / Stromwandler;;;7KT1673;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563671
+Siemens 5SV8702-0KK – Summenstromwandler 35 mm;SI.5SV87020KK;Siemens;5SV87020KK;;;1;stk;Messgerät / Stromwandler;;;5SV8702-0KK;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869397665
+Siemens 7KT1661 – SENTRON Messgerät 7KT PAC1600, 3-phasig,;SI.7KT1661;Siemens;7KT1661;;;1;stk;Messgerät / Stromwandler;;;7KT1661;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563565
+Siemens 7KT1651 – SENTRON Messgerät 7KT PAC1600, 1-phasig,;SI.7KT1651;Siemens;7KT1651;;;1;stk;Messgerät / Stromwandler;;;7KT1651;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563503
+Siemens 3VA9307-0NA10 – Externer Stromwandler für N-Leiter Zubeh;SI.3VA93070NA10;Siemens;3VA93070NA10;;;1;stk;Messgerät / Stromwandler;;;3VA9307-0NA10;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4042949004233
+Siemens 5SV8705-0KK – Summenstromwandler 140 mm;SI.5SV87050KK;Siemens;5SV87050KK;;;1;stk;Messgerät / Stromwandler;;;5SV8705-0KK;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869397696
+Siemens 7KT1654 – SENTRON Messgerät 7KT PAC1600, 1-phasig,;SI.7KT1654;Siemens;7KT1654;;;1;stk;Messgerät / Stromwandler;;;7KT1654;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869563534
+Siemens 5SV8706-0KK – Summenstromwandler 210 mm;SI.5SV87060KK;Siemens;5SV87060KK;;;1;stk;Messgerät / Stromwandler;;;5SV8706-0KK;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869397702
+Siemens 5SV8703-0KK – Summenstromwandler 70 mm;SI.5SV87030KK;Siemens;5SV87030KK;;;1;stk;Messgerät / Stromwandler;;;5SV8703-0KK;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869397672
+Siemens 5SV8712-0KK – Summenstromwandler 60 mm;SI.5SV87120KK;Siemens;5SV87120KK;;;1;stk;Messgerät / Stromwandler;;;5SV8712-0KK;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869434735
+Siemens 5SV8714-2KK – Summenstromwandler, Typ B, 210 mm;SI.5SV87142KK;Siemens;5SV87142KK;;;1;stk;Messgerät / Stromwandler;;;5SV8714-2KK;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4047624581405
+Siemens 5SV8711-0KK – Summenstromwandler 35 mm;SI.5SV87110KK;Siemens;5SV87110KK;;;1;stk;Messgerät / Stromwandler;;;5SV8711-0KK;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869434728
+Siemens 7KT1200 – Stromwandler AC 3x 60/5A;SI.7KT1200;Siemens;7KT1200;;;1;stk;Messgerät / Stromwandler;;;7KT1200;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869197302
+Siemens 7KT1201 – Stromwandler AC 3x 100/5A;SI.7KT1201;Siemens;7KT1201;;;1;stk;Messgerät / Stromwandler;;;7KT1201;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869197319
+Siemens 7KT1202 – Stromwandler AC 3x 150/5A;SI.7KT1202;Siemens;7KT1202;;;1;stk;Messgerät / Stromwandler;;;7KT1202;Messgeräte, Prüfeinrichtungen;;5A;;;;;;;;;4001869197326
+Siemens 7KT5500 – Zeitzähler 48x 48mm DC 10-80V ohne Blend;SI.7KT5500;Siemens;7KT5500;;;1;stk;Messgerät / Stromwandler;;;7KT5500;Messgeräte, Prüfeinrichtungen;80V;;;;;;;;;;4001869198408
+Siemens 7KT5502 – Zeitzähler 48x 48mm AC 230V 50Hz ohne Bl;SI.7KT5502;Siemens;7KT5502;;;1;stk;Messgerät / Stromwandler;;;7KT5502;Messgeräte, Prüfeinrichtungen;230V;;;;;;;;;;4001869198422
+Siemens 7KT5503 – Zeitzähler 48x 48mm AC 115V 60Hz ohne Bl;SI.7KT5503;Siemens;7KT5503;;;1;stk;Messgerät / Stromwandler;;;7KT5503;Messgeräte, Prüfeinrichtungen;115V;;;;;;;;;;4001869198439
+Siemens 7KT5504 – Zeitzähler 48x 48mm AC 230V 60Hz ohne Bl;SI.7KT5504;Siemens;7KT5504;;;1;stk;Messgerät / Stromwandler;;;7KT5504;Messgeräte, Prüfeinrichtungen;230V;;;;;;;;;;4001869198446
+Siemens 7KT5505 – Zeitzähler 48x 48mm AC 24V 50Hz ohne Ble;SI.7KT5505;Siemens;7KT5505;;;1;stk;Messgerät / Stromwandler;;;7KT5505;Messgeräte, Prüfeinrichtungen;24V;;;;;;;;;;4001869198453
+Siemens 7KT5600 – Zeitzähler 72x 72mm DC 10-50V ohne Klemm;SI.7KT5600;Siemens;7KT5600;;;1;stk;Messgerät / Stromwandler;;;7KT5600;Messgeräte, Prüfeinrichtungen;50V;;;;;;;;;;4001869198460
+Siemens 7KT5602 – Zeitzähler 72x 72mm AC 230V 50Hz ohne Kl;SI.7KT5602;Siemens;7KT5602;;;1;stk;Messgerät / Stromwandler;;;7KT5602;Messgeräte, Prüfeinrichtungen;230V;;;;;;;;;;4001869198484
+Siemens 7KT5604 – Zeitzähler 72x 72mm AC 230V 60Hz ohne Kl;SI.7KT5604;Siemens;7KT5604;;;1;stk;Messgerät / Stromwandler;;;7KT5604;Messgeräte, Prüfeinrichtungen;230V;;;;;;;;;;4001869198507
+Siemens 7KT9020 – Blende 55x 55mm für Zeitzähler 7KT55;SI.7KT9020;Siemens;7KT9020;;;1;stk;Messgerät / Stromwandler;;;7KT9020;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869198514
+Siemens 7KT9021 – KlemmenAbdeckung für Zeitzähler 7KT56;SI.7KT9021;Siemens;7KT9021;;;1;stk;Messgerät / Stromwandler;;;7KT9021;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869198521
+Siemens 3RB2906-2JG1 – Stromwandler 10-100A für 3RB22/23/24 S2/;SI.3RB29062JG1;Siemens;3RB29062JG1;;;1;stk;Messgerät / Stromwandler;;;3RB2906-2JG1;Messgeräte, Prüfeinrichtungen;;100A;;;;;;;;;4011209632691
+Siemens 3RB2906-2BG1 – Stromwandler 0,3-3A für 3RB22/23/24 S00/;SI.3RB29062BG1;Siemens;3RB29062BG1;;;1;stk;Messgerät / Stromwandler;;;3RB2906-2BG1;Messgeräte, Prüfeinrichtungen;;3A;;;;;;;;;4011209632677
+Siemens 3RB2906-2DG1 – Stromwandler 2,4-25A für 3RB22/23/24 S00;SI.3RB29062DG1;Siemens;3RB29062DG1;;;1;stk;Messgerät / Stromwandler;;;3RB2906-2DG1;Messgeräte, Prüfeinrichtungen;;25A;;;;;;;;;4011209632684
+Siemens 3RB2966-2WH2 – Stromwandler 63-630A für 3RB22/23/24 S10;SI.3RB29662WH2;Siemens;3RB29662WH2;;;1;stk;Messgerät / Stromwandler;;;3RB2966-2WH2;Messgeräte, Prüfeinrichtungen;;630A;;;;;;;;;4011209632721
+Siemens 7KT5804 – Zeitzähler, mech.anisch, 230V, 50Hz;SI.7KT5804;Siemens;7KT5804;;;1;stk;Messgerät / Stromwandler;;;7KT5804;Messgeräte, Prüfeinrichtungen;230V;;;;;;;;;;4001869310992
+Siemens 7KT5811 – mech.anischer Impulszähler DC 24V;SI.7KT5811;Siemens;7KT5811;;;1;stk;Messgerät / Stromwandler;;;7KT5811;Messgeräte, Prüfeinrichtungen;24V;;;;;;;;;;4001869311029
+Siemens 7KT5807 – Zeitzähler, mech.anisch, 230V, 60Hz;SI.7KT5807;Siemens;7KT5807;;;1;stk;Messgerät / Stromwandler;;;7KT5807;Messgeräte, Prüfeinrichtungen;230V;;;;;;;;;;4001869311012
+Siemens 7KT5823 – elektronischer Zeitzähler DC 12-150V, 24;SI.7KT5823;Siemens;7KT5823;;;1;stk;Messgerät / Stromwandler;;;7KT5823;Messgeräte, Prüfeinrichtungen;150V;;;;;;;;;;4001869311074
+Siemens 7KT5501 – Zeitzähler 48x 48mm AC 115V 50Hz ohne Bl;SI.7KT5501;Siemens;7KT5501;;;1;stk;Messgerät / Stromwandler;;;7KT5501;Messgeräte, Prüfeinrichtungen;115V;;;;;;;;;;4001869198415
+Siemens 7KT5821 – elektronischer Zeitzähler DC 12-150V, 24;SI.7KT5821;Siemens;7KT5821;;;1;stk;Messgerät / Stromwandler;;;7KT5821;Messgeräte, Prüfeinrichtungen;150V;;;;;;;;;;4001869311050
+Siemens 5SV8700-0KK – Summenstromwandler 20 mm;SI.5SV87000KK;Siemens;5SV87000KK;;;1;stk;Messgerät / Stromwandler;;;5SV8700-0KK;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869397641
+Siemens 5SV8701-0KK – Summenstromwandler 30 mm;SI.5SV87010KK;Siemens;5SV87010KK;;;1;stk;Messgerät / Stromwandler;;;5SV8701-0KK;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869397658
+Siemens 5SV8704-0KK – Summenstromwandler 105 mm;SI.5SV87040KK;Siemens;5SV87040KK;;;1;stk;Messgerät / Stromwandler;;;5SV8704-0KK;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4001869397689
+Siemens 7KG8501-0AA11-0AA0 – SICAM P850 Multifunktionsmessgerät, Basi;SI.7KG85010AA110AA;Siemens;7KG85010AA110AA;;;1;stk;Messgerät / Stromwandler;;;7KG8501-0AA11-0AA0;Messgeräte, Prüfeinrichtungen;;;;;;;;;;;4025515616214
 Socomec 48250080 Modul Impulsausgang + Überwachung DIRIS A20;SOCOMEC.48250080;Socomec;48250080;;Socomec;1;stk;Energiezähler;;;48250080;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596031755325
 Socomec 48250090 Modul Impulsausgänge DIRIS A30/A41/ATyS/ATyS;SOCOMEC.48250090;Socomec;48250090;;Socomec;1;stk;Energiezähler;;;48250090;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596031230273
 Socomec 48250092 Modul RS485 DIRIS A30/A41/ATyS;SOCOMEC.48250092;Socomec;48250092;;Socomec;1;stk;Energiezähler;;;48250092;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596031230297

@@ -1,5 +1,9 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+ABB CP-B 24/20.0 – Puffermodul 24 V / 20 A, Energiespeicher;ABB.1SVR427060R2000;ABB;1SVR427060R2000;;;1;stk;Photovoltaik-Komponente;;;CP-B 24/20.0;Photovoltaik;24 V;20 A;;;;;;;;;4016779782579
+ABB ASKI SWext PV 1xInv – ASKI Anbindung Wechselrichter, Softwaret;ABB.1SDA127118R1;ABB;1SDA127118R1;;;1;stk;Photovoltaik-Komponente;;;ASKI SWext PV 1xInv;Photovoltaik;;;;;;;;;;;8056221286350
+ABB CP-B 24/3.0 – Puffermodul 24 V / 3 A, Energiespeicher;ABB.1SVR427060R0300;ABB;1SVR427060R0300;;;1;stk;Photovoltaik-Komponente;;;CP-B 24/3.0;Photovoltaik;24 V;3 A;;;;;;;;;4016779782562
+ABB CP-B 24/10.0 – Puffermodul 24 V / 10 A, Energiespeicher;ABB.1SVR427060R1000;ABB;1SVR427060R1000;;;1;stk;Photovoltaik-Komponente;;;CP-B 24/10.0;Photovoltaik;24 V;10 A;;;;;;;;;4016779782593
 BYD Battery-Box Premium HVS Batteriemodul 2.56kWh Hochvolt LiFePO4;BYD.12911241-00;BYD;12911241-00;;;1;stk;Batteriemodul;;;HVS 2.56kWh;Photovoltaik;;;;;;;;;;;4062852661569
 BYD Battery-Box Premium HVS 5.1 Hochvolt-Speichersystem 5.12kWh inkl. BCU;BYD.HVS-5.1;BYD;HVS 5.1;;;1;stk;Batteriespeicher;;;HVS 5.1;Photovoltaik;;;;;;;;;;;4250889671501
 BYD Battery-Box Premium HVS 7.7 Hochvolt-Speichersystem 7.68kWh inkl. BCU;BYD.HVS-7.7;BYD;HVS 7.7;;;1;stk;Batteriespeicher;;;HVS 7.7;Photovoltaik;;;;;;;;;;;4250889671495
@@ -9,6 +13,24 @@ BYD Battery-Box Premium HVM Batteriemodul 2.76kWh Hochvolt LiFePO4;BYD.14039384-
 BYD Battery-Box Premium HVM 11.0 Hochvolt-Speichersystem 11.04kWh inkl. BCU;BYD.HVM-11.0;BYD;HVM 11.0;;;1;stk;Batteriespeicher;;;HVM 11.0;Photovoltaik;;;;;;;;;;;4250889671457
 BYD Battery-Box Premium HVM 16.6 Hochvolt-Speichersystem 16.56kWh inkl. BCU;BYD.HVM-16.6;BYD;HVM 16.6;;;1;stk;Batteriespeicher;;;HVM 16.6;Photovoltaik;;;;;;;;;;;4250889671433
 BYD Battery-Box Premium HVM 22.1 Hochvolt-Speichersystem 22.08kWh inkl. BCU;BYD.HVM-22.1;BYD;HVM 22.1;;;1;stk;Batteriespeicher;;;HVM 22.1;Photovoltaik;;;;;;;;;;;4250889671419
+Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 4 Batt;EA.XSTHS3P010CK4BP;Eaton;XSTHS3P010CK4BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101427
+Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 1 Ph 5 kW PV 8;EA.XSTHS1P050P080V;Eaton;XSTHS1P050P080V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101267
+Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 1 Batt;EA.XSTHS1P050CK1BP;Eaton;XSTHS1P050CK1BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101298
+Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 3 Batt;EA.XSTHS1P050CK3BP;Eaton;XSTHS1P050CK3BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101311
+Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 2 Batt;EA.XSTHS1P050CK2BP;Eaton;XSTHS1P050CK2BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101304
+Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 5 Batt;EA.XSTHS1P050CK5BP;Eaton;XSTHS1P050CK5BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101335
+Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 1 Ph 3,6 kW PV;EA.XSTHS1P036P080V;Eaton;XSTHS1P036P080V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101250
+Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 1 Ph 6 kW PV 8;EA.XSTHS1P060P080V;Eaton;XSTHS1P060P080V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101274
+Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 6 Batt;EA.XSTHS3P010CK6BP;Eaton;XSTHS3P010CK6BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101434
+Eaton XST Hybrid Battery B – XST Hybrid Batterie Unterseite Support;EA.XSTHSBPBSV1W;Eaton;XSTHSBPBSV1W;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Battery B;Photovoltaik;;;;;;;;;;;3553340101359
+Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 3 Ph 12 kW PV;EA.XSTHS3P120P200V;Eaton;XSTHS3P120P200V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101403
+Eaton XST Hybrid Batt LFP – XST Hybrid Batt LFP 5,12 kWh H.F.;EA.XSTHSBP051NHV1;Eaton;XSTHSBP051NHV1;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Batt LFP;Photovoltaik;;;;;;;;;;;3553340101281
+Eaton XST Hybrid Battery – XST Hybrid Batterie Haube;EA.XSTHSBPCOV1W;Eaton;XSTHSBPCOV1W;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Battery;Photovoltaik;;;;;;;;;;;3553340101342
+Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 2 Batt;EA.XSTHS3P010CK2BP;Eaton;XSTHS3P010CK2BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101410
+Eaton XST Hybrid Inverter – XST Hybrid Wechselrichter 3 Ph 10 kW PV;EA.XSTHS3P100P200V;Eaton;XSTHS3P100P200V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101380
+Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 4 Batt;EA.XSTHS1P050CK4BP;Eaton;XSTHS1P050CK4BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101328
+Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 8 Batt;EA.XSTHS3P010CK8BP;Eaton;XSTHS3P010CK8BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101441
+Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 3 Ph 8 kW PV 2;EA.XSTHS3P080P200V;Eaton;XSTHS3P080P200V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101397
 Fronius Smart Meter IP 3-phasiger Wandler-Energiezähler LAN/WLAN;FRO.4204110347;Fronius;42,0411,0347;;;1;stk;Smart Meter;;;Smart Meter IP;Photovoltaik;230/400V AC;5A;;;;;;;;;9007947561848
 Fronius Smart Meter TS 65A-3 3-phasiger Direktmess-Energiezähler 65A Modbus RTU;FRO.4204110345;Fronius;42,0411,0345;;;1;stk;Smart Meter;;;Smart Meter TS 65A-3;Photovoltaik;230/400V AC;65A;;;;;;;;;9007947551788
 Fronius Smart Meter TS 5kA-3 3-phasiger Wandler-Energiezähler bis 5000A Modbus RTU;FRO.4204110346;Fronius;42,0411,0346;;;1;stk;Smart Meter;;;Smart Meter TS 5kA-3;Photovoltaik;230/400V AC;5A;;;;;;;;;9007947404213
@@ -32,6 +54,20 @@ Fronius Symo GEN24 8.0 Plus 3-phasiger Hybrid-Wechselrichter 8kW;FRO.4210155;Fro
 Fronius Symo GEN24 9.0 Plus 3-phasiger Hybrid-Wechselrichter 9kW;FRO.4210156;Fronius;4,210,156;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 9.0 Plus;Photovoltaik;400V AC;;;;;;;;;;
 Fronius Symo GEN24 10.0 Plus 3-phasiger Hybrid-Wechselrichter 10kW;FRO.4210157;Fronius;4,210,157;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 10.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330796
 GoodWe GW10K-ET Hybrid-Wechselrichter ET Plus+ 10 kW 3-phasig;GW.GW10K-ET;GoodWe;GW10K-ET;;;1;stk;Hybrid-Wechselrichter;;;GW10K-ET;Photovoltaik;400 V AC;;;;;;;;;;
+Hager XEMA300 – Batterie Erweiterung flow Energiespeiche;HG.XEMA300;Hager;XEMA300;;;1;stk;Photovoltaik-Komponente;;;XEMA300;Photovoltaik;;;;;;;;;;;3250615765529
+Hager XEMA250 – ATS Umschaltbox, Ersatzstrom für flow R3;HG.XEMA250;Hager;XEMA250;;;1;stk;Photovoltaik-Komponente;;;XEMA250;Photovoltaik;;;;;;;;;;;3250610145234
+Hager XEMA400 – R3 Batterie 3kWh;HG.XEMA400;Hager;XEMA400;;;1;stk;Photovoltaik-Komponente;;;XEMA400;Photovoltaik;;;;;;;;;;;3250610145210
+Hager XEMA310 – R3 Kabelsatz 10m;HG.XEMA310;Hager;XEMA310;;;1;stk;Photovoltaik-Komponente;;;XEMA310;Photovoltaik;;;;;;;;;;;3250610145197
+Hager XEM4100 – flow R3 Energiespeichersystem 9 kWh;HG.XEM4100;Hager;XEM4100;;;1;stk;Photovoltaik-Komponente;;;XEM4100;Photovoltaik;;;;;;;;;;;3250610145265
+Hager XEMA330 – R3 Kabelsatz 30m;HG.XEMA330;Hager;XEMA330;;;1;stk;Photovoltaik-Komponente;;;XEMA330;Photovoltaik;;;;;;;;;;;3250610145203
+Hager XEM4200 – flow R3 Energiespeichersystem 12 kWh;HG.XEM4200;Hager;XEM4200;;;1;stk;Photovoltaik-Komponente;;;XEM4200;Photovoltaik;;;;;;;;;;;3250610145272
+Hager XEM4001 – R3 Basisbatterie 6 kWh;HG.XEM4001;Hager;XEM4001;;;1;stk;Photovoltaik-Komponente;;;XEM4001;Photovoltaik;;;;;;;;;;;3250610145241
+Hager XEM1200 – R3 Hybridwechselrichter;HG.XEM1200;Hager;XEM1200;;;1;stk;Photovoltaik-Komponente;;;XEM1200;Photovoltaik;;;;;;;;;;;3250610145180
+Hager XEM4000 – flow R3 Energiespeichersystem 6 kWh;HG.XEM4000;Hager;XEM4000;;;1;stk;Photovoltaik-Komponente;;;XEM4000;Photovoltaik;;;;;;;;;;;3250610145258
+Hager XEMA302 – R3 Kabelsatz vom BMS zum BMS;HG.XEMA302;Hager;XEMA302;;;1;stk;Photovoltaik-Komponente;;;XEMA302;Photovoltaik;;;;;;;;;;;3250610054352
+Hager XEM4002 – R3 Basisbatterie Parallel 6 kWh;HG.XEM4002;Hager;XEM4002;;;1;stk;Photovoltaik-Komponente;;;XEM4002;Photovoltaik;;;;;;;;;;;3250610054376
+Hager XEMA301 – R3 Kabelsatz vom BMS zum Wechselrichter;HG.XEMA301;Hager;XEMA301;;;1;stk;Photovoltaik-Komponente;;;XEMA301;Photovoltaik;;;;;;;;;;;3250610054345
+Hager XEMA120 – R3 Zubehörpaket Ersatz;HG.XEMA120;Hager;XEMA120;;;1;stk;Photovoltaik-Komponente;;;XEMA120;Photovoltaik;;;;;;;;;;;3250610054369
 Huawei Smart Power Sensor DTSU666-H 3-phasiger Energiezähler 100A mit Klappwandlern RS485;HUA.DTSU666-H-100A;Huawei;20022249;;;1;stk;Smart Meter;;;DTSU666-H 100A;Photovoltaik;230/400V AC;100A;;;;;;;;;4251297396086
 Huawei Smart Power Sensor DTSU666-H 250A 3-phasiger Energiezähler 250A/50mA mit Klappwandlern RS485;HUA.DTSU666-H-250A;Huawei;DTSU666-H 250A;;;1;stk;Smart Meter;;;DTSU666-H 250A;Photovoltaik;230/400V AC;250A;;;;;;;;;
 Huawei Smart Power Sensor DDSU666-H 1-phasiger Energiezähler 100A mit Klappwandler RS485;HUA.DDSU666-H;Huawei;20022248;;;1;stk;Smart Meter;;;DDSU666-H;Photovoltaik;230V AC;100A;;;;;;;;;4059915068427
@@ -62,6 +98,8 @@ my-PV WiFi Meter 3-Phasen Energiezähler inkl. 3x Klappstromwandler 75 A WLAN;MY
 my-PV Temperatursensor für AC-THOR / AC-THOR 9s;MYPV.20-0151;my-PV GmbH;20-0151;;;1;stk;Temperatursensor;Zubehör Temperaturfühler für AC-THOR / AC-THOR 9s;;20-0151;Photovoltaik;;;;;;;;;;;
 my-PV Einschraubheizkörper 3 kW 1,5 Zoll für AC-THOR;MYPV.20-0500;my-PV GmbH;20-0500;;;1;stk;Heizelement;Einschraubheizkörper 3 kW, 1,5 Zoll Gewinde;;20-0500;Photovoltaik;230 V AC;;;;;;;;;;
 my-PV Einschraubheizkörper 9 kW 3-phasig für AC-THOR 9s;MYPV.20-0600;my-PV GmbH;20-0600;;;1;stk;Heizelement;Einschraubheizkörper 9 kW, 3-phasig;;20-0600;Photovoltaik;400 V AC;;;;;;;;;;
+Phoenix Contact UPS-CAP/24DC/10A/10K – Stromversorgungen, Energiespeicher;PHX.2320377;Phoenix Contact;2320377;;;1;stk;Photovoltaik-Komponente;;;UPS-CAP/24DC/10A/10K;Photovoltaik;;;;;;;;;;;4046356599047
+Phoenix Contact UPS-CAP/24DC/20A/20K – Stromversorgungen, Energiespeicher;PHX.2320380;Phoenix Contact;2320380;;;1;stk;Photovoltaik-Komponente;;;UPS-CAP/24DC/20A/20K;Photovoltaik;;;;;;;;;;;4046356599030
 SMA Sunny Home Manager 2.0 3-phasiger Energiemanager & Energiezähler 63A Ethernet;SMA.HM-20;SMA;HM-20;;;1;stk;Energiemanager;;;HM-20;Photovoltaik;230/400V AC;63A;;;;;;;;;0712971135390
 SMA Energy Meter 3-phasiger bidirektionaler Energiezähler 63A Speedwire/Ethernet;SMA.EMETER-20;SMA;EMETER-20;;;1;stk;Smart Meter;;;EMETER-20;Photovoltaik;230/400V AC;63A;;;;;;;;;0712971128484
 SMA Sunny Tripower Smart Energy 5.0 3-phasiger Hybrid-Wechselrichter 5kW;SMA.STP5.0-3SE-40;SMA;STP5.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP5.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420451
