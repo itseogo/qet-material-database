@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,968 items, English default):**
+> **Direct download – complete database (all 8,990 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -25,7 +25,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Both manifests provide the full **Manufacturers** tab (147 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+Both manifests provide the full **Manufacturers** tab (148 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -119,10 +119,11 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **STEGO** | [`STEGO_all.csv`](data-english/Sensors_Switches_Pushbuttons/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 NC, KTS 011 NO, ZR 011 twin thermostat, ETF 012 electronic hygrotherm) |
 | **Turck** | [`Turck_all.csv`](data-english/Sensors_Switches_Pushbuttons/Turck/Turck_all.csv) | `Induktive_Sensoren_BI` (23: BI2/BI5 inductive proximity sensors M12/M18) |
 
-#### `data-english/Plugs/` (220 items)
+#### `data-english/Plugs/` (231 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Bals** | [`Bals_all.csv`](data-english/Plugs/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A screw & QUICK-CONNECT) |
+| **CobiNet GmbH** | [`CobiNet_all.csv`](data-english/Plugs/CobiNet/CobiNet_all.csv) | `CobiDat_RJ45_Keystone_Patchpanel` (11: CobiDat KS Cat.6/6A RJ45 keystone modules & CobiDat LS 19" 1U 24-port patch panels) |
 | **GEWISS** | [`GEWISS_all.csv`](data-english/Plugs/GEWISS/GEWISS_all.csv) | `CEE_Stecker_Kupplungen_Steckdosen` (31: IEC 309 CEE plugs, couplers, wall & panel-mount sockets, appliance inlets 16–125 A IP44/IP67) |
 | **HARTING** | [`HARTING_all.csv`](data-english/Plugs/HARTING/HARTING_all.csv) | `Han_Industriesteckverbinder` (Han 3A–24B inserts 3+PE–24+PE, screw & crimp, bulkhead & hood housings, IP65/IP67) |
 | **Mennekes** | [`Mennekes_all.csv`](data-english/Plugs/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra screw / SafeCONTACT) |
@@ -184,11 +185,12 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **TechniSat Digital GmbH** | [`TechniSat_all.csv`](data-english/Cables/TechniSat/TechniSat_all.csv) | `CoaxSat_Koaxialkabel` (2: CoaxSat 120-4.6 Class A+ 120 dB coaxial cable & F-Quick jumper) |
 | **Balluff** | [`Balluff_all.csv`](data-english/Cables/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC M12/M8 sensor/actuator cordsets: socket straight & 90° angled, open end, M12–M12 & M12–M8 double-ended, 0.6–5 m, 4 A) |
 
-#### `data-english/Terminals/` (1,553 items)
+#### `data-english/Terminals/` (1,564 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-english/Terminals/ABB/ABB_all.csv) | `Hauptleitungsabzweigklemmen_ZHK_ZKH` (Striebel & John ZKH5 25/16 mm² & ZHK355 35/25 mm² 5-pole main line branch terminals) |
 | **ABN** | [`ABN_all.csv`](data-english/Terminals/ABN/ABN_all.csv) | `Hauptleitungsabzweigklemmen_XHKB` (XHKB1254 1-pole grey/blue/PE & XHKB5254/5354 5-pole 25/35 mm² main line branch terminals) |
+| **CobiNet GmbH** | [`CobiNet_all.csv`](data-english/Terminals/CobiNet/CobiNet_all.csv) | `LSA_Leisten_und_Verteilergehaeuse` (11: LSA Series 2/10 disconnect & connection strips & VKA1/VKA4 distribution boxes) |
 | **Hager** | [`Hager_all.csv`](data-english/Terminals/Hager/Hager_all.csv) | `Hauptleitungsabzweigklemmen_KH_KJ` (KH25C 5-pole 80 A main line branch terminal & KJ01A–D distribution blocks 80–160 A) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-english/Terminals/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grey/blue/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX), `PTFIX_Verteilerbloecke` (PTFIX 6X10/S, 6/6X2,5, 12X2,5, 18X2,5 & PTFIX-NS35 adapter) |
 | **Pollmann** | [`Pollmann_all.csv`](data-english/Terminals/Pollmann/Pollmann_all.csv) | `HLAK_Hauptleitungsabzweigklemmen` (HLAK 25-1/2 M2 1-pole grey/blue/green & HLAK 25/35-4/8-S 4-pole main line branch terminals), `Potentialausgleich_und_Sammelschienenklemmen` (6: POT 16/25 & POT 25/V equipotential bonding bars, SK35/SK120 busbar clamps & EB earthing pipe clamps) |
@@ -429,7 +431,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.968 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.990 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -445,7 +447,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 147 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 148 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -562,10 +564,11 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/SPS/Weidmueller/Weidmueller_all.csv) | `u-control_u-remote_UR20` (26 Artikel: UC20-WL2000-AC, UR20 Feldbuskoppler PROFINET/CANopen/EtherCAT/EtherNet/IP/Modbus TCP/PROFIBUS DP, DI/DO/DIO/AI/AO/RTD/TC, FSoE Safe-DI, IO-Link, Energie-/Schrittmotormodule & UR20-PF-I/16AUX-FE/ES) |
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-german/SPS/Xylem_Flygt/Xylem_Flygt_all.csv) | `Gateways_FPG_CCD_MAS801` (7: FPG 411/412/414 Concertor FU-Gateways, CCD 301 Gateway/Modem, MAS 801 CU/BU/PEM Überwachungsmodule) |
 
-#### `data-german/Stecker/` (220 Artikel)
+#### `data-german/Stecker/` (231 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Bals** | [`Bals_all.csv`](data-german/Stecker/Bals/Bals_all.csv) | `SCHUKO_CEE_QuickConnect` (230 V SCHUKO, CEE 400 V 16–125 A Schraub & QUICK-CONNECT) |
+| **CobiNet GmbH** | [`CobiNet_all.csv`](data-german/Stecker/CobiNet/CobiNet_all.csv) | `CobiDat_RJ45_Keystone_Patchpanel` (11: CobiDat KS Cat.6/6A RJ45 Keystone-Module & CobiDat LS 19" 1HE 24-Port Patchpanel) |
 | **GEWISS** | [`GEWISS_all.csv`](data-german/Stecker/GEWISS/GEWISS_all.csv) | `CEE_Stecker_Kupplungen_Steckdosen` (31: IEC 309 CEE-Stecker, Kupplungen, Wand-/Anbausteckdosen & Wandgerätestecker 16–125 A IP44/IP67) |
 | **HARTING** | [`HARTING_all.csv`](data-german/Stecker/HARTING/HARTING_all.csv) | `Han_Industriesteckverbinder` (Han 3A–24B Stift-/Buchseneinsätze 3+PE–24+PE, Schraub & Crimp, Anbau- & Tüllengehäuse, IP65/IP67) |
 | **Mennekes** | [`Mennekes_all.csv`](data-german/Stecker/Mennekes/Mennekes_all.csv) | `SCHUKO_CEE_PowerTOP_Xtra` (230 V SCHUKO IP44, CEE 400 V 16–125 A AM-TOP & PowerTOP Xtra Schraub / SafeCONTACT) |
@@ -627,11 +630,12 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **TechniSat Digital GmbH** | [`TechniSat_all.csv`](data-german/Kabel/TechniSat/TechniSat_all.csv) | `CoaxSat_Koaxialkabel` (2: CoaxSat 120-4.6 Klasse A+ 120 dB Koaxialkabel & F-Quick-Patchkabel) |
 | **Balluff** | [`Balluff_all.csv`](data-german/Kabel/Balluff/Balluff_all.csv) | `M12_Sensor_Aktor_Leitungen` (BCC Sensor-/Aktor-Leitungen M12/M8: Buchse gerade & gewinkelt 90 Grad, offenes Ende, M12–M12 & M12–M8 beidseitig, 0,6–5 m, 4 A) |
 
-#### `data-german/Klemmen/` (1.553 Artikel)
+#### `data-german/Klemmen/` (1.564 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **ABB** | [`ABB_all.csv`](data-german/Klemmen/ABB/ABB_all.csv) | `Hauptleitungsabzweigklemmen_ZHK_ZKH` (Striebel & John ZKH5 25/16 mm² & ZHK355 35/25 mm² 5-polige Hauptleitungsabzweigklemmen) |
 | **ABN** | [`ABN_all.csv`](data-german/Klemmen/ABN/ABN_all.csv) | `Hauptleitungsabzweigklemmen_XHKB` (XHKB1254 1-polig grau/blau/PE & XHKB5254/5354 5-polige Hauptleitungsabzweigklemmen 25/35 mm²) |
+| **CobiNet GmbH** | [`CobiNet_all.csv`](data-german/Klemmen/CobiNet/CobiNet_all.csv) | `LSA_Leisten_und_Verteilergehaeuse` (11: LSA Baureihe 2/10 Trenn- & Anschlussleisten sowie VKA1/VKA4 Verteilergehäuse) |
 | **Hager** | [`Hager_all.csv`](data-german/Klemmen/Hager/Hager_all.csv) | `Hauptleitungsabzweigklemmen_KH_KJ` (KH25C 5-polige Hauptleitungsabzweigklemme 80 A & KJ01A–D Verteilerblöcke 80–160 A) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/Klemmen/Phoenix_Contact/Phoenix_Contact_all.csv) | `PT_Durchgangsklemmen` (PT 1,5/S–16 N, grau/blau/PE), `PTI_Installationsetagenklemmen` (PTI 2,5/4), `PT_Mehrstockklemmen` (PTTB 2,5 / PT 2,5-3L), `PT_Trennklemmen` (PT-MT/TG), `PT_Sicherungsklemmen` (PT 4-HESI/FSI), `PT_Zubehoer` (D-PT/D-ST, FBS, CLIPFIX), `PTFIX_Verteilerbloecke` (PTFIX 6X10/S, 6/6X2,5, 12X2,5, 18X2,5 & PTFIX-NS35 Adapter) |
 | **Pollmann** | [`Pollmann_all.csv`](data-german/Klemmen/Pollmann/Pollmann_all.csv) | `HLAK_Hauptleitungsabzweigklemmen` (HLAK 25-1/2 M2 1-polig grau/blau/grün & HLAK 25/35-4/8-S 4-polige Hauptleitungsabzweigklemmen), `Potentialausgleich_und_Sammelschienenklemmen` (6: POT 16/25 & POT 25/V Potentialausgleichsschienen, SK35/SK120 Sammelschienenklemmen & EB Erdungsbandschellen) |

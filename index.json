@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:35:45Z",
-  "commit": "a68c61a",
+  "database_updated": "2026-12-26T16:39:30Z",
+  "commit": "fe93fd0",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "09aa512837b25e48b9e6e67ad0c20cffc3ee84d1dec8cab4de59073a5cbe656e",
+  "all_sha256": "de343b2a616bc2d75cb13253f410e6d0856e384a1c1dd1373d56d0e59684ac20",
   "manufacturers": [
     {
       "id": "abb",
@@ -147,6 +147,14 @@
       "items": 3,
       "updated": "2026-12-23T22:37:11Z",
       "sha256": "033e7d54de45de3e0192f2df848d386e6aafd8ff153ea92bc52770e4a7583f02"
+    },
+    {
+      "id": "cobinet_gmbh",
+      "name": "CobiNet GmbH",
+      "file": "manufacturers/cobinet_gmbh.csv",
+      "items": 22,
+      "updated": "2026-12-26T16:39:30Z",
+      "sha256": "056a9f0f757ead370d4c16e240ba7d63b2b616f4ade66aca2839ab330e5b3b00"
     },
     {
       "id": "corning",
@@ -409,7 +417,7 @@
       "name": "Hager",
       "file": "manufacturers/hager.csv",
       "items": 211,
-      "updated": "2026-12-26T04:08:01Z",
+      "updated": "2026-12-26T16:37:31Z",
       "sha256": "b520003ec891049b0526792a963be07f120604f99f551557e569c8633dafaf92"
     },
     {
