@@ -1,23 +1,23 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Rittal SK 3105.310 Schaltschrankheizung PTC 10W ohne Lüfter 110-240V AC;RIT.3105310;Rittal;3105.310;;;1;stk;Schrankheizung;;;SK 3105.310;Heizung;230V AC;;;;;;;;;;4028177638617
-Rittal SK 3105.320 Schaltschrankheizung PTC 20W ohne Lüfter 110-240V AC;RIT.3105320;Rittal;3105.320;;;1;stk;Schrankheizung;;;SK 3105.320;Heizung;230V AC;;;;;;;;;;4028177638624
-Rittal SK 3105.330 Schaltschrankheizung PTC 30W ohne Lüfter 110-240V AC;RIT.3105330;Rittal;3105.330;;;1;stk;Schrankheizung;;;SK 3105.330;Heizung;230V AC;;;;;;;;;;4028177638631
-Rittal SK 3105.340 Schaltschrankheizung PTC 50W ohne Lüfter 110-240V AC;RIT.3105340;Rittal;3105.340;;;1;stk;Schrankheizung;;;SK 3105.340;Heizung;230V AC;;;;;;;;;;4028177638648
-Rittal SK 3105.350 Schaltschrankheizung PTC 75W ohne Lüfter 110-240V AC;RIT.3105350;Rittal;3105.350;;;1;stk;Schrankheizung;;;SK 3105.350;Heizung;230V AC;;;;;;;;;;4028177638655
-Rittal SK 3105.360 Schaltschrankheizung PTC 100W ohne Lüfter 110-240V AC;RIT.3105360;Rittal;3105.360;;;1;stk;Schrankheizung;;;SK 3105.360;Heizung;230V AC;;;;;;;;;;4028177638662
-Rittal SK 3105.370 Schaltschrankheizung PTC 150W ohne Lüfter 110-240V AC;RIT.3105370;Rittal;3105.370;;;1;stk;Schrankheizung;;;SK 3105.370;Heizung;230V AC;;;;;;;;;;4028177638679
-Rittal SK 3105.380 Schaltschrankheizung PTC 250W mit Lüfter 230V AC;RIT.3105380;Rittal;3105.380;;;1;stk;Schrankheizung;;;SK 3105.380;Heizung;230V AC;;;;;;;;;;4028177662865
-Rittal SK 3105.390 Schaltschrankheizung PTC 400W mit Lüfter 230V AC;RIT.3105390;Rittal;3105.390;;;1;stk;Schrankheizung;;;SK 3105.390;Heizung;230V AC;;;;;;;;;;4028177662872
-Rittal SK 3105.400 Schaltschrankheizung PTC 800W mit Lüfter 230V AC;RIT.3105400;Rittal;3105.400;;;1;stk;Schrankheizung;;;SK 3105.400;Heizung;230V AC;;;;;;;;;;4028177662889
-Rittal SZ 2411.601 Kabelverschraubung M12x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 3,0-6,5mm);RIT.2411601;Rittal;2411.601;;;1;stk;Kabelverschraubung;Ø 3,0-6,5mm;;SZ 2411.601;Kabeleinführung;;;;;;;;;;;4028177810013
-Rittal SZ 2411.611 Kabelverschraubung M16x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 5,0-10,0mm);RIT.2411611;Rittal;2411.611;;;1;stk;Kabelverschraubung;Ø 5,0-10,0mm;;SZ 2411.611;Kabeleinführung;;;;;;;;;;;4028177810006
-Rittal SZ 2411.621 Kabelverschraubung M20x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 6,0-12,0mm);RIT.2411621;Rittal;2411.621;;;1;stk;Kabelverschraubung;Ø 6,0-12,0mm;;SZ 2411.621;Kabeleinführung;;;;;;;;;;;4028177809987
-Rittal SZ 2411.631 Kabelverschraubung M25x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 10,0-17,0mm);RIT.2411631;Rittal;2411.631;;;1;stk;Kabelverschraubung;Ø 10,0-17,0mm;;SZ 2411.631;Kabeleinführung;;;;;;;;;;;4028177820753
-Rittal SZ 2411.641 Kabelverschraubung M32x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 15,0-21,0mm);RIT.2411641;Rittal;2411.641;;;1;stk;Kabelverschraubung;Ø 15,0-21,0mm;;SZ 2411.641;Kabeleinführung;;;;;;;;;;;4028177809963
-Rittal SZ 2411.651 Kabelverschraubung M40x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 19,0-28,0mm);RIT.2411651;Rittal;2411.651;;;1;stk;Kabelverschraubung;Ø 19,0-28,0mm;;SZ 2411.651;Kabeleinführung;;;;;;;;;;;4028177809956
-Rittal SZ 2411.661 Kabelverschraubung M50x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 30,0-38,0mm);RIT.2411661;Rittal;2411.661;;;1;stk;Kabelverschraubung;Ø 30,0-38,0mm;;SZ 2411.661;Kabeleinführung;;;;;;;;;;;4028177809949
-Rittal SZ 2411.671 Kabelverschraubung M63x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 34,0-44,0mm);RIT.2411671;Rittal;2411.671;;;1;stk;Kabelverschraubung;Ø 34,0-44,0mm;;SZ 2411.671;Kabeleinführung;;;;;;;;;;;4028177809932
+Rittal SK 3105.310 Schaltschrankheizung PTC 10W ohne Lüfter 110-240V AC;RIT.3105310;Rittal;3105.310;;;1;stk;Schrankheizung;;;SK 3105.310;Heizung;230V AC;;;;45;120;46;;;;4028177638617
+Rittal SK 3105.320 Schaltschrankheizung PTC 20W ohne Lüfter 110-240V AC;RIT.3105320;Rittal;3105.320;;;1;stk;Schrankheizung;;;SK 3105.320;Heizung;230V AC;;;;45;120;46;;;;4028177638624
+Rittal SK 3105.330 Schaltschrankheizung PTC 30W ohne Lüfter 110-240V AC;RIT.3105330;Rittal;3105.330;;;1;stk;Schrankheizung;;;SK 3105.330;Heizung;230V AC;;;;64;155;56;;;;4028177638631
+Rittal SK 3105.340 Schaltschrankheizung PTC 50W ohne Lüfter 110-240V AC;RIT.3105340;Rittal;3105.340;;;1;stk;Schrankheizung;;;SK 3105.340;Heizung;230V AC;;;;64;155;56;;;;4028177638648
+Rittal SK 3105.350 Schaltschrankheizung PTC 75W ohne Lüfter 110-240V AC;RIT.3105350;Rittal;3105.350;;;1;stk;Schrankheizung;;;SK 3105.350;Heizung;230V AC;;;;64;230;56;;;;4028177638655
+Rittal SK 3105.360 Schaltschrankheizung PTC 100W ohne Lüfter 110-240V AC;RIT.3105360;Rittal;3105.360;;;1;stk;Schrankheizung;;;SK 3105.360;Heizung;230V AC;;;;90;165;75;;;;4028177638662
+Rittal SK 3105.370 Schaltschrankheizung PTC 150W ohne Lüfter 110-240V AC;RIT.3105370;Rittal;3105.370;;;1;stk;Schrankheizung;;;SK 3105.370;Heizung;230V AC;;;;90;180;75;;;;4028177638679
+Rittal SK 3105.380 Schaltschrankheizung PTC 250W mit Lüfter 230V AC;RIT.3105380;Rittal;3105.380;;;1;stk;Schrankheizung;;;SK 3105.380;Heizung;230V AC;;;;103;200;103;;;;4028177662865
+Rittal SK 3105.390 Schaltschrankheizung PTC 400W mit Lüfter 230V AC;RIT.3105390;Rittal;3105.390;;;1;stk;Schrankheizung;;;SK 3105.390;Heizung;230V AC;;;;103;200;103;;;;4028177662872
+Rittal SK 3105.400 Schaltschrankheizung PTC 800W mit Lüfter 230V AC;RIT.3105400;Rittal;3105.400;;;1;stk;Schrankheizung;;;SK 3105.400;Heizung;230V AC;;;;103;200;103;;;;4028177662889
+Rittal SZ 2411.601 Kabelverschraubung M12x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 3,0-6,5mm);RIT.2411601;Rittal;2411.601;;;1;stk;Kabelverschraubung;Ø 3,0-6,5mm;;SZ 2411.601;Kabeleinführung;;;;;;22;;;;;4028177810013
+Rittal SZ 2411.611 Kabelverschraubung M16x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 5,0-10,0mm);RIT.2411611;Rittal;2411.611;;;1;stk;Kabelverschraubung;Ø 5,0-10,0mm;;SZ 2411.611;Kabeleinführung;;;;;;30;;;;;4028177810006
+Rittal SZ 2411.621 Kabelverschraubung M20x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 6,0-12,0mm);RIT.2411621;Rittal;2411.621;;;1;stk;Kabelverschraubung;Ø 6,0-12,0mm;;SZ 2411.621;Kabeleinführung;;;;;;28;;;;;4028177809987
+Rittal SZ 2411.631 Kabelverschraubung M25x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 10,0-17,0mm);RIT.2411631;Rittal;2411.631;;;1;stk;Kabelverschraubung;Ø 10,0-17,0mm;;SZ 2411.631;Kabeleinführung;;;;;;35,5;;;;;4028177820753
+Rittal SZ 2411.641 Kabelverschraubung M32x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 15,0-21,0mm);RIT.2411641;Rittal;2411.641;;;1;stk;Kabelverschraubung;Ø 15,0-21,0mm;;SZ 2411.641;Kabeleinführung;;;;;;42;;;;;4028177809963
+Rittal SZ 2411.651 Kabelverschraubung M40x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 19,0-28,0mm);RIT.2411651;Rittal;2411.651;;;1;stk;Kabelverschraubung;Ø 19,0-28,0mm;;SZ 2411.651;Kabeleinführung;;;;;;47,5;;;;;4028177809956
+Rittal SZ 2411.661 Kabelverschraubung M50x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 30,0-38,0mm);RIT.2411661;Rittal;2411.661;;;1;stk;Kabelverschraubung;Ø 30,0-38,0mm;;SZ 2411.661;Kabeleinführung;;;;;;53,5;;;;;4028177809949
+Rittal SZ 2411.671 Kabelverschraubung M63x1,5 Polyamid lichtgrau inkl. Gegenmutter IP68 (Ø 34,0-44,0mm);RIT.2411671;Rittal;2411.671;;;1;stk;Kabelverschraubung;Ø 34,0-44,0mm;;SZ 2411.671;Kabeleinführung;;;;;;53;;;;;4028177809932
 Rittal 3450.500 Leiteranschlussklemmen für Rundleiter 1-4 mm² (für E-Cu 5 mm);RIT.3450.500;Rittal;3450.500;;;1;stk;Leiteranschlussklemme;RiLine60 Sammelschienensystem;;SV 3450.500;Klemmen;;;;;;;;;;;4028177042674
 Rittal 3450.505 Leiteranschlussklemme (push-in) für Rundleiter 0,5-4 mm², Schienenstärke 5 mm;RIT.3450.505;Rittal;3450.505;;;1;stk;Leiteranschlussklemme;RiLine60 Sammelschienensystem;;SV 3450.505;Klemmen;;30 A;;;;;;;;;4028177813960
 Rittal 3451.500 Leiteranschlussklemmen für Rundleiter 2,5-16 mm²/lam. Kupfer (für E-Cu 5 mm);RIT.3451.500;Rittal;3451.500;;;1;stk;Leiteranschlussklemme;RiLine60 Sammelschienensystem;;SV 3451.500;Klemmen;;;;;;;;;;;4028177042681
@@ -39,10 +39,10 @@ Rittal 3560.000 Plattenklemmen für 50 mm Schienenbreite, Klemmraum: 34x10 mm;RI
 Rittal 3561.000 Plattenklemmen für 60 mm Schienenbreite, Klemmraum: 34x10 mm;RIT.3561.000;Rittal;3561.000;;;1;stk;Plattenklemme;RiLine60 Sammelschienensystem;;SV 3561.000;Klemmen;;;;;;;;;;;4028177044371
 Rittal 3562.000 Plattenklemmen für 50 mm Schienenbreite, Klemmraum: 54x10 mm;RIT.3562.000;Rittal;3562.000;;;1;stk;Plattenklemme;RiLine60 Sammelschienensystem;;SV 3562.000;Klemmen;;;;;;;;;;;4028177044395
 Rittal 3563.000 Plattenklemmen für 60 mm Schienenbreite, Klemmraum: 54x10 mm;RIT.3563.000;Rittal;3563.000;;;1;stk;Plattenklemme;RiLine60 Sammelschienensystem;;SV 3563.000;Klemmen;;;;;;;;;;;4028177044418
-Rittal 3052.000 Sammelschienenhalter 3-polig, 185 mm Mittenabstand, für E-Cu 50-80x10 mm;RIT.3052.000;Rittal;3052.000;;;1;stk;Sammelschienenhalter;;;SV 3052.000;Klemmen;;;;;;;;;;;4028177035751
+Rittal 3052.000 Sammelschienenhalter 3-polig, 185 mm Mittenabstand, für E-Cu 50-80x10 mm;RIT.3052.000;Rittal;3052.000;;;1;stk;Sammelschienenhalter;;;SV 3052.000;Klemmen;;;;;24;515;51;;;;4028177035751
 Rittal 3085.000 Sammelschienen-Abdeckprofil für E-Cu 40x10 bis 60x10 mm, L=1000 mm;RIT.3085.000;Rittal;3085.000;;;1;stk;Abdeckprofil;;;SV 3085.000;Klemmen;;;;;;;;;;;4028177036239
 Rittal 3092.000 Sammelschienen-Abdeckprofil für E-Cu 12x5 bis 30x10 mm, L=1000 mm;RIT.3092.000;Rittal;3092.000;;;1;stk;Abdeckprofil;;;SV 3092.000;Klemmen;;;;;;;;;;;4028177036383
-Rittal 3439.010 Anschlussadapter 600A, 3-polig, Leitungsabgang oben/unten (60 mm);RIT.3439.010;Rittal;3439.010;;;1;stk;Anschlussadapter;;;SV 3439.010;Klemmen;;600 A;;;;;;;;;4028177236295
+Rittal 3439.010 Anschlussadapter 600A, 3-polig, Leitungsabgang oben/unten (60 mm);RIT.3439.010;Rittal;3439.010;;;1;stk;Anschlussadapter;;;SV 3439.010;Klemmen;;600 A;;;180;247;;;;;4028177236295
 Rittal 3526.000 PLS Spezial-Sammelschiene E-Cu (PLS800), L=1095 mm, 5 mm Schienenstärke;RIT.3526.000;Rittal;3526.000;;;1;stk;Sammelschiene;;;SV 3526.000;Klemmen;;800 A;;;1200;40;;;;;4028177043725
 Rittal 3580.000 Sammelschiene E-Cu 12x5 mm, L=2400 mm;RIT.3580.000;Rittal;3580.000;;;1;stk;Sammelschiene;;;SV 3580.000;Klemmen;;204 A;;;12;5;;;;;4028177044746
 Rittal 3582.000 Sammelschiene E-Cu 20x5 mm, L=2400 mm;RIT.3582.000;Rittal;3582.000;;;1;stk;Sammelschiene;;;SV 3582.000;Klemmen;;274 A;;;20;5;;;;;4028177044784
@@ -77,37 +77,37 @@ Rittal 9341.140 Bodenwannen-Zwischenstück L=100 mm (PLS800);RIT.9341.140;Rittal
 Rittal 9342.000 Sammelschienenhalter PLS1600, 3-polig, 60 mm Mittenabstand;RIT.9342.000;Rittal;9342.000;;;1;stk;Sammelschienenhalter;;;SV 9342.000;Klemmen;;;;;;;;;;;4028177503502
 Rittal 9342.130 Bodenwanne L=1100 mm (PLS1600, 3-polig);RIT.9342.130;Rittal;9342.130;;;1;stk;Bodenwanne;;;SV 9342.130;Klemmen;;;;;;;;;;;4028177503557
 Rittal 9342.140 Bodenwannen-Zwischenstück L=100 mm (PLS1600);RIT.9342.140;Rittal;9342.140;;;1;stk;Bodenwanne;;;SV 9342.140;Klemmen;;;;;;;;;;;4028177503564
-Rittal 9342.210 Anschlussadapter 63A, 3-polig, Leitungsabgang unten (60 mm);RIT.9342.210;Rittal;9342.210;;;1;stk;Anschlussadapter;;;SV 9342.210;Klemmen;;63 A;;;;;;;;;4028177503601
-Rittal 9342.220 Anschlussadapter 125A, 3-polig, Leitungsabgang oben/unten (60 mm);RIT.9342.220;Rittal;9342.220;;;1;stk;Anschlussadapter;;;SV 9342.220;Klemmen;;125 A;;;;;;;;;4028177503618
-Rittal 9342.240 Anschlussadapter 125A, 3-polig, Leitungsabgang unten (60 mm);RIT.9342.240;Rittal;9342.240;;;1;stk;Anschlussadapter;;;SV 9342.240;Klemmen;;125 A;;;;;;;;;4028177522947
-Rittal 9342.250 Anschlussadapter 250A, 3-polig, Leitungsabgang oben/unten (60 mm);RIT.9342.250;Rittal;9342.250;;;1;stk;Anschlussadapter;;;SV 9342.250;Klemmen;;250 A;;;;;;;;;4028177503632
-Rittal 9342.270 Anschlussadapter 250A, 3-polig, Leitungsabgang unten (60 mm);RIT.9342.270;Rittal;9342.270;;;1;stk;Anschlussadapter;;;SV 9342.270;Klemmen;;250 A;;;;;;;;;4028177503656
-Rittal 9342.280 Anschlussadapter 800A, 3-polig, Leitungsabgang oben/unten (60 mm);RIT.9342.280;Rittal;9342.280;;;1;stk;Anschlussadapter;;;SV 9342.280;Klemmen;;800 A;;;;;;;;;4028177503663
-Rittal 9342.300 Anschlussadapter 800A, 3-polig, Leitungsabgang unten (60 mm);RIT.9342.300;Rittal;9342.300;;;1;stk;Anschlussadapter;;;SV 9342.300;Klemmen;;800 A;;;;;;;;;4028177503687
-Rittal 9342.310 Anschlussadapter 800A (3x1-polig), Leitungsabgang oben/unten (60 mm);RIT.9342.310;Rittal;9342.310;;;1;stk;Anschlussadapter;;;SV 9342.310;Klemmen;;800 A;;;;;;;;;4028177525672
-Rittal 9342.410 CB Geräteadapter 100A, 3-polig, Leitungsabgang unten (60 mm);RIT.9342.410;Rittal;9342.410;;;1;stk;Geräteadapter;;;SV 9342.410;Klemmen;;100 A;;;;;;;;;4028177503762
-Rittal 9345.610 CB-Geräteadapter 250A, 3-polig, Leitungsabgang unten (60 mm);RIT.9345.610;Rittal;9345.610;;;1;stk;Geräteadapter;;;SV 9345.610;Klemmen;;250 A;;;;;;;;;4028177679986
+Rittal 9342.210 Anschlussadapter 63A, 3-polig, Leitungsabgang unten (60 mm);RIT.9342.210;Rittal;9342.210;;;1;stk;Anschlussadapter;;;SV 9342.210;Klemmen;;63 A;;;20;215;;;;;4028177503601
+Rittal 9342.220 Anschlussadapter 125A, 3-polig, Leitungsabgang oben/unten (60 mm);RIT.9342.220;Rittal;9342.220;;;1;stk;Anschlussadapter;;;SV 9342.220;Klemmen;;125 A;;;55;210;;;;;4028177503618
+Rittal 9342.240 Anschlussadapter 125A, 3-polig, Leitungsabgang unten (60 mm);RIT.9342.240;Rittal;9342.240;;;1;stk;Anschlussadapter;;;SV 9342.240;Klemmen;;125 A;;;55;210;;;;;4028177522947
+Rittal 9342.250 Anschlussadapter 250A, 3-polig, Leitungsabgang oben/unten (60 mm);RIT.9342.250;Rittal;9342.250;;;1;stk;Anschlussadapter;;;SV 9342.250;Klemmen;;250 A;;;90;210;;;;;4028177503632
+Rittal 9342.270 Anschlussadapter 250A, 3-polig, Leitungsabgang unten (60 mm);RIT.9342.270;Rittal;9342.270;;;1;stk;Anschlussadapter;;;SV 9342.270;Klemmen;;250 A;;;90;210;;;;;4028177503656
+Rittal 9342.280 Anschlussadapter 800A, 3-polig, Leitungsabgang oben/unten (60 mm);RIT.9342.280;Rittal;9342.280;;;1;stk;Anschlussadapter;;;SV 9342.280;Klemmen;;800 A;;;129;246;;;;;4028177503663
+Rittal 9342.300 Anschlussadapter 800A, 3-polig, Leitungsabgang unten (60 mm);RIT.9342.300;Rittal;9342.300;;;1;stk;Anschlussadapter;;;SV 9342.300;Klemmen;;800 A;;;129;246;;;;;4028177503687
+Rittal 9342.310 Anschlussadapter 800A (3x1-polig), Leitungsabgang oben/unten (60 mm);RIT.9342.310;Rittal;9342.310;;;1;stk;Anschlussadapter;;;SV 9342.310;Klemmen;;800 A;;;150;210;;;;;4028177525672
+Rittal 9342.410 CB Geräteadapter 100A, 3-polig, Leitungsabgang unten (60 mm);RIT.9342.410;Rittal;9342.410;;;1;stk;Geräteadapter;;;SV 9342.410;Klemmen;;100 A;;;72;210;;;;;4028177503762
+Rittal 9345.610 CB-Geräteadapter 250A, 3-polig, Leitungsabgang unten (60 mm);RIT.9345.610;Rittal;9345.610;;;1;stk;Geräteadapter;;;SV 9345.610;Klemmen;;250 A;;;105;240;;;;;4028177679986
 Rittal 9350.010 Sammelschienen-Abdeckprofil für E-Cu 12/15x5 mm, L=1000 mm;RIT.9350.010;Rittal;9350.010;;;1;stk;Abdeckprofil;;;SV 9350.010;Klemmen;;;;;12;;;;;;4028177219557
 Rittal 9350.060 Sammelschienen-Abdeckprofil für E-Cu 12/15x10 mm, L=1000 mm;RIT.9350.060;Rittal;9350.060;;;1;stk;Abdeckprofil;;;SV 9350.060;Klemmen;;;;;;;;;;;4028177219540
-Rittal 9360.220 RiLineX Anschlussadapter 3-pole, B: 90 mm, max. 150 mm², Klemmraum BH: 20x20 mm;RIT.9360.220;Rittal;9360.220;;;1;stk;Anschlussadapter;;;RX 9360.220;Klemmen;;250 A;;;20;20;;;;;4028177997240
-Rittal 9360.720 Geräteadapter 25 A, AWG 12, 3-polig, B: 45 mm;RIT.9360.720;Rittal;9360.720;;;1;stk;Geräteadapter;;;RX 9360.720;Klemmen;;25 A;;;;;;;;;4028177997028
-Rittal 9360.740 Geräteadapter 45 A, AWG 8, 3-polig, B: 54 mm;RIT.9360.740;Rittal;9360.740;;;1;stk;Geräteadapter;;;RX 9360.740;Klemmen;;45 A;;;;;;;;;4028177997004
+Rittal 9360.220 RiLineX Anschlussadapter 3-pole, B: 90 mm, max. 150 mm², Klemmraum BH: 20x20 mm;RIT.9360.220;Rittal;9360.220;;;1;stk;Anschlussadapter;;;RX 9360.220;Klemmen;;250 A;;;20;20;94,6;;;;4028177997240
+Rittal 9360.720 Geräteadapter 25 A, AWG 12, 3-polig, B: 45 mm;RIT.9360.720;Rittal;9360.720;;;1;stk;Geräteadapter;;;RX 9360.720;Klemmen;;25 A;;;45;239,4;36,2;;;;4028177997028
+Rittal 9360.740 Geräteadapter 45 A, AWG 8, 3-polig, B: 54 mm;RIT.9360.740;Rittal;9360.740;;;1;stk;Geräteadapter;;;RX 9360.740;Klemmen;;45 A;;;54;239,4;36,2;;;;4028177997004
 Rittal 9600.000 Mini-PLS Sammelschienenhalter bis 250A, 3-polig, 40 mm Mittenabstand;RIT.9600.000;Rittal;9600.000;;;1;stk;Sammelschienenhalter;;;SV 9600.000;Klemmen;;250 A;;;;;;;;;4028177140509
 Rittal 9608.000 Mini-PLS Abdeckprofil SV 9608000, 250 mm lang;RIT.9608.000;Rittal;9608.000;;;1;stk;Abdeckprofil;;;SV 9608.000;Klemmen;;;;;250;160;47;;;;4028177140660
 Rittal 9609.000 Mini-PLS Abdeckprofil 500mm lang, SV 9609000;RIT.9609.000;Rittal;9609.000;;;1;stk;Abdeckprofil;;;SV 9609.000;Klemmen;;;;;500;160;47;;;;4028177140684
-Rittal 9612.000 Mini-PLS Anschlussadapter 63A bis 250A, für Rundleiter/lam. Kupferschienen;RIT.9612.000;Rittal;9612.000;;;1;stk;Anschlussadapter;;;SV 9612.000;Klemmen;;63 A;;;;;;;;;4028177140721
-Rittal 9614.000 Mini-PLS Geräteadapter 25A, 3-polig, AWG12, B=54 mm, TS 7,5 mm (40 mm);RIT.9614.000;Rittal;9614.000;;;1;stk;Geräteadapter;;;SV 9614.000;Klemmen;;25 A;;;;;;;;;4028177140745
-Rittal 9614.100 Mini-PLS Geräteadapter 25A, 3-polig, AWG12, B=45 mm, TS 7,5 mm (40 mm);RIT.9614.100;Rittal;9614.100;;;1;stk;Geräteadapter;;;SV 9614.100;Klemmen;;25 A;;;;;;;;;4028177192546
-Rittal 9615.100 Mini-PLS Geräteadapter 25A, 3-polig, AWG12, B=45 mm, TS 15 mm (40 mm);RIT.9615.100;Rittal;9615.100;;;1;stk;Geräteadapter;;;SV 9615.100;Klemmen;;25 A;;;;;;;;;4028177192553
-Rittal 9616.000 Mini-PLS Geräteadapter 40A, 3-polig, AWG10, B=54 mm, TS 7,5 mm (40 mm);RIT.9616.000;Rittal;9616.000;;;1;stk;Geräteadapter;;;SV 9616.000;Klemmen;;40 A;;;;;;;;;4028177140783
-Rittal 9629.000 Mini-PLS Geräteadapter 100A, 3-polig, mit 35 mm² (40 mm);RIT.9629.000;Rittal;9629.000;;;1;stk;Geräteadapter;;;SV 9629.000;Klemmen;;100 A;;;;;;;;;4028177149861
+Rittal 9612.000 Mini-PLS Anschlussadapter 63A bis 250A, für Rundleiter/lam. Kupferschienen;RIT.9612.000;Rittal;9612.000;;;1;stk;Anschlussadapter;;;SV 9612.000;Klemmen;;63 A;;;115;182;;;;;4028177140721
+Rittal 9614.000 Mini-PLS Geräteadapter 25A, 3-polig, AWG12, B=54 mm, TS 7,5 mm (40 mm);RIT.9614.000;Rittal;9614.000;;;1;stk;Geräteadapter;;;SV 9614.000;Klemmen;;25 A;;;54;160;;;;;4028177140745
+Rittal 9614.100 Mini-PLS Geräteadapter 25A, 3-polig, AWG12, B=45 mm, TS 7,5 mm (40 mm);RIT.9614.100;Rittal;9614.100;;;1;stk;Geräteadapter;;;SV 9614.100;Klemmen;;25 A;;;45;160;;;;;4028177192546
+Rittal 9615.100 Mini-PLS Geräteadapter 25A, 3-polig, AWG12, B=45 mm, TS 15 mm (40 mm);RIT.9615.100;Rittal;9615.100;;;1;stk;Geräteadapter;;;SV 9615.100;Klemmen;;25 A;;;45;160;;;;;4028177192553
+Rittal 9616.000 Mini-PLS Geräteadapter 40A, 3-polig, AWG10, B=54 mm, TS 7,5 mm (40 mm);RIT.9616.000;Rittal;9616.000;;;1;stk;Geräteadapter;;;SV 9616.000;Klemmen;;40 A;;;54;160;;;;;4028177140783
+Rittal 9629.000 Mini-PLS Geräteadapter 100A, 3-polig, mit 35 mm² (40 mm);RIT.9629.000;Rittal;9629.000;;;1;stk;Geräteadapter;;;SV 9629.000;Klemmen;;100 A;;;90;160;;;;;4028177149861
 Rittal 9635.010 Board, 125 A, B= 405 mm (RiLine Compact);RIT.9635.010;Rittal;9635.010;;;1;stk;Sammelschienen-Board;;;SV 9635.010;Klemmen;;125 A;;;405;160;45;;;;4028177817401
-Rittal 9635.200 Anschlussadapter 63 A, 3-polig, Leitungsabgang oben/unten (RiLine Compact);RIT.9635.200;Rittal;9635.200;;;1;stk;Anschlussadapter;;;SV 9635.200;Klemmen;;63 A;;;;;;;;;4028177817395
-Rittal 9635.330 Geräteadapter Comfort 16 A, AWG14, 3-polig, BxH 45x160mm (RiLine Compact);RIT.9635.330;Rittal;9635.330;;;1;stk;Geräteadapter;;;SV 9635.330;Klemmen;;16 A;;;45;160;;;;;4028177817357
-Rittal 9635.340 Geräteadapter Comfort 25 A, AWG12, 3-polig, BxH 45x160mm (RiLine Compact);RIT.9635.340;Rittal;9635.340;;;1;stk;Geräteadapter;;;SV 9635.340;Klemmen;;25 A;;;45;160;;;;;4028177817340
-Rittal 9635.350 Geräteadapter Comfort 32 A, AWG10, 3-polig, BxH 45x160mm (RiLine Compact);RIT.9635.350;Rittal;9635.350;;;1;stk;Geräteadapter;;;SV 9635.350;Klemmen;;32 A;;;45;160;;;;;4028177817333
-Rittal 9635.371 Geräteadapter 16 A, AWG 14, 1-polig, L1 (RiLine Compact);RIT.9635.371;Rittal;9635.371;;;1;stk;Geräteadapter;;;SV 9635.371;Klemmen;;16 A;;;;;;;;;4028177934597
-Rittal 9635.373 Geräteadapter 16 A, AWG 14, 1-polig, L3 (RiLine Compact);RIT.9635.373;Rittal;9635.373;;;1;stk;Geräteadapter;;;SV 9635.373;Klemmen;;16 A;;;;;;;;;4028177934566
+Rittal 9635.200 Anschlussadapter 63 A, 3-polig, Leitungsabgang oben/unten (RiLine Compact);RIT.9635.200;Rittal;9635.200;;;1;stk;Anschlussadapter;;;SV 9635.200;Klemmen;;63 A;;;22,5;160;115,5;;;;4028177817395
+Rittal 9635.330 Geräteadapter Comfort 16 A, AWG14, 3-polig, BxH 45x160mm (RiLine Compact);RIT.9635.330;Rittal;9635.330;;;1;stk;Geräteadapter;;;SV 9635.330;Klemmen;;16 A;;;45;160;34,5;;;;4028177817357
+Rittal 9635.340 Geräteadapter Comfort 25 A, AWG12, 3-polig, BxH 45x160mm (RiLine Compact);RIT.9635.340;Rittal;9635.340;;;1;stk;Geräteadapter;;;SV 9635.340;Klemmen;;25 A;;;45;160;34,5;;;;4028177817340
+Rittal 9635.350 Geräteadapter Comfort 32 A, AWG10, 3-polig, BxH 45x160mm (RiLine Compact);RIT.9635.350;Rittal;9635.350;;;1;stk;Geräteadapter;;;SV 9635.350;Klemmen;;32 A;;;45;160;34,5;;;;4028177817333
+Rittal 9635.371 Geräteadapter 16 A, AWG 14, 1-polig, L1 (RiLine Compact);RIT.9635.371;Rittal;9635.371;;;1;stk;Geräteadapter;;;SV 9635.371;Klemmen;;16 A;;;18;160;35;;;;4028177934597
+Rittal 9635.373 Geräteadapter 16 A, AWG 14, 1-polig, L3 (RiLine Compact);RIT.9635.373;Rittal;9635.373;;;1;stk;Geräteadapter;;;SV 9635.373;Klemmen;;16 A;;;18;160;35;;;;4028177934566
 Rittal 9677.460 Kontaktklemme für NH-Leiste Gr.1-3/Anschlussadapter (185 mm);RIT.9677.460;Rittal;9677.460;;;1;stk;Anschlussadapter;;;SV 9677.460;Klemmen;;630 A;;;;;;;;;4028177705203
 Rittal 9677.500 Sammelschienenhalter 3-polig, 185 mm Mittenabstand, für E-Cu 40-120x10 mm;RIT.9677.500;Rittal;9677.500;;;1;stk;Sammelschienenhalter;;;SV 9677.500;Klemmen;;;;;;;;;;;4028177705326
 Rittal 9686.070 SV Sammelschienenhalter 3-polig, 185 mm, für E-Cu 50x10 mm;RIT.9686.070;Rittal;9686.070;;;1;stk;Sammelschienenhalter;;;SV 9686.070;Klemmen;;;;;;;;;;;4028177935686
@@ -118,23 +118,23 @@ Rittal Blue e+ Wandanbau-Kühlgerät SK 3188.940 4,0kW;RIT.3188940;Rittal;3188.9
 Rittal Blue e+ Wandanbau-Kühlgerät SK 3189.940 5,5kW;RIT.3189940;Rittal;3189.940;;;1;stk;Kühlgerät;;;SK 3189.940;Klimatisierung;400V AC;;;;450;1600;393;;;;4028177708075
 Rittal Blue e+ Wandanbau-Kühlgerät SK 3185.530 1,6kW Edelstahl;RIT.3185530;Rittal;3185.530;;;1;stk;Kühlgerät;;;SK 3185.530;Klimatisierung;230/400V AC;;;;400;950;310;;;;4028177934658
 Rittal Blue e+ Wandanbau-Kühlgerät SK 3186.935 2,0kW Chemie-Ausführung;RIT.3186935;Rittal;3186.935;;;1;stk;Kühlgerät;;;SK 3186.935;Klimatisierung;230/400V AC;;;;450;1600;294;;;;4028177935570
-Rittal TopTherm Filterlüfter SK 3237.100 20/25 m³/h 230V AC IP54;RIT.3237100;Rittal;3237.100;;;1;stk;Filterlüfter;;;SK 3237.100;Klimatisierung;230V AC;;;;;;;;;;4028177637580
-Rittal TopTherm Filterlüfter SK 3238.100 55/66 m³/h 230V AC IP54;RIT.3238100;Rittal;3238.100;;;1;stk;Filterlüfter;;;SK 3238.100;Klimatisierung;230V AC;;;;;;;;;;4028177651692
-Rittal TopTherm Filterlüfter SK 3239.100 105/120 m³/h 230V AC IP54;RIT.3239100;Rittal;3239.100;;;1;stk;Filterlüfter;;;SK 3239.100;Klimatisierung;230V AC;;;;;;;;;;4028177651814
-Rittal TopTherm Filterlüfter SK 3240.100 180/160 m³/h 230V AC IP54;RIT.3240100;Rittal;3240.100;;;1;stk;Filterlüfter;;;SK 3240.100;Klimatisierung;230V AC;;;;;;;;;;4028177651937
-Rittal TopTherm Filterlüfter SK 3241.100 225/245 m³/h 230V AC IP54;RIT.3241100;Rittal;3241.100;;;1;stk;Filterlüfter;;;SK 3241.100;Klimatisierung;230V AC;;;;;;;;;;4028177651982
-Rittal TopTherm Filterlüfter SK 3243.100 550/600 m³/h 230V AC IP54;RIT.3243100;Rittal;3243.100;;;1;stk;Filterlüfter;;;SK 3243.100;Klimatisierung;230V AC;;;;;;;;;;4028177652101
-Rittal TopTherm Filterlüfter SK 3244.100 700/770 m³/h 230V AC IP54;RIT.3244100;Rittal;3244.100;;;1;stk;Filterlüfter;;;SK 3244.100;Klimatisierung;230V AC;;;;;;;;;;4028177652163
-Rittal TopTherm Austrittsfilter SK 3237.200 für SK 3237 IP54;RIT.3237200;Rittal;3237.200;;;1;stk;Austrittsfilter;;;SK 3237.200;Klimatisierung;;;;;116.5;116.5;;;;;4028177651616
-Rittal TopTherm Austrittsfilter SK 3238.200 für SK 3238 IP54;RIT.3238200;Rittal;3238.200;;;1;stk;Austrittsfilter;;;SK 3238.200;Klimatisierung;;;;;148.5;148.5;;;;;4028177651739
-Rittal TopTherm Austrittsfilter SK 3239.200 für SK 3239 IP54;RIT.3239200;Rittal;3239.200;;;1;stk;Austrittsfilter;;;SK 3239.200;Klimatisierung;;;;;204;204;;;;;4028177651852
-Rittal TopTherm Austrittsfilter SK 3240.200 für SK 3240/3241 IP54;RIT.3240200;Rittal;3240.200;;;1;stk;Austrittsfilter;;;SK 3240.200;Klimatisierung;;;;;255;255;;;;;4028177651975
-Rittal TopTherm Austrittsfilter SK 3243.200 für SK 3243/3244 IP54;RIT.3243200;Rittal;3243.200;;;1;stk;Austrittsfilter;;;SK 3243.200;Klimatisierung;;;;;323;323;;;;;4028177652149
+Rittal TopTherm Filterlüfter SK 3237.100 20/25 m³/h 230V AC IP54;RIT.3237100;Rittal;3237.100;;;1;stk;Filterlüfter;;;SK 3237.100;Klimatisierung;230V AC;;;;116,5;116,5;16;;;;4028177637580
+Rittal TopTherm Filterlüfter SK 3238.100 55/66 m³/h 230V AC IP54;RIT.3238100;Rittal;3238.100;;;1;stk;Filterlüfter;;;SK 3238.100;Klimatisierung;230V AC;;;;148,5;148,5;16;;;;4028177651692
+Rittal TopTherm Filterlüfter SK 3239.100 105/120 m³/h 230V AC IP54;RIT.3239100;Rittal;3239.100;;;1;stk;Filterlüfter;;;SK 3239.100;Klimatisierung;230V AC;;;;204;204;24;;;;4028177651814
+Rittal TopTherm Filterlüfter SK 3240.100 180/160 m³/h 230V AC IP54;RIT.3240100;Rittal;3240.100;;;1;stk;Filterlüfter;;;SK 3240.100;Klimatisierung;230V AC;;;;255;255;25;;;;4028177651937
+Rittal TopTherm Filterlüfter SK 3241.100 225/245 m³/h 230V AC IP54;RIT.3241100;Rittal;3241.100;;;1;stk;Filterlüfter;;;SK 3241.100;Klimatisierung;230V AC;;;;255;255;25;;;;4028177651982
+Rittal TopTherm Filterlüfter SK 3243.100 550/600 m³/h 230V AC IP54;RIT.3243100;Rittal;3243.100;;;1;stk;Filterlüfter;;;SK 3243.100;Klimatisierung;230V AC;;;;323;323;25;;;;4028177652101
+Rittal TopTherm Filterlüfter SK 3244.100 700/770 m³/h 230V AC IP54;RIT.3244100;Rittal;3244.100;;;1;stk;Filterlüfter;;;SK 3244.100;Klimatisierung;230V AC;;;;323;323;25;;;;4028177652163
+Rittal TopTherm Austrittsfilter SK 3237.200 für SK 3237 IP54;RIT.3237200;Rittal;3237.200;;;1;stk;Austrittsfilter;;;SK 3237.200;Klimatisierung;;;;;116.5;116.5;16;;;;4028177651616
+Rittal TopTherm Austrittsfilter SK 3238.200 für SK 3238 IP54;RIT.3238200;Rittal;3238.200;;;1;stk;Austrittsfilter;;;SK 3238.200;Klimatisierung;;;;;148.5;148.5;24;;;;4028177651739
+Rittal TopTherm Austrittsfilter SK 3239.200 für SK 3239 IP54;RIT.3239200;Rittal;3239.200;;;1;stk;Austrittsfilter;;;SK 3239.200;Klimatisierung;;;;;204;204;24;;;;4028177651852
+Rittal TopTherm Austrittsfilter SK 3240.200 für SK 3240/3241 IP54;RIT.3240200;Rittal;3240.200;;;1;stk;Austrittsfilter;;;SK 3240.200;Klimatisierung;;;;;255;255;25;;;;4028177651975
+Rittal TopTherm Austrittsfilter SK 3243.200 für SK 3243/3244 IP54;RIT.3243200;Rittal;3243.200;;;1;stk;Austrittsfilter;;;SK 3243.200;Klimatisierung;;;;;323;323;25;;;;4028177652149
 Rittal 3184.800 Blue e+ S Wandanbau-Kühlgerät, 1000 W, 110-240 V, 1~, 50-60 Hz;RIT.3184.800;Rittal;3184.800;;;1;stk;Kühlgerät;;;SK 3184.800;Klimatisierung;110-240 V AC;;;;400;950;196;;;;4028177949973
 Rittal 3185.730 SK Dachaufbau-Kühlgerät Blue e+, Stahlblech, 1,3 kW, BHT: 700 x 308 x 560 mm;RIT.3185.730;Rittal;3185.730;;;1;stk;Dachaufbau-Kühlgerät;;;SK 3185.730;Klimatisierung;;;;;700;308;560;;;;4028177927155
 Rittal 3187.630 Blue e+ Wandanbau-Kühlgerät, 2600 W, Edelstahl;RIT.3187.630;Rittal;3187.630;;;1;stk;Kühlgerät;;;SK 3187.630;Klimatisierung;;;;;450;1600;294;;;;4028177934672
 Rittal 3301.800 IT Dachaufbau-Kühlgerät Nutzkühlleistung 3000 Watt;RIT.3301.800;Rittal;3301.800;;;1;stk;Dachaufbau-Kühlgerät;;;SK 3301.800;Klimatisierung;;;;;597;417;895;;;;4028177558298
-Rittal 3304.500 Blue e Kühlgerät Wandanbau, 1000 W, Comfortregler, 230 V;RIT.3304.500;Rittal;3304.500;;;1;stk;Kühlgerät;;;SK 3304.500;Klimatisierung;230 V AC;;;;;;;;;;4028177322936
+Rittal 3304.500 Blue e Kühlgerät Wandanbau, 1000 W, Comfortregler, 230 V;RIT.3304.500;Rittal;3304.500;;;1;stk;Kühlgerät;;;SK 3304.500;Klimatisierung;230 V AC;;;;400;950;260;;;;4028177322936
 Rittal TopTherm Wandgerät SK 3305500, 1500 W Comfortcontroller 230 V, 50/60 Hz;RIT.3305.500;Rittal;3305.500;;;1;stk;Kühlgerät;;;SK 3305.500;Klimatisierung;230 V AC;;;;400;950;260;;;;4028177322998
 Rittal 3305.540 Blue e Kühlgerät Wandanbau, 1500W, Comfortregler, 3~ 400V 50 Hz/460V 60 Hz;RIT.3305.540;Rittal;3305.540;;;1;stk;Kühlgerät;;;SK 3305.540;Klimatisierung;400 V AC;;;;400;950;260;;;;4028177323001
 Rittal 3312.800 Bundle Blue e+ IT, SK Dachaufbau-Kühlgerät 1,6 kW, RAL 7035;RIT.3312.800;Rittal;3312.800;;;1;stk;Dachaufbau-Kühlgerät;;;SK 3312.800;Klimatisierung;;;;;700;308;560;;;;4028177942431
@@ -144,7 +144,7 @@ Rittal 3329.540 Blue e Kühlgerät Wandanbau, 2500W, Comfortregler, 3~ 400V 50 H
 Rittal 3359.500 Blue e Kühlgerät Dachaufbau, 750 W, Comfortregler, 230 V;RIT.3359.500;Rittal;3359.500;;;1;stk;Dachaufbau-Kühlgerät;;;SK 3359.500;Klimatisierung;230 V AC;;;;597;417;380;;;;4028177429611
 Rittal 3359.540 Blue e Kühlgerät Dachaufbau, 750 W, Comfortregler, 2~ 400 V 50/60 Hz;RIT.3359.540;Rittal;3359.540;;;1;stk;Dachaufbau-Kühlgerät;;;SK 3359.540;Klimatisierung;400 V AC;;;;597;417;380;;;;4028177433717
 Rittal 3359.600 Blue e Kühlgerät in Edelstahl Dachaufbau, 750 W, Comfortregler, 230 V;RIT.3359.600;Rittal;3359.600;;;1;stk;Dachaufbau-Kühlgerät;;;SK 3359.600;Klimatisierung;230 V AC;;;;597;417;380;;;;4028177429659
-Rittal 3361.500 Blue e Kühlgerät Wandanbau, 820 W, Comfortregler, 230 V;RIT.3361.500;Rittal;3361.500;;;1;stk;Kühlgerät;;;SK 3361.500;Klimatisierung;230 V AC;;;;;;;;;;4028177429536
+Rittal 3361.500 Blue e Kühlgerät Wandanbau, 820 W, Comfortregler, 230 V;RIT.3361.500;Rittal;3361.500;;;1;stk;Kühlgerät;;;SK 3361.500;Klimatisierung;230 V AC;;;;280;550;280;;;;4028177429536
 Rittal TopTherm Dachgerät SK 3382500, 500 W Comfortcontroller 230 V, 50/60 Hz;RIT.3382.500;Rittal;3382.500;;;1;stk;Dachaufbau-Kühlgerät;;;SK 3382.500;Klimatisierung;230 V AC;;;;597;417;380;;;;4028177323162
 Rittal 3382.600 Blue e Kühlgerät in Edelstahl Dachaufbau, 600 W, Comfortregler, 230 V;RIT.3382.600;Rittal;3382.600;;;1;stk;Dachaufbau-Kühlgerät;;;SK 3382.600;Klimatisierung;230 V AC;;;;597;417;380;;;;4028177380028
 Rittal 3383.500 Blue e Kühlgerät Dachaufbau, 1000 W, Comfortregler, 230 V;RIT.3383.500;Rittal;3383.500;;;1;stk;Dachaufbau-Kühlgerät;;;SK 3383.500;Klimatisierung;230 V AC;;;;597;417;475;;;;4028177323216
@@ -156,10 +156,10 @@ Rittal 3385.500 Dachaufbau-Kühlgerät TopTherm Blue e Gesamtkühlleistung 0,50 
 Rittal 3385.540 Blue e Kühlgerät Dachaufbau, 2000 W, Comfortregler, 2~ 400 V;RIT.3385.540;Rittal;3385.540;;;1;stk;Dachaufbau-Kühlgerät;;;SK 3385.540;Klimatisierung;400 V AC;;;;597;417;475;;;;4028177323285
 Rittal 3386.540 Blue e Kühlgerät Dachaufbau, 3000 W, Comfortregler, 3~ 400V 50 Hz/460V 60Hz;RIT.3386.540;Rittal;3386.540;;;1;stk;Dachaufbau-Kühlgerät;;;SK 3386.540;Klimatisierung;400 V AC;;;;796;470;580;;;;4028177323308
 Rittal 5503.020 SK Lüftermodul, drehzahlgeregelt, für VX IT, RAL 7035;RIT.5503.020;Rittal;5503.020;;;1;stk;Lüftermodul;VX IT, drehzahlgeregelt, RAL 7035;;SK 5503.020;Klimatisierung;230 V AC;;;;550;42;340;;;;4028177966246
-Rittal SZ 2500.100 LED-Systemleuchte 400lm 5W 100-240V AC 4000K;RIT.2500100;Rittal;2500.100;;;1;stk;Schrankleuchte;;;SZ 2500.100;Leuchte;230V AC;;;;;;;;;;4028177806931
-Rittal SZ 2500.200 LED-Systemleuchte 900lm 11W 100-240V AC 4000K;RIT.2500200;Rittal;2500.200;;;1;stk;Schrankleuchte;;;SZ 2500.200;Leuchte;230V AC;;;;;;;;;;4028177806955
-Rittal SZ 2500.300 LED-Systemleuchte 1200lm 13W 100-240V AC 4000K mit Bewegungsmelder;RIT.2500300;Rittal;2500.300;;;1;stk;Schrankleuchte;;;SZ 2500.300;Leuchte;230V AC;;;;;;;;;;4028177809864
-Rittal SZ 2500.310 LED-Systemleuchte 1200lm 13W 100-240V AC 4000K mit Bewegungsmelder und Schuko-Steckdose;RIT.2500310;Rittal;2500.310;;;1;stk;Schrankleuchte;;;SZ 2500.310;Leuchte;230V AC;;;;;;;;;;4028177806986
+Rittal SZ 2500.100 LED-Systemleuchte 400lm 5W 100-240V AC 4000K;RIT.2500100;Rittal;2500.100;;;1;stk;Schrankleuchte;;;SZ 2500.100;Leuchte;230V AC;;;;262;55;23;;;;4028177806931
+Rittal SZ 2500.200 LED-Systemleuchte 900lm 11W 100-240V AC 4000K;RIT.2500200;Rittal;2500.200;;;1;stk;Schrankleuchte;;;SZ 2500.200;Leuchte;230V AC;;;;437;75;23;;;;4028177806955
+Rittal SZ 2500.300 LED-Systemleuchte 1200lm 13W 100-240V AC 4000K mit Bewegungsmelder;RIT.2500300;Rittal;2500.300;;;1;stk;Schrankleuchte;;;SZ 2500.300;Leuchte;230V AC;;;;437;85;37;;;;4028177809864
+Rittal SZ 2500.310 LED-Systemleuchte 1200lm 13W 100-240V AC 4000K mit Bewegungsmelder und Schuko-Steckdose;RIT.2500310;Rittal;2500.310;;;1;stk;Schrankleuchte;;;SZ 2500.310;Leuchte;230V AC;;;;437;85;44;;;;4028177806986
 Rittal AX Kompaktschaltschrank 300x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1033.000;Rittal;1033.000;;;1;stk;Kompaktschaltschrank;;;AX 1033.000;Mechanik;;;;;300;300;210;;;;4028177813458
 Rittal AX Kompaktschaltschrank 380x300x210mm IP66 Stahlblech mit Montageplatte;RIT.1031.000;Rittal;1031.000;;;1;stk;Kompaktschaltschrank;;;AX 1031.000;Mechanik;;;;;380;300;210;;;;4028177813434
 Rittal AX Kompaktschaltschrank 300x400x210mm IP66 Stahlblech mit Montageplatte;RIT.1034.000;Rittal;1034.000;;;1;stk;Kompaktschaltschrank;;;AX 1034.000;Mechanik;;;;;300;400;210;;;;4028177813441
@@ -290,26 +290,26 @@ Rittal 8620.092 VX Sockelblende mit Bürstenleiste, für B/T: 600 mm;RIT.8620.09
 Rittal 8620.093 VX Sockelblende mit Bürstenleiste, für B/T: 800 mm;RIT.8620.093;Rittal;8620.093;;;1;stk;Sockelblende;;;VX 8620.093;Mechanik;;;;;800;100;800;;;;4028177922464
 Rittal 8620.094 VX Sockelblende mit Bürstenleiste, für B/T: 1000 mm;RIT.8620.094;Rittal;8620.094;;;1;stk;Sockelblende;;;VX 8620.094;Mechanik;;;;;1000;100;1000;;;;4028177922471
 Rittal 8620.095 VX Sockelblende mit Bürstenleiste, für B/T: 1200 mm;RIT.8620.095;Rittal;8620.095;;;1;stk;Sockelblende;;;VX 8620.095;Mechanik;;;;;1200;100;1200;;;;4028177922488
-Rittal 8640.005 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 1000 mm;RIT.8640.005;Rittal;8640.005;;;1;stk;Sockel-Eckstück;;;VX 8640.005;Mechanik;;;;;;;;;;;4028177958784
+Rittal 8640.005 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 1000 mm;RIT.8640.005;Rittal;8640.005;;;1;stk;Sockel-Eckstück;;;VX 8640.005;Mechanik;;;;;;100;;;;;4028177958784
 Rittal 8640.033 VX Sockel-Blenden, seitlich, H: 100 mm, für T: 600 mm;RIT.8640.033;Rittal;8640.033;;;1;stk;Sockelblende;;;VX 8640.033;Mechanik;;;;;;100;600;;;;4028177958951
 Rittal 8640.034 VX Sockel-Blenden, seitlich, H: 100 mm, für T: 800 mm;RIT.8640.034;Rittal;8640.034;;;1;stk;Sockelblende;;;VX 8640.034;Mechanik;;;;;;100;800;;;;4028177958968
 Rittal 8640.041 VX Sockel-Blenden, seitlich, H: 200 mm, für T: 400 mm;RIT.8640.041;Rittal;8640.041;;;1;stk;Sockelblende;;;VX 8640.041;Mechanik;;;;;;200;400;;;;4028177959026
 Rittal 8640.042 VX Sockel-Blenden, seitlich, H: 200 mm, für T: 500 mm;RIT.8640.042;Rittal;8640.042;;;1;stk;Sockelblende;;;VX 8640.042;Mechanik;;;;;;200;500;;;;4028177959033
 Rittal 8640.043 VX Sockel-Blenden, seitlich, H: 200 mm, für T: 600 mm;RIT.8640.043;Rittal;8640.043;;;1;stk;Sockelblende;;;VX 8640.043;Mechanik;;;;;;200;600;;;;4028177959040
 Rittal 8640.044 VX Sockel-Blenden, seitlich, H: 200 mm, für T: 800 mm;RIT.8640.044;Rittal;8640.044;;;1;stk;Sockelblende;;;VX 8640.044;Mechanik;;;;;;200;800;;;;4028177959057
-Rittal 8660.002 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 600 mm;RIT.8660.002;Rittal;8660.002;;;1;stk;Sockel-Eckstück;;;VX 8660.002;Mechanik;;;;;;;;;;;4028177978041
-Rittal 8660.003 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 800 mm;RIT.8660.003;Rittal;8660.003;;;1;stk;Sockel-Eckstück;;;VX 8660.003;Mechanik;;;;;;;;;;;4028177978058
-Rittal 8660.004 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 850 mm;RIT.8660.004;Rittal;8660.004;;;1;stk;Sockel-Eckstück;;;VX 8660.004;Mechanik;;;;;;;;;;;4028177978065
-Rittal 8660.005 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 1000 mm;RIT.8660.005;Rittal;8660.005;;;1;stk;Sockel-Eckstück;;;VX 8660.005;Mechanik;;;;;;;;;;;4028177978089
-Rittal 8660.006 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 1100 mm;RIT.8660.006;Rittal;8660.006;;;1;stk;Sockel-Eckstück;;;VX 8660.006;Mechanik;;;;;;;;;;;4028177978164
-Rittal 8660.007 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 1200 mm;RIT.8660.007;Rittal;8660.007;;;1;stk;Sockel-Eckstück;;;VX 8660.007;Mechanik;;;;;;;;;;;4028177978096
-Rittal 8660.022 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 600 mm;RIT.8660.022;Rittal;8660.022;;;1;stk;Sockel-Eckstück;;;VX 8660.022;Mechanik;;;;;;;;;;;4028177978133
-Rittal 8660.023 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 800 mm;RIT.8660.023;Rittal;8660.023;;;1;stk;Sockel-Eckstück;;;VX 8660.023;Mechanik;;;;;;;;;;;4028177978140
-Rittal 8660.024 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 1000 mm;RIT.8660.024;Rittal;8660.024;;;1;stk;Sockel-Eckstück;;;VX 8660.024;Mechanik;;;;;;;;;;;4028177978157
-Rittal 8660.025 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 1200 mm;RIT.8660.025;Rittal;8660.025;;;1;stk;Sockel-Eckstück;;;VX 8660.025;Mechanik;;;;;;;;;;;4028177978171
-Rittal 8660.026 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 1600 mm;RIT.8660.026;Rittal;8660.026;;;1;stk;Sockel-Eckstück;;;VX 8660.026;Mechanik;;;;;;;;;;;4028177978188
-Rittal 8660.027 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 1800 mm;RIT.8660.027;Rittal;8660.027;;;1;stk;Sockel-Eckstück;;;VX 8660.027;Mechanik;;;;;;;;;;;4028177978195
-Rittal 8660.061 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200mm, für B: 800mm, Edelstahl;RIT.8660.061;Rittal;8660.061;;;1;stk;Sockel-Eckstück;;;VX 8660.061;Mechanik;;;;;;;;;;;4028177037939
+Rittal 8660.002 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 600 mm;RIT.8660.002;Rittal;8660.002;;;1;stk;Sockel-Eckstück;;;VX 8660.002;Mechanik;;;;;;100;;;;;4028177978041
+Rittal 8660.003 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 800 mm;RIT.8660.003;Rittal;8660.003;;;1;stk;Sockel-Eckstück;;;VX 8660.003;Mechanik;;;;;;100;;;;;4028177978058
+Rittal 8660.004 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 850 mm;RIT.8660.004;Rittal;8660.004;;;1;stk;Sockel-Eckstück;;;VX 8660.004;Mechanik;;;;;;100;;;;;4028177978065
+Rittal 8660.005 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 1000 mm;RIT.8660.005;Rittal;8660.005;;;1;stk;Sockel-Eckstück;;;VX 8660.005;Mechanik;;;;;;100;;;;;4028177978089
+Rittal 8660.006 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 1100 mm;RIT.8660.006;Rittal;8660.006;;;1;stk;Sockel-Eckstück;;;VX 8660.006;Mechanik;;;;;;100;;;;;4028177978164
+Rittal 8660.007 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 100 mm, für B: 1200 mm;RIT.8660.007;Rittal;8660.007;;;1;stk;Sockel-Eckstück;;;VX 8660.007;Mechanik;;;;;;100;;;;;4028177978096
+Rittal 8660.022 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 600 mm;RIT.8660.022;Rittal;8660.022;;;1;stk;Sockel-Eckstück;;;VX 8660.022;Mechanik;;;;;;200;;;;;4028177978133
+Rittal 8660.023 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 800 mm;RIT.8660.023;Rittal;8660.023;;;1;stk;Sockel-Eckstück;;;VX 8660.023;Mechanik;;;;;;200;;;;;4028177978140
+Rittal 8660.024 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 1000 mm;RIT.8660.024;Rittal;8660.024;;;1;stk;Sockel-Eckstück;;;VX 8660.024;Mechanik;;;;;;200;;;;;4028177978157
+Rittal 8660.025 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 1200 mm;RIT.8660.025;Rittal;8660.025;;;1;stk;Sockel-Eckstück;;;VX 8660.025;Mechanik;;;;;;200;;;;;4028177978171
+Rittal 8660.026 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 1600 mm;RIT.8660.026;Rittal;8660.026;;;1;stk;Sockel-Eckstück;;;VX 8660.026;Mechanik;;;;;;200;;;;;4028177978188
+Rittal 8660.027 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200 mm, für B: 1800 mm;RIT.8660.027;Rittal;8660.027;;;1;stk;Sockel-Eckstück;;;VX 8660.027;Mechanik;;;;;;200;;;;;4028177978195
+Rittal 8660.061 VX Sockel-Eckstück mit Blende, vorne/hinten, H: 200mm, für B: 800mm, Edelstahl;RIT.8660.061;Rittal;8660.061;;;1;stk;Sockel-Eckstück;;;VX 8660.061;Mechanik;;;;;;200;;;;;4028177037939
 Rittal 8660.092 VX Sockelblende mit Bürstenleiste, für B/T: 600 mm;RIT.8660.092;Rittal;8660.092;;;1;stk;Sockelblende;;;VX 8660.092;Mechanik;;;;;;100;;;;;4028177985490
 Rittal 8660.093 VX Sockelblende mit Bürstenleiste, für B/T: 800 mm;RIT.8660.093;Rittal;8660.093;;;1;stk;Sockelblende;;;VX 8660.093;Mechanik;;;;;800;100;800;;;;4028177985483
 Rittal 8660.094 VX Sockelblende mit Bürstenleiste, für B/T: 1000 mm;RIT.8660.094;Rittal;8660.094;;;1;stk;Sockelblende;;;VX 8660.094;Mechanik;;;;;1000;100;1000;;;;4028177985476
@@ -317,7 +317,7 @@ Rittal 8660.095 VX Sockelblende mit Bürstenleiste, für B/T: 1200 mm;RIT.8660.0
 Rittal 2415.100 Transport- und Montagegriff, für Tür VX, TS, VX SE;RIT.2415.100;Rittal;2415.100;;;1;stk;Zubehör Schaltschrank;;;2415.100;Mechanik;;;;;;;;;;;4028177445499
 Rittal 2425.100 Staubschutzleiste, inklusive Klarsicht-Schutzfolie, für VX, TS, VX SE, L: 800 mm;RIT.2425.100;Rittal;2425.100;;;1;stk;Zubehör Schaltschrank;;;2425.100;Mechanik;;;;;800;29,5;;;;;4028177463028
 Rittal 2426.100 Staubschutzleiste, Inklusive Klarsicht-Schutzfolie, für VX, TS, VX SE, 1200 mm;RIT.2426.100;Rittal;2426.100;;;1;stk;Zubehör Schaltschrank;;;2426.100;Mechanik;;;;;1200;29,5;;;;;4028177463035
-Rittal 4120.000 Schaltplanpult, für Schrank für VX,TS,VX SE,PC,TP, B: 210 mm,ähnlich RAL 7035;RIT.4120.000;Rittal;4120.000;;;1;stk;Zubehör Schaltschrank;;;4120.000;Mechanik;;;;;;365;24;;;;4028177091887
+Rittal 4120.000 Schaltplanpult, für Schrank für VX,TS,VX SE,PC,TP, B: 210 mm,ähnlich RAL 7035;RIT.4120.000;Rittal;4120.000;;;1;stk;Zubehör Schaltschrank;;;4120.000;Mechanik;;;;;210;365;24;;;;4028177091887
 Rittal 4333.120 Querverstrebung für Montageplatten, TS/SE, für Schrankbreite 1200 mm;RIT.4333.120;Rittal;4333.120;;;1;stk;Zubehör Schaltschrank;;;4333.120;Mechanik;;;;;1200;;;;;;4028177099111
 Rittal 4333.180 Querverstrebung für Montageplatten, TS/SE, für Schrankbreite 1800 mm;RIT.4333.180;Rittal;4333.180;;;1;stk;Zubehör Schaltschrank;;;4333.180;Mechanik;;;;;1800;;;;;;4028177099135
 Rittal 4394.000 Tragschienen, gelocht, für VX, TS, VX SE, für Schrankbreite/-tiefe 400 mm;RIT.4394.000;Rittal;4394.000;;;1;stk;Tragschiene;;;4394.000;Mechanik;;;;;;20;;;;;4028177100350
@@ -359,17 +359,17 @@ Rittal 5051.389 Ersatzteil - AX Montageplatte, für Schranktyp BxH 1000x1000 mm;
 Rittal 5051.390 AX Montageplatte, für Schranktyp BxH 1000x1200 mm;RIT.5051.390;Rittal;5051.390;;;1;stk;Montageplatte;;;5051.390;Mechanik;;;;;1000;1200;;;;;
 Rittal 8617.352 VX Montageplatten-Fixierung, Typ C;RIT.8617.352;Rittal;8617.352;;;1;stk;Zubehör Montageplatte;;;8617.352;Mechanik;;;;;;;;;;;4028177927063
 Rittal 8617.370 VX Multifunktions-Einbausatz, f. Montageplatte;RIT.8617.370;Rittal;8617.370;;;1;stk;Zubehör Montageplatte;;;8617.370;Mechanik;;;;;;;;;;;4028177924437
-Rittal 8617.510 VX Teilmontageplatte, BH: 500x300 mm;RIT.8617.510;Rittal;8617.510;;;1;stk;Teilmontageplatte;;;8617.510;Mechanik;;;;;500;300;;;;;4028177919365
-Rittal 8617.520 VX Teilmontageplatte, BH: 500x400 mm;RIT.8617.520;Rittal;8617.520;;;1;stk;Teilmontageplatte;;;8617.520;Mechanik;;;;;500;400;;;;;4028177919372
-Rittal 8617.530 VX Teilmontageplatte, BH: 500x500 mm;RIT.8617.530;Rittal;8617.530;;;1;stk;Teilmontageplatte;;;8617.530;Mechanik;;;;;500;500;;;;;4028177919389
-Rittal 8617.540 VX Teilmontageplatte, BH: 500x700 mm;RIT.8617.540;Rittal;8617.540;;;1;stk;Teilmontageplatte;;;8617.540;Mechanik;;;;;500;700;;;;;4028177919396
-Rittal 8617.550 VX Teilmontageplatte, BH: 500x775 mm;RIT.8617.550;Rittal;8617.550;;;1;stk;Teilmontageplatte;;;8617.550;Mechanik;;;;;500;775;;;;;4028177919402
-Rittal 8617.560 VX Teilmontageplatte, BH: 700x300 mm;RIT.8617.560;Rittal;8617.560;;;1;stk;Teilmontageplatte;;;8617.560;Mechanik;;;;;700;300;;;;;4028177919419
-Rittal 8617.580 VX Teilmontageplatte, BH: 700x700 mm;RIT.8617.580;Rittal;8617.580;;;1;stk;Teilmontageplatte;;;8617.580;Mechanik;;;;;700;700;;;;;4028177919433
-Rittal 8617.610 VX Teilmontageplatte, BH: 900x500 mm;RIT.8617.610;Rittal;8617.610;;;1;stk;Teilmontageplatte;;;8617.610;Mechanik;;;;;900;500;;;;;4028177919464
-Rittal 8617.620 VX Teilmontageplatte, BH: 1100x300 mm;RIT.8617.620;Rittal;8617.620;;;1;stk;Teilmontageplatte;;;8617.620;Mechanik;;;;;1100;300;;;;;4028177919471
-Rittal 8617.630 VX Teilmontageplatte, BH: 1100x400 mm;RIT.8617.630;Rittal;8617.630;;;1;stk;Teilmontageplatte;;;8617.630;Mechanik;;;;;1100;400;;;;;4028177919488
-Rittal 8617.640 VX Teilmontageplatte, BH: 1100x500 mm;RIT.8617.640;Rittal;8617.640;;;1;stk;Teilmontageplatte;;;8617.640;Mechanik;;;;;1100;500;;;;;4028177919495
+Rittal 8617.510 VX Teilmontageplatte, BH: 500x300 mm;RIT.8617.510;Rittal;8617.510;;;1;stk;Teilmontageplatte;;;8617.510;Mechanik;;;;;500;300;300;;;;4028177919365
+Rittal 8617.520 VX Teilmontageplatte, BH: 500x400 mm;RIT.8617.520;Rittal;8617.520;;;1;stk;Teilmontageplatte;;;8617.520;Mechanik;;;;;500;400;400;;;;4028177919372
+Rittal 8617.530 VX Teilmontageplatte, BH: 500x500 mm;RIT.8617.530;Rittal;8617.530;;;1;stk;Teilmontageplatte;;;8617.530;Mechanik;;;;;500;500;500;;;;4028177919389
+Rittal 8617.540 VX Teilmontageplatte, BH: 500x700 mm;RIT.8617.540;Rittal;8617.540;;;1;stk;Teilmontageplatte;;;8617.540;Mechanik;;;;;500;700;700;;;;4028177919396
+Rittal 8617.550 VX Teilmontageplatte, BH: 500x775 mm;RIT.8617.550;Rittal;8617.550;;;1;stk;Teilmontageplatte;;;8617.550;Mechanik;;;;;500;775;775;;;;4028177919402
+Rittal 8617.560 VX Teilmontageplatte, BH: 700x300 mm;RIT.8617.560;Rittal;8617.560;;;1;stk;Teilmontageplatte;;;8617.560;Mechanik;;;;;700;300;300;;;;4028177919419
+Rittal 8617.580 VX Teilmontageplatte, BH: 700x700 mm;RIT.8617.580;Rittal;8617.580;;;1;stk;Teilmontageplatte;;;8617.580;Mechanik;;;;;700;700;700;;;;4028177919433
+Rittal 8617.610 VX Teilmontageplatte, BH: 900x500 mm;RIT.8617.610;Rittal;8617.610;;;1;stk;Teilmontageplatte;;;8617.610;Mechanik;;;;;900;500;500;;;;4028177919464
+Rittal 8617.620 VX Teilmontageplatte, BH: 1100x300 mm;RIT.8617.620;Rittal;8617.620;;;1;stk;Teilmontageplatte;;;8617.620;Mechanik;;;;;1100;300;300;;;;4028177919471
+Rittal 8617.630 VX Teilmontageplatte, BH: 1100x400 mm;RIT.8617.630;Rittal;8617.630;;;1;stk;Teilmontageplatte;;;8617.630;Mechanik;;;;;1100;400;400;;;;4028177919488
+Rittal 8617.640 VX Teilmontageplatte, BH: 1100x500 mm;RIT.8617.640;Rittal;8617.640;;;1;stk;Teilmontageplatte;;;8617.640;Mechanik;;;;;1100;500;500;;;;4028177919495
 Rittal 8617.655 VX Teilmontageplatten-Halter;RIT.8617.655;Rittal;8617.655;;;1;stk;Zubehör Montageplatte;;;8617.655;Mechanik;;;;;;;;;;;4028177924444
 Rittal 8617.662 VX Teilmontageplatte, für Montage von außen, BH: 600x400 mm;RIT.8617.662;Rittal;8617.662;;;1;stk;Teilmontageplatte;;;8617.662;Mechanik;;;;;600;400;;;;;4028177947184
 Rittal 8617.665 VX Teilmontageplatte, für Montage von außen, BH: 800x600 mm;RIT.8617.665;Rittal;8617.665;;;1;stk;Teilmontageplatte;;;8617.665;Mechanik;;;;;800;600;;;;;4028177947153
@@ -381,7 +381,7 @@ Rittal RiLine60 NH-Sicherungslasttrenner NH2 3-polig 400A 60mm Sammelschiene Rah
 Rittal RiLine60 NH-Sicherungslasttrenner NH2 3-polig 400A 60mm Sammelschiene Schraube M10;RIT.9343.210;Rittal;9343.210;;;1;stk;NH-Lasttrennschalter;;;SV 9343.210;Schutzeinrichtungen;690V AC;400A;;;210;298;;;;;4028177540392
 Rittal RiLine60 NH-Sicherungslasttrenner NH3 3-polig 630A 60mm Sammelschiene Rahmenklemme;RIT.9343.300;Rittal;9343.300;;;1;stk;NH-Lasttrennschalter;;;SV 9343.300;Schutzeinrichtungen;690V AC;630A;;;250;298;;;;;4028177540446
 Rittal RiLine60 NH-Sicherungslasttrenner NH3 3-polig 630A 60mm Sammelschiene Schraube M10;RIT.9343.310;Rittal;9343.310;;;1;stk;NH-Lasttrennschalter;;;SV 9343.310;Schutzeinrichtungen;690V AC;630A;;;250;298;;;;;4028177540453
-Rittal 9635.700 NH-Sicherungslasttrenner Gr.000, 125 A, 3-polig (RiLine Compact);RIT.9635.700;Rittal;9635.700;;;1;stk;NH-Lasttrennschalter;RiLine Compact, Gr. 000, 3-polig;;SV 9635.700;Schutzeinrichtungen;690 V AC;125 A;;;;;;;;;4028177937604
-Rittal SK 3110.000 Schaltschrank-Innentemperaturregler Thermostat Wechsler +5..+55°C;RIT.3110000;Rittal;3110.000;;;1;stk;Thermostat;;;SK 3110.000;Sensorik, Schalter und Taster;230V AC;10A;;;;;;;;;4028177036598
-Rittal SK 3118.000 Schaltschrank-Hygrostat 50-100% rF Wechsler;RIT.3118000;Rittal;3118.000;;;1;stk;Hygrostat;;;SK 3118.000;Sensorik, Schalter und Taster;230V AC;10A;;;;;;;;;4028177036734
+Rittal 9635.700 NH-Sicherungslasttrenner Gr.000, 125 A, 3-polig (RiLine Compact);RIT.9635.700;Rittal;9635.700;;;1;stk;NH-Lasttrennschalter;RiLine Compact, Gr. 000, 3-polig;;SV 9635.700;Schutzeinrichtungen;690 V AC;125 A;;;49,5;174,5;96;;;;4028177937604
+Rittal SK 3110.000 Schaltschrank-Innentemperaturregler Thermostat Wechsler +5..+55°C;RIT.3110000;Rittal;3110.000;;;1;stk;Thermostat;;;SK 3110.000;Sensorik, Schalter und Taster;230V AC;10A;;;71;71;33,5;;;;4028177036598
+Rittal SK 3118.000 Schaltschrank-Hygrostat 50-100% rF Wechsler;RIT.3118000;Rittal;3118.000;;;1;stk;Hygrostat;;;SK 3118.000;Sensorik, Schalter und Taster;230V AC;10A;;;71;71;33,5;;;;4028177036734
 Rittal SK 3114.200 Digitale Schaltschrank-Temperaturanzeige und -regler +5..+55°C mit NTC-Fühler;RIT.3114200;Rittal;3114.200;;;1;stk;Thermostat;;;SK 3114.200;Sensorik, Schalter und Taster;230V AC;;;;;;;;;;4028177631434

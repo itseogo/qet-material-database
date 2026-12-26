@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T17:53:59Z",
-  "commit": "8209142",
+  "database_updated": "2026-12-26T19:02:11Z",
+  "commit": "39d8bea",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "94cf6dcca4ac277cc5e9d5ff03a3a6b8089867033c785e54ae835a6f44c66363",
+  "all_sha256": "f922ee175fa5733680b32d6425c2399021aa7a0b5563aa77fa9e3fd6f957c147",
   "manufacturers": [
     {
       "id": "abb",
@@ -625,7 +625,7 @@
       "name": "Legrand",
       "file": "manufacturers_de/legrand.csv",
       "items": 3036,
-      "updated": "2026-12-26T17:53:59Z",
+      "updated": "2026-12-26T19:02:11Z",
       "sha256": "dfe77a568a7de5e08a549241768d3b0ed8ebec339c633608c240c606be3d3fc0"
     },
     {
@@ -890,7 +890,7 @@
       "file": "manufacturers_de/rittal.csv",
       "items": 385,
       "updated": "2026-12-26T16:51:20Z",
-      "sha256": "0fcf12aaaa8ee72fe4fbf3c005da4aac4f0ef2ca41f3a14f43e05855248cf2aa"
+      "sha256": "0b29dc855f38af09a812f2a2a640a3e3144b3dac27a8a2a4fa68f7e079c5c064"
     },
     {
       "id": "ritto",
