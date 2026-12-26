@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-26T00:55:58Z",
-  "commit": "ff8c5e5",
+  "database_updated": "2026-12-26T00:56:42Z",
+  "commit": "24a6567",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "416dfb2f8866c119d6190857efee789f508d0d45c738aa8ccc72f1fd425478fe",
+  "all_sha256": "8fa3dc9145621563d8570a49ea99452e44c39f7d76539a1619fc6aae361db8b9",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
       "items": 207,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T00:56:42Z",
       "sha256": "65fc1e3435ca2439be62d3091641123fa959c9a58334d75e5254745f91d5bc63"
     },
     {
@@ -40,9 +40,9 @@
       "id": "allen_bradley",
       "name": "Allen-Bradley",
       "file": "manufacturers_de/allen_bradley.csv",
-      "items": 4,
+      "items": 43,
       "updated": "2026-12-26T00:10:09Z",
-      "sha256": "9c60483b4603974f23d2a0691728a51b0760b0f0ad6567be56c978ae3a58055e"
+      "sha256": "eb23512f180372666886e842166940c4d879c617fd497221639924fbf09f31ec"
     },
     {
       "id": "b_r",
@@ -472,9 +472,9 @@
       "id": "mean_well",
       "name": "MEAN WELL",
       "file": "manufacturers_de/mean_well.csv",
-      "items": 10,
+      "items": 34,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "34dc283e2220f197d15b145959e736699b0cb558221fd57650d10e6619881622"
+      "sha256": "cb9096db5bc7897ac8928c0f9502f740e0e5991ef026e13b1f13d9aa79c06bb6"
     },
     {
       "id": "mennekes",
@@ -849,7 +849,7 @@
       "name": "Xylem Flygt",
       "file": "manufacturers_de/xylem_flygt.csv",
       "items": 11,
-      "updated": "2026-12-26T00:55:58Z",
+      "updated": "2026-12-26T00:56:42Z",
       "sha256": "323e96a8c3a9dd4e8c64f3740577d737dbde253eb2c1d13f52f8e17eaf044b47"
     },
     {
@@ -857,7 +857,7 @@
       "name": "Xylem WTW",
       "file": "manufacturers_de/xylem_wtw.csv",
       "items": 25,
-      "updated": "2026-12-26T00:55:58Z",
+      "updated": "2026-12-26T00:56:42Z",
       "sha256": "3ab40401a8b6cde1d4e41ec174f970df6e142a61a982100e6553bff3720454be"
     },
     {

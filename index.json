@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-26T00:55:58Z",
-  "commit": "ff8c5e5",
+  "database_updated": "2026-12-26T00:56:42Z",
+  "commit": "24a6567",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "9b3e7446e09fb62c43613b55d4f1804bb66e12a357f61dac9f7496eb5d42fcd8",
+  "all_sha256": "3266b1011321d5cba5783e8af3c3f01c05bd02237613d355f7d023dd8a6b5142",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers/abb.csv",
       "items": 207,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T00:56:42Z",
       "sha256": "639d948487d78f0fbf4d7371d9d04514452a20d2bb1f0d954d073538459dc099"
     },
     {
@@ -40,9 +40,9 @@
       "id": "allen_bradley",
       "name": "Allen-Bradley",
       "file": "manufacturers/allen_bradley.csv",
-      "items": 4,
+      "items": 43,
       "updated": "2026-12-26T00:10:09Z",
-      "sha256": "2faf4ffdfc69f82e8c0bc37ffa17ba2cee842b73daac153071af06f6d3aa7be2"
+      "sha256": "54a0efb07a85909cb1c570d21ec932918ff0533d4b8c9d1873d72a99b7e3d8cc"
     },
     {
       "id": "b_r",
@@ -472,9 +472,9 @@
       "id": "mean_well",
       "name": "MEAN WELL",
       "file": "manufacturers/mean_well.csv",
-      "items": 10,
+      "items": 34,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "dfff4eed9e8fd372dac4e1407c8b9dd63bfc4ad84ef00d86528d67c3cc1d1602"
+      "sha256": "466223489b933b5c2110ee4ced24dbefc8a4b87cefe645ec573e1c2983d93bc8"
     },
     {
       "id": "mennekes",
@@ -849,7 +849,7 @@
       "name": "Xylem Flygt",
       "file": "manufacturers/xylem_flygt.csv",
       "items": 11,
-      "updated": "2026-12-26T00:55:58Z",
+      "updated": "2026-12-26T00:56:42Z",
       "sha256": "462b13a6aac9a08fe5a2f8d9c89e4786eeacb802f1ddffe27b693d51ad12d1e9"
     },
     {
@@ -857,7 +857,7 @@
       "name": "Xylem WTW",
       "file": "manufacturers/xylem_wtw.csv",
       "items": 25,
-      "updated": "2026-12-26T00:55:58Z",
+      "updated": "2026-12-26T00:56:42Z",
       "sha256": "09701286315cad74a009673143c557cfa7c7c97da7bee77cb53340bcd1eeb65a"
     },
     {

@@ -1,9 +1,24 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Allen-Bradley 1769-BA CompactLogix™ Batterie-Backup Batterie;AB.1769-BA;Allen-Bradley;1769-BA;;Allen-Bradley;1;stk;SPS Modul;;;1769-BA;SPS;;;;;;;;;;;
+Allen-Bradley 1769-IF8 Analogeingangsmodul 8 kanaligStrom/Spannung;AB.1769-IF8;Allen-Bradley;1769-IF8;;Allen-Bradley;1;stk;SPS Eingangsmodul;;;1769-IF8;SPS;;;;;;;;;;;
+Allen-Bradley 1769-L30ERM CompactLogix 5370 SteuerungDualport Ethernet IP und USB Schnittstelle, 1 MB Speicher, SD Slot, max. 8 Module Zentral 4 Achsen CIP Motion;AB.1769-L30ERM;Allen-Bradley;1769-L30ERM;;Allen-Bradley;1;stk;SPS CPU;;;1769-L30ERM;SPS;;;;;;;;;;;
+Allen-Bradley 1769-OB32 32 Point 24VDC Output Module;AB.1769-OB32;Allen-Bradley;1769-OB32;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1769-OB32;SPS;24V DC;;;;;;;;;;
+Allen-Bradley 1769-OF2 ANALOG AUSGANGSMODUL F. 2 KANÄLE,STROM / SPANNUNG;AB.1769-OF2;Allen-Bradley;1769-OF2;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1769-OF2;SPS;;;;;;;;;;;
+Allen-Bradley 1769-OW16 16-PUNKT-V AC/V DC-RELAIS-AUSGANGSMODUL;AB.1769-OW16;Allen-Bradley;1769-OW16;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1769-OW16;SPS;;;;;;;;;;;
+Allen-Bradley 1769-PA2 CompactLogix Power Supply120/240 VAC Input 2 Amp @ 5 VDC Output;AB.1769-PA2;Allen-Bradley;1769-PA2;;Allen-Bradley;1;stk;SPS-Einspeisung;;;1769-PA2;SPS;;;;;;;;;;;
 Allen-Bradley 1734-IB4 POINT I/O Digitaleingangsmodul, 4-kanalig, 24V DC, stromziehend;AB.1734-IB4;Allen-Bradley;1734-IB4;;Allen-Bradley;1;stk;SPS Eingangsmodul;;;1734-IB4;SPS;24V DC;;;;;;;;;;
 Allen-Bradley 1734-OB4E POINT I/O Digitalausgangsmodul, 4-kanalig, 24V DC, elektronisch gesichert;AB.1734-OB4E;Allen-Bradley;1734-OB4E;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1734-OB4E;SPS;24V DC;;;;;;;;;;
 Allen-Bradley 1734-OE2V POINT I/O Analogausgangsmodul Spannung, 2-kanalig;AB.1734-OE2V;Allen-Bradley;1734-OE2V;;Allen-Bradley;1;stk;SPS Analogmodul;;;1734-OE2V;SPS;24V DC;;;;;;;;;;
 Allen-Bradley 1734-OW2 POINT I/O Relais-Ausgangsmodul, 2-kanalig;AB.1734-OW2;Allen-Bradley;1734-OW2;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1734-OW2;SPS;;;;;;;;;;;
+Allen-Bradley 1734-AENT Point I/O, 24V DC Ethernet /IP Adapter;AB.1734-AENT;Allen-Bradley;1734-AENT;;Allen-Bradley;1;stk;Feldbuskoppler;;;1734-AENT;SPS;24V DC;;;;;;;;;;
+Allen-Bradley 1734-EP24DC Point I/O 24V DC Bus-Erweiterungsmodul;AB.1734-EP24DC;Allen-Bradley;1734-EP24DC;;Allen-Bradley;1;stk;SPS-Einspeisung;;;1734-EP24DC;SPS;24V DC;;;;;;;;;;
+Allen-Bradley 1734-IB8S POINT I/O 24VDC 8KANAL SAFETYEINGANGS-MODUL, (SINK);AB.1734-IB8S;Allen-Bradley;1734-IB8S;;Allen-Bradley;1;stk;SPS Eingangsmodul;;;1734-IB8S;SPS;24V DC;;;;;;;;;;
+Allen-Bradley 1734-IR2 POINT I/O PT100 EINGANG, 2-KANALIG;AB.1734-IR2;Allen-Bradley;1734-IR2;;Allen-Bradley;1;stk;SPS Eingangsmodul;;;1734-IR2;SPS;;;;;;;;;;;
+Allen-Bradley 1734-OB8S POINT I/O 24V DC 8 CHANNEL SAFETYSOURCE OUTPUT MODULE;AB.1734-OB8S;Allen-Bradley;1734-OB8S;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1734-OB8S;SPS;24V DC;;;;;;;;;;
+Allen-Bradley 1734-TB Point I/O Basiseinheit (1734-MB) mit IECSchraubanschlussteil mit 8 Anschlüssen;AB.1734-TB;Allen-Bradley;1734-TB;;Allen-Bradley;1;stk;SPS-Zubehör;;;1734-TB;SPS;;;;;;;;;;;
+Allen-Bradley 1734-TB3S POINT I/O 12-Position IP20 Spring Ternimal Bases (Qty 10);AB.1734-TB3S;Allen-Bradley;1734-TB3S;;Allen-Bradley;1;stk;SPS-Zubehör;;;1734-TB3S;SPS;;;;;;;;;;;
+Allen-Bradley 1734-TOP3S POINT I/O One-piece Terminal Base with Spring Clamp, 12 Terminations;AB.1734-TOP3S;Allen-Bradley;1734-TOP3S;;Allen-Bradley;1;stk;SPS-Zubehör;;;1734-TOP3S;SPS;;;;;;;;;;;
 Beckhoff EK1814, EtherCAT-Koppler, 4 digitale Eingänge, 4 digitale Ausgänge, 24 V DC;BECKHOFF.EK1814;Beckhoff Automation;EK1814;;Beckhoff;1;stk;EtherCAT-Koppler;;;EK1814;SPS;24 V DC;;;;;;;;;;
 Beckhoff EK1818, EtherCAT-Koppler, 8 digitale Eingänge, 4 digitale Ausgänge, 24 V DC;BECKHOFF.EK1818;Beckhoff Automation;EK1818;;Beckhoff;1;stk;EtherCAT-Koppler;;;EK1818;SPS;;;;;;;;;;;
 Beckhoff EK1828, EtherCAT-Koppler, 4 digitale Eingänge, 8 digitale Ausgänge, 24 V DC;BECKHOFF.EK1828;Beckhoff Automation;EK1828;;Beckhoff;1;stk;EtherCAT-Koppler;;;EK1828;SPS;;;;;;;;;;;

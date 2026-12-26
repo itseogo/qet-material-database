@@ -73,6 +73,18 @@ MDT AMS-1216.02 KNX Switch actuator 12-way 16A 12 mod. REG with current measurem
 MDT AZI-0316.01 KNX Switch actuator 3-way 16A 4 mod. REG with active power measurement;MDT.AZI-0316.01;MDT;AZI-0316.01;;;1;pcs;KNX switch actuator;;;AZI-0316.01;KNX;230V AC;16A;;;72;90;65;;;;
 MDT AZI-0616.01 KNX Switch actuator 6-way 16A 8 mod. REG with active power measurement;MDT.AZI-0616.01;MDT;AZI-0616.01;;;1;pcs;KNX switch actuator;;;AZI-0616.01;KNX;230V AC;16A;;;144;90;65;;;;
 MDT SCN-LOG1.02 KNX logic module 2 mod. REG;MDT.SCN-LOG1.02;MDT;SCN-LOG1.02;;;1;pcs;KNX system device;;;SCN-LOG1.02;KNX;30V DC;;;;36;90;65;;;;
+MEAN WELL KNX-20E-640 KNX bus power supply 640mA with Drossel, 3 mod. REG;MW.KNX-20E-640;MEAN WELL;KNX-20E-640;;MEAN WELL;1;pcs;KNX power supply;3 mod.;;KNX-20E-640;KNX;230V AC;0,64A;;;52,5;90;54,5;;;;
+MEAN WELL KNX-40E-1280 KNX bus power supply 1280mA with Drossel, 4 mod. REG;MW.KNX-40E-1280;MEAN WELL;KNX-40E-1280;;MEAN WELL;1;pcs;KNX power supply;4 mod.;;KNX-40E-1280;KNX;230V AC;1,28A;;;72;90;57;;;;
+MEAN WELL KAA-8R KNX Switch actuator 8-way 16A, 4 mod. REG;MW.KAA-8R;MEAN WELL;KAA-8R;;MEAN WELL;1;pcs;KNX switch actuator;4 mod., 8-way;;KAA-8R;KNX;230V AC;16A;;;72;90;57;;;;
+MEAN WELL KAA-4R4V KNX Dimm- and Switch actuator 4-way 0-10V / 16A, 4 mod. REG;MW.KAA-4R4V;MEAN WELL;KAA-4R4V;;MEAN WELL;1;pcs;KNX dimming actuator;4 mod., 4-way 0-10V;;KAA-4R4V;KNX;230V AC;16A;;;72;90;57;;;;
+MEAN WELL KSI-01U KNX USB-Schnittstelle, 2 mod. REG;MW.KSI-01U;MEAN WELL;KSI-01U;;MEAN WELL;1;pcs;KNX system device;2 mod., USB;;KSI-01U;KNX;30V DC;;;;36;90;71;;;;
+MEAN WELL KSR-01IP KNX IP-Router / Schnittstelle, 2 mod. REG;MW.KSR-01IP;MEAN WELL;KSR-01IP;;MEAN WELL;1;pcs;KNX IP router;2 mod., Ethernet;;KSR-01IP;KNX;30V DC;;;;36;90;71;;;;
+MEAN WELL KSC-01L KNX line coupler / Linienverstärker TP, 2 mod. REG;MW.KSC-01L;MEAN WELL;KSC-01L;;MEAN WELL;1;pcs;KNX line coupler;2 mod., TP;;KSC-01L;KNX;30V DC;;;;36;90;71;;;;
+MEAN WELL KDA-64 KNX/DALI-Gateway to 64 EVG, 4 mod. REG;MW.KDA-64;MEAN WELL;KDA-64;;MEAN WELL;1;pcs;KNX system device;4 mod., DALI;;KDA-64;KNX;230V AC;;;;72;86;55;;;;
+MEAN WELL LCM-40KN KNX Konstantstrom-LED-driver 40W, 350-1050mA;MW.LCM-40KN;MEAN WELL;LCM-40KN;;MEAN WELL;1;pcs;KNX dimming actuator;Konstantstrom 40W;;LCM-40KN;KNX;230V AC;;;;81,5;23;123,5;;;;
+MEAN WELL LCM-60KN KNX Konstantstrom-LED-driver 60W, 500-1400mA;MW.LCM-60KN;MEAN WELL;LCM-60KN;;MEAN WELL;1;pcs;KNX dimming actuator;Konstantstrom 60W;;LCM-60KN;KNX;230V AC;;;;81,5;23;123,5;;;;
+MEAN WELL PWM-60KN KNX Konstantspannungs-LED-driver 60W, PWM;MW.PWM-60KN;MEAN WELL;PWM-60KN;;MEAN WELL;1;pcs;KNX dimming actuator;Konstantspannung 60W;;PWM-60KN;KNX;230V AC;;;;53;35;150;;;;
+MEAN WELL PWM-120KN KNX Konstantspannungs-LED-driver 120W, PWM;MW.PWM-120KN;MEAN WELL;PWM-120KN;;MEAN WELL;1;pcs;KNX dimming actuator;Konstantspannung 120W;;PWM-120KN;KNX;230V AC;;;;63;37,5;191;;;;
 Siemens GAMMA N 125/22 KNX Power supply 640mA 4 mod. REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;pcs;KNX power supply;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;4001869435527
 Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2 mod. REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;pcs;KNX IP interface;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;4047625006235
 Siemens GAMMA N 512/12 KNX Switch actuator REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;pcs;KNX switch actuator;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;;

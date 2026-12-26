@@ -1,5 +1,17 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+MEAN WELL KNX-20E-640 KNX Busspannungsversorgung 640mA mit Drossel, 3TE REG;MW.KNX-20E-640;MEAN WELL;KNX-20E-640;;MEAN WELL;1;stk;KNX Spannungsversorgung;3TE;;KNX-20E-640;KNX;230V AC;0,64A;;;52,5;90;54,5;;;;
+MEAN WELL KNX-40E-1280 KNX Busspannungsversorgung 1280mA mit Drossel, 4TE REG;MW.KNX-40E-1280;MEAN WELL;KNX-40E-1280;;MEAN WELL;1;stk;KNX Spannungsversorgung;4TE;;KNX-40E-1280;KNX;230V AC;1,28A;;;72;90;57;;;;
+MEAN WELL KAA-8R KNX Schaltaktor 8-fach 16A, 4TE REG;MW.KAA-8R;MEAN WELL;KAA-8R;;MEAN WELL;1;stk;KNX Schaltaktor;4TE, 8-fach;;KAA-8R;KNX;230V AC;16A;;;72;90;57;;;;
+MEAN WELL KAA-4R4V KNX Dimm- und Schaltaktor 4-fach 0-10V / 16A, 4TE REG;MW.KAA-4R4V;MEAN WELL;KAA-4R4V;;MEAN WELL;1;stk;KNX Dimmaktor;4TE, 4-fach 0-10V;;KAA-4R4V;KNX;230V AC;16A;;;72;90;57;;;;
+MEAN WELL KSI-01U KNX USB-Schnittstelle, 2TE REG;MW.KSI-01U;MEAN WELL;KSI-01U;;MEAN WELL;1;stk;KNX Systemgerät;2TE, USB;;KSI-01U;KNX;30V DC;;;;36;90;71;;;;
+MEAN WELL KSR-01IP KNX IP-Router / Schnittstelle, 2TE REG;MW.KSR-01IP;MEAN WELL;KSR-01IP;;MEAN WELL;1;stk;KNX IP-Router;2TE, Ethernet;;KSR-01IP;KNX;30V DC;;;;36;90;71;;;;
+MEAN WELL KSC-01L KNX Linienkoppler / Linienverstärker TP, 2TE REG;MW.KSC-01L;MEAN WELL;KSC-01L;;MEAN WELL;1;stk;KNX Linienkoppler;2TE, TP;;KSC-01L;KNX;30V DC;;;;36;90;71;;;;
+MEAN WELL KDA-64 KNX/DALI-Gateway bis 64 EVG, 4TE REG;MW.KDA-64;MEAN WELL;KDA-64;;MEAN WELL;1;stk;KNX Systemgerät;4TE, DALI;;KDA-64;KNX;230V AC;;;;72;86;55;;;;
+MEAN WELL LCM-40KN KNX Konstantstrom-LED-Treiber 40W, 350-1050mA;MW.LCM-40KN;MEAN WELL;LCM-40KN;;MEAN WELL;1;stk;KNX Dimmaktor;Konstantstrom 40W;;LCM-40KN;KNX;230V AC;;;;81,5;23;123,5;;;;
+MEAN WELL LCM-60KN KNX Konstantstrom-LED-Treiber 60W, 500-1400mA;MW.LCM-60KN;MEAN WELL;LCM-60KN;;MEAN WELL;1;stk;KNX Dimmaktor;Konstantstrom 60W;;LCM-60KN;KNX;230V AC;;;;81,5;23;123,5;;;;
+MEAN WELL PWM-60KN KNX Konstantspannungs-LED-Treiber 60W, PWM;MW.PWM-60KN;MEAN WELL;PWM-60KN;;MEAN WELL;1;stk;KNX Dimmaktor;Konstantspannung 60W;;PWM-60KN;KNX;230V AC;;;;53;35;150;;;;
+MEAN WELL PWM-120KN KNX Konstantspannungs-LED-Treiber 120W, PWM;MW.PWM-120KN;MEAN WELL;PWM-120KN;;MEAN WELL;1;stk;KNX Dimmaktor;Konstantspannung 120W;;PWM-120KN;KNX;230V AC;;;;63;37,5;191;;;;
 MEAN WELL HDR-15-24 Hutschienen-Netzteil 1-phasig 24V DC 0,63A 15W 1TE;MW.HDR-15-24;MEAN WELL;HDR-15-24;;;1;stk;Netzteil;;;HDR-15-24;Spannungsquelle und Generator;24V DC;0.63A;;;;;;;;;4711287421643
 MEAN WELL HDR-30-24 Hutschienen-Netzteil 1-phasig 24V DC 1,5A 36W 2TE;MW.HDR-30-24;MEAN WELL;HDR-30-24;;;1;stk;Netzteil;;;HDR-30-24;Spannungsquelle und Generator;24V DC;1.5A;;;;;;;;;4021087036610
 MEAN WELL HDR-60-24 Hutschienen-Netzteil 1-phasig 24V DC 2,5A 60W 3TE;MW.HDR-60-24;MEAN WELL;HDR-60-24;;;1;stk;Netzteil;;;HDR-60-24;Spannungsquelle und Generator;24V DC;2.5A;;;;;;;;;4021087036566
@@ -10,3 +22,15 @@ MEAN WELL NDR-240-24 Industrie-Hutschienen-Netzteil 1-phasig 24V DC 10A 240W;MW.
 MEAN WELL NDR-480-24 Industrie-Hutschienen-Netzteil 1-phasig 24V DC 20A 480W;MW.NDR-480-24;MEAN WELL;NDR-480-24;;;1;stk;Netzteil;;;NDR-480-24;Spannungsquelle und Generator;24V DC;20A;;;;;;;;;4711287422305
 MEAN WELL SDR-240-24 High-Efficiency Hutschienen-Netzteil 1-phasig 24V DC 10A 240W;MW.SDR-240-24;MEAN WELL;SDR-240-24;;;1;stk;Netzteil;;;SDR-240-24;Spannungsquelle und Generator;24V DC;10A;;;;;;;;;4021087017954
 MEAN WELL SDR-480-24 High-Efficiency Hutschienen-Netzteil 1-phasig 24V DC 20A 480W;MW.SDR-480-24;MEAN WELL;SDR-480-24;;;1;stk;Netzteil;;;SDR-480-24;Spannungsquelle und Generator;24V DC;20A;;;;;;;;;4711287422404
+MEAN WELL MDR-20-24 Hutschienen-Netzteil 1-phasig 24V DC 1A 24W;MW.MDR-20-24;MEAN WELL;MDR-20-24;;MEAN WELL;1;stk;Netzteil;;;MDR-20-24;Spannungsquelle und Generator;24V DC;1A;;;22,5;90;100;;;;
+MEAN WELL MDR-40-24 Hutschienen-Netzteil 1-phasig 24V DC 1,7A 40W;MW.MDR-40-24;MEAN WELL;MDR-40-24;;MEAN WELL;1;stk;Netzteil;;;MDR-40-24;Spannungsquelle und Generator;24V DC;1,7A;;;40;90;100;;;;
+MEAN WELL MDR-60-24 Hutschienen-Netzteil 1-phasig 24V DC 2,5A 60W;MW.MDR-60-24;MEAN WELL;MDR-60-24;;MEAN WELL;1;stk;Netzteil;;;MDR-60-24;Spannungsquelle und Generator;24V DC;2,5A;;;40;90;100;;;;
+MEAN WELL MDR-100-24 Hutschienen-Netzteil 1-phasig 24V DC 4A 96W;MW.MDR-100-24;MEAN WELL;MDR-100-24;;MEAN WELL;1;stk;Netzteil;;;MDR-100-24;Spannungsquelle und Generator;24V DC;4A;;;55;90;100;;;;
+MEAN WELL EDR-75-24 Industrie-Hutschienen-Netzteil 1-phasig 24V DC 3,2A 75W;MW.EDR-75-24;MEAN WELL;EDR-75-24;;MEAN WELL;1;stk;Netzteil;;;EDR-75-24;Spannungsquelle und Generator;24V DC;3,2A;;;32;125,2;102;;;;
+MEAN WELL EDR-120-24 Industrie-Hutschienen-Netzteil 1-phasig 24V DC 5A 120W;MW.EDR-120-24;MEAN WELL;EDR-120-24;;MEAN WELL;1;stk;Netzteil;;;EDR-120-24;Spannungsquelle und Generator;24V DC;5A;;;40;125,2;113,5;;;;
+MEAN WELL EDR-150-24 Industrie-Hutschienen-Netzteil 1-phasig 24V DC 6,5A 156W;MW.EDR-150-24;MEAN WELL;EDR-150-24;;MEAN WELL;1;stk;Netzteil;;;EDR-150-24;Spannungsquelle und Generator;24V DC;6,5A;;;40;125,2;113,5;;;;
+MEAN WELL TDR-240-24 Industrie-Hutschienen-Netzteil 3-phasig 340-550V AC auf 24V DC 10A 240W;MW.TDR-240-24;MEAN WELL;TDR-240-24;;MEAN WELL;1;stk;Netzteil;3-phasig;;TDR-240-24;Spannungsquelle und Generator;24V DC;10A;;;63;125,2;113,5;;;;
+MEAN WELL TDR-480-24 Industrie-Hutschienen-Netzteil 3-phasig 340-550V AC auf 24V DC 20A 480W;MW.TDR-480-24;MEAN WELL;TDR-480-24;;MEAN WELL;1;stk;Netzteil;3-phasig;;TDR-480-24;Spannungsquelle und Generator;24V DC;20A;;;85,5;125,2;128,5;;;;
+MEAN WELL TDR-960-24 Industrie-Hutschienen-Netzteil 3-phasig 340-550V AC auf 24V DC 40A 960W;MW.TDR-960-24;MEAN WELL;TDR-960-24;;MEAN WELL;1;stk;Netzteil;3-phasig;;TDR-960-24;Spannungsquelle und Generator;24V DC;40A;;;110;125,2;150;;;;
+MEAN WELL DUPS20 DC-USV-Modul Hutschiene 24V DC 20A;MW.DUPS20;MEAN WELL;DUPS20;;MEAN WELL;1;stk;DC-USV;24V DC-USV;;DUPS20;Spannungsquelle und Generator;24V DC;20A;;;40;125,2;113,5;;;;
+MEAN WELL DUPS40 DC-USV-Modul Hutschiene 24V DC 40A;MW.DUPS40;MEAN WELL;DUPS40;;MEAN WELL;1;stk;DC-USV;24V DC-USV;;DUPS40;Spannungsquelle und Generator;24V DC;40A;;;63;125,2;113,5;;;;
