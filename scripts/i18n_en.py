@@ -134,6 +134,7 @@ FUNCTION_TO_EN: dict[str, str] = {
     "SAT-Antenne": "Satellite dish",
     "Antennendose": "Antenna outlet",
     "Koaxialkabel": "Coaxial cable",
+    "Gabellichtschranke": "Fork light barrier",
     "Pegelsonde": "Hydrostatic level probe",
     "Radar-Füllstandssensor": "Radar level sensor",
     "Sauerstoffsensor": "Dissolved oxygen sensor",
@@ -1481,6 +1482,15 @@ DESC_REPLACEMENTS: list[tuple[str, str]] = [
     ("Überlastschutz", "overload protection"),
     ("Koaxialkabel", "coaxial cable"),
     ("vorkonfektioniert", "pre-assembled"),
+    ("Gabellichtschranke", "fork light barrier"),
+    ("Gabelweite", "fork width"),
+    ("Schenkellänge", "fork depth"),
+    ("Induktiver Ringsensor", "inductive ring sensor"),
+    ("Innendurchmesser", "inner diameter"),
+    ("Induktiver Näherungssensor", "inductive proximity sensor"),
+    ("Reflexionslichttaster", "diffuse photoelectric sensor"),
+    ("Reflexionslichtschranke", "retro-reflective photoelectric sensor"),
+    ("90-Grad-Winkeloptik", "90° angled optics"),
 ]
 
 # Pre-compile regex patterns for speed and accuracy

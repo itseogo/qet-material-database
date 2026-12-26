@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:31:52Z",
-  "commit": "8af224d",
+  "database_updated": "2026-12-26T16:33:42Z",
+  "commit": "99ff1c0",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "953554495e100e935761b9d8c5f8c9465f0aa28cf23337b1639d93d808c5fbdb",
+  "all_sha256": "ecaf542a450731ab3601723e65eb14479e9d7e0e82600b11040efbbdc1bb5686",
   "manufacturers": [
     {
       "id": "abb",
@@ -171,6 +171,14 @@
       "items": 47,
       "updated": "2026-12-26T15:36:53Z",
       "sha256": "49ea4a19de76ac118f72adb11a2ae486758fd0cee486779ff0996dccc3381c82"
+    },
+    {
+      "id": "di_soric_gmbh_co_kg",
+      "name": "di-soric GmbH & Co. KG",
+      "file": "manufacturers/di_soric_gmbh_co_kg.csv",
+      "items": 18,
+      "updated": "2026-12-26T16:33:42Z",
+      "sha256": "9a58aaa208f55624d1206338546372b2176be2e62e84e28bd0093c86739f574a"
     },
     {
       "id": "digitus",
@@ -969,7 +977,7 @@
       "name": "TechniSat Digital GmbH",
       "file": "manufacturers/technisat_digital_gmbh.csv",
       "items": 22,
-      "updated": "2026-12-26T16:31:52Z",
+      "updated": "2026-12-26T16:31:59Z",
       "sha256": "a80fbf76da164b3fd97eedc4f43d8249da6bfc7a9bb06c7c697d8c933e36c6b7"
     },
     {
