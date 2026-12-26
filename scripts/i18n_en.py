@@ -135,6 +135,7 @@ FUNCTION_TO_EN: dict[str, str] = {
     "Antennendose": "Antenna outlet",
     "Koaxialkabel": "Coaxial cable",
     "Gabellichtschranke": "Fork light barrier",
+    "Personenschutzschalter": "Portable RCD (PRCD)",
     "Pegelsonde": "Hydrostatic level probe",
     "Radar-Füllstandssensor": "Radar level sensor",
     "Sauerstoffsensor": "Dissolved oxygen sensor",
@@ -1491,6 +1492,13 @@ DESC_REPLACEMENTS: list[tuple[str, str]] = [
     ("Reflexionslichttaster", "diffuse photoelectric sensor"),
     ("Reflexionslichtschranke", "retro-reflective photoelectric sensor"),
     ("90-Grad-Winkeloptik", "90° angled optics"),
+    ("Personenschutz-Schnurzwischengerät", "portable inline RCD"),
+    ("Personenschutzschalter", "portable RCD"),
+    ("Verlängerungsleitung", "extension cord"),
+    ("Sicherheitsschloss", "safety lock"),
+    ("Klappdeckel", "hinged lid"),
+    ("arktisweiß", "arctic white"),
+    ("cremeweiß", "cream white"),
 ]
 
 # Pre-compile regex patterns for speed and accuracy

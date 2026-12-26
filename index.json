@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T16:33:42Z",
-  "commit": "99ff1c0",
+  "database_updated": "2026-12-26T16:35:37Z",
+  "commit": "57d237e",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "ecaf542a450731ab3601723e65eb14479e9d7e0e82600b11040efbbdc1bb5686",
+  "all_sha256": "64c7494bd4d0851f549eaadba0dd9abfd7314c99bd5c8bdfac4dfc93bdc5affc",
   "manufacturers": [
     {
       "id": "abb",
@@ -177,7 +177,7 @@
       "name": "di-soric GmbH & Co. KG",
       "file": "manufacturers/di_soric_gmbh_co_kg.csv",
       "items": 18,
-      "updated": "2026-12-26T16:33:42Z",
+      "updated": "2026-12-26T16:33:49Z",
       "sha256": "9a58aaa208f55624d1206338546372b2176be2e62e84e28bd0093c86739f574a"
     },
     {
@@ -427,6 +427,14 @@
       "items": 34,
       "updated": "2026-12-22T18:40:57Z",
       "sha256": "595ef9dce344439a19e2bca421a36ebbecb20d0c2ce3a21e7059f6ba99185fbc"
+    },
+    {
+      "id": "heinrich_kopp_gmbh",
+      "name": "Heinrich Kopp GmbH",
+      "file": "manufacturers/heinrich_kopp_gmbh.csv",
+      "items": 22,
+      "updated": "2026-12-26T16:35:37Z",
+      "sha256": "15ca51762e2a760fbf69e5f97d2fdce2033718723cf2be1c36562798af03f42a"
     },
     {
       "id": "helios_ventilatoren_gmbh_co_kg",
