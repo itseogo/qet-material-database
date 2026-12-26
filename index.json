@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T00:40:54Z",
-  "commit": "3082ef1",
+  "database_updated": "2026-12-26T00:44:29Z",
+  "commit": "0e38e71",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "be262aa6c49a65eeab20b6385088b2f4c1812c9fa384034ae89ae1d464e58a85",
+  "all_sha256": "442f3719e1765569404c2ef7bf31bc0c4320473766d43c3b0a5ad6a018d9b63c",
   "manufacturers": [
     {
       "id": "abb",
@@ -141,6 +141,14 @@
       "sha256": "14a879d5aa5eb4d29851b2cb441947098b3a9595f18b231f96a44b1cb2bda7bc"
     },
     {
+      "id": "e_dold_soehne_gmbh_co_kg",
+      "name": "E. Dold & Söhne GmbH & Co. KG",
+      "file": "manufacturers/e_dold_soehne_gmbh_co_kg.csv",
+      "items": 39,
+      "updated": "2026-12-26T00:44:29Z",
+      "sha256": "6cfa9eccbee56977013328bf963ad5babc69aa50ddacd24bd73d056de52ba1e5"
+    },
+    {
       "id": "eaton",
       "name": "Eaton",
       "file": "manufacturers/eaton.csv",
@@ -187,6 +195,14 @@
       "items": 36,
       "updated": "2026-12-23T16:25:12Z",
       "sha256": "a2f27c6edee79654968167cf0b6ebe1011c4891b5fc07b7d498b26f56d3c7b0a"
+    },
+    {
+      "id": "euchner_gmbh_co_kg",
+      "name": "EUCHNER GmbH + Co. KG",
+      "file": "manufacturers/euchner_gmbh_co_kg.csv",
+      "items": 84,
+      "updated": "2026-12-26T00:44:29Z",
+      "sha256": "7aad206d004f679148ff3598e9d8ea49ce0c4846b8e763a963ac9daf0c1fdcf9"
     },
     {
       "id": "f_tronic_gmbh",
@@ -241,7 +257,7 @@
       "name": "GEWISS",
       "file": "manufacturers/gewiss.csv",
       "items": 122,
-      "updated": "2026-12-26T00:40:54Z",
+      "updated": "2026-12-26T00:41:10Z",
       "sha256": "26f92c3ceb012e200fe49273c9033696c421de76f1682804f0377fbad08accd8"
     },
     {
@@ -349,6 +365,14 @@
       "sha256": "5279ff6ccac5f3adaf269b9e11bbd1ea668484703a182a91085d95e56ec3fd9d"
     },
     {
+      "id": "k_a_schmersal_gmbh_co_kg",
+      "name": "K.A. Schmersal GmbH & Co. KG",
+      "file": "manufacturers/k_a_schmersal_gmbh_co_kg.csv",
+      "items": 65,
+      "updated": "2026-12-26T00:44:29Z",
+      "sha256": "cf706dd81c0568fd883c5fb47d388f64a41db90ad8ca07cda5503e66a366131e"
+    },
+    {
       "id": "keba",
       "name": "KEBA",
       "file": "manufacturers/keba.csv",
@@ -401,7 +425,7 @@
       "name": "Maico Elektroapparate-Fabrik GmbH",
       "file": "manufacturers/maico_elektroapparate_fabrik_gmbh.csv",
       "items": 76,
-      "updated": "2026-12-26T00:40:54Z",
+      "updated": "2026-12-26T00:41:10Z",
       "sha256": "b03c0e218b1da67f78ba633137d2ebde35973fb102f2a6b36cc9500706931214"
     },
     {
@@ -627,6 +651,14 @@
       "items": 14,
       "updated": "2026-12-22T17:16:38Z",
       "sha256": "218b4f7f07b6694f3caca8c0143d4e60eea621db436fda73df56b642587e2131"
+    },
+    {
+      "id": "socomec",
+      "name": "Socomec",
+      "file": "manufacturers/socomec.csv",
+      "items": 51,
+      "updated": "2026-12-26T00:44:29Z",
+      "sha256": "f17615e51ba79cc8beb1c294d90e69f4e87d0d3af4a112206f9b710de78327b4"
     },
     {
       "id": "spelsberg",

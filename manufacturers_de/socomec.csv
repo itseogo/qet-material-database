@@ -1,0 +1,53 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
+Socomec 48250080 Modul Impulsausgang + Überwachung DIRIS A20;SOCOMEC.48250080;Socomec;48250080;;Socomec;1;stk;Energiezähler;;;48250080;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596031755325
+Socomec 48250090 Modul Impulsausgänge DIRIS A30/A41/ATyS/ATyS;SOCOMEC.48250090;Socomec;48250090;;Socomec;1;stk;Energiezähler;;;48250090;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596031230273
+Socomec 48250092 Modul RS485 DIRIS A30/A41/ATyS;SOCOMEC.48250092;Socomec;48250092;;Socomec;1;stk;Energiezähler;;;48250092;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596031230297
+Socomec 48250093 Modul Analogausgang 2 x 0/4-20 mA DIRIS/ATyS;SOCOMEC.48250093;Socomec;48250093;;Socomec;1;stk;Energiezähler;;;48250093;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596031230303
+Socomec 48250094 2 Eingänge/2Ausgänge Modul DIRIS A30/A41;SOCOMEC.48250094;Socomec;48250094;;Socomec;1;stk;Energiezähler;;;48250094;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596031230310
+Socomec 48250097 Speichermodul für DIRIS A30/A41;SOCOMEC.48250097;Socomec;48250097;;Socomec;1;stk;Energiezähler;;;48250097;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596031790135
+Socomec 48250203 Ethernet Modul DIRIS A30/A41/A60 & ATyS p;SOCOMEC.48250203;Socomec;48250203;;Socomec;1;stk;Energiezähler;;;48250203;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596031936748
+Socomec 48250205 Modul PROFIBUS-DP DIRIS A-30;SOCOMEC.48250205;Socomec;48250205;;Socomec;1;stk;Energiezähler;;;48250205;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596031936762
+Socomec 48250401 Multimessgerät DIRIS A-10 mit Kommunikation RS485;SOCOMEC.48250401;Socomec;48250401;;Socomec;1;stk;Energiezähler;;;48250401;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596033014802
+Socomec 48250403 Multifunktionsmessgerät DIRIS A-30;SOCOMEC.48250403;Socomec;48250403;;Socomec;1;stk;Energiezähler;;;48250403;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596033014833
+Socomec 48250405 Multifunktionsmessgerät DIRIS A-30 12-48 VDC;SOCOMEC.48250405;Socomec;48250405;;Socomec;1;stk;Energiezähler;;;48250405;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596033014864
+Socomec 48250406 Multifunktionsmessgerät DIRIS A-41 12-48 VDC;SOCOMEC.48250406;Socomec;48250406;;Socomec;1;stk;Energiezähler;;;48250406;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596033014871
+Socomec 48250501 Multifunktionsmessgerät DIRIS A-40 Ether. 3In/2Out;SOCOMEC.48250501;Socomec;48250501;;Socomec;1;stk;Energiezähler;;;48250501;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596033009136
+Socomec 48290000 DIRIS B-30 RS485 - Modbus - 230 VAC DIGIWARE;SOCOMEC.48290000;Socomec;48290000;;Socomec;1;stk;Energiezähler;;;48290000;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596032773083
+Socomec 48290102 DIRIS U-30 Analyse DIGIWARE;SOCOMEC.48290102;Socomec;48290102;;Socomec;1;stk;Energiezähler;;;48290102;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596032776374
+Socomec 48290110 DIRIS I-30 Zählung - 3 Stromeingänge DIGIWARE;SOCOMEC.48290110;Socomec;48290110;;Socomec;1;stk;Energiezähler;;;48290110;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596032776381
+Socomec 48290130 DIRIS I-35 Analyse - 3 Stromeingänge DIGIWARE;SOCOMEC.48290130;Socomec;48290130;;Socomec;1;stk;Energiezähler;;;48290130;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596032776404
+Socomec 48290150 DIRIS U-31DC 24-48VDC Analyse DIGIWARE;SOCOMEC.48290150;Socomec;48290150;;Socomec;1;stk;Energiezähler;;;48290150;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596033002830
+Socomec 48290156 DIRIS I-30DC Zählung 3 DC Stromeingänge DIGIWARE;SOCOMEC.48290156;Socomec;48290156;;Socomec;1;stk;Energiezähler;;;48290156;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596033002885
+Socomec 48290165 DIRIS DIGIWARE BCM-1818 80A;SOCOMEC.48290165;Socomec;48290165;;Socomec;1;stk;Energiezähler;;;48290165;Messgeräte, Prüfeinrichtungen;230/400 V AC;80 A;;;;;;;;;3596033199790
+Socomec 48290221 DIRIS Digiware M-50;SOCOMEC.48290221;Socomec;48290221;;Socomec;1;stk;Energiezähler;;;48290221;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596033071133
+Socomec 48290222 DIRIS Digiware M-70;SOCOMEC.48290222;Socomec;48290222;;Socomec;1;stk;Energiezähler;;;48290222;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596033071140
+Socomec 48290281 RJ9-Kabel für Display DIRIS D-30 - 3 m DIGIWARE;SOCOMEC.48290281;Socomec;48290281;;Socomec;1;stk;Energiezähler;;;48290281;Messgeräte, Prüfeinrichtungen;230/400 V AC;;;;;;;;;;3596032776794
+Socomec 21PV8154 SIRCO MC PV 40A Rückmontage 1000VDC 4+4P 3MPPT;SOCOMEC.21PV8154;Socomec;21PV8154;;Socomec;1;stk;Lasttrennschalter;;;21PV8154;Schutzeinrichtungen;1000 V DC;40 A;;;52;78;67,5;;;;3596032776930
+Socomec 22003004 SIRCO M1 3x40A Grundgerät Frontantrieb;SOCOMEC.22003004;Socomec;22003004;;Socomec;1;stk;Lasttrennschalter;;;22003004;Schutzeinrichtungen;400 V AC;40 A;;;45;68;64;;;;3596031825424
+Socomec 22003009 SIRCO M2 CD 3X100A;SOCOMEC.22003009;Socomec;22003009;;Socomec;1;stk;Lasttrennschalter;;;22003009;Schutzeinrichtungen;400 V AC;100 A;;;;;;;;;3596032796556
+Socomec 22304004 Lastumschalter Sirco M1 4x40A;SOCOMEC.22304004;Socomec;22304004;;Socomec;1;stk;Lastumschalter;;;22304004;Schutzeinrichtungen;400 V AC;40 A;;;;;;;;;3596031962983
+Socomec 22304006 Lastumschalter Sirco M2 4x63A;SOCOMEC.22304006;Socomec;22304006;;Socomec;1;stk;Lastumschalter;;;22304006;Schutzeinrichtungen;400 V AC;63 A;;;;;;;;;3596031963096
+Socomec 22304008 Lastumschalter Sirco M2 4x80A;SOCOMEC.22304008;Socomec;22304008;;Socomec;1;stk;Lastumschalter;;;22304008;Schutzeinrichtungen;400 V AC;80 A;;;;;;;;;3596031983377
+Socomec 26003026 SIRCO 3x250A Grundgerät Frontantrieb;SOCOMEC.26003026;Socomec;26003026;;Socomec;1;stk;Lasttrennschalter;;;26003026;Schutzeinrichtungen;400 V AC;250 A;;;;;;;;;3596031118410
+Socomec 26004017 SIRCO 4x160A Grundgerät Frontantrieb;SOCOMEC.26004017;Socomec;26004017;;Socomec;1;stk;Lasttrennschalter;;;26004017;Schutzeinrichtungen;400 V AC;160 A;;;;;;;;;3596031118700
+Socomec 26016025 SIRCO 6x250A Grundgerät Frontantrieb;SOCOMEC.26016025;Socomec;26016025;;Socomec;1;stk;Lasttrennschalter;;;26016025;Schutzeinrichtungen;400 V AC;250 A;;;;;;;;;3596031119424
+Socomec 26AC3025 SIRCO AC 3X250A Grundgerät Frontantrieb 690Vac;SOCOMEC.26AC3025;Socomec;26AC3025;;Socomec;1;stk;Lasttrennschalter;;;26AC3025;Schutzeinrichtungen;690 V AC;250 A;;;;;;;;;3596032774424
+Socomec 26AC3040 SIRCO AC 3X400A Grundgerät Frontantrieb 690Vac;SOCOMEC.26AC3040;Socomec;26AC3040;;Socomec;1;stk;Lasttrennschalter;;;26AC3040;Schutzeinrichtungen;690 V AC;400 A;;;230;235;160;;;;3596032774448
+Socomec 41090019 1-polige Überbrückungs. SIRCOVER-ATyS 125-200A;SOCOMEC.41090019;Socomec;41090019;;Socomec;1;stk;Lastumschalter;;;41090019;Schutzeinrichtungen;400 V AC;;;;;;;;;;3596031205547
+Socomec 41090021 1er oder 2er HS voreilend Öff. SIRCOVER 125-1800A;SOCOMEC.41090021;Socomec;41090021;;Socomec;1;stk;Lastumschalter;;;41090021;Schutzeinrichtungen;400 V AC;;;;;;;;;;3596031205554
+Socomec 41090063 1-polige Überbrückungs. SIRCOVER-ATyS 630A;SOCOMEC.41090063;Socomec;41090063;;Socomec;1;stk;Lastumschalter;;;41090063;Schutzeinrichtungen;400 V AC;630 A;;;;;;;;;3596031205592
+Socomec 41092063 Satz von 2 Überbrückungen SIRCOVER und ATyS 630A;SOCOMEC.41092063;Socomec;41092063;;Socomec;1;stk;Lastumschalter;;;41092063;Schutzeinrichtungen;400 V AC;630 A;;;;;;;;;3596032045661
+Socomec 41093019 Satz von 3 Überbrückungen SIRCOVER-ATyS 125-200A;SOCOMEC.41093019;Socomec;41093019;;Socomec;1;stk;Lastumschalter;;;41093019;Schutzeinrichtungen;400 V AC;;;;;;;;;;3596031205660
+Socomec 41093063 Satz von 3 Überbrückungen SIRCOVER und ATyS 630A;SOCOMEC.41093063;Socomec;41093063;;Socomec;1;stk;Lastumschalter;;;41093063;Schutzeinrichtungen;400 V AC;630 A;;;;;;;;;3596031205707
+Socomec 41503026 SIRCOVER UL 3x260A Frontantrieb;SOCOMEC.41503026;Socomec;41503026;;Socomec;1;stk;Lastumschalter;;;41503026;Schutzeinrichtungen;400 V AC;260 A;;;;;;;;;
+Socomec 41AC3020 SIRCOVER 3X200A Grundgerät Frontantrieb;SOCOMEC.41AC3020;Socomec;41AC3020;;Socomec;1;stk;Lastumschalter;;;41AC3020;Schutzeinrichtungen;400 V AC;200 A;;;;;;;;;3596032736941
+Socomec 41AC3040 SIRCOVER 3X400A Grundgerät Frontantrieb;SOCOMEC.41AC3040;Socomec;41AC3040;;Socomec;1;stk;Lastumschalter;;;41AC3040;Schutzeinrichtungen;400 V AC;400 A;;;262;170;218;;;;3596032675646
+Socomec 41AC3063 SIRCOVER 3X630A Grundgerät Frontantrieb;SOCOMEC.41AC3063;Socomec;41AC3063;;Socomec;1;stk;Lastumschalter;;;41AC3063;Schutzeinrichtungen;400 V AC;630 A;;;;;;;;;3596032675660
+Socomec 41AC3160 SIRCOVER 3X1600A Grundgerät Frontantrieb;SOCOMEC.41AC3160;Socomec;41AC3160;;Socomec;1;stk;Lastumschalter;;;41AC3160;Schutzeinrichtungen;400 V AC;1600 A;;;;;;;;;3596032675707
+Socomec 41AC4025 SIRCOVER 4X250A Grundgerät Frontantrieb;SOCOMEC.41AC4025;Socomec;41AC4025;;Socomec;1;stk;Lastumschalter;;;41AC4025;Schutzeinrichtungen;400 V AC;250 A;;;;;;;;;3596032675622
+Socomec 41AC7016 SIRCOVER By-Pass I-0-II 3+6P 160A;SOCOMEC.41AC7016;Socomec;41AC7016;;Socomec;1;stk;Lastumschalter;;;41AC7016;Schutzeinrichtungen;400 V AC;160 A;;;;;;;;;3596032887803
+Socomec 41AC9025 SIRCOVER By-Pass I-0-II 4+8P 250A;SOCOMEC.41AC9025;Socomec;41AC9025;;Socomec;1;stk;Lastumschalter;;;41AC9025;Schutzeinrichtungen;400 V AC;250 A;;;;;;;;;3596032887940
+Socomec 41PV3063 SIRCOVER PV 3x630A Grundgerät Frontantrieb;SOCOMEC.41PV3063;Socomec;41PV3063;;Socomec;1;stk;Lastumschalter;;;41PV3063;Schutzeinrichtungen;400 V AC;630 A;;;;;;;;;3596032042530
+Socomec 44404010 Lastumschalter SIRCO VM1 überlap. 4x100A I-I+II-II;SOCOMEC.44404010;Socomec;44404010;;Socomec;1;stk;Lastumschalter;;;44404010;Schutzeinrichtungen;400 V AC;100 A;;;;;;;;;3596031221714
+Socomec 44404012 Lastumschalter SIRCO VM1 überlap. 4x125A I-I+II-II;SOCOMEC.44404012;Socomec;44404012;;Socomec;1;stk;Lastumschalter;;;44404012;Schutzeinrichtungen;400 V AC;125 A;;;;;;;;;3596031221721

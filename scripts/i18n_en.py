@@ -310,6 +310,9 @@ FUNCTION_TO_EN: dict[str, str] = {
     "CEE-Stecker": "CEE plug",
     "CEE-Kupplung": "CEE coupler",
     "CEE-Steckdose": "CEE socket",
+    "Überwachungsrelais": "Monitoring relay",
+    "Sicherheitszuhaltung": "Safety interlock",
+    "Positionsschalter": "Position switch",
 }
 
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions
@@ -318,6 +321,18 @@ DESC_REPLACEMENTS: list[tuple[str, str]] = [
     ("Sicheres Digitaleingangsmodul", "safe digital input module"),
     ("Analogausgangsmodul Spannung", "analog voltage output module"),
     ("AP-VERTEILER OHNE TUER", "surface-mount distribution board without door"),
+    ("Sicherheitsschalter mit getrenntem Betätiger", "safety switch with separate actuator"),
+    ("LICHTSCHRANKEN-SCHALTGERÄT", "light curtain safety module"),
+    ("Grundgerät Frontantrieb", "base unit front operation"),
+    ("Sicherheitszuhaltungen", "safety interlock"),
+    ("Sicherheitszuhaltung", "safety interlock"),
+    ("Positionsschalter", "position switch"),
+    ("Überwachungsrelais", "monitoring relay"),
+    ("NOT-AUS-MODUL", "emergency-stop safety module"),
+    ("Not-Aus-Modul", "emergency-stop safety module"),
+    ("STROMRELAIS", "current monitoring relay"),
+    ("Frontantrieb", "front operation"),
+    ("Rückmontage", "rear mounting"),
     ("Verzögerungszeitschalter", "delay timer"),
     ("Radial-Rohrventilator", "centrifugal duct fan"),
     ("einstellbarem Nachlauf", "adjustable overrun"),
