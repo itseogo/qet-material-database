@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-26T04:10:00Z",
-  "commit": "24403ef",
+  "database_updated": "2026-12-26T04:12:19Z",
+  "commit": "9429fef",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "d8b12eb455f98d6615274695719dac78cef606025bb8f652be2cc7f032b3b556",
+  "all_sha256": "e35ebf654b142aa0daa4a4524fc755860ed831eea256343270b5553b3f3ae87e",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers/abb.csv",
-      "items": 207,
+      "items": 235,
       "updated": "2026-12-26T00:56:42Z",
-      "sha256": "639d948487d78f0fbf4d7371d9d04514452a20d2bb1f0d954d073538459dc099"
+      "sha256": "8c1725ffe8c4d9d6d5d5407de16cbb95c60ec1c49fe823e605d69c3aeea943ef"
     },
     {
       "id": "abl",
@@ -224,9 +224,9 @@
       "id": "eaton",
       "name": "Eaton",
       "file": "manufacturers/eaton.csv",
-      "items": 204,
-      "updated": "2026-12-26T00:03:20Z",
-      "sha256": "5909ca03aab68ccdb0bf8f97fd4ddef4f9f00b013c7005eedaf5806cf615020c"
+      "items": 226,
+      "updated": "2026-12-26T04:12:19Z",
+      "sha256": "cd5937749fe61b0591b4b54eabc7aaa18582c5eca54a63af7d7e81ceb7a3e4a9"
     },
     {
       "id": "efb_elektronik",
@@ -425,7 +425,7 @@
       "name": "Hensel",
       "file": "manufacturers/hensel.csv",
       "items": 52,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T04:12:19Z",
       "sha256": "7c91ab8d1c847276426f23eb23cd3b1931468747231ac80f809b2b7249b993fa"
     },
     {
@@ -840,9 +840,9 @@
       "id": "siemens",
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
-      "items": 1008,
+      "items": 1036,
       "updated": "2026-12-26T03:50:12Z",
-      "sha256": "fd31f1a3ca2e32fd4396fd4f5781acb117cb0a2dc1bcd44c70c35fa8aee146bf"
+      "sha256": "3b4e18f03a94c3c06085d2bf35cc57002e473e8f55fcbd23f8be2010bf27f5ad"
     },
     {
       "id": "sma",
@@ -1064,9 +1064,9 @@
       "id": "ziehl",
       "name": "ZIEHL",
       "file": "manufacturers/ziehl.csv",
-      "items": 8,
+      "items": 14,
       "updated": "2026-12-22T17:16:38Z",
-      "sha256": "8ad7302204e76ff16f71b920e37359658a6849ac146b4336227f6a65971ca4e6"
+      "sha256": "a771866af485071c3ea4e8559e0d74a301536c506b9d9cbcc0541db918ef4f33"
     }
   ]
 }

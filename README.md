@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,502 items, English default):**
+> **Direct download – complete database (all 8,586 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -327,14 +327,14 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Wago** | [`Wago_all.csv`](data-english/Voltage_Source_Generator/Wago/Wago_all.csv) | `Pro2_Eco2_Netzteile` (Pro 2 1AC/3AC 5–40 A & Eco 2 1.25–20 A, 24 V DC), `Stromversorgungen` (51) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/Voltage_Source_Generator/Weidmueller/Weidmueller_all.csv) | `PROtop_PROeco_Netzteile` (PRO TOP1/TOP3 5–40 A & PRO ECO 3–20 A, 24 V DC) |
 
-#### `data-english/Relays_Contactors/` (535 items)
+#### `data-english/Relays_Contactors/` (619 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
-| **ABB** | [`ABB_all.csv`](data-english/Relays_Contactors/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Schuetze_AF80_AF116_B6` (25: AF80/AF96/AF116 power contactors & B6/BC6 mini contactors), `Installationsschuetze_ESB` (ESB20–ESB63 REG) |
+| **ABB** | [`ABB_all.csv`](data-english/Relays_Contactors/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Schuetze_AF80_AF116_B6` (25: AF80/AF96/AF116 power contactors & B6/BC6 mini contactors), `Installationsschuetze_ESB` (ESB20–ESB63 REG), `Ueberlast_und_Thermistorrelais_TF42_CM-MSS` (28: TF42 thermal overload relays & CM-MSS thermistor motor protection relays) |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-english/Relays_Contactors/Allen_Bradley/Allen_Bradley_all.csv) | `Schuetze_100C_Sicherheitsrelais_440R` (13: 100-C power contactors & 440R Guardmaster safety relays) |
 | **Doepke** | [`Doepke_all.csv`](data-english/Relays_Contactors/Doepke/Doepke_all.csv) | `Schuetze_HS` (HS 25-20 / HS25-40 25 A & HS63-40 63 A, 230 V AC; HS 2-024AC/25-40 & HS 3-024AC/63-40 with 24 V AC coil) |
 | **Dold** | [`Dold_all.csv`](data-english/Relays_Contactors/Dold/Dold_all.csv) | `Sicherheitsrelais_LG_BN_BG` (16: LG5925, BN5983 & BG5925 emergency-stop safety modules), `Ueberwachungsrelais_BA_IK_MK` (23: BA9053, IK9170 & MK9163 current & voltage monitoring relays) |
-| **Eaton** | [`Eaton_all.csv`](data-english/Relays_Contactors/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (`Z-S`, `Z-R`, `TLE`, `ETR2`/`ETR4`), `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC, screw & Push-in) |
+| **Eaton** | [`Eaton_all.csv`](data-english/Relays_Contactors/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (`Z-S`, `Z-R`, `TLE`, `ETR2`/`ETR4`), `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC, screw & Push-in), `Ueberlast_und_Thermistorrelais_ZB_EMT6` (22: ZB12/ZB32 thermal overload relays & EMT6 thermistor relays) |
 | **Eltako** | [`Eltako_all.csv`](data-english/Relais_Contactors/Eltako/Eltako_all.csv) | `Eltako_Reiheneinbau_Relais` (`ES12` impulse switches, `TLZ12` staircase timers, `MFZ12` multifunction timers, `ER12` relays), `Smart_Home_Baureihe14_und_61` (8: Series 14 FAM14/FSR14/FSB14/FUD14/FGW14-USB & Series 61 FSR61NP/FT55 EnOcean Smart Home) |
 | **Finder** | [`Finder_all.csv`](data-english/Relays_Contactors/Finder/Finder_all.csv) | `Finder_Relais_Zeitrelais` (Series `20`/`26` impulse, `14` staircase, `80` timer, `22` installation relays, `38`/`48`/`58` coupling relays, `40`/`55` plug-in relays) |
 | **Legrand** | [`Legrand_all.csv`](data-english/Relays_Contactors/Legrand/Legrand_all.csv) | `Installationsschuetze_CX3` (CX³ 25 A 2 NO / 4 NO REG with & without manual override) |
@@ -344,11 +344,12 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Schmersal** | [`Schmersal_all.csv`](data-english/Relays_Contactors/Schmersal/Schmersal_all.csv) | `Sicherheitsrelais_SRB` (24: SRB safety relay modules) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-english/Relays_Contactors/Schneider_Electric/Schneider_Electric_all.csv) | `Schneider_Relais_Zeitrelais` (`Acti9 iTL`, `Zelio RE17/RE22`, `Harmony RXM`), `Schuetze_TeSys_Deca_LC1D` (LC1D09–LC1D65A, 4–30 kW AC-3), `Installationsschuetze_Acti9_iCT` (25/40/63 A REG) |
 | **Shelly** | [`Shelly_all.csv`](data-english/Relays_Contactors/Shelly/Shelly_all.csv) | `Shelly_WLAN_Aktoren` (38 Wi-Fi devices: Shelly 1 / 1PM / 1L / 2L / 2PM / Plus 1 / Plus 1PM / Plus 2PM relays, Dimmer / Dimmer 2 / DALI Dimmer / 0-10V dimmers, Shutter, RGBW2 & Plus RGBW PM, EM / EM Mini / PM Mini energy meters, i4 & Plus i4 inputs; Gen3/Gen4/Mini/Plus variants) |
-| **Siemens** | [`Siemens_all.csv`](data-english/Relays_Contactors/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, screw & spring-loaded), `Stern_Dreieck_3RA24` (SIRIUS 3RA24 star-delta combinations 5.5–90 kW, 3RA29 assembly kits & 3RA2816 function module), `Installationsschuetze_5TT5` (20–63 A REG) |
+| **Siemens** | [`Siemens_all.csv`](data-english/Relays_Contactors/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, screw & spring-loaded), `Stern_Dreieck_3RA24` (SIRIUS 3RA24 star-delta combinations 5.5–90 kW, 3RA29 assembly kits & 3RA2816 function module), `Installationsschuetze_5TT5` (20–63 A REG), `Ueberlast_und_Thermistorrelais_3RU21_3RN20` (28: SIRIUS 3RU21 thermal overload relays & 3RN20 thermistor motor protection relays) |
 | **Theben** | [`Theben_all.csv`](data-english/Relays_Contactors/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` staircase timers, `TR 610`/`612 top3` & `SELEKTA 170 top3` digital/astro time switches) |
 | **Wago** | [`Wago_all.csv`](data-english/Relays_Contactors/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Series 788 2 CO & Series 858 4 CO, 24 V & 230 V, with & without manual override), `Relais_und_Optokopplermodule` (70) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-english/Relays_Contactors/Weidmueller/Weidmueller_all.csv) | `TERMSERIES_und_D_SERIES_Koppelrelais` (24: TERMSERIES TRS/TRP & D-SERIES DRI/DRM coupling relays & retaining clips) |
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-english/Relays_Contactors/Xylem_Flygt/Xylem_Flygt_all.csv) | `MiniCAS_II_Ueberwachungsrelais` (4: MiniCAS II pump supervision relays 24 V AC/DC, 120 V AC, 230 V AC & 11-pin DIN-rail socket) |
+| **ZIEHL** | [`Ziehl_all.csv`](data-english/Relays_Contactors/Ziehl/Ziehl_all.csv) | `Thermistor_und_Temperaturrelais_MS220_TR` (6: MS220/MSF220 thermistor & TR temperature monitoring relays) |
 
 #### `data-english/Protection_Devices/` (1,591 items)
 | Manufacturer | Combined file | Individual series |
@@ -407,7 +408,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.502 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.586 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -725,14 +726,14 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **SMA** | [`SMA_all.csv`](data-german/Photovoltaik/SMA/SMA_all.csv) | `Sunny_Tripower_Home_Storage` (Sunny Tripower Smart Energy 5–10 kW, Tripower X 12–25 kW & SMA Home Storage), `SMA_Home_Manager_Energy_Meter` (Sunny Home Manager 2.0 `HM-20` & Energy Meter `EMETER-20`) |
 | **Sungrow** | [`Sungrow_all.csv`](data-german/Photovoltaik/Sungrow/Sungrow_all.csv) | `Hybrid_Wechselrichter_SH_und_SBR_Batterien` (6: SH6.0RT/SH8.0RT/SH10RT Hybrid-Wechselrichter & SBR096/SBR128/SBR160 Hochvolt-LFP-Batteriespeicher) |
 
-#### `data-german/Relais_Schuetze/` (535 Artikel)
+#### `data-german/Relais_Schuetze/` (619 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
-| **ABB** | [`ABB_all.csv`](data-german/Relais_Schuetze/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Schuetze_AF80_AF116_B6` (25: AF80/AF96/AF116 Leistungsschütze & B6/BC6 Mini-Schütze), `Installationsschuetze_ESB` (ESB20–ESB63 REG) |
+| **ABB** | [`ABB_all.csv`](data-german/Relais_Schuetze/ABB/ABB_all.csv) | `ABB_Relais_Zeitrelais` (`E290`, `CT-MFS`/`CT-ERD`, `CR-M`/`CR-P`), `Schuetze_AF` (AF09–AF65, 4–30 kW AC-3), `Schuetze_AF80_AF116_B6` (25: AF80/AF96/AF116 Leistungsschütze & B6/BC6 Mini-Schütze), `Installationsschuetze_ESB` (ESB20–ESB63 REG), `Ueberlast_und_Thermistorrelais_TF42_CM-MSS` (28: TF42 thermische Überlastrelais & CM-MSS Thermistor-Motorschutzrelais) |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-german/Relais_Schuetze/Allen_Bradley/Allen_Bradley_all.csv) | `Schuetze_100C_Sicherheitsrelais_440R` (13: 100-C Leistungsschütze & 440R Guardmaster Sicherheitsrelais) |
 | **Doepke** | [`Doepke_all.csv`](data-german/Relais_Schuetze/Doepke/Doepke_all.csv) | `Schuetze_HS` (HS 25-20 / HS25-40 25 A & HS63-40 63 A mit 230 V AC; HS 2-024AC/25-40 & HS 3-024AC/63-40 mit 24 V AC Spule) |
 | **Dold** | [`Dold_all.csv`](data-german/Relais_Schuetze/Dold/Dold_all.csv) | `Sicherheitsrelais_LG_BN_BG` (16: LG5925, BN5983 & BG5925 Not-Aus-Module), `Ueberwachungsrelais_BA_IK_MK` (23: BA9053, IK9170 & MK9163 Strom- & Spannungsüberwachungsrelais) |
-| **Eaton** | [`Eaton_all.csv`](data-german/Relais_Schuetze/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (`Z-S`, `Z-R`, `TLE`, `ETR2`/`ETR4`), `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC, Schraub & Push-in) |
+| **Eaton** | [`Eaton_all.csv`](data-german/Relais_Schuetze/Eaton/Eaton_all.csv) | `Eaton_Relais_Zeitrelais` (`Z-S`, `Z-R`, `TLE`, `ETR2`/`ETR4`), `Schuetze_DILM` (DILM7–DILM65, 3–30 kW AC-3, 230 V AC & 24 V DC, Schraub & Push-in), `Ueberlast_und_Thermistorrelais_ZB_EMT6` (22: ZB12/ZB32 thermische Überlastrelais & EMT6 Thermistorrelais) |
 | **Eltako** | [`Eltako_all.csv`](data-german/Relais_Schuetze/Eltako/Eltako_all.csv) | `Eltako_Reiheneinbau_Relais` (`ES12` Stromstoßschalter, `TLZ12` Treppenlicht, `MFZ12` Multifunktions-Zeitrelais, `ER12` Schaltrelais), `Smart_Home_Baureihe14_und_61` (8: Baureihe 14 FAM14/FSR14/FSB14/FUD14/FGW14-USB & Baureihe 61 FSR61NP/FT55 EnOcean Smart Home) |
 | **Finder** | [`Finder_all.csv`](data-german/Relais_Schuetze/Finder/Finder_all.csv) | `Finder_Relais_Zeitrelais` (Serie `20`/`26` Stromstoß, `14` Treppenlicht, `80` Zeitrelais, `22` Installationsrelais, `38`/`48`/`58` Koppelrelais, `40`/`55` Steck-/Industrierelais) |
 | **Legrand** | [`Legrand_all.csv`](data-german/Relais_Schuetze/Legrand/Legrand_all.csv) | `Installationsschuetze_CX3` (CX³ 25 A 2S / 4S REG mit & ohne Handschalter) |
@@ -742,11 +743,12 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Schmersal** | [`Schmersal_all.csv`](data-german/Relais_Schuetze/Schmersal/Schmersal_all.csv) | `Sicherheitsrelais_SRB` (24: SRB Sicherheitsrelaisbausteine) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-german/Relais_Schuetze/Schneider_Electric/Schneider_Electric_all.csv) | `Schneider_Relais_Zeitrelais` (`Acti9 iTL`, `Zelio RE17/RE22`, `Harmony RXM`), `Schuetze_TeSys_Deca_LC1D` (LC1D09–LC1D65A, 4–30 kW AC-3), `Installationsschuetze_Acti9_iCT` (25/40/63 A REG) |
 | **Shelly** | [`Shelly_all.csv`](data-german/Relais_Schuetze/Shelly/Shelly_all.csv) | `Shelly_WLAN_Aktoren` (38 WLAN-Geräte: Shelly 1 / 1PM / 1L / 2L / 2PM / Plus 1 / Plus 1PM / Plus 2PM Schaltaktoren, Dimmer / Dimmer 2 / DALI Dimmer / 0-10V-Dimmer, Shutter, RGBW2 & Plus RGBW PM, EM / EM Mini / PM Mini Energiezähler, i4 & Plus i4 Eingangsmodule; Gen3/Gen4/Mini/Plus-Varianten) |
-| **Siemens** | [`Siemens_all.csv`](data-german/Relais_Schuetze/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, Schraub & Federzug), `Stern_Dreieck_3RA24` (SIRIUS 3RA24 Stern-Dreieck-Kombinationen 5,5–90 kW, 3RA29 Bausätze & 3RA2816 Funktionsmodul), `Installationsschuetze_5TT5` (20–63 A REG) |
+| **Siemens** | [`Siemens_all.csv`](data-german/Relais_Schuetze/Siemens/Siemens_all.csv) | `Siemens_5TT4_3RP25_Relais` (`5TT4`, `7LF45`, `3RP25`), `Schuetze_3RT2` (SIRIUS 3RT2 S00/S0/S2, 3–30 kW AC-3, Schraub & Federzug), `Stern_Dreieck_3RA24` (SIRIUS 3RA24 Stern-Dreieck-Kombinationen 5,5–90 kW, 3RA29 Bausätze & 3RA2816 Funktionsmodul), `Installationsschuetze_5TT5` (20–63 A REG), `Ueberlast_und_Thermistorrelais_3RU21_3RN20` (28: SIRIUS 3RU21 thermische Überlastrelais & 3RN20 Thermistor-Motorschutzrelais) |
 | **Theben** | [`Theben_all.csv`](data-german/Relais_Schuetze/Theben/Theben_all.csv) | `Theben_Zeitschaltuhren_ELPA` (`ELPA 6`/`ELPA 8` Treppenlicht, `TR 610`/`612 top3` & `SELEKTA 170 top3` Digital-/Astro-Zeitschaltuhren) |
 | **Wago** | [`Wago_all.csv`](data-german/Relais_Schuetze/Wago/Wago_all.csv) | `WAGO_788_858_Koppelrelais` (Serie 788 2 Wechsler & Serie 858 4 Wechsler, 24 V & 230 V, mit & ohne Handbedienung), `Relais_und_Optokopplermodule` (70) |
 | **Weidmüller** | [`Weidmueller_all.csv`](data-german/Relais_Schuetze/Weidmueller/Weidmueller_all.csv) | `TERMSERIES_und_D_SERIES_Koppelrelais` (24: TERMSERIES TRS/TRP & D-SERIES DRI/DRM Koppelrelais & Haltebügel) |
 | **Xylem Flygt** | [`Xylem_Flygt_all.csv`](data-german/Relais_Schuetze/Xylem_Flygt/Xylem_Flygt_all.csv) | `MiniCAS_II_Ueberwachungsrelais` (4: MiniCAS II Überwachungsrelais 24 V AC/DC, 120 V AC, 230 V AC & 11-poliger Hutschienensockel) |
+| **ZIEHL** | [`Ziehl_all.csv`](data-german/Relais_Schuetze/Ziehl/Ziehl_all.csv) | `Thermistor_und_Temperaturrelais_MS220_TR` (6: MS220/MSF220 Thermistor- & TR Temperaturüberwachungsrelais) |
 
 #### `data-german/Schutzeinrichtungen/` (1.591 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |

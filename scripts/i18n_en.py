@@ -416,6 +416,8 @@ FUNCTION_TO_EN: dict[str, str] = {
     "Kleinverteiler Hohlwand": "Hollow-wall distribution board",
     "Isolierstoffgehäuse": "Insulated plastic enclosure",
     "Zubehör Gehäuse": "Enclosure accessory",
+    "Thermisches Überlastrelais": "Thermal overload relay",
+    "Thermistor-Motorschutzrelais": "Thermistor motor protection relay",
 }
 
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions
