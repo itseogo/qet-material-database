@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 8,075 items, English default):**
+> **Direct download – complete database (all 8,179 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -91,12 +91,12 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Tinkerforge** | [`Tinkerforge_all.csv`](data-english/E_Mobility/Tinkerforge/Tinkerforge_all.csv) | `WARP3_Charger_Wallbox` (WARP3 Charger Smart & Pro 11/22 kW 5 m / 7.5 m Type 2 cable MID/RFID) |
 | **VW / Elli** | [`VW_Elli_all.csv`](data-english/E_Mobility/VW_Elli/VW_Elli_all.csv) | `ID_Charger_Elli_Wallbox` (ID. Charger Connect 2 & Pro 2 11/22 kW 4.5 m / 7.5 m Type 2 cable MID/LTE) |
 
-#### `data-english/Sensors_Switches_Pushbuttons/` (945 items)
+#### `data-english/Sensors_Switches_Pushbuttons/` (1,049 items)
 | Manufacturer | Combined file | Individual series |
 | :--- | :--- | :--- |
 | **Berker** | [`Berker_all.csv`](data-english/Sensors_Switches_Pushbuttons/Berker/Berker_all.csv) | `S1_und_W1_IP55` (41: Berker S.1/B.3/B.7 flush-mount & W.1 IP55 surface-mount switches, pushbuttons & SCHUKO sockets) |
 | **Busch-Jaeger** | [`Busch-Jaeger_all.csv`](data-english/Sensors_Switches_Pushbuttons/Busch-Jaeger/Busch-Jaeger_all.csv) | `Schalter_Steckdosen_UP_Ocean_IP44` (25: 2000/6 US, 20 EUC flush-mount & Ocean IP44 surface-mount switches & SCHUKO sockets) |
-| **EUCHNER** | [`Euchner_all.csv`](data-english/Sensors_Switches_Pushbuttons/Euchner/Euchner_all.csv) | `Sicherheitsschalter_NZ_TZ_CES_MGB` (84: NZ1/TZ1/CES/MGB safety switches & position switches) |
+| **EUCHNER** | [`Euchner_all.csv`](data-english/Sensors_Switches_Pushbuttons/Euchner/Euchner_all.csv) | `Sicherheitsschalter_NZ_TZ_CES_MGB` (84: NZ1/TZ1/CES/MGB safety switches & position switches), `Positionsschalter_und_Grenztaster` (48: NG/N1A/NB01/SN/EGT position switches, single & multiple limit switches), `Sicherheitsschalter_CTP_CEM_NP` (56: CTP/CEM/NP/NZ safety switches & interlocks) |
 | **ESYLUX** | [`ESYLUX_all.csv`](data-english/Sensors_Switches_Pushbuttons/ESYLUX/ESYLUX_all.csv) | `Praesenz_und_Bewegungsmelder` (25: PD-C 360i, MD-C 360i & RC 230i presence & motion detectors) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-english/Sensors_Switches_Pushbuttons/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET NC/NO/CO & twin thermostats for enclosures) |
 | **Gira** | [`Gira_all.csv`](data-english/Sensors_Switches_Pushbuttons/Gira/Gira_all.csv) | `System_55_und_Aufputz_IP44` (13: System 55 flush-mount & WG IP44 surface-mount switches & SCHUKO sockets) |
@@ -400,7 +400,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 8.075 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 8.179 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -482,12 +482,12 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Tinkerforge** | [`Tinkerforge_all.csv`](data-german/Elektromobilitaet/Tinkerforge/Tinkerforge_all.csv) | `WARP3_Charger_Wallbox` (WARP3 Charger Smart & Pro 11/22 kW 5 m / 7,5 m Typ 2 Kabel MID/RFID) |
 | **VW / Elli** | [`VW_Elli_all.csv`](data-german/Elektromobilitaet/VW_Elli/VW_Elli_all.csv) | `ID_Charger_Elli_Wallbox` (ID. Charger Connect 2 & Pro 2 11/22 kW 4,5 m / 7,5 m Typ 2 Kabel MID/LTE) |
 
-#### `data-german/Sensorik_Schalter_Taster/` (945 Artikel)
+#### `data-german/Sensorik_Schalter_Taster/` (1.049 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Berker** | [`Berker_all.csv`](data-german/Sensorik_Schalter_Taster/Berker/Berker_all.csv) | `S1_und_W1_IP55` (41: Berker S.1/B.3/B.7 UP & W.1 IP55 Aufputz Schalter, Taster & SCHUKO-Steckdosen) |
 | **Busch-Jaeger** | [`Busch-Jaeger_all.csv`](data-german/Sensorik_Schalter_Taster/Busch-Jaeger/Busch-Jaeger_all.csv) | `Schalter_Steckdosen_UP_Ocean_IP44` (25: 2000/6 US, 20 EUC UP & Ocean IP44 Aufputz Schalter & SCHUKO-Steckdosen) |
-| **EUCHNER** | [`Euchner_all.csv`](data-german/Sensorik_Schalter_Taster/Euchner/Euchner_all.csv) | `Sicherheitsschalter_NZ_TZ_CES_MGB` (84: NZ1/TZ1/CES/MGB Sicherheits- & Positionsschalter) |
+| **EUCHNER** | [`Euchner_all.csv`](data-german/Sensorik_Schalter_Taster/Euchner/Euchner_all.csv) | `Sicherheitsschalter_NZ_TZ_CES_MGB` (84: NZ1/TZ1/CES/MGB Sicherheits- & Positionsschalter), `Positionsschalter_und_Grenztaster` (48: NG/N1A/NB01/SN/EGT Positionsschalter, Endschalter, Einzel- & Reihen-Grenztaster), `Sicherheitsschalter_CTP_CEM_NP` (56: CTP/CEM/NP/NZ Sicherheitsschalter & Sicherheitszuhaltungen) |
 | **ESYLUX** | [`ESYLUX_all.csv`](data-german/Sensorik_Schalter_Taster/ESYLUX/ESYLUX_all.csv) | `Praesenz_und_Bewegungsmelder` (25: PD-C 360i, MD-C 360i & RC 230i Präsenz- & Bewegungsmelder) |
 | **Fuhrmeister** | [`Fuhrmeister_all.csv`](data-german/Sensorik_Schalter_Taster/Fuhrmeister/Fuhrmeister_all.csv) | `FR_Thermostate` (FR-SET Öffner/Schließer/Wechsler & Doppelthermostat für Schaltschränke) |
 | **Gira** | [`Gira_all.csv`](data-german/Sensorik_Schalter_Taster/Gira/Gira_all.csv) | `System_55_und_Aufputz_IP44` (13: System 55 UP & WG IP44 Aufputz Schalter & SCHUKO-Steckdosen) |
@@ -503,7 +503,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **STEGO** | [`STEGO_all.csv`](data-german/Sensorik_Schalter_Taster/STEGO/STEGO_all.csv) | `STEGO_Thermostate_Hygrotherme` (KTO 011 Öffner, KTS 011 Schließer, ZR 011 Zwillings-Thermostat, ETF 012 elektronischer Hygrotherm) |
 | **Turck** | [`Turck_all.csv`](data-german/Sensorik_Schalter_Taster/Turck/Turck_all.csv) | `Induktive_Sensoren_BI` (23: BI2/BI5 induktive Näherungssensoren M12/M18) |
 
-#### `data-german/SPS/` (483 Artikel)
+#### `data-german/SPS/` (499 Artikel)
 | Hersteller | Gesamtdatei | Einzelserien |
 | :--- | :--- | :--- |
 | **Allen-Bradley** | [`Allen_Bradley_all.csv`](data-german/SPS/Allen_Bradley/Allen_Bradley_all.csv) | `POINT_IO_1734` (12: POINT I/O 1734-AENT, 1734-IB4/IB8S/OB4E/OB8S/IR2/OE2V/OW2/EP24DC/TB Module), `CompactLogix_1769_Micro800_2080` (7: CompactLogix 1769 & Micro800 2080 Module) |
@@ -511,6 +511,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Beckhoff** | [`Beckhoff_all.csv`](data-german/SPS/Beckhoff/Beckhoff_all.csv) | `Beckhoff_EtherCAT_IO` (29 Artikel: EtherCAT-Koppler EK1814/EK1818/EK1828/EK1914, Klemmen EL1008/EL2008/EL2872/EL2904/EL2911/EL2912/EL4132/EL6021/EL6900/EL6910/EL6930/EL9012/EL9410, EtherCAT-Boxen EP1008/EP1918/EPP1008/EPP2339) |
 | **Brainboxes** | [`Brainboxes_all.csv`](data-german/SPS/Brainboxes/Brainboxes_all.csv) | `Ethernet_IO_Module` (ED-538 Ethernet auf 4 Relais & 8 digitale Eingänge + Serial Gateway, 5–30 V DC) |
 | **Eaton** | [`Eaton_all.csv`](data-german/SPS/Eaton/Eaton_all.csv) | `easyE4_Steuerrelais` (13 Artikel: easyE4 Steuerrelais UC/DC/AC-12RC1/12TC1/12RC1P, Digital-/Analog-Erweiterungen 8RE1/16RE1/8TE1/16TE1/6AE1/4PE1 & SmartWire-DT Kommunikationsmodul EASY-COM-SWD-C1) |
+| **Intesis** | [`Intesis_all.csv`](data-german/SPS/Intesis/Intesis_all.csv) | `Intesis_BACnet_Modbus_Gateways` (7: BACnet/Modbus/M-Bus/LG-Klima Protokoll-Gateways) |
 | **Moxa** | [`Moxa_all.csv`](data-german/SPS/Moxa/Moxa_all.csv) | `EDS_Switches` (EDS-2005/2008-EL, EDS-G2005/G2008-EL Gigabit, EDS-208A) |
 | **Omron** | [`Omron_all.csv`](data-german/SPS/Omron/Omron_all.csv) | `CJ1W_IO_Module` (CJ1W-ID232 32-Kanal 24 V DC Digitaleingangsmodul) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/SPS/Phoenix_Contact/Phoenix_Contact_all.csv) | `PLCnext_Axioline_F` (AXC F 2152/3152, AXL F BK PN, DI/DO/AI/AO/RTD), `FL_SWITCH` (FL SWITCH 1005N/1008N/1016N Unmanaged & 2005/2008 Managed) |

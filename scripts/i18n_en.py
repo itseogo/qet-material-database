@@ -393,6 +393,8 @@ FUNCTION_TO_EN: dict[str, str] = {
     "Bus-Gateway": "Bus gateway",
     "Funktaster": "Wireless pushbutton",
     "Zubehör Relais": "Relay accessory",
+    "Grenztaster": "Precision limit switch",
+    "Reihen-Grenztaster": "Multiple limit switch",
 }
 
 # Ordered longest-first phrase and word replacements for German -> English technical descriptions

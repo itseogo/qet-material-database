@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-26T03:54:01Z",
-  "commit": "e350964",
+  "database_updated": "2026-12-26T03:56:28Z",
+  "commit": "a00ec74",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "11b3fb1b61f3617af0fc9b95d71c55334fea596a870d5a038001da9bcb6d9817",
+  "all_sha256": "cfe9dc43729af858350661792d7e37c9f2210c4cb98ddcb11c3e1d0c440eb54c",
   "manufacturers": [
     {
       "id": "abb",
@@ -41,7 +41,7 @@
       "name": "AEG",
       "file": "manufacturers/aeg.csv",
       "items": 18,
-      "updated": "2026-12-26T03:54:01Z",
+      "updated": "2026-12-26T03:56:28Z",
       "sha256": "9b33091688ca5631670759a156a6effd6f8dfbfbcf0165b8263363ab5cec202c"
     },
     {
@@ -201,7 +201,7 @@
       "name": "E-T-A",
       "file": "manufacturers/e_t_a.csv",
       "items": 13,
-      "updated": "2026-12-26T03:54:01Z",
+      "updated": "2026-12-26T03:56:28Z",
       "sha256": "80f81fe5136d499666b06abb08d2e891f28537143d4dc11ee6c25686b94f6c44"
     },
     {
@@ -249,7 +249,7 @@
       "name": "Eltako",
       "file": "manufacturers/eltako.csv",
       "items": 34,
-      "updated": "2026-12-22T17:16:38Z",
+      "updated": "2026-12-26T03:56:28Z",
       "sha256": "b33fb739f6a0d628cc3e15c6292d3028170f7a5fb0081b714e6373bae48284ff"
     },
     {
@@ -289,16 +289,16 @@
       "name": "ETI",
       "file": "manufacturers/eti.csv",
       "items": 9,
-      "updated": "2026-12-26T03:54:01Z",
+      "updated": "2026-12-26T03:56:28Z",
       "sha256": "61b70eb6fc7a2c2337d1a2cd3a81e0b30c170c054e382b066b484e013f12bf69"
     },
     {
       "id": "euchner_gmbh_co_kg",
       "name": "EUCHNER GmbH + Co. KG",
       "file": "manufacturers/euchner_gmbh_co_kg.csv",
-      "items": 84,
+      "items": 188,
       "updated": "2026-12-26T00:46:33Z",
-      "sha256": "7aad206d004f679148ff3598e9d8ea49ce0c4846b8e763a963ac9daf0c1fdcf9"
+      "sha256": "10199c0227096fd47afb4b8d3778a13c1a6c7bf2c677c4175c35271cdf33bf7a"
     },
     {
       "id": "f_tronic_gmbh",
@@ -377,7 +377,7 @@
       "name": "GoodWe",
       "file": "manufacturers/goodwe.csv",
       "items": 1,
-      "updated": "2026-12-26T03:54:01Z",
+      "updated": "2026-12-26T03:56:28Z",
       "sha256": "783ef1b81c0f4d90fab12ac6bd4caddeee76f3fae207b210da873dc161a5701b"
     },
     {
@@ -385,7 +385,7 @@
       "name": "Hager",
       "file": "manufacturers/hager.csv",
       "items": 167,
-      "updated": "2026-12-26T03:50:12Z",
+      "updated": "2026-12-26T03:56:28Z",
       "sha256": "7a395858282f06fccf2fa035d27b87c835ac10698f11c63d33b392909022b010"
     },
     {
@@ -689,7 +689,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 191,
-      "updated": "2026-12-26T00:03:20Z",
+      "updated": "2026-12-26T03:56:28Z",
       "sha256": "aae79f214ff5e846117a5dc1ea6806c7f5e9b175d7d222421cc56e0a089ac237"
     },
     {
@@ -857,7 +857,7 @@
       "name": "Striebel & John",
       "file": "manufacturers/striebel_john.csv",
       "items": 34,
-      "updated": "2026-12-26T03:54:01Z",
+      "updated": "2026-12-26T03:56:28Z",
       "sha256": "e3b811b2c6e155fda43ba57e495eb3bbfb47cc5cee7f4e2b40445366c3e5fc25"
     },
     {
@@ -865,7 +865,7 @@
       "name": "Sungrow",
       "file": "manufacturers/sungrow.csv",
       "items": 6,
-      "updated": "2026-12-26T03:54:01Z",
+      "updated": "2026-12-26T03:56:28Z",
       "sha256": "8fab0c36a5d05375c67e91a4b32566e906227761199d806cf9db7ad832c54f43"
     },
     {
@@ -945,7 +945,7 @@
       "name": "Wago",
       "file": "manufacturers/wago.csv",
       "items": 1164,
-      "updated": "2026-12-24T02:30:23Z",
+      "updated": "2026-12-26T03:56:28Z",
       "sha256": "58473c5c4a3958115ae8e8140b2ca81df3911bffb731e498f0949dac970767b1"
     },
     {
@@ -961,7 +961,7 @@
       "name": "Weidmüller",
       "file": "manufacturers/weidmueller.csv",
       "items": 141,
-      "updated": "2026-12-26T00:03:20Z",
+      "updated": "2026-12-26T03:56:28Z",
       "sha256": "fddf4d61a6d2696b9aec4259bcb96b83a8ffc2e3c6f4032b4cdc4203c655f53c"
     },
     {
