@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-27T00:42:14Z",
-  "commit": "80b3dd8",
+  "database_updated": "2026-12-27T01:51:33Z",
+  "commit": "fce8694",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "2bdc11027b1412f46f7adb98955832723cad2cfe8dc940c34190356b001c06fd",
+  "all_sha256": "c24732c613d7c763aaded15527441e9857d9d0c34417876c23cfcca46caafadb",
   "manufacturers": [
     {
       "id": "abb",
@@ -969,8 +969,8 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44572,
-      "updated": "2026-12-27T00:42:14Z",
-      "sha256": "d3e593005c1d15c657aa296a563141044daf99e18521dd6d7e672aa26cfcf8a6"
+      "updated": "2026-12-27T01:51:33Z",
+      "sha256": "0bfbeec5cb9d95205fbebbbaadaee2fcf266e945519875b145266868006d593a"
     },
     {
       "id": "sma",
