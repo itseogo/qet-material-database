@@ -1,16 +1,16 @@
 Description textuelle;Numéro d'article;Fabricant;Numéro de commande;Numéro interne;Fournisseur;Quantité;Unité;Fonction;Commentaire;Notes;Modèle;Catégorie;Tension nominale;Courant nominal;Installation (=);Localisation (+);Largeur [mm];Hauteur [mm];Profondeur [mm];Bloc auxiliaire;Nombre d'âmes;Couleurs des âmes;GTIN;Tension de bobine;Puissance
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
 ZIEHL STWA1 Durchsteck-Current transformer to 100A with 1m connecting cable;ZHL.S225201;ZIEHL;S225201;;;1;pce;Transformateur de courant;;;STWA1;Appareils de mesure et de contrôle;;100A;;;;;;;;;;;
-ZIEHL STWA1H Current transformer for Hutschienenmontage with LED-indication;ZHL.S225506;ZIEHL;S225506;;;1;pce;Transformateur de courant;;;STWA1H;Appareils de mesure et de contrôle;;;;;;;;;;;4016138437621;;
+ZIEHL STWA1H Current transformer for DIN rail mounting with LED-indication;ZHL.S225506;ZIEHL;S225506;;;1;pce;Transformateur de courant;;;STWA1H;Appareils de mesure et de contrôle;;;;;;;;;;;4016138437621;;
 ZIEHL STWA1AH Elektronik-Current transformer 0-15A AC Ausgang 0-20mA;ZHL.S225579;ZIEHL;S225579;;;1;pce;Transformateur de courant;;;STWA1AH;Appareils de mesure et de contrôle;;15A;;;;;;;;;4016138437645;;
 ZIEHL STWA2AH Elektronik-Current transformer Analogausgang 0-20mA;ZHL.S225580;ZIEHL;S225580;;;1;pce;Transformateur de courant;;;STWA2AH;Appareils de mesure et de contrôle;;;;;;;;;;;4016138437669;;
-ZIEHL T221765 Kaltleiter-Relais AC 220-240 V, 2 CO;ZIE.MS220K;ZIEHL;MS220K;;;1;pce;Relais de protection moteur à thermistance;;;T221765;Relais, contacteurs;24 V AC/DC;;;;;;;;;;;;
+ZIEHL T221765 Kaltleiter-relay AC 220-240 V, 2 CO;ZIE.MS220K;ZIEHL;MS220K;;;1;pce;Relais de protection moteur à thermistance;;;T221765;Relais, contacteurs;24 V AC/DC;;;;;;;;;;;;
 ZIEHL TR122D TEMPERATURWAECHTER 0-200°C224130 TR122D;ZIE.T224127;ZIEHL;T224127;;;1;pce;Relais de protection moteur à thermistance;;;TR122D;Relais, contacteurs;24 V AC/DC;;;;;;;;;;;;
-ZIEHL T224190 TR250, Temperaturrelais Pt 100/1000, KTY, PTC;ZIE.T224190;ZIEHL;T224190;;;1;pce;Relais de protection moteur à thermistance;;;T224190;Relais, contacteurs;24 V AC/DC;;;;;;;;;;;;
-ZIEHL TR600 TR600 Temperaturrelais with Analogausgang;ZIE.T224360;ZIEHL;T224360;;;1;pce;Relais de protection moteur à thermistance;;;TR600;Relais, contacteurs;;;;;;;;;;;;;
-ZIEHL T224380 TR400, Temperaturrelais for Pt 100;ZIE.T224380;ZIEHL;T224380;;;1;pce;Relais de protection moteur à thermistance;;;T224380;Relais, contacteurs;24 V AC/DC;;;;;;;;;;;;
-ZIEHL MS220KA MS220KA, Kaltleiter-Relais, ATEX AC 220-240 V, 1 CO;ZIE.T228116;ZIEHL;T228116;;;1;pce;Relais de protection moteur à thermistance;;;MS220KA;Relais, contacteurs;24 V AC/DC;;;;;;;;;;;;
-ZIEHL UFR1001E Netz- and Anlagenschutz NA-Schutz VDE-AR-N 4105/4110 24-270V AC/DC;ZHL.S222296;ZIEHL;S222296;;;1;pce;Protection de découplage;;;UFR1001E;Appareils de protection;230V AC;;;;;;;;;;4016138748277;;
-ZIEHL EFR4001IP Energieflussrelais PAV,E-Überwachung & Einspeiseregler with Webserver;ZHL.S225762;ZIEHL;S225762;;;1;pce;Régulateur PAV,E;;;EFR4001IP;Appareils de protection;230V AC;;;;;;;;;;;;
-ZIEHL EFR4002IP Energieflussrelais PAV,E-Überwachung EnFluRi-Sensor & Einspeiseregler;ZHL.S227260;ZIEHL;S227260;;;1;pce;Régulateur PAV,E;;;EFR4002IP;Appareils de protection;230V AC;;;;;;;;;;;;
-ZIEHL ER6 Einbaurahmen panel mounting for V6-enclosure (UFR1001E);ZHL.T224386;ZIEHL;T224386;;;1;pce;Cadre de montage;;;ER6;Appareils de protection;;;;;;;;;;;;;
+ZIEHL T224190 TR250, Temperature relay Pt 100/1000, KTY, PTC;ZIE.T224190;ZIEHL;T224190;;;1;pce;Relais de protection moteur à thermistance;;;T224190;Relais, contacteurs;24 V AC/DC;;;;;;;;;;;;
+ZIEHL TR600 TR600 Temperature relay with Analogausgang;ZIE.T224360;ZIEHL;T224360;;;1;pce;Relais de protection moteur à thermistance;;;TR600;Relais, contacteurs;;;;;;;;;;;;;
+ZIEHL T224380 TR400, Temperature relay for Pt 100;ZIE.T224380;ZIEHL;T224380;;;1;pce;Relais de protection moteur à thermistance;;;T224380;Relais, contacteurs;24 V AC/DC;;;;;;;;;;;;
+ZIEHL MS220KA MS220KA, Kaltleiter-relay, ATEX AC 220-240 V, 1 CO;ZIE.T228116;ZIEHL;T228116;;;1;pce;Relais de protection moteur à thermistance;;;MS220KA;Relais, contacteurs;24 V AC/DC;;;;;;;;;;;;
+ZIEHL UFR1001E Netz- and Plant protection NA-Protection VDE-AR-N 4105/4110 24-270V AC/DC;ZHL.S222296;ZIEHL;S222296;;;1;pce;Protection de découplage;;;UFR1001E;Appareils de protection;230V AC;;;;;;;;;;4016138748277;;
+ZIEHL EFR4001IP Energieflussrelais PAV,E-Monitoring & Einspeiseregler with Webserver;ZHL.S225762;ZIEHL;S225762;;;1;pce;Régulateur PAV,E;;;EFR4001IP;Appareils de protection;230V AC;;;;;;;;;;;;
+ZIEHL EFR4002IP Energieflussrelais PAV,E-Monitoring EnFluRi-Sensor & Einspeiseregler;ZHL.S227260;ZIEHL;S227260;;;1;pce;Régulateur PAV,E;;;EFR4002IP;Appareils de protection;230V AC;;;;;;;;;;;;
+ZIEHL ER6 Installation frame panel mounting for V6-enclosure (UFR1001E);ZHL.T224386;ZIEHL;T224386;;;1;pce;Cadre de montage;;;ER6;Appareils de protection;;;;;;;;;;;;;

@@ -4,7 +4,7 @@ Rittal 3052.000 busbar support 3-pole, 185 mm bar centre distance, for E-Cu 50-8
 Rittal 3085.000 busbar cover section for E-Cu 40x10 to 60x10 mm, L=1000 mm;RIT.3085.000;Rittal;3085.000;;;1;pcs;Cover section;;;SV 3085.000;Terminals;;;;;;;;;;;4028177036239;;
 Rittal 3092.000 busbar cover section for E-Cu 12x5 to 30x10 mm, L=1000 mm;RIT.3092.000;Rittal;3092.000;;;1;pcs;Cover section;;;SV 3092.000;Terminals;;;;;;;;;;;4028177036383;;
 Rittal 3439.010 connection adaptor 600A, 3-pole, top/bottom cable outlet (60 mm);RIT.3439.010;Rittal;3439.010;;;1;pcs;Connection adaptor;;;SV 3439.010;Terminals;;600 A;;;180;247;;;;;4028177236295;;
-Rittal 3526.000 PLS special busbar E-Cu (PLS800), L=1095 mm, 5 mm Schienenstärke;RIT.3526.000;Rittal;3526.000;;;1;pcs;Busbar;;;SV 3526.000;Terminals;;800 A;;;1200;40;;;;;4028177043725;;
+Rittal 3526.000 PLS special busbar E-Cu (PLS800), L=1095 mm, 5 mm Rail thickness;RIT.3526.000;Rittal;3526.000;;;1;pcs;Busbar;;;SV 3526.000;Terminals;;800 A;;;1200;40;;;;;4028177043725;;
 Rittal 3580.000 busbar E-Cu 12x5 mm, L=2400 mm;RIT.3580.000;Rittal;3580.000;;;1;pcs;Busbar;;;SV 3580.000;Terminals;;204 A;;;12;5;;;;;4028177044746;;
 Rittal 3582.000 busbar E-Cu 20x5 mm, L=2400 mm;RIT.3582.000;Rittal;3582.000;;;1;pcs;Busbar;;;SV 3582.000;Terminals;;274 A;;;20;5;;;;;4028177044784;;
 Rittal 3584.000 busbar E-Cu 30x5 mm, L=2400 mm;RIT.3584.000;Rittal;3584.000;;;1;pcs;Busbar;;;SV 3584.000;Terminals;;379 A;;;30;5;;;;;4028177044821;;
@@ -13,7 +13,7 @@ Rittal 3586.005 busbar E-Cu 30x10 mm, L=2400 mm;RIT.3586.005;Rittal;3586.005;;;1
 Rittal 3587.000 busbar E-Cu 40x10 mm, L=2400 mm;RIT.3587.000;Rittal;3587.000;;;1;pcs;Busbar;;;SV 3587.000;Terminals;;715 A;;;40;10;;;;;4028177044883;;
 Rittal 3588.005 busbar E-Cu 50x10 mm, L=2400 mm;RIT.3588.005;Rittal;3588.005;;;1;pcs;Busbar;;;SV 3588.005;Terminals;;852 A;;;50;10;;;;;4028177684591;;
 Rittal 9340.000 busbar support 3-pole, 60 mm bar centre distance, for E-Cu 12x5-30x10 mm;RIT.9340.000;Rittal;9340.000;;;1;pcs;Busbar support;;;SV 9340.000;Terminals;;;;;;;;;;;4028177502321;;
-Rittal 9340.010 busbar support 3-pole, 60 mm bar centre distance, for E-Cu 12x5-30x10 mm (Auß.);RIT.9340.010;Rittal;9340.010;;;1;pcs;Busbar support;;;SV 9340.010;Terminals;;;;;;;;;;;4028177502338;;
+Rittal 9340.010 busbar support 3-pole, 60 mm bar centre distance, for E-Cu 12x5-30x10 mm (Except.);RIT.9340.010;Rittal;9340.010;;;1;pcs;Busbar support;;;SV 9340.010;Terminals;;;;;;;;;;;4028177502338;;
 Rittal 9340.030 busbar support, 1-pole, for E-Cu 12x5-30x10 mm;RIT.9340.030;Rittal;9340.030;;;1;pcs;Busbar support;;;SV 9340.030;Terminals;;;;;;;;;;;4028177583580;;
 Rittal 9340.040 busbar support 2-pole, 60 mm bar centre distance, for E-Cu 12x5-30x10 mm;RIT.9340.040;Rittal;9340.040;;;1;pcs;Busbar support;;;SV 9340.040;Terminals;;;;;;;;;;;4028177565623;;
 Rittal 9340.050 busbar support (UL), 3-pole, 60 mm bar centre distance, for E-Cu 15x5-30x10 mm;RIT.9340.050;Rittal;9340.050;;;1;pcs;Busbar support;;;SV 9340.050;Terminals;;;;;;;;;;;4028177525573;;
@@ -69,6 +69,6 @@ Rittal 9635.340 component adaptor Comfort 25 A, AWG12, 3-pole, BxH 45x160mm (RiL
 Rittal 9635.350 component adaptor Comfort 32 A, AWG10, 3-pole, BxH 45x160mm (RiLine Compact);RIT.9635.350;Rittal;9635.350;;;1;pcs;Component adaptor;;;SV 9635.350;Terminals;;32 A;;;45;160;34,5;;;;4028177817333;;
 Rittal 9635.371 component adaptor 16 A, AWG 14, 1-pole, L1 (RiLine Compact);RIT.9635.371;Rittal;9635.371;;;1;pcs;Component adaptor;;;SV 9635.371;Terminals;;16 A;;;18;160;35;;;;4028177934597;;
 Rittal 9635.373 component adaptor 16 A, AWG 14, 1-pole, L3 (RiLine Compact);RIT.9635.373;Rittal;9635.373;;;1;pcs;Component adaptor;;;SV 9635.373;Terminals;;16 A;;;18;160;35;;;;4028177934566;;
-Rittal 9677.460 Kontaktklemme for NH-Leiste Gr.1-3/connection adaptor (185 mm);RIT.9677.460;Rittal;9677.460;;;1;pcs;Connection adaptor;;;SV 9677.460;Terminals;;630 A;;;;;;;;;4028177705203;;
+Rittal 9677.460 Kontaktklemme for NH-Bar Gr.1-3/connection adaptor (185 mm);RIT.9677.460;Rittal;9677.460;;;1;pcs;Connection adaptor;;;SV 9677.460;Terminals;;630 A;;;;;;;;;4028177705203;;
 Rittal 9677.500 busbar support 3-pole, 185 mm bar centre distance, for E-Cu 40-120x10 mm;RIT.9677.500;Rittal;9677.500;;;1;pcs;Busbar support;;;SV 9677.500;Terminals;;;;;;;;;;;4028177705326;;
 Rittal 9686.070 SV busbar support 3-pole, 185 mm, for E-Cu 50x10 mm;RIT.9686.070;Rittal;9686.070;;;1;pcs;Busbar support;;;SV 9686.070;Terminals;;;;;;;;;;;4028177935686;;

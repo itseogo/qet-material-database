@@ -1,8 +1,8 @@
 {
   "database_updated": "2026-12-28T17:51:00Z",
-  "commit": "78e2d46",
+  "commit": "1773192",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "4fc0f0e7177af3ae4bd3162b8f443cd604cdfa046a38a630fef92e11c83569d6",
+  "all_sha256": "c06321f8bdac3d466f620957ea557b0885554e7a8b5a251f901bf4adddf6797c",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers/abb.csv",
       "items": 14982,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "b7ed116a68f877b308c9370581c855e1191efb035447f5c7f9a2e1c31ee290e8"
+      "sha256": "f1942e575995f0f3e5e87af94494407340d1efbb82a7fd385b7ea519c155bf28"
     },
     {
       "id": "abl",
@@ -34,7 +34,7 @@
       "file": "manufacturers/adamczewski.csv",
       "items": 6,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "f05c979840ddef8b58d967c9fb95ece93a573f6159915f69b47bc0eee9c97d20"
+      "sha256": "1c409e424a681539f57f97125c3141a4592c6baa12b205bac17c503e91cd62f4"
     },
     {
       "id": "adolf_thies_gmbh_co_kg",
@@ -42,7 +42,7 @@
       "file": "manufacturers/adolf_thies_gmbh_co_kg.csv",
       "items": 10,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "926636d510e8725b26be37d2027b35faeff5e91e450f25c0591e6c2a54815c96"
+      "sha256": "fac1b80227081aca1ab1c22eb6dd3ff2850135ffce1d00a02bef738fd2338c66"
     },
     {
       "id": "aeg",
@@ -58,7 +58,7 @@
       "file": "manufacturers/allen_bradley.csv",
       "items": 43,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "0d441b5187b0cca5bc1a9286131c5e90c256efc04c36d7a24e2ddfc636efdc56"
+      "sha256": "77d5f90934d75bfc004fdf17c45493dbc66eaaaf94a09c277e68943100d03318"
     },
     {
       "id": "apc",
@@ -66,7 +66,7 @@
       "file": "manufacturers/apc.csv",
       "items": 24,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "2599c098b786121a65a62aadff903ce79a86ea4d1dd976ca37d8bdecd099e1ee"
+      "sha256": "44e92d9fb8718867490bdc3172a20398a3f4a65206e20cad3d68f710e218ead8"
     },
     {
       "id": "b_r",
@@ -74,7 +74,7 @@
       "file": "manufacturers/b_r.csv",
       "items": 12,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "92ddbbe2eb137cf8bf0f0acd0b1a47ec37cb986a068ff07fd262a2430ba2f7d7"
+      "sha256": "486139886089e76b22975bef00407a73968b1a73f9d1f8ef8ae7e70123bbd0b9"
     },
     {
       "id": "balluff_gmbh",
@@ -90,7 +90,7 @@
       "file": "manufacturers/bals.csv",
       "items": 39,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "b545ee1d6a7d84646bdc980a568e39c6ea9831667c780a2ac220756578126815"
+      "sha256": "5d6c3d529f145d26fc1a40cf47df7602bf20d1fef2d21e505bb27bdf9fb12da2"
     },
     {
       "id": "beckhoff_automation",
@@ -98,7 +98,7 @@
       "file": "manufacturers/beckhoff_automation.csv",
       "items": 29,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "63b59656cb00d63049eccce052e32264bda6f2601896c44ccbf207fe40690dd5"
+      "sha256": "5e99d41cea7aa0513e3f20f5fc664e19c4113f0935f2dba734a6f7ac54009f1c"
     },
     {
       "id": "berker",
@@ -106,7 +106,7 @@
       "file": "manufacturers/berker.csv",
       "items": 41,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "9b5441df4d89ba9d6f0ded66c3a48340e7e554d723da35b43bd914850a944e34"
+      "sha256": "7aa822157ce8b50c2f534f4fa957183453f07841f06e81802228bcf5d2bec533"
     },
     {
       "id": "bosch",
@@ -114,7 +114,7 @@
       "file": "manufacturers/bosch.csv",
       "items": 24,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "2797082e6db42e25eef1a9371dc558376ddae2cca69efa8b2bfcd8df554d58cf"
+      "sha256": "b0d9da83bcad786b121a309cae67bc9e919a20a22fa91e26aa4a0e1024c20ddd"
     },
     {
       "id": "brainboxes",
@@ -130,7 +130,7 @@
       "file": "manufacturers/busch_jaeger.csv",
       "items": 30,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "c59af33dd91838b26a91411ea12c6164af7065181474a0fafc86d2d55cc94ec7"
+      "sha256": "0dc4bfdceb35bf09eb6b3439f5eaa60f8e056213538cb4f9d061ec97e2da8c8a"
     },
     {
       "id": "byd",
@@ -146,7 +146,7 @@
       "file": "manufacturers/buerkert_gmbh_co_kg.csv",
       "items": 21,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "5d4ebc84a78a75a0ccdf35fd00fa2d1ed17f70fb90ca0b5b19c547abe0382100"
+      "sha256": "848ce0a2fd9217f3aa0e5d9294d274768ed695c4d8c2420292c16dc573744f80"
     },
     {
       "id": "chr_mayr_gmbh_co_kg",
@@ -162,7 +162,7 @@
       "file": "manufacturers/cobinet_gmbh.csv",
       "items": 22,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "787d7aee1b90f15f77bd274a064353c320237e09037992a340e85fd2a542dc40"
+      "sha256": "cff083ead57a12d26a7be84265839bee697c7de9e1d02f1d4e5aeddde6e4f1c4"
     },
     {
       "id": "corning",
@@ -186,7 +186,7 @@
       "file": "manufacturers/dehn.csv",
       "items": 47,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "5086e4947bf4f206871e2e331baa8adfc4d5ecf1b1865c69fb18d01cd4fe5988"
+      "sha256": "9823d4d85e47639fa6cba08bdf18a66c8f11a3e4340d1185933460455a3ea41b"
     },
     {
       "id": "di_soric_gmbh_co_kg",
@@ -194,7 +194,7 @@
       "file": "manufacturers/di_soric_gmbh_co_kg.csv",
       "items": 18,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "bee5283a431eb22e804c07c34b93fdff2e6d90f053ed7112ffd6ee90fbde4f37"
+      "sha256": "d151b81b8137c032adf4f32220d050c6ade853f5d146feee7a14abfd5c487dd8"
     },
     {
       "id": "digitus",
@@ -226,7 +226,7 @@
       "file": "manufacturers/draka.csv",
       "items": 39,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "2f963d00fed7a87b4cdaa6c96ee22af22994ce01223fd7613d02bf80ebd9d3ee"
+      "sha256": "1b5b75b87bfd290e86262cbea3cd5b57273c0449b0ef316c2a3e1682ac0faa4a"
     },
     {
       "id": "e_t_a",
@@ -234,7 +234,7 @@
       "file": "manufacturers/e_t_a.csv",
       "items": 13,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "edce1b7fb02522baaa23752c6f9380b95fae2ababf11ed43fd59030f872bb6fa"
+      "sha256": "c36fc5d321e136a3fd778d0ffa2b1cfd80677e9dd2b73c33f01eaf888551d575"
     },
     {
       "id": "e_dold_soehne_gmbh_co_kg",
@@ -250,7 +250,7 @@
       "file": "manufacturers/easylan.csv",
       "items": 8,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "b800d8c23ac219e1a7ed89e5127de9fdb07dcce62f1375908893f7652ca060cb"
+      "sha256": "d9be308fb8c35d03f44d99a3cf781773c63c71a095b593ab4a6e45f1a090a7f9"
     },
     {
       "id": "eaton",
@@ -258,7 +258,7 @@
       "file": "manufacturers/eaton.csv",
       "items": 14040,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "013503f183771c563014629095e2a8e282d26ebd23c09f2fc8f5e01d1987fde8"
+      "sha256": "0913fe6deb5f76eea43b8b81a41a6552e22a6b8c6ebd8d168900e680259441a4"
     },
     {
       "id": "efb_elektronik",
@@ -274,7 +274,7 @@
       "file": "manufacturers/ekey_biometric_systems.csv",
       "items": 9,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "4eb3c880bfd176ebc69babc3c9ada0ce48129462351a0f5a6ee53b7af5444000"
+      "sha256": "c823419bd5acb09ebb5797f44d7baf050d98a8e4f097775788c0d1512ef09eda"
     },
     {
       "id": "elmeko",
@@ -290,7 +290,7 @@
       "file": "manufacturers/eltako.csv",
       "items": 34,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "568c2b01f780f095f416ae604e5b106a6f012256d92db0eda8189f3ff572af6e"
+      "sha256": "0fc3e694d3a88e5f16318eda3d1b9cd1732df1629164f62da7ad676226a1a814"
     },
     {
       "id": "emu_electronic",
@@ -306,7 +306,7 @@
       "file": "manufacturers/endress_hauser.csv",
       "items": 28,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "170651a54ca9a24cc72323a10daff4341d2fd5dab7283ca17dbc77e40e572051"
+      "sha256": "ba16dddf6659570cdbcb5e6c13ef961a591cb4382320e833873f57f9028114b4"
     },
     {
       "id": "eska_erich_schweizer_gmbh",
@@ -322,7 +322,7 @@
       "file": "manufacturers/esylux.csv",
       "items": 32,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "0886626a98cd46dbfe06ea10b6b68b200cdae6eb3b5cf7a817318355a6888c32"
+      "sha256": "bd742f607c7674c22f9194c74f5aabbacdf8c61490c55fb34f31c46ae3be47f9"
     },
     {
       "id": "eti",
@@ -338,7 +338,7 @@
       "file": "manufacturers/euchner_gmbh_co_kg.csv",
       "items": 188,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "da739f280e45effb01823d81b8777b2000b2d7440c7821b721e6f5bd5f75b5e6"
+      "sha256": "dd66d28dd1a6285020d11be1f76656d5bea01a0a4c37dbe5cfddb11fd0eaad23"
     },
     {
       "id": "f_tronic_gmbh",
@@ -354,7 +354,7 @@
       "file": "manufacturers/faber_kabel.csv",
       "items": 177,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "8abd1557f32d9519192410a4016fe4b4d9ce4433af7942178ee92a3f740169ff"
+      "sha256": "77278db837b4551c8ff96ee37daf680fd88b42339c032522de1e3935d173de99"
     },
     {
       "id": "finder",
@@ -362,7 +362,7 @@
       "file": "manufacturers/finder.csv",
       "items": 27,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "e31357f03df7d1a57fe6f5d1f547129d3a35d801356cc069103b57ba1ba90dc4"
+      "sha256": "4993cc286314402683b1805959dc748357d27df006fe8722aaccc7f073c30624"
     },
     {
       "id": "flexdsl",
@@ -370,7 +370,7 @@
       "file": "manufacturers/flexdsl.csv",
       "items": 10,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "de83d0eb2f995434a6edf23c511507ae6e6a9c7d12b4506db8e2a20119815138"
+      "sha256": "a9f9c9bfb650c2236b26191f4faacf2979db86ffc843af8f40b8df40de0fc869"
     },
     {
       "id": "fritz_gmbh",
@@ -386,7 +386,7 @@
       "file": "manufacturers/fronius.csv",
       "items": 30,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "bce208d3b414f19ea7403a3d0a919c724cfd7e7c0d9a3772b5a9e2222c665ae9"
+      "sha256": "e45a16f943938e783c99e53fd202b99c517d931eca34f941cd26a90d48b865d5"
     },
     {
       "id": "fuhrmeister",
@@ -394,7 +394,7 @@
       "file": "manufacturers/fuhrmeister.csv",
       "items": 23,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "043fd4ea311f348976034d46be8e61d0f898a5856b85e9ae6b34627c755855dc"
+      "sha256": "816ef3510642488076aea6fca41b509a37909e54238bb43b2d29d673538421a8"
     },
     {
       "id": "gewiss",
@@ -402,7 +402,7 @@
       "file": "manufacturers/gewiss.csv",
       "items": 142,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "eb27dbbaec082fbe8790c477607573e9db0a6328868ed1da4ea19954debf1f9b"
+      "sha256": "b083adab193582df40de8d934a2cb3b1cb2970603cde81e2c1e26e883541d3f7"
     },
     {
       "id": "gira",
@@ -410,7 +410,7 @@
       "file": "manufacturers/gira.csv",
       "items": 49,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "9e0e1f389ee7b50127322c57c08facf1a8c730431d8810929311a0eee309e241"
+      "sha256": "5fb9fdf6e62d297a57915eda6ad1abb3317ee13265540aeb97680b7aa94c08da"
     },
     {
       "id": "go_e",
@@ -434,7 +434,7 @@
       "file": "manufacturers/hager.csv",
       "items": 15534,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "244c0fd0572aac9e22f7b2eeffb8daf933c7263c368524a11cfcef6b4ed4d620"
+      "sha256": "37f2630284d62c94105f19a62b2c53d5bb0e5f418e8413eaa841c8f36606f518"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -458,7 +458,7 @@
       "file": "manufacturers/heinrich_kopp_gmbh.csv",
       "items": 22,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "590b0e1e0a60360475ccfd9747dd7c77b6f1d7bb4efe2a6744d8c67a0adc110a"
+      "sha256": "4c33b750d0f9bb026baf4c982d15fc0c5da2f15f140312b9b73dd542150b0548"
     },
     {
       "id": "helios_ventilatoren_gmbh_co_kg",
@@ -482,7 +482,7 @@
       "file": "manufacturers/hensel.csv",
       "items": 52,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "a2f17f64bda5cb591412f2831938ec1aec5a7878537c3b57a7c37a830fed4cb1"
+      "sha256": "4e027ced2d87ae4a421975d71195d40785c5603c386b132e478860edbcefd23b"
     },
     {
       "id": "huawei",
@@ -490,7 +490,7 @@
       "file": "manufacturers/huawei.csv",
       "items": 16,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "a199fea9d8e6d06d1cf67cc452d1e135d6cedeb5772c8373b3cc13b9f597f8ea"
+      "sha256": "119c71f1809fd35147abab78b50b175c7a006b0547dbad8521dedd86aa314106"
     },
     {
       "id": "hoermann",
@@ -498,7 +498,7 @@
       "file": "manufacturers/hoermann.csv",
       "items": 3,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "a093292cb30abf93fd29cc747ffcf553c53ea7b08023dae2754d4da40e07d09e"
+      "sha256": "f60e4794c108d270755760f6cdf706b4b54d293abd0c0e345f314d5af988da06"
     },
     {
       "id": "icotek",
@@ -506,7 +506,7 @@
       "file": "manufacturers/icotek.csv",
       "items": 20,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "fb7e0900e5e72f7b3a248a4b10a20f781bf186d0a424f0d18e01bc311d430cd2"
+      "sha256": "c38343224eef6bbd5993006bb1bce56273dc39d40850db3ebc6ac752fa0c4b08"
     },
     {
       "id": "ifm_electronic",
@@ -530,7 +530,7 @@
       "file": "manufacturers/intesis.csv",
       "items": 22,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "8469084aeb0c643b0431a6f52b112c94a51c05db32cdf4e40993fab6ba1571fc"
+      "sha256": "fc14c311411b6f5275f8330e36c661642ea819393bd0ca216d82a61ebb092e40"
     },
     {
       "id": "j_schneider_elektrotechnik",
@@ -554,7 +554,7 @@
       "file": "manufacturers/jumo.csv",
       "items": 20,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "3a0184e332b92a4122d2ad9476a5c46cea420d5dfa24a25ccb38104dcfd2dfca"
+      "sha256": "7c585cd87727da076ec49a70ba004fbc1db9c45af34761fff8284cded900f95e"
     },
     {
       "id": "jung",
@@ -562,7 +562,7 @@
       "file": "manufacturers/jung.csv",
       "items": 60,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "509bbcd3c522bdf04d787e3056ec1d68e9f68c53500bc0f1edda66c9448b2e19"
+      "sha256": "318f1404be194678d83d16c3a210b82cf51c21ba3ecb77799dc20a5722f74f05"
     },
     {
       "id": "k_a_schmersal_gmbh_co_kg",
@@ -570,7 +570,7 @@
       "file": "manufacturers/k_a_schmersal_gmbh_co_kg.csv",
       "items": 65,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "86bec39cf84fda93d3d4a20145649d0c4ef4b3a0b6035c9dc13ffc931c7d98cf"
+      "sha256": "f5bacb85cbc0c6bfd63115b1808c301ba7fae98a6b4150b7cae1c061bce507cb"
     },
     {
       "id": "keba",
@@ -610,7 +610,7 @@
       "file": "manufacturers/lapp.csv",
       "items": 229,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "a5a92d5fa305e7bcb77acd3570f66d8ac220d74e23b40fba2e66e4d357135ab6"
+      "sha256": "797e7ba93bdc8e6673b1bad6a881afe5c16c4bf0a7968218d86a8cc6ee03b6a0"
     },
     {
       "id": "ledvance",
@@ -626,7 +626,7 @@
       "file": "manufacturers/legrand.csv",
       "items": 3036,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "ed0ec5392890c7d8396a60e2c10af5b0b13e74cf8804fd18e2aed3e5aead8e51"
+      "sha256": "2e3b414c9838a9f4383fb160e3818178f3da4571a6ba8205a5788970434e4123"
     },
     {
       "id": "leuze_electronic_gmbh_co_kg",
@@ -634,7 +634,7 @@
       "file": "manufacturers/leuze_electronic_gmbh_co_kg.csv",
       "items": 495,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "87686376634fd83bf1513b4fef69473e5c5c87980a25f3ec11197feeeb3e6b06"
+      "sha256": "bf72bf039b80f9603e9c74bfa7e532a91c70c84f0c8eee9f2ba8319ce164db72"
     },
     {
       "id": "lingg_janke",
@@ -642,7 +642,7 @@
       "file": "manufacturers/lingg_janke.csv",
       "items": 10,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "5b16ed6f18704f5fccd8b03bd6682d2125e3f04100f71c5e89c65add97ffce7a"
+      "sha256": "ac0617bd995591513b4d102b80184913d49d93eecb75386a486753e046d34746"
     },
     {
       "id": "lucom",
@@ -650,7 +650,7 @@
       "file": "manufacturers/lucom.csv",
       "items": 12,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "04474302da524dd8c79a0e28bf93173e101d35ab0d115839b6b78e323d4c790c"
+      "sha256": "2ae688e74f987e3e72708155595963f3793943111b278eaae9fde846a2e9cfe1"
     },
     {
       "id": "maico_elektroapparate_fabrik_gmbh",
@@ -658,7 +658,7 @@
       "file": "manufacturers/maico_elektroapparate_fabrik_gmbh.csv",
       "items": 76,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "a8d052708f6eca5096cdf895d7861f95b2bf3a583fa057deb0163108960a806b"
+      "sha256": "a8c4c0dfb3e49cdef8c0d8f2a0181338918b80df0f16a5b3d9bfa8608de193c0"
     },
     {
       "id": "mdt",
@@ -674,7 +674,7 @@
       "file": "manufacturers/mean_well.csv",
       "items": 34,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "e074658df40a9bfe34cf937fc5c5de1698bed7c9aab4864e44c5470ae3d71a7f"
+      "sha256": "983164d8df7a96015d189fcc998c258085d80ba774629869b930a6d9c684f095"
     },
     {
       "id": "mennekes",
@@ -682,7 +682,7 @@
       "file": "manufacturers/mennekes.csv",
       "items": 47,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "30ea8a467da8efd63054b1cd2d14b4b00085afac4d0549b2809290d91ef6b01b"
+      "sha256": "55215033118e8f9203c2ced737fca07eb78b4ca7dd11de21afef901f5957115e"
     },
     {
       "id": "mersen",
@@ -698,7 +698,7 @@
       "file": "manufacturers/merten.csv",
       "items": 6,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "ad49e7d5b1bea6034ecb0b92d3e887cff27ffd06fe0431436fe98e06c412c600"
+      "sha256": "adea61c04ed88606fd5048d09a22dc89d5f2fc0abbba1b01e5a4fd8039a1e906"
     },
     {
       "id": "metz_connect",
@@ -706,7 +706,7 @@
       "file": "manufacturers/metz_connect.csv",
       "items": 10,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "1ef19bae2ef0fb044d4ff1f62fbf2829b5c82d9c9abcd03a23af349c743cc4d3"
+      "sha256": "edbb3f1ef90c8b5ac69df1676a6ba2440ebcf25a463129e424b83177c7bde134"
     },
     {
       "id": "mobotix",
@@ -714,7 +714,7 @@
       "file": "manufacturers/mobotix.csv",
       "items": 24,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "beb50df215fb77e4240d1e0495dcf9585df4fe290efc82a889f8ef930eee25f9"
+      "sha256": "814e01c522ba898577492ffec3bd28cb9b04b1449689737e2285812f8f47a949"
     },
     {
       "id": "moxa",
@@ -738,7 +738,7 @@
       "file": "manufacturers/my_pv_gmbh.csv",
       "items": 10,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "e3d964b678d6cd85e502bf9e7eea1d74962e3f457666e00b8e76bb62f477fb2c"
+      "sha256": "13e1af69a06475d1cdbbda859866579c411b20961fe841f0c0e385220406b0e7"
     },
     {
       "id": "neutrik",
@@ -746,7 +746,7 @@
       "file": "manufacturers/neutrik.csv",
       "items": 36,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "7b6f7ce1ef934a70215421ad7112e19bf22e1e6272313714a78731513592ce87"
+      "sha256": "250736c868c4ce2ca047185b41c8b618d8730782f05719fbd5437a9e7324c431"
     },
     {
       "id": "nzr",
@@ -762,7 +762,7 @@
       "file": "manufacturers/obo_bettermann.csv",
       "items": 30,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "5dcf9853f1163d0276c822749c96aa04c8cd528c9dc1de37da2b378f720968a0"
+      "sha256": "90d0b6362cbf15edc6ab7368cd81cb1360e76d92efd9f20f82f09c71a4bf9b61"
     },
     {
       "id": "omron",
@@ -778,7 +778,7 @@
       "file": "manufacturers/oppermann_regelgeraete.csv",
       "items": 12,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "bbaa331ed5fd3832f607df4ad5b741a32ea831e0414f7e23ca7659b19bb6d810"
+      "sha256": "5089eb33c9bc3fa687cafe32a39e1dc61b7ac08dec33c9d0c030033021adefd1"
     },
     {
       "id": "panasonic",
@@ -786,7 +786,7 @@
       "file": "manufacturers/panasonic.csv",
       "items": 22,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "23a60050dba2e8d0868bd1bcf7dd10c272d8519c7e1bd856703318f436dc469c"
+      "sha256": "f3d2eef8c03286df42b3129eabf0f55673ad06563f6b3b099b102dc0d9ee7ec1"
     },
     {
       "id": "pce",
@@ -794,7 +794,7 @@
       "file": "manufacturers/pce.csv",
       "items": 18,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "d169aa19a5b7249b91a88c309be38324e4d32514be7454afd06b07e85a530565"
+      "sha256": "a6059fadd051253691f63b2e59dd12168925c1fa5f263a1803127711ec15901a"
     },
     {
       "id": "peaknx",
@@ -802,7 +802,7 @@
       "file": "manufacturers/peaknx.csv",
       "items": 10,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "42a1b5750b9949df3b1d726b53c9137f83e48796fc32b74458d70aa91333c4b1"
+      "sha256": "2909ec74d0e0ebe47fb67897fa8b48506fa49d0be969c1500520d07d592ac5e7"
     },
     {
       "id": "pepperl_fuchs",
@@ -810,7 +810,7 @@
       "file": "manufacturers/pepperl_fuchs.csv",
       "items": 25,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "74cfff0df5bfe53799770d3838bafba25788e17ce0898e3b8a50b99fb24d378a"
+      "sha256": "3f82c97311c561115c33a543653c8f4b4de06c5c740af7ab8fb293dfcc8cac3f"
     },
     {
       "id": "pfannenberg_gmbh",
@@ -826,7 +826,7 @@
       "file": "manufacturers/philips.csv",
       "items": 28,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "06373af11a0fe73fa8a3fd26c93ede64cdb80539cfe3ad8a60e2ae00694b0858"
+      "sha256": "36aa708c46c337db2d15a457545f59945dcf2a61717c899e268f27c4f5497422"
     },
     {
       "id": "phoenix_contact",
@@ -834,7 +834,7 @@
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "d7f6632c9f517719bb24d13b5dfd0f6b38446c1d6fa52f904f76ee4b336da285"
+      "sha256": "6a36270d9ffaa8bcc06e6911eec7f91f5165352c605b3b1393958250f281b441"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -858,7 +858,7 @@
       "file": "manufacturers/pr_electronics.csv",
       "items": 8,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "ee40545ae4c727db4db6435effaa9edd1dd00881d1eb405f8aa29998a2032ff0"
+      "sha256": "381d8602a515b5afc05200bbd349cd808f59771a5783de26162bf6908e0cee2e"
     },
     {
       "id": "proknx",
@@ -866,7 +866,7 @@
       "file": "manufacturers/proknx.csv",
       "items": 3,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "e65e728fe2e21dea88f624d4366926d4cdc5aacc4f1791245e282005b3136ef5"
+      "sha256": "1d6af0e0387b53aee70aaaea2ca1869755e8ecab4a6449523cb8e066796c0c24"
     },
     {
       "id": "puls",
@@ -882,7 +882,7 @@
       "file": "manufacturers/r_stahl.csv",
       "items": 14,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "aaa839968b932f083b89442645e58dd719946e9e09efa35f9d7c5c17a0700967"
+      "sha256": "dc55c3806157042199f41370f2dcf10223d45c0e47bdaa486e2f355283c41f38"
     },
     {
       "id": "rittal",
@@ -890,7 +890,7 @@
       "file": "manufacturers/rittal.csv",
       "items": 385,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "739d4ecba65ef32ffcb3cb2ad4cdf5c9a50486b4fdfa89aff78caacab087463d"
+      "sha256": "9e2a145e1a94db43e11ddcadd098200d03dd3d6aad56cec9ab0cb572afc78570"
     },
     {
       "id": "ritto",
@@ -898,7 +898,7 @@
       "file": "manufacturers/ritto.csv",
       "items": 30,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "9e21ff00cf17e6ede8e152d6a94c3b6d368bbc44a28a8ccec380c8ca54905e3c"
+      "sha256": "f92b12293c867da4afed0f6348d4910e91e92ec3bb68c4f1a3277a1cffe73d23"
     },
     {
       "id": "rutenbeck",
@@ -922,7 +922,7 @@
       "file": "manufacturers/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "fb102407e3f0cf2f4bd5c2d21e896e6c6da181fce6d85cd0bf3d6d48cd05781d"
+      "sha256": "8516d1b1ce61bd4b6f806bfd0a2f465d413d7e1af2a2c001d4aad484ee2be465"
     },
     {
       "id": "schuch",
@@ -930,7 +930,7 @@
       "file": "manufacturers/schuch.csv",
       "items": 14,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "d3e72e6addb0a2e91e3e2644a85a5fb6ebf3e5934f1f25ce719a03e251c181dd"
+      "sha256": "1a829823b1e6e3e2141330c1378b058cf8e2be2da46809042e3d489a08a98ba9"
     },
     {
       "id": "sew_eurodrive",
@@ -946,7 +946,7 @@
       "file": "manufacturers/shelly.csv",
       "items": 38,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "dedf13a72d63414c4a787c8770730beaab9a2acd2e274a20a0d16495797e7c6f"
+      "sha256": "29badbc253f8e25f6444449a3c5229e47398b3bb175c6146cd58ad1fedd4965d"
     },
     {
       "id": "sick_ag",
@@ -962,7 +962,7 @@
       "file": "manufacturers/siedle.csv",
       "items": 31,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "aad977ac65c13ca749bc18fbef64abb4ab65abff0e2b11066adea959d4336c23"
+      "sha256": "2b82124b535028545eef35cf69040a19ef8b51f052add55f44693378a8e3b6f5"
     },
     {
       "id": "siemens",
@@ -970,7 +970,7 @@
       "file": "manufacturers/siemens.csv",
       "items": 44571,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "fb2f6cf03a7be82f04e33bcc2e7320141f3aa2d701e25c36797f321ea270cdf5"
+      "sha256": "d259c63d72f729172ff45e7047fa98f8bf18bc0962cc27dde1450172d803ed34"
     },
     {
       "id": "sma",
@@ -978,7 +978,7 @@
       "file": "manufacturers/sma.csv",
       "items": 14,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "1ac312a7bab48ecde3b41b1935d167ef2f73eda2523f6541915c743bc724ce5a"
+      "sha256": "4389e9016436332ce22caef0919177a0c901d56587a091a04294204b58720a63"
     },
     {
       "id": "socomec",
@@ -986,7 +986,7 @@
       "file": "manufacturers/socomec.csv",
       "items": 51,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "467aa3989fe01ceb06e7a42aabdbae5b6f23cb45b01924bb0d6cc8874f2fe8b9"
+      "sha256": "dc1380baf993a7adb7f652d298fe5f6158f461ecc823de54058c8b15f868f51d"
     },
     {
       "id": "spelsberg",
@@ -994,7 +994,7 @@
       "file": "manufacturers/spelsberg.csv",
       "items": 15,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "8ff2672be12e4064a35bdfbd8a0edcd509031299f8045c80adfca96a0c5f1944"
+      "sha256": "3ccd7fcbbfaa907c575896c66913dcef55420c9496262e15141d3f86abd7ea40"
     },
     {
       "id": "stego",
@@ -1002,7 +1002,7 @@
       "file": "manufacturers/stego.csv",
       "items": 33,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "9409ee0f8ada4c9738208b9788e468f5fe7d62aa7b14cad53092935c1708d47c"
+      "sha256": "57ac5139ced7c787c9ca2c5609b55d2336f5f7851db603014c193204735a0fef"
     },
     {
       "id": "steinel",
@@ -1010,7 +1010,7 @@
       "file": "manufacturers/steinel.csv",
       "items": 22,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "3121e749c1ea3cc1d272a350b044e4cf37efc8700e332c4e264b7d2342122aed"
+      "sha256": "002648777ff0f570717976346fb8067163e4b7b09ff4090c1fdf84cb697ac205"
     },
     {
       "id": "striebel_john",
@@ -1018,7 +1018,7 @@
       "file": "manufacturers/striebel_john.csv",
       "items": 99,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "945e05071bc705ad7ffc307c0efc434a8011afc0185b6bfc3a9fdb6507aa0e2b"
+      "sha256": "b4836df5fe10a3a92b162f30bfa432336e4f3cf5631a57fb2b8c544e3d659c1e"
     },
     {
       "id": "sungrow",
@@ -1034,7 +1034,7 @@
       "file": "manufacturers/tcs_tuercontrolsysteme_ag.csv",
       "items": 18,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "b83af78ce916f6e0fdfc194f9633ed8a1a9a7f9766184ae0a699fc905813d08c"
+      "sha256": "42d1553cbeeb3e04b82be608e395bf8ccf6d792cb3d1464f23eaf32bc936e67b"
     },
     {
       "id": "tdk_lambda",
@@ -1042,7 +1042,7 @@
       "file": "manufacturers/tdk_lambda.csv",
       "items": 19,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "72d7865cd2451ae2382a4bf8b552d6b51d8dffe8ca5f5bac429eb2e307bad4b6"
+      "sha256": "7fa6fb73bfa7ed9488aa9359a582f83c0697a4628e0da5abfc7987e5871d76a1"
     },
     {
       "id": "technisat_digital_gmbh",
@@ -1050,7 +1050,7 @@
       "file": "manufacturers/technisat_digital_gmbh.csv",
       "items": 22,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "7492ce9e6ec71ba88a503e6b6c702ac7b8a37b705df5e6622806058d5315200f"
+      "sha256": "3ca287a81a2939d66301761d10b4db99b6c28c43b72f0da8e3a57a9617100b4a"
     },
     {
       "id": "telegaertner",
@@ -1074,7 +1074,7 @@
       "file": "manufacturers/theben.csv",
       "items": 20,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "f4d6a76cd1f75e1b78cceb74397262ce460a74e30a9e07f4eab77d07efc82562"
+      "sha256": "79856f9b51c5bef9dedfda9840142085c954defdf508ec09a81eccd070a33060"
     },
     {
       "id": "tinkerforge",
@@ -1090,7 +1090,7 @@
       "file": "manufacturers/tp_link.csv",
       "items": 14,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "d7e4979ecdf75a45a6221f1f68df7e8dea85c0756bdd8392606df0302b0e0b8f"
+      "sha256": "72040d5631c9dd858e590147d81b79aa3f85cc4b7f6961454edee8a8afb6b9a9"
     },
     {
       "id": "trendnet",
@@ -1098,7 +1098,7 @@
       "file": "manufacturers/trendnet.csv",
       "items": 1,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "dec111aa1967ae04ecf21c1e09106dbfad69002c8b038112b331e7fb40d980e0"
+      "sha256": "41d1ef8e8b0f66edd30744233b6d5d56d85f3483a05b9b190b0b0dbe6ed6e4a9"
     },
     {
       "id": "trilux_gmbh",
@@ -1106,7 +1106,7 @@
       "file": "manufacturers/trilux_gmbh.csv",
       "items": 10,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "fbcc20d099dff14e38a9933346f051dc54d726deb00de1f0bf2223536e24535e"
+      "sha256": "b8a648696e59b42729b778fdcc737bc7880f844fe77c0b06e2c67aa6230fa57e"
     },
     {
       "id": "ubiquiti",
@@ -1114,7 +1114,7 @@
       "file": "manufacturers/ubiquiti.csv",
       "items": 32,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "535d2d60722d931bb5f1d7292c2e6e7639820cbd74673e94535c1176b6843b41"
+      "sha256": "c60d3fa62bcc9b67fb00188c1e3c7f6f4ce31d4398a2bd7ddb70bd306288203b"
     },
     {
       "id": "vaillant_deutschland",
@@ -1122,7 +1122,7 @@
       "file": "manufacturers/vaillant_deutschland.csv",
       "items": 8,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "70da5777b6db78ebdaa5c357a5cd525898846173c8e08df677569adfcc384048"
+      "sha256": "fb7969aa1f98b1280348764c26af682bf5e77b96e5bd494ec703e53c5a38d632"
     },
     {
       "id": "vega",
@@ -1130,7 +1130,7 @@
       "file": "manufacturers/vega.csv",
       "items": 13,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "53970be75c8256df5c879b5017bd84ba2294f07d8e04d81bd504d05794369604"
+      "sha256": "9c82b3a56f13edaf6867b3c1ff1cb3f644d8096b2589dac0c45706e599d7c295"
     },
     {
       "id": "victron_energy_b_v",
@@ -1154,7 +1154,7 @@
       "file": "manufacturers/wago.csv",
       "items": 9024,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "8a300e6a18cb69c9643c4b7490721e7a8326e825d5a3c56edcaada93523acc99"
+      "sha256": "8c5e1c6fddcc3668b7066a12704c3f022bc1203d3c848c391f5a74cb4dc87dd4"
     },
     {
       "id": "walther_werke",
@@ -1162,7 +1162,7 @@
       "file": "manufacturers/walther_werke.csv",
       "items": 14,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "2fbd2da9c762bc7d2dcf20d43a18dc74a2927546ef8c49a607caad62b886e5a3"
+      "sha256": "af7686c4af3675dec7a9d6abf136e8b6fe8e9ab86b946e80a18c2e1f7d544961"
     },
     {
       "id": "waveshare",
@@ -1170,7 +1170,7 @@
       "file": "manufacturers/waveshare.csv",
       "items": 12,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "29c1bf124c7fa1efb62647566a02b78183d213d2e54e929808130f87d03ce9fe"
+      "sha256": "b3dc9f0666978885243ebf9057b7a0b9586683c052610e1399538181e0dcbe3e"
     },
     {
       "id": "weidmueller",
@@ -1178,7 +1178,7 @@
       "file": "manufacturers/weidmueller.csv",
       "items": 11799,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "b8c311b53aebd33ba95bda7dad61e88c0e9c0d3fcd3b742e666957d08b4641b6"
+      "sha256": "1fa7611c40eeedaaf13da58ab46053c6a29258ed38f7e8994a582b76f3092b2e"
     },
     {
       "id": "weinzierl",
@@ -1186,7 +1186,7 @@
       "file": "manufacturers/weinzierl.csv",
       "items": 17,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "e3227e78c520e287245868acfa764441bda34f528fa26634ed690a76b3996838"
+      "sha256": "78e1daa726bfff2c7602e4b03584a63d7e725c94d6a87e4388da46d080db743f"
     },
     {
       "id": "werma_signaltechnik",
@@ -1202,7 +1202,7 @@
       "file": "manufacturers/westermo.csv",
       "items": 36,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "9561b075299d26e33e226d89aad7a85fd61eccca0ee78a022c4d050c8259f57f"
+      "sha256": "140c48d7974235c0ceecf8ce66a3ddcb4114003b51fb5d49c7db3c267856c8ff"
     },
     {
       "id": "wieland_electric_gmbh",
@@ -1234,7 +1234,7 @@
       "file": "manufacturers/xylem_flygt.csv",
       "items": 11,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "da5c9cec2dfcc97aca2227bc9e910e52ebc6422503ea5146f0598c83e1d3fce8"
+      "sha256": "9eb7a50febe1e20970dee972c6da121ce30f4e1dd3db953fe070b19baa2acdfa"
     },
     {
       "id": "xylem_wtw",
@@ -1242,7 +1242,7 @@
       "file": "manufacturers/xylem_wtw.csv",
       "items": 25,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "15891ea9f8e7092b10b1f48b0317bbcfc1049ffa8cf9375d355839231930e8bf"
+      "sha256": "f8b5e80bb9533df913d509b8394349b7f29812f722ea13dc00c42c714186615a"
     },
     {
       "id": "zennio",
@@ -1250,7 +1250,7 @@
       "file": "manufacturers/zennio.csv",
       "items": 15,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "7fcf4072a88539806d1d7c8b50910cdb8bb4ce68ff24cda7c51420fa9b76ce20"
+      "sha256": "85b7aa5f68f7bc5ad8e12e6105dcebc9804e092311da5a75281bc00a81dcaecb"
     },
     {
       "id": "ziehl",
@@ -1258,7 +1258,7 @@
       "file": "manufacturers/ziehl.csv",
       "items": 14,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "b617533b670a86effeb4948cdd1b88c4d579099c957593e5ae390156fc53cb08"
+      "sha256": "155242b0c085321875e9bfb4ae14dc778d731ba555c8a6113229303477ce3a02"
     }
   ]
 }

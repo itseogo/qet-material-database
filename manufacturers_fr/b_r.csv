@@ -4,11 +4,11 @@ B&R X20CP1584 X20 CPU Intel Atom Ethernet POWERLINK X2X;BR.X20CP1584;B&R;X20CP15
 B&R X20CP1586 X20 CPU Intel Atom High-End Ethernet POWERLINK X2X;BR.X20CP1586;B&R;X20CP1586;;;1;pce;CPU automate;;;X20CP1586;Automates;24V DC;;;;150;99;85;;;;;;
 B&R X20CP0484 X20 Compact-S CPU ARM Ethernet POWERLINK X2X;BR.X20CP0484;B&R;X20CP0484;;;1;pce;CPU automate;;;X20CP0484;Automates;24V DC;;;;37.5;99;75;;;;;;
 B&R X20BC0083 X20 Bus Controller POWERLINK;BR.X20BC0083;B&R;X20BC0083;;;1;pce;Contrôleur de bus;;;X20BC0083;Automates;24V DC;;;;37.5;99;75;;;;;;
-B&R X20PS9400 X20 Einspeisemodul 24V DC for Bus and I/O;BR.X20PS9400;B&R;X20PS9400;;;1;pce;Module d'alimentation automate;;;X20PS9400;Automates;24V DC;;;;37.5;99;73.5;;;;;;
+B&R X20PS9400 X20 Feed module 24V DC for Bus and I/O;BR.X20PS9400;B&R;X20PS9400;;;1;pce;Module d'alimentation automate;;;X20PS9400;Automates;24V DC;;;;37.5;99;73.5;;;;;;
 B&R X20DI9371 X20 digital input module 12x 24V DC;BR.X20DI9371;B&R;X20DI9371;;;1;pce;Module d'entrées automate;;;X20DI9371;Automates;24V DC;;;;12.5;99;75;;;;;;
 B&R X20DO9322 X20 digital output module 12x 24V DC 0,5A;BR.X20DO9322;B&R;X20DO9322;;;1;pce;Module de sorties automate;;;X20DO9322;Automates;24V DC;;;;12.5;99;75;;;;;;
 B&R X20AI4622 X20 analog input module 4x ±10V / 0-20mA 12Bit;BR.X20AI4622;B&R;X20AI4622;;;1;pce;Module analogique automate;;;X20AI4622;Automates;24V DC;;;;12.5;99;75;;;;;;
-B&R X20AO4622 X20 Analogausgangsmodul 4x ±10V / 0-20mA 12Bit;BR.X20AO4622;B&R;X20AO4622;;;1;pce;Module analogique automate;;;X20AO4622;Automates;24V DC;;;;12.5;99;75;;;;;;
+B&R X20AO4622 X20 Analog output module 4x ±10V / 0-20mA 12Bit;BR.X20AO4622;B&R;X20AO4622;;;1;pce;Module analogique automate;;;X20AO4622;Automates;24V DC;;;;12.5;99;75;;;;;;
 B&R X20AT4222 X20 temperature input module 4x PT100/PT1000;BR.X20AT4222;B&R;X20AT4222;;;1;pce;Module de température automate;;;X20AT4222;Automates;24V DC;;;;12.5;99;75;;;;;;
-B&R X20BM11 X20 Busmodul 24V DC kodiert (Standard-Sockel);BR.X20BM11;B&R;X20BM11;;;1;pce;Module de bus X20;;;X20BM11;Automates;24V DC;;;;12.5;99;72;;;;;;
-B&R X20TB12 X20 Klemmenblock 12-pole steckbar Push-in;BR.X20TB12;B&R;X20TB12;;;1;pce;Bornier X20;;;X20TB12;Automates;24V DC;;;;12.5;99;30;;;;;;
+B&R X20BM11 X20 Bus module 24V DC kodiert (Standard-Base);BR.X20BM11;B&R;X20BM11;;;1;pce;Module de bus X20;;;X20BM11;Automates;24V DC;;;;12.5;99;72;;;;;;
+B&R X20TB12 X20 Terminal block 12-pole pluggable Push-in;BR.X20TB12;B&R;X20TB12;;;1;pce;Bornier X20;;;X20TB12;Automates;24V DC;;;;12.5;99;30;;;;;;

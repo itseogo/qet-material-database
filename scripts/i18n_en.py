@@ -2,6 +2,8 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
 """German -> English translation tables for QElectroTech material list fields."""
 
+import json
+from pathlib import Path
 import re
 
 FUNCTION_TO_EN: dict[str, str] = {
@@ -1580,6 +1582,18 @@ for de, en in DESC_REPLACEMENTS:
     pat = re.compile(r"(?<![A-Za-zÄÖÜäöüß0-9])" + re.escape(de) + r"(?![A-Za-zÄÖÜäöüß0-9])")
     _COMPILED_PATTERNS.append((pat, en))
 
+_EXTRA_JSON = Path(__file__).resolve().parent / "i18n_en_extra.json"
+_EXTRA_MAP: dict[str, str] = {}
+if _EXTRA_JSON.exists():
+    _EXTRA_MAP = json.loads(_EXTRA_JSON.read_text(encoding="utf-8"))
+
+_TOKEN_RE = re.compile(r"(?<![A-Za-zÄÖÜäöüß0-9])[A-Za-zÄÖÜäöüß]{3,}(?![A-Za-zÄÖÜäöüß0-9])")
+
+
+def _replace_extra_token(match: re.Match[str]) -> str:
+    word = match.group(0)
+    return _EXTRA_MAP.get(word, word)
+
 
 def translate_function(func: str) -> str:
     f = func.strip()
@@ -1594,4 +1608,6 @@ def translate_text(text: str) -> str:
     res = text
     for pat, repl in _COMPILED_PATTERNS:
         res = pat.sub(repl, res)
+    if _EXTRA_MAP:
+        res = _TOKEN_RE.sub(_replace_extra_token, res)
     return res
