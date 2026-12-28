@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-28T19:45:16Z",
-  "commit": "8449fe6",
+  "database_updated": "2026-12-28T20:03:56Z",
+  "commit": "c878d31",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "7b6c9578afe448cd3ee45487478331e756442289985bb46fbef32cbf1a5c9f76",
+  "all_sha256": "30cc14eaf13b41bf4e7ef00506859af2f5886945dd4c7c616128586c6c58fc16",
   "manufacturers": [
     {
       "id": "abb",
@@ -649,7 +649,7 @@
       "name": "Lovato Electric",
       "file": "manufacturers_fr/lovato_electric.csv",
       "items": 30,
-      "updated": "2026-12-28T19:45:16Z",
+      "updated": "2026-12-28T20:03:56Z",
       "sha256": "f3431463b4d9be4cf1284d8eb8450766e92515f278b89d37c796702c7aa0e415"
     },
     {
@@ -777,7 +777,7 @@
       "name": "Omron",
       "file": "manufacturers_fr/omron.csv",
       "items": 122,
-      "updated": "2026-12-28T19:45:16Z",
+      "updated": "2026-12-28T20:03:56Z",
       "sha256": "b527a4cef5c69809b36a6df9ea2aba3dc72370ce3f0b746d7dd7b4f019d01f1d"
     },
     {
@@ -842,7 +842,7 @@
       "file": "manufacturers_fr/phoenix_contact.csv",
       "items": 17044,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "bddbe214d5bb5e0b9991892f6f1b461e20d96d312deb66af8deba6a4b56a6bf1"
+      "sha256": "d2086c389542c4ead0d55644ec8736732157e51f762d70938dacf722873c5011"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -930,7 +930,7 @@
       "file": "manufacturers_fr/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "b899e941c3ab954060d75632f222cd95e631e9ad90a41c45738403c02d9d58e2"
+      "sha256": "0a58c6b0fd5f68b3b2ba98da57b580e719b33421bd5a3e446626b2e914758435"
     },
     {
       "id": "schuch",
@@ -1170,7 +1170,7 @@
       "file": "manufacturers_fr/wago.csv",
       "items": 9024,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "596493324ac927f92f841fb8a613c9fa55a585c3faa7a8c95f65b71953f7432c"
+      "sha256": "7626744e0e7513993a8c6ee621f1a726d0197c5bdd7a07447c17b4317efbdb87"
     },
     {
       "id": "walther_werke",

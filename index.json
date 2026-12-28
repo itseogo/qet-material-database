@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-28T19:45:16Z",
-  "commit": "8449fe6",
+  "database_updated": "2026-12-28T20:03:56Z",
+  "commit": "c878d31",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "da27f4f17aef3ae5ebe4562db9b48ad7becd4ba7c1785e9144dd0bca762015fa",
+  "all_sha256": "0fcffdb25a37c4e8deaa1d4964119c871d28ba09ad404c91be8c29285c3df5e3",
   "manufacturers": [
     {
       "id": "abb",
@@ -649,7 +649,7 @@
       "name": "Lovato Electric",
       "file": "manufacturers/lovato_electric.csv",
       "items": 30,
-      "updated": "2026-12-28T19:45:16Z",
+      "updated": "2026-12-28T20:03:56Z",
       "sha256": "f7e1ca920dcc6b016da985d9c90c12b3886afcce8fd294fd6ff9ba0f05dcbd2f"
     },
     {
@@ -777,7 +777,7 @@
       "name": "Omron",
       "file": "manufacturers/omron.csv",
       "items": 122,
-      "updated": "2026-12-28T19:45:16Z",
+      "updated": "2026-12-28T20:03:56Z",
       "sha256": "705aa85c98db1d6f11b8fd525a121acfda77d4a70ce46037798c0d00757a7c7b"
     },
     {
@@ -842,7 +842,7 @@
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "6a36270d9ffaa8bcc06e6911eec7f91f5165352c605b3b1393958250f281b441"
+      "sha256": "afb7ea43568b0c54d4a357c3694dd9bf75adaecb81f704fd6c283b9d914cf2ae"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -930,7 +930,7 @@
       "file": "manufacturers/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "8516d1b1ce61bd4b6f806bfd0a2f465d413d7e1af2a2c001d4aad484ee2be465"
+      "sha256": "5bfe5dea54e106512094c5a089073a3913b7581a50f624b35754a51a5c14b12c"
     },
     {
       "id": "schuch",
@@ -1170,7 +1170,7 @@
       "file": "manufacturers/wago.csv",
       "items": 9024,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "8c5e1c6fddcc3668b7066a12704c3f022bc1203d3c848c391f5a74cb4dc87dd4"
+      "sha256": "8e77c506b5696347c299662b1ac06f8d444093b7282cab68e8ab6a307396d9ff"
     },
     {
       "id": "walther_werke",
