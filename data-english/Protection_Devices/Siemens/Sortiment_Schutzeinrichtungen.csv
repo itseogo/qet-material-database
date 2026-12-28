@@ -539,14 +539,14 @@ Siemens 3RV2121-4CA10 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV21214CA
 Siemens 3RV2311-1DC10 – Leistungsschalter, S00 for Starterkomb.;SI.3RV23111DC10;Siemens;3RV23111DC10;;;1;pcs;Schutzeinrichtung;;;3RV2311-1DC10;Protection devices;;3,2 A;;;45;97;97;;;;4011209714281;;
 Siemens 3RV2311-0KC10 – Leistungsschalter, S00 for Starterkomb.;SI.3RV23110KC10;Siemens;3RV23110KC10;;;1;pcs;Schutzeinrichtung;;;3RV2311-0KC10;Protection devices;;;;;45;97;97;;;;4011209714212;;
 Siemens 3RV2311-1CC10 – Leistungsschalter, S00 for Starterkomb.;SI.3RV23111CC10;Siemens;3RV23111CC10;;;1;pcs;Schutzeinrichtung;;;3RV2311-1CC10;Protection devices;;2,5 A;;;45;97;97;;;;4011209714274;;
-Siemens 3RH2431-1AP00 – Hilfsschütz, 3NO+1NC, AC 230V, 50/60Hz, S0;SI.3RH24311AP00;Siemens;3RH24311AP00;;;1;pcs;Schutzeinrichtung;;;3RH2431-1AP00;Protection devices;230V;;;;90;57,5;73;;;;4011209850187;230 V AC;
+Siemens 3RH2431-1AP00 – auxiliary contactor, 3NO+1NC, AC 230V, 50/60Hz, S0;SI.3RH24311AP00;Siemens;3RH24311AP00;;;1;pcs;Schutzeinrichtung;;;3RH2431-1AP00;Protection devices;230V;;;;90;57,5;73;;;;4011209850187;230 V AC;
 Siemens 3RV2311-0JC10 – Leistungsschalter, S00 for Starterkomb.;SI.3RV23110JC10;Siemens;3RV23110JC10;;;1;pcs;Schutzeinrichtung;;;3RV2311-0JC10;Protection devices;;;;;45;97;97;;;;4011209714205;;
 Siemens 3RV2111-1KA10 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV21111KA10;Siemens;3RV21111KA10;;;1;pcs;Schutzeinrichtung;;;3RV2111-1KA10;Protection devices;;12,5 A;;;65;97;97;;;;4011209713413;;
-Siemens 3RH2140-1HB40 – Koppelhilfsschütz, 4NO, DC 24V, S00, Schr;SI.3RH21401HB40;Siemens;3RH21401HB40;;;1;pcs;Schutzeinrichtung;;;3RH2140-1HB40;Protection devices;24V;;;;45;57,5;73;;;;4011209848733;24 V DC;
+Siemens 3RH2140-1HB40 – coupling auxiliary contactor, 4NO, DC 24V, S00, Schr;SI.3RH21401HB40;Siemens;3RH21401HB40;;;1;pcs;Schutzeinrichtung;;;3RH2140-1HB40;Protection devices;24V;;;;45;57,5;73;;;;4011209848733;24 V DC;
 Siemens 3RV2311-1HC10 – Leistungsschalter, S00 for Starterkomb.;SI.3RV23111HC10;Siemens;3RV23111HC10;;;1;pcs;Schutzeinrichtung;;;3RV2311-1HC10;Protection devices;;8 A;;;45;97;97;;;;4011209714465;;
 Siemens 3RV2928-1A – Trennerbaustein for Leistungsschalter, S;SI.3RV29281A;Siemens;3RV29281A;;;1;pcs;Schutzeinrichtung;;;3RV2928-1A;Protection devices;;;;;;;;;;;4011209718975;;
 Siemens 3RT2916-1LP00 – Überspannungsbegrenzer, Entstördiode with;SI.3RT29161LP00;Siemens;3RT29161LP00;;;1;pcs;Schutzeinrichtung;;;3RT2916-1LP00;Protection devices;;;;;;;;;;;4011209740334;;
-Siemens 3RU2116-1EC1 – Überlastrelais 2,8-4,0A Motorschutz S00,;SI.3RU21161EC1;Siemens;3RU21161EC1;;;1;pcs;Schutzeinrichtung;;;3RU2116-1EC1;Protection devices;;4,0A;;;;;;;;;4011209782273;;
+Siemens 3RU2116-1EC1 – overload relay 2,8-4,0A Motorschutz S00,;SI.3RU21161EC1;Siemens;3RU21161EC1;;;1;pcs;Schutzeinrichtung;;;3RU2116-1EC1;Protection devices;;4,0A;;;;;;;;;4011209782273;;
 Siemens 3RV2311-0CC10 – Leistungsschalter, S00 for Starterkomb.;SI.3RV23110CC10;Siemens;3RV23110CC10;;;1;pcs;Schutzeinrichtung;;;3RV2311-0CC10;Protection devices;;;;;45;97;97;;;;4011209714052;;
 Siemens 3RV2111-1DA10 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV21111DA10;Siemens;3RV21111DA10;;;1;pcs;Schutzeinrichtung;;;3RV2111-1DA10;Protection devices;;3,2 A;;;65;97;97;;;;4011209713352;;
 Siemens 3RV2111-1JA10 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV21111JA10;Siemens;3RV21111JA10;;;1;pcs;Schutzeinrichtung;;;3RV2111-1JA10;Protection devices;;10 A;;;65;97;97;;;;4011209713406;;
@@ -813,7 +813,7 @@ Siemens 5SV3745-6KK01 – Residual current circuit breaker (RCCB), 4-pole, Type 
 Siemens 5SV3445-6 – Residual current circuit breaker (RCCB), 4-pole, Type A, In: 1;SI.5SV34456;Siemens;5SV34456;;;1;pcs;Schutzeinrichtung;;;5SV3445-6;Protection devices;;;;;;;;;;;4047624418466;;
 Siemens 5SV3645-8 – Residual current circuit breaker (RCCB), 4-pole, Type A, selek;SI.5SV36458;Siemens;5SV36458;;;1;pcs;Schutzeinrichtung;;;5SV3645-8;Protection devices;;;;;;;;;;;4047624418503;;
 Siemens 3NP1941-1GA00 – Griffeinsatz Standard, without Sicherungsüb;SI.3NP19411GA00;Siemens;3NP19411GA00;;;1;pcs;Schutzeinrichtung;;;3NP1941-1GA00;Protection devices;;;;;;;;;;;4001869567570;;
-Siemens 8MF1080-2UT25-0BA2 – SIVACON Türhälfte, left, IP55, H: 2000;SI.8MF10802UT250BA2;Siemens;8MF10802UT250BA2;;;1;pcs;Schutzeinrichtung;;;8MF1080-2UT25-0BA2;Protection devices;;;;;;2000;;;;;4001869488776;;
+Siemens 8MF1080-2UT25-0BA2 – SIVACON door half, left, IP55, H: 2000;SI.8MF10802UT250BA2;Siemens;8MF10802UT250BA2;;;1;pcs;Schutzeinrichtung;;;8MF1080-2UT25-0BA2;Protection devices;;;;;;2000;;;;;4001869488776;;
 Siemens 3RV2021-4EA20-0BA0 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV20214EA200BA0;Siemens;3RV20214EA200BA0;;;1;pcs;Schutzeinrichtung;;;3RV2021-4EA20-0BA0;Protection devices;;;;;;;;;;;4047621110998;;
 Siemens 3KD9002-0 – SENTRON, Switch-disconnector with fuse;SI.3KD90020;Siemens;3KD90020;;;1;pcs;Schutzeinrichtung;;;3KD9002-0;Protection devices;;;;;;;;;;;4001869586984;;
 Siemens 3KD5044-0QE10-0 – Switch-disconnector 1000A, Baugr. 4, 4-pol;SI.3KD50440QE100;Siemens;3KD50440QE100;;;1;pcs;Schutzeinrichtung;;;3KD5044-0QE10-0;Protection devices;;1000A;;;;;;;;;4001869572505;;
@@ -1226,7 +1226,7 @@ Siemens 3NW7531-7HG – SENTRON, Sicherungshalter, Class J, 3-po;SI.3NW75317HG;S
 Siemens 3NP1931-1GA00 – Griffeinsatz Standard, without Sicherungsüb;SI.3NP19311GA00;Siemens;3NP19311GA00;;;1;pcs;Schutzeinrichtung;;;3NP1931-1GA00;Protection devices;;;;;;;;;;;4001869564616;;
 Siemens 3NX1023 – Signalmeldereinsatz AC 690V/>2V;SI.3NX1023;Siemens;3NX1023;;;1;pcs;Schutzeinrichtung;;;3NX1023;Protection devices;690V;;;;;;;;;;4001869216607;;
 Siemens 3NP1131-1CA20 – SENTRON, Fuse switch-disconnector 3NP;SI.3NP11311CA20;Siemens;3NP11311CA20;;;1;pcs;Schutzeinrichtung;;;3NP1131-1CA20;Protection devices;;;;;;;;;;;4001869564395;;
-Siemens 3RH2122-2XB40-0LA2 – Hilfsschütz for Bahn 2NO+2NC, DC24V, 0,7-1;SI.3RH21222XB400LA2;Siemens;3RH21222XB400LA2;;;1;pcs;Schutzeinrichtung;;;3RH2122-2XB40-0LA2;Protection devices;;;;;;;;;;;4047621016139;;
+Siemens 3RH2122-2XB40-0LA2 – auxiliary contactor for Bahn 2NO+2NC, DC24V, 0,7-1;SI.3RH21222XB400LA2;Siemens;3RH21222XB400LA2;;;1;pcs;Schutzeinrichtung;;;3RH2122-2XB40-0LA2;Protection devices;;;;;;;;;;;4047621016139;;
 Siemens 3NC2325-0MK – SITOR-Cylindrical fuse link, 22x127;SI.3NC23250MK;Siemens;3NC23250MK;;;1;pcs;Schutzeinrichtung;;;3NC2325-0MK;Protection devices;;;;;;;;;;;4001869497389;;
 Siemens 3NC2350-0MK – SITOR-Cylindrical fuse link, 22x127;SI.3NC23500MK;Siemens;3NC23500MK;;;1;pcs;Schutzeinrichtung;;;3NC2350-0MK;Protection devices;;;;;;;;;;;4001869497419;;
 Siemens 3NA7817-6KJ – NH fuse link, NH000, In: 40 A, g;SI.3NA78176KJ;Siemens;3NA78176KJ;;;1;pcs;Schutzeinrichtung;;;3NA7817-6KJ;Protection devices;;40 A;;;;;;;;;4001869468440;;
@@ -1613,7 +1613,7 @@ Siemens 3VA1112-6MH36-0AA0 – Leistungsschalter, IEC, Frame 160, 125 A;SI.3VA11
 Siemens 3VA1110-5MH36-0BH0 – Leistungsschalter 3VA1 IEC Frame 160 Sch;SI.3VA11105MH360BH0;Siemens;3VA11105MH360BH0;;;1;pcs;Schutzeinrichtung;;;3VA1110-5MH36-0BH0;Protection devices;;;;;;;;;;;4042949080657;;
 Siemens 3VA1110-5ED16-0AA0 – Leistungsschalter, IEC, Frame 160, 100 A;SI.3VA11105ED160AA0;Siemens;3VA11105ED160AA0;;;1;pcs;Schutzeinrichtung;;;3VA1110-5ED16-0AA0;Protection devices;;100 A;;;;;;;;;4042948868034;;
 Siemens 3VA1112-5ED26-0AA0 – Leistungsschalter, IEC, Frame 160, 125 A;SI.3VA11125ED260AA0;Siemens;3VA11125ED260AA0;;;1;pcs;Schutzeinrichtung;;;3VA1112-5ED26-0AA0;Protection devices;;125 A;;;;;;;;;4042948867976;;
-Siemens 3RT1065-6SP36 – Schütz,AC-3e,265A/132kW/400V,3-pole,AC/;SI.3RT10656SP36;Siemens;3RT10656SP36;;;1;pcs;Schutzeinrichtung;;;3RT1065-6SP36;Protection devices;400V;265A;;;;;;;;;4047621043180;;132 kW
+Siemens 3RT1065-6SP36 – contactor,AC-3e,265A/132kW/400V,3-pole,AC/;SI.3RT10656SP36;Siemens;3RT10656SP36;;;1;pcs;Schutzeinrichtung;;;3RT1065-6SP36;Protection devices;400V;265A;;;;;;;;;4047621043180;;132 kW
 Siemens 3RT1956-1CC00 – Überspannungsbegrenzer/RC-Glied for Schü;SI.3RT19561CC00;Siemens;3RT19561CC00;;;1;pcs;Schutzeinrichtung;;;3RT1956-1CC00;Protection devices;;;;;;;;;;;4011209456778;;
 Siemens 3VA1040-3ED36-0AA0 – Leistungsschalter, IEC, Frame 100, 40 A,;SI.3VA10403ED360AA0;Siemens;3VA10403ED360AA0;;;1;pcs;Schutzeinrichtung;;;3VA1040-3ED36-0AA0;Protection devices;;40 A;;;;;;;;;4042948819876;;
 Siemens 3VA1104-6MG32-0AA0 – Leistungsschalter, IEC, Frame 160, 4 A,;SI.3VA11046MG320AA0;Siemens;3VA11046MG320AA0;;;1;pcs;Schutzeinrichtung;;;3VA1104-6MG32-0AA0;Protection devices;;4 A;;;;;;;;;4042948828632;;
@@ -5700,7 +5700,7 @@ Siemens 3VA1225-4EF32-0AC0 – Leistungsschalter 3VA1 IEC Frame 250 Sch;SI.3VA12
 Siemens 5SD7468-1 – Steckteil Type 2 L-N Anforderungsklasse C;SI.5SD74681;Siemens;5SD74681;;;1;pcs;Schutzeinrichtung;;;5SD7468-1;Protection devices;;;;;;;;;;;4001869340647;;
 Siemens 5SD7411-2 – Blitzstromableiter Type 1, 1-pole, for 2;SI.5SD74112;Siemens;5SD74112;;;1;pcs;Schutzeinrichtung;;;5SD7411-2;Protection devices;;;;;;;;;;;4001869451916;;
 Siemens 5SD7418-3 – Steckteil T1/T2, L-N, Nennspannung UN 24;SI.5SD74183;Siemens;5SD74183;;;1;pcs;Schutzeinrichtung;;;5SD7418-3;Protection devices;;;;;;;;;;;4001869427676;;
-Siemens 5SD7490-5 – Montage-Set for 3 pcs Blitzstromableit;SI.5SD74905;Siemens;5SD74905;;;1;pcs;Schutzeinrichtung;;;5SD7490-5;Protection devices;;;;;;;;;;;4001869451923;;
+Siemens 5SD7490-5 – mounting-Set for 3 pcs Blitzstromableit;SI.5SD74905;Siemens;5SD74905;;;1;pcs;Schutzeinrichtung;;;5SD7490-5;Protection devices;;;;;;;;;;;4001869451923;;
 Siemens 5SJ4160-6HG40 – Miniature circuit breaker 240V 14kA, 1-poli;SI.5SJ41606HG40;Siemens;5SJ41606HG40;;;1;pcs;Schutzeinrichtung;;;5SJ4160-6HG40;Protection devices;240V;;;;;;;;;;4001869319445;;
 Siemens 5SJ4345-7HG41 – Miniature circuit breaker 240V 10kA, 3-poli;SI.5SJ43457HG41;Siemens;5SJ43457HG41;;;1;pcs;Schutzeinrichtung;;;5SJ4345-7HG41;Protection devices;240V;;;;;;;;;;4001869321691;;
 Siemens 5SJ4140-6HG40 – Miniature circuit breaker 240V 14kA, 1-poli;SI.5SJ41406HG40;Siemens;5SJ41406HG40;;;1;pcs;Schutzeinrichtung;;;5SJ4140-6HG40;Protection devices;240V;;;;;;;;;;4001869319414;;
@@ -9427,7 +9427,7 @@ Siemens 5SH3703 – D-Pass-Schraubenschlüssel;SI.5SH3703;Siemens;5SH3703;;;1;pc
 Siemens 5SH4100 – NEOZED-Screw cap Porzellan size D03,;SI.5SH4100;Siemens;5SH4100;;;1;pcs;Schutzeinrichtung;;;5SH4100;Protection devices;;;;;;;;;;;4001869024318;;
 Siemens 5SH4317 – NEOZED-Screw cap Porzellan size D01;SI.5SH4317;Siemens;5SH4317;;;1;pcs;Schutzeinrichtung;;;5SH4317;Protection devices;;;;;;;;;;;4001869157641;;
 Siemens 5SH4362 – NEOZED-Screw cap Porzellan size D02,;SI.5SH4362;Siemens;5SH4362;;;1;pcs;Schutzeinrichtung;;;5SH4362;Protection devices;;;;;;;;;;;4001869095790;;
-Siemens 5SH5100 – NEOZED-Passeinsatz-Schlüssel;SI.5SH5100;Siemens;5SH5100;;;1;pcs;Schutzeinrichtung;;;5SH5100;Protection devices;;;;;;;;;;;4001869024462;;
+Siemens 5SH5100 – NEOZED-Passeinsatz-key;SI.5SH5100;Siemens;5SH5100;;;1;pcs;Schutzeinrichtung;;;5SH5100;Protection devices;;;;;;;;;;;4001869024462;;
 Siemens 5SH5233 – NEOZED-Einzelabdeckung, Isolierstoff, Gr;SI.5SH5233;Siemens;5SH5233;;;1;pcs;Schutzeinrichtung;;;5SH5233;Protection devices;;;;;;;;;;;4001869024585;;
 Siemens 5SH5241 – Isolierstoffabdeckung for busbar-mounted-Sicheru;SI.5SH5241;Siemens;5SH5241;;;1;pcs;Schutzeinrichtung;;;5SH5241;Protection devices;;;;;;;;;;;4001869177045;;
 Siemens 5SH5242 – Isolierstoffabdeckung for busbar-mounted-Sicheru;SI.5SH5242;Siemens;5SH5242;;;1;pcs;Schutzeinrichtung;;;5SH5242;Protection devices;;;;;;;;;;;4001869177052;;
@@ -10003,7 +10003,7 @@ Siemens 3NP1133-1BC20 – SENTRON, Fuse switch-disconnector 3NP;SI.3NP11331BC20;
 Siemens 5SY6450-7 – Miniature circuit breaker 400V 6kA, 4-pole;SI.5SY64507;Siemens;5SY64507;;;1;pcs;Schutzeinrichtung;;;5SY6450-7;Protection devices;400V;50 A;;;;;;;;;4001869247977;;
 Siemens 3NA3836-8 – NH fuse link, NH000, In: 160 A,;SI.3NA38368;Siemens;3NA38368;;;1;pcs;Schutzeinrichtung;;;3NA3836-8;Protection devices;;160 A;;;;;;;;;4001869396293;;
 Siemens 5SU1356-7KK13 – RCBO, 6 kA, 1P+N, Type A, 30 mA;SI.5SU13567KK13;Siemens;5SU13567KK13;;;1;pcs;Schutzeinrichtung;;;5SU1356-7KK13;Protection devices;;30 mA;;;;;;;;;4001869306803;;
-Siemens 3NC1491 – SITOR Sicherungslastschalter- Schalter 1;SI.3NC1491;Siemens;3NC1491;;;1;pcs;Schutzeinrichtung;;;3NC1491;Protection devices;;;;;;;;;;;4011209570337;;
+Siemens 3NC1491 – SITOR Sicherungslastschalter- switch 1;SI.3NC1491;Siemens;3NC1491;;;1;pcs;Schutzeinrichtung;;;3NC1491;Protection devices;;;;;;;;;;;4011209570337;;
 Siemens 5SU1356-6KK13 – RCBO, 6 kA, 1P+N, Type A, 30 mA;SI.5SU13566KK13;Siemens;5SU13566KK13;;;1;pcs;Schutzeinrichtung;;;5SU1356-6KK13;Protection devices;;30 mA;;;;;;;;;4001869306711;;
 Siemens 3NP1933-1GA00 – Griffeinsatz Standard, without Sicherungsüb;SI.3NP19331GA00;Siemens;3NP19331GA00;;;1;pcs;Schutzeinrichtung;;;3NP1933-1GA00;Protection devices;;;;;;;;;;;4011209701489;;
 Siemens 3NP1953-1GA00 – Griffeinsatz Standard, without Sicherungsüb;SI.3NP19531GA00;Siemens;3NP19531GA00;;;1;pcs;Schutzeinrichtung;;;3NP1953-1GA00;Protection devices;;;;;;;;;;;4011209766198;;
@@ -10083,7 +10083,7 @@ Siemens 3NC1415 – SITOR-Cylindrical fuse link, 14x51 m;SI.3NC1415;Siemens;3NC1
 Siemens 3NC1420 – SITOR-Cylindrical fuse link, 14x51 m;SI.3NC1420;Siemens;3NC1420;;;1;pcs;Schutzeinrichtung;;;3NC1420;Protection devices;;;;;;;;;;;4011209570030;;
 Siemens 3NC1432 – SITOR-Cylindrical fuse link, 14x51 m;SI.3NC1432;Siemens;3NC1432;;;1;pcs;Schutzeinrichtung;;;3NC1432;Protection devices;;;;;;;;;;;4011209570061;;
 Siemens 3NC2280 – SITOR-Cylindrical fuse link, 22x58 m;SI.3NC2280;Siemens;3NC2280;;;1;pcs;Schutzeinrichtung;;;3NC2280;Protection devices;;;;;;;;;;;4011209570153;;
-Siemens 3NC1092 – SITOR Sicherungslastschalter- Schalter 1;SI.3NC1092;Siemens;3NC1092;;;1;pcs;Schutzeinrichtung;;;3NC1092;Protection devices;;;;;;;;;;;4011209570313;;
+Siemens 3NC1092 – SITOR Sicherungslastschalter- switch 1;SI.3NC1092;Siemens;3NC1092;;;1;pcs;Schutzeinrichtung;;;3NC1092;Protection devices;;;;;;;;;;;4011209570313;;
 Siemens 3NE1020-2 – SITOR-Fuse link, with Messerkonta;SI.3NE10202;Siemens;3NE10202;;;1;pcs;Schutzeinrichtung;;;3NE1020-2;Protection devices;;;;;;;;;;;4011209651821;;
 Siemens 5SU1354-6KK10 – RCBO, 10 kA, 1P+N, Type A, 30 m;SI.5SU13546KK10;Siemens;5SU13546KK10;;;1;pcs;Schutzeinrichtung;;;5SU1354-6KK10;Protection devices;;;;;;;;;;;4001869307732;;
 Siemens 5SU1354-7KK25 – RCBO, 10 kA, 1P+N, Type A, 30 m;SI.5SU13547KK25;Siemens;5SU13547KK25;;;1;pcs;Schutzeinrichtung;;;5SU1354-7KK25;Protection devices;;;;;;;;;;;4001869307862;;
@@ -10096,7 +10096,7 @@ Siemens 3NJ4915-1BA00 – accessory for Leisten 3NJ41 Sicherungslast;SI.3NJ49151
 Siemens 5SJ4118-7HG42 – Miniature circuit breaker 10kA, 1-pole, C,;SI.5SJ41187HG42;Siemens;5SJ41187HG42;;;1;pcs;Schutzeinrichtung;;;5SJ4118-7HG42;Protection devices;;;;;;;;;;;4001869383613;;
 Siemens 3RV1917-5C – Verbindungsstecker for Leistungsschalter;SI.3RV19175C;Siemens;3RV19175C;;;1;pcs;Schutzeinrichtung;;;3RV1917-5C;Protection devices;;;;;;;;;;;4011209894327;;
 Siemens 3NA3832-8 – NH fuse link, NH000, In: 125 A,;SI.3NA38328;Siemens;3NA38328;;;1;pcs;Schutzeinrichtung;;;3NA3832-8;Protection devices;;125 A;;;;;;;;;4001869396286;;
-Siemens 3NC1093 – SITOR Sicherungslastschalter- Schalter 1;SI.3NC1093;Siemens;3NC1093;;;1;pcs;Schutzeinrichtung;;;3NC1093;Protection devices;;;;;;;;;;;4011209570320;;
+Siemens 3NC1093 – SITOR Sicherungslastschalter- switch 1;SI.3NC1093;Siemens;3NC1093;;;1;pcs;Schutzeinrichtung;;;3NC1093;Protection devices;;;;;;;;;;;4011209570320;;
 Siemens 3NC1425 – SITOR-Cylindrical fuse link, 14x51 m;SI.3NC1425;Siemens;3NC1425;;;1;pcs;Schutzeinrichtung;;;3NC1425;Protection devices;;;;;;;;;;;4011209570047;;
 Siemens 3NC2263 – SITOR-Cylindrical fuse link, 22x58 m;SI.3NC2263;Siemens;3NC2263;;;1;pcs;Schutzeinrichtung;;;3NC2263;Protection devices;;;;;;;;;;;4011209570146;;
 Siemens 3NE1230-2 – SITOR-Fuse link, with Messerkonta;SI.3NE12302;Siemens;3NE12302;;;1;pcs;Schutzeinrichtung;;;3NE1230-2;Protection devices;;;;;;;;;;;4011209568105;;
@@ -10148,7 +10148,7 @@ Siemens 5SL6102-7 – Miniature circuit breaker 230/400V 6kA, 1-p;SI.5SL61027;Si
 Siemens 5SL6104-7 – Miniature circuit breaker 230/400V 6kA, 1-p;SI.5SL61047;Siemens;5SL61047;;;1;pcs;Schutzeinrichtung;;;5SL6104-7;Protection devices;230/400V;;;;;;;;;;4001869388151;;
 Siemens 5SL6313-6 – Miniature circuit breaker 400V 6kA, 3-pole;SI.5SL63136;Siemens;5SL63136;;;1;pcs;Schutzeinrichtung;;;5SL6313-6;Protection devices;400V;;;;;;;;;;4001869388854;;
 Siemens 5SL6313-7 – Miniature circuit breaker 400V 6kA, 3-pole;SI.5SL63137;Siemens;5SL63137;;;1;pcs;Schutzeinrichtung;;;5SL6313-7;Protection devices;400V;;;;;;;;;;4001869388755;;
-Siemens 3NC1091 – SITOR Sicherungslastschalter- Schalter 1;SI.3NC1091;Siemens;3NC1091;;;1;pcs;Schutzeinrichtung;;;3NC1091;Protection devices;;;;;;;;;;;4011209570306;;
+Siemens 3NC1091 – SITOR Sicherungslastschalter- switch 1;SI.3NC1091;Siemens;3NC1091;;;1;pcs;Schutzeinrichtung;;;3NC1091;Protection devices;;;;;;;;;;;4011209570306;;
 Siemens 3NC2240 – SITOR-Cylindrical fuse link, 22x58 m;SI.3NC2240;Siemens;3NC2240;;;1;pcs;Schutzeinrichtung;;;3NC2240;Protection devices;;;;;;;;;;;4011209570122;;
 Siemens 3NJ4911-3BA01 – accessory for Sicherungslasttrennleisten 3;SI.3NJ49113BA01;Siemens;3NJ49113BA01;;;1;pcs;Schutzeinrichtung;;;3NJ4911-3BA01;Protection devices;;;;;;;;;;;4011209546561;;
 Siemens 3RV2021-4CA10 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV20214CA10;Siemens;3RV20214CA10;;;1;pcs;Schutzeinrichtung;;;3RV2021-4CA10;Protection devices;;;;;;;;;;;4011209712539;;
@@ -10162,7 +10162,7 @@ Siemens 3RV2311-1HC20 – Leistungsschalter, S00 for Starterkomb.;SI.3RV23111HC2
 Siemens 3RV2311-1EC20 – Leistungsschalter, S00 for Starterkomb.;SI.3RV23111EC20;Siemens;3RV23111EC20;;;1;pcs;Schutzeinrichtung;;;3RV2311-1EC20;Protection devices;;4 A;;;;;;;;;4011209766709;;
 Siemens 3RV2921-1M – signalling switch for Leistungsschalter 3RV2;SI.3RV29211M;Siemens;3RV29211M;;;1;pcs;Schutzeinrichtung;;;3RV2921-1M;Protection devices;;;;;;;;;;;4011209737143;;
 Siemens 3NA6250-4 – NH fuse link, NH2, In: 300 A, gG;SI.3NA62504;Siemens;3NA62504;;;1;pcs;Schutzeinrichtung;;;3NA6250-4;Protection devices;;300 A;;;;;;;;;4001869216966;;
-Siemens 3NC1493 – SITOR Sicherungslastschalter- Schalter 1;SI.3NC1493;Siemens;3NC1493;;;1;pcs;Schutzeinrichtung;;;3NC1493;Protection devices;;;;;;;;;;;4011209570351;;
+Siemens 3NC1493 – SITOR Sicherungslastschalter- switch 1;SI.3NC1493;Siemens;3NC1493;;;1;pcs;Schutzeinrichtung;;;3NC1493;Protection devices;;;;;;;;;;;4011209570351;;
 Siemens 3NC8423-0C – SITOR-Fuse link, with geschlitzte;SI.3NC84230C;Siemens;3NC84230C;;;1;pcs;Schutzeinrichtung;;;3NC8423-0C;Protection devices;;;;;;;;;;;4001869369365;;
 Siemens 3ND1812 – NH fuse link, NH000, In: 32 A, a;SI.3ND1812;Siemens;3ND1812;;;1;pcs;Schutzeinrichtung;;;3ND1812;Protection devices;;32 A;;;;;;;;;4001869020273;;
 Siemens 3ND2244 – NH fuse link, NH2, In: 250 A, aM;SI.3ND2244;Siemens;3ND2244;;;1;pcs;Schutzeinrichtung;;;3ND2244;Protection devices;;250 A;;;;;;;;;4001869268200;;
@@ -10265,7 +10265,7 @@ Siemens 3NC1402 – SITOR-Cylindrical fuse link, 14x51 m;SI.3NC1402;Siemens;3NC1
 Siemens 3NC1404 – SITOR-Cylindrical fuse link, 14x51 m;SI.3NC1404;Siemens;3NC1404;;;1;pcs;Schutzeinrichtung;;;3NC1404;Protection devices;;;;;;;;;;;4011209569980;;
 Siemens 3NC1406 – SITOR-Cylindrical fuse link, 14x51 m;SI.3NC1406;Siemens;3NC1406;;;1;pcs;Schutzeinrichtung;;;3NC1406;Protection devices;;;;;;;;;;;4011209570009;;
 Siemens 3NC1430 – SITOR-Cylindrical fuse link, 14x51 m;SI.3NC1430;Siemens;3NC1430;;;1;pcs;Schutzeinrichtung;;;3NC1430;Protection devices;;;;;;;;;;;4011209570054;;
-Siemens 3NC1492 – SITOR Sicherungslastschalter- Schalter 1;SI.3NC1492;Siemens;3NC1492;;;1;pcs;Schutzeinrichtung;;;3NC1492;Protection devices;;;;;;;;;;;4011209570344;;
+Siemens 3NC1492 – SITOR Sicherungslastschalter- switch 1;SI.3NC1492;Siemens;3NC1492;;;1;pcs;Schutzeinrichtung;;;3NC1492;Protection devices;;;;;;;;;;;4011209570344;;
 Siemens 3NE1021-2 – SITOR-Fuse link, with Messerkonta;SI.3NE10212;Siemens;3NE10212;;;1;pcs;Schutzeinrichtung;;;3NE1021-2;Protection devices;;;;;;;;;;;4011209651838;;
 Siemens 3NE1224-2 – SITOR-Fuse link, with Messerkonta;SI.3NE12242;Siemens;3NE12242;;;1;pcs;Schutzeinrichtung;;;3NE1224-2;Protection devices;;;;;;;;;;;4011209568075;;
 Siemens 3NE1225-2 – SITOR-Fuse link, with Messerkonta;SI.3NE12252;Siemens;3NE12252;;;1;pcs;Schutzeinrichtung;;;3NE1225-2;Protection devices;;;;;;;;;;;4011209568082;;
@@ -10583,7 +10583,7 @@ Siemens 5SL6501-7 – Miniature circuit breaker 230V 6kA, 1+N-pol;SI.5SL65017;Si
 Siemens 3RV2411-1HA10 – Leistungsschalter, S00 for Trafoschutz A;SI.3RV24111HA10;Siemens;3RV24111HA10;;;1;pcs;Schutzeinrichtung;;;3RV2411-1HA10;Protection devices;;8 A;;;;;;;;;4011209713178;;
 Siemens 5ST3665-2HG – Stiftsammelschiene 16mm2, 3-phase, 6x 3;SI.5ST36652HG;Siemens;5ST36652HG;;;1;pcs;Schutzeinrichtung;;;5ST3665-2HG;Protection devices;;;;;;;;;;;4001869382432;;
 Siemens 5ST3666-0HG – Anschlussklemme, 35mm2 nach UL 489,480Y/;SI.5ST36660HG;Siemens;5ST36660HG;;;1;pcs;Schutzeinrichtung;;;5ST3666-0HG;Protection devices;;;;;;;;;;;4001869382449;;
-Siemens 5ST3666-1HG – touch protection for freie Anschlüsse fü;SI.5ST36661HG;Siemens;5ST36661HG;;;1;pcs;Schutzeinrichtung;;;5ST3666-1HG;Protection devices;;;;;;;;;;;4001869382456;;
+Siemens 5ST3666-1HG – touch protection for freie terminals fü;SI.5ST36661HG;Siemens;5ST36661HG;;;1;pcs;Schutzeinrichtung;;;5ST3666-1HG;Protection devices;;;;;;;;;;;4001869382456;;
 Siemens 5ST3666-2HG – Anschlussklemme, 50mm2 nach UL 489,480Y/;SI.5ST36662HG;Siemens;5ST36662HG;;;1;pcs;Schutzeinrichtung;;;5ST3666-2HG;Protection devices;;;;;;;;;;;4001869393421;;
 Siemens 5SJ4104-7HG42 – Miniature circuit breaker 10kA, 1-pole, C,;SI.5SJ41047HG42;Siemens;5SJ41047HG42;;;1;pcs;Schutzeinrichtung;;;5SJ4104-7HG42;Protection devices;;;;;;;;;;;4001869383552;;
 Siemens 5SJ4116-7HG42 – Miniature circuit breaker 10kA, 1-pole, C,;SI.5SJ41167HG42;Siemens;5SJ41167HG42;;;1;pcs;Schutzeinrichtung;;;5SJ4116-7HG42;Protection devices;;;;;;;;;;;4001869383620;;
@@ -10916,7 +10916,7 @@ Siemens 3RV2411-1HA10-0BA0 – Leistungsschalter, S00 for Trafoschutz A;SI.3RV24
 Siemens 3RV2011-1GA15-0BA0 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV20111GA150BA0;Siemens;3RV20111GA150BA0;;;1;pcs;Schutzeinrichtung;;;3RV2011-1GA15-0BA0;Protection devices;;;;;;;;;;;4047621013626;;
 Siemens 3RV2023-4BA20 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV20234BA20;Siemens;3RV20234BA20;;;1;pcs;Schutzeinrichtung;;;3RV2023-4BA20;Protection devices;;20 A;;;;;;;;;4011209909779;;
 Siemens 3RV2011-1DA10-0BA0 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV20111DA100BA0;Siemens;3RV20111DA100BA0;;;1;pcs;Schutzeinrichtung;;;3RV2011-1DA10-0BA0;Protection devices;;;;;;;;;;;4011209900004;;
-Siemens 3RT2016-1AV62 – Schütz, AC-3e, 9 A/4 kW/400V, 3-pole, A;SI.3RT20161AV62;Siemens;3RT20161AV62;;;1;pcs;Schutzeinrichtung;;;3RT2016-1AV62;Protection devices;400V;9 A;;;;;;;;;4011209953178;480 V AC;4 kW
+Siemens 3RT2016-1AV62 – contactor, AC-3e, 9 A/4 kW/400V, 3-pole, A;SI.3RT20161AV62;Siemens;3RT20161AV62;;;1;pcs;Schutzeinrichtung;;;3RT2016-1AV62;Protection devices;400V;9 A;;;;;;;;;4011209953178;480 V AC;4 kW
 Siemens 3RV2011-1HA10-0BA0 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV20111HA100BA0;Siemens;3RV20111HA100BA0;;;1;pcs;Schutzeinrichtung;;;3RV2011-1HA10-0BA0;Protection devices;;;;;;;;;;;4011209900042;;
 Siemens 3RV2011-1EA25-0BA0 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV20111EA250BA0;Siemens;3RV20111EA250BA0;;;1;pcs;Schutzeinrichtung;;;3RV2011-1EA25-0BA0;Protection devices;;;;;;;;;;;4011209900073;;
 Siemens 3RV2411-4AA10-0BA0 – Sondertype Leistungsschalter, Bgr. S00,;SI.3RV24114AA100BA0;Siemens;3RV24114AA100BA0;;;1;pcs;Schutzeinrichtung;;;3RV2411-4AA10-0BA0;Protection devices;;;;;;;;;;;4011209936065;;
@@ -10929,7 +10929,7 @@ Siemens 3RV2021-4DA20-0BA0 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV20
 Siemens 3RV2011-1KA15-0BA0 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV20111KA150BA0;Siemens;3RV20111KA150BA0;;;1;pcs;Schutzeinrichtung;;;3RV2011-1KA15-0BA0;Protection devices;;;;;;;;;;;4047621003047;;
 Siemens 3RV2031-4EA15-0BA0 – Leistungsschalter, S2, Motorschutz, Clas;SI.3RV20314EA150BA0;Siemens;3RV20314EA150BA0;;;1;pcs;Schutzeinrichtung;;;3RV2031-4EA15-0BA0;Protection devices;;;;;;;;;;;4047621021997;;
 Siemens 3RV2421-4BA10-0BA0 – Sondertype Leistungsschalter, Bgr. S0, f;SI.3RV24214BA100BA0;Siemens;3RV24214BA100BA0;;;1;pcs;Schutzeinrichtung;;;3RV2421-4BA10-0BA0;Protection devices;;;;;;;;;;;4011209936836;;
-Siemens 3RT2015-1BB42-1AA0 – Schütz, AC-3e, 7 A/3 kW/400V, 3-pole, D;SI.3RT20151BB421AA0;Siemens;3RT20151BB421AA0;;;1;pcs;Schutzeinrichtung;;;3RT2015-1BB42-1AA0;Protection devices;400V;7 A;;;;;;;;;4011209947177;;3 kW
+Siemens 3RT2015-1BB42-1AA0 – contactor, AC-3e, 7 A/3 kW/400V, 3-pole, D;SI.3RT20151BB421AA0;Siemens;3RT20151BB421AA0;;;1;pcs;Schutzeinrichtung;;;3RT2015-1BB42-1AA0;Protection devices;400V;7 A;;;;;;;;;4011209947177;;3 kW
 Siemens 3RV2031-4DA10-0BA0 – Leistungsschalter, S2, Motorschutz, Clas;SI.3RV20314DA100BA0;Siemens;3RV20314DA100BA0;;;1;pcs;Schutzeinrichtung;;;3RV2031-4DA10-0BA0;Protection devices;;;;;;;;;;;4047621078403;;
 Siemens 3RV2411-1DA20-0DA0 – Leistungsschalter, S00 for Trafoschutz o;SI.3RV24111DA200DA0;Siemens;3RV24111DA200DA0;;;1;pcs;Schutzeinrichtung;;;3RV2411-1DA20-0DA0;Protection devices;;;;;;;;;;;4047621091235;;
 Siemens 3RV2031-4PB10-0BA0 – Leistungsschalter, S2, Motorschutz, Clas;SI.3RV20314PB100BA0;Siemens;3RV20314PB100BA0;;;1;pcs;Schutzeinrichtung;;;3RV2031-4PB10-0BA0;Protection devices;;;;;;;;;;;4047621071794;;
@@ -10968,7 +10968,7 @@ Siemens 3RV2021-0FA10 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV20210FA
 Siemens 3RV2023-1KA20 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV20231KA20;Siemens;3RV20231KA20;;;1;pcs;Schutzeinrichtung;;;3RV2023-1KA20;Protection devices;;12,5 A;;;;;;;;;4011209909717;;
 Siemens 3RV2011-1CA10-0BA0 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV20111CA100BA0;Siemens;3RV20111CA100BA0;;;1;pcs;Schutzeinrichtung;;;3RV2011-1CA10-0BA0;Protection devices;;;;;;;;;;;4011209901605;;
 Siemens 3RV2411-1FA20-0DA0 – Leistungsschalter, S00 for Trafoschutz o;SI.3RV24111FA200DA0;Siemens;3RV24111FA200DA0;;;1;pcs;Schutzeinrichtung;;;3RV2411-1FA20-0DA0;Protection devices;;;;;;;;;;;4047621091259;;
-Siemens 3RT2016-1FB42-1AA0 – Schütz, AC-3e, 9 A/4 kW/400V, 3-pole, D;SI.3RT20161FB421AA0;Siemens;3RT20161FB421AA0;;;1;pcs;Schutzeinrichtung;;;3RT2016-1FB42-1AA0;Protection devices;400V;9 A;;;;;;;;;4047621085814;;4 kW
+Siemens 3RT2016-1FB42-1AA0 – contactor, AC-3e, 9 A/4 kW/400V, 3-pole, D;SI.3RT20161FB421AA0;Siemens;3RT20161FB421AA0;;;1;pcs;Schutzeinrichtung;;;3RT2016-1FB42-1AA0;Protection devices;400V;9 A;;;;;;;;;4047621085814;;4 kW
 Siemens 3RV2011-1FA15-0BA0 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV20111FA150BA0;Siemens;3RV20111FA150BA0;;;1;pcs;Schutzeinrichtung;;;3RV2011-1FA15-0BA0;Protection devices;;;;;;;;;;;4047621003023;;
 Siemens 3RV2021-0JA20-0BA0 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV20210JA200BA0;Siemens;3RV20210JA200BA0;;;1;pcs;Schutzeinrichtung;;;3RV2021-0JA20-0BA0;Protection devices;;;;;;;;;;;4047621054155;;
 Siemens 3RV2023-4AA20 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV20234AA20;Siemens;3RV20234AA20;;;1;pcs;Schutzeinrichtung;;;3RV2023-4AA20;Protection devices;;16 A;;;;;;;;;4011209909762;;
@@ -10982,7 +10982,7 @@ Siemens 3RV2011-4AA10-0BA0 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV20
 Siemens 3RV2011-1EA15-0BA0 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV20111EA150BA0;Siemens;3RV20111EA150BA0;;;1;pcs;Schutzeinrichtung;;;3RV2011-1EA15-0BA0;Protection devices;;;;;;;;;;;4047621003009;;
 Siemens 3RV2411-1GA20-0DA0 – Leistungsschalter, S00 for Trafoschutz o;SI.3RV24111GA200DA0;Siemens;3RV24111GA200DA0;;;1;pcs;Schutzeinrichtung;;;3RV2411-1GA20-0DA0;Protection devices;;;;;;;;;;;4047621091266;;
 Siemens 3RV2021-4DA10-0BA0 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV20214DA100BA0;Siemens;3RV20214DA100BA0;;;1;pcs;Schutzeinrichtung;;;3RV2021-4DA10-0BA0;Protection devices;;;;;;;;;;;4011209900134;;
-Siemens 3RT2015-1AB01-2AA0 – Schütz, AC-3e, 7 A/3 kW/400V, 3-pole, A;SI.3RT20151AB012AA0;Siemens;3RT20151AB012AA0;;;1;pcs;Schutzeinrichtung;;;3RT2015-1AB01-2AA0;Protection devices;400V;7 A;;;;;;;;;4047621045887;;3 kW
+Siemens 3RT2015-1AB01-2AA0 – contactor, AC-3e, 7 A/3 kW/400V, 3-pole, A;SI.3RT20151AB012AA0;Siemens;3RT20151AB012AA0;;;1;pcs;Schutzeinrichtung;;;3RT2015-1AB01-2AA0;Protection devices;400V;7 A;;;;;;;;;4047621045887;;3 kW
 Siemens 3RV2023-4AA10 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV20234AA10;Siemens;3RV20234AA10;;;1;pcs;Schutzeinrichtung;;;3RV2023-4AA10;Protection devices;;16 A;;;;;;;;;4011209909755;;
 Siemens 3RV2021-4EA10-0BA0 – Leistungsschalter, S0, Motorschutz, Clas;SI.3RV20214EA100BA0;Siemens;3RV20214EA100BA0;;;1;pcs;Schutzeinrichtung;;;3RV2021-4EA10-0BA0;Protection devices;;;;;;;;;;;4047621003054;;
 Siemens 3RV2011-1BA15-0BA0 – Leistungsschalter, S00, Motorschutz, Cla;SI.3RV20111BA150BA0;Siemens;3RV20111BA150BA0;;;1;pcs;Schutzeinrichtung;;;3RV2011-1BA15-0BA0;Protection devices;;;;;;;;;;;4047621003016;;
