@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-28T21:29:40Z",
-  "commit": "0dfc8b8",
+  "database_updated": "2026-12-28T23:02:13Z",
+  "commit": "b3346bd",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "b6c4599f62455051d2432e47a9a74f6b5462414b77122f7f09897a93eb9ade80",
+  "all_sha256": "52a9fedebadadbd749cdb239c6f98e5845bd6983b507977d113e3ba9148a86f4",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers_fr/abb.csv",
       "items": 14982,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "f957445ed721bbbd9034f75dc29f9fc51a242c0af767356ecfea2e5d4db8fde6"
+      "sha256": "6a13c8a282a4e1a61683e5d17bc4bf27dfcbfd6d0d9f6d50bc1f11c8b36f3241"
     },
     {
       "id": "abl",
@@ -258,7 +258,7 @@
       "file": "manufacturers_fr/eaton.csv",
       "items": 14040,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "8fed9545efb138b4946a21665e752ece1bc08a8aabb4dc9483f37bfd62edc002"
+      "sha256": "edda3f885e9e7962051c31c60c750dff995734f0a7e0fdde0778fabcfc7c70ba"
     },
     {
       "id": "efb_elektronik",
@@ -434,7 +434,7 @@
       "file": "manufacturers_fr/hager.csv",
       "items": 15534,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "1a845d889b65baff0cc2ebe465299d96a705a9663fd05474b2f14085048aa8a5"
+      "sha256": "400993cc738d62e2f2b143e6f4010cb0c67b9274011a0570799ebb7a7d9f12f9"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -930,7 +930,7 @@
       "file": "manufacturers_fr/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-28T21:29:40Z",
-      "sha256": "0a58c6b0fd5f68b3b2ba98da57b580e719b33421bd5a3e446626b2e914758435"
+      "sha256": "b554b18fd91a1a51c48871d72e90f43e110c54601c1be1624ee6b35256669b6f"
     },
     {
       "id": "schuch",
@@ -977,7 +977,7 @@
       "name": "Siemens",
       "file": "manufacturers_fr/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-28T18:50:02Z",
+      "updated": "2026-12-28T23:02:13Z",
       "sha256": "9ffb4ba0a1497b98ab35d7bd8e2c361d609f727e9ad2f38f76d19b2a77badc65"
     },
     {

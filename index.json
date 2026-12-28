@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-28T21:29:40Z",
-  "commit": "0dfc8b8",
+  "database_updated": "2026-12-28T23:02:13Z",
+  "commit": "b3346bd",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "a2c7e95ed735ebb4271a0dd33cb05721a7eefb12820a99aa9c04bd5a14213d27",
+  "all_sha256": "c5bf72943575814bdb3986eb885f2a2d83588e968756b678f04ce8289143a35e",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers/abb.csv",
       "items": 14982,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "f1942e575995f0f3e5e87af94494407340d1efbb82a7fd385b7ea519c155bf28"
+      "sha256": "27b2c48ed5114cb6ab58b6983d13f6c8224e5d35f8dfb8d07b53678270bc1312"
     },
     {
       "id": "abl",
@@ -258,7 +258,7 @@
       "file": "manufacturers/eaton.csv",
       "items": 14040,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "0913fe6deb5f76eea43b8b81a41a6552e22a6b8c6ebd8d168900e680259441a4"
+      "sha256": "991f21267443b9e7d3829057b18cda3320be32d390d5c46c400d20d26d8e6c7c"
     },
     {
       "id": "efb_elektronik",
@@ -434,7 +434,7 @@
       "file": "manufacturers/hager.csv",
       "items": 15534,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "37f2630284d62c94105f19a62b2c53d5bb0e5f418e8413eaa841c8f36606f518"
+      "sha256": "252f2d1508de5d8ee0ebf8669691659a86c1a86873ec3367447e2de868ad938e"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -930,7 +930,7 @@
       "file": "manufacturers/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-28T21:29:40Z",
-      "sha256": "5bfe5dea54e106512094c5a089073a3913b7581a50f624b35754a51a5c14b12c"
+      "sha256": "9d272a2573abf4e283c043947c2aec0ab34c13c67a4035dce4cce911407408a4"
     },
     {
       "id": "schuch",
@@ -977,7 +977,7 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-28T18:50:02Z",
+      "updated": "2026-12-28T23:02:13Z",
       "sha256": "066ba88a60317170d5958b3105bdef4185c6c7443240068c4ea387c72354604e"
     },
     {
