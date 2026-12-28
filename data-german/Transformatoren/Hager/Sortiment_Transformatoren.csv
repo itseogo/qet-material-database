@@ -1,8 +1,8 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Hager ST320 – Sicherheitstransformator, 230 V/12 V, 18;HG.ST320;Hager;ST320;;;1;stk;Transformator;;;ST320;Transformatoren;230 V;;;;;;;;;;3250615700001
-Hager ST313 – Sicherheitstrafo 230V/12+24V 16VA 4PLE;HG.ST313;Hager;ST313;;;1;stk;Transformator;;;ST313;Transformatoren;230V;;;;;;;;;;3250615703132
-Hager ST315 – Sicherheitstrafo 230V/12+24V 63VA 6PLE;HG.ST315;Hager;ST315;;;1;stk;Transformator;;;ST315;Transformatoren;230V;;;;;;;;;;3250615703156
-Hager ST309 – Sicherheitstrafo 230V/12V, 20VA, 4PLE;HG.ST309;Hager;ST309;;;1;stk;Transformator;;;ST309;Transformatoren;230V;;;;;;;;;;3250615512239
-Hager ST310 – Sicherheitstrafo 230V/24V, 20VA, 4PLE;HG.ST310;Hager;ST310;;;1;stk;Transformator;;;ST310;Transformatoren;230V;;;;;;;;;;3250615512246
-Hager ST303N – Klingeltrafo 230V/8V 8VA m.Schalter 2PLE;HG.ST303N;Hager;ST303N;;;1;stk;Transformator;;;ST303N;Transformatoren;230V;;;;;;;;;;3250615703040
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Hager ST320 – Sicherheitstransformator, 230 V/12 V, 18;HG.ST320;Hager;ST320;;;1;stk;Transformator;;;ST320;Transformatoren;230 V;;;;;;;;;;3250615700001;;
+Hager ST313 – Sicherheitstrafo 230V/12+24V 16VA 4PLE;HG.ST313;Hager;ST313;;;1;stk;Transformator;;;ST313;Transformatoren;230V;;;;;;;;;;3250615703132;;
+Hager ST315 – Sicherheitstrafo 230V/12+24V 63VA 6PLE;HG.ST315;Hager;ST315;;;1;stk;Transformator;;;ST315;Transformatoren;230V;;;;;;;;;;3250615703156;;
+Hager ST309 – Sicherheitstrafo 230V/12V, 20VA, 4PLE;HG.ST309;Hager;ST309;;;1;stk;Transformator;;;ST309;Transformatoren;230V;;;;;;;;;;3250615512239;;
+Hager ST310 – Sicherheitstrafo 230V/24V, 20VA, 4PLE;HG.ST310;Hager;ST310;;;1;stk;Transformator;;;ST310;Transformatoren;230V;;;;;;;;;;3250615512246;;
+Hager ST303N – Klingeltrafo 230V/8V 8VA m.Schalter 2PLE;HG.ST303N;Hager;ST303N;;;1;stk;Transformator;;;ST303N;Transformatoren;230V;;;;;;;;;;3250615703040;;

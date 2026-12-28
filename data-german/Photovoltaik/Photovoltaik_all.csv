@@ -1,241 +1,241 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-ABB CP-B 24/20.0 – Puffermodul 24 V / 20 A, Energiespeicher;ABB.1SVR427060R2000;ABB;1SVR427060R2000;;;1;stk;Photovoltaik-Komponente;;;CP-B 24/20.0;Photovoltaik;24 V;20 A;;;;;;;;;4016779782579
-ABB ASKI SWext PV 1xInv – ASKI Anbindung Wechselrichter, Softwaret;ABB.1SDA127118R1;ABB;1SDA127118R1;;;1;stk;Photovoltaik-Komponente;;;ASKI SWext PV 1xInv;Photovoltaik;;;;;;;;;;;8056221286350
-ABB CP-B 24/3.0 – Puffermodul 24 V / 3 A, Energiespeicher;ABB.1SVR427060R0300;ABB;1SVR427060R0300;;;1;stk;Photovoltaik-Komponente;;;CP-B 24/3.0;Photovoltaik;24 V;3 A;;;;;;;;;4016779782562
-ABB CP-B 24/10.0 – Puffermodul 24 V / 10 A, Energiespeicher;ABB.1SVR427060R1000;ABB;1SVR427060R1000;;;1;stk;Photovoltaik-Komponente;;;CP-B 24/10.0;Photovoltaik;24 V;10 A;;;;;;;;;4016779782593
-BYD Battery-Box Premium HVS Batteriemodul 2.56kWh Hochvolt LiFePO4;BYD.12911241-00;BYD;12911241-00;;;1;stk;Batteriemodul;;;HVS 2.56kWh;Photovoltaik;;;;;;;;;;;4062852661569
-BYD Battery-Box Premium HVS 5.1 Hochvolt-Speichersystem 5.12kWh inkl. BCU;BYD.HVS-5.1;BYD;HVS 5.1;;;1;stk;Batteriespeicher;;;HVS 5.1;Photovoltaik;;;;;;;;;;;4250889671501
-BYD Battery-Box Premium HVS 7.7 Hochvolt-Speichersystem 7.68kWh inkl. BCU;BYD.HVS-7.7;BYD;HVS 7.7;;;1;stk;Batteriespeicher;;;HVS 7.7;Photovoltaik;;;;;;;;;;;4250889671495
-BYD Battery-Box Premium HVS 10.2 Hochvolt-Speichersystem 10.24kWh inkl. BCU;BYD.HVS-10.2;BYD;HVS 10.2;;;1;stk;Batteriespeicher;;;HVS 10.2;Photovoltaik;;;;;;;;;;;4250889671488
-BYD Battery-Box Premium HVS 12.8 Hochvolt-Speichersystem 12.80kWh inkl. BCU;BYD.HVS-12.8;BYD;HVS 12.8;;;1;stk;Batteriespeicher;;;HVS 12.8;Photovoltaik;;;;;;;;;;;4250889671471
-BYD Battery-Box Premium HVM Batteriemodul 2.76kWh Hochvolt LiFePO4;BYD.14039384-00;BYD;14039384-00;;;1;stk;Batteriemodul;;;HVM 2.76kWh;Photovoltaik;;;;;;;;;;;4062852662177
-BYD Battery-Box Premium HVM 11.0 Hochvolt-Speichersystem 11.04kWh inkl. BCU;BYD.HVM-11.0;BYD;HVM 11.0;;;1;stk;Batteriespeicher;;;HVM 11.0;Photovoltaik;;;;;;;;;;;4250889671457
-BYD Battery-Box Premium HVM 16.6 Hochvolt-Speichersystem 16.56kWh inkl. BCU;BYD.HVM-16.6;BYD;HVM 16.6;;;1;stk;Batteriespeicher;;;HVM 16.6;Photovoltaik;;;;;;;;;;;4250889671433
-BYD Battery-Box Premium HVM 22.1 Hochvolt-Speichersystem 22.08kWh inkl. BCU;BYD.HVM-22.1;BYD;HVM 22.1;;;1;stk;Batteriespeicher;;;HVM 22.1;Photovoltaik;;;;;;;;;;;4250889671419
-Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 4 Batt;EA.XSTHS3P010CK4BP;Eaton;XSTHS3P010CK4BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101427
-Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 1 Ph 5 kW PV 8;EA.XSTHS1P050P080V;Eaton;XSTHS1P050P080V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101267
-Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 1 Batt;EA.XSTHS1P050CK1BP;Eaton;XSTHS1P050CK1BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101298
-Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 3 Batt;EA.XSTHS1P050CK3BP;Eaton;XSTHS1P050CK3BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101311
-Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 2 Batt;EA.XSTHS1P050CK2BP;Eaton;XSTHS1P050CK2BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101304
-Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 5 Batt;EA.XSTHS1P050CK5BP;Eaton;XSTHS1P050CK5BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101335
-Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 1 Ph 3,6 kW PV;EA.XSTHS1P036P080V;Eaton;XSTHS1P036P080V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101250
-Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 1 Ph 6 kW PV 8;EA.XSTHS1P060P080V;Eaton;XSTHS1P060P080V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101274
-Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 6 Batt;EA.XSTHS3P010CK6BP;Eaton;XSTHS3P010CK6BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101434
-Eaton XST Hybrid Battery B – XST Hybrid Batterie Unterseite Support;EA.XSTHSBPBSV1W;Eaton;XSTHSBPBSV1W;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Battery B;Photovoltaik;;;;;;;;;;;3553340101359
-Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 3 Ph 12 kW PV;EA.XSTHS3P120P200V;Eaton;XSTHS3P120P200V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101403
-Eaton XST Hybrid Batt LFP – XST Hybrid Batt LFP 5,12 kWh H.F.;EA.XSTHSBP051NHV1;Eaton;XSTHSBP051NHV1;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Batt LFP;Photovoltaik;;;;;;;;;;;3553340101281
-Eaton XST Hybrid Battery – XST Hybrid Batterie Haube;EA.XSTHSBPCOV1W;Eaton;XSTHSBPCOV1W;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Battery;Photovoltaik;;;;;;;;;;;3553340101342
-Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 2 Batt;EA.XSTHS3P010CK2BP;Eaton;XSTHS3P010CK2BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101410
-Eaton XST Hybrid Inverter – XST Hybrid Wechselrichter 3 Ph 10 kW PV;EA.XSTHS3P100P200V;Eaton;XSTHS3P100P200V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101380
-Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 4 Batt;EA.XSTHS1P050CK4BP;Eaton;XSTHS1P050CK4BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101328
-Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 8 Batt;EA.XSTHS3P010CK8BP;Eaton;XSTHS3P010CK8BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101441
-Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 3 Ph 8 kW PV 2;EA.XSTHS3P080P200V;Eaton;XSTHS3P080P200V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101397
-Fronius Smart Meter IP 3-phasiger Wandler-Energiezähler LAN/WLAN;FRO.4204110347;Fronius;42,0411,0347;;;1;stk;Smart Meter;;;Smart Meter IP;Photovoltaik;230/400V AC;5A;;;;;;;;;9007947561848
-Fronius Smart Meter TS 65A-3 3-phasiger Direktmess-Energiezähler 65A Modbus RTU;FRO.4204110345;Fronius;42,0411,0345;;;1;stk;Smart Meter;;;Smart Meter TS 65A-3;Photovoltaik;230/400V AC;65A;;;;;;;;;9007947551788
-Fronius Smart Meter TS 5kA-3 3-phasiger Wandler-Energiezähler bis 5000A Modbus RTU;FRO.4204110346;Fronius;42,0411,0346;;;1;stk;Smart Meter;;;Smart Meter TS 5kA-3;Photovoltaik;230/400V AC;5A;;;;;;;;;9007947404213
-Fronius Smart Meter TS 100A-1 1-phasiger Direktmess-Energiezähler 100A Modbus RTU;FRO.4204110344;Fronius;42,0411,0344;;;1;stk;Smart Meter;;;Smart Meter TS 100A-1;Photovoltaik;230V AC;100A;;;;;;;;;9007947551771
-Fronius Verto 25.0 3-phasiger PV-Wechselrichter 25kW SPD Typ 1+2;FRO.4210400;Fronius;4,210,400;;;1;stk;Wechselrichter;;;Verto 25.0;Photovoltaik;400V AC;;;;;;;;;;9007947628312
-Fronius Verto 27.0 3-phasiger PV-Wechselrichter 27kW SPD Typ 1+2;FRO.4210402;Fronius;4,210,402;;;1;stk;Wechselrichter;;;Verto 27.0;Photovoltaik;400V AC;;;;;;;;;;9007947628268
-Fronius Verto 30.0 3-phasiger PV-Wechselrichter 30kW SPD Typ 1+2;FRO.4210404;Fronius;4,210,404;;;1;stk;Wechselrichter;;;Verto 30.0;Photovoltaik;400V AC;;;;;;;;;;9007947628343
-Fronius Verto 33.3 3-phasiger PV-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210406;Fronius;4,210,406;;;1;stk;Wechselrichter;;;Verto 33.3;Photovoltaik;400V AC;;;;;;;;;;9007947628299
-Fronius Verto 15.0 Plus 3-phasiger Hybrid-Wechselrichter 15kW SPD Typ 1+2;FRO.4210450;Fronius;4,210,450;;;1;stk;Hybrid-Wechselrichter;;;Verto 15.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658425
-Fronius Verto 17.5 Plus 3-phasiger Hybrid-Wechselrichter 17,5kW SPD Typ 1+2;FRO.4210452;Fronius;4,210,452;;;1;stk;Hybrid-Wechselrichter;;;Verto 17.5 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658562
-Fronius Verto 20.0 Plus 3-phasiger Hybrid-Wechselrichter 20kW SPD Typ 1+2;FRO.4210454;Fronius;4,210,454;;;1;stk;Hybrid-Wechselrichter;;;Verto 20.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658500
-Fronius Verto 25.0 Plus 3-phasiger Hybrid-Wechselrichter 25kW SPD Typ 1+2;FRO.4210456;Fronius;4,210,456;;;1;stk;Hybrid-Wechselrichter;;;Verto 25.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658463
-Fronius Verto 30.0 Plus 3-phasiger Hybrid-Wechselrichter 30kW SPD Typ 1+2;FRO.4210458;Fronius;4,210,458;;;1;stk;Hybrid-Wechselrichter;;;Verto 30.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658524
-Fronius Verto 33.3 Plus 3-phasiger Hybrid-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210460;Fronius;4,210,460;;;1;stk;Hybrid-Wechselrichter;;;Verto 33.3 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658432
-Fronius Symo GEN24 3.0 3-phasiger PV-Wechselrichter 3kW;FRO.4210150;Fronius;4,210,150;;;1;stk;Wechselrichter;;;Symo GEN24 3.0;Photovoltaik;400V AC;;;;;;;;;;9007947330406
-Fronius Symo GEN24 4.0 3-phasiger PV-Wechselrichter 4kW;FRO.4210151;Fronius;4,210,151;;;1;stk;Wechselrichter;;;Symo GEN24 4.0;Photovoltaik;400V AC;;;;;;;;;;9007947330611
-Fronius Symo GEN24 5.0 3-phasiger PV-Wechselrichter 5kW;FRO.4210152;Fronius;4,210,152;;;1;stk;Wechselrichter;;;Symo GEN24 5.0;Photovoltaik;400V AC;;;;;;;;;;9007947330642
-Fronius Symo GEN24 6.0 Plus 3-phasiger Hybrid-Wechselrichter 6kW;FRO.4210153;Fronius;4,210,153;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 6.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330673
-Fronius Symo GEN24 7.0 Plus 3-phasiger Hybrid-Wechselrichter 7kW;FRO.4210154;Fronius;4,210,154;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 7.0 Plus;Photovoltaik;400V AC;;;;;;;;;;
-Fronius Symo GEN24 8.0 Plus 3-phasiger Hybrid-Wechselrichter 8kW;FRO.4210155;Fronius;4,210,155;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 8.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330734
-Fronius Symo GEN24 9.0 Plus 3-phasiger Hybrid-Wechselrichter 9kW;FRO.4210156;Fronius;4,210,156;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 9.0 Plus;Photovoltaik;400V AC;;;;;;;;;;
-Fronius Symo GEN24 10.0 Plus 3-phasiger Hybrid-Wechselrichter 10kW;FRO.4210157;Fronius;4,210,157;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 10.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330796
-GoodWe GW10K-ET Hybrid-Wechselrichter ET Plus+ 10 kW 3-phasig;GW.GW10K-ET;GoodWe;GW10K-ET;;;1;stk;Hybrid-Wechselrichter;;;GW10K-ET;Photovoltaik;400 V AC;;;;;;;;;;
-Hager XEMA300 – Batterie Erweiterung flow Energiespeiche;HG.XEMA300;Hager;XEMA300;;;1;stk;Photovoltaik-Komponente;;;XEMA300;Photovoltaik;;;;;;;;;;;3250615765529
-Hager XEMA250 – ATS Umschaltbox, Ersatzstrom für flow R3;HG.XEMA250;Hager;XEMA250;;;1;stk;Photovoltaik-Komponente;;;XEMA250;Photovoltaik;;;;;;;;;;;3250610145234
-Hager XEMA400 – R3 Batterie 3kWh;HG.XEMA400;Hager;XEMA400;;;1;stk;Photovoltaik-Komponente;;;XEMA400;Photovoltaik;;;;;;;;;;;3250610145210
-Hager XEMA310 – R3 Kabelsatz 10m;HG.XEMA310;Hager;XEMA310;;;1;stk;Photovoltaik-Komponente;;;XEMA310;Photovoltaik;;;;;;;;;;;3250610145197
-Hager XEM4100 – flow R3 Energiespeichersystem 9 kWh;HG.XEM4100;Hager;XEM4100;;;1;stk;Photovoltaik-Komponente;;;XEM4100;Photovoltaik;;;;;;;;;;;3250610145265
-Hager XEMA330 – R3 Kabelsatz 30m;HG.XEMA330;Hager;XEMA330;;;1;stk;Photovoltaik-Komponente;;;XEMA330;Photovoltaik;;;;;;;;;;;3250610145203
-Hager XEM4200 – flow R3 Energiespeichersystem 12 kWh;HG.XEM4200;Hager;XEM4200;;;1;stk;Photovoltaik-Komponente;;;XEM4200;Photovoltaik;;;;;;;;;;;3250610145272
-Hager XEM4001 – R3 Basisbatterie 6 kWh;HG.XEM4001;Hager;XEM4001;;;1;stk;Photovoltaik-Komponente;;;XEM4001;Photovoltaik;;;;;;;;;;;3250610145241
-Hager XEM1200 – R3 Hybridwechselrichter;HG.XEM1200;Hager;XEM1200;;;1;stk;Photovoltaik-Komponente;;;XEM1200;Photovoltaik;;;;;;;;;;;3250610145180
-Hager XEM4000 – flow R3 Energiespeichersystem 6 kWh;HG.XEM4000;Hager;XEM4000;;;1;stk;Photovoltaik-Komponente;;;XEM4000;Photovoltaik;;;;;;;;;;;3250610145258
-Hager XEMA302 – R3 Kabelsatz vom BMS zum BMS;HG.XEMA302;Hager;XEMA302;;;1;stk;Photovoltaik-Komponente;;;XEMA302;Photovoltaik;;;;;;;;;;;3250610054352
-Hager XEM4002 – R3 Basisbatterie Parallel 6 kWh;HG.XEM4002;Hager;XEM4002;;;1;stk;Photovoltaik-Komponente;;;XEM4002;Photovoltaik;;;;;;;;;;;3250610054376
-Hager XEMA301 – R3 Kabelsatz vom BMS zum Wechselrichter;HG.XEMA301;Hager;XEMA301;;;1;stk;Photovoltaik-Komponente;;;XEMA301;Photovoltaik;;;;;;;;;;;3250610054345
-Hager XEMA120 – R3 Zubehörpaket Ersatz;HG.XEMA120;Hager;XEMA120;;;1;stk;Photovoltaik-Komponente;;;XEMA120;Photovoltaik;;;;;;;;;;;3250610054369
-Huawei Smart Power Sensor DTSU666-H 3-phasiger Energiezähler 100A mit Klappwandlern RS485;HUA.DTSU666-H-100A;Huawei;20022249;;;1;stk;Smart Meter;;;DTSU666-H 100A;Photovoltaik;230/400V AC;100A;;;;;;;;;4251297396086
-Huawei Smart Power Sensor DTSU666-H 250A 3-phasiger Energiezähler 250A/50mA mit Klappwandlern RS485;HUA.DTSU666-H-250A;Huawei;DTSU666-H 250A;;;1;stk;Smart Meter;;;DTSU666-H 250A;Photovoltaik;230/400V AC;250A;;;;;;;;;
-Huawei Smart Power Sensor DDSU666-H 1-phasiger Energiezähler 100A mit Klappwandler RS485;HUA.DDSU666-H;Huawei;20022248;;;1;stk;Smart Meter;;;DDSU666-H;Photovoltaik;230V AC;100A;;;;;;;;;4059915068427
-Huawei EMMA-A02 Energy Management Assistant 3-phasiger Energiemanager 63A WLAN/FE/RS485;HUA.EMMA-A02;Huawei;02314JES-001;;;1;stk;Energiemanager;;;EMMA-A02;Photovoltaik;230/400V AC;63A;;;;;;;;;4251842805001
-Huawei SUN2000-6KTL-M1 3-phasiger Hybrid-Wechselrichter 6kW;HUA.SUN2000-6KTL-M1;Huawei;SUN2000-6KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-6KTL-M1;Photovoltaik;400V AC;;;;;;;;;;
-Huawei SUN2000-8KTL-M1 3-phasiger Hybrid-Wechselrichter 8kW;HUA.SUN2000-8KTL-M1;Huawei;SUN2000-8KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-8KTL-M1;Photovoltaik;400V AC;;;;;;;;;;
-Huawei SUN2000-10KTL-M1 3-phasiger Hybrid-Wechselrichter 10kW;HUA.SUN2000-10KTL-M1;Huawei;SUN2000-10KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-10KTL-M1;Photovoltaik;400V AC;;;;;;;;;;
-Huawei SUN2000-15K-MB0 3-phasiger Hybrid-Wechselrichter 15kW;HUA.SUN2000-15K-MB0;Huawei;SUN2000-15K-MB0;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-15K-MB0;Photovoltaik;400V AC;;;;;;;;;;
-Huawei SUN2000-20K-MB0 3-phasiger Hybrid-Wechselrichter 20kW;HUA.SUN2000-20K-MB0;Huawei;SUN2000-20K-MB0;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-20K-MB0;Photovoltaik;400V AC;;;;;;;;;;
-Huawei SUN2000-30KTL-M3 3-phasiger Gewerbe-Wechselrichter 30kW;HUA.SUN2000-30KTL-M3;Huawei;SUN2000-30KTL-M3;;;1;stk;Wechselrichter;;;SUN2000-30KTL-M3;Photovoltaik;400V AC;;;;;;;;;;
-Huawei LUNA2000-5KW-C0 Leistungsmodul (BMS) für LUNA2000-S0 Speicher;HUA.LUNA2000-5KW-C0;Huawei;LUNA2000-5KW-C0;;;1;stk;Batteriesteuerung;;;LUNA2000-5KW-C0;Photovoltaik;;;;;;;;;;;
-Huawei LUNA2000-5-E0 Batteriemodul 5kWh Hochvolt LiFePO4 (S0);HUA.LUNA2000-5-E0;Huawei;LUNA2000-5-E0;;;1;stk;Batteriespeicher;;;LUNA2000-5-E0;Photovoltaik;;;;;;;;;;;
-Huawei LUNA2000-10KW-C1 Leistungsmodul (BMS) für LUNA2000-S1 Speicher;HUA.LUNA2000-10KW-C1;Huawei;LUNA2000-10KW-C1;;;1;stk;Batteriesteuerung;;;LUNA2000-10KW-C1;Photovoltaik;;;;;;;;;;;
-Huawei LUNA2000-7-E1 Batteriemodul 6.9kWh Hochvolt LiFePO4 (S1);HUA.LUNA2000-7-E1;Huawei;LUNA2000-7-E1;;;1;stk;Batteriespeicher;;;LUNA2000-7-E1;Photovoltaik;;;;;;;;;;;
-KOSTAL PLENTICORE G3 S 3-phasiger Hybrid-Wechselrichter 4-7kW;KOS.PLENTICORE-G3-S;KOSTAL;PLENTICORE G3 S;;;1;stk;Hybrid-Wechselrichter;;;PLENTICORE G3 S;Photovoltaik;400V AC;;;;;;;;;;4260558950424
-KOSTAL PLENTICORE G3 M 3-phasiger Hybrid-Wechselrichter 8.5-12.5kW;KOS.PLENTICORE-G3-M;KOSTAL;PLENTICORE G3 M;;;1;stk;Hybrid-Wechselrichter;;;PLENTICORE G3 M;Photovoltaik;400V AC;;;;;;;;;;4260558950431
-KOSTAL PLENTICORE G3 L 3-phasiger Hybrid-Wechselrichter 15-20kW;KOS.PLENTICORE-G3-L;KOSTAL;PLENTICORE G3 L;;;1;stk;Hybrid-Wechselrichter;;;PLENTICORE G3 L;Photovoltaik;400V AC;;;;;;;;;;4260558950448
-KOSTAL PIKO CI 30 3-phasiger Gewerbe-Wechselrichter 30kW;KOS.PIKO-CI-30;KOSTAL;PIKO CI 30;;;1;stk;Wechselrichter;;;PIKO CI 30;Photovoltaik;400V AC;;;;;;;;;;4260558950127
-KOSTAL PIKO CI 50 3-phasiger Gewerbe-Wechselrichter 50kW;KOS.PIKO-CI-50;KOSTAL;PIKO CI 50;;;1;stk;Wechselrichter;;;PIKO CI 50;Photovoltaik;400V AC;;;;;;;;;;4260558950110
-KOSTAL PIKO CI 100 3-phasiger Gewerbe-Wechselrichter 100kW;KOS.PIKO-CI-100;KOSTAL;PIKO CI 100;;;1;stk;Wechselrichter;;;PIKO CI 100;Photovoltaik;400V AC;;;;;;;;;;4260558950400
-my-PV AC-THOR Photovoltaik Power-Manager 3 kW stufenlos 1-phasig;MYPV.20-0100;my-PV GmbH;20-0100;;;1;stk;PV-Leistungssteller;Stufenlose PV-Überschussregelung bis 3 kW, 1-phasig;;AC-THOR;Photovoltaik;230 V AC;13 A;;;;;;;;;
-my-PV AC-THOR 9s Photovoltaik Power-Manager 9 kW stufenlos 3-phasig Touchdisplay;MYPV.20-0300;my-PV GmbH;20-0300;;;1;stk;PV-Leistungssteller;Stufenlose PV-Überschussregelung bis 9 kW, 3-phasig, Touchdisplay;;AC-THOR 9s;Photovoltaik;400 V AC;16 A;;;;;;;;;
-my-PV SOL-THOR DC Power-Manager 3,6 kW für direkten PV-Anschluss;MYPV.14-0100;my-PV GmbH;14-0100;;;1;stk;PV-Leistungssteller;DC Power-Manager 3,6 kW direkt von PV-Modulen;;SOL-THOR;Photovoltaik;230 V AC;;;;;;;;;;
-my-PV AC ELWA 2 Stufenloser PV-Heizstab 3,5 kW mit Touchdisplay WLAN/LAN;MYPV.16-0150;my-PV GmbH;16-0150;;;1;stk;PV-Heizstab;Warmwasserbereitung 0-3,5 kW stufenlos, Touchdisplay, WLAN/LAN;;AC ELWA 2;Photovoltaik;230 V AC;16 A;;;;;;;;;
-my-PV DC ELWA PV-Heizstab 2 kW Inselbetrieb direkter PV-Anschluss;MYPV.12-0100;my-PV GmbH;12-0100;;;1;stk;PV-Heizstab;Direkte Kopplung mit PV-Modulen ohne Netzanschluss, 2 kW;;DC ELWA;Photovoltaik;100-360 V DC;;;;;;;;;;
-my-PV HEA-THOR IoT Elektrischer Heizstab Energiemanagement für dynamische Stromtarife;MYPV.21-0900;my-PV GmbH;21-0900;;;1;stk;PV-Heizstab;IoT-Heizstab für dynamische Stromtarife;;HEA-THOR IoT;Photovoltaik;230 V AC;;;;;;;;;;
-my-PV WiFi Meter 3-Phasen Energiezähler inkl. 3x Klappstromwandler 75 A WLAN;MYPV.20-0107;my-PV GmbH;20-0107;;;1;stk;Energiezähler;3-Phasen PV-Überschuss-Erfassung per WLAN, 3x 75 A Wandler;;my-PV WiFi Meter;Photovoltaik;230/400 V AC;75 A;;;;;;;;;
-my-PV Temperatursensor für AC-THOR / AC-THOR 9s;MYPV.20-0151;my-PV GmbH;20-0151;;;1;stk;Temperatursensor;Zubehör Temperaturfühler für AC-THOR / AC-THOR 9s;;20-0151;Photovoltaik;;;;;;;;;;;
-my-PV Einschraubheizkörper 3 kW 1,5 Zoll für AC-THOR;MYPV.20-0500;my-PV GmbH;20-0500;;;1;stk;Heizelement;Einschraubheizkörper 3 kW, 1,5 Zoll Gewinde;;20-0500;Photovoltaik;230 V AC;;;;;;;;;;
-my-PV Einschraubheizkörper 9 kW 3-phasig für AC-THOR 9s;MYPV.20-0600;my-PV GmbH;20-0600;;;1;stk;Heizelement;Einschraubheizkörper 9 kW, 3-phasig;;20-0600;Photovoltaik;400 V AC;;;;;;;;;;
-Phoenix Contact UPS-CAP/24DC/10A/10K – Stromversorgungen, Energiespeicher;PHX.2320377;Phoenix Contact;2320377;;;1;stk;Photovoltaik-Komponente;;;UPS-CAP/24DC/10A/10K;Photovoltaik;;;;;;;;;;;4046356599047
-Phoenix Contact UPS-CAP/24DC/20A/20K – Stromversorgungen, Energiespeicher;PHX.2320380;Phoenix Contact;2320380;;;1;stk;Photovoltaik-Komponente;;;UPS-CAP/24DC/20A/20K;Photovoltaik;;;;;;;;;;;4046356599030
-Schneider Electric PRHEMS04DE – HEMSlogic Gateway, Eigenverbrauchsoptimi;SE.PRHEMS04DE;Schneider Electric;PRHEMS04DE;;;1;stk;Photovoltaik / Energiemanagement;;;PRHEMS04DE;Photovoltaik;;;;;;;;;;;3606487191308
-Schneider Electric EVA5GH – Schneider Electric Charge Wandhalterung;SE.EVA5GH;Schneider Electric;EVA5GH;;;1;stk;Photovoltaik / Energiemanagement;;;EVA5GH;Photovoltaik;;;;;;;;;;;3606486998465
-Schneider Electric BATB3KEU3 – Schneider Electric Boost Batterie Modul,;SE.BATB3KEU3;Schneider Electric;BATB3KEU3;;;1;stk;Photovoltaik / Energiemanagement;;;BATB3KEU3;Photovoltaik;;;;;;;;;;;3606486982549
-Schneider Electric KITDE8INVIEMHEMS1 – Prosumer KIT bestehend aus: Hybrid-Inver;SE.KITDE8INVIEMHEM;Schneider Electric;KITDE8INVIEMHEM;;;1;stk;Photovoltaik / Energiemanagement;;;KITDE8INVIEMHEMS1;Photovoltaik;;;;;;;;;;;
-SMA Sunny Home Manager 2.0 3-phasiger Energiemanager & Energiezähler 63A Ethernet;SMA.HM-20;SMA;HM-20;;;1;stk;Energiemanager;;;HM-20;Photovoltaik;230/400V AC;63A;;;;;;;;;0712971135390
-SMA Energy Meter 3-phasiger bidirektionaler Energiezähler 63A Speedwire/Ethernet;SMA.EMETER-20;SMA;EMETER-20;;;1;stk;Smart Meter;;;EMETER-20;Photovoltaik;230/400V AC;63A;;;;;;;;;0712971128484
-SMA Sunny Tripower Smart Energy 5.0 3-phasiger Hybrid-Wechselrichter 5kW;SMA.STP5.0-3SE-40;SMA;STP5.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP5.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420451
-SMA Sunny Tripower Smart Energy 6.0 3-phasiger Hybrid-Wechselrichter 6kW;SMA.STP6.0-3SE-40;SMA;STP6.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP6.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420468
-SMA Sunny Tripower Smart Energy 8.0 3-phasiger Hybrid-Wechselrichter 8kW;SMA.STP8.0-3SE-40;SMA;STP8.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP8.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420475
-SMA Sunny Tripower Smart Energy 10.0 3-phasiger Hybrid-Wechselrichter 10kW;SMA.STP10.0-3SE-40;SMA;STP10.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP10.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420482
-SMA Sunny Tripower X 12 3-phasiger String-Wechselrichter 12kW;SMA.STP12-50;SMA;STP 12-50;;;1;stk;Wechselrichter;;;STP 12-50;Photovoltaik;400V AC;;;;;;;;;;4262431420499
-SMA Sunny Tripower X 15 3-phasiger String-Wechselrichter 15kW;SMA.STP15-50;SMA;STP 15-50;;;1;stk;Wechselrichter;;;STP 15-50;Photovoltaik;400V AC;;;;;;;;;;4262431420505
-SMA Sunny Tripower X 20 3-phasiger String-Wechselrichter 20kW;SMA.STP20-50;SMA;STP 20-50;;;1;stk;Wechselrichter;;;STP 20-50;Photovoltaik;400V AC;;;;;;;;;;4262431420512
-SMA Sunny Tripower X 25 3-phasiger String-Wechselrichter 25kW;SMA.STP25-50;SMA;STP 25-50;;;1;stk;Wechselrichter;;;STP 25-50;Photovoltaik;400V AC;;;;;;;;;;4262431420529
-SMA Home Storage Batteriemodul 3.28kWh Hochvolt LiFePO4;SMA.HS-BM-3.28-10;SMA;HS-BM-3.28-10;;;1;stk;Batteriespeicher;;;HS-BM-3.28-10;Photovoltaik;;;;;;;;;;;4262431422523
-SMA Home Storage Basis- und Steuereinheit;SMA.HS-BU-10;SMA;HS-BU-10;;;1;stk;Batteriesteuerung;;;HS-BU-10;Photovoltaik;;;;;;;;;;;4262431422530
-Sungrow SBR096 Hochvolt-Batteriespeicher 9,6 kWh LFP (3 Module);SGR.SBR096;Sungrow;SBR096;;;1;stk;Batteriespeicher;;;SBR096;Photovoltaik;192 V DC;;;;;;;;;;
-Sungrow SBR128 Hochvolt-Batteriespeicher 12,8 kWh LFP (4 Module);SGR.SBR128;Sungrow;SBR128;;;1;stk;Batteriespeicher;;;SBR128;Photovoltaik;256 V DC;;;;;;;;;;
-Sungrow SBR160 Hochvolt-Batteriespeicher 16,0 kWh LFP (5 Module);SGR.SBR160;Sungrow;SBR160;;;1;stk;Batteriespeicher;;;SBR160;Photovoltaik;320 V DC;;;;;;;;;;
-Sungrow SH10RT Hybrid-Wechselrichter 10 kW 3-phasig;SGR.SH10RT;Sungrow;SH10RT;;;1;stk;Hybrid-Wechselrichter;;;SH10RT;Photovoltaik;400 V AC;;;;;;;;;;
-Sungrow SH6.0RT Hybrid-Wechselrichter 6 kW 3-phasig;SGR.SH6.0RT;Sungrow;SH6.0RT;;;1;stk;Hybrid-Wechselrichter;;;SH6.0RT;Photovoltaik;400 V AC;;;;;;;;;;
-Sungrow SH8.0RT Hybrid-Wechselrichter 8 kW 3-phasig;SGR.SH8.0RT;Sungrow;SH8.0RT;;;1;stk;Hybrid-Wechselrichter;;;SH8.0RT;Photovoltaik;400 V AC;;;;;;;;;;
-Weidmüller WM4 C I SET – Photovoltaik-Steckverbinder, 1500 V DC (;WM.1344960000;Weidmüller;1344960000;;;1;stk;Photovoltaik-Komponente;;;WM4 C I SET;Photovoltaik;1500 V DC;;;;;;;;;;4050118149036
-Weidmüller PVN DC 2I 1O 2MPP RD – Generatoranschlusskasten, PV Next, 2 MPP;WM.2778870000;Weidmüller;2778870000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP RD;Photovoltaik;;;;;;;;;;;4064675047629
-Weidmüller PVC DC 2I 1O 2MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000098970;Weidmüller;8000098970;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 2MPP RD;Photovoltaik;;;;;;;;;;;4099986665293
-Weidmüller PVC DC 2I 1O 4MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000115472;Weidmüller;8000115472;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 4MPP RD;Photovoltaik;;;;;;;;;;;4099986878853
-Weidmüller PVN DC 3I 3O 1MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890470000;Weidmüller;2890470000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SW;Photovoltaik;;;;;;;;;;;4064675878315
-Weidmüller PVN DC 3I 3O 1MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890590000;Weidmüller;2890590000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SW;Photovoltaik;;;;;;;;;;;4064675878438
-Weidmüller PVC DC 2I 1O 6MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000115473;Weidmüller;8000115473;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP RD;Photovoltaik;;;;;;;;;;;4099986874275
-Weidmüller PVN DC 3I 3O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890330000;Weidmüller;2890330000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675877974
-Weidmüller PVN DC 3I 3O 2MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890600000;Weidmüller;2890600000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SW;Photovoltaik;;;;;;;;;;;4064675878445
-Weidmüller PVN DC 2I 1O 2MPP RD – Generatoranschlusskasten, PV Next, 2 MPP;WM.2888530000;Weidmüller;2888530000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP RD;Photovoltaik;;;;;;;;;;;4064675875574
-Weidmüller PVN DC 2I 1O 1MPP RD – Generatoranschlusskasten, PV Next, 1 MPP;WM.2888520000;Weidmüller;2888520000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP RD;Photovoltaik;;;;;;;;;;;4064675875567
-Weidmüller PVN DC 3I 3O 2MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890480000;Weidmüller;2890480000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SW;Photovoltaik;;;;;;;;;;;4064675878322
-Weidmüller PV BSS VAPM 5P M – Photovoltaik-Steckverbinder, PUSH IN, 60;WM.2920100000;Weidmüller;2920100000;;;1;stk;Photovoltaik-Komponente;;;PV BSS VAPM 5P M;Photovoltaik;;;;;;;;;;;4099986582996
-Weidmüller PVC DC 2I 2O 12MPP S – Generatoranschlusskasten, PV Next, 1100;WM.8000107558;Weidmüller;8000107558;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP S;Photovoltaik;;;;;;;;;;;4099986665361
-Weidmüller PVC DC 2I 1O 4MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000111429;Weidmüller;8000111429;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 4MPP RD;Photovoltaik;;;;;;;;;;;4099986853614
-Weidmüller PVC DC 2I 2O 10MPP – Generatoranschlusskasten, PV Next, 1100;WM.8000107559;Weidmüller;8000107559;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP;Photovoltaik;;;;;;;;;;;4099986665378
-Weidmüller PVN DC 3I 3O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890570000;Weidmüller;2890570000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675878414
-Weidmüller PVN DC 3I 3O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890440000;Weidmüller;2890440000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675878285
-Weidmüller PVC DC 2I 1O 2MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000114374;Weidmüller;8000114374;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 2MPP RD;Photovoltaik;;;;;;;;;;;4099986766976
-Weidmüller PVC DC 2I 1O 6MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000115471;Weidmüller;8000115471;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP RD;Photovoltaik;;;;;;;;;;;4099986884205
-Weidmüller PVC DC 2I 1O 4MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000110665;Weidmüller;8000110665;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 4MPP RD;Photovoltaik;;;;;;;;;;;4099986786530
-Weidmüller PV BSS DL – Photovoltaik-Steckverbinder, 0 A, IP65,;WM.2920120000;Weidmüller;2920120000;;;1;stk;Photovoltaik-Komponente;;;PV BSS DL;Photovoltaik;;0 A;;;;;;;;;4099986583016
-Weidmüller PVC DC 2I 1O 4MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000115470;Weidmüller;8000115470;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 4MPP RD;Photovoltaik;;;;;;;;;;;4099986849969
-Weidmüller PVC DC 2I 1O 6MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000111430;Weidmüller;8000111430;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP RD;Photovoltaik;;;;;;;;;;;4099986875555
-Weidmüller PV PS VAPM 5P F – Photovoltaik-Steckverbinder, Schraubansc;WM.2920110000;Weidmüller;2920110000;;;1;stk;Photovoltaik-Komponente;;;PV PS VAPM 5P F;Photovoltaik;;;;;;;;;;;4099986583009
-Weidmüller PVN DC 3I 3O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890560000;Weidmüller;2890560000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675878407
-Weidmüller PV PS ULTA – Photovoltaik-Steckverbinder, 0 A, IP65,;WM.2920130000;Weidmüller;2920130000;;;1;stk;Photovoltaik-Komponente;;;PV PS ULTA;Photovoltaik;;0 A;;;;;;;;;4099986583023
-Weidmüller PVN DC 3I 3O 1MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890350000;Weidmüller;2890350000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SW;Photovoltaik;;;;;;;;;;;4064675877998
-Weidmüller PVN DC 3I 3O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890320000;Weidmüller;2890320000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675877967
-Weidmüller PVN DC 3I 3O 2MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890360000;Weidmüller;2890360000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SW;Photovoltaik;;;;;;;;;;;4064675878209
-Weidmüller PVC DC 2I 1O 6MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000111274;Weidmüller;8000111274;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP RD;Photovoltaik;;;;;;;;;;;4099986883994
-Weidmüller PVC DC 2I 1O 10MPP S – Generatoranschlusskasten, PV Next, 1100;WM.8000106274;Weidmüller;8000106274;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 10MPP S;Photovoltaik;;;;;;;;;;;4099986665354
-Weidmüller PVN DC 3I 3O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890450000;Weidmüller;2890450000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675878292
-Weidmüller PVC DC 2I 2O 12MPP S – Generatoranschlusskasten, PV Next, 1100;WM.8000115469;Weidmüller;8000115469;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP S;Photovoltaik;;;;;;;;;;;4099986879126
-Weidmüller PVC DC 2I 2O 10MPP S – Generatoranschlusskasten, PV Next, 1100;WM.8000112516;Weidmüller;8000112516;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP S;Photovoltaik;;;;;;;;;;;4099986850019
-Weidmüller PVC AC NOTSTROMBOX T – Generatoranschlusskasten, Notstrom-Box,;WM.8000108185;Weidmüller;8000108185;;;1;stk;Photovoltaik-Komponente;;;PVC AC NOTSTROMBOX T;Photovoltaik;;;;;;;;;;;4099986665330
-Weidmüller PVC DC 2I 1O 6MPP S – Photovoltaik (Steckverbinde;WM.8000109092;Weidmüller;8000109092;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP S;Photovoltaik;;;;;;;;;;;4099986665323
-Weidmüller PVN DC 1I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2914580000;Weidmüller;2914580000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 1I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4099986542020
-Weidmüller SFKO WM4 C BT – Photovoltaik-Steckverbinder;WM.1530680000;Weidmüller;1530680000;;;1;stk;Photovoltaik-Komponente;;;SFKO WM4 C BT;Photovoltaik;;;;;;;;;;;4050118335279
-Weidmüller VSSO WM4 C – Abdeckung (Steckverbinder);WM.1254870000;Weidmüller;1254870000;;;1;stk;Photovoltaik-Komponente;;;VSSO WM4 C;Photovoltaik;;;;;;;;;;;4050118047479
-Weidmüller PV-STICK+ VPE200 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303470000;Weidmüller;1303470000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK+ VPE200;Photovoltaik;;;;;;;;;;;4050118102543
-Weidmüller BUGH WM4 C BT – Photovoltaik-Steckverbinder, 1500 V DC (;WM.1530690000;Weidmüller;1530690000;;;1;stk;Photovoltaik-Komponente;;;BUGH WM4 C BT;Photovoltaik;1500 V DC;;;;;;;;;;4050118335347
-Weidmüller BUGH BOX WM4 C BT – Photovoltaik-Steckverbinder, 1500 V DC (;WM.1530630000;Weidmüller;1530630000;;;1;stk;Photovoltaik-Komponente;;;BUGH BOX WM4 C BT;Photovoltaik;1500 V DC;;;;;;;;;;4050118335453
-Weidmüller SFGH BOX WM4 C BT – Photovoltaik-Steckverbinder, 1500 V DC (;WM.1530640000;Weidmüller;1530640000;;;1;stk;Photovoltaik-Komponente;;;SFGH BOX WM4 C BT;Photovoltaik;1500 V DC;;;;;;;;;;4050118335460
-Weidmüller PV-STICK- VPE200 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303510000;Weidmüller;1303510000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK- VPE200;Photovoltaik;;;;;;;;;;;4050118102390
-Weidmüller BUKO WM4 C BT – Kontakteinsatz (PV-Steckverbinder), VPE;WM.1530670000;Weidmüller;1530670000;;;1;stk;Photovoltaik-Komponente;;;BUKO WM4 C BT;Photovoltaik;;;;;;;;;;;4050118335477
-Weidmüller SFKO WM4 C RL – Photovoltaik-Steckverbinder;WM.1530780000;Weidmüller;1530780000;;;1;stk;Photovoltaik-Komponente;;;SFKO WM4 C RL;Photovoltaik;;;;;;;;;;;4050118335484
-Weidmüller BUKO WM4 C RL – Kontakteinsatz (PV-Steckverbinder), VPE;WM.1530770000;Weidmüller;1530770000;;;1;stk;Photovoltaik-Komponente;;;BUKO WM4 C RL;Photovoltaik;;;;;;;;;;;4050118335491
-Weidmüller SFGH WM4 C BT – Photovoltaik-Steckverbinder, 1500 V DC (;WM.1530700000;Weidmüller;1530700000;;;1;stk;Photovoltaik-Komponente;;;SFGH WM4 C BT;Photovoltaik;1500 V DC;;;;;;;;;;4050118335330
-Weidmüller PVC DC 2I 2O 10MPP R – Generatoranschlusskasten, PV Next, 10 MP;WM.8000130058;Weidmüller;8000130058;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP R;Photovoltaik;;;;;;;;;;;4099987231763
-Weidmüller PVC DC 2I 2O 12MPP R – Generatoranschlusskasten, PV Next, 12 MP;WM.8000130056;Weidmüller;8000130056;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP R;Photovoltaik;;;;;;;;;;;4099987231794
-Weidmüller PVC DC 2I 2O 10MPP R – Generatoranschlusskasten, PV Next, 10 MP;WM.8000130053;Weidmüller;8000130053;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP R;Photovoltaik;;;;;;;;;;;4099987231770
-Weidmüller PVC DC 2I 2O 12MPP R – Generatoranschlusskasten, PV Next, 12 MP;WM.8000130055;Weidmüller;8000130055;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP R;Photovoltaik;;;;;;;;;;;4099987125024
-Weidmüller PVC DC 2I 2O 10MPP R – Generatoranschlusskasten, PV Next, 10 MP;WM.8000130052;Weidmüller;8000130052;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP R;Photovoltaik;;;;;;;;;;;4099987124997
-Weidmüller PVN DC 2I 2O 3MPP SP – Generatoranschlusskasten, PV Next, 3 MPP;WM.2975570000;Weidmüller;2975570000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 2O 3MPP SP;Photovoltaik;;;;;;;;;;;4099986823167
-Weidmüller PVC DC 2I 2O 10MPP R – Generatoranschlusskasten, PV Next, 10 MP;WM.8000130051;Weidmüller;8000130051;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP R;Photovoltaik;;;;;;;;;;;4099987124980
-Weidmüller PVI DC 1I 1O 1MPP SP – Generatoranschlusskasten, PV Inline, 110;WM.3108220000;Weidmüller;3108220000;;;1;stk;Photovoltaik-Komponente;;;PVI DC 1I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4099987179775
-Weidmüller PVI DC 1I 1O 2MPP SP – Generatoranschlusskasten, PV Inline, 110;WM.3108230000;Weidmüller;3108230000;;;1;stk;Photovoltaik-Komponente;;;PVI DC 1I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4099987179782
-Weidmüller PVC DC 2I 2O 12MPP R – Generatoranschlusskasten, PV Next, 12 MP;WM.8000130054;Weidmüller;8000130054;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP R;Photovoltaik;;;;;;;;;;;4099987125000
-Weidmüller PVN DC 1I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2882160000;Weidmüller;2882160000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 1I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675675778
-Weidmüller PVC DC 2I 2O 12MPP R – Generatoranschlusskasten, PV Next, 12 MP;WM.8000130057;Weidmüller;8000130057;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP R;Photovoltaik;;;;;;;;;;;4099987231800
-Weidmüller PVN DC 2I 2O 3MPP SP – Generatoranschlusskasten, PV Next, 3 MPP;WM.2975540000;Weidmüller;2975540000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 2O 3MPP SP;Photovoltaik;;;;;;;;;;;4099986823136
-Weidmüller PVN DC 2I 1O 4MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2975590000;Weidmüller;2975590000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 4MPP SP;Photovoltaik;;;;;;;;;;;4099986823181
-Weidmüller PVN DC 3I 3O 3MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890580000;Weidmüller;2890580000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 3MPP SP;Photovoltaik;;;;;;;;;;;4064675878421
-Weidmüller PVN DC 3IF 3O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2925850000;Weidmüller;2925850000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 1MPP S;Photovoltaik;;;;;;;;;;;4099986642072
-Weidmüller PVN DC 3IF 3O 2MPP S – Generatoranschlusskasten, PV Next, 1100;WM.2925840000;Weidmüller;2925840000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 2MPP S;Photovoltaik;;;;;;;;;;;4099986642065
-Weidmüller PVN DC 2I 1O 3MPP SP – Generatoranschlusskasten, PV Next, 3 MPP;WM.2975520000;Weidmüller;2975520000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 3MPP SP;Photovoltaik;;;;;;;;;;;4099986823112
-Weidmüller PVN DC 1I 1O 2MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.3116990000;Weidmüller;3116990000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 1I 1O 2MPP SW;Photovoltaik;;;;;;;;;;;4099987237772
-Weidmüller PVN DC 3I 3O 3MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890490000;Weidmüller;2890490000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 3MPP SW;Photovoltaik;;;;;;;;;;;4064675878339
-Weidmüller PVC DC 2I 1O 6MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.3131290000;Weidmüller;3131290000;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP SP;Photovoltaik;;;;;;;;;;;4099987324243
-Weidmüller PVN DC 3I 3O 3MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890610000;Weidmüller;2890610000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 3MPP SW;Photovoltaik;;;;;;;;;;;4064675878452
-Weidmüller PVN DC 2I 1O 3MPP SP – Generatoranschlusskasten, PV Next, 3 MPP;WM.2975530000;Weidmüller;2975530000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 3MPP SP;Photovoltaik;;;;;;;;;;;4099986823129
-Weidmüller PVN DC 3I 3O 3MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890460000;Weidmüller;2890460000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 3MPP SP;Photovoltaik;;;;;;;;;;;4064675878308
-Weidmüller PVC DC 2I 2O 12MPP R – Generatoranschlusskasten, PV Next, 12 MP;WM.3149720000;Weidmüller;3149720000;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP R;Photovoltaik;;;;;;;;;;;4099987599917
-Weidmüller PVC DC 2I 2O 10MPP S – Generatoranschlusskasten, PV Next, 1100;WM.3165160000;Weidmüller;3165160000;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP S;Photovoltaik;;;;;;;;;;;4099987807210
-Weidmüller PVN DC 3I 3O 3MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890370000;Weidmüller;2890370000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 3MPP SW;Photovoltaik;;;;;;;;;;;4064675878216
-Weidmüller PV 215S0F3CXXV1O0TA1 – Generatoranschlusskasten, 1500 V, mit Si;WM.8000122737;Weidmüller;8000122737;;;1;stk;Photovoltaik-Komponente;;;PV 215S0F3CXXV1O0TA1;Photovoltaik;1500 V;;;;;;;;;;4099986854765
-Weidmüller PV-STICK+ VPE10 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303450000;Weidmüller;1303450000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK+ VPE10;Photovoltaik;;;;;;;;;;;4050118102468
-Weidmüller PV-STICK+ VPE50 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303460000;Weidmüller;1303460000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK+ VPE50;Photovoltaik;;;;;;;;;;;4050118102383
-Weidmüller PV-STICK- VPE10 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303490000;Weidmüller;1303490000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK- VPE10;Photovoltaik;;;;;;;;;;;4050118102529
-Weidmüller PV-STICK- VPE50 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303500000;Weidmüller;1303500000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK- VPE50;Photovoltaik;;;;;;;;;;;4050118102536
-Weidmüller PV-STICK SET – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1422030000;Weidmüller;1422030000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK SET;Photovoltaik;;;;;;;;;;;4050118225723
-Weidmüller PVN DC 3IF 3O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683050000;Weidmüller;2683050000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 1MPP S;Photovoltaik;;;;;;;;;;;4050118699869
-Weidmüller PVN DC 3IF 3O 2MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683100000;Weidmüller;2683100000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 2MPP S;Photovoltaik;;;;;;;;;;;4050118699951
-Weidmüller PVN DC 3IF 3O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683030000;Weidmüller;2683030000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 1MPP S;Photovoltaik;;;;;;;;;;;4050118699852
-Weidmüller PVN1M6I4SXFXV1O1TXPX – Generatoranschlusskasten, PV Next, 1000;WM.2737620000;Weidmüller;2737620000;;;1;stk;Photovoltaik-Komponente;;;PVN1M6I4SXFXV1O1TXPX;Photovoltaik;;;;;;;;;;;4050118824896
-Weidmüller PVN DC 2I 1O 4MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2737600000;Weidmüller;2737600000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 4MPP SP;Photovoltaik;;;;;;;;;;;4050118824872
-Weidmüller PVN DC 3IF 3O 2MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683040000;Weidmüller;2683040000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 2MPP S;Photovoltaik;;;;;;;;;;;4050118699715
-Weidmüller PVN DC 3IF 3O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683070000;Weidmüller;2683070000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 1MPP S;Photovoltaik;;;;;;;;;;;4050118700053
-Weidmüller PVN DC 6IF 7O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2737440000;Weidmüller;2737440000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 6IF 7O 1MPP S;Photovoltaik;;;;;;;;;;;4032248395545
-Weidmüller PVN DC 6IF 7O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2737480000;Weidmüller;2737480000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 6IF 7O 1MPP S;Photovoltaik;;;;;;;;;;;4032248395538
-Weidmüller PVN DC 3IF 3O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683090000;Weidmüller;2683090000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 1MPP S;Photovoltaik;;;;;;;;;;;4050118699906
-Weidmüller PVN DC 6IF 7O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2737530000;Weidmüller;2737530000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 6IF 7O 1MPP S;Photovoltaik;;;;;;;;;;;4032248395552
-Weidmüller PVN DC 6IF 7O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2737520000;Weidmüller;2737520000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 6IF 7O 1MPP S;Photovoltaik;;;;;;;;;;;4050118004595
-Weidmüller PVN1M6I4SXFXV1O0TXPX – Generatoranschlusskasten, PV Next, 1000;WM.2737630000;Weidmüller;2737630000;;;1;stk;Photovoltaik-Komponente;;;PVN1M6I4SXFXV1O0TXPX;Photovoltaik;;;;;;;;;;;4050118824902
-Weidmüller PVN DC 3IF 3O 2MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683080000;Weidmüller;2683080000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 2MPP S;Photovoltaik;;;;;;;;;;;4050118699913
-Weidmüller PVN DC 2I 2O 4MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2737610000;Weidmüller;2737610000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 2O 4MPP SP;Photovoltaik;;;;;;;;;;;4050118824889
-Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2791920000;Weidmüller;2791920000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675072966
-Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2791940000;Weidmüller;2791940000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675072980
-Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2791930000;Weidmüller;2791930000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675072973
-Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2791950000;Weidmüller;2791950000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675072997
-Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866350000;Weidmüller;2866350000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604037
-Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866360000;Weidmüller;2866360000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604044
-Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866320000;Weidmüller;2866320000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604006
-Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866370000;Weidmüller;2866370000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604051
-Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866340000;Weidmüller;2866340000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604020
-Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866330000;Weidmüller;2866330000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604013
-Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866300000;Weidmüller;2866300000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675603986
-Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866310000;Weidmüller;2866310000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675603993
-Weidmüller PV 40601S2V1C0A1ES – Generatoranschlusskasten;WM.8000069105;Weidmüller;8000069105;;;1;stk;Photovoltaik-Komponente;;;PV 40601S2V1C0A1ES;Photovoltaik;;;;;;;;;;;8430243422703
-Weidmüller PVN DC 2I 1O 1MPP RD – Generatoranschlusskasten, PV Next, 1 MPP;WM.2778860000;Weidmüller;2778860000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP RD;Photovoltaik;;;;;;;;;;;4064675047612
-Weidmüller PVN DC 2I 1O 2MPP RD – Generatoranschlusskasten, PV Next, 2 MPP;WM.2778880000;Weidmüller;2778880000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP RD;Photovoltaik;;;;;;;;;;;4064675047636
-Weidmüller PVN DC 2I 1O 1MPP RD – Generatoranschlusskasten, PV Next, 1 MPP;WM.2778850000;Weidmüller;2778850000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP RD;Photovoltaik;;;;;;;;;;;4064675047605
-Weidmüller Generatoranschlusskasten VPUM2I2SXFXV2O1TXPX10;WM.2764130000;Weidmüller;2764130000;;;1;stk;Photovoltaik-Komponente;;;Generatoranschlusskasten VPUM2I2SXFXV2O1TXPX10;Photovoltaik;;;;;;;;;;;4064675016106
-Weidmüller Generatoranschlusskasten VPUM2I2SXFXV1O0TXPX10;WM.2755980000;Weidmüller;2755980000;;;1;stk;Photovoltaik-Komponente;;;Generatoranschlusskasten VPUM2I2SXFXV1O0TXPX10;Photovoltaik;;;;;;;;;;;4064675003342
-Weidmüller Generatoranschlusskasten PVN1M3I9S0FXV1O0TXPX10;WM.2683160000;Weidmüller;2683160000;;;1;stk;Photovoltaik-Komponente;;;Generatoranschlusskasten PVN1M3I9S0FXV1O0TXPX10;Photovoltaik;;;;;;;;;;;4050118700206
-Weidmüller Generatoranschlusskasten PVN1M3I9S0FXV1O1TXPX10;WM.2683220000;Weidmüller;2683220000;;;1;stk;Photovoltaik-Komponente;;;Generatoranschlusskasten PVN1M3I9S0FXV1O1TXPX10;Photovoltaik;;;;;;;;;;;4050118700084
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+ABB CP-B 24/20.0 – Puffermodul 24 V / 20 A, Energiespeicher;ABB.1SVR427060R2000;ABB;1SVR427060R2000;;;1;stk;Photovoltaik-Komponente;;;CP-B 24/20.0;Photovoltaik;24 V;20 A;;;;;;;;;4016779782579;;
+ABB ASKI SWext PV 1xInv – ASKI Anbindung Wechselrichter, Softwaret;ABB.1SDA127118R1;ABB;1SDA127118R1;;;1;stk;Photovoltaik-Komponente;;;ASKI SWext PV 1xInv;Photovoltaik;;;;;;;;;;;8056221286350;;
+ABB CP-B 24/3.0 – Puffermodul 24 V / 3 A, Energiespeicher;ABB.1SVR427060R0300;ABB;1SVR427060R0300;;;1;stk;Photovoltaik-Komponente;;;CP-B 24/3.0;Photovoltaik;24 V;3 A;;;;;;;;;4016779782562;;
+ABB CP-B 24/10.0 – Puffermodul 24 V / 10 A, Energiespeicher;ABB.1SVR427060R1000;ABB;1SVR427060R1000;;;1;stk;Photovoltaik-Komponente;;;CP-B 24/10.0;Photovoltaik;24 V;10 A;;;;;;;;;4016779782593;;
+BYD Battery-Box Premium HVS Batteriemodul 2.56kWh Hochvolt LiFePO4;BYD.12911241-00;BYD;12911241-00;;;1;stk;Batteriemodul;;;HVS 2.56kWh;Photovoltaik;;;;;;;;;;;4062852661569;;
+BYD Battery-Box Premium HVS 5.1 Hochvolt-Speichersystem 5.12kWh inkl. BCU;BYD.HVS-5.1;BYD;HVS 5.1;;;1;stk;Batteriespeicher;;;HVS 5.1;Photovoltaik;;;;;;;;;;;4250889671501;;
+BYD Battery-Box Premium HVS 7.7 Hochvolt-Speichersystem 7.68kWh inkl. BCU;BYD.HVS-7.7;BYD;HVS 7.7;;;1;stk;Batteriespeicher;;;HVS 7.7;Photovoltaik;;;;;;;;;;;4250889671495;;
+BYD Battery-Box Premium HVS 10.2 Hochvolt-Speichersystem 10.24kWh inkl. BCU;BYD.HVS-10.2;BYD;HVS 10.2;;;1;stk;Batteriespeicher;;;HVS 10.2;Photovoltaik;;;;;;;;;;;4250889671488;;
+BYD Battery-Box Premium HVS 12.8 Hochvolt-Speichersystem 12.80kWh inkl. BCU;BYD.HVS-12.8;BYD;HVS 12.8;;;1;stk;Batteriespeicher;;;HVS 12.8;Photovoltaik;;;;;;;;;;;4250889671471;;
+BYD Battery-Box Premium HVM Batteriemodul 2.76kWh Hochvolt LiFePO4;BYD.14039384-00;BYD;14039384-00;;;1;stk;Batteriemodul;;;HVM 2.76kWh;Photovoltaik;;;;;;;;;;;4062852662177;;
+BYD Battery-Box Premium HVM 11.0 Hochvolt-Speichersystem 11.04kWh inkl. BCU;BYD.HVM-11.0;BYD;HVM 11.0;;;1;stk;Batteriespeicher;;;HVM 11.0;Photovoltaik;;;;;;;;;;;4250889671457;;
+BYD Battery-Box Premium HVM 16.6 Hochvolt-Speichersystem 16.56kWh inkl. BCU;BYD.HVM-16.6;BYD;HVM 16.6;;;1;stk;Batteriespeicher;;;HVM 16.6;Photovoltaik;;;;;;;;;;;4250889671433;;
+BYD Battery-Box Premium HVM 22.1 Hochvolt-Speichersystem 22.08kWh inkl. BCU;BYD.HVM-22.1;BYD;HVM 22.1;;;1;stk;Batteriespeicher;;;HVM 22.1;Photovoltaik;;;;;;;;;;;4250889671419;;
+Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 4 Batt;EA.XSTHS3P010CK4BP;Eaton;XSTHS3P010CK4BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101427;;
+Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 1 Ph 5 kW PV 8;EA.XSTHS1P050P080V;Eaton;XSTHS1P050P080V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101267;;5 kW
+Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 1 Batt;EA.XSTHS1P050CK1BP;Eaton;XSTHS1P050CK1BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101298;;
+Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 3 Batt;EA.XSTHS1P050CK3BP;Eaton;XSTHS1P050CK3BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101311;;
+Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 2 Batt;EA.XSTHS1P050CK2BP;Eaton;XSTHS1P050CK2BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101304;;
+Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 5 Batt;EA.XSTHS1P050CK5BP;Eaton;XSTHS1P050CK5BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101335;;
+Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 1 Ph 3,6 kW PV;EA.XSTHS1P036P080V;Eaton;XSTHS1P036P080V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101250;;3,6 kW
+Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 1 Ph 6 kW PV 8;EA.XSTHS1P060P080V;Eaton;XSTHS1P060P080V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101274;;6 kW
+Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 6 Batt;EA.XSTHS3P010CK6BP;Eaton;XSTHS3P010CK6BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101434;;
+Eaton XST Hybrid Battery B – XST Hybrid Batterie Unterseite Support;EA.XSTHSBPBSV1W;Eaton;XSTHSBPBSV1W;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Battery B;Photovoltaik;;;;;;;;;;;3553340101359;;
+Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 3 Ph 12 kW PV;EA.XSTHS3P120P200V;Eaton;XSTHS3P120P200V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101403;;12 kW
+Eaton XST Hybrid Batt LFP – XST Hybrid Batt LFP 5,12 kWh H.F.;EA.XSTHSBP051NHV1;Eaton;XSTHSBP051NHV1;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Batt LFP;Photovoltaik;;;;;;;;;;;3553340101281;;
+Eaton XST Hybrid Battery – XST Hybrid Batterie Haube;EA.XSTHSBPCOV1W;Eaton;XSTHSBPCOV1W;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Battery;Photovoltaik;;;;;;;;;;;3553340101342;;
+Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 2 Batt;EA.XSTHS3P010CK2BP;Eaton;XSTHS3P010CK2BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101410;;
+Eaton XST Hybrid Inverter – XST Hybrid Wechselrichter 3 Ph 10 kW PV;EA.XSTHS3P100P200V;Eaton;XSTHS3P100P200V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101380;;10 kW
+Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 4 Batt;EA.XSTHS1P050CK4BP;Eaton;XSTHS1P050CK4BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaik;;;;;;;;;;;3553340101328;;
+Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 8 Batt;EA.XSTHS3P010CK8BP;Eaton;XSTHS3P010CK8BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101441;;
+Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 3 Ph 8 kW PV 2;EA.XSTHS3P080P200V;Eaton;XSTHS3P080P200V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101397;;8 kW
+Fronius Smart Meter IP 3-phasiger Wandler-Energiezähler LAN/WLAN;FRO.4204110347;Fronius;42,0411,0347;;;1;stk;Smart Meter;;;Smart Meter IP;Photovoltaik;230/400V AC;5A;;;;;;;;;9007947561848;;
+Fronius Smart Meter TS 65A-3 3-phasiger Direktmess-Energiezähler 65A Modbus RTU;FRO.4204110345;Fronius;42,0411,0345;;;1;stk;Smart Meter;;;Smart Meter TS 65A-3;Photovoltaik;230/400V AC;65A;;;;;;;;;9007947551788;;
+Fronius Smart Meter TS 5kA-3 3-phasiger Wandler-Energiezähler bis 5000A Modbus RTU;FRO.4204110346;Fronius;42,0411,0346;;;1;stk;Smart Meter;;;Smart Meter TS 5kA-3;Photovoltaik;230/400V AC;5A;;;;;;;;;9007947404213;;
+Fronius Smart Meter TS 100A-1 1-phasiger Direktmess-Energiezähler 100A Modbus RTU;FRO.4204110344;Fronius;42,0411,0344;;;1;stk;Smart Meter;;;Smart Meter TS 100A-1;Photovoltaik;230V AC;100A;;;;;;;;;9007947551771;;
+Fronius Verto 25.0 3-phasiger PV-Wechselrichter 25kW SPD Typ 1+2;FRO.4210400;Fronius;4,210,400;;;1;stk;Wechselrichter;;;Verto 25.0;Photovoltaik;400V AC;;;;;;;;;;9007947628312;;25 kW
+Fronius Verto 27.0 3-phasiger PV-Wechselrichter 27kW SPD Typ 1+2;FRO.4210402;Fronius;4,210,402;;;1;stk;Wechselrichter;;;Verto 27.0;Photovoltaik;400V AC;;;;;;;;;;9007947628268;;27 kW
+Fronius Verto 30.0 3-phasiger PV-Wechselrichter 30kW SPD Typ 1+2;FRO.4210404;Fronius;4,210,404;;;1;stk;Wechselrichter;;;Verto 30.0;Photovoltaik;400V AC;;;;;;;;;;9007947628343;;30 kW
+Fronius Verto 33.3 3-phasiger PV-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210406;Fronius;4,210,406;;;1;stk;Wechselrichter;;;Verto 33.3;Photovoltaik;400V AC;;;;;;;;;;9007947628299;;33,3 kW
+Fronius Verto 15.0 Plus 3-phasiger Hybrid-Wechselrichter 15kW SPD Typ 1+2;FRO.4210450;Fronius;4,210,450;;;1;stk;Hybrid-Wechselrichter;;;Verto 15.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658425;;15 kW
+Fronius Verto 17.5 Plus 3-phasiger Hybrid-Wechselrichter 17,5kW SPD Typ 1+2;FRO.4210452;Fronius;4,210,452;;;1;stk;Hybrid-Wechselrichter;;;Verto 17.5 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658562;;17,5 kW
+Fronius Verto 20.0 Plus 3-phasiger Hybrid-Wechselrichter 20kW SPD Typ 1+2;FRO.4210454;Fronius;4,210,454;;;1;stk;Hybrid-Wechselrichter;;;Verto 20.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658500;;20 kW
+Fronius Verto 25.0 Plus 3-phasiger Hybrid-Wechselrichter 25kW SPD Typ 1+2;FRO.4210456;Fronius;4,210,456;;;1;stk;Hybrid-Wechselrichter;;;Verto 25.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658463;;25 kW
+Fronius Verto 30.0 Plus 3-phasiger Hybrid-Wechselrichter 30kW SPD Typ 1+2;FRO.4210458;Fronius;4,210,458;;;1;stk;Hybrid-Wechselrichter;;;Verto 30.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658524;;30 kW
+Fronius Verto 33.3 Plus 3-phasiger Hybrid-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210460;Fronius;4,210,460;;;1;stk;Hybrid-Wechselrichter;;;Verto 33.3 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658432;;33,3 kW
+Fronius Symo GEN24 3.0 3-phasiger PV-Wechselrichter 3kW;FRO.4210150;Fronius;4,210,150;;;1;stk;Wechselrichter;;;Symo GEN24 3.0;Photovoltaik;400V AC;;;;;;;;;;9007947330406;;3 kW
+Fronius Symo GEN24 4.0 3-phasiger PV-Wechselrichter 4kW;FRO.4210151;Fronius;4,210,151;;;1;stk;Wechselrichter;;;Symo GEN24 4.0;Photovoltaik;400V AC;;;;;;;;;;9007947330611;;4 kW
+Fronius Symo GEN24 5.0 3-phasiger PV-Wechselrichter 5kW;FRO.4210152;Fronius;4,210,152;;;1;stk;Wechselrichter;;;Symo GEN24 5.0;Photovoltaik;400V AC;;;;;;;;;;9007947330642;;5 kW
+Fronius Symo GEN24 6.0 Plus 3-phasiger Hybrid-Wechselrichter 6kW;FRO.4210153;Fronius;4,210,153;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 6.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330673;;6 kW
+Fronius Symo GEN24 7.0 Plus 3-phasiger Hybrid-Wechselrichter 7kW;FRO.4210154;Fronius;4,210,154;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 7.0 Plus;Photovoltaik;400V AC;;;;;;;;;;;;7 kW
+Fronius Symo GEN24 8.0 Plus 3-phasiger Hybrid-Wechselrichter 8kW;FRO.4210155;Fronius;4,210,155;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 8.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330734;;8 kW
+Fronius Symo GEN24 9.0 Plus 3-phasiger Hybrid-Wechselrichter 9kW;FRO.4210156;Fronius;4,210,156;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 9.0 Plus;Photovoltaik;400V AC;;;;;;;;;;;;9 kW
+Fronius Symo GEN24 10.0 Plus 3-phasiger Hybrid-Wechselrichter 10kW;FRO.4210157;Fronius;4,210,157;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 10.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330796;;10 kW
+GoodWe GW10K-ET Hybrid-Wechselrichter ET Plus+ 10 kW 3-phasig;GW.GW10K-ET;GoodWe;GW10K-ET;;;1;stk;Hybrid-Wechselrichter;;;GW10K-ET;Photovoltaik;400 V AC;;;;;;;;;;;;10 kW
+Hager XEMA300 – Batterie Erweiterung flow Energiespeiche;HG.XEMA300;Hager;XEMA300;;;1;stk;Photovoltaik-Komponente;;;XEMA300;Photovoltaik;;;;;;;;;;;3250615765529;;
+Hager XEMA250 – ATS Umschaltbox, Ersatzstrom für flow R3;HG.XEMA250;Hager;XEMA250;;;1;stk;Photovoltaik-Komponente;;;XEMA250;Photovoltaik;;;;;;;;;;;3250610145234;;
+Hager XEMA400 – R3 Batterie 3kWh;HG.XEMA400;Hager;XEMA400;;;1;stk;Photovoltaik-Komponente;;;XEMA400;Photovoltaik;;;;;;;;;;;3250610145210;;
+Hager XEMA310 – R3 Kabelsatz 10m;HG.XEMA310;Hager;XEMA310;;;1;stk;Photovoltaik-Komponente;;;XEMA310;Photovoltaik;;;;;;;;;;;3250610145197;;
+Hager XEM4100 – flow R3 Energiespeichersystem 9 kWh;HG.XEM4100;Hager;XEM4100;;;1;stk;Photovoltaik-Komponente;;;XEM4100;Photovoltaik;;;;;;;;;;;3250610145265;;
+Hager XEMA330 – R3 Kabelsatz 30m;HG.XEMA330;Hager;XEMA330;;;1;stk;Photovoltaik-Komponente;;;XEMA330;Photovoltaik;;;;;;;;;;;3250610145203;;
+Hager XEM4200 – flow R3 Energiespeichersystem 12 kWh;HG.XEM4200;Hager;XEM4200;;;1;stk;Photovoltaik-Komponente;;;XEM4200;Photovoltaik;;;;;;;;;;;3250610145272;;
+Hager XEM4001 – R3 Basisbatterie 6 kWh;HG.XEM4001;Hager;XEM4001;;;1;stk;Photovoltaik-Komponente;;;XEM4001;Photovoltaik;;;;;;;;;;;3250610145241;;
+Hager XEM1200 – R3 Hybridwechselrichter;HG.XEM1200;Hager;XEM1200;;;1;stk;Photovoltaik-Komponente;;;XEM1200;Photovoltaik;;;;;;;;;;;3250610145180;;
+Hager XEM4000 – flow R3 Energiespeichersystem 6 kWh;HG.XEM4000;Hager;XEM4000;;;1;stk;Photovoltaik-Komponente;;;XEM4000;Photovoltaik;;;;;;;;;;;3250610145258;;
+Hager XEMA302 – R3 Kabelsatz vom BMS zum BMS;HG.XEMA302;Hager;XEMA302;;;1;stk;Photovoltaik-Komponente;;;XEMA302;Photovoltaik;;;;;;;;;;;3250610054352;;
+Hager XEM4002 – R3 Basisbatterie Parallel 6 kWh;HG.XEM4002;Hager;XEM4002;;;1;stk;Photovoltaik-Komponente;;;XEM4002;Photovoltaik;;;;;;;;;;;3250610054376;;
+Hager XEMA301 – R3 Kabelsatz vom BMS zum Wechselrichter;HG.XEMA301;Hager;XEMA301;;;1;stk;Photovoltaik-Komponente;;;XEMA301;Photovoltaik;;;;;;;;;;;3250610054345;;
+Hager XEMA120 – R3 Zubehörpaket Ersatz;HG.XEMA120;Hager;XEMA120;;;1;stk;Photovoltaik-Komponente;;;XEMA120;Photovoltaik;;;;;;;;;;;3250610054369;;
+Huawei Smart Power Sensor DTSU666-H 3-phasiger Energiezähler 100A mit Klappwandlern RS485;HUA.DTSU666-H-100A;Huawei;20022249;;;1;stk;Smart Meter;;;DTSU666-H 100A;Photovoltaik;230/400V AC;100A;;;;;;;;;4251297396086;;
+Huawei Smart Power Sensor DTSU666-H 250A 3-phasiger Energiezähler 250A/50mA mit Klappwandlern RS485;HUA.DTSU666-H-250A;Huawei;DTSU666-H 250A;;;1;stk;Smart Meter;;;DTSU666-H 250A;Photovoltaik;230/400V AC;250A;;;;;;;;;;;
+Huawei Smart Power Sensor DDSU666-H 1-phasiger Energiezähler 100A mit Klappwandler RS485;HUA.DDSU666-H;Huawei;20022248;;;1;stk;Smart Meter;;;DDSU666-H;Photovoltaik;230V AC;100A;;;;;;;;;4059915068427;;
+Huawei EMMA-A02 Energy Management Assistant 3-phasiger Energiemanager 63A WLAN/FE/RS485;HUA.EMMA-A02;Huawei;02314JES-001;;;1;stk;Energiemanager;;;EMMA-A02;Photovoltaik;230/400V AC;63A;;;;;;;;;4251842805001;;
+Huawei SUN2000-6KTL-M1 3-phasiger Hybrid-Wechselrichter 6kW;HUA.SUN2000-6KTL-M1;Huawei;SUN2000-6KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-6KTL-M1;Photovoltaik;400V AC;;;;;;;;;;;;6 kW
+Huawei SUN2000-8KTL-M1 3-phasiger Hybrid-Wechselrichter 8kW;HUA.SUN2000-8KTL-M1;Huawei;SUN2000-8KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-8KTL-M1;Photovoltaik;400V AC;;;;;;;;;;;;8 kW
+Huawei SUN2000-10KTL-M1 3-phasiger Hybrid-Wechselrichter 10kW;HUA.SUN2000-10KTL-M1;Huawei;SUN2000-10KTL-M1;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-10KTL-M1;Photovoltaik;400V AC;;;;;;;;;;;;10 kW
+Huawei SUN2000-15K-MB0 3-phasiger Hybrid-Wechselrichter 15kW;HUA.SUN2000-15K-MB0;Huawei;SUN2000-15K-MB0;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-15K-MB0;Photovoltaik;400V AC;;;;;;;;;;;;15 kW
+Huawei SUN2000-20K-MB0 3-phasiger Hybrid-Wechselrichter 20kW;HUA.SUN2000-20K-MB0;Huawei;SUN2000-20K-MB0;;;1;stk;Hybrid-Wechselrichter;;;SUN2000-20K-MB0;Photovoltaik;400V AC;;;;;;;;;;;;20 kW
+Huawei SUN2000-30KTL-M3 3-phasiger Gewerbe-Wechselrichter 30kW;HUA.SUN2000-30KTL-M3;Huawei;SUN2000-30KTL-M3;;;1;stk;Wechselrichter;;;SUN2000-30KTL-M3;Photovoltaik;400V AC;;;;;;;;;;;;30 kW
+Huawei LUNA2000-5KW-C0 Leistungsmodul (BMS) für LUNA2000-S0 Speicher;HUA.LUNA2000-5KW-C0;Huawei;LUNA2000-5KW-C0;;;1;stk;Batteriesteuerung;;;LUNA2000-5KW-C0;Photovoltaik;;;;;;;;;;;;;5 kW
+Huawei LUNA2000-5-E0 Batteriemodul 5kWh Hochvolt LiFePO4 (S0);HUA.LUNA2000-5-E0;Huawei;LUNA2000-5-E0;;;1;stk;Batteriespeicher;;;LUNA2000-5-E0;Photovoltaik;;;;;;;;;;;;;
+Huawei LUNA2000-10KW-C1 Leistungsmodul (BMS) für LUNA2000-S1 Speicher;HUA.LUNA2000-10KW-C1;Huawei;LUNA2000-10KW-C1;;;1;stk;Batteriesteuerung;;;LUNA2000-10KW-C1;Photovoltaik;;;;;;;;;;;;;10 kW
+Huawei LUNA2000-7-E1 Batteriemodul 6.9kWh Hochvolt LiFePO4 (S1);HUA.LUNA2000-7-E1;Huawei;LUNA2000-7-E1;;;1;stk;Batteriespeicher;;;LUNA2000-7-E1;Photovoltaik;;;;;;;;;;;;;
+KOSTAL PLENTICORE G3 S 3-phasiger Hybrid-Wechselrichter 4-7kW;KOS.PLENTICORE-G3-S;KOSTAL;PLENTICORE G3 S;;;1;stk;Hybrid-Wechselrichter;;;PLENTICORE G3 S;Photovoltaik;400V AC;;;;;;;;;;4260558950424;;7 kW
+KOSTAL PLENTICORE G3 M 3-phasiger Hybrid-Wechselrichter 8.5-12.5kW;KOS.PLENTICORE-G3-M;KOSTAL;PLENTICORE G3 M;;;1;stk;Hybrid-Wechselrichter;;;PLENTICORE G3 M;Photovoltaik;400V AC;;;;;;;;;;4260558950431;;12,5 kW
+KOSTAL PLENTICORE G3 L 3-phasiger Hybrid-Wechselrichter 15-20kW;KOS.PLENTICORE-G3-L;KOSTAL;PLENTICORE G3 L;;;1;stk;Hybrid-Wechselrichter;;;PLENTICORE G3 L;Photovoltaik;400V AC;;;;;;;;;;4260558950448;;20 kW
+KOSTAL PIKO CI 30 3-phasiger Gewerbe-Wechselrichter 30kW;KOS.PIKO-CI-30;KOSTAL;PIKO CI 30;;;1;stk;Wechselrichter;;;PIKO CI 30;Photovoltaik;400V AC;;;;;;;;;;4260558950127;;30 kW
+KOSTAL PIKO CI 50 3-phasiger Gewerbe-Wechselrichter 50kW;KOS.PIKO-CI-50;KOSTAL;PIKO CI 50;;;1;stk;Wechselrichter;;;PIKO CI 50;Photovoltaik;400V AC;;;;;;;;;;4260558950110;;50 kW
+KOSTAL PIKO CI 100 3-phasiger Gewerbe-Wechselrichter 100kW;KOS.PIKO-CI-100;KOSTAL;PIKO CI 100;;;1;stk;Wechselrichter;;;PIKO CI 100;Photovoltaik;400V AC;;;;;;;;;;4260558950400;;100 kW
+my-PV AC-THOR Photovoltaik Power-Manager 3 kW stufenlos 1-phasig;MYPV.20-0100;my-PV GmbH;20-0100;;;1;stk;PV-Leistungssteller;Stufenlose PV-Überschussregelung bis 3 kW, 1-phasig;;AC-THOR;Photovoltaik;230 V AC;13 A;;;;;;;;;;;3 kW
+my-PV AC-THOR 9s Photovoltaik Power-Manager 9 kW stufenlos 3-phasig Touchdisplay;MYPV.20-0300;my-PV GmbH;20-0300;;;1;stk;PV-Leistungssteller;Stufenlose PV-Überschussregelung bis 9 kW, 3-phasig, Touchdisplay;;AC-THOR 9s;Photovoltaik;400 V AC;16 A;;;;;;;;;;;9 kW
+my-PV SOL-THOR DC Power-Manager 3,6 kW für direkten PV-Anschluss;MYPV.14-0100;my-PV GmbH;14-0100;;;1;stk;PV-Leistungssteller;DC Power-Manager 3,6 kW direkt von PV-Modulen;;SOL-THOR;Photovoltaik;230 V AC;;;;;;;;;;;;3,6 kW
+my-PV AC ELWA 2 Stufenloser PV-Heizstab 3,5 kW mit Touchdisplay WLAN/LAN;MYPV.16-0150;my-PV GmbH;16-0150;;;1;stk;PV-Heizstab;Warmwasserbereitung 0-3,5 kW stufenlos, Touchdisplay, WLAN/LAN;;AC ELWA 2;Photovoltaik;230 V AC;16 A;;;;;;;;;;;3,5 kW
+my-PV DC ELWA PV-Heizstab 2 kW Inselbetrieb direkter PV-Anschluss;MYPV.12-0100;my-PV GmbH;12-0100;;;1;stk;PV-Heizstab;Direkte Kopplung mit PV-Modulen ohne Netzanschluss, 2 kW;;DC ELWA;Photovoltaik;100-360 V DC;;;;;;;;;;;;2 kW
+my-PV HEA-THOR IoT Elektrischer Heizstab Energiemanagement für dynamische Stromtarife;MYPV.21-0900;my-PV GmbH;21-0900;;;1;stk;PV-Heizstab;IoT-Heizstab für dynamische Stromtarife;;HEA-THOR IoT;Photovoltaik;230 V AC;;;;;;;;;;;;
+my-PV WiFi Meter 3-Phasen Energiezähler inkl. 3x Klappstromwandler 75 A WLAN;MYPV.20-0107;my-PV GmbH;20-0107;;;1;stk;Energiezähler;3-Phasen PV-Überschuss-Erfassung per WLAN, 3x 75 A Wandler;;my-PV WiFi Meter;Photovoltaik;230/400 V AC;75 A;;;;;;;;;;;
+my-PV Temperatursensor für AC-THOR / AC-THOR 9s;MYPV.20-0151;my-PV GmbH;20-0151;;;1;stk;Temperatursensor;Zubehör Temperaturfühler für AC-THOR / AC-THOR 9s;;20-0151;Photovoltaik;;;;;;;;;;;;;
+my-PV Einschraubheizkörper 3 kW 1,5 Zoll für AC-THOR;MYPV.20-0500;my-PV GmbH;20-0500;;;1;stk;Heizelement;Einschraubheizkörper 3 kW, 1,5 Zoll Gewinde;;20-0500;Photovoltaik;230 V AC;;;;;;;;;;;;3 kW
+my-PV Einschraubheizkörper 9 kW 3-phasig für AC-THOR 9s;MYPV.20-0600;my-PV GmbH;20-0600;;;1;stk;Heizelement;Einschraubheizkörper 9 kW, 3-phasig;;20-0600;Photovoltaik;400 V AC;;;;;;;;;;;;9 kW
+Phoenix Contact UPS-CAP/24DC/10A/10K – Stromversorgungen, Energiespeicher;PHX.2320377;Phoenix Contact;2320377;;;1;stk;Photovoltaik-Komponente;;;UPS-CAP/24DC/10A/10K;Photovoltaik;;;;;;;;;;;4046356599047;;
+Phoenix Contact UPS-CAP/24DC/20A/20K – Stromversorgungen, Energiespeicher;PHX.2320380;Phoenix Contact;2320380;;;1;stk;Photovoltaik-Komponente;;;UPS-CAP/24DC/20A/20K;Photovoltaik;;;;;;;;;;;4046356599030;;
+Schneider Electric PRHEMS04DE – HEMSlogic Gateway, Eigenverbrauchsoptimi;SE.PRHEMS04DE;Schneider Electric;PRHEMS04DE;;;1;stk;Photovoltaik / Energiemanagement;;;PRHEMS04DE;Photovoltaik;;;;;;;;;;;3606487191308;;
+Schneider Electric EVA5GH – Schneider Electric Charge Wandhalterung;SE.EVA5GH;Schneider Electric;EVA5GH;;;1;stk;Photovoltaik / Energiemanagement;;;EVA5GH;Photovoltaik;;;;;;;;;;;3606486998465;;
+Schneider Electric BATB3KEU3 – Schneider Electric Boost Batterie Modul,;SE.BATB3KEU3;Schneider Electric;BATB3KEU3;;;1;stk;Photovoltaik / Energiemanagement;;;BATB3KEU3;Photovoltaik;;;;;;;;;;;3606486982549;;
+Schneider Electric KITDE8INVIEMHEMS1 – Prosumer KIT bestehend aus: Hybrid-Inver;SE.KITDE8INVIEMHEM;Schneider Electric;KITDE8INVIEMHEM;;;1;stk;Photovoltaik / Energiemanagement;;;KITDE8INVIEMHEMS1;Photovoltaik;;;;;;;;;;;;;
+SMA Sunny Home Manager 2.0 3-phasiger Energiemanager & Energiezähler 63A Ethernet;SMA.HM-20;SMA;HM-20;;;1;stk;Energiemanager;;;HM-20;Photovoltaik;230/400V AC;63A;;;;;;;;;0712971135390;;
+SMA Energy Meter 3-phasiger bidirektionaler Energiezähler 63A Speedwire/Ethernet;SMA.EMETER-20;SMA;EMETER-20;;;1;stk;Smart Meter;;;EMETER-20;Photovoltaik;230/400V AC;63A;;;;;;;;;0712971128484;;
+SMA Sunny Tripower Smart Energy 5.0 3-phasiger Hybrid-Wechselrichter 5kW;SMA.STP5.0-3SE-40;SMA;STP5.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP5.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420451;;5 kW
+SMA Sunny Tripower Smart Energy 6.0 3-phasiger Hybrid-Wechselrichter 6kW;SMA.STP6.0-3SE-40;SMA;STP6.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP6.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420468;;6 kW
+SMA Sunny Tripower Smart Energy 8.0 3-phasiger Hybrid-Wechselrichter 8kW;SMA.STP8.0-3SE-40;SMA;STP8.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP8.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420475;;8 kW
+SMA Sunny Tripower Smart Energy 10.0 3-phasiger Hybrid-Wechselrichter 10kW;SMA.STP10.0-3SE-40;SMA;STP10.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP10.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420482;;10 kW
+SMA Sunny Tripower X 12 3-phasiger String-Wechselrichter 12kW;SMA.STP12-50;SMA;STP 12-50;;;1;stk;Wechselrichter;;;STP 12-50;Photovoltaik;400V AC;;;;;;;;;;4262431420499;;12 kW
+SMA Sunny Tripower X 15 3-phasiger String-Wechselrichter 15kW;SMA.STP15-50;SMA;STP 15-50;;;1;stk;Wechselrichter;;;STP 15-50;Photovoltaik;400V AC;;;;;;;;;;4262431420505;;15 kW
+SMA Sunny Tripower X 20 3-phasiger String-Wechselrichter 20kW;SMA.STP20-50;SMA;STP 20-50;;;1;stk;Wechselrichter;;;STP 20-50;Photovoltaik;400V AC;;;;;;;;;;4262431420512;;20 kW
+SMA Sunny Tripower X 25 3-phasiger String-Wechselrichter 25kW;SMA.STP25-50;SMA;STP 25-50;;;1;stk;Wechselrichter;;;STP 25-50;Photovoltaik;400V AC;;;;;;;;;;4262431420529;;25 kW
+SMA Home Storage Batteriemodul 3.28kWh Hochvolt LiFePO4;SMA.HS-BM-3.28-10;SMA;HS-BM-3.28-10;;;1;stk;Batteriespeicher;;;HS-BM-3.28-10;Photovoltaik;;;;;;;;;;;4262431422523;;
+SMA Home Storage Basis- und Steuereinheit;SMA.HS-BU-10;SMA;HS-BU-10;;;1;stk;Batteriesteuerung;;;HS-BU-10;Photovoltaik;;;;;;;;;;;4262431422530;;
+Sungrow SBR096 Hochvolt-Batteriespeicher 9,6 kWh LFP (3 Module);SGR.SBR096;Sungrow;SBR096;;;1;stk;Batteriespeicher;;;SBR096;Photovoltaik;192 V DC;;;;;;;;;;;;
+Sungrow SBR128 Hochvolt-Batteriespeicher 12,8 kWh LFP (4 Module);SGR.SBR128;Sungrow;SBR128;;;1;stk;Batteriespeicher;;;SBR128;Photovoltaik;256 V DC;;;;;;;;;;;;
+Sungrow SBR160 Hochvolt-Batteriespeicher 16,0 kWh LFP (5 Module);SGR.SBR160;Sungrow;SBR160;;;1;stk;Batteriespeicher;;;SBR160;Photovoltaik;320 V DC;;;;;;;;;;;;
+Sungrow SH10RT Hybrid-Wechselrichter 10 kW 3-phasig;SGR.SH10RT;Sungrow;SH10RT;;;1;stk;Hybrid-Wechselrichter;;;SH10RT;Photovoltaik;400 V AC;;;;;;;;;;;;10 kW
+Sungrow SH6.0RT Hybrid-Wechselrichter 6 kW 3-phasig;SGR.SH6.0RT;Sungrow;SH6.0RT;;;1;stk;Hybrid-Wechselrichter;;;SH6.0RT;Photovoltaik;400 V AC;;;;;;;;;;;;6 kW
+Sungrow SH8.0RT Hybrid-Wechselrichter 8 kW 3-phasig;SGR.SH8.0RT;Sungrow;SH8.0RT;;;1;stk;Hybrid-Wechselrichter;;;SH8.0RT;Photovoltaik;400 V AC;;;;;;;;;;;;8 kW
+Weidmüller WM4 C I SET – Photovoltaik-Steckverbinder, 1500 V DC (;WM.1344960000;Weidmüller;1344960000;;;1;stk;Photovoltaik-Komponente;;;WM4 C I SET;Photovoltaik;1500 V DC;;;;;;;;;;4050118149036;;
+Weidmüller PVN DC 2I 1O 2MPP RD – Generatoranschlusskasten, PV Next, 2 MPP;WM.2778870000;Weidmüller;2778870000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP RD;Photovoltaik;;;;;;;;;;;4064675047629;;
+Weidmüller PVC DC 2I 1O 2MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000098970;Weidmüller;8000098970;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 2MPP RD;Photovoltaik;;;;;;;;;;;4099986665293;;
+Weidmüller PVC DC 2I 1O 4MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000115472;Weidmüller;8000115472;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 4MPP RD;Photovoltaik;;;;;;;;;;;4099986878853;;
+Weidmüller PVN DC 3I 3O 1MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890470000;Weidmüller;2890470000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SW;Photovoltaik;;;;;;;;;;;4064675878315;;
+Weidmüller PVN DC 3I 3O 1MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890590000;Weidmüller;2890590000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SW;Photovoltaik;;;;;;;;;;;4064675878438;;
+Weidmüller PVC DC 2I 1O 6MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000115473;Weidmüller;8000115473;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP RD;Photovoltaik;;;;;;;;;;;4099986874275;;
+Weidmüller PVN DC 3I 3O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890330000;Weidmüller;2890330000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675877974;;
+Weidmüller PVN DC 3I 3O 2MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890600000;Weidmüller;2890600000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SW;Photovoltaik;;;;;;;;;;;4064675878445;;
+Weidmüller PVN DC 2I 1O 2MPP RD – Generatoranschlusskasten, PV Next, 2 MPP;WM.2888530000;Weidmüller;2888530000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP RD;Photovoltaik;;;;;;;;;;;4064675875574;;
+Weidmüller PVN DC 2I 1O 1MPP RD – Generatoranschlusskasten, PV Next, 1 MPP;WM.2888520000;Weidmüller;2888520000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP RD;Photovoltaik;;;;;;;;;;;4064675875567;;
+Weidmüller PVN DC 3I 3O 2MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890480000;Weidmüller;2890480000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SW;Photovoltaik;;;;;;;;;;;4064675878322;;
+Weidmüller PV BSS VAPM 5P M – Photovoltaik-Steckverbinder, PUSH IN, 60;WM.2920100000;Weidmüller;2920100000;;;1;stk;Photovoltaik-Komponente;;;PV BSS VAPM 5P M;Photovoltaik;;;;;;;;;;;4099986582996;;
+Weidmüller PVC DC 2I 2O 12MPP S – Generatoranschlusskasten, PV Next, 1100;WM.8000107558;Weidmüller;8000107558;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP S;Photovoltaik;;;;;;;;;;;4099986665361;;
+Weidmüller PVC DC 2I 1O 4MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000111429;Weidmüller;8000111429;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 4MPP RD;Photovoltaik;;;;;;;;;;;4099986853614;;
+Weidmüller PVC DC 2I 2O 10MPP – Generatoranschlusskasten, PV Next, 1100;WM.8000107559;Weidmüller;8000107559;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP;Photovoltaik;;;;;;;;;;;4099986665378;;
+Weidmüller PVN DC 3I 3O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890570000;Weidmüller;2890570000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675878414;;
+Weidmüller PVN DC 3I 3O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890440000;Weidmüller;2890440000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675878285;;
+Weidmüller PVC DC 2I 1O 2MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000114374;Weidmüller;8000114374;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 2MPP RD;Photovoltaik;;;;;;;;;;;4099986766976;;
+Weidmüller PVC DC 2I 1O 6MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000115471;Weidmüller;8000115471;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP RD;Photovoltaik;;;;;;;;;;;4099986884205;;
+Weidmüller PVC DC 2I 1O 4MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000110665;Weidmüller;8000110665;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 4MPP RD;Photovoltaik;;;;;;;;;;;4099986786530;;
+Weidmüller PV BSS DL – Photovoltaik-Steckverbinder, 0 A, IP65,;WM.2920120000;Weidmüller;2920120000;;;1;stk;Photovoltaik-Komponente;;;PV BSS DL;Photovoltaik;;0 A;;;;;;;;;4099986583016;;
+Weidmüller PVC DC 2I 1O 4MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000115470;Weidmüller;8000115470;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 4MPP RD;Photovoltaik;;;;;;;;;;;4099986849969;;
+Weidmüller PVC DC 2I 1O 6MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000111430;Weidmüller;8000111430;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP RD;Photovoltaik;;;;;;;;;;;4099986875555;;
+Weidmüller PV PS VAPM 5P F – Photovoltaik-Steckverbinder, Schraubansc;WM.2920110000;Weidmüller;2920110000;;;1;stk;Photovoltaik-Komponente;;;PV PS VAPM 5P F;Photovoltaik;;;;;;;;;;;4099986583009;;
+Weidmüller PVN DC 3I 3O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890560000;Weidmüller;2890560000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675878407;;
+Weidmüller PV PS ULTA – Photovoltaik-Steckverbinder, 0 A, IP65,;WM.2920130000;Weidmüller;2920130000;;;1;stk;Photovoltaik-Komponente;;;PV PS ULTA;Photovoltaik;;0 A;;;;;;;;;4099986583023;;
+Weidmüller PVN DC 3I 3O 1MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890350000;Weidmüller;2890350000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SW;Photovoltaik;;;;;;;;;;;4064675877998;;
+Weidmüller PVN DC 3I 3O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890320000;Weidmüller;2890320000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675877967;;
+Weidmüller PVN DC 3I 3O 2MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890360000;Weidmüller;2890360000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SW;Photovoltaik;;;;;;;;;;;4064675878209;;
+Weidmüller PVC DC 2I 1O 6MPP RD – Generatoranschlusskasten, PV Next, 1100;WM.8000111274;Weidmüller;8000111274;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP RD;Photovoltaik;;;;;;;;;;;4099986883994;;
+Weidmüller PVC DC 2I 1O 10MPP S – Generatoranschlusskasten, PV Next, 1100;WM.8000106274;Weidmüller;8000106274;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 10MPP S;Photovoltaik;;;;;;;;;;;4099986665354;;
+Weidmüller PVN DC 3I 3O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890450000;Weidmüller;2890450000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675878292;;
+Weidmüller PVC DC 2I 2O 12MPP S – Generatoranschlusskasten, PV Next, 1100;WM.8000115469;Weidmüller;8000115469;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP S;Photovoltaik;;;;;;;;;;;4099986879126;;
+Weidmüller PVC DC 2I 2O 10MPP S – Generatoranschlusskasten, PV Next, 1100;WM.8000112516;Weidmüller;8000112516;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP S;Photovoltaik;;;;;;;;;;;4099986850019;;
+Weidmüller PVC AC NOTSTROMBOX T – Generatoranschlusskasten, Notstrom-Box,;WM.8000108185;Weidmüller;8000108185;;;1;stk;Photovoltaik-Komponente;;;PVC AC NOTSTROMBOX T;Photovoltaik;;;;;;;;;;;4099986665330;;
+Weidmüller PVC DC 2I 1O 6MPP S – Photovoltaik (Steckverbinde;WM.8000109092;Weidmüller;8000109092;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP S;Photovoltaik;;;;;;;;;;;4099986665323;;
+Weidmüller PVN DC 1I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2914580000;Weidmüller;2914580000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 1I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4099986542020;;
+Weidmüller SFKO WM4 C BT – Photovoltaik-Steckverbinder;WM.1530680000;Weidmüller;1530680000;;;1;stk;Photovoltaik-Komponente;;;SFKO WM4 C BT;Photovoltaik;;;;;;;;;;;4050118335279;;
+Weidmüller VSSO WM4 C – Abdeckung (Steckverbinder);WM.1254870000;Weidmüller;1254870000;;;1;stk;Photovoltaik-Komponente;;;VSSO WM4 C;Photovoltaik;;;;;;;;;;;4050118047479;;
+Weidmüller PV-STICK+ VPE200 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303470000;Weidmüller;1303470000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK+ VPE200;Photovoltaik;;;;;;;;;;;4050118102543;;
+Weidmüller BUGH WM4 C BT – Photovoltaik-Steckverbinder, 1500 V DC (;WM.1530690000;Weidmüller;1530690000;;;1;stk;Photovoltaik-Komponente;;;BUGH WM4 C BT;Photovoltaik;1500 V DC;;;;;;;;;;4050118335347;;
+Weidmüller BUGH BOX WM4 C BT – Photovoltaik-Steckverbinder, 1500 V DC (;WM.1530630000;Weidmüller;1530630000;;;1;stk;Photovoltaik-Komponente;;;BUGH BOX WM4 C BT;Photovoltaik;1500 V DC;;;;;;;;;;4050118335453;;
+Weidmüller SFGH BOX WM4 C BT – Photovoltaik-Steckverbinder, 1500 V DC (;WM.1530640000;Weidmüller;1530640000;;;1;stk;Photovoltaik-Komponente;;;SFGH BOX WM4 C BT;Photovoltaik;1500 V DC;;;;;;;;;;4050118335460;;
+Weidmüller PV-STICK- VPE200 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303510000;Weidmüller;1303510000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK- VPE200;Photovoltaik;;;;;;;;;;;4050118102390;;
+Weidmüller BUKO WM4 C BT – Kontakteinsatz (PV-Steckverbinder), VPE;WM.1530670000;Weidmüller;1530670000;;;1;stk;Photovoltaik-Komponente;;;BUKO WM4 C BT;Photovoltaik;;;;;;;;;;;4050118335477;;
+Weidmüller SFKO WM4 C RL – Photovoltaik-Steckverbinder;WM.1530780000;Weidmüller;1530780000;;;1;stk;Photovoltaik-Komponente;;;SFKO WM4 C RL;Photovoltaik;;;;;;;;;;;4050118335484;;
+Weidmüller BUKO WM4 C RL – Kontakteinsatz (PV-Steckverbinder), VPE;WM.1530770000;Weidmüller;1530770000;;;1;stk;Photovoltaik-Komponente;;;BUKO WM4 C RL;Photovoltaik;;;;;;;;;;;4050118335491;;
+Weidmüller SFGH WM4 C BT – Photovoltaik-Steckverbinder, 1500 V DC (;WM.1530700000;Weidmüller;1530700000;;;1;stk;Photovoltaik-Komponente;;;SFGH WM4 C BT;Photovoltaik;1500 V DC;;;;;;;;;;4050118335330;;
+Weidmüller PVC DC 2I 2O 10MPP R – Generatoranschlusskasten, PV Next, 10 MP;WM.8000130058;Weidmüller;8000130058;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP R;Photovoltaik;;;;;;;;;;;4099987231763;;
+Weidmüller PVC DC 2I 2O 12MPP R – Generatoranschlusskasten, PV Next, 12 MP;WM.8000130056;Weidmüller;8000130056;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP R;Photovoltaik;;;;;;;;;;;4099987231794;;
+Weidmüller PVC DC 2I 2O 10MPP R – Generatoranschlusskasten, PV Next, 10 MP;WM.8000130053;Weidmüller;8000130053;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP R;Photovoltaik;;;;;;;;;;;4099987231770;;
+Weidmüller PVC DC 2I 2O 12MPP R – Generatoranschlusskasten, PV Next, 12 MP;WM.8000130055;Weidmüller;8000130055;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP R;Photovoltaik;;;;;;;;;;;4099987125024;;
+Weidmüller PVC DC 2I 2O 10MPP R – Generatoranschlusskasten, PV Next, 10 MP;WM.8000130052;Weidmüller;8000130052;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP R;Photovoltaik;;;;;;;;;;;4099987124997;;
+Weidmüller PVN DC 2I 2O 3MPP SP – Generatoranschlusskasten, PV Next, 3 MPP;WM.2975570000;Weidmüller;2975570000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 2O 3MPP SP;Photovoltaik;;;;;;;;;;;4099986823167;;
+Weidmüller PVC DC 2I 2O 10MPP R – Generatoranschlusskasten, PV Next, 10 MP;WM.8000130051;Weidmüller;8000130051;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP R;Photovoltaik;;;;;;;;;;;4099987124980;;
+Weidmüller PVI DC 1I 1O 1MPP SP – Generatoranschlusskasten, PV Inline, 110;WM.3108220000;Weidmüller;3108220000;;;1;stk;Photovoltaik-Komponente;;;PVI DC 1I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4099987179775;;
+Weidmüller PVI DC 1I 1O 2MPP SP – Generatoranschlusskasten, PV Inline, 110;WM.3108230000;Weidmüller;3108230000;;;1;stk;Photovoltaik-Komponente;;;PVI DC 1I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4099987179782;;
+Weidmüller PVC DC 2I 2O 12MPP R – Generatoranschlusskasten, PV Next, 12 MP;WM.8000130054;Weidmüller;8000130054;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP R;Photovoltaik;;;;;;;;;;;4099987125000;;
+Weidmüller PVN DC 1I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2882160000;Weidmüller;2882160000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 1I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675675778;;
+Weidmüller PVC DC 2I 2O 12MPP R – Generatoranschlusskasten, PV Next, 12 MP;WM.8000130057;Weidmüller;8000130057;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP R;Photovoltaik;;;;;;;;;;;4099987231800;;
+Weidmüller PVN DC 2I 2O 3MPP SP – Generatoranschlusskasten, PV Next, 3 MPP;WM.2975540000;Weidmüller;2975540000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 2O 3MPP SP;Photovoltaik;;;;;;;;;;;4099986823136;;
+Weidmüller PVN DC 2I 1O 4MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2975590000;Weidmüller;2975590000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 4MPP SP;Photovoltaik;;;;;;;;;;;4099986823181;;
+Weidmüller PVN DC 3I 3O 3MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890580000;Weidmüller;2890580000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 3MPP SP;Photovoltaik;;;;;;;;;;;4064675878421;;
+Weidmüller PVN DC 3IF 3O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2925850000;Weidmüller;2925850000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 1MPP S;Photovoltaik;;;;;;;;;;;4099986642072;;
+Weidmüller PVN DC 3IF 3O 2MPP S – Generatoranschlusskasten, PV Next, 1100;WM.2925840000;Weidmüller;2925840000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 2MPP S;Photovoltaik;;;;;;;;;;;4099986642065;;
+Weidmüller PVN DC 2I 1O 3MPP SP – Generatoranschlusskasten, PV Next, 3 MPP;WM.2975520000;Weidmüller;2975520000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 3MPP SP;Photovoltaik;;;;;;;;;;;4099986823112;;
+Weidmüller PVN DC 1I 1O 2MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.3116990000;Weidmüller;3116990000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 1I 1O 2MPP SW;Photovoltaik;;;;;;;;;;;4099987237772;;
+Weidmüller PVN DC 3I 3O 3MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890490000;Weidmüller;2890490000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 3MPP SW;Photovoltaik;;;;;;;;;;;4064675878339;;
+Weidmüller PVC DC 2I 1O 6MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.3131290000;Weidmüller;3131290000;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 1O 6MPP SP;Photovoltaik;;;;;;;;;;;4099987324243;;
+Weidmüller PVN DC 3I 3O 3MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890610000;Weidmüller;2890610000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 3MPP SW;Photovoltaik;;;;;;;;;;;4064675878452;;
+Weidmüller PVN DC 2I 1O 3MPP SP – Generatoranschlusskasten, PV Next, 3 MPP;WM.2975530000;Weidmüller;2975530000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 3MPP SP;Photovoltaik;;;;;;;;;;;4099986823129;;
+Weidmüller PVN DC 3I 3O 3MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2890460000;Weidmüller;2890460000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 3MPP SP;Photovoltaik;;;;;;;;;;;4064675878308;;
+Weidmüller PVC DC 2I 2O 12MPP R – Generatoranschlusskasten, PV Next, 12 MP;WM.3149720000;Weidmüller;3149720000;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 12MPP R;Photovoltaik;;;;;;;;;;;4099987599917;;
+Weidmüller PVC DC 2I 2O 10MPP S – Generatoranschlusskasten, PV Next, 1100;WM.3165160000;Weidmüller;3165160000;;;1;stk;Photovoltaik-Komponente;;;PVC DC 2I 2O 10MPP S;Photovoltaik;;;;;;;;;;;4099987807210;;
+Weidmüller PVN DC 3I 3O 3MPP SW – Generatoranschlusskasten, PV Next, 1100;WM.2890370000;Weidmüller;2890370000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3I 3O 3MPP SW;Photovoltaik;;;;;;;;;;;4064675878216;;
+Weidmüller PV 215S0F3CXXV1O0TA1 – Generatoranschlusskasten, 1500 V, mit Si;WM.8000122737;Weidmüller;8000122737;;;1;stk;Photovoltaik-Komponente;;;PV 215S0F3CXXV1O0TA1;Photovoltaik;1500 V;;;;;;;;;;4099986854765;;
+Weidmüller PV-STICK+ VPE10 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303450000;Weidmüller;1303450000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK+ VPE10;Photovoltaik;;;;;;;;;;;4050118102468;;
+Weidmüller PV-STICK+ VPE50 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303460000;Weidmüller;1303460000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK+ VPE50;Photovoltaik;;;;;;;;;;;4050118102383;;
+Weidmüller PV-STICK- VPE10 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303490000;Weidmüller;1303490000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK- VPE10;Photovoltaik;;;;;;;;;;;4050118102529;;
+Weidmüller PV-STICK- VPE50 – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1303500000;Weidmüller;1303500000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK- VPE50;Photovoltaik;;;;;;;;;;;4050118102536;;
+Weidmüller PV-STICK SET – Photovoltaik-Steckverbinder, SNAP IN, 15;WM.1422030000;Weidmüller;1422030000;;;1;stk;Photovoltaik-Komponente;;;PV-STICK SET;Photovoltaik;;;;;;;;;;;4050118225723;;
+Weidmüller PVN DC 3IF 3O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683050000;Weidmüller;2683050000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 1MPP S;Photovoltaik;;;;;;;;;;;4050118699869;;
+Weidmüller PVN DC 3IF 3O 2MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683100000;Weidmüller;2683100000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 2MPP S;Photovoltaik;;;;;;;;;;;4050118699951;;
+Weidmüller PVN DC 3IF 3O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683030000;Weidmüller;2683030000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 1MPP S;Photovoltaik;;;;;;;;;;;4050118699852;;
+Weidmüller PVN1M6I4SXFXV1O1TXPX – Generatoranschlusskasten, PV Next, 1000;WM.2737620000;Weidmüller;2737620000;;;1;stk;Photovoltaik-Komponente;;;PVN1M6I4SXFXV1O1TXPX;Photovoltaik;;;;;;;;;;;4050118824896;;
+Weidmüller PVN DC 2I 1O 4MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2737600000;Weidmüller;2737600000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 4MPP SP;Photovoltaik;;;;;;;;;;;4050118824872;;
+Weidmüller PVN DC 3IF 3O 2MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683040000;Weidmüller;2683040000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 2MPP S;Photovoltaik;;;;;;;;;;;4050118699715;;
+Weidmüller PVN DC 3IF 3O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683070000;Weidmüller;2683070000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 1MPP S;Photovoltaik;;;;;;;;;;;4050118700053;;
+Weidmüller PVN DC 6IF 7O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2737440000;Weidmüller;2737440000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 6IF 7O 1MPP S;Photovoltaik;;;;;;;;;;;4032248395545;;
+Weidmüller PVN DC 6IF 7O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2737480000;Weidmüller;2737480000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 6IF 7O 1MPP S;Photovoltaik;;;;;;;;;;;4032248395538;;
+Weidmüller PVN DC 3IF 3O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683090000;Weidmüller;2683090000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 1MPP S;Photovoltaik;;;;;;;;;;;4050118699906;;
+Weidmüller PVN DC 6IF 7O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2737530000;Weidmüller;2737530000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 6IF 7O 1MPP S;Photovoltaik;;;;;;;;;;;4032248395552;;
+Weidmüller PVN DC 6IF 7O 1MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2737520000;Weidmüller;2737520000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 6IF 7O 1MPP S;Photovoltaik;;;;;;;;;;;4050118004595;;
+Weidmüller PVN1M6I4SXFXV1O0TXPX – Generatoranschlusskasten, PV Next, 1000;WM.2737630000;Weidmüller;2737630000;;;1;stk;Photovoltaik-Komponente;;;PVN1M6I4SXFXV1O0TXPX;Photovoltaik;;;;;;;;;;;4050118824902;;
+Weidmüller PVN DC 3IF 3O 2MPP S – Generatoranschlusskasten, PV Next, 1000;WM.2683080000;Weidmüller;2683080000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 3IF 3O 2MPP S;Photovoltaik;;;;;;;;;;;4050118699913;;
+Weidmüller PVN DC 2I 2O 4MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2737610000;Weidmüller;2737610000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 2O 4MPP SP;Photovoltaik;;;;;;;;;;;4050118824889;;
+Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2791920000;Weidmüller;2791920000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675072966;;
+Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2791940000;Weidmüller;2791940000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675072980;;
+Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2791930000;Weidmüller;2791930000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675072973;;
+Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2791950000;Weidmüller;2791950000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675072997;;
+Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866350000;Weidmüller;2866350000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604037;;
+Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866360000;Weidmüller;2866360000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604044;;
+Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866320000;Weidmüller;2866320000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604006;;
+Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866370000;Weidmüller;2866370000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604051;;
+Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866340000;Weidmüller;2866340000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604020;;
+Weidmüller PVN DC 2I 1O 2MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866330000;Weidmüller;2866330000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP SP;Photovoltaik;;;;;;;;;;;4064675604013;;
+Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866300000;Weidmüller;2866300000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675603986;;
+Weidmüller PVN DC 2I 1O 1MPP SP – Generatoranschlusskasten, PV Next, 1100;WM.2866310000;Weidmüller;2866310000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP SP;Photovoltaik;;;;;;;;;;;4064675603993;;
+Weidmüller PV 40601S2V1C0A1ES – Generatoranschlusskasten;WM.8000069105;Weidmüller;8000069105;;;1;stk;Photovoltaik-Komponente;;;PV 40601S2V1C0A1ES;Photovoltaik;;;;;;;;;;;8430243422703;;
+Weidmüller PVN DC 2I 1O 1MPP RD – Generatoranschlusskasten, PV Next, 1 MPP;WM.2778860000;Weidmüller;2778860000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP RD;Photovoltaik;;;;;;;;;;;4064675047612;;
+Weidmüller PVN DC 2I 1O 2MPP RD – Generatoranschlusskasten, PV Next, 2 MPP;WM.2778880000;Weidmüller;2778880000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 2MPP RD;Photovoltaik;;;;;;;;;;;4064675047636;;
+Weidmüller PVN DC 2I 1O 1MPP RD – Generatoranschlusskasten, PV Next, 1 MPP;WM.2778850000;Weidmüller;2778850000;;;1;stk;Photovoltaik-Komponente;;;PVN DC 2I 1O 1MPP RD;Photovoltaik;;;;;;;;;;;4064675047605;;
+Weidmüller Generatoranschlusskasten VPUM2I2SXFXV2O1TXPX10;WM.2764130000;Weidmüller;2764130000;;;1;stk;Photovoltaik-Komponente;;;Generatoranschlusskasten VPUM2I2SXFXV2O1TXPX10;Photovoltaik;;;;;;;;;;;4064675016106;;
+Weidmüller Generatoranschlusskasten VPUM2I2SXFXV1O0TXPX10;WM.2755980000;Weidmüller;2755980000;;;1;stk;Photovoltaik-Komponente;;;Generatoranschlusskasten VPUM2I2SXFXV1O0TXPX10;Photovoltaik;;;;;;;;;;;4064675003342;;
+Weidmüller Generatoranschlusskasten PVN1M3I9S0FXV1O0TXPX10;WM.2683160000;Weidmüller;2683160000;;;1;stk;Photovoltaik-Komponente;;;Generatoranschlusskasten PVN1M3I9S0FXV1O0TXPX10;Photovoltaik;;;;;;;;;;;4050118700206;;
+Weidmüller Generatoranschlusskasten PVN1M3I9S0FXV1O1TXPX10;WM.2683220000;Weidmüller;2683220000;;;1;stk;Photovoltaik-Komponente;;;Generatoranschlusskasten PVN1M3I9S0FXV1O1TXPX10;Photovoltaik;;;;;;;;;;;4050118700084;;

@@ -1,24 +1,24 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Fronius Smart Meter IP 3-phasiger Wandler-Energiezähler LAN/WLAN;FRO.4204110347;Fronius;42,0411,0347;;;1;stk;Smart Meter;;;Smart Meter IP;Photovoltaik;230/400V AC;5A;;;;;;;;;9007947561848
-Fronius Smart Meter TS 65A-3 3-phasiger Direktmess-Energiezähler 65A Modbus RTU;FRO.4204110345;Fronius;42,0411,0345;;;1;stk;Smart Meter;;;Smart Meter TS 65A-3;Photovoltaik;230/400V AC;65A;;;;;;;;;9007947551788
-Fronius Smart Meter TS 5kA-3 3-phasiger Wandler-Energiezähler bis 5000A Modbus RTU;FRO.4204110346;Fronius;42,0411,0346;;;1;stk;Smart Meter;;;Smart Meter TS 5kA-3;Photovoltaik;230/400V AC;5A;;;;;;;;;9007947404213
-Fronius Smart Meter TS 100A-1 1-phasiger Direktmess-Energiezähler 100A Modbus RTU;FRO.4204110344;Fronius;42,0411,0344;;;1;stk;Smart Meter;;;Smart Meter TS 100A-1;Photovoltaik;230V AC;100A;;;;;;;;;9007947551771
-Fronius Verto 25.0 3-phasiger PV-Wechselrichter 25kW SPD Typ 1+2;FRO.4210400;Fronius;4,210,400;;;1;stk;Wechselrichter;;;Verto 25.0;Photovoltaik;400V AC;;;;;;;;;;9007947628312
-Fronius Verto 27.0 3-phasiger PV-Wechselrichter 27kW SPD Typ 1+2;FRO.4210402;Fronius;4,210,402;;;1;stk;Wechselrichter;;;Verto 27.0;Photovoltaik;400V AC;;;;;;;;;;9007947628268
-Fronius Verto 30.0 3-phasiger PV-Wechselrichter 30kW SPD Typ 1+2;FRO.4210404;Fronius;4,210,404;;;1;stk;Wechselrichter;;;Verto 30.0;Photovoltaik;400V AC;;;;;;;;;;9007947628343
-Fronius Verto 33.3 3-phasiger PV-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210406;Fronius;4,210,406;;;1;stk;Wechselrichter;;;Verto 33.3;Photovoltaik;400V AC;;;;;;;;;;9007947628299
-Fronius Verto 15.0 Plus 3-phasiger Hybrid-Wechselrichter 15kW SPD Typ 1+2;FRO.4210450;Fronius;4,210,450;;;1;stk;Hybrid-Wechselrichter;;;Verto 15.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658425
-Fronius Verto 17.5 Plus 3-phasiger Hybrid-Wechselrichter 17,5kW SPD Typ 1+2;FRO.4210452;Fronius;4,210,452;;;1;stk;Hybrid-Wechselrichter;;;Verto 17.5 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658562
-Fronius Verto 20.0 Plus 3-phasiger Hybrid-Wechselrichter 20kW SPD Typ 1+2;FRO.4210454;Fronius;4,210,454;;;1;stk;Hybrid-Wechselrichter;;;Verto 20.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658500
-Fronius Verto 25.0 Plus 3-phasiger Hybrid-Wechselrichter 25kW SPD Typ 1+2;FRO.4210456;Fronius;4,210,456;;;1;stk;Hybrid-Wechselrichter;;;Verto 25.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658463
-Fronius Verto 30.0 Plus 3-phasiger Hybrid-Wechselrichter 30kW SPD Typ 1+2;FRO.4210458;Fronius;4,210,458;;;1;stk;Hybrid-Wechselrichter;;;Verto 30.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658524
-Fronius Verto 33.3 Plus 3-phasiger Hybrid-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210460;Fronius;4,210,460;;;1;stk;Hybrid-Wechselrichter;;;Verto 33.3 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658432
-Fronius Symo GEN24 3.0 3-phasiger PV-Wechselrichter 3kW;FRO.4210150;Fronius;4,210,150;;;1;stk;Wechselrichter;;;Symo GEN24 3.0;Photovoltaik;400V AC;;;;;;;;;;9007947330406
-Fronius Symo GEN24 4.0 3-phasiger PV-Wechselrichter 4kW;FRO.4210151;Fronius;4,210,151;;;1;stk;Wechselrichter;;;Symo GEN24 4.0;Photovoltaik;400V AC;;;;;;;;;;9007947330611
-Fronius Symo GEN24 5.0 3-phasiger PV-Wechselrichter 5kW;FRO.4210152;Fronius;4,210,152;;;1;stk;Wechselrichter;;;Symo GEN24 5.0;Photovoltaik;400V AC;;;;;;;;;;9007947330642
-Fronius Symo GEN24 6.0 Plus 3-phasiger Hybrid-Wechselrichter 6kW;FRO.4210153;Fronius;4,210,153;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 6.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330673
-Fronius Symo GEN24 7.0 Plus 3-phasiger Hybrid-Wechselrichter 7kW;FRO.4210154;Fronius;4,210,154;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 7.0 Plus;Photovoltaik;400V AC;;;;;;;;;;
-Fronius Symo GEN24 8.0 Plus 3-phasiger Hybrid-Wechselrichter 8kW;FRO.4210155;Fronius;4,210,155;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 8.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330734
-Fronius Symo GEN24 9.0 Plus 3-phasiger Hybrid-Wechselrichter 9kW;FRO.4210156;Fronius;4,210,156;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 9.0 Plus;Photovoltaik;400V AC;;;;;;;;;;
-Fronius Symo GEN24 10.0 Plus 3-phasiger Hybrid-Wechselrichter 10kW;FRO.4210157;Fronius;4,210,157;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 10.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330796
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Fronius Smart Meter IP 3-phasiger Wandler-Energiezähler LAN/WLAN;FRO.4204110347;Fronius;42,0411,0347;;;1;stk;Smart Meter;;;Smart Meter IP;Photovoltaik;230/400V AC;5A;;;;;;;;;9007947561848;;
+Fronius Smart Meter TS 65A-3 3-phasiger Direktmess-Energiezähler 65A Modbus RTU;FRO.4204110345;Fronius;42,0411,0345;;;1;stk;Smart Meter;;;Smart Meter TS 65A-3;Photovoltaik;230/400V AC;65A;;;;;;;;;9007947551788;;
+Fronius Smart Meter TS 5kA-3 3-phasiger Wandler-Energiezähler bis 5000A Modbus RTU;FRO.4204110346;Fronius;42,0411,0346;;;1;stk;Smart Meter;;;Smart Meter TS 5kA-3;Photovoltaik;230/400V AC;5A;;;;;;;;;9007947404213;;
+Fronius Smart Meter TS 100A-1 1-phasiger Direktmess-Energiezähler 100A Modbus RTU;FRO.4204110344;Fronius;42,0411,0344;;;1;stk;Smart Meter;;;Smart Meter TS 100A-1;Photovoltaik;230V AC;100A;;;;;;;;;9007947551771;;
+Fronius Verto 25.0 3-phasiger PV-Wechselrichter 25kW SPD Typ 1+2;FRO.4210400;Fronius;4,210,400;;;1;stk;Wechselrichter;;;Verto 25.0;Photovoltaik;400V AC;;;;;;;;;;9007947628312;;25 kW
+Fronius Verto 27.0 3-phasiger PV-Wechselrichter 27kW SPD Typ 1+2;FRO.4210402;Fronius;4,210,402;;;1;stk;Wechselrichter;;;Verto 27.0;Photovoltaik;400V AC;;;;;;;;;;9007947628268;;27 kW
+Fronius Verto 30.0 3-phasiger PV-Wechselrichter 30kW SPD Typ 1+2;FRO.4210404;Fronius;4,210,404;;;1;stk;Wechselrichter;;;Verto 30.0;Photovoltaik;400V AC;;;;;;;;;;9007947628343;;30 kW
+Fronius Verto 33.3 3-phasiger PV-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210406;Fronius;4,210,406;;;1;stk;Wechselrichter;;;Verto 33.3;Photovoltaik;400V AC;;;;;;;;;;9007947628299;;33,3 kW
+Fronius Verto 15.0 Plus 3-phasiger Hybrid-Wechselrichter 15kW SPD Typ 1+2;FRO.4210450;Fronius;4,210,450;;;1;stk;Hybrid-Wechselrichter;;;Verto 15.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658425;;15 kW
+Fronius Verto 17.5 Plus 3-phasiger Hybrid-Wechselrichter 17,5kW SPD Typ 1+2;FRO.4210452;Fronius;4,210,452;;;1;stk;Hybrid-Wechselrichter;;;Verto 17.5 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658562;;17,5 kW
+Fronius Verto 20.0 Plus 3-phasiger Hybrid-Wechselrichter 20kW SPD Typ 1+2;FRO.4210454;Fronius;4,210,454;;;1;stk;Hybrid-Wechselrichter;;;Verto 20.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658500;;20 kW
+Fronius Verto 25.0 Plus 3-phasiger Hybrid-Wechselrichter 25kW SPD Typ 1+2;FRO.4210456;Fronius;4,210,456;;;1;stk;Hybrid-Wechselrichter;;;Verto 25.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658463;;25 kW
+Fronius Verto 30.0 Plus 3-phasiger Hybrid-Wechselrichter 30kW SPD Typ 1+2;FRO.4210458;Fronius;4,210,458;;;1;stk;Hybrid-Wechselrichter;;;Verto 30.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658524;;30 kW
+Fronius Verto 33.3 Plus 3-phasiger Hybrid-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210460;Fronius;4,210,460;;;1;stk;Hybrid-Wechselrichter;;;Verto 33.3 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658432;;33,3 kW
+Fronius Symo GEN24 3.0 3-phasiger PV-Wechselrichter 3kW;FRO.4210150;Fronius;4,210,150;;;1;stk;Wechselrichter;;;Symo GEN24 3.0;Photovoltaik;400V AC;;;;;;;;;;9007947330406;;3 kW
+Fronius Symo GEN24 4.0 3-phasiger PV-Wechselrichter 4kW;FRO.4210151;Fronius;4,210,151;;;1;stk;Wechselrichter;;;Symo GEN24 4.0;Photovoltaik;400V AC;;;;;;;;;;9007947330611;;4 kW
+Fronius Symo GEN24 5.0 3-phasiger PV-Wechselrichter 5kW;FRO.4210152;Fronius;4,210,152;;;1;stk;Wechselrichter;;;Symo GEN24 5.0;Photovoltaik;400V AC;;;;;;;;;;9007947330642;;5 kW
+Fronius Symo GEN24 6.0 Plus 3-phasiger Hybrid-Wechselrichter 6kW;FRO.4210153;Fronius;4,210,153;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 6.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330673;;6 kW
+Fronius Symo GEN24 7.0 Plus 3-phasiger Hybrid-Wechselrichter 7kW;FRO.4210154;Fronius;4,210,154;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 7.0 Plus;Photovoltaik;400V AC;;;;;;;;;;;;7 kW
+Fronius Symo GEN24 8.0 Plus 3-phasiger Hybrid-Wechselrichter 8kW;FRO.4210155;Fronius;4,210,155;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 8.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330734;;8 kW
+Fronius Symo GEN24 9.0 Plus 3-phasiger Hybrid-Wechselrichter 9kW;FRO.4210156;Fronius;4,210,156;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 9.0 Plus;Photovoltaik;400V AC;;;;;;;;;;;;9 kW
+Fronius Symo GEN24 10.0 Plus 3-phasiger Hybrid-Wechselrichter 10kW;FRO.4210157;Fronius;4,210,157;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 10.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947330796;;10 kW

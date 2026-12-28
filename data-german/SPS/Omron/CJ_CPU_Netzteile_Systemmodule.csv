@@ -1,13 +1,13 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Omron CJ1W-ETN21 Ethernet-Modul, 100Base-TX;OMRON.CJ1W-ETN21;Omron;CJ1W-ETN21;;;1;stk;SPS Modul;;;CJ1W-ETN21;SPS;;;;;31;;;;;;
-Omron CJ1W-IC101 I/O Control Unit;OMRON.CJ1W-IC101;Omron;CJ1W-IC101;;;1;stk;SPS-Erweiterung;;;CJ1W-IC101;SPS;;;;;20;90;69,3;;;;
-Omron CJ1W-II101 I/O Interface Unit;OMRON.CJ1W-II101;Omron;CJ1W-II101;;;1;stk;SPS-Erweiterung;;;CJ1W-II101;SPS;;;;;31;90;69,3;;;;
-Omron CJ1W-PA202 Netzteil, 100-240V AC, 14W;OMRON.CJ1W-PA202;Omron;CJ1W-PA202;;;1;stk;Netzteil;;;CJ1W-PA202;SPS;100-240V AC;;;;45;90;81,6;;;;
-Omron CJ1W-PA205R Netzteil, 100-240V AC, 25W, RUN Relais-Ausgang;OMRON.CJ1W-PA205R;Omron;CJ1W-PA205R;;;1;stk;Netzteil;;;CJ1W-PA205R;SPS;100-240V AC;;;;80;90;81,6;;;;
-Omron CJ1W-PD022 Netzteil, 24V DC, 19,6W, nicht isoliert;OMRON.CJ1W-PD022;Omron;CJ1W-PD022;;;1;stk;Netzteil;;;CJ1W-PD022;SPS;24V DC;;;;27;90;81,6;;;;
-Omron CJ1W-PD025 Netzteil, 24V DC, 25W;OMRON.CJ1W-PD025;Omron;CJ1W-PD025;;;1;stk;Netzteil;;;CJ1W-PD025;SPS;24V DC;;;;60;90;81,6;;;;
-Omron CJ2M-CPU31 CPU, 2560 I/O, 5k Steps;OMRON.CJ2M-CPU31;Omron;CJ2M-CPU31;;;1;stk;SPS CPU;;;CJ2M-CPU31;SPS;;;;;62;90;84,5;;;;
-Omron CJ2M-CPU32 CPU, 2560 I/O, 10k Steps;OMRON.CJ2M-CPU32;Omron;CJ2M-CPU32;;;1;stk;SPS CPU;;;CJ2M-CPU32;SPS;;;;;62;90;84,5;;;;
-Omron CJ2M-CPU33 CPU, 2560 I/O, 20k Steps;OMRON.CJ2M-CPU33;Omron;CJ2M-CPU33;;;1;stk;SPS CPU;;;CJ2M-CPU33;SPS;;;;;62;90;84,5;;;;
-Omron CJ2M-MD212 Pulse I/O Modul, 10 DI / 6 DO, PNP, MIL-Steckverbinder;OMRON.CJ2M-MD212;Omron;CJ2M-MD212;;;1;stk;SPS E/A-Modul;;;CJ2M-MD212;SPS;;;;;20;90;83,8;;;;
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Omron CJ1W-ETN21 Ethernet-Modul, 100Base-TX;OMRON.CJ1W-ETN21;Omron;CJ1W-ETN21;;;1;stk;SPS Modul;;;CJ1W-ETN21;SPS;;;;;31;;;;;;;;
+Omron CJ1W-IC101 I/O Control Unit;OMRON.CJ1W-IC101;Omron;CJ1W-IC101;;;1;stk;SPS-Erweiterung;;;CJ1W-IC101;SPS;;;;;20;90;69,3;;;;;;
+Omron CJ1W-II101 I/O Interface Unit;OMRON.CJ1W-II101;Omron;CJ1W-II101;;;1;stk;SPS-Erweiterung;;;CJ1W-II101;SPS;;;;;31;90;69,3;;;;;;
+Omron CJ1W-PA202 Netzteil, 100-240V AC, 14W;OMRON.CJ1W-PA202;Omron;CJ1W-PA202;;;1;stk;Netzteil;;;CJ1W-PA202;SPS;100-240V AC;;;;45;90;81,6;;;;;;
+Omron CJ1W-PA205R Netzteil, 100-240V AC, 25W, RUN Relais-Ausgang;OMRON.CJ1W-PA205R;Omron;CJ1W-PA205R;;;1;stk;Netzteil;;;CJ1W-PA205R;SPS;100-240V AC;;;;80;90;81,6;;;;;;
+Omron CJ1W-PD022 Netzteil, 24V DC, 19,6W, nicht isoliert;OMRON.CJ1W-PD022;Omron;CJ1W-PD022;;;1;stk;Netzteil;;;CJ1W-PD022;SPS;24V DC;;;;27;90;81,6;;;;;;
+Omron CJ1W-PD025 Netzteil, 24V DC, 25W;OMRON.CJ1W-PD025;Omron;CJ1W-PD025;;;1;stk;Netzteil;;;CJ1W-PD025;SPS;24V DC;;;;60;90;81,6;;;;;;
+Omron CJ2M-CPU31 CPU, 2560 I/O, 5k Steps;OMRON.CJ2M-CPU31;Omron;CJ2M-CPU31;;;1;stk;SPS CPU;;;CJ2M-CPU31;SPS;;;;;62;90;84,5;;;;;;
+Omron CJ2M-CPU32 CPU, 2560 I/O, 10k Steps;OMRON.CJ2M-CPU32;Omron;CJ2M-CPU32;;;1;stk;SPS CPU;;;CJ2M-CPU32;SPS;;;;;62;90;84,5;;;;;;
+Omron CJ2M-CPU33 CPU, 2560 I/O, 20k Steps;OMRON.CJ2M-CPU33;Omron;CJ2M-CPU33;;;1;stk;SPS CPU;;;CJ2M-CPU33;SPS;;;;;62;90;84,5;;;;;;
+Omron CJ2M-MD212 Pulse I/O Modul, 10 DI / 6 DO, PNP, MIL-Steckverbinder;OMRON.CJ2M-MD212;Omron;CJ2M-MD212;;;1;stk;SPS E/A-Modul;;;CJ2M-MD212;SPS;;;;;20;90;83,8;;;;;;

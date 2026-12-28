@@ -9,7 +9,7 @@
 
 Open, modular parts and cable database in native **QElectroTech** CSV format (`;` separated, 2 header rows, including core count, DIN/VDE core colors, cable outer diameters in `Breite [mm]` / `width`, and a `GTIN` column with GTIN-8/12/13/14 check-digit validation).
 
-> **Direct download – complete database (all 163,271 items, English default):**
+> **Direct download – complete database (all 163,292 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
 > *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
@@ -328,7 +328,7 @@ Every CSV file in this repository is ready to use directly in QElectroTech (eith
 | **Intesis** | [`Intesis_all.csv`](data-english/PLC/Intesis/Intesis_all.csv) | `Intesis_BACnet_Modbus_Gateways` (7: BACnet/Modbus/M-Bus/LG AC protocol converter gateways) |
 | **LUCOM** | [`LUCOM_all.csv`](data-english/PLC/LUCOM/LUCOM_all.csv) | `Industrie_Router_ICR_LR77` (12: LR77 v2, ICR-1601/2031/2431/2734/3201/3231/4453 4G LTE/5G, SmartFlex SR304 & SmartStart SL305 industrial DIN-rail routers) |
 | **Moxa** | [`Moxa_all.csv`](data-english/PLC/Moxa/Moxa_all.csv) | `EDS_Switches` (EDS-2005/2008-EL, EDS-G2005/G2008-EL Gigabit, EDS-208A) |
-| **Omron** | [`Omron_all.csv`](data-english/PLC/Omron/Omron_all.csv) | `CJ1W_IO_Module` (CJ1W-ID232 32-channel 24 V DC digital input module) |
+| **Omron** | [`Omron_all.csv`](data-english/PLC/Omron/Omron_all.csv) | `CJ1W_IO_Module` (12: CJ1W-ID211/ID232, OD212/OD232, OC201/OC211, AD041-V1/AD04U/AD081-V1, DA041/DA08V, MAD42), `CJ_CPU_Netzteile_Systemmodule` (11: CJ2M-CPU31/32/33, MD212, CJ1W-PA202/PA205R/PD022/PD025, ETN21, IC101/II101) |
 | **Panasonic** | [`Panasonic_all.csv`](data-english/PLC/Panasonic/Panasonic_all.csv) | `FP0H_FP0R_FPXH_FP7_SPS` (17: FP0H/FP0R/FP-XH compact PLCs & FP7 modular CPUs/I/O/PSU), `GT_HMI_Bedienpanels` (5: GT02G/GT05/GT12G/GT32/GT707 touch HMI panels) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-english/PLC/Phoenix_Contact/Phoenix_Contact_all.csv) | `PLCnext_Axioline_F` (AXC F 2152/3152, AXL F BK PN, DI/DO/AI/AO/RTD), `FL_SWITCH` (FL SWITCH 1005N/1008N/1016N unmanaged & 2005/2008 managed), `SHDSL_Ethernet_Extender` (8: TC EXTENDER 2001/4001/6004, PT-IQ-1S/2S surge plugs & PSI-MODEM-SHDSL ETH/PB/SERIAL) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-english/PLC/Schneider_Electric/Schneider_Electric_all.csv) | `Modicon_M262_TM3_STB` (10 items: Modicon M262 controller `TM262L10MESE8T`, TM3 I/O `TM3DI32K`/`TM3DQ8RG`/`TM3TI4G`, STB I/O kits `STBACI1400K`/`STBACO1225K`/`STBAVO1255K`/`STBDDI3725KC`/`STBDDO3605K`/`STBDDO3705KC`) |
@@ -442,7 +442,7 @@ Please only contribute factual, publicly available technical data — **no** pro
 
 Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-Format (`;` getrennt, 2 Kopfzeilen, inkl. Adernzahl, DIN/VDE-Aderfarben, Außendurchmesser in `Breite [mm]` sowie `GTIN`-Spalte mit GTIN-8/12/13/14-Prüfziffernvalidierung).
 
-> **Direkt-Download komplette Datenbank (alle 163.271 Artikel):**
+> **Direkt-Download komplette Datenbank (alle 163.292 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
@@ -564,7 +564,7 @@ Jede CSV-Datei in diesem Repository ist direkt in QElectroTech nutzbar (entweder
 | **Intesis** | [`Intesis_all.csv`](data-german/SPS/Intesis/Intesis_all.csv) | `Intesis_BACnet_Modbus_Gateways` (7: BACnet/Modbus/M-Bus/LG-Klima Protokoll-Gateways) |
 | **LUCOM** | [`LUCOM_all.csv`](data-german/SPS/LUCOM/LUCOM_all.csv) | `Industrie_Router_ICR_LR77` (12: LR77 v2, ICR-1601/2031/2431/2734/3201/3231/4453 4G LTE/5G, SmartFlex SR304 & SmartStart SL305 Industrie-Hutschienenrouter) |
 | **Moxa** | [`Moxa_all.csv`](data-german/SPS/Moxa/Moxa_all.csv) | `EDS_Switches` (EDS-2005/2008-EL, EDS-G2005/G2008-EL Gigabit, EDS-208A) |
-| **Omron** | [`Omron_all.csv`](data-german/SPS/Omron/Omron_all.csv) | `CJ1W_IO_Module` (CJ1W-ID232 32-Kanal 24 V DC Digitaleingangsmodul) |
+| **Omron** | [`Omron_all.csv`](data-german/SPS/Omron/Omron_all.csv) | `CJ1W_IO_Module` (12: CJ1W-ID211/ID232, OD212/OD232, OC201/OC211, AD041-V1/AD04U/AD081-V1, DA041/DA08V, MAD42), `CJ_CPU_Netzteile_Systemmodule` (11: CJ2M-CPU31/32/33, MD212, CJ1W-PA202/PA205R/PD022/PD025, ETN21, IC101/II101) |
 | **Panasonic** | [`Panasonic_all.csv`](data-german/SPS/Panasonic/Panasonic_all.csv) | `FP0H_FP0R_FPXH_FP7_SPS` (17: FP0H/FP0R/FP-XH Kompakt-SPS & FP7 Modular-CPUs/E/A/Netzteil), `GT_HMI_Bedienpanels` (5: GT02G/GT05/GT12G/GT32/GT707 Touch-HMI-Bedienpanels) |
 | **Phoenix Contact** | [`Phoenix_Contact_all.csv`](data-german/SPS/Phoenix_Contact/Phoenix_Contact_all.csv) | `PLCnext_Axioline_F` (AXC F 2152/3152, AXL F BK PN, DI/DO/AI/AO/RTD), `FL_SWITCH` (FL SWITCH 1005N/1008N/1016N Unmanaged & 2005/2008 Managed), `SHDSL_Ethernet_Extender` (8: TC EXTENDER 2001/4001/6004, PT-IQ-1S/2S Schutzstecker & PSI-MODEM-SHDSL ETH/PB/SERIAL) |
 | **Schneider Electric** | [`Schneider_Electric_all.csv`](data-german/SPS/Schneider_Electric/Schneider_Electric_all.csv) | `Modicon_M262_TM3_STB` (10 Artikel: Modicon M262 Steuerung `TM262L10MESE8T`, TM3 E/A `TM3DI32K`/`TM3DQ8RG`/`TM3TI4G`, STB E/A-Kits `STBACI1400K`/`STBACO1225K`/`STBAVO1255K`/`STBDDI3725KC`/`STBDDO3605K`/`STBDDO3705KC`) |

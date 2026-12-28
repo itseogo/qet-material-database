@@ -1,9 +1,9 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Wago 792-800 – Überspannungsschutzmodul für Signaltechn;WG.792-800;Wago;792-800;;;1;stk;Schutzeinrichtung;;;792-800;Schutzeinrichtungen;;;;;;;;;;;4017332780735
-Wago 792-805 – Überspannungsschutzmodul für Signaltechn;WG.792-805;Wago;792-805;;;1;stk;Schutzeinrichtung;;;792-805;Schutzeinrichtungen;;;;;;;;;;;4017332843737
-Wago 286-890 – Bauteilmodul mit Sicherung für Feinsiche;WG.286-890;Wago;286-890;;;1;stk;Schutzeinrichtung;;;286-890;Schutzeinrichtungen;;;;;;;;;;;4045454376451
-Wago 286-891 – Bauteilmodul mit Sicherung für Feinsiche;WG.286-891;Wago;286-891;;;1;stk;Schutzeinrichtung;;;286-891;Schutzeinrichtungen;;;;;;;;;;;4045454376482
-Wago 792-804 – Überspannungsschutzmodul für Signaltechn;WG.792-804;Wago;792-804;;;1;stk;Schutzeinrichtung;;;792-804;Schutzeinrichtungen;;;;;;;;;;;4017332780773
-Wago 792-801 – Überspannungsschutzmodul für Signaltechn;WG.792-801;Wago;792-801;;;1;stk;Schutzeinrichtung;;;792-801;Schutzeinrichtungen;;;;;;;;;;;4017332780742
-Wago 792-803 – Überspannungsschutzmodul für Signaltechn;WG.792-803;Wago;792-803;;;1;stk;Schutzeinrichtung;;;792-803;Schutzeinrichtungen;;;;;;;;;;;4017332780766
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Wago 792-800 – Überspannungsschutzmodul für Signaltechn;WG.792-800;Wago;792-800;;;1;stk;Schutzeinrichtung;;;792-800;Schutzeinrichtungen;;;;;;;;;;;4017332780735;;
+Wago 792-805 – Überspannungsschutzmodul für Signaltechn;WG.792-805;Wago;792-805;;;1;stk;Schutzeinrichtung;;;792-805;Schutzeinrichtungen;;;;;;;;;;;4017332843737;;
+Wago 286-890 – Bauteilmodul mit Sicherung für Feinsiche;WG.286-890;Wago;286-890;;;1;stk;Schutzeinrichtung;;;286-890;Schutzeinrichtungen;;;;;;;;;;;4045454376451;;
+Wago 286-891 – Bauteilmodul mit Sicherung für Feinsiche;WG.286-891;Wago;286-891;;;1;stk;Schutzeinrichtung;;;286-891;Schutzeinrichtungen;;;;;;;;;;;4045454376482;;
+Wago 792-804 – Überspannungsschutzmodul für Signaltechn;WG.792-804;Wago;792-804;;;1;stk;Schutzeinrichtung;;;792-804;Schutzeinrichtungen;;;;;;;;;;;4017332780773;;
+Wago 792-801 – Überspannungsschutzmodul für Signaltechn;WG.792-801;Wago;792-801;;;1;stk;Schutzeinrichtung;;;792-801;Schutzeinrichtungen;;;;;;;;;;;4017332780742;;
+Wago 792-803 – Überspannungsschutzmodul für Signaltechn;WG.792-803;Wago;792-803;;;1;stk;Schutzeinrichtung;;;792-803;Schutzeinrichtungen;;;;;;;;;;;4017332780766;;

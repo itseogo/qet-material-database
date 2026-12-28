@@ -1,16 +1,16 @@
-Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Hager XEMA300 – battery Erweiterung flow Energiespeiche;HG.XEMA300;Hager;XEMA300;;;1;pcs;Photovoltaik-Komponente;;;XEMA300;Photovoltaics;;;;;;;;;;;3250615765529
-Hager XEMA250 – ATS Umschaltbox, Ersatzstrom for flow R3;HG.XEMA250;Hager;XEMA250;;;1;pcs;Photovoltaik-Komponente;;;XEMA250;Photovoltaics;;;;;;;;;;;3250610145234
-Hager XEMA400 – R3 battery 3kWh;HG.XEMA400;Hager;XEMA400;;;1;pcs;Photovoltaik-Komponente;;;XEMA400;Photovoltaics;;;;;;;;;;;3250610145210
-Hager XEMA310 – R3 Kabelsatz 10m;HG.XEMA310;Hager;XEMA310;;;1;pcs;Photovoltaik-Komponente;;;XEMA310;Photovoltaics;;;;;;;;;;;3250610145197
-Hager XEM4100 – flow R3 Energiespeichersystem 9 kWh;HG.XEM4100;Hager;XEM4100;;;1;pcs;Photovoltaik-Komponente;;;XEM4100;Photovoltaics;;;;;;;;;;;3250610145265
-Hager XEMA330 – R3 Kabelsatz 30m;HG.XEMA330;Hager;XEMA330;;;1;pcs;Photovoltaik-Komponente;;;XEMA330;Photovoltaics;;;;;;;;;;;3250610145203
-Hager XEM4200 – flow R3 Energiespeichersystem 12 kWh;HG.XEM4200;Hager;XEM4200;;;1;pcs;Photovoltaik-Komponente;;;XEM4200;Photovoltaics;;;;;;;;;;;3250610145272
-Hager XEM4001 – R3 Basisbatterie 6 kWh;HG.XEM4001;Hager;XEM4001;;;1;pcs;Photovoltaik-Komponente;;;XEM4001;Photovoltaics;;;;;;;;;;;3250610145241
-Hager XEM1200 – R3 Hybridwechselrichter;HG.XEM1200;Hager;XEM1200;;;1;pcs;Photovoltaik-Komponente;;;XEM1200;Photovoltaics;;;;;;;;;;;3250610145180
-Hager XEM4000 – flow R3 Energiespeichersystem 6 kWh;HG.XEM4000;Hager;XEM4000;;;1;pcs;Photovoltaik-Komponente;;;XEM4000;Photovoltaics;;;;;;;;;;;3250610145258
-Hager XEMA302 – R3 Kabelsatz vom BMS zum BMS;HG.XEMA302;Hager;XEMA302;;;1;pcs;Photovoltaik-Komponente;;;XEMA302;Photovoltaics;;;;;;;;;;;3250610054352
-Hager XEM4002 – R3 Basisbatterie Parallel 6 kWh;HG.XEM4002;Hager;XEM4002;;;1;pcs;Photovoltaik-Komponente;;;XEM4002;Photovoltaics;;;;;;;;;;;3250610054376
-Hager XEMA301 – R3 Kabelsatz vom BMS zum Inverter;HG.XEMA301;Hager;XEMA301;;;1;pcs;Photovoltaik-Komponente;;;XEMA301;Photovoltaics;;;;;;;;;;;3250610054345
-Hager XEMA120 – R3 Zubehörpaket Ersatz;HG.XEMA120;Hager;XEMA120;;;1;pcs;Photovoltaik-Komponente;;;XEMA120;Photovoltaics;;;;;;;;;;;3250610054369
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN;Coil voltage;Power rating
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Hager XEMA300 – battery Erweiterung flow Energiespeiche;HG.XEMA300;Hager;XEMA300;;;1;pcs;Photovoltaik-Komponente;;;XEMA300;Photovoltaics;;;;;;;;;;;3250615765529;;
+Hager XEMA250 – ATS Umschaltbox, Ersatzstrom for flow R3;HG.XEMA250;Hager;XEMA250;;;1;pcs;Photovoltaik-Komponente;;;XEMA250;Photovoltaics;;;;;;;;;;;3250610145234;;
+Hager XEMA400 – R3 battery 3kWh;HG.XEMA400;Hager;XEMA400;;;1;pcs;Photovoltaik-Komponente;;;XEMA400;Photovoltaics;;;;;;;;;;;3250610145210;;
+Hager XEMA310 – R3 Kabelsatz 10m;HG.XEMA310;Hager;XEMA310;;;1;pcs;Photovoltaik-Komponente;;;XEMA310;Photovoltaics;;;;;;;;;;;3250610145197;;
+Hager XEM4100 – flow R3 Energiespeichersystem 9 kWh;HG.XEM4100;Hager;XEM4100;;;1;pcs;Photovoltaik-Komponente;;;XEM4100;Photovoltaics;;;;;;;;;;;3250610145265;;
+Hager XEMA330 – R3 Kabelsatz 30m;HG.XEMA330;Hager;XEMA330;;;1;pcs;Photovoltaik-Komponente;;;XEMA330;Photovoltaics;;;;;;;;;;;3250610145203;;
+Hager XEM4200 – flow R3 Energiespeichersystem 12 kWh;HG.XEM4200;Hager;XEM4200;;;1;pcs;Photovoltaik-Komponente;;;XEM4200;Photovoltaics;;;;;;;;;;;3250610145272;;
+Hager XEM4001 – R3 Basisbatterie 6 kWh;HG.XEM4001;Hager;XEM4001;;;1;pcs;Photovoltaik-Komponente;;;XEM4001;Photovoltaics;;;;;;;;;;;3250610145241;;
+Hager XEM1200 – R3 Hybridwechselrichter;HG.XEM1200;Hager;XEM1200;;;1;pcs;Photovoltaik-Komponente;;;XEM1200;Photovoltaics;;;;;;;;;;;3250610145180;;
+Hager XEM4000 – flow R3 Energiespeichersystem 6 kWh;HG.XEM4000;Hager;XEM4000;;;1;pcs;Photovoltaik-Komponente;;;XEM4000;Photovoltaics;;;;;;;;;;;3250610145258;;
+Hager XEMA302 – R3 Kabelsatz vom BMS zum BMS;HG.XEMA302;Hager;XEMA302;;;1;pcs;Photovoltaik-Komponente;;;XEMA302;Photovoltaics;;;;;;;;;;;3250610054352;;
+Hager XEM4002 – R3 Basisbatterie Parallel 6 kWh;HG.XEM4002;Hager;XEM4002;;;1;pcs;Photovoltaik-Komponente;;;XEM4002;Photovoltaics;;;;;;;;;;;3250610054376;;
+Hager XEMA301 – R3 Kabelsatz vom BMS zum Inverter;HG.XEMA301;Hager;XEMA301;;;1;pcs;Photovoltaik-Komponente;;;XEMA301;Photovoltaics;;;;;;;;;;;3250610054345;;
+Hager XEMA120 – R3 Zubehörpaket Ersatz;HG.XEMA120;Hager;XEMA120;;;1;pcs;Photovoltaik-Komponente;;;XEMA120;Photovoltaics;;;;;;;;;;;3250610054369;;

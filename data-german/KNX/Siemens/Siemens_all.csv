@@ -1,170 +1,170 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Siemens Touch Control TC5 (5WG1205-2AB22) KNX 5-Zoll Farb-Touchpanel weiß;SIE.5WG1205-2AB22;Siemens;5WG1205-2AB22;;;1;stk;KNX-Touchpanel;5 Zoll Display 480x854 px, 120 Funktionen, 24-30 V DC;;Touch Control TC5;KNX;24-30 V DC;;;;;;;;;;4047625022280
-Siemens UP 588/13 (5WG1588-2AB13) KNX Unterputz-Farb-Touchpanel 5,7 Zoll;SIE.5WG1588-2AB13;Siemens;5WG1588-2AB13;;;1;stk;KNX-Touchpanel;5,7 Zoll Farb-Touchscreen, Szenen, Alarme, Zeitprogramme;;UP 588/13;KNX;24 V DC;;;;;;;;;;4001869426013
-Siemens UP 227/11 (5WG1227-2AB11) KNX Raumbediengerät mit LCD-Display und Touch-Tastfeldern;SIE.5WG1227-2AB11;Siemens;5WG1227-2AB11;;;1;stk;KNX-Raumbediengerät;Dot-Matrix-LCD 96x128 px, i-system;;UP 227/11;KNX;30 V DC (KNX);;;;;;;;;;4001869378596
-Siemens QMX3.P34 (S55624-H105) KNX Raumbediengerät mit Temperaturfühler und Display;SIE.S55624-H105;Siemens;S55624-H105;;;1;stk;KNX-Raumbediengerät;Temperaturfühler, hintergrundbeleuchtetes Display, Touch-Tasten;;QMX3.P34;KNX;30 V DC (KNX);;;;;;;;;;7612914090423
-Siemens QMX3.P74 (S55624-H106) KNX Raumbediengerät mit Temperatur-/Feuchte-/CO2-Sensor und Display;SIE.S55624-H106;Siemens;S55624-H106;;;1;stk;KNX-Raumbediengerät;Temperatur, Feuchte, CO2, hintergrundbeleuchtetes Display;;QMX3.P74;KNX;30 V DC (KNX);;;;;;;;;;7612914090430
-Siemens RDG200KN (S55770-T409) KNX Raumthermostat mit LCD-Display weiß;SIE.S55770-T409;Siemens;S55770-T409;;;1;stk;KNX-Raumthermostat;Fan Coil / HLK, Drehknopf, Touch-Tasten, NFC;;RDG200KN;KNX;230 V AC;;;;;;;;;;4047625007102
-Siemens RDG200KN/BK (S55770-T452) KNX Raumthermostat mit LCD-Display schwarz;SIE.S55770-T452;Siemens;S55770-T452;;;1;stk;KNX-Raumthermostat;Fan Coil / HLK, Drehknopf, Touch-Tasten, NFC;;RDG200KN/BK;KNX;230 V AC;;;;;;;;;;4047625020798
-Siemens RDF800KN (S55770-T350) KNX Unterputz-Raumthermostat mit Touchscreen weiß;SIE.S55770-T350;Siemens;S55770-T350;;;1;stk;KNX-Raumthermostat;2-/4-Rohr Fan Coil / Universal, Touchscreen;;RDF800KN;KNX;230 V AC;;;;;;;;;;7612914097842
-Siemens RDF800KN/VB (S55770-T429) KNX Unterputz-Raumthermostat mit Touchscreen schwarz;SIE.S55770-T429;Siemens;S55770-T429;;;1;stk;KNX-Raumthermostat;2-/4-Rohr Fan Coil / Universal, Touchscreen;;RDF800KN/VB;KNX;230 V AC;;;;;;;;;;4047625010614
-Siemens UP 258/21 (5WG1258-2AB21) KNX Decken-Präsenzmelder PIR;SIE.5WG1258-2AB21;Siemens;5WG1258-2AB21;;;1;stk;KNX-Präsenzmelder;Deckenmontage, PIR, Helligkeitsmessung;;UP 258/21;KNX;30 V DC (KNX);;;;;;;;;;
-Siemens UP 258E22 (5WG1258-2EB22) KNX Präsenzmelder DESK mit Konstantlichtregelung;SIE.5WG1258-2EB22;Siemens;5WG1258-2EB22;;;1;stk;KNX-Präsenzmelder;PIR, Konstantlichtregelung;;UP 258E22;KNX;30 V DC (KNX);;;;;;;;;;7612914097712
-Siemens UP 258D31 (5WG1258-2DB31) KNX Präsenzmelder WIDE mit Temperaturmessung;SIE.5WG1258-2DB31;Siemens;5WG1258-2DB31;;;1;stk;KNX-Präsenzmelder;PIR Weitbereich, Temperaturmessung;;UP 258D31;KNX;30 V DC (KNX);;;;;;;;;;4047625008031
-Siemens UP 285/12 (5WG1285-2DB12) KNX Taster 1-fach DELTA style titanweiß;SIE.5WG1285-2DB12;Siemens;5WG1285-2DB12;;;1;stk;KNX-Tastsensor;1-fach, Beschriftungsfeld, ohne Status-LED;;UP 285/12;KNX;30 V DC (KNX);;;;;;;;;;4001869438108
-Siemens UP 285/13 (5WG1285-2DB13) KNX Taster 1-fach mit Status-LED DELTA style titanweiß;SIE.5WG1285-2DB13;Siemens;5WG1285-2DB13;;;1;stk;KNX-Tastsensor;1-fach, Beschriftungsfeld, Status-LED;;UP 285/13;KNX;30 V DC (KNX);;;;;;;;;;4001869438115
-Siemens UP 287/13 (5WG1287-2DB13) KNX Taster 4-fach mit Status-LED DELTA style titanweiß;SIE.5WG1287-2DB13;Siemens;5WG1287-2DB13;;;1;stk;KNX-Tastsensor;4-fach, Beschriftungsfeld, Status-LED;;UP 287/13;KNX;30 V DC (KNX);;;;;;;;;;4001869438191
-Siemens UP 287/14 (5WG1287-2AB14) KNX Taster 4-fach mit Status-LED und Temperaturfühler DELTA style;SIE.5WG1287-2AB14;Siemens;5WG1287-2AB14;;;1;stk;KNX-Tastsensor;4-fach, Status-LED, Szenenbaustein, Raumtemperaturfühler;;UP 287/14;KNX;30 V DC (KNX);;;;;;;;;;4001869402116
-Siemens UP 117/12 (5WG1117-2AB12) KNX Busankoppler BTM Unterputz;SIE.5WG1117-2AB12;Siemens;5WG1117-2AB12;;;1;stk;KNX-Busankoppler;18 mm Einbautiefe, 10-polige BTI-Buchsenleiste;;UP 117/12;KNX;30 V DC (KNX);;;;;;;;;;
-Siemens N 140/13 (5WG1140-1AB13) KNX Linien-/Bereichskoppler REG;SIE.5WG1140-1AB13;Siemens;5WG1140-1AB13;;;1;stk;KNX-Linienkoppler;Hutschiene REG, galvanische Trennung;;N 140/13;KNX;30 V DC (KNX);;;;36;90;60;;;;4001869309705
-Siemens N 140S11 (5WG1140-1SB11) KNX Linien-/Bereichskoppler Secure REG;SIE.5WG1140-1SB11;Siemens;5WG1140-1SB11;;;1;stk;KNX-Linienkoppler;KNX Data Secure, Hutschiene REG;;N 140S11;KNX;30 V DC (KNX);;;;36;90;60;;;;4047625032265
-Siemens N 146/02 (5WG1146-1AB02) KNX IP-Router REG;SIE.5WG1146-1AB02;Siemens;5WG1146-1AB02;;;1;stk;KNX-IP-Router;Hutschiene REG, LAN/KNX Linienkoppler;;N 146/02;KNX;30 V DC (KNX);;;;36;90;60;;;;
-Siemens N 152/01 (5WG1152-1AB01) KNX IP Control Center Visualisierungsserver REG;SIE.5WG1152-1AB01;Siemens;5WG1152-1AB01;;;1;stk;KNX-Server;Web-Visualisierung, Logik, Zeitsteuerung;;N 152/01;KNX;24 V DC;;;;72;90;60;;;;7612914095947
-Siemens N 262D31 (5WG1262-1DB31) KNX Binäreingang REG 4 TE potenzialfrei;SIE.5WG1262-1DB31;Siemens;5WG1262-1DB31;;;1;stk;KNX-Binäreingang;Potenzialfreie Kontakte, Impulszählung, 4 TE;;N 262D31;KNX;30 V DC (KNX);;;;72;90;60;;;;4047625013967
-Siemens N 554D31 (5WG1554-1DB31) KNX Universaldimmer 4-fach 300 VA REG;SIE.5WG1554-1DB31;Siemens;5WG1554-1DB31;;;1;stk;KNX-Dimmaktor;4x 300 VA, Kanalbündelung bis 1000 VA;;N 554D31;KNX;230 V AC;;;;144;90;60;;;;4047625002909
-Siemens N 125/02 (5WG11251AB02) Spannungsversorgung DC 29 V, 160 mA, mit zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB02;Siemens;5WG11251AB02;;;1;stk;KNX-Spannungsversorgung;;;N 125/02;KNX;230 V AC;;;;72;90;60;;;;4001869435503
-Siemens N 125/12 (5WG11251AB12) Spannungsversorgung DC 29 V, 320 mA, mit zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB12;Siemens;5WG11251AB12;;;1;stk;KNX-Spannungsversorgung;;;N 125/12;KNX;230 V AC;;;;;;;;;;4001869435510
-Siemens N 125/13 (5WG11251AB13) KNX Spannungsversorgung, 320 mA;SIE.5WG11251AB13;Siemens;5WG11251AB13;;;1;stk;KNX-Spannungsversorgung;;;N 125/13;KNX;230 V AC;;;;54;55;90;;;;4047625028084
-Siemens N 125/23 (5WG11251AB23) KNX Spannungsversorgung, 640 mA;SIE.5WG11251AB23;Siemens;5WG11251AB23;;;1;stk;KNX-Spannungsversorgung;;;N 125/23;KNX;230 V AC;;;;54;55;90;;;;4047625028091
-Siemens RL 125/23 (5WG11254AB23) Dezentrale Spannungsversorgung, 80 mA, AC 230 V;SIE.5WG11254AB23;Siemens;5WG11254AB23;;;1;stk;KNX-Spannungsversorgung;;;RL 125/23;KNX;230 V AC;;;;48;87;36;;;;7612914097194
-Siemens N 141/03 (5WG11411AB03) KNX/DALI Gateway plus, 1 Kanal;SIE.5WG11411AB03;Siemens;5WG11411AB03;;;1;stk;KNX-DALI-Gateway;;;N 141/03;KNX;30 V DC (KNX);;;;72;;;;;;7612914101006
-Siemens N 141/31 (5WG11411AB31) KNX/DALI Gateway Twin;SIE.5WG11411AB31;Siemens;5WG11411AB31;;;1;stk;KNX-DALI-Gateway;;;N 141/31;KNX;30 V DC (KNX);;;;;;;;;;4001869471419
-Siemens UP 511S32 (5WG15112SB32) KNX Schaltaktor 1 x AC 230 V, 16 A;SIE.5WG15112SB32;Siemens;5WG15112SB32;;;1;stk;KNX-Schaltaktor;;;UP 511S32;KNX;230 V AC;16 A;;;;;;;;;4047625017545
-Siemens RL 524D23 (5WG15244DB23) KNX Sonnenschutzaktor 2 x DC 24 V, 6A;SIE.5WG15244DB23;Siemens;5WG15244DB23;;;1;stk;KNX-Jalousieaktor;;;RL 524D23;KNX;30 V DC (KNX);6 A;;;;;;;;;4047625017484
-Siemens N 525D11 (5WG15251DB11) KNX Schalt-/Dimmaktor 2 x DALI Broadcast;SIE.5WG15251DB11;Siemens;5WG15251DB11;;;1;stk;KNX-DALI-Gateway;;;N 525D11;KNX;230 V AC;;;;72;;;;;;4047625010508
-Siemens UP 525S32 (5WG15252SB32) KNX Universaldimmer, 1-fach;SIE.5WG15252SB32;Siemens;5WG15252SB32;;;1;stk;KNX-Dimmaktor;;;UP 525S32;KNX;30 V DC (KNX);;;;;;;;;;4047625017552
-Siemens RL 526D23 (5WG15264DB23) KNX Schalt-/Dimmaktor 2 x AC 230 V, 6 A, 1…10 V;SIE.5WG15264DB23;Siemens;5WG15264DB23;;;1;stk;KNX-Dimmaktor;;;RL 526D23;KNX;230 V AC;6 A;;;;;;;;;7612914108692
-Siemens N 532D31 (5WG15321DB31) Schaltaktor 4 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB31;Siemens;5WG15321DB31;;;1;stk;KNX-Schaltaktor;;;N 532D31;KNX;230 V AC;;;;72;;;;;;7612914108555
-Siemens N 532D51 (5WG15321DB51) Schaltaktor 8 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB51;Siemens;5WG15321DB51;;;1;stk;KNX-Schaltaktor;;;N 532D51;KNX;230 V AC;;;;144;;;;;;7612914108562
-Siemens N 532D61 (5WG15321DB61) Schaltaktor 12 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB61;Siemens;5WG15321DB61;;;1;stk;KNX-Schaltaktor;;;N 532D61;KNX;230 V AC;;;;;;;;;;7612914108579
-Siemens N 534D31 (5WG15341DB31) Schaltaktor 4 x AC 230 V, 16 / 20 AX, C-Last;SIE.5WG15341DB31;Siemens;5WG15341DB31;;;1;stk;KNX-Schaltaktor;;;N 534D31;KNX;230 V AC;;;;;;;;;;7612914108593
-Siemens N 534D51 (5WG15341DB51) Schaltaktor 8 x AC 230 V, 16/20 AX, C-Last;SIE.5WG15341DB51;Siemens;5WG15341DB51;;;1;stk;KNX-Schaltaktor;;;N 534D51;KNX;230 V AC;;;;;;;;;;7612914108609
-Siemens N 534D61 (5WG15341DB61) Schaltaktor 12 x AC 230 V, 16/20 AX, C-Last;SIE.5WG15341DB61;Siemens;5WG15341DB61;;;1;stk;KNX-Schaltaktor;;;N 534D61;KNX;230 V AC;;;;216;;;;;;7612914108616
-Siemens N 535D31 (5WG15351DB31) KNX Schaltaktor, 4 x AC 230 V, 16/20 AX, C-Last, Laststrom-Überwachung;SIE.5WG15351DB31;Siemens;5WG15351DB31;;;1;stk;KNX-Schaltaktor;;;N 535D31;KNX;230 V AC;;;;72;;;;;;7612914108630
-Siemens N 535D61 (5WG15351DB61) KNX Schaltaktor, 12 x AC 230 V, 16/20 AX, C-Last, Laststrom-Überwachung;SIE.5WG15351DB61;Siemens;5WG15351DB61;;;1;stk;KNX-Schaltaktor;;;N 535D61;KNX;230 V AC;;;;216;;;;;;7612914108654
-Siemens N 536D31 (5WG15361DB31) KNX Schalt-/Dimmaktor, 4 x AC 230 V, 10 AX, 1…10 V;SIE.5WG15361DB31;Siemens;5WG15361DB31;;;1;stk;KNX-Dimmaktor;;;N 536D31;KNX;230 V AC;;;;108;;;;;;7612914108678
-Siemens N 543D31 (5WG15431DB31) KNX Sonnenschutzaktor, 4 x AC 230 V, 6 A, mit Endlagenerkennung;SIE.5WG15431DB31;Siemens;5WG15431DB31;;;1;stk;KNX-Jalousieaktor;;;N 543D31;KNX;230 V AC;6 A;;;;;;;;;7612914108760
-Siemens N 545D31 (5WG15451DB31) KNX Sonnenschutzaktor, 4 x DC 24 V, 6A;SIE.5WG15451DB31;Siemens;5WG15451DB31;;;1;stk;KNX-Jalousieaktor;;;N 545D31;KNX;30 V DC (KNX);6 A;;;72;;;;;;4047625017477
-Siemens UP 562S32 (5WG15622SB32) KNX Schalt-/Sonnenschutzaktor 2 x AC 230 V, ? 16 A;SIE.5WG15622SB32;Siemens;5WG15622SB32;;;1;stk;KNX-Schalt-/Jalousieaktor;;;UP 562S32;KNX;230 V AC;16 A;;;;;;;;;4047625017569
-Siemens N 568/81 (5WG15681AB81) KNX Raumaktor 24-fach, 24 x AC 230 V, 10 A, multifunktional;SIE.5WG15681AB81;Siemens;5WG15681AB81;;;1;stk;KNX-Modul;;;N 568/81;KNX;230 V AC;10 A;;;;;;;;;4047625023638
-Siemens N 141/31 5WG1141-1AB31, KNX/DALI Gateway Twin N 141/31,;SIE.N 141/31;Siemens;N 141/31;;;1;stk;KNX-DALI-Gateway;;;N 141/31;KNX;30 V DC (KNX);;;;;;;;;;4001869471419
-Siemens N 143/01 5WG1143-1AB01, IP Gateway KNX / BACnet,;SIE.N 143/01;Siemens;N 143/01;;;1;stk;KNX-Gateway;;;N 143/01;KNX;30 V DC (KNX);;;;;;;;;;7612914097538
-Siemens N 543D31 5WG1543-1DB31, Sonnenschutzaktor 4 x, AC 230 V, 6 A, mit Endlagenerkennung;SIE.N 543D31;Siemens;N 543D31;;;1;stk;KNX-Jalousieaktor;;;N 543D31;KNX;230 V AC;6 A;;;;;;;;;7612914108760
-Siemens GAMMA N 125/22 KNX Spannungsversorgung 640mA 4TE REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;stk;KNX Spannungsversorgung;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;4001869435527
-Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2TE REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;stk;KNX IP-Schnittstelle;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;4047625006235
-Siemens GAMMA N 512/12 KNX Schaltaktor REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;stk;KNX Schaltaktor;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;;
-Siemens GAMMA N 523/02 KNX Jalousieaktor REG;SIE.5WG1523-1AB02;Siemens;5WG1523-1AB02;;;1;stk;KNX Jalousieaktor;;;N 523/02;KNX;230V AC;;;;72;90;60;;;;4001869304632
-Siemens GAMMA N 562/02 KNX Heizungsaktor REG;SIE.5WG1562-1AB02;Siemens;5WG1562-1AB02;;;1;stk;KNX Heizungsaktor;;;N 562/02;KNX;230V AC;;;;72;90;60;;;;
-Siemens QMX3.P02 – Raumbediengerät mit KNX, Fühler für Temp;SI.S55624H107;Siemens;S55624H107;;;1;stk;KNX-Gerät;;;QMX3.P02;KNX;;;;;;;;;;;7612914090447
-Siemens QMX3.P02-1BSC – Raumbediengerät mit KNX, Fühler für Temp;SI.S55624H128;Siemens;S55624H128;;;1;stk;KNX-Gerät;;;QMX3.P02-1BSC;KNX;;;;;;;;;;;4047625002695
-Siemens QMX3.P44 – Raumbediengerät mit KNX, Fühler für Temp;SI.S55624H143;Siemens;S55624H143;;;1;stk;KNX-Gerät;;;QMX3.P44;KNX;;;;;;;;;;;4047625012052
-Siemens QMX3.P40 – Raumfühler mit KNX für Temperatur und Fe;SI.S55624H116;Siemens;S55624H116;;;1;stk;KNX-Gerät;;;QMX3.P40;KNX;;;;;;;;;;;7612914109408
-Siemens QMX3.P70 – Raumfühler mit KNX für Temperatur, Feuch;SI.S55624H104;Siemens;S55624H104;;;1;stk;KNX-Gerät;;;QMX3.P70;KNX;;;;;;;;;;;7612914090416
-Siemens GLB111.9E/KN – Elektromotorischer Drehantrieb KNX ohne;SI.S55499D207;Siemens;S55499D207;;;1;stk;KNX-Gerät;;;GLB111.9E/KN;KNX;;;;;;;;;;;7612914105899
-Siemens OCT200.KNBA – KNX IoT zu BACnet IP Gateway;SI.S55812Y102;Siemens;S55812Y102;;;1;stk;KNX-Gerät;;;OCT200.KNBA;KNX;;;;;;;;;;;4047625022297
-Siemens QFA2890/WI – Funk-Raumfühler, KNX IoT/Thread, Tempera;SI.S55720S551;Siemens;S55720S551;;;1;stk;KNX-Gerät;;;QFA2890/WI;KNX;;;;;;;;;;;4047625020750
-Siemens QAA2890/WI – Funk-Raumfühler, KNX IoT/Thread, Tempera;SI.S55720S550;Siemens;S55720S550;;;1;stk;KNX-Gerät;;;QAA2890/WI;KNX;;;;;;;;;;;4047625020743
-Siemens UP 588E01 – Einbau-/Hohlwanddose;SI.5WG15888EB01;Siemens;5WG15888EB01;;;1;stk;KNX-Gerät;;;UP 588E01;KNX;;;;;;;;;;;4001869267753
-Siemens N 523/03 – Rollladenaktor, 4 x AC 230 V, 6 A;SI.5WG15231AB03;Siemens;5WG15231AB03;;;1;stk;KNX-Gerät;;;N 523/03;KNX;230 V;6 A;;;;;;;;;4001869304649
-Siemens 4AV3101-2EB00-0A – Stromversorgung 3-Ph. PN(kW) 0,36, Upri(;SI.4AV31012EB000A;Siemens;4AV31012EB000A;;;1;stk;KNX-Gerät;;;4AV3101-2EB00-0A;KNX;;;;;;;;;;;4001869930732
-Siemens 3SU1500-1AA10-1PA0 – Halter für 3 Module, Kunststoff, 1Ö, 1Ö,;SI.3SU15001AA101PA0;Siemens;3SU15001AA101PA0;;;1;stk;KNX-Gerät;;;3SU1500-1AA10-1PA0;KNX;;;;;;;;;;;4047621015248
-Siemens 3VW9727-0AA21 – Voreilender Hilfsschalter S26 2x standar;SI.3VW97270AA21;Siemens;3VW97270AA21;;;1;stk;KNX-Gerät;;;3VW9727-0AA21;KNX;;;;;;;;;;;4042949070054
-Siemens AQR2576NF – Basismodul für <CO2/>-Messung, mit KNX /;SI.S55720S207;Siemens;S55720S207;;;1;stk;KNX-Gerät;;;AQR2576NF;KNX;;;;;;;;;;;7612914088048
-Siemens S 190/01 – Überspannungsschutz, Gerätefeinschutz fü;SI.5WG11908AD01;Siemens;5WG11908AD01;;;1;stk;KNX-Gerät;;;S 190/01;KNX;;;;;;;;;;;4013364047365
-Siemens S 193/01 – Busklemme, 2-polig, 4 Steckanschlüsse, r;SI.5WG11938AB01;Siemens;5WG11938AB01;;;1;stk;KNX-Gerät;;;S 193/01;KNX;;;;;;;;;;;4001869053318
-Siemens N 263E11 – Binäreingabegerät 16 Eingänge für AC 12.;SI.5WG12631EB11;Siemens;5WG12631EB11;;;1;stk;KNX-Gerät;;;N 263E11;KNX;;;;;;;;;;;4001869317892
-Siemens GDB111.9E/KN – Elektromotorischer Drehantrieb KNX ohne;SI.S55499D203;Siemens;S55499D203;;;1;stk;KNX-Gerät;;;GDB111.9E/KN;KNX;;;;;;;;;;;7612914105851
-Siemens N 262E11 – Binäreingabegerät 16 Eingänge für potent;SI.5WG12621EB11;Siemens;5WG12621EB11;;;1;stk;KNX-Gerät;;;N 262E11;KNX;;;;;;;;;;;4001869317854
-Siemens N 264E11 – Binäreingabegerät 8 Eingänge für AC/DC 1;SI.5WG12641EB11;Siemens;5WG12641EB11;;;1;stk;KNX-Gerät;;;N 264E11;KNX;;;;;;;;;;;4001869317939
-Siemens AP 254/02 – Kombisensor, Helligkeitsmessung, Tempera;SI.5WG12543EY02;Siemens;5WG12543EY02;;;1;stk;KNX-Gerät;;;AP 254/02;KNX;;;;;;;;;;;4001869384726
-Siemens N 512/21 – Schaltaktor Erweiterungsmodul, 3 x AC 23;SI.5WG15121AB21;Siemens;5WG15121AB21;;;1;stk;KNX-Gerät;;;N 512/21;KNX;;;;;;;;;;;4001869378671
-Siemens N 512/11 – Schaltaktor, Hauptmodul, 3 x AC 230/400;SI.5WG15121AB11;Siemens;5WG15121AB11;;;1;stk;KNX-Gerät;;;N 512/11;KNX;;;;;;;;;;;4001869378664
-Siemens 5WG1567-1AB22 – Schaltaktor 16 x AC 230 V, 10 A;SI.5WG15671AB22;Siemens;5WG15671AB22;;;1;stk;KNX-Gerät;;;5WG1567-1AB22;KNX;230 V;10 A;;;;;;;;;4001869395975
-Siemens N 501/01 – Kombi-Jalousieaktor 4 x AC 230 V, 6 A, 8;SI.5WG15011AB01;Siemens;5WG15011AB01;;;1;stk;KNX-Gerät;;;N 501/01;KNX;230 V;6 A;;;;;;;;;4001869377551
-Siemens UP 220/21 – Tasterschnittstelle 2 x potentialfreier;SI.5WG1220-2AB21;Siemens;5WG1220-2AB21;;;1;stk;KNX-Gerät;;;UP 220/21;KNX;;;;;;;;;;;4001869402291
-Siemens N 562/11 – Schaltaktor, Hauptmodul, 3 x AC 230/400;SI.5WG15621AB11;Siemens;5WG15621AB11;;;1;stk;KNX-Gerät;;;N 562/11;KNX;;;;;;;;;;;4001869395944
-Siemens N 513/11 – Schaltaktor, Hauptmodul, 3 x AC 230/400;SI.5WG15131AB11;Siemens;5WG15131AB11;;;1;stk;KNX-Gerät;;;N 513/11;KNX;;;;;;;;;;;4001869422985
-Siemens N 562/21 – Schaltaktor Erweiterungsmodul, 3 x AC 23;SI.5WG15621AB21;Siemens;5WG15621AB21;;;1;stk;KNX-Gerät;;;N 562/21;KNX;;;;;;;;;;;4001869395951
-Siemens N 513/21 – Schaltaktor Erweiterungsmodul, 3 x AC 23;SI.5WG15131AB21;Siemens;5WG15131AB21;;;1;stk;KNX-Gerät;;;N 513/21;KNX;;;;;;;;;;;4001869422992
-Siemens S 588/14 – Designrahmen für Touch-Panel UP 588/..3,;SI.5WG15888AB14;Siemens;5WG15888AB14;;;1;stk;KNX-Gerät;;;S 588/14;KNX;;;;;;;;;;;4001869426051
-Siemens S 588/12 – Designrahmen für Touch-Panel UP 588/..3,;SI.5WG15888AB12;Siemens;5WG15888AB12;;;1;stk;KNX-Gerät;;;S 588/12;KNX;;;;;;;;;;;4001869426037
-Siemens S 588/13 – Designrahmen für Touch-Panel UP 588/..3,;SI.5WG15888AB13;Siemens;5WG15888AB13;;;1;stk;KNX-Gerät;;;S 588/13;KNX;;;;;;;;;;;4001869426044
-Siemens N 502/02 – Kombi-Schaltaktor 8 x AC 230 V, 16 A, 8;SI.5WG15021AB02;Siemens;5WG15021AB02;;;1;stk;KNX-Gerät;;;N 502/02;KNX;230 V;16 A;;;;;;;;;4001869421339
-Siemens UP 588/23 – Touch Panel, AC/DC 24 V;SI.5WG15882AB23;Siemens;5WG15882AB23;;;1;stk;KNX-Gerät;;;UP 588/23;KNX;24 V;;;;;;;;;;4001869426020
-Siemens S 588/15 – Designrahmen für Touch-Panel UP 588/..3,;SI.5WG15888AB15;Siemens;5WG15888AB15;;;1;stk;KNX-Gerät;;;S 588/15;KNX;;;;;;;;;;;4001869426068
-Siemens AP 258E01 – Aufputzgehäuse;SI.5WG12587EB01;Siemens;5WG12587EB01;;;1;stk;KNX-Gerät;;;AP 258E01;KNX;;;;;;;;;;;4001869429472
-Siemens S 255/11 – IR-Fernbedienung;SI.5WG12557AB11;Siemens;5WG12557AB11;;;1;stk;KNX-Gerät;;;S 255/11;KNX;;;;;;;;;;;4001869402345
-Siemens AP 118/01 – Automationsmodulbox;SI.5WG11184AB01;Siemens;5WG11184AB01;;;1;stk;KNX-Gerät;;;AP 118/01;KNX;;;;;;;;;;;4001869436272
-Siemens RL 260/23 – Binäreingang 4 x AC/DC 12 V...230 V;SI.5WG12604AB23;Siemens;5WG12604AB23;;;1;stk;KNX-Gerät;;;RL 260/23;KNX;12 V;;;;;;;;;;4001869436340
-Siemens RS 510/23 – Binärausgabegerät, 2 x AC 230 V, 10 A (o;SI.5WG15102AB23;Siemens;5WG15102AB23;;;1;stk;KNX-Gerät;;;RS 510/23;KNX;230 V;10 A;;;;;;;;;4001869436357
-Siemens RL 512/23 – Schaltaktor 1 x AC 230 V, 16 AX, C-Last;SI.5WG15124AB23;Siemens;5WG15124AB23;;;1;stk;KNX-Gerät;;;RL 512/23;KNX;230 V;;;;;;;;;;4001869436364
-Siemens RS 520/23 – Jalousieaktor RS, 1 x AC 230 V, 6 A;SI.5WG15202AB23;Siemens;5WG15202AB23;;;1;stk;KNX-Gerät;;;RS 520/23;KNX;230 V;6 A;;;;;;;;;4001869436371
-Siemens RL 521/23 – Jalousieaktor, 2 x AC 230 V, 6 A;SI.5WG15214AB23;Siemens;5WG15214AB23;;;1;stk;KNX-Gerät;;;RL 521/23;KNX;230 V;6 A;;;;;;;;;4001869436388
-Siemens RS 525/23 – Universaldimmer 1 x AC 230 V, 10...250 V;SI.5WG15252AB23;Siemens;5WG15252AB23;;;1;stk;KNX-Gerät;;;RS 525/23;KNX;230 V;;;;;;;;;;4001869436395
-Siemens AP 641/01 – Raumautomationsbox;SI.5WG16413AB01;Siemens;5WG16413AB01;;;1;stk;KNX-Gerät;;;AP 641/01;KNX;;;;;;;;;;;4001869436401
-Siemens UP 237K11 – Raumtemperaturregler, titanweiß;SI.5WG12372KB11;Siemens;5WG12372KB11;;;1;stk;KNX-Gerät;;;UP 237K11;KNX;;;;;;;;;;;4001869415758
-Siemens UP 286/13 – Taster 2-fach mit Status-LED, titanweiß,;SI.5WG12862DB13;Siemens;5WG12862DB13;;;1;stk;KNX-Gerät;;;UP 286/13;KNX;;;;;;;;;;;4001869438153
-Siemens UP 525/03 – Universaldimmer 1 x AC 230 V, 10...250 V;SI.5WG15252AB03;Siemens;5WG15252AB03;;;1;stk;KNX-Gerät;;;UP 525/03;KNX;230 V;;;;;;;;;;4001869436302
-Siemens UP 220D31 – Tasterschnittstelle 4 x potentialfreier;SI.5WG12202DB31;Siemens;5WG12202DB31;;;1;stk;KNX-Gerät;;;UP 220D31;KNX;;;;;;;;;;;4001869438276
-Siemens UP 221/13 – Taster 1-fach mit Status-LED, titanweiß,;SI.5WG12212DB13;Siemens;5WG12212DB13;;;1;stk;KNX-Gerät;;;UP 221/13;KNX;;;;;;;;;;;4001869437958
-Siemens UP 222/12 – Taster 2-fach ohne Status-LED, titanweiß;SI.5WG12222DB12;Siemens;5WG12222DB12;;;1;stk;KNX-Gerät;;;UP 222/12;KNX;;;;;;;;;;;4001869437989
-Siemens UP 222/13 – Taster 2-fach mit Status-LED, titanweiß,;SI.5WG12222DB13;Siemens;5WG12222DB13;;;1;stk;KNX-Gerät;;;UP 222/13;KNX;;;;;;;;;;;4001869437996
-Siemens UP 223/14 – Taster, 3-fach mit Status-LED, mit Szene;SI.5WG12232AB14;Siemens;5WG12232AB14;;;1;stk;KNX-Gerät;;;UP 223/14;KNX;;;;;;;;;;;4001869401539
-Siemens UP 223/12 – Taster 3-fach ohne Status-LED, titanweiß;SI.5WG12232DB12;Siemens;5WG12232DB12;;;1;stk;KNX-Gerät;;;UP 223/12;KNX;;;;;;;;;;;4001869438023
-Siemens UP 223/13 – Taster 3-fach mit Status-LED, titanweiß;SI.5WG12232DB13;Siemens;5WG12232DB13;;;1;stk;KNX-Gerät;;;UP 223/13;KNX;;;;;;;;;;;4001869438030
-Siemens UP 510/03 – Binärausgabegerät 2 x AC 230 V, 10 A, mi;SI.5WG15102AB03;Siemens;5WG15102AB03;;;1;stk;KNX-Gerät;;;UP 510/03;KNX;230 V;10 A;;;;;;;;;4001869436289
-Siemens UP 510/13 – Binärausgabegerät 2 x AC 230 V, 10 A;SI.5WG15102AB13;Siemens;5WG15102AB13;;;1;stk;KNX-Gerät;;;UP 510/13;KNX;230 V;10 A;;;;;;;;;4001869436319
-Siemens UP 525/13 – Universaldimmer 1 x AC 230 V, 10...250 V;SI.5WG15252AB13;Siemens;5WG15252AB13;;;1;stk;KNX-Gerät;;;UP 525/13;KNX;230 V;;;;;;;;;;4001869436333
-Siemens 5WG1143-1AB01 – IP Gateway KNX/BACnet;SI.5WG11431AB01;Siemens;5WG11431AB01;;;1;stk;KNX-Gerät;;;5WG1143-1AB01;KNX;;;;;;;;;;;7612914097538
-Siemens UP 520/13 – Jalousieaktor UP, 1 x AC 230 V, 6 A;SI.5WG15202AB13;Siemens;5WG15202AB13;;;1;stk;KNX-Gerät;;;UP 520/13;KNX;230 V;6 A;;;;;;;;;4001869436326
-Siemens 5WG1141-1AB21 – KNX/DALI Gateway Twin plus, 2 Kanäle;SI.5WG11411AB21;Siemens;5WG11411AB21;;;1;stk;KNX-Gerät;;;5WG1141-1AB21;KNX;;;;;;;;;;;4001869471426
-Siemens OCI702 – USB - KNX Serviceinterface;SI.S55800Y101;Siemens;S55800Y101;;;1;stk;KNX-Gerät;;;OCI702;KNX;;;;;;;;;;;7612914100214
-Siemens QMX3.P37 – Raumbediengerät mit KNX, Fühler für Temp;SI.S55624H108;Siemens;S55624H108;;;1;stk;KNX-Gerät;;;QMX3.P37;KNX;;;;;;;;;;;7612914090454
-Siemens 5WG1258-2DB12 – Präsenzmelder mit Helligkeitssensor;SI.5WG1258-2DB12;Siemens;5WG1258-2DB12;;;1;stk;KNX-Gerät;;;5WG1258-2DB12;KNX;;;;;;;;;;;7612914097705
-Siemens UP 255D21 – Helligkeitssensor mit Konstantlichtregel;SI.5WG12552DB21;Siemens;5WG12552DB21;;;1;stk;KNX-Gerät;;;UP 255D21;KNX;;;;;;;;;;;7612914097729
-Siemens N 528D01 – Universaldimmer, 2 x 300 VA, AC 230 V;SI.5WG15281DB01;Siemens;5WG15281DB01;;;1;stk;KNX-Gerät;;;N 528D01;KNX;230 V;;;;;;;;;;7612914104809
-Siemens N 148/12 – USB Interface;SI.5WG11481AB12;Siemens;5WG11481AB12;;;1;stk;KNX-Gerät;;;N 148/12;KNX;;;;;;;;;;;7612914099204
-Siemens RL 513D23 – Binärausgabegerät (Relais) 3 x 6 A, AC 2;SI.5WG15134DB23;Siemens;5WG15134DB23;;;1;stk;KNX-Gerät;;;RL 513D23;KNX;;6 A;;;;;;;;;7612914097224
-Siemens 5WG1530-1DB61 – Schaltaktor 12 x AC 230 V, 6 AX, C-Last;SI.5WG15301DB61;Siemens;5WG15301DB61;;;1;stk;KNX-Gerät;;;5WG1530-1DB61;KNX;230 V;;;;;;;;;;7612914108531
-Siemens S 281U12 – Rahmen 68-4x4, titanweiß (ähnlich RAL 90;SI.5WG12818UB12;Siemens;5WG12818UB12;;;1;stk;KNX-Gerät;;;S 281U12;KNX;;;;;;;;;;;7612914096951
-Siemens 5WG1543-1DB51 – Sonnenschutzaktor 8 x AC 230 V, 6 A, mit;SI.5WG15431DB51;Siemens;5WG15431DB51;;;1;stk;KNX-Gerät;;;5WG1543-1DB51;KNX;230 V;6 A;;;;;;;;;7612914108777
-Siemens QMX3.P30 – Raumfühler mit KNX für Temperatur, weiss;SI.S55624H103;Siemens;S55624H103;;;1;stk;KNX-Gerät;;;QMX3.P30;KNX;;;;;;;;;;;7612914090409
-Siemens 5WG1146-1AB03 – IP-Router Secure;SI.5WG11461AB03;Siemens;5WG11461AB03;;;1;stk;KNX-Gerät;;;5WG1146-1AB03;KNX;;;;;;;;;;;4001869378558
-Siemens UP 258D41 – KNX Präsenzmelder WIDE pro mit Temperatu;SI.5WG12582DB41;Siemens;5WG12582DB41;;;1;stk;KNX-Gerät;;;UP 258D41;KNX;;;;;;;;;;;4047625008024
-Siemens UP 258D61 – KNX Präsenzmelder WIDE DualTech mit Temp;SI.5WG12582DB61;Siemens;5WG12582DB61;;;1;stk;KNX-Gerät;;;UP 258D61;KNX;;;;;;;;;;;4047625008055
-Siemens UP 258D51 – KNX Präsenzmelder WIDE multi mit Tempera;SI.5WG12582DB51;Siemens;5WG12582DB51;;;1;stk;KNX-Gerät;;;UP 258D51;KNX;;;;;;;;;;;4047625008048
-Siemens N 536D51 – Schalt-/Dimmaktor 8 x AC 230 V,10 AX, 1;SI.5WG15361DB51;Siemens;5WG15361DB51;;;1;stk;KNX-Gerät;;;N 536D51;KNX;230 V;;;;;;;;;;7612914108685
-Siemens N 535D51 – Schaltaktor 8 x AC 230 V, 16/20 AX, C-La;SI.5WG15351DB51;Siemens;5WG15351DB51;;;1;stk;KNX-Gerät;;;N 535D51;KNX;230 V;;;;;;;;;;7612914108647
-Siemens QMX3.P37-1BSC – Raumbediengerät mit KNX, Fühler für Temp;SI.S55624H129;Siemens;S55624H129;;;1;stk;KNX-Gerät;;;QMX3.P37-1BSC;KNX;;;;;;;;;;;4047625002701
-Siemens AP 258E11 – AP 258E11 Aufputzgehäuse Typ B (weiß);SI.5WG12587EB11;Siemens;5WG12587EB11;;;1;stk;KNX-Gerät;;;AP 258E11;KNX;;;;;;;;;;;4047625008062
-Siemens N 262D51 – KNX Binäreingang, 8 x potentialfrei;SI.5WG12621DB51;Siemens;5WG12621DB51;;;1;stk;KNX-Gerät;;;N 262D51;KNX;;;;;;;;;;;4047625013936
-Siemens N 263D51 – KNX Binäreingang, 8 x AC/DC 10 230 V;SI.5WG12631DB51;Siemens;5WG12631DB51;;;1;stk;KNX-Gerät;;;N 263D51;KNX;230 V;;;;;;;;;;4047625013950
-Siemens N 263D31 – KNX Binäreingang, 4 x AC/DC 10 230 V;SI.5WG12631DB31;Siemens;5WG12631DB31;;;1;stk;KNX-Gerät;;;N 263D31;KNX;230 V;;;;;;;;;;4047625013943
-Siemens UP 205/12 – KNX Touch Control TC5, 5 Touch Panel, we;SI.5WG12052AB12;Siemens;5WG12052AB12;;;1;stk;KNX-Gerät;;;UP 205/12;KNX;;;;;;;;;;;4047625022242
-Siemens 5WG1530-1DB31 – Schaltaktor 4 x AC 230 V, 6 AX, C-Last;SI.5WG15301DB31;Siemens;5WG15301DB31;;;1;stk;KNX-Gerät;;;5WG1530-1DB31;KNX;230 V;;;;;;;;;;7612914108517
-Siemens 5WG1530-1DB51 – Schaltaktor 8 x AC 230 V, 6 AX, C-Last;SI.5WG15301DB51;Siemens;5WG15301DB51;;;1;stk;KNX-Gerät;;;5WG1530-1DB51;KNX;230 V;;;;;;;;;;7612914108524
-Siemens M 592/01 – Montagegehäuse;SI.5WG15928AB01;Siemens;5WG15928AB01;;;1;stk;KNX-Gerät;;;M 592/01;KNX;;;;;;;;;;;4047625017576
-Siemens S 258/12 – S 258/12 Montageplatte (weiß);SI.5WG12588AB12;Siemens;5WG12588AB12;;;1;stk;KNX-Gerät;;;S 258/12;KNX;;;;;;;;;;;4047625008079
-Siemens UP 520/03 – Jalousieaktor, 1 x AC 230 V, 6 A, mit Hä;SI.5WG15202AB03;Siemens;5WG15202AB03;;;1;stk;KNX-Gerät;;;UP 520/03;KNX;230 V;6 A;;;;;;;;;4001869436296
-Siemens RDF870KN – Unterputz KNX PM2.5 & CO & Lüftungsregel;SI.S55770T407;Siemens;S55770T407;;;1;stk;KNX-Gerät;;;RDF870KN;KNX;;;;;;;;;;;4047625006211
-Siemens RDF600KN/VB – KNX Unterputz-Raumthermostat für 2-/4-Ro;SI.S55770T430;Siemens;S55770T430;;;1;stk;KNX-Gerät;;;RDF600KN/VB;KNX;;;;;;;;;;;4047625010607
-Siemens RDG260KN – Raumthermostat mit KNX-Kommunikation. Mo;SI.S55770T412;Siemens;S55770T412;;;1;stk;KNX-Gerät;;;RDG260KN;KNX;;;;;;;;;;;4047625007133
-Siemens RDG260KN/BK – Raumthermostat, schwarz, mit KNX-Kommuni;SI.S55770T453;Siemens;S55770T453;;;1;stk;KNX-Gerät;;;RDG260KN/BK;KNX;;;;;;;;;;;4047625020804
-Siemens N 605D41 – Thermoantriebaktor, 6 x AC 24 230 V, mit;SI.5WG16051DB41;Siemens;5WG16051DB41;;;1;stk;KNX-Gerät;;;N 605D41;KNX;230 V;;;;;;;;;;4047625017279
-Siemens UP 251/12 – KNX Bewegungsmelder WALL schwarz;SI.5WG12512AB12;Siemens;5WG12512AB12;;;1;stk;KNX-Gerät;;;UP 251/12;KNX;;;;;;;;;;;4047625027520
-Siemens RS 510K23 – Thermoantriebaktor, schaltend, 2 x AC 24;SI.5WG15102KB23;Siemens;5WG15102KB23;;;1;stk;KNX-Gerät;;;RS 510K23;KNX;;;;;;;;;;;7612914104403
-Siemens RL 605D23 – KNX Thermoantriebaktor, 2 x AC 24 230 V,;SI.5WG16054DB23;Siemens;5WG16054DB23;;;1;stk;KNX-Gerät;;;RL 605D23;KNX;230 V;;;;;;;;;;4047625017286
-Siemens UP 258D33 – KNX Präsenzmelder WIDE schwarz mit Tempe;SI.5WG12582DB33;Siemens;5WG12582DB33;;;1;stk;KNX-Gerät;;;UP 258D33;KNX;;;;;;;;;;;4047625027513
-Siemens UP 286/12 – Taster 2-fach ohne Status-LED, titanweiß;SI.5WG12862DB12;Siemens;5WG12862DB12;;;1;stk;KNX-Gerät;;;UP 286/12;KNX;;;;;;;;;;;4001869438146
-Siemens UP 287/12 – Taster 4-fach ohne Status-LED, titanweiß;SI.5WG12872DB12;Siemens;5WG12872DB12;;;1;stk;KNX-Gerät;;;UP 287/12;KNX;;;;;;;;;;;4001869438184
-Siemens UP 221/12 – Taster 1-fach ohne Status-LED, titanweiß;SI.5WG12212DB12;Siemens;5WG12212DB12;;;1;stk;KNX-Gerät;;;UP 221/12;KNX;;;;;;;;;;;4001869437941
-Siemens QAW740 – Raumgerät mit KNX Bus;SI.BPZ:QAW740;Siemens;BPZ:QAW740;;;1;stk;KNX-Gerät;;;QAW740;KNX;;;;;;;;;;;7612914016300
-Siemens M 590/01 – RL-Hutschienengehäuse;SI.5WG15908AB01;Siemens;5WG15908AB01;;;1;stk;KNX-Gerät;;;M 590/01;KNX;;;;;;;;;;;4047625025342
-Siemens UP 204S22 – KNX Touch Control TC4, 4 Touch Panel, sc;SI.5WG12042SB22;Siemens;5WG12042SB22;;;1;stk;KNX-Gerät;;;UP 204S22;KNX;;;;;;;;;;;4047625031497
-Siemens UP 204S12 – KNX Touch Control TC4, 4 Touch Panel, we;SI.5WG12042SB12;Siemens;5WG12042SB12;;;1;stk;KNX-Gerät;;;UP 204S12;KNX;;;;;;;;;;;4047625031480
-Siemens QMX6.P74 – Raumbediengerät, KNX, Temperatur, relati;SI.S55720S609;Siemens;S55720S609;;;1;stk;KNX-Gerät;;;QMX6.P74;KNX;;;;;;;;;;;4047625030087
-Siemens QMX6.P34 – Raumbediengerät, KNX, Temperatur, weiss;SI.S55720S607;Siemens;S55720S607;;;1;stk;KNX-Gerät;;;QMX6.P34;KNX;;;;;;;;;;;4047625030063
-Siemens N 141/32 – KNX/DALI Gateway Twin - DALI?2 Multi?Mas;SI.5WG11411AB32;Siemens;5WG11411AB32;;;1;stk;KNX-Gerät;;;N 141/32;KNX;;;;;;;;;;;4047625028732
-Siemens QMX6.P30 – Raumfühler, KNX, Temperatur, weiss;SI.S55720S604;Siemens;S55720S604;;;1;stk;KNX-Gerät;;;QMX6.P30;KNX;;;;;;;;;;;4047625030032
-Siemens N 141/14 – KNX/DALI Gateway - DALI?2 Multi?Master?C;SI.5WG11411AB14;Siemens;5WG11411AB14;;;1;stk;KNX-Gerät;;;N 141/14;KNX;;;;;;;;;;;4047625028725
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Siemens Touch Control TC5 (5WG1205-2AB22) KNX 5-Zoll Farb-Touchpanel weiß;SIE.5WG1205-2AB22;Siemens;5WG1205-2AB22;;;1;stk;KNX-Touchpanel;5 Zoll Display 480x854 px, 120 Funktionen, 24-30 V DC;;Touch Control TC5;KNX;24-30 V DC;;;;;;;;;;4047625022280;;
+Siemens UP 588/13 (5WG1588-2AB13) KNX Unterputz-Farb-Touchpanel 5,7 Zoll;SIE.5WG1588-2AB13;Siemens;5WG1588-2AB13;;;1;stk;KNX-Touchpanel;5,7 Zoll Farb-Touchscreen, Szenen, Alarme, Zeitprogramme;;UP 588/13;KNX;24 V DC;;;;;;;;;;4001869426013;;
+Siemens UP 227/11 (5WG1227-2AB11) KNX Raumbediengerät mit LCD-Display und Touch-Tastfeldern;SIE.5WG1227-2AB11;Siemens;5WG1227-2AB11;;;1;stk;KNX-Raumbediengerät;Dot-Matrix-LCD 96x128 px, i-system;;UP 227/11;KNX;30 V DC (KNX);;;;;;;;;;4001869378596;;
+Siemens QMX3.P34 (S55624-H105) KNX Raumbediengerät mit Temperaturfühler und Display;SIE.S55624-H105;Siemens;S55624-H105;;;1;stk;KNX-Raumbediengerät;Temperaturfühler, hintergrundbeleuchtetes Display, Touch-Tasten;;QMX3.P34;KNX;30 V DC (KNX);;;;;;;;;;7612914090423;;
+Siemens QMX3.P74 (S55624-H106) KNX Raumbediengerät mit Temperatur-/Feuchte-/CO2-Sensor und Display;SIE.S55624-H106;Siemens;S55624-H106;;;1;stk;KNX-Raumbediengerät;Temperatur, Feuchte, CO2, hintergrundbeleuchtetes Display;;QMX3.P74;KNX;30 V DC (KNX);;;;;;;;;;7612914090430;;
+Siemens RDG200KN (S55770-T409) KNX Raumthermostat mit LCD-Display weiß;SIE.S55770-T409;Siemens;S55770-T409;;;1;stk;KNX-Raumthermostat;Fan Coil / HLK, Drehknopf, Touch-Tasten, NFC;;RDG200KN;KNX;230 V AC;;;;;;;;;;4047625007102;;
+Siemens RDG200KN/BK (S55770-T452) KNX Raumthermostat mit LCD-Display schwarz;SIE.S55770-T452;Siemens;S55770-T452;;;1;stk;KNX-Raumthermostat;Fan Coil / HLK, Drehknopf, Touch-Tasten, NFC;;RDG200KN/BK;KNX;230 V AC;;;;;;;;;;4047625020798;;
+Siemens RDF800KN (S55770-T350) KNX Unterputz-Raumthermostat mit Touchscreen weiß;SIE.S55770-T350;Siemens;S55770-T350;;;1;stk;KNX-Raumthermostat;2-/4-Rohr Fan Coil / Universal, Touchscreen;;RDF800KN;KNX;230 V AC;;;;;;;;;;7612914097842;;
+Siemens RDF800KN/VB (S55770-T429) KNX Unterputz-Raumthermostat mit Touchscreen schwarz;SIE.S55770-T429;Siemens;S55770-T429;;;1;stk;KNX-Raumthermostat;2-/4-Rohr Fan Coil / Universal, Touchscreen;;RDF800KN/VB;KNX;230 V AC;;;;;;;;;;4047625010614;;
+Siemens UP 258/21 (5WG1258-2AB21) KNX Decken-Präsenzmelder PIR;SIE.5WG1258-2AB21;Siemens;5WG1258-2AB21;;;1;stk;KNX-Präsenzmelder;Deckenmontage, PIR, Helligkeitsmessung;;UP 258/21;KNX;30 V DC (KNX);;;;;;;;;;;;
+Siemens UP 258E22 (5WG1258-2EB22) KNX Präsenzmelder DESK mit Konstantlichtregelung;SIE.5WG1258-2EB22;Siemens;5WG1258-2EB22;;;1;stk;KNX-Präsenzmelder;PIR, Konstantlichtregelung;;UP 258E22;KNX;30 V DC (KNX);;;;;;;;;;7612914097712;;
+Siemens UP 258D31 (5WG1258-2DB31) KNX Präsenzmelder WIDE mit Temperaturmessung;SIE.5WG1258-2DB31;Siemens;5WG1258-2DB31;;;1;stk;KNX-Präsenzmelder;PIR Weitbereich, Temperaturmessung;;UP 258D31;KNX;30 V DC (KNX);;;;;;;;;;4047625008031;;
+Siemens UP 285/12 (5WG1285-2DB12) KNX Taster 1-fach DELTA style titanweiß;SIE.5WG1285-2DB12;Siemens;5WG1285-2DB12;;;1;stk;KNX-Tastsensor;1-fach, Beschriftungsfeld, ohne Status-LED;;UP 285/12;KNX;30 V DC (KNX);;;;;;;;;;4001869438108;;
+Siemens UP 285/13 (5WG1285-2DB13) KNX Taster 1-fach mit Status-LED DELTA style titanweiß;SIE.5WG1285-2DB13;Siemens;5WG1285-2DB13;;;1;stk;KNX-Tastsensor;1-fach, Beschriftungsfeld, Status-LED;;UP 285/13;KNX;30 V DC (KNX);;;;;;;;;;4001869438115;;
+Siemens UP 287/13 (5WG1287-2DB13) KNX Taster 4-fach mit Status-LED DELTA style titanweiß;SIE.5WG1287-2DB13;Siemens;5WG1287-2DB13;;;1;stk;KNX-Tastsensor;4-fach, Beschriftungsfeld, Status-LED;;UP 287/13;KNX;30 V DC (KNX);;;;;;;;;;4001869438191;;
+Siemens UP 287/14 (5WG1287-2AB14) KNX Taster 4-fach mit Status-LED und Temperaturfühler DELTA style;SIE.5WG1287-2AB14;Siemens;5WG1287-2AB14;;;1;stk;KNX-Tastsensor;4-fach, Status-LED, Szenenbaustein, Raumtemperaturfühler;;UP 287/14;KNX;30 V DC (KNX);;;;;;;;;;4001869402116;;
+Siemens UP 117/12 (5WG1117-2AB12) KNX Busankoppler BTM Unterputz;SIE.5WG1117-2AB12;Siemens;5WG1117-2AB12;;;1;stk;KNX-Busankoppler;18 mm Einbautiefe, 10-polige BTI-Buchsenleiste;;UP 117/12;KNX;30 V DC (KNX);;;;;;;;;;;;
+Siemens N 140/13 (5WG1140-1AB13) KNX Linien-/Bereichskoppler REG;SIE.5WG1140-1AB13;Siemens;5WG1140-1AB13;;;1;stk;KNX-Linienkoppler;Hutschiene REG, galvanische Trennung;;N 140/13;KNX;30 V DC (KNX);;;;36;90;60;;;;4001869309705;;
+Siemens N 140S11 (5WG1140-1SB11) KNX Linien-/Bereichskoppler Secure REG;SIE.5WG1140-1SB11;Siemens;5WG1140-1SB11;;;1;stk;KNX-Linienkoppler;KNX Data Secure, Hutschiene REG;;N 140S11;KNX;30 V DC (KNX);;;;36;90;60;;;;4047625032265;;
+Siemens N 146/02 (5WG1146-1AB02) KNX IP-Router REG;SIE.5WG1146-1AB02;Siemens;5WG1146-1AB02;;;1;stk;KNX-IP-Router;Hutschiene REG, LAN/KNX Linienkoppler;;N 146/02;KNX;30 V DC (KNX);;;;36;90;60;;;;;;
+Siemens N 152/01 (5WG1152-1AB01) KNX IP Control Center Visualisierungsserver REG;SIE.5WG1152-1AB01;Siemens;5WG1152-1AB01;;;1;stk;KNX-Server;Web-Visualisierung, Logik, Zeitsteuerung;;N 152/01;KNX;24 V DC;;;;72;90;60;;;;7612914095947;;
+Siemens N 262D31 (5WG1262-1DB31) KNX Binäreingang REG 4 TE potenzialfrei;SIE.5WG1262-1DB31;Siemens;5WG1262-1DB31;;;1;stk;KNX-Binäreingang;Potenzialfreie Kontakte, Impulszählung, 4 TE;;N 262D31;KNX;30 V DC (KNX);;;;72;90;60;;;;4047625013967;;
+Siemens N 554D31 (5WG1554-1DB31) KNX Universaldimmer 4-fach 300 VA REG;SIE.5WG1554-1DB31;Siemens;5WG1554-1DB31;;;1;stk;KNX-Dimmaktor;4x 300 VA, Kanalbündelung bis 1000 VA;;N 554D31;KNX;230 V AC;;;;144;90;60;;;;4047625002909;;
+Siemens N 125/02 (5WG11251AB02) Spannungsversorgung DC 29 V, 160 mA, mit zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB02;Siemens;5WG11251AB02;;;1;stk;KNX-Spannungsversorgung;;;N 125/02;KNX;230 V AC;;;;72;90;60;;;;4001869435503;;
+Siemens N 125/12 (5WG11251AB12) Spannungsversorgung DC 29 V, 320 mA, mit zusätzlichem unverdrosseltem Ausgang;SIE.5WG11251AB12;Siemens;5WG11251AB12;;;1;stk;KNX-Spannungsversorgung;;;N 125/12;KNX;230 V AC;;;;;;;;;;4001869435510;;
+Siemens N 125/13 (5WG11251AB13) KNX Spannungsversorgung, 320 mA;SIE.5WG11251AB13;Siemens;5WG11251AB13;;;1;stk;KNX-Spannungsversorgung;;;N 125/13;KNX;230 V AC;;;;54;55;90;;;;4047625028084;;
+Siemens N 125/23 (5WG11251AB23) KNX Spannungsversorgung, 640 mA;SIE.5WG11251AB23;Siemens;5WG11251AB23;;;1;stk;KNX-Spannungsversorgung;;;N 125/23;KNX;230 V AC;;;;54;55;90;;;;4047625028091;;
+Siemens RL 125/23 (5WG11254AB23) Dezentrale Spannungsversorgung, 80 mA, AC 230 V;SIE.5WG11254AB23;Siemens;5WG11254AB23;;;1;stk;KNX-Spannungsversorgung;;;RL 125/23;KNX;230 V AC;;;;48;87;36;;;;7612914097194;;
+Siemens N 141/03 (5WG11411AB03) KNX/DALI Gateway plus, 1 Kanal;SIE.5WG11411AB03;Siemens;5WG11411AB03;;;1;stk;KNX-DALI-Gateway;;;N 141/03;KNX;30 V DC (KNX);;;;72;;;;;;7612914101006;;
+Siemens N 141/31 (5WG11411AB31) KNX/DALI Gateway Twin;SIE.5WG11411AB31;Siemens;5WG11411AB31;;;1;stk;KNX-DALI-Gateway;;;N 141/31;KNX;30 V DC (KNX);;;;;;;;;;4001869471419;;
+Siemens UP 511S32 (5WG15112SB32) KNX Schaltaktor 1 x AC 230 V, 16 A;SIE.5WG15112SB32;Siemens;5WG15112SB32;;;1;stk;KNX-Schaltaktor;;;UP 511S32;KNX;230 V AC;16 A;;;;;;;;;4047625017545;;
+Siemens RL 524D23 (5WG15244DB23) KNX Sonnenschutzaktor 2 x DC 24 V, 6A;SIE.5WG15244DB23;Siemens;5WG15244DB23;;;1;stk;KNX-Jalousieaktor;;;RL 524D23;KNX;30 V DC (KNX);6 A;;;;;;;;;4047625017484;;
+Siemens N 525D11 (5WG15251DB11) KNX Schalt-/Dimmaktor 2 x DALI Broadcast;SIE.5WG15251DB11;Siemens;5WG15251DB11;;;1;stk;KNX-DALI-Gateway;;;N 525D11;KNX;230 V AC;;;;72;;;;;;4047625010508;;
+Siemens UP 525S32 (5WG15252SB32) KNX Universaldimmer, 1-fach;SIE.5WG15252SB32;Siemens;5WG15252SB32;;;1;stk;KNX-Dimmaktor;;;UP 525S32;KNX;30 V DC (KNX);;;;;;;;;;4047625017552;;
+Siemens RL 526D23 (5WG15264DB23) KNX Schalt-/Dimmaktor 2 x AC 230 V, 6 A, 1…10 V;SIE.5WG15264DB23;Siemens;5WG15264DB23;;;1;stk;KNX-Dimmaktor;;;RL 526D23;KNX;230 V AC;6 A;;;;;;;;;7612914108692;;
+Siemens N 532D31 (5WG15321DB31) Schaltaktor 4 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB31;Siemens;5WG15321DB31;;;1;stk;KNX-Schaltaktor;;;N 532D31;KNX;230 V AC;;;;72;;;;;;7612914108555;;
+Siemens N 532D51 (5WG15321DB51) Schaltaktor 8 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB51;Siemens;5WG15321DB51;;;1;stk;KNX-Schaltaktor;;;N 532D51;KNX;230 V AC;;;;144;;;;;;7612914108562;;
+Siemens N 532D61 (5WG15321DB61) Schaltaktor 12 x AC 230 V, 10 AX, C-Last;SIE.5WG15321DB61;Siemens;5WG15321DB61;;;1;stk;KNX-Schaltaktor;;;N 532D61;KNX;230 V AC;;;;;;;;;;7612914108579;;
+Siemens N 534D31 (5WG15341DB31) Schaltaktor 4 x AC 230 V, 16 / 20 AX, C-Last;SIE.5WG15341DB31;Siemens;5WG15341DB31;;;1;stk;KNX-Schaltaktor;;;N 534D31;KNX;230 V AC;;;;;;;;;;7612914108593;;
+Siemens N 534D51 (5WG15341DB51) Schaltaktor 8 x AC 230 V, 16/20 AX, C-Last;SIE.5WG15341DB51;Siemens;5WG15341DB51;;;1;stk;KNX-Schaltaktor;;;N 534D51;KNX;230 V AC;;;;;;;;;;7612914108609;;
+Siemens N 534D61 (5WG15341DB61) Schaltaktor 12 x AC 230 V, 16/20 AX, C-Last;SIE.5WG15341DB61;Siemens;5WG15341DB61;;;1;stk;KNX-Schaltaktor;;;N 534D61;KNX;230 V AC;;;;216;;;;;;7612914108616;;
+Siemens N 535D31 (5WG15351DB31) KNX Schaltaktor, 4 x AC 230 V, 16/20 AX, C-Last, Laststrom-Überwachung;SIE.5WG15351DB31;Siemens;5WG15351DB31;;;1;stk;KNX-Schaltaktor;;;N 535D31;KNX;230 V AC;;;;72;;;;;;7612914108630;;
+Siemens N 535D61 (5WG15351DB61) KNX Schaltaktor, 12 x AC 230 V, 16/20 AX, C-Last, Laststrom-Überwachung;SIE.5WG15351DB61;Siemens;5WG15351DB61;;;1;stk;KNX-Schaltaktor;;;N 535D61;KNX;230 V AC;;;;216;;;;;;7612914108654;;
+Siemens N 536D31 (5WG15361DB31) KNX Schalt-/Dimmaktor, 4 x AC 230 V, 10 AX, 1…10 V;SIE.5WG15361DB31;Siemens;5WG15361DB31;;;1;stk;KNX-Dimmaktor;;;N 536D31;KNX;230 V AC;;;;108;;;;;;7612914108678;;
+Siemens N 543D31 (5WG15431DB31) KNX Sonnenschutzaktor, 4 x AC 230 V, 6 A, mit Endlagenerkennung;SIE.5WG15431DB31;Siemens;5WG15431DB31;;;1;stk;KNX-Jalousieaktor;;;N 543D31;KNX;230 V AC;6 A;;;;;;;;;7612914108760;;
+Siemens N 545D31 (5WG15451DB31) KNX Sonnenschutzaktor, 4 x DC 24 V, 6A;SIE.5WG15451DB31;Siemens;5WG15451DB31;;;1;stk;KNX-Jalousieaktor;;;N 545D31;KNX;30 V DC (KNX);6 A;;;72;;;;;;4047625017477;;
+Siemens UP 562S32 (5WG15622SB32) KNX Schalt-/Sonnenschutzaktor 2 x AC 230 V, ? 16 A;SIE.5WG15622SB32;Siemens;5WG15622SB32;;;1;stk;KNX-Schalt-/Jalousieaktor;;;UP 562S32;KNX;230 V AC;16 A;;;;;;;;;4047625017569;;
+Siemens N 568/81 (5WG15681AB81) KNX Raumaktor 24-fach, 24 x AC 230 V, 10 A, multifunktional;SIE.5WG15681AB81;Siemens;5WG15681AB81;;;1;stk;KNX-Modul;;;N 568/81;KNX;230 V AC;10 A;;;;;;;;;4047625023638;;
+Siemens N 141/31 5WG1141-1AB31, KNX/DALI Gateway Twin N 141/31,;SIE.N 141/31;Siemens;N 141/31;;;1;stk;KNX-DALI-Gateway;;;N 141/31;KNX;30 V DC (KNX);;;;;;;;;;4001869471419;;
+Siemens N 143/01 5WG1143-1AB01, IP Gateway KNX / BACnet,;SIE.N 143/01;Siemens;N 143/01;;;1;stk;KNX-Gateway;;;N 143/01;KNX;30 V DC (KNX);;;;;;;;;;7612914097538;;
+Siemens N 543D31 5WG1543-1DB31, Sonnenschutzaktor 4 x, AC 230 V, 6 A, mit Endlagenerkennung;SIE.N 543D31;Siemens;N 543D31;;;1;stk;KNX-Jalousieaktor;;;N 543D31;KNX;230 V AC;6 A;;;;;;;;;7612914108760;;
+Siemens GAMMA N 125/22 KNX Spannungsversorgung 640mA 4TE REG;SIE.5WG1125-1AB22;Siemens;5WG1125-1AB22;;;1;stk;KNX Spannungsversorgung;;;N 125/22;KNX;230V AC;0,64A;;;72;90;60;;;;4001869435527;;
+Siemens GAMMA N 148/23 KNX IP-Schnittstelle 2TE REG;SIE.5WG1148-1AB23;Siemens;5WG1148-1AB23;;;1;stk;KNX IP-Schnittstelle;;;N 148/23;KNX;30V DC;;;;36;90;60;;;;4047625006235;;
+Siemens GAMMA N 512/12 KNX Schaltaktor REG;SIE.5WG1512-1AB12;Siemens;5WG1512-1AB12;;;1;stk;KNX Schaltaktor;;;N 512/12;KNX;230V AC;16A;;;72;90;60;;;;;;
+Siemens GAMMA N 523/02 KNX Jalousieaktor REG;SIE.5WG1523-1AB02;Siemens;5WG1523-1AB02;;;1;stk;KNX Jalousieaktor;;;N 523/02;KNX;230V AC;;;;72;90;60;;;;4001869304632;;
+Siemens GAMMA N 562/02 KNX Heizungsaktor REG;SIE.5WG1562-1AB02;Siemens;5WG1562-1AB02;;;1;stk;KNX Heizungsaktor;;;N 562/02;KNX;230V AC;;;;72;90;60;;;;;;
+Siemens QMX3.P02 – Raumbediengerät mit KNX, Fühler für Temp;SI.S55624H107;Siemens;S55624H107;;;1;stk;KNX-Gerät;;;QMX3.P02;KNX;;;;;;;;;;;7612914090447;;
+Siemens QMX3.P02-1BSC – Raumbediengerät mit KNX, Fühler für Temp;SI.S55624H128;Siemens;S55624H128;;;1;stk;KNX-Gerät;;;QMX3.P02-1BSC;KNX;;;;;;;;;;;4047625002695;;
+Siemens QMX3.P44 – Raumbediengerät mit KNX, Fühler für Temp;SI.S55624H143;Siemens;S55624H143;;;1;stk;KNX-Gerät;;;QMX3.P44;KNX;;;;;;;;;;;4047625012052;;
+Siemens QMX3.P40 – Raumfühler mit KNX für Temperatur und Fe;SI.S55624H116;Siemens;S55624H116;;;1;stk;KNX-Gerät;;;QMX3.P40;KNX;;;;;;;;;;;7612914109408;;
+Siemens QMX3.P70 – Raumfühler mit KNX für Temperatur, Feuch;SI.S55624H104;Siemens;S55624H104;;;1;stk;KNX-Gerät;;;QMX3.P70;KNX;;;;;;;;;;;7612914090416;;
+Siemens GLB111.9E/KN – Elektromotorischer Drehantrieb KNX ohne;SI.S55499D207;Siemens;S55499D207;;;1;stk;KNX-Gerät;;;GLB111.9E/KN;KNX;;;;;;;;;;;7612914105899;;
+Siemens OCT200.KNBA – KNX IoT zu BACnet IP Gateway;SI.S55812Y102;Siemens;S55812Y102;;;1;stk;KNX-Gerät;;;OCT200.KNBA;KNX;;;;;;;;;;;4047625022297;;
+Siemens QFA2890/WI – Funk-Raumfühler, KNX IoT/Thread, Tempera;SI.S55720S551;Siemens;S55720S551;;;1;stk;KNX-Gerät;;;QFA2890/WI;KNX;;;;;;;;;;;4047625020750;;
+Siemens QAA2890/WI – Funk-Raumfühler, KNX IoT/Thread, Tempera;SI.S55720S550;Siemens;S55720S550;;;1;stk;KNX-Gerät;;;QAA2890/WI;KNX;;;;;;;;;;;4047625020743;;
+Siemens UP 588E01 – Einbau-/Hohlwanddose;SI.5WG15888EB01;Siemens;5WG15888EB01;;;1;stk;KNX-Gerät;;;UP 588E01;KNX;;;;;;;;;;;4001869267753;;
+Siemens N 523/03 – Rollladenaktor, 4 x AC 230 V, 6 A;SI.5WG15231AB03;Siemens;5WG15231AB03;;;1;stk;KNX-Gerät;;;N 523/03;KNX;230 V;6 A;;;;;;;;;4001869304649;;
+Siemens 4AV3101-2EB00-0A – Stromversorgung 3-Ph. PN(kW) 0,36, Upri(;SI.4AV31012EB000A;Siemens;4AV31012EB000A;;;1;stk;KNX-Gerät;;;4AV3101-2EB00-0A;KNX;;;;;;;;;;;4001869930732;;
+Siemens 3SU1500-1AA10-1PA0 – Halter für 3 Module, Kunststoff, 1Ö, 1Ö,;SI.3SU15001AA101PA0;Siemens;3SU15001AA101PA0;;;1;stk;KNX-Gerät;;;3SU1500-1AA10-1PA0;KNX;;;;;;;;;;;4047621015248;;
+Siemens 3VW9727-0AA21 – Voreilender Hilfsschalter S26 2x standar;SI.3VW97270AA21;Siemens;3VW97270AA21;;;1;stk;KNX-Gerät;;;3VW9727-0AA21;KNX;;;;;;;;;;;4042949070054;;
+Siemens AQR2576NF – Basismodul für <CO2/>-Messung, mit KNX /;SI.S55720S207;Siemens;S55720S207;;;1;stk;KNX-Gerät;;;AQR2576NF;KNX;;;;;;;;;;;7612914088048;;
+Siemens S 190/01 – Überspannungsschutz, Gerätefeinschutz fü;SI.5WG11908AD01;Siemens;5WG11908AD01;;;1;stk;KNX-Gerät;;;S 190/01;KNX;;;;;;;;;;;4013364047365;;
+Siemens S 193/01 – Busklemme, 2-polig, 4 Steckanschlüsse, r;SI.5WG11938AB01;Siemens;5WG11938AB01;;;1;stk;KNX-Gerät;;;S 193/01;KNX;;;;;;;;;;;4001869053318;;
+Siemens N 263E11 – Binäreingabegerät 16 Eingänge für AC 12.;SI.5WG12631EB11;Siemens;5WG12631EB11;;;1;stk;KNX-Gerät;;;N 263E11;KNX;;;;;;;;;;;4001869317892;;
+Siemens GDB111.9E/KN – Elektromotorischer Drehantrieb KNX ohne;SI.S55499D203;Siemens;S55499D203;;;1;stk;KNX-Gerät;;;GDB111.9E/KN;KNX;;;;;;;;;;;7612914105851;;
+Siemens N 262E11 – Binäreingabegerät 16 Eingänge für potent;SI.5WG12621EB11;Siemens;5WG12621EB11;;;1;stk;KNX-Gerät;;;N 262E11;KNX;;;;;;;;;;;4001869317854;;
+Siemens N 264E11 – Binäreingabegerät 8 Eingänge für AC/DC 1;SI.5WG12641EB11;Siemens;5WG12641EB11;;;1;stk;KNX-Gerät;;;N 264E11;KNX;;;;;;;;;;;4001869317939;;
+Siemens AP 254/02 – Kombisensor, Helligkeitsmessung, Tempera;SI.5WG12543EY02;Siemens;5WG12543EY02;;;1;stk;KNX-Gerät;;;AP 254/02;KNX;;;;;;;;;;;4001869384726;;
+Siemens N 512/21 – Schaltaktor Erweiterungsmodul, 3 x AC 23;SI.5WG15121AB21;Siemens;5WG15121AB21;;;1;stk;KNX-Gerät;;;N 512/21;KNX;;;;;;;;;;;4001869378671;;
+Siemens N 512/11 – Schaltaktor, Hauptmodul, 3 x AC 230/400;SI.5WG15121AB11;Siemens;5WG15121AB11;;;1;stk;KNX-Gerät;;;N 512/11;KNX;;;;;;;;;;;4001869378664;;
+Siemens 5WG1567-1AB22 – Schaltaktor 16 x AC 230 V, 10 A;SI.5WG15671AB22;Siemens;5WG15671AB22;;;1;stk;KNX-Gerät;;;5WG1567-1AB22;KNX;230 V;10 A;;;;;;;;;4001869395975;;
+Siemens N 501/01 – Kombi-Jalousieaktor 4 x AC 230 V, 6 A, 8;SI.5WG15011AB01;Siemens;5WG15011AB01;;;1;stk;KNX-Gerät;;;N 501/01;KNX;230 V;6 A;;;;;;;;;4001869377551;;
+Siemens UP 220/21 – Tasterschnittstelle 2 x potentialfreier;SI.5WG1220-2AB21;Siemens;5WG1220-2AB21;;;1;stk;KNX-Gerät;;;UP 220/21;KNX;;;;;;;;;;;4001869402291;;
+Siemens N 562/11 – Schaltaktor, Hauptmodul, 3 x AC 230/400;SI.5WG15621AB11;Siemens;5WG15621AB11;;;1;stk;KNX-Gerät;;;N 562/11;KNX;;;;;;;;;;;4001869395944;;
+Siemens N 513/11 – Schaltaktor, Hauptmodul, 3 x AC 230/400;SI.5WG15131AB11;Siemens;5WG15131AB11;;;1;stk;KNX-Gerät;;;N 513/11;KNX;;;;;;;;;;;4001869422985;;
+Siemens N 562/21 – Schaltaktor Erweiterungsmodul, 3 x AC 23;SI.5WG15621AB21;Siemens;5WG15621AB21;;;1;stk;KNX-Gerät;;;N 562/21;KNX;;;;;;;;;;;4001869395951;;
+Siemens N 513/21 – Schaltaktor Erweiterungsmodul, 3 x AC 23;SI.5WG15131AB21;Siemens;5WG15131AB21;;;1;stk;KNX-Gerät;;;N 513/21;KNX;;;;;;;;;;;4001869422992;;
+Siemens S 588/14 – Designrahmen für Touch-Panel UP 588/..3,;SI.5WG15888AB14;Siemens;5WG15888AB14;;;1;stk;KNX-Gerät;;;S 588/14;KNX;;;;;;;;;;;4001869426051;;
+Siemens S 588/12 – Designrahmen für Touch-Panel UP 588/..3,;SI.5WG15888AB12;Siemens;5WG15888AB12;;;1;stk;KNX-Gerät;;;S 588/12;KNX;;;;;;;;;;;4001869426037;;
+Siemens S 588/13 – Designrahmen für Touch-Panel UP 588/..3,;SI.5WG15888AB13;Siemens;5WG15888AB13;;;1;stk;KNX-Gerät;;;S 588/13;KNX;;;;;;;;;;;4001869426044;;
+Siemens N 502/02 – Kombi-Schaltaktor 8 x AC 230 V, 16 A, 8;SI.5WG15021AB02;Siemens;5WG15021AB02;;;1;stk;KNX-Gerät;;;N 502/02;KNX;230 V;16 A;;;;;;;;;4001869421339;;
+Siemens UP 588/23 – Touch Panel, AC/DC 24 V;SI.5WG15882AB23;Siemens;5WG15882AB23;;;1;stk;KNX-Gerät;;;UP 588/23;KNX;24 V;;;;;;;;;;4001869426020;;
+Siemens S 588/15 – Designrahmen für Touch-Panel UP 588/..3,;SI.5WG15888AB15;Siemens;5WG15888AB15;;;1;stk;KNX-Gerät;;;S 588/15;KNX;;;;;;;;;;;4001869426068;;
+Siemens AP 258E01 – Aufputzgehäuse;SI.5WG12587EB01;Siemens;5WG12587EB01;;;1;stk;KNX-Gerät;;;AP 258E01;KNX;;;;;;;;;;;4001869429472;;
+Siemens S 255/11 – IR-Fernbedienung;SI.5WG12557AB11;Siemens;5WG12557AB11;;;1;stk;KNX-Gerät;;;S 255/11;KNX;;;;;;;;;;;4001869402345;;
+Siemens AP 118/01 – Automationsmodulbox;SI.5WG11184AB01;Siemens;5WG11184AB01;;;1;stk;KNX-Gerät;;;AP 118/01;KNX;;;;;;;;;;;4001869436272;;
+Siemens RL 260/23 – Binäreingang 4 x AC/DC 12 V...230 V;SI.5WG12604AB23;Siemens;5WG12604AB23;;;1;stk;KNX-Gerät;;;RL 260/23;KNX;12 V;;;;;;;;;;4001869436340;;
+Siemens RS 510/23 – Binärausgabegerät, 2 x AC 230 V, 10 A (o;SI.5WG15102AB23;Siemens;5WG15102AB23;;;1;stk;KNX-Gerät;;;RS 510/23;KNX;230 V;10 A;;;;;;;;;4001869436357;;
+Siemens RL 512/23 – Schaltaktor 1 x AC 230 V, 16 AX, C-Last;SI.5WG15124AB23;Siemens;5WG15124AB23;;;1;stk;KNX-Gerät;;;RL 512/23;KNX;230 V;;;;;;;;;;4001869436364;;
+Siemens RS 520/23 – Jalousieaktor RS, 1 x AC 230 V, 6 A;SI.5WG15202AB23;Siemens;5WG15202AB23;;;1;stk;KNX-Gerät;;;RS 520/23;KNX;230 V;6 A;;;;;;;;;4001869436371;;
+Siemens RL 521/23 – Jalousieaktor, 2 x AC 230 V, 6 A;SI.5WG15214AB23;Siemens;5WG15214AB23;;;1;stk;KNX-Gerät;;;RL 521/23;KNX;230 V;6 A;;;;;;;;;4001869436388;;
+Siemens RS 525/23 – Universaldimmer 1 x AC 230 V, 10...250 V;SI.5WG15252AB23;Siemens;5WG15252AB23;;;1;stk;KNX-Gerät;;;RS 525/23;KNX;230 V;;;;;;;;;;4001869436395;;
+Siemens AP 641/01 – Raumautomationsbox;SI.5WG16413AB01;Siemens;5WG16413AB01;;;1;stk;KNX-Gerät;;;AP 641/01;KNX;;;;;;;;;;;4001869436401;;
+Siemens UP 237K11 – Raumtemperaturregler, titanweiß;SI.5WG12372KB11;Siemens;5WG12372KB11;;;1;stk;KNX-Gerät;;;UP 237K11;KNX;;;;;;;;;;;4001869415758;;
+Siemens UP 286/13 – Taster 2-fach mit Status-LED, titanweiß,;SI.5WG12862DB13;Siemens;5WG12862DB13;;;1;stk;KNX-Gerät;;;UP 286/13;KNX;;;;;;;;;;;4001869438153;;
+Siemens UP 525/03 – Universaldimmer 1 x AC 230 V, 10...250 V;SI.5WG15252AB03;Siemens;5WG15252AB03;;;1;stk;KNX-Gerät;;;UP 525/03;KNX;230 V;;;;;;;;;;4001869436302;;
+Siemens UP 220D31 – Tasterschnittstelle 4 x potentialfreier;SI.5WG12202DB31;Siemens;5WG12202DB31;;;1;stk;KNX-Gerät;;;UP 220D31;KNX;;;;;;;;;;;4001869438276;;
+Siemens UP 221/13 – Taster 1-fach mit Status-LED, titanweiß,;SI.5WG12212DB13;Siemens;5WG12212DB13;;;1;stk;KNX-Gerät;;;UP 221/13;KNX;;;;;;;;;;;4001869437958;;
+Siemens UP 222/12 – Taster 2-fach ohne Status-LED, titanweiß;SI.5WG12222DB12;Siemens;5WG12222DB12;;;1;stk;KNX-Gerät;;;UP 222/12;KNX;;;;;;;;;;;4001869437989;;
+Siemens UP 222/13 – Taster 2-fach mit Status-LED, titanweiß,;SI.5WG12222DB13;Siemens;5WG12222DB13;;;1;stk;KNX-Gerät;;;UP 222/13;KNX;;;;;;;;;;;4001869437996;;
+Siemens UP 223/14 – Taster, 3-fach mit Status-LED, mit Szene;SI.5WG12232AB14;Siemens;5WG12232AB14;;;1;stk;KNX-Gerät;;;UP 223/14;KNX;;;;;;;;;;;4001869401539;;
+Siemens UP 223/12 – Taster 3-fach ohne Status-LED, titanweiß;SI.5WG12232DB12;Siemens;5WG12232DB12;;;1;stk;KNX-Gerät;;;UP 223/12;KNX;;;;;;;;;;;4001869438023;;
+Siemens UP 223/13 – Taster 3-fach mit Status-LED, titanweiß;SI.5WG12232DB13;Siemens;5WG12232DB13;;;1;stk;KNX-Gerät;;;UP 223/13;KNX;;;;;;;;;;;4001869438030;;
+Siemens UP 510/03 – Binärausgabegerät 2 x AC 230 V, 10 A, mi;SI.5WG15102AB03;Siemens;5WG15102AB03;;;1;stk;KNX-Gerät;;;UP 510/03;KNX;230 V;10 A;;;;;;;;;4001869436289;;
+Siemens UP 510/13 – Binärausgabegerät 2 x AC 230 V, 10 A;SI.5WG15102AB13;Siemens;5WG15102AB13;;;1;stk;KNX-Gerät;;;UP 510/13;KNX;230 V;10 A;;;;;;;;;4001869436319;;
+Siemens UP 525/13 – Universaldimmer 1 x AC 230 V, 10...250 V;SI.5WG15252AB13;Siemens;5WG15252AB13;;;1;stk;KNX-Gerät;;;UP 525/13;KNX;230 V;;;;;;;;;;4001869436333;;
+Siemens 5WG1143-1AB01 – IP Gateway KNX/BACnet;SI.5WG11431AB01;Siemens;5WG11431AB01;;;1;stk;KNX-Gerät;;;5WG1143-1AB01;KNX;;;;;;;;;;;7612914097538;;
+Siemens UP 520/13 – Jalousieaktor UP, 1 x AC 230 V, 6 A;SI.5WG15202AB13;Siemens;5WG15202AB13;;;1;stk;KNX-Gerät;;;UP 520/13;KNX;230 V;6 A;;;;;;;;;4001869436326;;
+Siemens 5WG1141-1AB21 – KNX/DALI Gateway Twin plus, 2 Kanäle;SI.5WG11411AB21;Siemens;5WG11411AB21;;;1;stk;KNX-Gerät;;;5WG1141-1AB21;KNX;;;;;;;;;;;4001869471426;;
+Siemens OCI702 – USB - KNX Serviceinterface;SI.S55800Y101;Siemens;S55800Y101;;;1;stk;KNX-Gerät;;;OCI702;KNX;;;;;;;;;;;7612914100214;;
+Siemens QMX3.P37 – Raumbediengerät mit KNX, Fühler für Temp;SI.S55624H108;Siemens;S55624H108;;;1;stk;KNX-Gerät;;;QMX3.P37;KNX;;;;;;;;;;;7612914090454;;
+Siemens 5WG1258-2DB12 – Präsenzmelder mit Helligkeitssensor;SI.5WG1258-2DB12;Siemens;5WG1258-2DB12;;;1;stk;KNX-Gerät;;;5WG1258-2DB12;KNX;;;;;;;;;;;7612914097705;;
+Siemens UP 255D21 – Helligkeitssensor mit Konstantlichtregel;SI.5WG12552DB21;Siemens;5WG12552DB21;;;1;stk;KNX-Gerät;;;UP 255D21;KNX;;;;;;;;;;;7612914097729;;
+Siemens N 528D01 – Universaldimmer, 2 x 300 VA, AC 230 V;SI.5WG15281DB01;Siemens;5WG15281DB01;;;1;stk;KNX-Gerät;;;N 528D01;KNX;230 V;;;;;;;;;;7612914104809;;
+Siemens N 148/12 – USB Interface;SI.5WG11481AB12;Siemens;5WG11481AB12;;;1;stk;KNX-Gerät;;;N 148/12;KNX;;;;;;;;;;;7612914099204;;
+Siemens RL 513D23 – Binärausgabegerät (Relais) 3 x 6 A, AC 2;SI.5WG15134DB23;Siemens;5WG15134DB23;;;1;stk;KNX-Gerät;;;RL 513D23;KNX;;6 A;;;;;;;;;7612914097224;;
+Siemens 5WG1530-1DB61 – Schaltaktor 12 x AC 230 V, 6 AX, C-Last;SI.5WG15301DB61;Siemens;5WG15301DB61;;;1;stk;KNX-Gerät;;;5WG1530-1DB61;KNX;230 V;;;;;;;;;;7612914108531;;
+Siemens S 281U12 – Rahmen 68-4x4, titanweiß (ähnlich RAL 90;SI.5WG12818UB12;Siemens;5WG12818UB12;;;1;stk;KNX-Gerät;;;S 281U12;KNX;;;;;;;;;;;7612914096951;;
+Siemens 5WG1543-1DB51 – Sonnenschutzaktor 8 x AC 230 V, 6 A, mit;SI.5WG15431DB51;Siemens;5WG15431DB51;;;1;stk;KNX-Gerät;;;5WG1543-1DB51;KNX;230 V;6 A;;;;;;;;;7612914108777;;
+Siemens QMX3.P30 – Raumfühler mit KNX für Temperatur, weiss;SI.S55624H103;Siemens;S55624H103;;;1;stk;KNX-Gerät;;;QMX3.P30;KNX;;;;;;;;;;;7612914090409;;
+Siemens 5WG1146-1AB03 – IP-Router Secure;SI.5WG11461AB03;Siemens;5WG11461AB03;;;1;stk;KNX-Gerät;;;5WG1146-1AB03;KNX;;;;;;;;;;;4001869378558;;
+Siemens UP 258D41 – KNX Präsenzmelder WIDE pro mit Temperatu;SI.5WG12582DB41;Siemens;5WG12582DB41;;;1;stk;KNX-Gerät;;;UP 258D41;KNX;;;;;;;;;;;4047625008024;;
+Siemens UP 258D61 – KNX Präsenzmelder WIDE DualTech mit Temp;SI.5WG12582DB61;Siemens;5WG12582DB61;;;1;stk;KNX-Gerät;;;UP 258D61;KNX;;;;;;;;;;;4047625008055;;
+Siemens UP 258D51 – KNX Präsenzmelder WIDE multi mit Tempera;SI.5WG12582DB51;Siemens;5WG12582DB51;;;1;stk;KNX-Gerät;;;UP 258D51;KNX;;;;;;;;;;;4047625008048;;
+Siemens N 536D51 – Schalt-/Dimmaktor 8 x AC 230 V,10 AX, 1;SI.5WG15361DB51;Siemens;5WG15361DB51;;;1;stk;KNX-Gerät;;;N 536D51;KNX;230 V;;;;;;;;;;7612914108685;;
+Siemens N 535D51 – Schaltaktor 8 x AC 230 V, 16/20 AX, C-La;SI.5WG15351DB51;Siemens;5WG15351DB51;;;1;stk;KNX-Gerät;;;N 535D51;KNX;230 V;;;;;;;;;;7612914108647;;
+Siemens QMX3.P37-1BSC – Raumbediengerät mit KNX, Fühler für Temp;SI.S55624H129;Siemens;S55624H129;;;1;stk;KNX-Gerät;;;QMX3.P37-1BSC;KNX;;;;;;;;;;;4047625002701;;
+Siemens AP 258E11 – AP 258E11 Aufputzgehäuse Typ B (weiß);SI.5WG12587EB11;Siemens;5WG12587EB11;;;1;stk;KNX-Gerät;;;AP 258E11;KNX;;;;;;;;;;;4047625008062;;
+Siemens N 262D51 – KNX Binäreingang, 8 x potentialfrei;SI.5WG12621DB51;Siemens;5WG12621DB51;;;1;stk;KNX-Gerät;;;N 262D51;KNX;;;;;;;;;;;4047625013936;;
+Siemens N 263D51 – KNX Binäreingang, 8 x AC/DC 10 230 V;SI.5WG12631DB51;Siemens;5WG12631DB51;;;1;stk;KNX-Gerät;;;N 263D51;KNX;230 V;;;;;;;;;;4047625013950;;
+Siemens N 263D31 – KNX Binäreingang, 4 x AC/DC 10 230 V;SI.5WG12631DB31;Siemens;5WG12631DB31;;;1;stk;KNX-Gerät;;;N 263D31;KNX;230 V;;;;;;;;;;4047625013943;;
+Siemens UP 205/12 – KNX Touch Control TC5, 5 Touch Panel, we;SI.5WG12052AB12;Siemens;5WG12052AB12;;;1;stk;KNX-Gerät;;;UP 205/12;KNX;;;;;;;;;;;4047625022242;;
+Siemens 5WG1530-1DB31 – Schaltaktor 4 x AC 230 V, 6 AX, C-Last;SI.5WG15301DB31;Siemens;5WG15301DB31;;;1;stk;KNX-Gerät;;;5WG1530-1DB31;KNX;230 V;;;;;;;;;;7612914108517;;
+Siemens 5WG1530-1DB51 – Schaltaktor 8 x AC 230 V, 6 AX, C-Last;SI.5WG15301DB51;Siemens;5WG15301DB51;;;1;stk;KNX-Gerät;;;5WG1530-1DB51;KNX;230 V;;;;;;;;;;7612914108524;;
+Siemens M 592/01 – Montagegehäuse;SI.5WG15928AB01;Siemens;5WG15928AB01;;;1;stk;KNX-Gerät;;;M 592/01;KNX;;;;;;;;;;;4047625017576;;
+Siemens S 258/12 – S 258/12 Montageplatte (weiß);SI.5WG12588AB12;Siemens;5WG12588AB12;;;1;stk;KNX-Gerät;;;S 258/12;KNX;;;;;;;;;;;4047625008079;;
+Siemens UP 520/03 – Jalousieaktor, 1 x AC 230 V, 6 A, mit Hä;SI.5WG15202AB03;Siemens;5WG15202AB03;;;1;stk;KNX-Gerät;;;UP 520/03;KNX;230 V;6 A;;;;;;;;;4001869436296;;
+Siemens RDF870KN – Unterputz KNX PM2.5 & CO & Lüftungsregel;SI.S55770T407;Siemens;S55770T407;;;1;stk;KNX-Gerät;;;RDF870KN;KNX;;;;;;;;;;;4047625006211;;
+Siemens RDF600KN/VB – KNX Unterputz-Raumthermostat für 2-/4-Ro;SI.S55770T430;Siemens;S55770T430;;;1;stk;KNX-Gerät;;;RDF600KN/VB;KNX;;;;;;;;;;;4047625010607;;
+Siemens RDG260KN – Raumthermostat mit KNX-Kommunikation. Mo;SI.S55770T412;Siemens;S55770T412;;;1;stk;KNX-Gerät;;;RDG260KN;KNX;;;;;;;;;;;4047625007133;;
+Siemens RDG260KN/BK – Raumthermostat, schwarz, mit KNX-Kommuni;SI.S55770T453;Siemens;S55770T453;;;1;stk;KNX-Gerät;;;RDG260KN/BK;KNX;;;;;;;;;;;4047625020804;;
+Siemens N 605D41 – Thermoantriebaktor, 6 x AC 24 230 V, mit;SI.5WG16051DB41;Siemens;5WG16051DB41;;;1;stk;KNX-Gerät;;;N 605D41;KNX;230 V;;;;;;;;;;4047625017279;;
+Siemens UP 251/12 – KNX Bewegungsmelder WALL schwarz;SI.5WG12512AB12;Siemens;5WG12512AB12;;;1;stk;KNX-Gerät;;;UP 251/12;KNX;;;;;;;;;;;4047625027520;;
+Siemens RS 510K23 – Thermoantriebaktor, schaltend, 2 x AC 24;SI.5WG15102KB23;Siemens;5WG15102KB23;;;1;stk;KNX-Gerät;;;RS 510K23;KNX;;;;;;;;;;;7612914104403;;
+Siemens RL 605D23 – KNX Thermoantriebaktor, 2 x AC 24 230 V,;SI.5WG16054DB23;Siemens;5WG16054DB23;;;1;stk;KNX-Gerät;;;RL 605D23;KNX;230 V;;;;;;;;;;4047625017286;;
+Siemens UP 258D33 – KNX Präsenzmelder WIDE schwarz mit Tempe;SI.5WG12582DB33;Siemens;5WG12582DB33;;;1;stk;KNX-Gerät;;;UP 258D33;KNX;;;;;;;;;;;4047625027513;;
+Siemens UP 286/12 – Taster 2-fach ohne Status-LED, titanweiß;SI.5WG12862DB12;Siemens;5WG12862DB12;;;1;stk;KNX-Gerät;;;UP 286/12;KNX;;;;;;;;;;;4001869438146;;
+Siemens UP 287/12 – Taster 4-fach ohne Status-LED, titanweiß;SI.5WG12872DB12;Siemens;5WG12872DB12;;;1;stk;KNX-Gerät;;;UP 287/12;KNX;;;;;;;;;;;4001869438184;;
+Siemens UP 221/12 – Taster 1-fach ohne Status-LED, titanweiß;SI.5WG12212DB12;Siemens;5WG12212DB12;;;1;stk;KNX-Gerät;;;UP 221/12;KNX;;;;;;;;;;;4001869437941;;
+Siemens QAW740 – Raumgerät mit KNX Bus;SI.BPZ:QAW740;Siemens;BPZ:QAW740;;;1;stk;KNX-Gerät;;;QAW740;KNX;;;;;;;;;;;7612914016300;;
+Siemens M 590/01 – RL-Hutschienengehäuse;SI.5WG15908AB01;Siemens;5WG15908AB01;;;1;stk;KNX-Gerät;;;M 590/01;KNX;;;;;;;;;;;4047625025342;;
+Siemens UP 204S22 – KNX Touch Control TC4, 4 Touch Panel, sc;SI.5WG12042SB22;Siemens;5WG12042SB22;;;1;stk;KNX-Gerät;;;UP 204S22;KNX;;;;;;;;;;;4047625031497;;
+Siemens UP 204S12 – KNX Touch Control TC4, 4 Touch Panel, we;SI.5WG12042SB12;Siemens;5WG12042SB12;;;1;stk;KNX-Gerät;;;UP 204S12;KNX;;;;;;;;;;;4047625031480;;
+Siemens QMX6.P74 – Raumbediengerät, KNX, Temperatur, relati;SI.S55720S609;Siemens;S55720S609;;;1;stk;KNX-Gerät;;;QMX6.P74;KNX;;;;;;;;;;;4047625030087;;
+Siemens QMX6.P34 – Raumbediengerät, KNX, Temperatur, weiss;SI.S55720S607;Siemens;S55720S607;;;1;stk;KNX-Gerät;;;QMX6.P34;KNX;;;;;;;;;;;4047625030063;;
+Siemens N 141/32 – KNX/DALI Gateway Twin - DALI?2 Multi?Mas;SI.5WG11411AB32;Siemens;5WG11411AB32;;;1;stk;KNX-Gerät;;;N 141/32;KNX;;;;;;;;;;;4047625028732;;
+Siemens QMX6.P30 – Raumfühler, KNX, Temperatur, weiss;SI.S55720S604;Siemens;S55720S604;;;1;stk;KNX-Gerät;;;QMX6.P30;KNX;;;;;;;;;;;4047625030032;;
+Siemens N 141/14 – KNX/DALI Gateway - DALI?2 Multi?Master?C;SI.5WG11411AB14;Siemens;5WG11411AB14;;;1;stk;KNX-Gerät;;;N 141/14;KNX;;;;;;;;;;;4047625028725;;

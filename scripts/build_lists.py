@@ -19,7 +19,7 @@ Generates (German — optional):
   - index_de.json (online catalog manifest for German catalog)
   - qet_material_list_de.csv
 
-Also validates column counts (24 columns, including GTIN), GTIN-8/12/13/14 check digits,
+Also validates column counts (26 columns, including GTIN, coil_voltage, power_rating), GTIN-8/12/13/14 check digits,
 unique article numbers, and complete German -> English category mappings.
 """
 
@@ -42,16 +42,16 @@ MFR_DIR = REPO_ROOT / "manufacturers"
 MFR_DIR_DE = REPO_ROOT / "manufacturers_de"
 
 HEADER_LINES_DE = [
-    "Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN",
-    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN",
+    "Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung",
+    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating",
 ]
 
 HEADER_LINES_EN = [
-    "Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN",
-    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN",
+    "Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN;Coil voltage;Power rating",
+    "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating",
 ]
 
-EXPECTED_COLS = 24
+EXPECTED_COLS = 26
 COL_DESC = 0
 COL_UNITY = 7
 COL_FUNC = 8
@@ -226,7 +226,7 @@ def main() -> int:
     mfr_display_name: dict[str, str] = {}
     mfr_source_files: dict[str, list[Path]] = defaultdict(list)
 
-    for cat_dir in sorted(p for p in DATA_DIR.iterdir() if p.is_dir()):
+    for cat_dir in sorted((p for p in DATA_DIR.iterdir() if p.is_dir()), key=lambda p: p.name.casefold()):
         en_cat_name = DIR_TO_EN.get(cat_dir.name)
         if not en_cat_name:
             print(
@@ -239,13 +239,13 @@ def main() -> int:
         cat_rows_de: list[str] = []
         cat_rows_en: list[str] = []
 
-        for mfr_dir in sorted(p for p in cat_dir.iterdir() if p.is_dir()):
+        for mfr_dir in sorted((p for p in cat_dir.iterdir() if p.is_dir()), key=lambda p: p.name.casefold()):
             mfr_all_name = f"{mfr_dir.name}_all.csv"
             en_mfr_dir = en_cat_dir / mfr_dir.name
             mfr_rows_de: list[str] = []
             mfr_rows_en: list[str] = []
 
-            for csv_file in sorted(mfr_dir.glob("*.csv")):
+            for csv_file in sorted(mfr_dir.glob("*.csv"), key=lambda p: p.name.casefold()):
                 if csv_file.name == mfr_all_name:
                     continue
                 rows_de = read_series_rows(csv_file)

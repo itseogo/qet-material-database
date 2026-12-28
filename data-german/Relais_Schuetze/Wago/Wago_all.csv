@@ -1,494 +1,494 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN
-description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN
-Abschluss- und Zwischenplatte, 1 mm dick, grau;WAGO.859-525;Wago;859-525;;Wago;1;stk;;;;859-525;Relais, Schütze;;;;;1;;90,4;;;;4017332611695
-Brücker, für Brückungsschacht, 10-fach, isoliert, lichtgrau;WAGO.859-410;Wago;859-410;;Wago;1;stk;;;;859-410;Relais, Schütze;;;;;58;21,5;2,5;;;;4066966271904
-Brücker, für Brückungsschacht, 2-fach, isoliert, lichtgrau;WAGO.859-402;Wago;859-402;;Wago;1;stk;;;;859-402;Relais, Schütze;;;;;10;21,5;2,5;;;;4066966274165
-Brücker, für Brückungsschacht, 3-fach, isoliert, lichtgrau;WAGO.859-403;Wago;859-403;;Wago;1;stk;;;;859-403;Relais, Schütze;;;;;16;21,5;2,5;;;;4066966272352
-Brücker, für Brückungsschacht, 4-fach, isoliert, lichtgrau;WAGO.859-404;Wago;859-404;;Wago;1;stk;;;;859-404;Relais, Schütze;;;;;22;21,5;2,5;;;;4066966271300
-Brücker, für Brückungsschacht, 5-fach, isoliert, lichtgrau;WAGO.859-405;Wago;859-405;;Wago;1;stk;;;;859-405;Relais, Schütze;;;;;28;21,5;2,5;;;;4066966270969
-Brücker, für Brückungsschacht, 6-fach, isoliert, lichtgrau;WAGO.859-406;Wago;859-406;;Wago;1;stk;;;;859-406;Relais, Schütze;;;;;34;21,5;2,5;;;;4066966271072
-Brücker, für Brückungsschacht, 7-fach, isoliert, lichtgrau;WAGO.859-407;Wago;859-407;;Wago;1;stk;;;;859-407;Relais, Schütze;;;;;40;21,5;2,5;;;;4066966274097
-Brücker, für Brückungsschacht, 8-fach, isoliert, lichtgrau;WAGO.859-408;Wago;859-408;;Wago;1;stk;;;;859-408;Relais, Schütze;;;;;46;21,5;2,5;;;;4066966272536
-Brücker, für Brückungsschacht, 9-fach, isoliert, lichtgrau;WAGO.859-409;Wago;859-409;;Wago;1;stk;;;;859-409;Relais, Schütze;;;;;52;21,5;2,5;;;;4066966274028
-Optokopplermodul, 2-fach, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 31,2 V, Grenzdauerstrom 3 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, lichtgrau;WAGO.857-1430;Wago;857-1430;;Wago;1;stk;;;;857-1430;Relais, Schütze;;;;;6;94;97,8;;;;4066966389999
-Optokopplermodul, 2-fach, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, lichtgrau;WAGO.857-1494;Wago;857-1494;;Wago;1;stk;;;;857-1494;Relais, Schütze;;;;;6;94;97,8;;;;4066966390100
-Optokopplermodul, 2-fach, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,5 A, 2 Wechsler, Statusanzeige gelb, 6 mm Baubreite, lichtgrau;WAGO.857-1432;Wago;857-1432;;Wago;1;stk;;;;857-1432;Relais, Schütze;;;;;6;94;97,8;;;;4066966389852
-Optokopplermodul, Eingangsnennspannung DC 12 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-798;Wago;859-798;;Wago;1;stk;;;;859-798;Relais, Schütze;;;;;6;91;56;;;;4055143606431
-Optokopplermodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Frequenz 10 kHz, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-796;Wago;859-796;;Wago;1;stk;;;;859-796;Relais, Schütze;;;;;6;91;56;;;;4055143606479
-Optokopplermodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-791;Wago;859-791;;Wago;1;stk;;;;859-791;Relais, Schütze;;;;;6;91;56;;;;4055143606240
-Optokopplermodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-794;Wago;859-794;;Wago;1;stk;;;;859-794;Relais, Schütze;;;;;6;91;56;;;;4066966779240
-Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich AC 24 … 260 V, Grenzdauerstrom 0,5 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-902;Wago;859-902;;Wago;1;stk;;;;859-902;Relais, Schütze;;;;;6;91;56;;;;4066966854923
-Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Frequenz 10 kHz, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-795;Wago;859-795;;Wago;1;stk;;;;859-795;Relais, Schütze;;;;;6;91;56;;;;4055143606462
-Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 5 A, 2-Leiter-Anschluss, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-738;Wago;859-738;;Wago;1;stk;;;;859-738;Relais, Schütze;;;;;6;91;56;;;;4055143605359
-Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich DC 3 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-793;Wago;859-793;;Wago;1;stk;;;;859-793;Relais, Schütze;;;;;6;91;56;;;;4066966423549
-Relaismodul, Eingangsnennspannung AC 115 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-507;Wago;788-507;;Wago;1;stk;;;;788-507;Relais, Schütze;;;;;15;86;54;;;;4045454389505
-Relaismodul, Eingangsnennspannung AC 230 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-508;Wago;788-508;;Wago;1;stk;;;;788-508;Relais, Schütze;;;;;15;86;54;;;;4055143192347
-Relaismodul, Eingangsnennspannung AC 230 V, 4 Wechsler, Grenzdauerstrom 5 A, mit Goldkontakten, mit Handbedienung, Statusanzeige rot, 31 mm Baubreite, 1,50 mm²;WAGO.858-518;Wago;858-518;;Wago;1;stk;;;;858-518;Relais, Schütze;;;;;31;97;73;;;;4055143568210
-Relaismodul, Eingangsnennspannung AC 24 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-506;Wago;788-506;;Wago;1;stk;;;;788-506;Relais, Schütze;;;;;15;86;54;;;;4045454424121
-Relaismodul, Eingangsnennspannung AC/DC 115 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite, 2,50 mm², grau;WAGO.857-357;Wago;857-357;;Wago;1;stk;;;;857-357;Relais, Schütze;;;;;6;94;81;;;;4055143656467
-Relaismodul, Eingangsnennspannung AC/DC 115 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-357;Wago;859-357;;Wago;1;stk;;;;859-357;Relais, Schütze;;;;;6;91;56;;;;4055143604147
-Relaismodul, Eingangsnennspannung AC/DC 12 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-353;Wago;859-353;;Wago;1;stk;;;;859-353;Relais, Schütze;;;;;6;91;56;;;;4055143603874
-Relaismodul, Eingangsnennspannung AC/DC 230 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-358;Wago;857-358;;Wago;1;stk;;;;857-358;Relais, Schütze;;;;;6;94;81;;;;4045454471576
-Relaismodul, Eingangsnennspannung AC/DC 230 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-358;Wago;859-358;;Wago;1;stk;;;;859-358;Relais, Schütze;;;;;6;91;56;;;;4055143604161
-Relaismodul, Eingangsnennspannung AC/DC 24 V … 230 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite;WAGO.857-359;Wago;857-359;;Wago;1;stk;;;;857-359;Relais, Schütze;;;;;6;94;81;;;;4050821856689
-Relaismodul, Eingangsnennspannung AC/DC 24 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-354;Wago;859-354;;Wago;1;stk;;;;859-354;Relais, Schütze;;;;;6;91;56;;;;4055143603980
-Relaismodul, Eingangsnennspannung AC/DC 24 V, 4 Schließer, Grenzdauerstrom 4 A, Statusanzeige rot, 18 mm Baubreite, 2,50 mm², grau;WAGO.789-552;Wago;789-552;;Wago;1;stk;;;;789-552;Relais, Schütze;;;;;17,5;90;55;;;;4017332929738
-Relaismodul, Eingangsnennspannung AC/DC 48 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-355;Wago;859-355;;Wago;1;stk;;;;859-355;Relais, Schütze;;;;;6;91;56;;;;4055143604123
-Relaismodul, Eingangsnennspannung DC 110 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-307;Wago;788-307;;Wago;1;stk;;;;788-307;Relais, Schütze;;;;;15;86;54;;;;4045454520663
-Relaismodul, Eingangsnennspannung DC 110 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-307;Wago;859-307;;Wago;1;stk;;;;859-307;Relais, Schütze;;;;;6;91;56;;;;4055143603089
-Relaismodul, Eingangsnennspannung DC 110 V, 4 Wechsler, Grenzdauerstrom 6 A, mit Handbedienung, Statusanzeige rot, 31 mm Baubreite, 1,50 mm²;WAGO.858-392;Wago;858-392;;Wago;1;stk;;;;858-392;Relais, Schütze;;;;;31;97;55;;;;4055143568357
-Relaismodul, Eingangsnennspannung DC 12 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-303;Wago;788-303;;Wago;1;stk;;;;788-303;Relais, Schütze;;;;;15;86;54;;;;4055143184106
-Relaismodul, Eingangsnennspannung DC 12 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite, 2,50 mm², grau;WAGO.857-303;Wago;857-303;;Wago;1;stk;;;;857-303;Relais, Schütze;;;;;6;94;81;;;;4055143135207
-Relaismodul, Eingangsnennspannung DC 12 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-303;Wago;859-303;;Wago;1;stk;;;;859-303;Relais, Schütze;;;;;6;91;56;;;;4055143602600
-Relaismodul, Eingangsnennspannung DC 220 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-308;Wago;859-308;;Wago;1;stk;;;;859-308;Relais, Schütze;;;;;6;91;56;;;;4055143603102
-Relaismodul, Eingangsnennspannung DC 220 V, 4 Wechsler, Grenzdauerstrom 6 A, mit Handbedienung, Statusanzeige rot, 31 mm Baubreite, 1,50 mm², grau;WAGO.858-391;Wago;858-391;;Wago;1;stk;;;;858-391;Relais, Schütze;;;;;31;97;55;;;;4055143568234
-Relaismodul, Eingangsnennspannung DC 24 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-304;Wago;788-304;;Wago;1;stk;;;;788-304;Relais, Schütze;;;;;15;86;54;;;;4055143184113
-Relaismodul, Eingangsnennspannung DC 24 V, 1 Wechsler, Grenzdauerstrom 16 A, mit Handbedienung, Bahn, Statusanzeige rot, 15 mm Baubreite;WAGO.788-391;Wago;788-391;;Wago;1;stk;;;;788-391;Relais, Schütze;;;;;15;86;73;;;;4050821128731
-Relaismodul, Eingangsnennspannung DC 24 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-304;Wago;857-304;;Wago;1;stk;;;;857-304;Relais, Schütze;;;;;6;94;81;;;;4050821797807
-Relaismodul, Eingangsnennspannung DC 24 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-304;Wago;859-304;;Wago;1;stk;;;;859-304;Relais, Schütze;;;;;6;91;56;;;;4055143606769
-Relaismodul, Eingangsnennspannung DC 24 V, 1 Wechsler, mit Goldkontakten, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-314;Wago;859-314;;Wago;1;stk;;;;859-314;Relais, Schütze;;;;;6;91;56;;;;4055143603508
-Relaismodul, Eingangsnennspannung DC 24 V, 4 Wechsler, Grenzdauerstrom 5 A, mit Goldkontakten, mit Handbedienung, Statusanzeige rot, 31 mm Baubreite, 1,50 mm²;WAGO.858-314;Wago;858-314;;Wago;1;stk;;;;858-314;Relais, Schütze;;;;;31;97;73;;;;4055143567893
-Relaismodul, Eingangsnennspannung DC 24 V, 4 Wechsler, Grenzdauerstrom 6 A, mit Handbedienung, Statusanzeige rot, 31 mm Baubreite, 1,50 mm²;WAGO.858-390;Wago;858-390;;Wago;1;stk;;;;858-390;Relais, Schütze;;;;;31;97;55;;;;4055143567695
-Relaismodul, Eingangsnennspannung DC 48 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-305;Wago;788-305;;Wago;1;stk;;;;788-305;Relais, Schütze;;;;;15;86;54;;;;4045454550356
-Relaismodul, Eingangsnennspannung DC 48 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite;WAGO.857-305;Wago;857-305;;Wago;1;stk;;;;857-305;Relais, Schütze;;;;;6;94;81;;;;4045454482442
-Relaismodul, Eingangsnennspannung DC 48 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-305;Wago;859-305;;Wago;1;stk;;;;859-305;Relais, Schütze;;;;;6;91;56;;;;4055143602662
-Relaismodul, Eingangsnennspannung DC 5 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-302;Wago;859-302;;Wago;1;stk;;;;859-302;Relais, Schütze;;;;;6;91;56;;;;4055143602587
-Relaismodul, Eingangsnennspannung DC 5 V, 1 Wechsler, mit Goldkontakten, Statusanzeige rot, 6 mm Baubreite;WAGO.859-312;Wago;859-312;;Wago;1;stk;;;;859-312;Relais, Schütze;;;;;6;91;56;;;;4066966423815
-Relaismodul, Eingangsnennspannung DC 60 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-306;Wago;788-306;;Wago;1;stk;;;;788-306;Relais, Schütze;;;;;15;86;54;;;;4045454550363
-Solid-State-Relaismodul, Eingangsnennspannung AC/DC 115 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 2 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-717;Wago;857-717;;Wago;1;stk;;;;857-717;Relais, Schütze;;;;;6;94;81;;;;4045454835538
-Solid-State-Relaismodul, Eingangsnennspannung AC/DC 115 V, Ausgangsspannungsbereich DC 0 … 30 V, Grenzdauerstrom 3 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-727;Wago;857-727;;Wago;1;stk;;;;857-727;Relais, Schütze;;;;;6;94;81;;;;4045454835569
-Solid-State-Relaismodul, Eingangsnennspannung AC/DC 230 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 2 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-718;Wago;857-718;;Wago;1;stk;;;;857-718;Relais, Schütze;;;;;6;94;81;;;;4045454835521
-Solid-State-Relaismodul, Eingangsnennspannung AC/DC 230 V, Ausgangsspannungsbereich DC 0 … 30 V, Grenzdauerstrom 3 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-728;Wago;857-728;;Wago;1;stk;;;;857-728;Relais, Schütze;;;;;6;94;81;;;;4045454835484
-Solid-State-Relaismodul, Eingangsnennspannung AC/DC 24 V, Ausgangsspannungsbereich AC 24 … 230 V, Grenzdauerstrom 4 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige rot, 15 mm Baubreite, grau;WAGO.788-721;Wago;788-721;;Wago;1;stk;;;;788-721;Relais, Schütze;;;;;15;86;64;;;;4045454945961
-Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 1 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige rot, 15 mm Baubreite, grau;WAGO.788-720;Wago;788-720;;Wago;1;stk;;;;788-720;Relais, Schütze;;;;;15;86;54;;;;4045454743888
-Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 2 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-714;Wago;857-714;;Wago;1;stk;;;;857-714;Relais, Schütze;;;;;6;94;81;;;;4045454835545
-Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 0 … 24 V, Grenzdauerstrom 3 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-724;Wago;857-724;;Wago;1;stk;;;;857-724;Relais, Schütze;;;;;6;94;81;;;;4045454835552
-Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 0 … 30 V, Grenzdauerstrom 8 A, 6 mm Baubreite, grau;WAGO.857-734;Wago;857-734;;Wago;1;stk;;;;857-734;Relais, Schütze;;;;;6;94;81;;;;4055143851176
-Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 5 A, 2-Leiter-Anschluss, Statusanzeige rot, 15 mm Baubreite, grau;WAGO.788-701;Wago;788-701;;Wago;1;stk;;;;788-701;Relais, Schütze;;;;;15;86;64;;;;4045454743871
-Stromstoßschaltermodul, Eingangsnennspannung AC 230 V, 1 Schließer, Grenzdauerstrom 16 A, Statusanzeige rot, 18 mm Baubreite, 2,50 mm², grau;WAGO.789-570;Wago;789-570;;Wago;1;stk;;;;789-570;Relais, Schütze;;;;;17,5;90;55;;;;4017332790222
-Stromstoßschaltermodul, Eingangsnennspannung DC 24 V, 1 Schließer, Grenzdauerstrom 16 A, Statusanzeige rot, 18 mm Baubreite, 2,50 mm², grau;WAGO.789-571;Wago;789-571;;Wago;1;stk;;;;789-571;Relais, Schütze;;;;;17,5;90;55;;;;4045454572655
-Zeitrelaismodul, Eingangsnennspannung DC 24 V, Grenzdauerstrom 6 A, Bahn, Multifunktion, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-604;Wago;857-604;;Wago;1;stk;;;;857-604;Relais, Schütze;;;;;6;94;81;;;;4050821565673
-Zeitrelaismodul, Eingangsnennspannung DC 24 V, Grenzdauerstrom 6 A, Bahn, Multifunktion/Multizeit, Statusanzeige gelb, 6 mm Baubreite;WAGO.857-640;Wago;857-640;;Wago;1;stk;;;;857-640;Relais, Schütze;;;;;6;94;97,8;;;;4050821565703
-Zeitrelaismodul, Eingangsnennspannung DC 24 V, Grenzdauerstrom 6 A, Bahn, Multifunktion/Multizeit, Statusanzeige gelb, 6 mm Baubreite;WAGO.857-642;Wago;857-642;;Wago;1;stk;;;;857-642;Relais, Schütze;;;;;6;94;97,8;;;;4050821565710
-Wago 286-826 – UND-Gattermodul mit 6 Eingängen lichtgra;WG.286-826;Wago;286-826;;;1;stk;Schaltgerät / Relais / Schütz;;;286-826;Relais, Schütze;;;;;;;;;;;4045454344269
-Wago 788-910 – Elementarrelais,Eingangsnennspannung DC;WG.788-910;Wago;788-910;;;1;stk;Schaltgerät / Relais / Schütz;;;788-910;Relais, Schütze;;;;;;;;;;;4045454988593
-Wago 788-311 – Relaismodul Eingangsnennspannung DC 12 V;WG.788-311;Wago;788-311;;;1;stk;Schaltgerät / Relais / Schütz;;;788-311;Relais, Schütze;12 V;;;;;;;;;;4055143184120
-Wago 859-398 – Relaismodul Eingangsnennspannung DC 24 V;WG.859-398;Wago;859-398;;;1;stk;Schaltgerät / Relais / Schütz;;;859-398;Relais, Schütze;24 V;;;;;;;;;;4055143777148
-Wago 788-404 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-404;Wago;788-404;;;1;stk;Schaltgerät / Relais / Schütz;;;788-404;Relais, Schütze;24 V;;;;;;;;;;4045454352158
-Wago 788-412 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-412;Wago;788-412;;;1;stk;Schaltgerät / Relais / Schütz;;;788-412;Relais, Schütze;24 V;;;;;;;;;;4045454352165
-Wago 788-608 – Relaismodul Eingangsnennspannung AC 230;WG.788-608;Wago;788-608;;;1;stk;Schaltgerät / Relais / Schütz;;;788-608;Relais, Schütze;;;;;;;;;;;4055143998055
-Wago 788-354 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-354;Wago;788-354;;;1;stk;Schaltgerät / Relais / Schütz;;;788-354;Relais, Schütze;24 V;;;;;;;;;;4055143184168
-Wago 788-616 – Relaismodul Eingangsnennspannung AC 230;WG.788-616;Wago;788-616;;;1;stk;Schaltgerät / Relais / Schütz;;;788-616;Relais, Schütze;;;;;;;;;;;4045454484804
-Wago 289-449 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-449;Wago;289-449;;;1;stk;Schaltgerät / Relais / Schütz;;;289-449;Relais, Schütze;;;;;;;;;;;4045454599423
-Wago 289-578 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-578;Wago;289-578;;;1;stk;Schaltgerät / Relais / Schütz;;;289-578;Relais, Schütze;;;;;;;;;;;4045454473792
-Wago 858-151 – Elementarrelais Eingangsnennspannung AC;WG.858-151;Wago;858-151;;;1;stk;Schaltgerät / Relais / Schütz;;;858-151;Relais, Schütze;;;;;;;;;;;4055143532037
-Wago 858-150 – Elementarrelais Eingangsnennspannung DC;WG.858-150;Wago;858-150;;;1;stk;Schaltgerät / Relais / Schütz;;;858-150;Relais, Schütze;;;;;;;;;;;4055143531931
-Wago 787-1668/106-000 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/106-00;Wago;787-1668/106-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/106-000;Relais, Schütze;;;;;;;;;;;4050821848363
-Wago 2857-900 – Konfigurationsdisplay;WG.2857-900;Wago;2857-900;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-900;Relais, Schütze;;;;;;;;;;;4050821677017
-Wago 857-634 – Solid-State-Zeitrelaismodul,Eingangsnenn;WG.857-634;Wago;857-634;;;1;stk;Schaltgerät / Relais / Schütz;;;857-634;Relais, Schütze;;;;;;;;;;;4050821565697
-Wago 857-624 – Solid-State-Zeitrelaismodul,Eingangsnenn;WG.857-624;Wago;857-624;;;1;stk;Schaltgerät / Relais / Schütz;;;857-624;Relais, Schütze;;;;;;;;;;;4050821565680
-Wago 787-1668/006-1000 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/006-10;Wago;787-1668/006-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/006-1000;Relais, Schütze;;;;;;;;;;;4050821848332
-Wago 787-1662/006-1000 – Elektronischer Schutzschalter 2-kanalig;WG.787-1662/006-10;Wago;787-1662/006-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1662/006-1000;Relais, Schütze;;;;;;;;;;;4050821848325
-Wago 787-1662/106-000 – Elektronischer Schutzschalter 2-kanalig;WG.787-1662/106-00;Wago;787-1662/106-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1662/106-000;Relais, Schütze;;;;;;;;;;;4050821848356
-Wago 787-1664/106-000 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/106-00;Wago;787-1664/106-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/106-000;Relais, Schütze;;;;;;;;;;;4050821848295
-Wago 789-912 – Sonderelektronikmodul;WG.789-912;Wago;789-912;;;1;stk;Schaltgerät / Relais / Schütz;;;789-912;Relais, Schütze;;;;;;;;;;;4050821100317
-Wago 787-1664/006-1000 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/006-10;Wago;787-1664/006-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/006-1000;Relais, Schütze;;;;;;;;;;;4050821848318
-Wago 289-446 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-446;Wago;289-446;;;1;stk;Schaltgerät / Relais / Schütz;;;289-446;Relais, Schütze;;;;;;;;;;;4045454413545
-Wago 289-175/790-108 – Übergabemodul RJ-45 Leiterplattenklemmen;WG.289-175/790-108;Wago;289-175/790-108;;;1;stk;Schaltgerät / Relais / Schütz;;;289-175/790-108;Relais, Schütze;;;;;;;;;;;4045454317539
-Wago 859-404/000-006 – Brücker für Brückungsschacht 4-fach blau;WG.859-404/000-006;Wago;859-404/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-404/000-006;Relais, Schütze;;;;;;;;;;;4045454498375
-Wago 859-404/000-005 – Brücker für Brückungsschacht 4-fach rot;WG.859-404/000-005;Wago;859-404/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-404/000-005;Relais, Schütze;;;;;;;;;;;4045454429829
-Wago 859-404/000-029 – Brücker für Brückungsschacht 4-fach gelb;WG.859-404/000-029;Wago;859-404/000-029;;;1;stk;Schaltgerät / Relais / Schütz;;;859-404/000-029;Relais, Schütze;;;;;;;;;;;4066966271287
-Wago 787-892 – Kommunikationskabel RS-232 Länge 1,8 m f;WG.787-892;Wago;787-892;;;1;stk;Schaltgerät / Relais / Schütz;;;787-892;Relais, Schütze;;;;;;;;;;;4050821787402
-Wago 859-706 – Optokopplermodul,Eingangsnennspannung DC;WG.859-706;Wago;859-706;;;1;stk;Schaltgerät / Relais / Schütz;;;859-706;Relais, Schütze;;;;;;;;;;;4066966423686
-Wago 286-364 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-364;Wago;286-364;;;1;stk;Schaltgerät / Relais / Schütz;;;286-364;Relais, Schütze;24 V;;;;;;;;;;4045454524968
-Wago 286-304 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-304;Wago;286-304;;;1;stk;Schaltgerät / Relais / Schütz;;;286-304;Relais, Schütze;24 V;;;;;;;;;;4045454319465
-Wago 286-508 – Relaismodul Eingangsnennspannung AC 230;WG.286-508;Wago;286-508;;;1;stk;Schaltgerät / Relais / Schütz;;;286-508;Relais, Schütze;;;;;;;;;;;4045454560058
-Wago 286-312 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-312;Wago;286-312;;;1;stk;Schaltgerät / Relais / Schütz;;;286-312;Relais, Schütze;24 V;;;;;;;;;;4045454427986
-Wago 286-516 – Relaismodul Eingangsnennspannung AC 230;WG.286-516;Wago;286-516;;;1;stk;Schaltgerät / Relais / Schütz;;;286-516;Relais, Schütze;;;;;;;;;;;4017332291507
-Wago 288-504 – Relaismodul Eingangsnennspannung AC/DC 2;WG.288-504;Wago;288-504;;;1;stk;Schaltgerät / Relais / Schütz;;;288-504;Relais, Schütze;;;;;;;;;;;4055143559119
-Wago 289-587 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-587;Wago;289-587;;;1;stk;Schaltgerät / Relais / Schütz;;;289-587;Relais, Schütze;;;;;;;;;;;4045454362188
-Wago 2857-101 – Leergehäuse;WG.2857-101;Wago;2857-101;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-101;Relais, Schütze;;;;;;;;;;;4050821561392
-Wago 2857-191/3140-000 – Lochrasterplatine 2-2-Anschlussebenen;WG.2857-191/3140-0;Wago;2857-191/3140-0;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-191/3140-000;Relais, Schütze;;;;;;;;;;;4055143080095
-Wago 2857-193/3140-000 – Lochrasterplatine 3-3-Anschlussebenen;WG.2857-193/3140-0;Wago;2857-193/3140-0;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-193/3140-000;Relais, Schütze;;;;;;;;;;;4055143080118
-Wago 2857-194/3140-000 – Lochrasterplatine 1-1-Anschlussebenen;WG.2857-194/3140-0;Wago;2857-194/3140-0;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-194/3140-000;Relais, Schütze;;;;;;;;;;;4055143080125
-Wago 857-364 – Relaismodul Eingangsnennspannung AC/DC 2;WG.857-364;Wago;857-364;;;1;stk;Schaltgerät / Relais / Schütz;;;857-364;Relais, Schütze;;;;;;;;;;;4045454673505
-Wago 2857-103 – Leergehäuse;WG.2857-103;Wago;2857-103;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-103;Relais, Schütze;;;;;;;;;;;4050821561415
-Wago 2857-123 – Leergehäuse;WG.2857-123;Wago;2857-123;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-123;Relais, Schütze;;;;;;;;;;;4050821561446
-Wago 2857-124 – Leergehäuse;WG.2857-124;Wago;2857-124;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-124;Relais, Schütze;;;;;;;;;;;4050821561453
-Wago 789-665 – Erdwiderstand-Signalisierungsmodul Erdsc;WG.789-665;Wago;789-665;;;1;stk;Schaltgerät / Relais / Schütz;;;789-665;Relais, Schütze;;;;;;;;;;;4066966120820
-Wago 859-402/000-005 – Brücker für Brückungsschacht 2-fach rot;WG.859-402/000-005;Wago;859-402/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-402/000-005;Relais, Schütze;;;;;;;;;;;4045454429805
-Wago 859-402/000-006 – Brücker für Brückungsschacht 2-fach blau;WG.859-402/000-006;Wago;859-402/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-402/000-006;Relais, Schütze;;;;;;;;;;;4066966271966
-Wago 787-1664/000-004 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-00;Wago;787-1664/000-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-004;Relais, Schütze;;;;;;;;;;;4050821806417
-Wago 787-3861/200-1000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/200-10;Wago;787-3861/200-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/200-1000;Relais, Schütze;;;;;;;;;;;4066966705645
-Wago 787-3861/004-1020 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/004-10;Wago;787-3861/004-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/004-1020;Relais, Schütze;;;;;;;;;;;4066966706130
-Wago 787-3861/108-020 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/108-02;Wago;787-3861/108-02;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/108-020;Relais, Schütze;;;;;;;;;;;4066966705782
-Wago 787-3861/400-1000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/400-10;Wago;787-3861/400-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/400-1000;Relais, Schütze;;;;;;;;;;;4066966363555
-Wago 787-3861/600-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/600-00;Wago;787-3861/600-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/600-000;Relais, Schütze;;;;;;;;;;;4066966705744
-Wago 787-3861/100-1000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/100-10;Wago;787-3861/100-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/100-1000;Relais, Schütze;;;;;;;;;;;4066966705799
-Wago 787-3861/050-1000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/050-10;Wago;787-3861/050-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/050-1000;Relais, Schütze;;;;;;;;;;;4066966705881
-Wago 787-3861/800-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/800-00;Wago;787-3861/800-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/800-000;Relais, Schütze;;;;;;;;;;;4066966705584
-Wago 788-390 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-390;Wago;788-390;;;1;stk;Schaltgerät / Relais / Schütz;;;788-390;Relais, Schütze;24 V;;;;;;;;;;4050821127130
-Wago 289-128/003-000 – Bauteilmodul mit Widerstand mit 1 Stück;WG.289-128/003-000;Wago;289-128/003-000;;;1;stk;Schaltgerät / Relais / Schütz;;;289-128/003-000;Relais, Schütze;;;;;;;;;;;4045454468361
-Wago 289-128/005-000 – Bauteilmodul mit Widerstand mit 1 Stück;WG.289-128/005-000;Wago;289-128/005-000;;;1;stk;Schaltgerät / Relais / Schütz;;;289-128/005-000;Relais, Schütze;;;;;;;;;;;4045454755966
-Wago 787-3861/100-000 – Elektronischer Schutzschalter,1-kanalig,;WG.787-3861/100-00;Wago;787-3861/100-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/100-000;Relais, Schütze;;;;;;;;;;;4066966460162
-Wago 787-3861/050-000 – Elektronischer Schutzschalter,1-kanalig,;WG.787-3861/050-00;Wago;787-3861/050-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/050-000;Relais, Schütze;;;;;;;;;;;4066966460315
-Wago 787-3861/400-000 – Elektronischer Schutzschalter,1-kanalig,;WG.787-3861/400-00;Wago;787-3861/400-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/400-000;Relais, Schütze;;;;;;;;;;;4066966460155
-Wago 787-3861/200-000 – Elektronischer Schutzschalter,1-kanalig,;WG.787-3861/200-00;Wago;787-3861/200-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/200-000;Relais, Schütze;;;;;;;;;;;4066966459982
-Wago 788-130 – Zubehör für Relaismodule Betriebsanzeige;WG.788-130;Wago;788-130;;;1;stk;Schaltgerät / Relais / Schütz;;;788-130;Relais, Schütze;;;;;;;;;;;4045454515065
-Wago 789-132 – Leiterplattenklemme 2,5 mm2 Rastermaß 5;WG.789-132;Wago;789-132;;;1;stk;Schaltgerät / Relais / Schütz;;;789-132;Relais, Schütze;;;;;;;;;;;4044918112949
-Wago 289-436 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-436;Wago;289-436;;;1;stk;Schaltgerät / Relais / Schütz;;;289-436;Relais, Schütze;;;;;;;;;;;4045454432829
-Wago 789-120 – Gehäuse 55 mm grau;WG.789-120;Wago;789-120;;;1;stk;Schaltgerät / Relais / Schütz;;;789-120;Relais, Schütze;;;;;;;;;;;4044918112840
-Wago 286-312/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-312/004-000;Wago;286-312/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-312/004-000;Relais, Schütze;24 V;;;;;;;;;;4055143105002
-Wago 289-577 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-577;Wago;289-577;;;1;stk;Schaltgerät / Relais / Schütz;;;289-577;Relais, Schütze;;;;;;;;;;;4045454399931
-Wago 859-735 – Optokopplermodul,Eingangsnennspannung DC;WG.859-735;Wago;859-735;;;1;stk;Schaltgerät / Relais / Schütz;;;859-735;Relais, Schütze;;;;;;;;;;;4055143600231
-Wago 286-640/004-000 – Zeitrelaismodul Eingangsnennspannung DC;WG.286-640/004-000;Wago;286-640/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-640/004-000;Relais, Schütze;;;;;;;;;;;4017332310635
-Wago 859-753 – Optokopplermodul,Eingangsnennspannung DC;WG.859-753;Wago;859-753;;;1;stk;Schaltgerät / Relais / Schütz;;;859-753;Relais, Schütze;;;;;;;;;;;4066966423389
-Wago 286-665 – Stromflussüberwachungsbaustein AC-Ströme;WG.286-665;Wago;286-665;;;1;stk;Schaltgerät / Relais / Schütz;;;286-665;Relais, Schütze;;;;;;;;;;;4050821254850
-Wago 857-1330 – Relaismodul 2-fach Eingangsnennspannung;WG.857-1330;Wago;857-1330;;;1;stk;Schaltgerät / Relais / Schütz;;;857-1330;Relais, Schütze;;;;;;;;;;;4066966380125
-Wago 830-800/000-303 – Potentialverteilermodul,1 Potential,mit;WG.830-800/000-303;Wago;830-800/000-303;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-303;Relais, Schütze;;;;;;;;;;;4055143379304
-Wago 787-1685/000-070 – Redundanzmodul Eingangsspannung 2 x DC 2;WG.787-1685/000-07;Wago;787-1685/000-07;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1685/000-070;Relais, Schütze;;;;;;;;;;;4066966256413
-Wago 788-304/003-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-304/003-000;Wago;788-304/003-000;;;1;stk;Schaltgerät / Relais / Schütz;;;788-304/003-000;Relais, Schütze;24 V;;;;;;;;;;4045454606916
-Wago 2042-3074 – Relaismodul Eingangsnennspannung DC 24 V;WG.2042-3074;Wago;2042-3074;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-3074;Relais, Schütze;24 V;;;;;;;;;;4055143606820
-Wago 2857-569 – 1-Phasen-Leistungsmessumformer Strom- un;WG.2857-569;Wago;2857-569;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-569;Relais, Schütze;;;;;;;;;;;4055143907323
-Wago 289-504 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-504;Wago;289-504;;;1;stk;Schaltgerät / Relais / Schütz;;;289-504;Relais, Schütze;;;;;;;;;;;4045454783129
-Wago 857-167 – Elementar-Solid-State-Relais Eingangsnen;WG.857-167;Wago;857-167;;;1;stk;Schaltgerät / Relais / Schütz;;;857-167;Relais, Schütze;;;;;;;;;;;4045454997656
-Wago 289-586 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-586;Wago;289-586;;;1;stk;Schaltgerät / Relais / Schütz;;;289-586;Relais, Schütze;;;;;;;;;;;4045454413606
-Wago 830-800/000-307 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-307;Wago;830-800/000-307;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-307;Relais, Schütze;;;;;;;;;;;4055143379342
-Wago 859-501 – Rahmen zur Vergrößerung der Klemmenbreit;WG.859-501;Wago;859-501;;;1;stk;Schaltgerät / Relais / Schütz;;;859-501;Relais, Schütze;;;;;;;;;;;4044918500494
-Wago 859-110 – Universelles anreihbares Elektronikgehäu;WG.859-110;Wago;859-110;;;1;stk;Schaltgerät / Relais / Schütz;;;859-110;Relais, Schütze;;;;;;;;;;;4050821809654
-Wago 830-800/000-317 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-317;Wago;830-800/000-317;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-317;Relais, Schütze;;;;;;;;;;;4055143380119
-Wago 859-761 – Optokopplermodul Eingangsnennspannung DC;WG.859-761;Wago;859-761;;;1;stk;Schaltgerät / Relais / Schütz;;;859-761;Relais, Schütze;;;;;;;;;;;4066966423365
-Wago 289-459 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-459;Wago;289-459;;;1;stk;Schaltgerät / Relais / Schütz;;;289-459;Relais, Schütze;;;;;;;;;;;4045454409722
-Wago 830-800/000-314 – Potentialverteilermodul,1 Potential,mit;WG.830-800/000-314;Wago;830-800/000-314;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-314;Relais, Schütze;;;;;;;;;;;4055143379397
-Wago 858-324 – Relaismodul Eingangsnennspannung DC 24 V;WG.858-324;Wago;858-324;;;1;stk;Schaltgerät / Relais / Schütz;;;858-324;Relais, Schütze;24 V;;;;;;;;;;4055143567732
-Wago 859-391 – Relaismodul Eingangsnennspannung DC 110;WG.859-391;Wago;859-391;;;1;stk;Schaltgerät / Relais / Schütz;;;859-391;Relais, Schütze;;;;;;;;;;;4055143604253
-Wago 787-878/001-3000 – Reinblei-Akku-Modul Eingangsspannung DC;WG.787-878/001-300;Wago;787-878/001-300;;;1;stk;Schaltgerät / Relais / Schütz;;;787-878/001-3000;Relais, Schütze;;;;;;;;;;;4055143739177
-Wago 789-127 – Leiterplattenklemme 2,5 mm2 Rastermaß 5;WG.789-127;Wago;789-127;;;1;stk;Schaltgerät / Relais / Schütz;;;789-127;Relais, Schütze;;;;;;;;;;;4044918610537
-Wago 289-174/790-108 – Übergabemodul RJ-45 Leiterplattenklemmen;WG.289-174/790-108;Wago;289-174/790-108;;;1;stk;Schaltgerät / Relais / Schütz;;;289-174/790-108;Relais, Schütze;;;;;;;;;;;4045454317515
-Wago 858-504 – Relaismodul Eingangsnennspannung AC 24 V;WG.858-504;Wago;858-504;;;1;stk;Schaltgerät / Relais / Schütz;;;858-504;Relais, Schütze;24 V;;;;;;;;;;4055143568371
-Wago 289-624 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-624;Wago;289-624;;;1;stk;Schaltgerät / Relais / Schütz;;;289-624;Relais, Schütze;;;;;;;;;;;4045454516451
-Wago 788-155 – Elementarrelais Eingangsnennspannung DC;WG.788-155;Wago;788-155;;;1;stk;Schaltgerät / Relais / Schütz;;;788-155;Relais, Schütze;;;;;;;;;;;4050821867777
-Wago 858-354 – Relaismodul Eingangsnennspannung DC 24 V;WG.858-354;Wago;858-354;;;1;stk;Schaltgerät / Relais / Schütz;;;858-354;Relais, Schütze;24 V;;;;;;;;;;4055143568333
-Wago 857-155 – Elementarrelais Eingangsnennspannung DC;WG.857-155;Wago;857-155;;;1;stk;Schaltgerät / Relais / Schütz;;;857-155;Relais, Schütze;;;;;;;;;;;4045454551025
-Wago 830-800/000-308 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-308;Wago;830-800/000-308;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-308;Relais, Schütze;;;;;;;;;;;4055143379359
-Wago 789-122 – Deckel 55 mm grau;WG.789-122;Wago;789-122;;;1;stk;Schaltgerät / Relais / Schütz;;;789-122;Relais, Schütze;;;;;;;;;;;4044918112857
-Wago 788-356 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-356;Wago;788-356;;;1;stk;Schaltgerät / Relais / Schütz;;;788-356;Relais, Schütze;24 V;;;;;;;;;;4045454540753
-Wago 857-150 – Elementarrelais Eingangsnennspannung DC;WG.857-150;Wago;857-150;;;1;stk;Schaltgerät / Relais / Schütz;;;857-150;Relais, Schütze;;;;;;;;;;;4050821868293
-Wago 859-708 – Optokopplermodul,Eingangsnennspannung DC;WG.859-708;Wago;859-708;;;1;stk;Schaltgerät / Relais / Schütz;;;859-708;Relais, Schütze;;;;;;;;;;;4066966423792
-Wago 858-154 – Elementarrelais Eingangsnennspannung AC;WG.858-154;Wago;858-154;;;1;stk;Schaltgerät / Relais / Schütz;;;858-154;Relais, Schütze;;;;;;;;;;;4055143532075
-Wago 859-702 – Optokopplermodul,Eingangsnennspannung DC;WG.859-702;Wago;859-702;;;1;stk;Schaltgerät / Relais / Schütz;;;859-702;Relais, Schütze;;;;;;;;;;;4066966424003
-Wago 858-517 – Relaismodul Eingangsnennspannung AC 115;WG.858-517;Wago;858-517;;;1;stk;Schaltgerät / Relais / Schütz;;;858-517;Relais, Schütze;;;;;;;;;;;4055143567855
-Wago 859-409/000-006 – Brücker für Brückungsschacht 9-fach blau;WG.859-409/000-006;Wago;859-409/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-409/000-006;Relais, Schütze;;;;;;;;;;;4045454498412
-Wago 859-762 – Optokopplermodul Eingangsnennspannung DC;WG.859-762;Wago;859-762;;;1;stk;Schaltgerät / Relais / Schütz;;;859-762;Relais, Schütze;;;;;;;;;;;4066966423433
-Wago 788-148 – Filtermodul RC-Filterglied Nennspannung;WG.788-148;Wago;788-148;;;1;stk;Schaltgerät / Relais / Schütz;;;788-148;Relais, Schütze;;;;;;;;;;;4050821583547
-Wago 787-2861/050-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/050-00;Wago;787-2861/050-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/050-000;Relais, Schütze;;;;;;;;;;;4066966241686
-Wago 788-157 – Elementarrelais Eingangsnennspannung DC;WG.788-157;Wago;788-157;;;1;stk;Schaltgerät / Relais / Schütz;;;788-157;Relais, Schütze;;;;;;;;;;;4045454396640
-Wago 289-401 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-401;Wago;289-401;;;1;stk;Schaltgerät / Relais / Schütz;;;289-401;Relais, Schütze;;;;;;;;;;;4045454353391
-Wago 789-126 – Löseschlitten weiß;WG.789-126;Wago;789-126;;;1;stk;Schaltgerät / Relais / Schütz;;;789-126;Relais, Schütze;;;;;;;;;;;4044918112888
-Wago 789-124 – Abdeckung transparent transparent;WG.789-124;Wago;789-124;;;1;stk;Schaltgerät / Relais / Schütz;;;789-124;Relais, Schütze;;;;;;;;;;;4044918112864
-Wago 859-403/000-005 – Brücker für Brückungsschacht 3-fach rot;WG.859-403/000-005;Wago;859-403/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-403/000-005;Relais, Schütze;;;;;;;;;;;4066966270853
-Wago 286-304/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-304/004-000;Wago;286-304/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-304/004-000;Relais, Schütze;24 V;;;;;;;;;;4045454427962
-Wago 788-313 – Relaismodul Eingangsnennspannung DC 48 V;WG.788-313;Wago;788-313;;;1;stk;Schaltgerät / Relais / Schütz;;;788-313;Relais, Schütze;48 V;;;;;;;;;;4045454550370
-Wago 289-621 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-621;Wago;289-621;;;1;stk;Schaltgerät / Relais / Schütz;;;289-621;Relais, Schütze;;;;;;;;;;;4045454366995
-Wago 289-714 – Übergabemodul HD-Sub-D Stiftleiste;WG.289-714;Wago;289-714;;;1;stk;Schaltgerät / Relais / Schütz;;;289-714;Relais, Schütze;;;;;;;;;;;4050821279266
-Wago 2042-3839 – Relaismodul Eingangsnennspannung AC/DC 2;WG.2042-3839;Wago;2042-3839;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-3839;Relais, Schütze;;;;;;;;;;;4055143651943
-Wago 2042-7604 – Solid-State-Relaismodul Eingangsnennspan;WG.2042-7604;Wago;2042-7604;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-7604;Relais, Schütze;;;;;;;;;;;4055143748759
-Wago 830-800/000-315 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-315;Wago;830-800/000-315;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-315;Relais, Schütze;;;;;;;;;;;4055143380089
-Wago 788-353 – Relaismodul Eingangsnennspannung DC 12 V;WG.788-353;Wago;788-353;;;1;stk;Schaltgerät / Relais / Schütz;;;788-353;Relais, Schütze;12 V;;;;;;;;;;4045454545864
-Wago 830-800/000-302 – Potentialverteilermodul,1 Potential,mit;WG.830-800/000-302;Wago;830-800/000-302;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-302;Relais, Schütze;;;;;;;;;;;4055143375993
-Wago 288-825 – Potentialverteilermodul 4 Potentiale mit;WG.288-825;Wago;288-825;;;1;stk;Schaltgerät / Relais / Schütz;;;288-825;Relais, Schütze;;;;;;;;;;;4045454423476
-Wago 2042-3004 – Relaismodul Eingangsnennspannung DC 24 V;WG.2042-3004;Wago;2042-3004;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-3004;Relais, Schütze;24 V;;;;;;;;;;4055143709477
-Wago 289-501 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-501;Wago;289-501;;;1;stk;Schaltgerät / Relais / Schütz;;;289-501;Relais, Schütze;;;;;;;;;;;4045454353452
-Wago 288-870/000-030 – Potentialverteilermodul 4 Potentiale mit;WG.288-870/000-030;Wago;288-870/000-030;;;1;stk;Schaltgerät / Relais / Schütz;;;288-870/000-030;Relais, Schütze;;;;;;;;;;;4055143107662
-Wago 2042-3064 – Relaismodul Eingangsnennspannung DC 24 V;WG.2042-3064;Wago;2042-3064;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-3064;Relais, Schütze;24 V;;;;;;;;;;4055143651714
-Wago 289-404 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-404;Wago;289-404;;;1;stk;Schaltgerät / Relais / Schütz;;;289-404;Relais, Schütze;;;;;;;;;;;4045454783112
-Wago 289-402 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-402;Wago;289-402;;;1;stk;Schaltgerät / Relais / Schütz;;;289-402;Relais, Schütze;;;;;;;;;;;4045454864781
-Wago 289-553 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-553;Wago;289-553;;;1;stk;Schaltgerät / Relais / Schütz;;;289-553;Relais, Schütze;;;;;;;;;;;4045454498559
-Wago 289-652 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-652;Wago;289-652;;;1;stk;Schaltgerät / Relais / Schütz;;;289-652;Relais, Schütze;;;;;;;;;;;4045454725747
-Wago 286-752/002-000 – Optokopplermodul,Eingangsnennspannung DC;WG.286-752/002-000;Wago;286-752/002-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-752/002-000;Relais, Schütze;;;;;;;;;;;4050821371472
-Wago 286-792 – Optokopplermodul Statusanzeige rot grau;WG.286-792;Wago;286-792;;;1;stk;Schaltgerät / Relais / Schütz;;;286-792;Relais, Schütze;;;;;;;;;;;4045454860448
-Wago 289-597 – Übergabemodul;WG.289-597;Wago;289-597;;;1;stk;Schaltgerät / Relais / Schütz;;;289-597;Relais, Schütze;;;;;;;;;;;4045454353551
-Wago 288-870/000-040 – Potentialverteilermodul 8 Potentiale mit;WG.288-870/000-040;Wago;288-870/000-040;;;1;stk;Schaltgerät / Relais / Schütz;;;288-870/000-040;Relais, Schütze;;;;;;;;;;;4055143107679
-Wago 859-722 – Optokopplermodul,Eingangsnennspannung DC;WG.859-722;Wago;859-722;;;1;stk;Schaltgerät / Relais / Schütz;;;859-722;Relais, Schütze;;;;;;;;;;;4066966181883
-Wago 830-800/000-305 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-305;Wago;830-800/000-305;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-305;Relais, Schütze;;;;;;;;;;;4055143379328
-Wago 859-407/000-006 – Brücker für Brückungsschacht 7-fach blau;WG.859-407/000-006;Wago;859-407/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-407/000-006;Relais, Schütze;;;;;;;;;;;4045454498405
-Wago 788-710 – Solid-State-Relaismodul Eingangsnennspan;WG.788-710;Wago;788-710;;;1;stk;Schaltgerät / Relais / Schütz;;;788-710;Relais, Schütze;;;;;;;;;;;4066966128055
-Wago 789-536 – Relaismodul Eingangsnennspannung AC/DC 2;WG.789-536;Wago;789-536;;;1;stk;Schaltgerät / Relais / Schütz;;;789-536;Relais, Schütze;;;;;;;;;;;4017332814850
-Wago 830-800/000-316 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-316;Wago;830-800/000-316;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-316;Relais, Schütze;;;;;;;;;;;4055143380096
-Wago 858-528 – Relaismodul Eingangsnennspannung AC 230;WG.858-528;Wago;858-528;;;1;stk;Schaltgerät / Relais / Schütz;;;858-528;Relais, Schütze;;;;;;;;;;;4055143567701
-Wago 859-306 – Relaismodul Eingangsnennspannung DC 60 V;WG.859-306;Wago;859-306;;;1;stk;Schaltgerät / Relais / Schütz;;;859-306;Relais, Schütze;60 V;;;;;;;;;;4055143602716
-Wago 289-650 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-650;Wago;289-650;;;1;stk;Schaltgerät / Relais / Schütz;;;289-650;Relais, Schütze;;;;;;;;;;;4045454013196
-Wago 289-707 – Übergabemodul HD-Sub-D Buchsenleiste;WG.289-707;Wago;289-707;;;1;stk;Schaltgerät / Relais / Schütz;;;289-707;Relais, Schütze;;;;;;;;;;;4050821328308
-Wago 857-164 – Elementar-Solid-State-Relais Eingangsnen;WG.857-164;Wago;857-164;;;1;stk;Schaltgerät / Relais / Schütz;;;857-164;Relais, Schütze;;;;;;;;;;;4045454997670
-Wago 289-708 – Übergabemodul HD-Sub-D Buchsenleiste;WG.289-708;Wago;289-708;;;1;stk;Schaltgerät / Relais / Schütz;;;289-708;Relais, Schütze;;;;;;;;;;;4045454344290
-Wago 286-336/001-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-336/001-000;Wago;286-336/001-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-336/001-000;Relais, Schütze;24 V;;;;;;;;;;4055143104746
-Wago 286-328/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-328/004-000;Wago;286-328/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-328/004-000;Relais, Schütze;24 V;;;;;;;;;;4055143104739
-Wago 288-320 – Relaismodul Eingangsnennspannung DC 24 V;WG.288-320;Wago;288-320;;;1;stk;Schaltgerät / Relais / Schütz;;;288-320;Relais, Schütze;24 V;;;;;;;;;;4045454362492
-Wago 830-800/000-306 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-306;Wago;830-800/000-306;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-306;Relais, Schütze;;;;;;;;;;;4055143379335
-Wago 787-785/000-040 – Redundanzmodul Eingangsspannung 2 x DC 9;WG.787-785/000-040;Wago;787-785/000-040;;;1;stk;Schaltgerät / Relais / Schütz;;;787-785/000-040;Relais, Schütze;;;;;;;;;;;4055143889704
-Wago 788-730 – Solid-State-Relaismodul Eingangsnennspan;WG.788-730;Wago;788-730;;;1;stk;Schaltgerät / Relais / Schütz;;;788-730;Relais, Schütze;;;;;;;;;;;4066966128062
-Wago 857-815 – Temperaturmessumformer für RTD-Sensoren;WG.857-815;Wago;857-815;;;1;stk;Schaltgerät / Relais / Schütz;;;857-815;Relais, Schütze;;;;;;;;;;;4055143475648
-Wago 788-179 – Elementarrelais Eingangsnennspannung AC;WG.788-179;Wago;788-179;;;1;stk;Schaltgerät / Relais / Schütz;;;788-179;Relais, Schütze;;;;;;;;;;;4050821867906
-Wago 286-320/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-320/004-000;Wago;286-320/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-320/004-000;Relais, Schütze;24 V;;;;;;;;;;4017332426923
-Wago 788-906 – Relaismodul mit zwangsgeführten Kontakte;WG.788-906;Wago;788-906;;;1;stk;Schaltgerät / Relais / Schütz;;;788-906;Relais, Schütze;;;;;;;;;;;4045454515126
-Wago 859-403/000-006 – Brücker für Brückungsschacht 3-fach blau;WG.859-403/000-006;Wago;859-403/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-403/000-006;Relais, Schütze;;;;;;;;;;;4066966271973
-Wago 289-541 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-541;Wago;289-541;;;1;stk;Schaltgerät / Relais / Schütz;;;289-541;Relais, Schütze;;;;;;;;;;;4045454413569
-Wago 286-664 – Stromflussüberwachungsbaustein AC-Ströme;WG.286-664;Wago;286-664;;;1;stk;Schaltgerät / Relais / Schütz;;;286-664;Relais, Schütze;;;;;;;;;;;4050821654407
-Wago 288-600 – Stangenprofil Größe 1 1 m lang grau;WG.288-600;Wago;288-600;;;1;stk;Schaltgerät / Relais / Schütz;;;288-600;Relais, Schütze;;;;;;;;;;;4017332639484
-Wago 288-601 – Seitenabschluss Größe 1 klein grau;WG.288-601;Wago;288-601;;;1;stk;Schaltgerät / Relais / Schütz;;;288-601;Relais, Schütze;;;;;;;;;;;4017332612180
-Wago 859-410/000-006 – Brücker für Brückungsschacht 10-fach bla;WG.859-410/000-006;Wago;859-410/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-410/000-006;Relais, Schütze;;;;;;;;;;;4066966273953
-Wago 859-797 – Optokopplermodul Eingangsnennspannung DC;WG.859-797;Wago;859-797;;;1;stk;Schaltgerät / Relais / Schütz;;;859-797;Relais, Schütze;;;;;;;;;;;4055143606424
-Wago 858-307 – Relaismodul Eingangsnennspannung DC 110;WG.858-307;Wago;858-307;;;1;stk;Schaltgerät / Relais / Schütz;;;858-307;Relais, Schütze;;;;;;;;;;;4055143567862
-Wago 787-1664/212-1000 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/212-10;Wago;787-1664/212-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/212-1000;Relais, Schütze;;;;;;;;;;;4055143319973
-Wago 788-154 – Elementarrelais Eingangsnennspannung DC;WG.788-154;Wago;788-154;;;1;stk;Schaltgerät / Relais / Schütz;;;788-154;Relais, Schütze;;;;;;;;;;;4045454396633
-Wago 289-713 – Übergabemodul HD-Sub-D Buchsenleiste;WG.289-713;Wago;289-713;;;1;stk;Schaltgerät / Relais / Schütz;;;289-713;Relais, Schütze;;;;;;;;;;;4050821087144
-Wago 286-376 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-376;Wago;286-376;;;1;stk;Schaltgerät / Relais / Schütz;;;286-376;Relais, Schütze;24 V;;;;;;;;;;4045454717933
-Wago 286-662 – Stromflussüberwachungsbaustein DC-Ströme;WG.286-662;Wago;286-662;;;1;stk;Schaltgerät / Relais / Schütz;;;286-662;Relais, Schütze;;;;;;;;;;;4045454415730
-Wago 859-500 – WAGO Prüfstift 1 mm 30 V AC / 60 V DC;WG.859-500;Wago;859-500;;;1;stk;Schaltgerät / Relais / Schütz;;;859-500;Relais, Schütze;30 V AC;;;;;;;;;;4050821226949
-Wago 857-358/006-000 – Relaismodul Eingangsnennspannung AC 230;WG.857-358/006-000;Wago;857-358/006-000;;;1;stk;Schaltgerät / Relais / Schütz;;;857-358/006-000;Relais, Schütze;;;;;;;;;;;4050821873396
-Wago 859-732 – Optokopplermodul,Eingangsnennspannung DC;WG.859-732;Wago;859-732;;;1;stk;Schaltgerät / Relais / Schütz;;;859-732;Relais, Schütze;;;;;;;;;;;4066966423457
-Wago 859-759 – Optokopplermodul,Eingangsnennspannung DC;WG.859-759;Wago;859-759;;;1;stk;Schaltgerät / Relais / Schütz;;;859-759;Relais, Schütze;;;;;;;;;;;4055143606141
-Wago 288-602 – Fuß für TS 35 grau;WG.288-602;Wago;288-602;;;1;stk;Schaltgerät / Relais / Schütz;;;288-602;Relais, Schütze;;;;;;;;;;;4017332612197
-Wago 859-758 – Optokopplermodul,Eingangsnennspannung DC;WG.859-758;Wago;859-758;;;1;stk;Schaltgerät / Relais / Schütz;;;859-758;Relais, Schütze;;;;;;;;;;;4055143606127
-Wago 859-737 – Optokopplermodul,Eingangsnennspannung DC;WG.859-737;Wago;859-737;;;1;stk;Schaltgerät / Relais / Schütz;;;859-737;Relais, Schütze;;;;;;;;;;;4055143605328
-Wago 859-392 – Relaismodul Eingangsnennspannung DC 24 V;WG.859-392;Wago;859-392;;;1;stk;Schaltgerät / Relais / Schütz;;;859-392;Relais, Schütze;24 V;;;;;;;;;;4055143604376
-Wago 288-936 – Bauteilmodul mit Widerstand;WG.288-936;Wago;288-936;;;1;stk;Schaltgerät / Relais / Schütz;;;288-936;Relais, Schütze;;;;;;;;;;;4045454526382
-Wago 289-128/002-000 – Bauteilmodul mit Widerstand mit 1 Stück;WG.289-128/002-000;Wago;289-128/002-000;;;1;stk;Schaltgerät / Relais / Schütz;;;289-128/002-000;Relais, Schütze;;;;;;;;;;;4055143324618
-Wago 788-357 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-357;Wago;788-357;;;1;stk;Schaltgerät / Relais / Schütz;;;788-357;Relais, Schütze;24 V;;;;;;;;;;4045454988586
-Wago 859-739 – Optokopplermodul Eingangsnennspannung DC;WG.859-739;Wago;859-739;;;1;stk;Schaltgerät / Relais / Schütz;;;859-739;Relais, Schütze;;;;;;;;;;;4055143605397
-Wago 859-410/000-005 – Brücker für Brückungsschacht 10-fach rot;WG.859-410/000-005;Wago;859-410/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-410/000-005;Relais, Schütze;;;;;;;;;;;4066966274820
-Wago 788-156 – Elementarrelais Eingangsnennspannung DC;WG.788-156;Wago;788-156;;;1;stk;Schaltgerät / Relais / Schütz;;;788-156;Relais, Schütze;;;;;;;;;;;4044918971881
-Wago 788-384 – Relaismodul mit zwangsgeführten Kontakte;WG.788-384;Wago;788-384;;;1;stk;Schaltgerät / Relais / Schütz;;;788-384;Relais, Schütze;;;;;;;;;;;4055143184175
-Wago 286-344/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-344/004-000;Wago;286-344/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-344/004-000;Relais, Schütze;24 V;;;;;;;;;;4055143104753
-Wago 788-751 – Elementar-Solid-State-Relais Eingangsnen;WG.788-751;Wago;788-751;;;1;stk;Schaltgerät / Relais / Schütz;;;788-751;Relais, Schütze;;;;;;;;;;;4045454729509
-Wago 787-1664/000-054 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-05;Wago;787-1664/000-05;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-054;Relais, Schütze;;;;;;;;;;;4055143318860
-Wago 2857-122 – Leergehäuse;WG.2857-122;Wago;2857-122;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-122;Relais, Schütze;;;;;;;;;;;4050821561439
-Wago 289-195 – Übergabemodul RJ-45 Schneidklemmtechnik;WG.289-195;Wago;289-195;;;1;stk;Schaltgerät / Relais / Schütz;;;289-195;Relais, Schütze;;;;;;;;;;;4055143292986
-Wago 859-734 – Optokopplermodul,Eingangsnennspannung DC;WG.859-734;Wago;859-734;;;1;stk;Schaltgerät / Relais / Schütz;;;859-734;Relais, Schütze;;;;;;;;;;;4066966181890
-Wago 788-512 – Relaismodul Eingangsnennspannung AC 24 V;WG.788-512;Wago;788-512;;;1;stk;Schaltgerät / Relais / Schütz;;;788-512;Relais, Schütze;24 V;;;;;;;;;;4045454424145
-Wago 788-113 – Brücker für Brückungsschacht 2-fach lich;WG.788-113;Wago;788-113;;;1;stk;Schaltgerät / Relais / Schütz;;;788-113;Relais, Schütze;;;;;;;;;;;4044918508605
-Wago 787-2861/100-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/100-00;Wago;787-2861/100-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/100-000;Relais, Schütze;;;;;;;;;;;4066966241839
-Wago 787-1668/106-054 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/106-05;Wago;787-1668/106-05;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/106-054;Relais, Schütze;;;;;;;;;;;4055143380423
-Wago 286-752 – Optokopplermodul Eingangsnennspannung DC;WG.286-752;Wago;286-752;;;1;stk;Schaltgerät / Relais / Schütz;;;286-752;Relais, Schütze;;;;;;;;;;;4050821336822
-Wago 288-001 – Montagesockel grau;WG.288-001;Wago;288-001;;;1;stk;Schaltgerät / Relais / Schütz;;;288-001;Relais, Schütze;;;;;;;;;;;4017332159548
-Wago 288-002 – Kombifuß anrastbar passend zu TS 15, TS;WG.288-002;Wago;288-002;;;1;stk;Schaltgerät / Relais / Schütz;;;288-002;Relais, Schütze;;;;;;;;;;;4017332159555
-Wago 289-121 – Bauteilmodul mit Diode mit 14 Stück Diod;WG.289-121;Wago;289-121;;;1;stk;Schaltgerät / Relais / Schütz;;;289-121;Relais, Schütze;;;;;;;;;;;4045454193027
-Wago 289-151 – Bauteilmodul mit Diode grau;WG.289-151;Wago;289-151;;;1;stk;Schaltgerät / Relais / Schütz;;;289-151;Relais, Schütze;;;;;;;;;;;4045454380960
-Wago 289-102 – Leiterplatte zum Selbstbestücken mit 8 B;WG.289-102;Wago;289-102;;;1;stk;Schaltgerät / Relais / Schütz;;;289-102;Relais, Schütze;;;;;;;;;;;4045454192754
-Wago 289-201 – Bauteilmodul mit LED mit 16 Stück LED ro;WG.289-201;Wago;289-201;;;1;stk;Schaltgerät / Relais / Schütz;;;289-201;Relais, Schütze;;;;;;;;;;;4045454532109
-Wago 289-456 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-456;Wago;289-456;;;1;stk;Schaltgerät / Relais / Schütz;;;289-456;Relais, Schütze;;;;;;;;;;;4045454417819
-Wago 289-547 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-547;Wago;289-547;;;1;stk;Schaltgerät / Relais / Schütz;;;289-547;Relais, Schütze;;;;;;;;;;;4045454362171
-Wago 289-548 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-548;Wago;289-548;;;1;stk;Schaltgerät / Relais / Schütz;;;289-548;Relais, Schütze;;;;;;;;;;;4045454366971
-Wago 787-1664/000-100 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-10;Wago;787-1664/000-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-100;Relais, Schütze;;;;;;;;;;;4055143894647
-Wago 787-3861/000-2000 – Potentialverteilermodul 1 Potential mit;WG.787-3861/000-20;Wago;787-3861/000-20;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/000-2000;Relais, Schütze;;;;;;;;;;;4066966392807
-Wago 787-3861/000-1000 – Potentialverteilermodul 1 Potential mit;WG.787-3861/000-10;Wago;787-3861/000-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/000-1000;Relais, Schütze;;;;;;;;;;;4066966392739
-Wago 858-171 – Elementarrelais Eingangsnennspannung DC;WG.858-171;Wago;858-171;;;1;stk;Schaltgerät / Relais / Schütz;;;858-171;Relais, Schütze;;;;;;;;;;;4055143532068
-Wago 858-170 – Elementarrelais Eingangsnennspannung DC;WG.858-170;Wago;858-170;;;1;stk;Schaltgerät / Relais / Schütz;;;858-170;Relais, Schütze;;;;;;;;;;;4055143531481
-Wago 787-1662/000-250 – Elektronischer Schutzschalter 2-kanalig;WG.787-1662/000-25;Wago;787-1662/000-25;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1662/000-250;Relais, Schütze;;;;;;;;;;;4055143355117
-Wago 788-152 – Elementarrelais Eingangsnennspannung DC;WG.788-152;Wago;788-152;;;1;stk;Schaltgerät / Relais / Schütz;;;788-152;Relais, Schütze;;;;;;;;;;;4050821867753
-Wago 787-2861/800-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/800-00;Wago;787-2861/800-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/800-000;Relais, Schütze;;;;;;;;;;;4066966241761
-Wago 787-1664/000-080 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-08;Wago;787-1664/000-08;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-080;Relais, Schütze;;;;;;;;;;;4055143899239
-Wago 787-1664/000-011 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-01;Wago;787-1664/000-01;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-011;Relais, Schütze;;;;;;;;;;;4055143727686
-Wago 787-1671 – Blei-Vlies-Akku-Modul Eingangsspannung D;WG.787-1671;Wago;787-1671;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1671;Relais, Schütze;;;;;;;;;;;4055143535724
-Wago 787-1664/004-1000 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/004-10;Wago;787-1664/004-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/004-1000;Relais, Schütze;;;;;;;;;;;4055143896467
-Wago 787-1668/000-054 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/000-05;Wago;787-1668/000-05;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/000-054;Relais, Schütze;;;;;;;;;;;4055143329590
-Wago 787-2861/108-020 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/108-02;Wago;787-2861/108-02;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/108-020;Relais, Schütze;;;;;;;;;;;4066966213348
-Wago 787-1662/004-1000 – Elektronischer Schutzschalter 2-kanalig;WG.787-1662/004-10;Wago;787-1662/004-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1662/004-1000;Relais, Schütze;;;;;;;;;;;4055143896320
-Wago 789-324 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-324;Wago;789-324;;;1;stk;Schaltgerät / Relais / Schütz;;;789-324;Relais, Schütze;24 V;;;;;;;;;;4050821640509
-Wago 788-172 – Elementarrelais Eingangsnennspannung AC;WG.788-172;Wago;788-172;;;1;stk;Schaltgerät / Relais / Schütz;;;788-172;Relais, Schütze;;;;;;;;;;;4045454620967
-Wago 787-2861/600-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/600-00;Wago;787-2861/600-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/600-000;Relais, Schütze;;;;;;;;;;;4066966241754
-Wago 787-1662/000-054 – Elektronischer Schutzschalter 2-kanalig;WG.787-1662/000-05;Wago;787-1662/000-05;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1662/000-054;Relais, Schütze;;;;;;;;;;;4055143373012
-Wago 787-1668/000-250 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/000-25;Wago;787-1668/000-25;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/000-250;Relais, Schütze;;;;;;;;;;;4055143329620
-Wago 787-980 – Funkentstörfilter, 1-phasig Funkentstörf;WG.787-980;Wago;787-980;;;1;stk;Schaltgerät / Relais / Schütz;;;787-980;Relais, Schütze;;;;;;;;;;;4055143364515
-Wago 788-180 – Elementarrelais Eingangsnennspannung AC;WG.788-180;Wago;788-180;;;1;stk;Schaltgerät / Relais / Schütz;;;788-180;Relais, Schütze;;;;;;;;;;;4050821867920
-Wago 787-1668/000-004 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/000-00;Wago;787-1668/000-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/000-004;Relais, Schütze;;;;;;;;;;;4050821804352
-Wago 787-2861/200-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/200-00;Wago;787-2861/200-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/200-000;Relais, Schütze;;;;;;;;;;;4066966241846
-Wago 787-2861/400-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/400-00;Wago;787-2861/400-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/400-000;Relais, Schütze;;;;;;;;;;;4066966241747
-Wago 788-118 – Brücker für Brückungsschacht 2-fach lich;WG.788-118;Wago;788-118;;;1;stk;Schaltgerät / Relais / Schütz;;;788-118;Relais, Schütze;;;;;;;;;;;4066966274936
-Wago 788-150 – Elementarrelais Eingangsnennspannung DC;WG.788-150;Wago;788-150;;;1;stk;Schaltgerät / Relais / Schütz;;;788-150;Relais, Schütze;;;;;;;;;;;4045454303778
-Wago 789-520 – Relaismodul Eingangsnennspannung AC 24 V;WG.789-520;Wago;789-520;;;1;stk;Schaltgerät / Relais / Schütz;;;789-520;Relais, Schütze;24 V;;;;;;;;;;4050821421665
-Wago 857-560 – Spannungsmessumformer Spannungseingangss;WG.857-560;Wago;857-560;;;1;stk;Schaltgerät / Relais / Schütz;;;857-560;Relais, Schütze;;;;;;;;;;;4055143481571
-Wago 787-1664/000-250 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-25;Wago;787-1664/000-25;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-250;Relais, Schütze;;;;;;;;;;;4055143317559
-Wago 787-1668/000-080 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/000-08;Wago;787-1668/000-08;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/000-080;Relais, Schütze;;;;;;;;;;;4055143937030
-Wago 788-541 – Relaismodul Eingangsnennspannung AC 24 V;WG.788-541;Wago;788-541;;;1;stk;Schaltgerät / Relais / Schütz;;;788-541;Relais, Schütze;24 V;;;;;;;;;;4050821226895
-Wago 787-1668/000-200 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/000-20;Wago;787-1668/000-20;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/000-200;Relais, Schütze;;;;;;;;;;;4055143329606
-Wago 787-1664/000-200 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-20;Wago;787-1664/000-20;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-200;Relais, Schütze;;;;;;;;;;;4055143318884
-Wago 787-1664/106-011 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/106-01;Wago;787-1664/106-01;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/106-011;Relais, Schütze;;;;;;;;;;;4055143727693
-Wago 2857-535/000-001 – Temperaturmessumformer Konfiguration per;WG.2857-535/000-00;Wago;2857-535/000-00;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-535/000-001;Relais, Schütze;;;;;;;;;;;4055143655514
-Wago 286-661 – Stromflussüberwachungsbaustein AC-Ströme;WG.286-661;Wago;286-661;;;1;stk;Schaltgerät / Relais / Schütz;;;286-661;Relais, Schütze;;;;;;;;;;;4017332157476
-Wago 289-966 – Übergabemodul,2xRJ-45,Leiterplattenklemm;WG.289-966;Wago;289-966;;;1;stk;Schaltgerät / Relais / Schütz;;;289-966;Relais, Schütze;;;;;;;;;;;4050821001218
-Wago 788-344 – Relaismodul Eingangsnennspannung DC 110;WG.788-344;Wago;788-344;;;1;stk;Schaltgerät / Relais / Schütz;;;788-344;Relais, Schütze;;;;;;;;;;;4050821226901
-Wago 858-355 – Relaismodul,Eingangsnennspannung DC 24 V;WG.858-355;Wago;858-355;;;1;stk;Schaltgerät / Relais / Schütz;;;858-355;Relais, Schütze;24 V;;;;;;;;;;4055143567879
-Wago 852-116 – Industrial-ECO-Switch 16 Ports 100Base-;WG.852-116;Wago;852-116;;;1;stk;Schaltgerät / Relais / Schütz;;;852-116;Relais, Schütze;;;;;;;;;;;4066966807424
-Wago 787-3861/004-020 – Elektronischer Schutzschalter,1-kanalig,;WG.787-3861/004-02;Wago;787-3861/004-02;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/004-020;Relais, Schütze;;;;;;;;;;;4066966459975
-Wago 286-328 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-328;Wago;286-328;;;1;stk;Schaltgerät / Relais / Schütz;;;286-328;Relais, Schütze;24 V;;;;;;;;;;4045454319540
-Wago 286-368 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-368;Wago;286-368;;;1;stk;Schaltgerät / Relais / Schütz;;;286-368;Relais, Schütze;24 V;;;;;;;;;;4045454384036
-Wago 286-380 – Relaismodul bistabil Eingangsnennspannun;WG.286-380;Wago;286-380;;;1;stk;Schaltgerät / Relais / Schütz;;;286-380;Relais, Schütze;;;;;;;;;;;4045454198008
-Wago 286-640 – Zeitrelaismodul Eingangsnennspannung DC;WG.286-640;Wago;286-640;;;1;stk;Schaltgerät / Relais / Schütz;;;286-640;Relais, Schütze;;;;;;;;;;;4050821806349
-Wago 286-723 – Optokopplermodul Eingangsnennspannung DC;WG.286-723;Wago;286-723;;;1;stk;Schaltgerät / Relais / Schütz;;;286-723;Relais, Schütze;;;;;;;;;;;4045454413682
-Wago 286-791 – Optokopplermodul Eingangsnennspannung DC;WG.286-791;Wago;286-791;;;1;stk;Schaltgerät / Relais / Schütz;;;286-791;Relais, Schütze;;;;;;;;;;;4045454397470
-Wago 286-794 – Optokopplermodul Eingangsnennspannung DC;WG.286-794;Wago;286-794;;;1;stk;Schaltgerät / Relais / Schütz;;;286-794;Relais, Schütze;;;;;;;;;;;4045454586218
-Wago 286-895 – Schaltermodul mit Wechselschalter Schalt;WG.286-895;Wago;286-895;;;1;stk;Schaltgerät / Relais / Schütz;;;286-895;Relais, Schütze;;;;;;;;;;;4045454399801
-Wago 286-896 – Schaltermodul mit Wechseltaster Schaltsp;WG.286-896;Wago;286-896;;;1;stk;Schaltgerät / Relais / Schütz;;;286-896;Relais, Schütze;;;;;;;;;;;4045454198190
-Wago 288-304 – Relaismodul Eingangsnennspannung DC 24 V;WG.288-304;Wago;288-304;;;1;stk;Schaltgerät / Relais / Schütz;;;288-304;Relais, Schütze;24 V;;;;;;;;;;4045454468033
-Wago 288-380 – Relaismodul bistabil Eingangsnennspannun;WG.288-380;Wago;288-380;;;1;stk;Schaltgerät / Relais / Schütz;;;288-380;Relais, Schütze;;;;;;;;;;;4066966422979
-Wago 288-414 – Relaismodul mit zwangsgeführten Kontakte;WG.288-414;Wago;288-414;;;1;stk;Schaltgerät / Relais / Schütz;;;288-414;Relais, Schütze;;;;;;;;;;;4045454192563
-Wago 288-418 – Sicherheitsrelaismodul Eingangsnennspann;WG.288-418;Wago;288-418;;;1;stk;Schaltgerät / Relais / Schütz;;;288-418;Relais, Schütze;;;;;;;;;;;4017332160209
-Wago 288-512 – Relaismodul Eingangsnennspannung AC/DC 2;WG.288-512;Wago;288-512;;;1;stk;Schaltgerät / Relais / Schütz;;;288-512;Relais, Schütze;;;;;;;;;;;4045454413750
-Wago 289-448 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-448;Wago;289-448;;;1;stk;Schaltgerät / Relais / Schütz;;;289-448;Relais, Schütze;;;;;;;;;;;4045454366926
-Wago 289-455 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-455;Wago;289-455;;;1;stk;Schaltgerät / Relais / Schütz;;;289-455;Relais, Schütze;;;;;;;;;;;4045454371159
-Wago 289-458 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-458;Wago;289-458;;;1;stk;Schaltgerät / Relais / Schütz;;;289-458;Relais, Schütze;;;;;;;;;;;4045454480479
-Wago 289-505 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-505;Wago;289-505;;;1;stk;Schaltgerät / Relais / Schütz;;;289-505;Relais, Schütze;;;;;;;;;;;4045454353483
-Wago 289-507 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-507;Wago;289-507;;;1;stk;Schaltgerät / Relais / Schütz;;;289-507;Relais, Schütze;;;;;;;;;;;4045454353520
-Wago 289-522 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-522;Wago;289-522;;;1;stk;Schaltgerät / Relais / Schütz;;;289-522;Relais, Schütze;;;;;;;;;;;4045454385095
-Wago 289-542 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-542;Wago;289-542;;;1;stk;Schaltgerät / Relais / Schütz;;;289-542;Relais, Schütze;;;;;;;;;;;4045454362096
-Wago 289-546 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-546;Wago;289-546;;;1;stk;Schaltgerät / Relais / Schütz;;;289-546;Relais, Schütze;;;;;;;;;;;4045454413583
-Wago 289-550 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-550;Wago;289-550;;;1;stk;Schaltgerät / Relais / Schütz;;;289-550;Relais, Schütze;;;;;;;;;;;4045454371173
-Wago 289-552 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-552;Wago;289-552;;;1;stk;Schaltgerät / Relais / Schütz;;;289-552;Relais, Schütze;;;;;;;;;;;4045454460228
-Wago 289-556 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-556;Wago;289-556;;;1;stk;Schaltgerät / Relais / Schütz;;;289-556;Relais, Schütze;;;;;;;;;;;4045454417857
-Wago 289-557 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-557;Wago;289-557;;;1;stk;Schaltgerät / Relais / Schütz;;;289-557;Relais, Schütze;;;;;;;;;;;4045454432683
-Wago 289-558 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-558;Wago;289-558;;;1;stk;Schaltgerät / Relais / Schütz;;;289-558;Relais, Schütze;;;;;;;;;;;4045454501303
-Wago 289-559 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-559;Wago;289-559;;;1;stk;Schaltgerät / Relais / Schütz;;;289-559;Relais, Schütze;;;;;;;;;;;4045454409746
-Wago 288-003 – Montagesockel für Leiterplatten grau;WG.288-003;Wago;288-003;;;1;stk;Schaltgerät / Relais / Schütz;;;288-003;Relais, Schütze;;;;;;;;;;;4017332278317
-Wago 2857-570/024-000 – 3-Phasen-Leistungsmessumformer 3x277/480;WG.2857-570/024-00;Wago;2857-570/024-00;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-570/024-000;Relais, Schütze;;;;;;;;;;;4066966619928
-Wago 857-354 – Relaismodul Eingangsnennspannung AC/DC 2;WG.857-354;Wago;857-354;;;1;stk;Schaltgerät / Relais / Schütz;;;857-354;Relais, Schütze;;;;;;;;;;;4055143122061
-Wago 859-405/000-005 – Brücker für Brückungsschacht 5-fach rot;WG.859-405/000-005;Wago;859-405/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-405/000-005;Relais, Schütze;;;;;;;;;;;4066966270686
-Wago 859-405/000-006 – Brücker für Brückungsschacht 5-fach blau;WG.859-405/000-006;Wago;859-405/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-405/000-006;Relais, Schütze;;;;;;;;;;;4066966274042
-Wago 859-399 – Relaismodul,Eingangsnennspannung DC 110;WG.859-399;Wago;859-399;;;1;stk;Schaltgerät / Relais / Schütz;;;859-399;Relais, Schütze;;;;;;;;;;;4055143604598
-Wago 286-394/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-394/004-000;Wago;286-394/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-394/004-000;Relais, Schütze;24 V;;;;;;;;;;4045454496388
-Wago 859-744 – Optokopplermodul,Eingangsnennspannung DC;WG.859-744;Wago;859-744;;;1;stk;Schaltgerät / Relais / Schütz;;;859-744;Relais, Schütze;;;;;;;;;;;4055143605458
-Wago 289-620 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-620;Wago;289-620;;;1;stk;Schaltgerät / Relais / Schütz;;;289-620;Relais, Schütze;;;;;;;;;;;4045454362218
-Wago 857-151 – Elementarrelais,Eingangsnennspannung DC;WG.857-151;Wago;857-151;;;1;stk;Schaltgerät / Relais / Schütz;;;857-151;Relais, Schütze;;;;;;;;;;;4055143693257
-Wago 289-447 – Übergabemodul,Sub-Min-D,Stiftleiste;WG.289-447;Wago;289-447;;;1;stk;Schaltgerät / Relais / Schütz;;;289-447;Relais, Schütze;;;;;;;;;;;4045454560515
-Wago 2857-192/3140-000 – Lochrasterplatine 3-2-Anschlussebenen;WG.2857-192/3140-0;Wago;2857-192/3140-0;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-192/3140-000;Relais, Schütze;;;;;;;;;;;4055143080101
-Wago 289-128/006-000 – Bauteilmodul mit Widerstand mit 1 Stück;WG.289-128/006-000;Wago;289-128/006-000;;;1;stk;Schaltgerät / Relais / Schütz;;;289-128/006-000;Relais, Schütze;;;;;;;;;;;4050821253785
-Wago 286-573 – Stromstoßschaltermodul Eingangsnennspann;WG.286-573;Wago;286-573;;;1;stk;Schaltgerät / Relais / Schütz;;;286-573;Relais, Schütze;;;;;;;;;;;4050821485285
-Wago 2042-3859 – Relaismodul Eingangsnennspannung AC/DC 2;WG.2042-3859;Wago;2042-3859;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-3859;Relais, Schütze;;;;;;;;;;;4055143709569
-Wago 788-314 – Relaismodul Eingangsnennspannung DC 60 V;WG.788-314;Wago;788-314;;;1;stk;Schaltgerät / Relais / Schütz;;;788-314;Relais, Schütze;60 V;;;;;;;;;;4045454550387
-Wago 859-317 – Relaismodul Eingangsnennspannung DC 110;WG.859-317;Wago;859-317;;;1;stk;Schaltgerät / Relais / Schütz;;;859-317;Relais, Schütze;;;;;;;;;;;4055143603522
-Wago 859-772 – Optokopplermodul,Eingangsnennspannung AC;WG.859-772;Wago;859-772;;;1;stk;Schaltgerät / Relais / Schütz;;;859-772;Relais, Schütze;;;;;;;;;;;4066966181906
-Wago 2585-344 – Relaismodul,Eingangsnennspannung DC 24 V;WG.2585-344;Wago;2585-344;;;1;stk;Schaltgerät / Relais / Schütz;;;2585-344;Relais, Schütze;24 V;;;;;;;;;;4066966667134
-Wago 2585-144 – Elementarrelais,Eingangsnennspannung DC;WG.2585-144;Wago;2585-144;;;1;stk;Schaltgerät / Relais / Schütz;;;2585-144;Relais, Schütze;;;;;;;;;;;4066966666861
-Wago 288-837 – Potentialverteilermodul 4 Potentiale mit;WG.288-837;Wago;288-837;;;1;stk;Schaltgerät / Relais / Schütz;;;288-837;Relais, Schütze;;;;;;;;;;;4045454287092
-Wago 288-627 – Abdeckprofil Größe 2 1 m lang transparen;WG.288-627;Wago;288-627;;;1;stk;Schaltgerät / Relais / Schütz;;;288-627;Relais, Schütze;;;;;;;;;;;4017332666374
-Wago 286-307/004-000 – Relaismodul Eingangsnennspannung DC 110;WG.286-307/004-000;Wago;286-307/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-307/004-000;Relais, Schütze;;;;;;;;;;;4045454709105
-Wago 289-554 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-554;Wago;289-554;;;1;stk;Schaltgerät / Relais / Schütz;;;289-554;Relais, Schütze;;;;;;;;;;;4045454409739
-Wago 857-369 – Relaismodul Eingangsnennspannung AC/DC 2;WG.857-369;Wago;857-369;;;1;stk;Schaltgerät / Relais / Schütz;;;857-369;Relais, Schütze;;;;;;;;;;;4050821854241
-Wago 788-170 – Elementarrelais Eingangsnennspannung AC;WG.788-170;Wago;788-170;;;1;stk;Schaltgerät / Relais / Schütz;;;788-170;Relais, Schütze;;;;;;;;;;;4050821867852
-Wago 788-178 – Elementarrelais Eingangsnennspannung AC;WG.788-178;Wago;788-178;;;1;stk;Schaltgerät / Relais / Schütz;;;788-178;Relais, Schütze;;;;;;;;;;;4045454300746
-Wago 2585-904 – Brücker,2-fach,isoliert;WG.2585-904;Wago;2585-904;;;1;stk;Schaltgerät / Relais / Schütz;;;2585-904;Relais, Schütze;;;;;;;;;;;4066966757255
-Wago 288-824 – Bauteilmodul mit Kondensator 1 Stück Kap;WG.288-824;Wago;288-824;;;1;stk;Schaltgerät / Relais / Schütz;;;288-824;Relais, Schütze;;;;;;;;;;;4045454649593
-Wago 787-878/000-2500 – Reinblei-Akku-Modul Eingangsspannung DC;WG.787-878/000-250;Wago;787-878/000-250;;;1;stk;Schaltgerät / Relais / Schütz;;;787-878/000-2500;Relais, Schütze;;;;;;;;;;;4055143738101
-Wago 859-712 – Optokopplermodul,Eingangsnennspannung AC;WG.859-712;Wago;859-712;;;1;stk;Schaltgerät / Relais / Schütz;;;859-712;Relais, Schütze;;;;;;;;;;;4066966831078
-Wago 286-352/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-352/004-000;Wago;286-352/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-352/004-000;Relais, Schütze;24 V;;;;;;;;;;4055143104760
-Wago 289-726 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-726;Wago;289-726;;;1;stk;Schaltgerät / Relais / Schütz;;;289-726;Relais, Schütze;;;;;;;;;;;4045454487751
-Wago 858-303 – Relaismodul Eingangsnennspannung DC 12 V;WG.858-303;Wago;858-303;;;1;stk;Schaltgerät / Relais / Schütz;;;858-303;Relais, Schütze;12 V;;;;;;;;;;4055143568326
-Wago 858-507 – Relaismodul Eingangsnennspannung AC 115;WG.858-507;Wago;858-507;;;1;stk;Schaltgerät / Relais / Schütz;;;858-507;Relais, Schütze;;;;;;;;;;;4055143567763
-Wago 788-515 – Relaismodul Eingangsnennspannung AC 115;WG.788-515;Wago;788-515;;;1;stk;Schaltgerät / Relais / Schütz;;;788-515;Relais, Schütze;;;;;;;;;;;4045454389512
-Wago 289-623 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-623;Wago;289-623;;;1;stk;Schaltgerät / Relais / Schütz;;;289-623;Relais, Schütze;;;;;;;;;;;4045454417192
-Wago 788-312/003-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-312/003-000;Wago;788-312/003-000;;;1;stk;Schaltgerät / Relais / Schütz;;;788-312/003-000;Relais, Schütze;24 V;;;;;;;;;;4045454606930
-Wago 2857-121 – Leergehäuse;WG.2857-121;Wago;2857-121;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-121;Relais, Schütze;;;;;;;;;;;4050821561422
-Wago 788-120 – Zubehör für Relaismodule Betriebsanzeige;WG.788-120;Wago;788-120;;;1;stk;Schaltgerät / Relais / Schütz;;;788-120;Relais, Schütze;;;;;;;;;;;4045454351960
-Wago 788-125 – Zubehör für Relaismodule Betriebsanzeige;WG.788-125;Wago;788-125;;;1;stk;Schaltgerät / Relais / Schütz;;;788-125;Relais, Schütze;;;;;;;;;;;4045454484644
-Wago 858-110 – Auswerfer für Elementarrelais 25 mm brei;WG.858-110;Wago;858-110;;;1;stk;Schaltgerät / Relais / Schütz;;;858-110;Relais, Schütze;;;;;;;;;;;4055143718639
-Wago 858-100 – Relaissockel 4 Wechsler;WG.858-100;Wago;858-100;;;1;stk;Schaltgerät / Relais / Schütz;;;858-100;Relais, Schütze;;;;;;;;;;;4055143669078
-Wago 859-390 – Relaismodul Eingangsnennspannung DC 24 V;WG.859-390;Wago;859-390;;;1;stk;Schaltgerät / Relais / Schütz;;;859-390;Relais, Schütze;24 V;;;;;;;;;;4055143607629
-Wago 859-740 – Optokopplermodul,Eingangsnennspannung DC;WG.859-740;Wago;859-740;;;1;stk;Schaltgerät / Relais / Schütz;;;859-740;Relais, Schütze;;;;;;;;;;;4055143605427
-Wago 789-112 – Brücker 12-fach silberfarben;WG.789-112;Wago;789-112;;;1;stk;Schaltgerät / Relais / Schütz;;;789-112;Relais, Schütze;;;;;;;;;;;4055143926041
-Wago 286-112 – Leerstecker Typ 11 20 mm breit grau;WG.286-112;Wago;286-112;;;1;stk;Schaltgerät / Relais / Schütz;;;286-112;Relais, Schütze;;;;;;;;;;;4044918840118
-Wago 286-830 – Gleichrichtermodul Eingangsspannung AC 2;WG.286-830;Wago;286-830;;;1;stk;Schaltgerät / Relais / Schütz;;;286-830;Relais, Schütze;;;;;;;;;;;4045454549848
-Wago 288-437 – Relaismodul mit zwangsgeführten Kontakte;WG.288-437;Wago;288-437;;;1;stk;Schaltgerät / Relais / Schütz;;;288-437;Relais, Schütze;;;;;;;;;;;4045454560133
-Wago 288-620 – Stangenprofil Größe 2 1 m lang grau;WG.288-620;Wago;288-620;;;1;stk;Schaltgerät / Relais / Schütz;;;288-620;Relais, Schütze;;;;;;;;;;;4017332639477
-Wago 288-621 – Seitenabschluss Größe 2 klein grau;WG.288-621;Wago;288-621;;;1;stk;Schaltgerät / Relais / Schütz;;;288-621;Relais, Schütze;;;;;;;;;;;4017332639453
-Wago 288-622 – Fuß für TS 35 grau;WG.288-622;Wago;288-622;;;1;stk;Schaltgerät / Relais / Schütz;;;288-622;Relais, Schütze;;;;;;;;;;;4017332639460
-Wago 289-105 – Bauteilmodul mit Diode mit 9 Stück Diode;WG.289-105;Wago;289-105;;;1;stk;Schaltgerät / Relais / Schütz;;;289-105;Relais, Schütze;;;;;;;;;;;4045454198282
-Wago 289-576 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-576;Wago;289-576;;;1;stk;Schaltgerät / Relais / Schütz;;;289-576;Relais, Schütze;;;;;;;;;;;4045454417925
-Wago 787-872 – Blei-Vlies-Akku-Modul Eingangsspannung D;WG.787-872;Wago;787-872;;;1;stk;Schaltgerät / Relais / Schütz;;;787-872;Relais, Schütze;;;;;;;;;;;4045454909840
-Wago 787-871 – Blei-Vlies-Akku-Modul Eingangsspannung D;WG.787-871;Wago;787-871;;;1;stk;Schaltgerät / Relais / Schütz;;;787-871;Relais, Schütze;;;;;;;;;;;4045454916626
-Wago 787-873 – Blei-Vlies-Akku-Modul Eingangsspannung D;WG.787-873;Wago;787-873;;;1;stk;Schaltgerät / Relais / Schütz;;;787-873;Relais, Schütze;;;;;;;;;;;4045454993900
-Wago 787-890 – Kommunikationskabel RS-232 Länge 1,8 m;WG.787-890;Wago;787-890;;;1;stk;Schaltgerät / Relais / Schütz;;;787-890;Relais, Schütze;;;;;;;;;;;4045454909741
-Wago 857-980 – Interface Adapter 16-polig analog;WG.857-980;Wago;857-980;;;1;stk;Schaltgerät / Relais / Schütz;;;857-980;Relais, Schütze;;;;;;;;;;;4045454995164
-Wago 857-819 – Spannungsmessumformer bipolares Spannung;WG.857-819;Wago;857-819;;;1;stk;Schaltgerät / Relais / Schütz;;;857-819;Relais, Schütze;;;;;;;;;;;4045454665975
-Wago 787-860 – Elektronischer Schutzschalter 4-kanalig;WG.787-860;Wago;787-860;;;1;stk;Schaltgerät / Relais / Schütz;;;787-860;Relais, Schütze;;;;;;;;;;;4045454909888
-Wago 787-862 – Elektronischer Schutzschalter 4-kanalig;WG.787-862;Wago;787-862;;;1;stk;Schaltgerät / Relais / Schütz;;;787-862;Relais, Schütze;;;;;;;;;;;4045454909864
-Wago 787-880 – Kapazitives Puffermodul,Eingangsspannung;WG.787-880;Wago;787-880;;;1;stk;Schaltgerät / Relais / Schütz;;;787-880;Relais, Schütze;;;;;;;;;;;4045454909833
-Wago 787-881 – Kapazitives Puffermodul,Eingangsspannung;WG.787-881;Wago;787-881;;;1;stk;Schaltgerät / Relais / Schütz;;;787-881;Relais, Schütze;;;;;;;;;;;4045454909826
-Wago 787-895 – Befestigungsadapter,zur Schraubbefestigu;WG.787-895;Wago;787-895;;;1;stk;Schaltgerät / Relais / Schütz;;;787-895;Relais, Schütze;;;;;;;;;;;4050821099468
-Wago 857-104 – Relaissockel Eingangsnennspannung AC/DC;WG.857-104;Wago;857-104;;;1;stk;Schaltgerät / Relais / Schütz;;;857-104;Relais, Schütze;;;;;;;;;;;4055143093729
-Wago 857-152 – Elementarrelais Eingangsnennspannung DC;WG.857-152;Wago;857-152;;;1;stk;Schaltgerät / Relais / Schütz;;;857-152;Relais, Schütze;;;;;;;;;;;4045454550998
-Wago 859-730 – Optokopplermodul Eingangsnennspannung DC;WG.859-730;Wago;859-730;;;1;stk;Schaltgerät / Relais / Schütz;;;859-730;Relais, Schütze;;;;;;;;;;;4055143604987
-Wago 857-161 – Elementar-Solid-State-Relais Eingangsnen;WG.857-161;Wago;857-161;;;1;stk;Schaltgerät / Relais / Schütz;;;857-161;Relais, Schütze;;;;;;;;;;;4045454997632
-Wago 787-876 – Blei-Vlies-Akku-Modul Eingangsspannung D;WG.787-876;Wago;787-876;;;1;stk;Schaltgerät / Relais / Schütz;;;787-876;Relais, Schütze;;;;;;;;;;;4050821298243
-Wago 787-896 – Tragschienenadapter,zur Befestigung der;WG.787-896;Wago;787-896;;;1;stk;Schaltgerät / Relais / Schütz;;;787-896;Relais, Schütze;;;;;;;;;;;4050821445456
-Wago 787-897 – Tragschienenadapter aus Zinkdruckguss,zu;WG.787-897;Wago;787-897;;;1;stk;Schaltgerät / Relais / Schütz;;;787-897;Relais, Schütze;;;;;;;;;;;4050821445418
-Wago 788-700 – Solid-State-Relaismodul Eingangsnennspan;WG.788-700;Wago;788-700;;;1;stk;Schaltgerät / Relais / Schütz;;;788-700;Relais, Schütze;;;;;;;;;;;4045454743864
-Wago 857-704 – Solid-State-Relaismodul,Eingangsnennspan;WG.857-704;Wago;857-704;;;1;stk;Schaltgerät / Relais / Schütz;;;857-704;Relais, Schütze;;;;;;;;;;;4045454835491
-Wago 857-708 – Solid-State-Relaismodul Eingangsnennspan;WG.857-708;Wago;857-708;;;1;stk;Schaltgerät / Relais / Schütz;;;857-708;Relais, Schütze;;;;;;;;;;;4045454835514
-Wago 858-402 – Brücker 2-fach isoliert lichtblau;WG.858-402;Wago;858-402;;;1;stk;Schaltgerät / Relais / Schütz;;;858-402;Relais, Schütze;;;;;;;;;;;4045454868109
-Wago 857-314 – Relaismodul Eingangsnennspannung DC 24 V;WG.857-314;Wago;857-314;;;1;stk;Schaltgerät / Relais / Schütz;;;857-314;Relais, Schütze;24 V;;;;;;;;;;4050821809258
-Wago 857-368 – Relaismodul Eingangsnennspannung AC/DC 2;WG.857-368;Wago;857-368;;;1;stk;Schaltgerät / Relais / Schütz;;;857-368;Relais, Schütze;;;;;;;;;;;4045454673482
-Wago 289-549 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-549;Wago;289-549;;;1;stk;Schaltgerät / Relais / Schütz;;;289-549;Relais, Schütze;;;;;;;;;;;4045454322779
-Wago 289-611 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-611;Wago;289-611;;;1;stk;Schaltgerät / Relais / Schütz;;;289-611;Relais, Schütze;;;;;;;;;;;4045454471200
-Wago 289-612 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-612;Wago;289-612;;;1;stk;Schaltgerät / Relais / Schütz;;;289-612;Relais, Schütze;;;;;;;;;;;4045454353575
-Wago 289-613 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-613;Wago;289-613;;;1;stk;Schaltgerät / Relais / Schütz;;;289-613;Relais, Schütze;;;;;;;;;;;4045454405465
-Wago 289-614 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-614;Wago;289-614;;;1;stk;Schaltgerät / Relais / Schütz;;;289-614;Relais, Schütze;;;;;;;;;;;4045454011543
-Wago 289-615 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-615;Wago;289-615;;;1;stk;Schaltgerät / Relais / Schütz;;;289-615;Relais, Schütze;;;;;;;;;;;4045454353582
-Wago 289-616 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-616;Wago;289-616;;;1;stk;Schaltgerät / Relais / Schütz;;;289-616;Relais, Schütze;;;;;;;;;;;4045454353599
-Wago 289-617 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-617;Wago;289-617;;;1;stk;Schaltgerät / Relais / Schütz;;;289-617;Relais, Schütze;;;;;;;;;;;4045454353612
-Wago 289-618 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-618;Wago;289-618;;;1;stk;Schaltgerät / Relais / Schütz;;;289-618;Relais, Schütze;;;;;;;;;;;4045454353629
-Wago 289-619 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-619;Wago;289-619;;;1;stk;Schaltgerät / Relais / Schütz;;;289-619;Relais, Schütze;;;;;;;;;;;4045454329877
-Wago 788-355 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-355;Wago;788-355;;;1;stk;Schaltgerät / Relais / Schütz;;;788-355;Relais, Schütze;24 V;;;;;;;;;;4045454352103
-Wago 789-304 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-304;Wago;789-304;;;1;stk;Schaltgerät / Relais / Schütz;;;789-304;Relais, Schütze;24 V;;;;;;;;;;4045454313005
-Wago 789-312 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-312;Wago;789-312;;;1;stk;Schaltgerät / Relais / Schütz;;;789-312;Relais, Schütze;24 V;;;;;;;;;;4045454313043
-Wago 789-508 – Relaismodul Eingangsnennspannung AC 230;WG.789-508;Wago;789-508;;;1;stk;Schaltgerät / Relais / Schütz;;;789-508;Relais, Schütze;;;;;;;;;;;4017332819398
-Wago 859-359 – Relaismodul Eingangsnennspannung AC 230;WG.859-359;Wago;859-359;;;1;stk;Schaltgerät / Relais / Schütz;;;859-359;Relais, Schütze;;;;;;;;;;;4055143604185
-Wago 859-368 – Relaismodul Eingangsnennspannung AC 230;WG.859-368;Wago;859-368;;;1;stk;Schaltgerät / Relais / Schütz;;;859-368;Relais, Schütze;;;;;;;;;;;4055143604215
-Wago 789-323 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-323;Wago;789-323;;;1;stk;Schaltgerät / Relais / Schütz;;;789-323;Relais, Schütze;24 V;;;;;;;;;;4045454550608
-Wago 789-325 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-325;Wago;789-325;;;1;stk;Schaltgerät / Relais / Schütz;;;789-325;Relais, Schütze;24 V;;;;;;;;;;4050821110132
-Wago 789-329 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-329;Wago;789-329;;;1;stk;Schaltgerät / Relais / Schütz;;;789-329;Relais, Schütze;24 V;;;;;;;;;;4050821110149
-Wago 857-981 – Interface Adapter 14-polig Eingang pluss;WG.857-981;Wago;857-981;;;1;stk;Schaltgerät / Relais / Schütz;;;857-981;Relais, Schütze;;;;;;;;;;;4045454995171
-Wago 857-982 – Interface Adapter 14-polig Ausgang pluss;WG.857-982;Wago;857-982;;;1;stk;Schaltgerät / Relais / Schütz;;;857-982;Relais, Schütze;;;;;;;;;;;4045454995188
-Wago 788-341 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-341;Wago;788-341;;;1;stk;Schaltgerät / Relais / Schütz;;;788-341;Relais, Schütze;24 V;;;;;;;;;;4050821226758
-Wago 788-346 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-346;Wago;788-346;;;1;stk;Schaltgerät / Relais / Schütz;;;788-346;Relais, Schütze;24 V;;;;;;;;;;4050821226864
-Wago 788-544 – Relaismodul Eingangsnennspannung AC 230;WG.788-544;Wago;788-544;;;1;stk;Schaltgerät / Relais / Schütz;;;788-544;Relais, Schütze;;;;;;;;;;;4050821226871
-Wago 789-1341 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-1341;Wago;789-1341;;;1;stk;Schaltgerät / Relais / Schütz;;;789-1341;Relais, Schütze;24 V;;;;;;;;;;4050821386728
-Wago 789-1346 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-1346;Wago;789-1346;;;1;stk;Schaltgerät / Relais / Schütz;;;789-1346;Relais, Schütze;24 V;;;;;;;;;;4050821386773
-Wago 789-1544 – Relaismodul Eingangsnennspannung AC 230;WG.789-1544;Wago;789-1544;;;1;stk;Schaltgerät / Relais / Schütz;;;789-1544;Relais, Schütze;;;;;;;;;;;4050821386780
-Wago 789-1549 – Relaismodul Eingangsnennspannung AC 230;WG.789-1549;Wago;789-1549;;;1;stk;Schaltgerät / Relais / Schütz;;;789-1549;Relais, Schütze;;;;;;;;;;;4050821386797
-Wago 857-552 – Strommessumformer Eingang für Rogowski-S;WG.857-552;Wago;857-552;;;1;stk;Schaltgerät / Relais / Schütz;;;857-552;Relais, Schütze;;;;;;;;;;;4050821476917
-Wago 857-809 – Potipositionsmessumformer Strom- und Spa;WG.857-809;Wago;857-809;;;1;stk;Schaltgerät / Relais / Schütz;;;857-809;Relais, Schütze;;;;;;;;;;;4050821480761
-Wago 788-114 – Brücker für Brückungsschacht 3-fach lich;WG.788-114;Wago;788-114;;;1;stk;Schaltgerät / Relais / Schütz;;;788-114;Relais, Schütze;;;;;;;;;;;4045454469351
-Wago 788-115 – Brücker für Brückungsschacht 4-fach lich;WG.788-115;Wago;788-115;;;1;stk;Schaltgerät / Relais / Schütz;;;788-115;Relais, Schütze;;;;;;;;;;;4045454469368
-Wago 788-116 – Brücker für Brückungsschacht 6-fach lich;WG.788-116;Wago;788-116;;;1;stk;Schaltgerät / Relais / Schütz;;;788-116;Relais, Schütze;;;;;;;;;;;4045454469382
-Wago 788-117 – Brücker für Brückungsschacht 8-fach lich;WG.788-117;Wago;788-117;;;1;stk;Schaltgerät / Relais / Schütz;;;788-117;Relais, Schütze;;;;;;;;;;;4066966274080
-Wago 788-100 – Relaissockel 1 Wechsler für Elementarrel;WG.788-100;Wago;788-100;;;1;stk;Schaltgerät / Relais / Schütz;;;788-100;Relais, Schütze;;;;;;;;;;;4050821591764
-Wago 788-101 – Relaissockel 1 Wechsler für Elementarrel;WG.788-101;Wago;788-101;;;1;stk;Schaltgerät / Relais / Schütz;;;788-101;Relais, Schütze;;;;;;;;;;;4050821591771
-Wago 788-102 – Relaissockel 2 Wechsler für Elementarrel;WG.788-102;Wago;788-102;;;1;stk;Schaltgerät / Relais / Schütz;;;788-102;Relais, Schütze;;;;;;;;;;;4050821591788
-Wago 788-103 – Relaissockel 2 Wechsler für Elementarrel;WG.788-103;Wago;788-103;;;1;stk;Schaltgerät / Relais / Schütz;;;788-103;Relais, Schütze;;;;;;;;;;;4050821591801
-Wago 788-121 – Zubehör für Relaismodule Betriebsanzeige;WG.788-121;Wago;788-121;;;1;stk;Schaltgerät / Relais / Schütz;;;788-121;Relais, Schütze;;;;;;;;;;;4045454550349
-Wago 788-122 – Zubehör für Relaismodule Betriebsanzeige;WG.788-122;Wago;788-122;;;1;stk;Schaltgerät / Relais / Schütz;;;788-122;Relais, Schütze;;;;;;;;;;;4045454520656
-Wago 788-123 – Zubehör für Relaismodule Betriebsanzeige;WG.788-123;Wago;788-123;;;1;stk;Schaltgerät / Relais / Schütz;;;788-123;Relais, Schütze;;;;;;;;;;;4045454424077
-Wago 788-124 – Zubehör für Relaismodule,Betriebsanzeige;WG.788-124;Wago;788-124;;;1;stk;Schaltgerät / Relais / Schütz;;;788-124;Relais, Schütze;;;;;;;;;;;4045454389499
-Wago 789-811 – Handbedienmodul 4 Analogausgänge;WG.789-811;Wago;789-811;;;1;stk;Schaltgerät / Relais / Schütz;;;789-811;Relais, Schütze;;;;;;;;;;;4050821233800
-Wago 859-720 – Optokopplermodul,Eingangsnennspannung DC;WG.859-720;Wago;859-720;;;1;stk;Schaltgerät / Relais / Schütz;;;859-720;Relais, Schütze;;;;;;;;;;;4066966423099
-Wago 858-152 – Elementarrelais Eingangsnennspannung DC;WG.858-152;Wago;858-152;;;1;stk;Schaltgerät / Relais / Schütz;;;858-152;Relais, Schütze;;;;;;;;;;;4055143532013
-Wago 858-153 – Elementarrelais Eingangsnennspannung AC;WG.858-153;Wago;858-153;;;1;stk;Schaltgerät / Relais / Schütz;;;858-153;Relais, Schütze;;;;;;;;;;;4055143531955
-Wago 789-810 – Handbedienmodul 4 Digitalausgänge;WG.789-810;Wago;789-810;;;1;stk;Schaltgerät / Relais / Schütz;;;789-810;Relais, Schütze;;;;;;;;;;;4050821108849
-Wago 289-551 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-551;Wago;289-551;;;1;stk;Schaltgerät / Relais / Schütz;;;289-551;Relais, Schütze;;;;;;;;;;;4045454417840
-Wago 789-326 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-326;Wago;789-326;;;1;stk;Schaltgerät / Relais / Schütz;;;789-326;Relais, Schütze;24 V;;;;;;;;;;4045454594831
-Wago 857-153 – Elementarrelais Eingangsnennspannung DC;WG.857-153;Wago;857-153;;;1;stk;Schaltgerät / Relais / Schütz;;;857-153;Relais, Schütze;;;;;;;;;;;4045454551018
-Wago 289-544 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-544;Wago;289-544;;;1;stk;Schaltgerät / Relais / Schütz;;;289-544;Relais, Schütze;;;;;;;;;;;4045454452216
-Wago 859-408/000-005 – Brücker für Brückungsschacht 8-fach rot;WG.859-408/000-005;Wago;859-408/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-408/000-005;Relais, Schütze;;;;;;;;;;;4045454429867
-Wago 859-408/000-006 – Brücker für Brückungsschacht 8-fach blau;WG.859-408/000-006;Wago;859-408/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-408/000-006;Relais, Schütze;;;;;;;;;;;4044918805827
-Wago 859-752 – Optokopplermodul,Eingangsnennspannung DC;WG.859-752;Wago;859-752;;;1;stk;Schaltgerät / Relais / Schütz;;;859-752;Relais, Schütze;;;;;;;;;;;4066966423396
-Wago 859-756 – Optokopplermodul,Eingangsnennspannung DC;WG.859-756;Wago;859-756;;;1;stk;Schaltgerät / Relais / Schütz;;;859-756;Relais, Schütze;;;;;;;;;;;4055143605489
-Wago 289-198 – Kopplermodul 2xRJ-45 Cat. 6A;WG.289-198;Wago;289-198;;;1;stk;Schaltgerät / Relais / Schütz;;;289-198;Relais, Schütze;;6A;;;;;;;;;4066966083491
-Wago 289-197 – Übergabemodul RJ-45 Schneidklemmtechnik;WG.289-197;Wago;289-197;;;1;stk;Schaltgerät / Relais / Schütz;;;289-197;Relais, Schütze;;;;;;;;;;;4066966083484
-Wago 787-916 – Kapazitives Puffermodul,Eingangsspannung;WG.787-916;Wago;787-916;;;1;stk;Schaltgerät / Relais / Schütz;;;787-916;Relais, Schütze;;;;;;;;;;;4066966455021
-Wago 289-128/001-000 – Bauteilmodul mit Widerstand mit 1 Stück;WG.289-128/001-000;Wago;289-128/001-000;;;1;stk;Schaltgerät / Relais / Schütz;;;289-128/001-000;Relais, Schütze;;;;;;;;;;;4055143311755
-Koppelrelais Serie 788, 2 Wechsler, 24V DC, Push-in, ohne Handbedienung;WAGO.788-312;Wago;788-312;;Wago;1;stk;;;;788-312;Relais, Schütze;24 V DC;8 A;;;15;86;54;;;;4055143184137
-Koppelrelais Serie 788, 2 Wechsler, 230V AC, Push-in, ohne Handbedienung;WAGO.788-516;Wago;788-516;;Wago;1;stk;;;;788-516;Relais, Schütze;230 V AC;8 A;;;15;86;54;;;;4055143192378
-Koppelrelais Serie 788, 2 Wechsler, 24V AC, Push-in, mit Handbedienung;WAGO.788-546;Wago;788-546;;Wago;1;stk;;;;788-546;Relais, Schütze;24 V AC;8 A;;;15;86;54;;;;4050821226826
-Koppelrelais Serie 788, 2 Wechsler, 230V AC, Push-in, mit Handbedienung;WAGO.788-549;Wago;788-549;;Wago;1;stk;;;;788-549;Relais, Schütze;230 V AC;8 A;;;15;86;54;;;;4050821226802
-Koppelrelais Serie 858, 4 Wechsler, 24V DC, Push-in, mit Handbedienung;WAGO.858-304;Wago;858-304;;Wago;1;stk;;;;858-304;Relais, Schütze;24 V DC;5 A;;;31;97;73;;;;4055143567770
-Koppelrelais Serie 858, 4 Wechsler, 230V AC, Push-in, mit Handbedienung;WAGO.858-508;Wago;858-508;;Wago;1;stk;;;;858-508;Relais, Schütze;230 V AC;5 A;;;31;97;73;;;;4055143568340
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Abschluss- und Zwischenplatte, 1 mm dick, grau;WAGO.859-525;Wago;859-525;;Wago;1;stk;;;;859-525;Relais, Schütze;;;;;1;;90,4;;;;4017332611695;;
+Brücker, für Brückungsschacht, 10-fach, isoliert, lichtgrau;WAGO.859-410;Wago;859-410;;Wago;1;stk;;;;859-410;Relais, Schütze;;;;;58;21,5;2,5;;;;4066966271904;;
+Brücker, für Brückungsschacht, 2-fach, isoliert, lichtgrau;WAGO.859-402;Wago;859-402;;Wago;1;stk;;;;859-402;Relais, Schütze;;;;;10;21,5;2,5;;;;4066966274165;;
+Brücker, für Brückungsschacht, 3-fach, isoliert, lichtgrau;WAGO.859-403;Wago;859-403;;Wago;1;stk;;;;859-403;Relais, Schütze;;;;;16;21,5;2,5;;;;4066966272352;;
+Brücker, für Brückungsschacht, 4-fach, isoliert, lichtgrau;WAGO.859-404;Wago;859-404;;Wago;1;stk;;;;859-404;Relais, Schütze;;;;;22;21,5;2,5;;;;4066966271300;;
+Brücker, für Brückungsschacht, 5-fach, isoliert, lichtgrau;WAGO.859-405;Wago;859-405;;Wago;1;stk;;;;859-405;Relais, Schütze;;;;;28;21,5;2,5;;;;4066966270969;;
+Brücker, für Brückungsschacht, 6-fach, isoliert, lichtgrau;WAGO.859-406;Wago;859-406;;Wago;1;stk;;;;859-406;Relais, Schütze;;;;;34;21,5;2,5;;;;4066966271072;;
+Brücker, für Brückungsschacht, 7-fach, isoliert, lichtgrau;WAGO.859-407;Wago;859-407;;Wago;1;stk;;;;859-407;Relais, Schütze;;;;;40;21,5;2,5;;;;4066966274097;;
+Brücker, für Brückungsschacht, 8-fach, isoliert, lichtgrau;WAGO.859-408;Wago;859-408;;Wago;1;stk;;;;859-408;Relais, Schütze;;;;;46;21,5;2,5;;;;4066966272536;;
+Brücker, für Brückungsschacht, 9-fach, isoliert, lichtgrau;WAGO.859-409;Wago;859-409;;Wago;1;stk;;;;859-409;Relais, Schütze;;;;;52;21,5;2,5;;;;4066966274028;;
+Optokopplermodul, 2-fach, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 31,2 V, Grenzdauerstrom 3 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, lichtgrau;WAGO.857-1430;Wago;857-1430;;Wago;1;stk;;;;857-1430;Relais, Schütze;;;;;6;94;97,8;;;;4066966389999;;
+Optokopplermodul, 2-fach, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, lichtgrau;WAGO.857-1494;Wago;857-1494;;Wago;1;stk;;;;857-1494;Relais, Schütze;;;;;6;94;97,8;;;;4066966390100;;
+Optokopplermodul, 2-fach, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,5 A, 2 Wechsler, Statusanzeige gelb, 6 mm Baubreite, lichtgrau;WAGO.857-1432;Wago;857-1432;;Wago;1;stk;;;;857-1432;Relais, Schütze;;;;;6;94;97,8;;;;4066966389852;;
+Optokopplermodul, Eingangsnennspannung DC 12 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-798;Wago;859-798;;Wago;1;stk;;;;859-798;Relais, Schütze;;;;;6;91;56;;;;4055143606431;;
+Optokopplermodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Frequenz 10 kHz, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-796;Wago;859-796;;Wago;1;stk;;;;859-796;Relais, Schütze;;;;;6;91;56;;;;4055143606479;;
+Optokopplermodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-791;Wago;859-791;;Wago;1;stk;;;;859-791;Relais, Schütze;;;;;6;91;56;;;;4055143606240;;
+Optokopplermodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 9 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-794;Wago;859-794;;Wago;1;stk;;;;859-794;Relais, Schütze;;;;;6;91;56;;;;4066966779240;;
+Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich AC 24 … 260 V, Grenzdauerstrom 0,5 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-902;Wago;859-902;;Wago;1;stk;;;;859-902;Relais, Schütze;;;;;6;91;56;;;;4066966854923;;
+Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Frequenz 10 kHz, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-795;Wago;859-795;;Wago;1;stk;;;;859-795;Relais, Schütze;;;;;6;91;56;;;;4055143606462;;
+Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 5 A, 2-Leiter-Anschluss, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-738;Wago;859-738;;Wago;1;stk;;;;859-738;Relais, Schütze;;;;;6;91;56;;;;4055143605359;;
+Optokopplermodul, Eingangsnennspannung DC 5 V, Ausgangsspannungsbereich DC 3 … 60 V, Grenzdauerstrom 0,1 A, 2-Leiter-Anschluss, Bahn, Statusanzeige rot, 6 mm Baubreite, grau;WAGO.859-793;Wago;859-793;;Wago;1;stk;;;;859-793;Relais, Schütze;;;;;6;91;56;;;;4066966423549;;
+Relaismodul, Eingangsnennspannung AC 115 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-507;Wago;788-507;;Wago;1;stk;;;;788-507;Relais, Schütze;;;;;15;86;54;;;;4045454389505;;
+Relaismodul, Eingangsnennspannung AC 230 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-508;Wago;788-508;;Wago;1;stk;;;;788-508;Relais, Schütze;;;;;15;86;54;;;;4055143192347;;
+Relaismodul, Eingangsnennspannung AC 230 V, 4 Wechsler, Grenzdauerstrom 5 A, mit Goldkontakten, mit Handbedienung, Statusanzeige rot, 31 mm Baubreite, 1,50 mm²;WAGO.858-518;Wago;858-518;;Wago;1;stk;;;;858-518;Relais, Schütze;;;;;31;97;73;;;;4055143568210;;
+Relaismodul, Eingangsnennspannung AC 24 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-506;Wago;788-506;;Wago;1;stk;;;;788-506;Relais, Schütze;;;;;15;86;54;;;;4045454424121;;
+Relaismodul, Eingangsnennspannung AC/DC 115 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite, 2,50 mm², grau;WAGO.857-357;Wago;857-357;;Wago;1;stk;;;;857-357;Relais, Schütze;;;;;6;94;81;;;;4055143656467;;
+Relaismodul, Eingangsnennspannung AC/DC 115 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-357;Wago;859-357;;Wago;1;stk;;;;859-357;Relais, Schütze;;;;;6;91;56;;;;4055143604147;;
+Relaismodul, Eingangsnennspannung AC/DC 12 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-353;Wago;859-353;;Wago;1;stk;;;;859-353;Relais, Schütze;;;;;6;91;56;;;;4055143603874;;
+Relaismodul, Eingangsnennspannung AC/DC 230 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-358;Wago;857-358;;Wago;1;stk;;;;857-358;Relais, Schütze;;;;;6;94;81;;;;4045454471576;;
+Relaismodul, Eingangsnennspannung AC/DC 230 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-358;Wago;859-358;;Wago;1;stk;;;;859-358;Relais, Schütze;;;;;6;91;56;;;;4055143604161;;
+Relaismodul, Eingangsnennspannung AC/DC 24 V … 230 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite;WAGO.857-359;Wago;857-359;;Wago;1;stk;;;;857-359;Relais, Schütze;;;;;6;94;81;;;;4050821856689;;
+Relaismodul, Eingangsnennspannung AC/DC 24 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-354;Wago;859-354;;Wago;1;stk;;;;859-354;Relais, Schütze;;;;;6;91;56;;;;4055143603980;;
+Relaismodul, Eingangsnennspannung AC/DC 24 V, 4 Schließer, Grenzdauerstrom 4 A, Statusanzeige rot, 18 mm Baubreite, 2,50 mm², grau;WAGO.789-552;Wago;789-552;;Wago;1;stk;;;;789-552;Relais, Schütze;;;;;17,5;90;55;;;;4017332929738;;
+Relaismodul, Eingangsnennspannung AC/DC 48 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-355;Wago;859-355;;Wago;1;stk;;;;859-355;Relais, Schütze;;;;;6;91;56;;;;4055143604123;;
+Relaismodul, Eingangsnennspannung DC 110 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-307;Wago;788-307;;Wago;1;stk;;;;788-307;Relais, Schütze;;;;;15;86;54;;;;4045454520663;;
+Relaismodul, Eingangsnennspannung DC 110 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-307;Wago;859-307;;Wago;1;stk;;;;859-307;Relais, Schütze;;;;;6;91;56;;;;4055143603089;;
+Relaismodul, Eingangsnennspannung DC 110 V, 4 Wechsler, Grenzdauerstrom 6 A, mit Handbedienung, Statusanzeige rot, 31 mm Baubreite, 1,50 mm²;WAGO.858-392;Wago;858-392;;Wago;1;stk;;;;858-392;Relais, Schütze;;;;;31;97;55;;;;4055143568357;;
+Relaismodul, Eingangsnennspannung DC 12 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-303;Wago;788-303;;Wago;1;stk;;;;788-303;Relais, Schütze;;;;;15;86;54;;;;4055143184106;;
+Relaismodul, Eingangsnennspannung DC 12 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite, 2,50 mm², grau;WAGO.857-303;Wago;857-303;;Wago;1;stk;;;;857-303;Relais, Schütze;;;;;6;94;81;;;;4055143135207;;
+Relaismodul, Eingangsnennspannung DC 12 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-303;Wago;859-303;;Wago;1;stk;;;;859-303;Relais, Schütze;;;;;6;91;56;;;;4055143602600;;
+Relaismodul, Eingangsnennspannung DC 220 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-308;Wago;859-308;;Wago;1;stk;;;;859-308;Relais, Schütze;;;;;6;91;56;;;;4055143603102;;
+Relaismodul, Eingangsnennspannung DC 220 V, 4 Wechsler, Grenzdauerstrom 6 A, mit Handbedienung, Statusanzeige rot, 31 mm Baubreite, 1,50 mm², grau;WAGO.858-391;Wago;858-391;;Wago;1;stk;;;;858-391;Relais, Schütze;;;;;31;97;55;;;;4055143568234;;
+Relaismodul, Eingangsnennspannung DC 24 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-304;Wago;788-304;;Wago;1;stk;;;;788-304;Relais, Schütze;;;;;15;86;54;;;;4055143184113;;
+Relaismodul, Eingangsnennspannung DC 24 V, 1 Wechsler, Grenzdauerstrom 16 A, mit Handbedienung, Bahn, Statusanzeige rot, 15 mm Baubreite;WAGO.788-391;Wago;788-391;;Wago;1;stk;;;;788-391;Relais, Schütze;;;;;15;86;73;;;;4050821128731;;
+Relaismodul, Eingangsnennspannung DC 24 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-304;Wago;857-304;;Wago;1;stk;;;;857-304;Relais, Schütze;;;;;6;94;81;;;;4050821797807;;
+Relaismodul, Eingangsnennspannung DC 24 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-304;Wago;859-304;;Wago;1;stk;;;;859-304;Relais, Schütze;;;;;6;91;56;;;;4055143606769;;
+Relaismodul, Eingangsnennspannung DC 24 V, 1 Wechsler, mit Goldkontakten, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-314;Wago;859-314;;Wago;1;stk;;;;859-314;Relais, Schütze;;;;;6;91;56;;;;4055143603508;;
+Relaismodul, Eingangsnennspannung DC 24 V, 4 Wechsler, Grenzdauerstrom 5 A, mit Goldkontakten, mit Handbedienung, Statusanzeige rot, 31 mm Baubreite, 1,50 mm²;WAGO.858-314;Wago;858-314;;Wago;1;stk;;;;858-314;Relais, Schütze;;;;;31;97;73;;;;4055143567893;;
+Relaismodul, Eingangsnennspannung DC 24 V, 4 Wechsler, Grenzdauerstrom 6 A, mit Handbedienung, Statusanzeige rot, 31 mm Baubreite, 1,50 mm²;WAGO.858-390;Wago;858-390;;Wago;1;stk;;;;858-390;Relais, Schütze;;;;;31;97;55;;;;4055143567695;;
+Relaismodul, Eingangsnennspannung DC 48 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-305;Wago;788-305;;Wago;1;stk;;;;788-305;Relais, Schütze;;;;;15;86;54;;;;4045454550356;;
+Relaismodul, Eingangsnennspannung DC 48 V, 1 Wechsler, Grenzdauerstrom 6 A, Statusanzeige gelb, 6 mm Baubreite;WAGO.857-305;Wago;857-305;;Wago;1;stk;;;;857-305;Relais, Schütze;;;;;6;94;81;;;;4045454482442;;
+Relaismodul, Eingangsnennspannung DC 48 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-305;Wago;859-305;;Wago;1;stk;;;;859-305;Relais, Schütze;;;;;6;91;56;;;;4055143602662;;
+Relaismodul, Eingangsnennspannung DC 5 V, 1 Wechsler, Statusanzeige rot, 6 mm Baubreite, 2,50 mm², grau;WAGO.859-302;Wago;859-302;;Wago;1;stk;;;;859-302;Relais, Schütze;;;;;6;91;56;;;;4055143602587;;
+Relaismodul, Eingangsnennspannung DC 5 V, 1 Wechsler, mit Goldkontakten, Statusanzeige rot, 6 mm Baubreite;WAGO.859-312;Wago;859-312;;Wago;1;stk;;;;859-312;Relais, Schütze;;;;;6;91;56;;;;4066966423815;;
+Relaismodul, Eingangsnennspannung DC 60 V, 1 Wechsler, Grenzdauerstrom 16 A, Statusanzeige rot, 15 mm Baubreite, 2,50 mm², grau;WAGO.788-306;Wago;788-306;;Wago;1;stk;;;;788-306;Relais, Schütze;;;;;15;86;54;;;;4045454550363;;
+Solid-State-Relaismodul, Eingangsnennspannung AC/DC 115 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 2 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-717;Wago;857-717;;Wago;1;stk;;;;857-717;Relais, Schütze;;;;;6;94;81;;;;4045454835538;;
+Solid-State-Relaismodul, Eingangsnennspannung AC/DC 115 V, Ausgangsspannungsbereich DC 0 … 30 V, Grenzdauerstrom 3 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-727;Wago;857-727;;Wago;1;stk;;;;857-727;Relais, Schütze;;;;;6;94;81;;;;4045454835569;;
+Solid-State-Relaismodul, Eingangsnennspannung AC/DC 230 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 2 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-718;Wago;857-718;;Wago;1;stk;;;;857-718;Relais, Schütze;;;;;6;94;81;;;;4045454835521;;
+Solid-State-Relaismodul, Eingangsnennspannung AC/DC 230 V, Ausgangsspannungsbereich DC 0 … 30 V, Grenzdauerstrom 3 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-728;Wago;857-728;;Wago;1;stk;;;;857-728;Relais, Schütze;;;;;6;94;81;;;;4045454835484;;
+Solid-State-Relaismodul, Eingangsnennspannung AC/DC 24 V, Ausgangsspannungsbereich AC 24 … 230 V, Grenzdauerstrom 4 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige rot, 15 mm Baubreite, grau;WAGO.788-721;Wago;788-721;;Wago;1;stk;;;;788-721;Relais, Schütze;;;;;15;86;64;;;;4045454945961;;
+Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 1 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige rot, 15 mm Baubreite, grau;WAGO.788-720;Wago;788-720;;Wago;1;stk;;;;788-720;Relais, Schütze;;;;;15;86;54;;;;4045454743888;;
+Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich AC 24 … 240 V, Grenzdauerstrom 2 A, 2-Leiter-Anschluss, nulldurchgangsschaltend, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-714;Wago;857-714;;Wago;1;stk;;;;857-714;Relais, Schütze;;;;;6;94;81;;;;4045454835545;;
+Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 0 … 24 V, Grenzdauerstrom 3 A, 2-Leiter-Anschluss, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-724;Wago;857-724;;Wago;1;stk;;;;857-724;Relais, Schütze;;;;;6;94;81;;;;4045454835552;;
+Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 0 … 30 V, Grenzdauerstrom 8 A, 6 mm Baubreite, grau;WAGO.857-734;Wago;857-734;;Wago;1;stk;;;;857-734;Relais, Schütze;;;;;6;94;81;;;;4055143851176;;
+Solid-State-Relaismodul, Eingangsnennspannung DC 24 V, Ausgangsspannungsbereich DC 3 … 30 V, Grenzdauerstrom 5 A, 2-Leiter-Anschluss, Statusanzeige rot, 15 mm Baubreite, grau;WAGO.788-701;Wago;788-701;;Wago;1;stk;;;;788-701;Relais, Schütze;;;;;15;86;64;;;;4045454743871;;
+Stromstoßschaltermodul, Eingangsnennspannung AC 230 V, 1 Schließer, Grenzdauerstrom 16 A, Statusanzeige rot, 18 mm Baubreite, 2,50 mm², grau;WAGO.789-570;Wago;789-570;;Wago;1;stk;;;;789-570;Relais, Schütze;;;;;17,5;90;55;;;;4017332790222;;
+Stromstoßschaltermodul, Eingangsnennspannung DC 24 V, 1 Schließer, Grenzdauerstrom 16 A, Statusanzeige rot, 18 mm Baubreite, 2,50 mm², grau;WAGO.789-571;Wago;789-571;;Wago;1;stk;;;;789-571;Relais, Schütze;;;;;17,5;90;55;;;;4045454572655;;
+Zeitrelaismodul, Eingangsnennspannung DC 24 V, Grenzdauerstrom 6 A, Bahn, Multifunktion, Statusanzeige gelb, 6 mm Baubreite, grau;WAGO.857-604;Wago;857-604;;Wago;1;stk;;;;857-604;Relais, Schütze;;;;;6;94;81;;;;4050821565673;;
+Zeitrelaismodul, Eingangsnennspannung DC 24 V, Grenzdauerstrom 6 A, Bahn, Multifunktion/Multizeit, Statusanzeige gelb, 6 mm Baubreite;WAGO.857-640;Wago;857-640;;Wago;1;stk;;;;857-640;Relais, Schütze;;;;;6;94;97,8;;;;4050821565703;;
+Zeitrelaismodul, Eingangsnennspannung DC 24 V, Grenzdauerstrom 6 A, Bahn, Multifunktion/Multizeit, Statusanzeige gelb, 6 mm Baubreite;WAGO.857-642;Wago;857-642;;Wago;1;stk;;;;857-642;Relais, Schütze;;;;;6;94;97,8;;;;4050821565710;;
+Wago 286-826 – UND-Gattermodul mit 6 Eingängen lichtgra;WG.286-826;Wago;286-826;;;1;stk;Schaltgerät / Relais / Schütz;;;286-826;Relais, Schütze;;;;;;;;;;;4045454344269;;
+Wago 788-910 – Elementarrelais,Eingangsnennspannung DC;WG.788-910;Wago;788-910;;;1;stk;Schaltgerät / Relais / Schütz;;;788-910;Relais, Schütze;;;;;;;;;;;4045454988593;;
+Wago 788-311 – Relaismodul Eingangsnennspannung DC 12 V;WG.788-311;Wago;788-311;;;1;stk;Schaltgerät / Relais / Schütz;;;788-311;Relais, Schütze;12 V;;;;;;;;;;4055143184120;;
+Wago 859-398 – Relaismodul Eingangsnennspannung DC 24 V;WG.859-398;Wago;859-398;;;1;stk;Schaltgerät / Relais / Schütz;;;859-398;Relais, Schütze;24 V;;;;;;;;;;4055143777148;;
+Wago 788-404 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-404;Wago;788-404;;;1;stk;Schaltgerät / Relais / Schütz;;;788-404;Relais, Schütze;24 V;;;;;;;;;;4045454352158;;
+Wago 788-412 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-412;Wago;788-412;;;1;stk;Schaltgerät / Relais / Schütz;;;788-412;Relais, Schütze;24 V;;;;;;;;;;4045454352165;;
+Wago 788-608 – Relaismodul Eingangsnennspannung AC 230;WG.788-608;Wago;788-608;;;1;stk;Schaltgerät / Relais / Schütz;;;788-608;Relais, Schütze;;;;;;;;;;;4055143998055;;
+Wago 788-354 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-354;Wago;788-354;;;1;stk;Schaltgerät / Relais / Schütz;;;788-354;Relais, Schütze;24 V;;;;;;;;;;4055143184168;;
+Wago 788-616 – Relaismodul Eingangsnennspannung AC 230;WG.788-616;Wago;788-616;;;1;stk;Schaltgerät / Relais / Schütz;;;788-616;Relais, Schütze;;;;;;;;;;;4045454484804;;
+Wago 289-449 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-449;Wago;289-449;;;1;stk;Schaltgerät / Relais / Schütz;;;289-449;Relais, Schütze;;;;;;;;;;;4045454599423;;
+Wago 289-578 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-578;Wago;289-578;;;1;stk;Schaltgerät / Relais / Schütz;;;289-578;Relais, Schütze;;;;;;;;;;;4045454473792;;
+Wago 858-151 – Elementarrelais Eingangsnennspannung AC;WG.858-151;Wago;858-151;;;1;stk;Schaltgerät / Relais / Schütz;;;858-151;Relais, Schütze;;;;;;;;;;;4055143532037;;
+Wago 858-150 – Elementarrelais Eingangsnennspannung DC;WG.858-150;Wago;858-150;;;1;stk;Schaltgerät / Relais / Schütz;;;858-150;Relais, Schütze;;;;;;;;;;;4055143531931;;
+Wago 787-1668/106-000 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/106-00;Wago;787-1668/106-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/106-000;Relais, Schütze;;;;;;;;;;;4050821848363;;
+Wago 2857-900 – Konfigurationsdisplay;WG.2857-900;Wago;2857-900;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-900;Relais, Schütze;;;;;;;;;;;4050821677017;;
+Wago 857-634 – Solid-State-Zeitrelaismodul,Eingangsnenn;WG.857-634;Wago;857-634;;;1;stk;Schaltgerät / Relais / Schütz;;;857-634;Relais, Schütze;;;;;;;;;;;4050821565697;;
+Wago 857-624 – Solid-State-Zeitrelaismodul,Eingangsnenn;WG.857-624;Wago;857-624;;;1;stk;Schaltgerät / Relais / Schütz;;;857-624;Relais, Schütze;;;;;;;;;;;4050821565680;;
+Wago 787-1668/006-1000 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/006-10;Wago;787-1668/006-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/006-1000;Relais, Schütze;;;;;;;;;;;4050821848332;;
+Wago 787-1662/006-1000 – Elektronischer Schutzschalter 2-kanalig;WG.787-1662/006-10;Wago;787-1662/006-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1662/006-1000;Relais, Schütze;;;;;;;;;;;4050821848325;;
+Wago 787-1662/106-000 – Elektronischer Schutzschalter 2-kanalig;WG.787-1662/106-00;Wago;787-1662/106-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1662/106-000;Relais, Schütze;;;;;;;;;;;4050821848356;;
+Wago 787-1664/106-000 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/106-00;Wago;787-1664/106-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/106-000;Relais, Schütze;;;;;;;;;;;4050821848295;;
+Wago 789-912 – Sonderelektronikmodul;WG.789-912;Wago;789-912;;;1;stk;Schaltgerät / Relais / Schütz;;;789-912;Relais, Schütze;;;;;;;;;;;4050821100317;;
+Wago 787-1664/006-1000 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/006-10;Wago;787-1664/006-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/006-1000;Relais, Schütze;;;;;;;;;;;4050821848318;;
+Wago 289-446 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-446;Wago;289-446;;;1;stk;Schaltgerät / Relais / Schütz;;;289-446;Relais, Schütze;;;;;;;;;;;4045454413545;;
+Wago 289-175/790-108 – Übergabemodul RJ-45 Leiterplattenklemmen;WG.289-175/790-108;Wago;289-175/790-108;;;1;stk;Schaltgerät / Relais / Schütz;;;289-175/790-108;Relais, Schütze;;;;;;;;;;;4045454317539;;
+Wago 859-404/000-006 – Brücker für Brückungsschacht 4-fach blau;WG.859-404/000-006;Wago;859-404/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-404/000-006;Relais, Schütze;;;;;;;;;;;4045454498375;;
+Wago 859-404/000-005 – Brücker für Brückungsschacht 4-fach rot;WG.859-404/000-005;Wago;859-404/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-404/000-005;Relais, Schütze;;;;;;;;;;;4045454429829;;
+Wago 859-404/000-029 – Brücker für Brückungsschacht 4-fach gelb;WG.859-404/000-029;Wago;859-404/000-029;;;1;stk;Schaltgerät / Relais / Schütz;;;859-404/000-029;Relais, Schütze;;;;;;;;;;;4066966271287;;
+Wago 787-892 – Kommunikationskabel RS-232 Länge 1,8 m f;WG.787-892;Wago;787-892;;;1;stk;Schaltgerät / Relais / Schütz;;;787-892;Relais, Schütze;;;;;;;;;;;4050821787402;;
+Wago 859-706 – Optokopplermodul,Eingangsnennspannung DC;WG.859-706;Wago;859-706;;;1;stk;Schaltgerät / Relais / Schütz;;;859-706;Relais, Schütze;;;;;;;;;;;4066966423686;;
+Wago 286-364 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-364;Wago;286-364;;;1;stk;Schaltgerät / Relais / Schütz;;;286-364;Relais, Schütze;24 V;;;;;;;;;;4045454524968;;
+Wago 286-304 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-304;Wago;286-304;;;1;stk;Schaltgerät / Relais / Schütz;;;286-304;Relais, Schütze;24 V;;;;;;;;;;4045454319465;;
+Wago 286-508 – Relaismodul Eingangsnennspannung AC 230;WG.286-508;Wago;286-508;;;1;stk;Schaltgerät / Relais / Schütz;;;286-508;Relais, Schütze;;;;;;;;;;;4045454560058;;
+Wago 286-312 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-312;Wago;286-312;;;1;stk;Schaltgerät / Relais / Schütz;;;286-312;Relais, Schütze;24 V;;;;;;;;;;4045454427986;;
+Wago 286-516 – Relaismodul Eingangsnennspannung AC 230;WG.286-516;Wago;286-516;;;1;stk;Schaltgerät / Relais / Schütz;;;286-516;Relais, Schütze;;;;;;;;;;;4017332291507;;
+Wago 288-504 – Relaismodul Eingangsnennspannung AC/DC 2;WG.288-504;Wago;288-504;;;1;stk;Schaltgerät / Relais / Schütz;;;288-504;Relais, Schütze;;;;;;;;;;;4055143559119;;
+Wago 289-587 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-587;Wago;289-587;;;1;stk;Schaltgerät / Relais / Schütz;;;289-587;Relais, Schütze;;;;;;;;;;;4045454362188;;
+Wago 2857-101 – Leergehäuse;WG.2857-101;Wago;2857-101;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-101;Relais, Schütze;;;;;;;;;;;4050821561392;;
+Wago 2857-191/3140-000 – Lochrasterplatine 2-2-Anschlussebenen;WG.2857-191/3140-0;Wago;2857-191/3140-0;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-191/3140-000;Relais, Schütze;;;;;;;;;;;4055143080095;;
+Wago 2857-193/3140-000 – Lochrasterplatine 3-3-Anschlussebenen;WG.2857-193/3140-0;Wago;2857-193/3140-0;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-193/3140-000;Relais, Schütze;;;;;;;;;;;4055143080118;;
+Wago 2857-194/3140-000 – Lochrasterplatine 1-1-Anschlussebenen;WG.2857-194/3140-0;Wago;2857-194/3140-0;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-194/3140-000;Relais, Schütze;;;;;;;;;;;4055143080125;;
+Wago 857-364 – Relaismodul Eingangsnennspannung AC/DC 2;WG.857-364;Wago;857-364;;;1;stk;Schaltgerät / Relais / Schütz;;;857-364;Relais, Schütze;;;;;;;;;;;4045454673505;;
+Wago 2857-103 – Leergehäuse;WG.2857-103;Wago;2857-103;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-103;Relais, Schütze;;;;;;;;;;;4050821561415;;
+Wago 2857-123 – Leergehäuse;WG.2857-123;Wago;2857-123;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-123;Relais, Schütze;;;;;;;;;;;4050821561446;;
+Wago 2857-124 – Leergehäuse;WG.2857-124;Wago;2857-124;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-124;Relais, Schütze;;;;;;;;;;;4050821561453;;
+Wago 789-665 – Erdwiderstand-Signalisierungsmodul Erdsc;WG.789-665;Wago;789-665;;;1;stk;Schaltgerät / Relais / Schütz;;;789-665;Relais, Schütze;;;;;;;;;;;4066966120820;;
+Wago 859-402/000-005 – Brücker für Brückungsschacht 2-fach rot;WG.859-402/000-005;Wago;859-402/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-402/000-005;Relais, Schütze;;;;;;;;;;;4045454429805;;
+Wago 859-402/000-006 – Brücker für Brückungsschacht 2-fach blau;WG.859-402/000-006;Wago;859-402/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-402/000-006;Relais, Schütze;;;;;;;;;;;4066966271966;;
+Wago 787-1664/000-004 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-00;Wago;787-1664/000-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-004;Relais, Schütze;;;;;;;;;;;4050821806417;;
+Wago 787-3861/200-1000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/200-10;Wago;787-3861/200-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/200-1000;Relais, Schütze;;;;;;;;;;;4066966705645;;
+Wago 787-3861/004-1020 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/004-10;Wago;787-3861/004-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/004-1020;Relais, Schütze;;;;;;;;;;;4066966706130;;
+Wago 787-3861/108-020 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/108-02;Wago;787-3861/108-02;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/108-020;Relais, Schütze;;;;;;;;;;;4066966705782;;
+Wago 787-3861/400-1000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/400-10;Wago;787-3861/400-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/400-1000;Relais, Schütze;;;;;;;;;;;4066966363555;;
+Wago 787-3861/600-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/600-00;Wago;787-3861/600-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/600-000;Relais, Schütze;;;;;;;;;;;4066966705744;;
+Wago 787-3861/100-1000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/100-10;Wago;787-3861/100-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/100-1000;Relais, Schütze;;;;;;;;;;;4066966705799;;
+Wago 787-3861/050-1000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/050-10;Wago;787-3861/050-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/050-1000;Relais, Schütze;;;;;;;;;;;4066966705881;;
+Wago 787-3861/800-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-3861/800-00;Wago;787-3861/800-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/800-000;Relais, Schütze;;;;;;;;;;;4066966705584;;
+Wago 788-390 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-390;Wago;788-390;;;1;stk;Schaltgerät / Relais / Schütz;;;788-390;Relais, Schütze;24 V;;;;;;;;;;4050821127130;;
+Wago 289-128/003-000 – Bauteilmodul mit Widerstand mit 1 Stück;WG.289-128/003-000;Wago;289-128/003-000;;;1;stk;Schaltgerät / Relais / Schütz;;;289-128/003-000;Relais, Schütze;;;;;;;;;;;4045454468361;;
+Wago 289-128/005-000 – Bauteilmodul mit Widerstand mit 1 Stück;WG.289-128/005-000;Wago;289-128/005-000;;;1;stk;Schaltgerät / Relais / Schütz;;;289-128/005-000;Relais, Schütze;;;;;;;;;;;4045454755966;;
+Wago 787-3861/100-000 – Elektronischer Schutzschalter,1-kanalig,;WG.787-3861/100-00;Wago;787-3861/100-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/100-000;Relais, Schütze;;;;;;;;;;;4066966460162;;
+Wago 787-3861/050-000 – Elektronischer Schutzschalter,1-kanalig,;WG.787-3861/050-00;Wago;787-3861/050-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/050-000;Relais, Schütze;;;;;;;;;;;4066966460315;;
+Wago 787-3861/400-000 – Elektronischer Schutzschalter,1-kanalig,;WG.787-3861/400-00;Wago;787-3861/400-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/400-000;Relais, Schütze;;;;;;;;;;;4066966460155;;
+Wago 787-3861/200-000 – Elektronischer Schutzschalter,1-kanalig,;WG.787-3861/200-00;Wago;787-3861/200-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/200-000;Relais, Schütze;;;;;;;;;;;4066966459982;;
+Wago 788-130 – Zubehör für Relaismodule Betriebsanzeige;WG.788-130;Wago;788-130;;;1;stk;Schaltgerät / Relais / Schütz;;;788-130;Relais, Schütze;;;;;;;;;;;4045454515065;;
+Wago 789-132 – Leiterplattenklemme 2,5 mm2 Rastermaß 5;WG.789-132;Wago;789-132;;;1;stk;Schaltgerät / Relais / Schütz;;;789-132;Relais, Schütze;;;;;;;;;;;4044918112949;;
+Wago 289-436 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-436;Wago;289-436;;;1;stk;Schaltgerät / Relais / Schütz;;;289-436;Relais, Schütze;;;;;;;;;;;4045454432829;;
+Wago 789-120 – Gehäuse 55 mm grau;WG.789-120;Wago;789-120;;;1;stk;Schaltgerät / Relais / Schütz;;;789-120;Relais, Schütze;;;;;;;;;;;4044918112840;;
+Wago 286-312/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-312/004-000;Wago;286-312/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-312/004-000;Relais, Schütze;24 V;;;;;;;;;;4055143105002;;
+Wago 289-577 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-577;Wago;289-577;;;1;stk;Schaltgerät / Relais / Schütz;;;289-577;Relais, Schütze;;;;;;;;;;;4045454399931;;
+Wago 859-735 – Optokopplermodul,Eingangsnennspannung DC;WG.859-735;Wago;859-735;;;1;stk;Schaltgerät / Relais / Schütz;;;859-735;Relais, Schütze;;;;;;;;;;;4055143600231;;
+Wago 286-640/004-000 – Zeitrelaismodul Eingangsnennspannung DC;WG.286-640/004-000;Wago;286-640/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-640/004-000;Relais, Schütze;;;;;;;;;;;4017332310635;;
+Wago 859-753 – Optokopplermodul,Eingangsnennspannung DC;WG.859-753;Wago;859-753;;;1;stk;Schaltgerät / Relais / Schütz;;;859-753;Relais, Schütze;;;;;;;;;;;4066966423389;;
+Wago 286-665 – Stromflussüberwachungsbaustein AC-Ströme;WG.286-665;Wago;286-665;;;1;stk;Schaltgerät / Relais / Schütz;;;286-665;Relais, Schütze;;;;;;;;;;;4050821254850;;
+Wago 857-1330 – Relaismodul 2-fach Eingangsnennspannung;WG.857-1330;Wago;857-1330;;;1;stk;Schaltgerät / Relais / Schütz;;;857-1330;Relais, Schütze;;;;;;;;;;;4066966380125;;
+Wago 830-800/000-303 – Potentialverteilermodul,1 Potential,mit;WG.830-800/000-303;Wago;830-800/000-303;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-303;Relais, Schütze;;;;;;;;;;;4055143379304;;
+Wago 787-1685/000-070 – Redundanzmodul Eingangsspannung 2 x DC 2;WG.787-1685/000-07;Wago;787-1685/000-07;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1685/000-070;Relais, Schütze;;;;;;;;;;;4066966256413;;
+Wago 788-304/003-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-304/003-000;Wago;788-304/003-000;;;1;stk;Schaltgerät / Relais / Schütz;;;788-304/003-000;Relais, Schütze;24 V;;;;;;;;;;4045454606916;;
+Wago 2042-3074 – Relaismodul Eingangsnennspannung DC 24 V;WG.2042-3074;Wago;2042-3074;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-3074;Relais, Schütze;24 V;;;;;;;;;;4055143606820;;
+Wago 2857-569 – 1-Phasen-Leistungsmessumformer Strom- un;WG.2857-569;Wago;2857-569;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-569;Relais, Schütze;;;;;;;;;;;4055143907323;;
+Wago 289-504 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-504;Wago;289-504;;;1;stk;Schaltgerät / Relais / Schütz;;;289-504;Relais, Schütze;;;;;;;;;;;4045454783129;;
+Wago 857-167 – Elementar-Solid-State-Relais Eingangsnen;WG.857-167;Wago;857-167;;;1;stk;Schaltgerät / Relais / Schütz;;;857-167;Relais, Schütze;;;;;;;;;;;4045454997656;;
+Wago 289-586 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-586;Wago;289-586;;;1;stk;Schaltgerät / Relais / Schütz;;;289-586;Relais, Schütze;;;;;;;;;;;4045454413606;;
+Wago 830-800/000-307 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-307;Wago;830-800/000-307;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-307;Relais, Schütze;;;;;;;;;;;4055143379342;;
+Wago 859-501 – Rahmen zur Vergrößerung der Klemmenbreit;WG.859-501;Wago;859-501;;;1;stk;Schaltgerät / Relais / Schütz;;;859-501;Relais, Schütze;;;;;;;;;;;4044918500494;;
+Wago 859-110 – Universelles anreihbares Elektronikgehäu;WG.859-110;Wago;859-110;;;1;stk;Schaltgerät / Relais / Schütz;;;859-110;Relais, Schütze;;;;;;;;;;;4050821809654;;
+Wago 830-800/000-317 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-317;Wago;830-800/000-317;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-317;Relais, Schütze;;;;;;;;;;;4055143380119;;
+Wago 859-761 – Optokopplermodul Eingangsnennspannung DC;WG.859-761;Wago;859-761;;;1;stk;Schaltgerät / Relais / Schütz;;;859-761;Relais, Schütze;;;;;;;;;;;4066966423365;;
+Wago 289-459 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-459;Wago;289-459;;;1;stk;Schaltgerät / Relais / Schütz;;;289-459;Relais, Schütze;;;;;;;;;;;4045454409722;;
+Wago 830-800/000-314 – Potentialverteilermodul,1 Potential,mit;WG.830-800/000-314;Wago;830-800/000-314;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-314;Relais, Schütze;;;;;;;;;;;4055143379397;;
+Wago 858-324 – Relaismodul Eingangsnennspannung DC 24 V;WG.858-324;Wago;858-324;;;1;stk;Schaltgerät / Relais / Schütz;;;858-324;Relais, Schütze;24 V;;;;;;;;;;4055143567732;;
+Wago 859-391 – Relaismodul Eingangsnennspannung DC 110;WG.859-391;Wago;859-391;;;1;stk;Schaltgerät / Relais / Schütz;;;859-391;Relais, Schütze;;;;;;;;;;;4055143604253;;
+Wago 787-878/001-3000 – Reinblei-Akku-Modul Eingangsspannung DC;WG.787-878/001-300;Wago;787-878/001-300;;;1;stk;Schaltgerät / Relais / Schütz;;;787-878/001-3000;Relais, Schütze;;;;;;;;;;;4055143739177;;
+Wago 789-127 – Leiterplattenklemme 2,5 mm2 Rastermaß 5;WG.789-127;Wago;789-127;;;1;stk;Schaltgerät / Relais / Schütz;;;789-127;Relais, Schütze;;;;;;;;;;;4044918610537;;
+Wago 289-174/790-108 – Übergabemodul RJ-45 Leiterplattenklemmen;WG.289-174/790-108;Wago;289-174/790-108;;;1;stk;Schaltgerät / Relais / Schütz;;;289-174/790-108;Relais, Schütze;;;;;;;;;;;4045454317515;;
+Wago 858-504 – Relaismodul Eingangsnennspannung AC 24 V;WG.858-504;Wago;858-504;;;1;stk;Schaltgerät / Relais / Schütz;;;858-504;Relais, Schütze;24 V;;;;;;;;;;4055143568371;;
+Wago 289-624 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-624;Wago;289-624;;;1;stk;Schaltgerät / Relais / Schütz;;;289-624;Relais, Schütze;;;;;;;;;;;4045454516451;;
+Wago 788-155 – Elementarrelais Eingangsnennspannung DC;WG.788-155;Wago;788-155;;;1;stk;Schaltgerät / Relais / Schütz;;;788-155;Relais, Schütze;;;;;;;;;;;4050821867777;;
+Wago 858-354 – Relaismodul Eingangsnennspannung DC 24 V;WG.858-354;Wago;858-354;;;1;stk;Schaltgerät / Relais / Schütz;;;858-354;Relais, Schütze;24 V;;;;;;;;;;4055143568333;;
+Wago 857-155 – Elementarrelais Eingangsnennspannung DC;WG.857-155;Wago;857-155;;;1;stk;Schaltgerät / Relais / Schütz;;;857-155;Relais, Schütze;;;;;;;;;;;4045454551025;;
+Wago 830-800/000-308 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-308;Wago;830-800/000-308;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-308;Relais, Schütze;;;;;;;;;;;4055143379359;;
+Wago 789-122 – Deckel 55 mm grau;WG.789-122;Wago;789-122;;;1;stk;Schaltgerät / Relais / Schütz;;;789-122;Relais, Schütze;;;;;;;;;;;4044918112857;;
+Wago 788-356 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-356;Wago;788-356;;;1;stk;Schaltgerät / Relais / Schütz;;;788-356;Relais, Schütze;24 V;;;;;;;;;;4045454540753;;
+Wago 857-150 – Elementarrelais Eingangsnennspannung DC;WG.857-150;Wago;857-150;;;1;stk;Schaltgerät / Relais / Schütz;;;857-150;Relais, Schütze;;;;;;;;;;;4050821868293;;
+Wago 859-708 – Optokopplermodul,Eingangsnennspannung DC;WG.859-708;Wago;859-708;;;1;stk;Schaltgerät / Relais / Schütz;;;859-708;Relais, Schütze;;;;;;;;;;;4066966423792;;
+Wago 858-154 – Elementarrelais Eingangsnennspannung AC;WG.858-154;Wago;858-154;;;1;stk;Schaltgerät / Relais / Schütz;;;858-154;Relais, Schütze;;;;;;;;;;;4055143532075;;
+Wago 859-702 – Optokopplermodul,Eingangsnennspannung DC;WG.859-702;Wago;859-702;;;1;stk;Schaltgerät / Relais / Schütz;;;859-702;Relais, Schütze;;;;;;;;;;;4066966424003;;
+Wago 858-517 – Relaismodul Eingangsnennspannung AC 115;WG.858-517;Wago;858-517;;;1;stk;Schaltgerät / Relais / Schütz;;;858-517;Relais, Schütze;;;;;;;;;;;4055143567855;;
+Wago 859-409/000-006 – Brücker für Brückungsschacht 9-fach blau;WG.859-409/000-006;Wago;859-409/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-409/000-006;Relais, Schütze;;;;;;;;;;;4045454498412;;
+Wago 859-762 – Optokopplermodul Eingangsnennspannung DC;WG.859-762;Wago;859-762;;;1;stk;Schaltgerät / Relais / Schütz;;;859-762;Relais, Schütze;;;;;;;;;;;4066966423433;;
+Wago 788-148 – Filtermodul RC-Filterglied Nennspannung;WG.788-148;Wago;788-148;;;1;stk;Schaltgerät / Relais / Schütz;;;788-148;Relais, Schütze;;;;;;;;;;;4050821583547;;
+Wago 787-2861/050-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/050-00;Wago;787-2861/050-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/050-000;Relais, Schütze;;;;;;;;;;;4066966241686;;
+Wago 788-157 – Elementarrelais Eingangsnennspannung DC;WG.788-157;Wago;788-157;;;1;stk;Schaltgerät / Relais / Schütz;;;788-157;Relais, Schütze;;;;;;;;;;;4045454396640;;
+Wago 289-401 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-401;Wago;289-401;;;1;stk;Schaltgerät / Relais / Schütz;;;289-401;Relais, Schütze;;;;;;;;;;;4045454353391;;
+Wago 789-126 – Löseschlitten weiß;WG.789-126;Wago;789-126;;;1;stk;Schaltgerät / Relais / Schütz;;;789-126;Relais, Schütze;;;;;;;;;;;4044918112888;;
+Wago 789-124 – Abdeckung transparent transparent;WG.789-124;Wago;789-124;;;1;stk;Schaltgerät / Relais / Schütz;;;789-124;Relais, Schütze;;;;;;;;;;;4044918112864;;
+Wago 859-403/000-005 – Brücker für Brückungsschacht 3-fach rot;WG.859-403/000-005;Wago;859-403/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-403/000-005;Relais, Schütze;;;;;;;;;;;4066966270853;;
+Wago 286-304/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-304/004-000;Wago;286-304/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-304/004-000;Relais, Schütze;24 V;;;;;;;;;;4045454427962;;
+Wago 788-313 – Relaismodul Eingangsnennspannung DC 48 V;WG.788-313;Wago;788-313;;;1;stk;Schaltgerät / Relais / Schütz;;;788-313;Relais, Schütze;48 V;;;;;;;;;;4045454550370;;
+Wago 289-621 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-621;Wago;289-621;;;1;stk;Schaltgerät / Relais / Schütz;;;289-621;Relais, Schütze;;;;;;;;;;;4045454366995;;
+Wago 289-714 – Übergabemodul HD-Sub-D Stiftleiste;WG.289-714;Wago;289-714;;;1;stk;Schaltgerät / Relais / Schütz;;;289-714;Relais, Schütze;;;;;;;;;;;4050821279266;;
+Wago 2042-3839 – Relaismodul Eingangsnennspannung AC/DC 2;WG.2042-3839;Wago;2042-3839;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-3839;Relais, Schütze;;;;;;;;;;;4055143651943;;
+Wago 2042-7604 – Solid-State-Relaismodul Eingangsnennspan;WG.2042-7604;Wago;2042-7604;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-7604;Relais, Schütze;;;;;;;;;;;4055143748759;;
+Wago 830-800/000-315 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-315;Wago;830-800/000-315;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-315;Relais, Schütze;;;;;;;;;;;4055143380089;;
+Wago 788-353 – Relaismodul Eingangsnennspannung DC 12 V;WG.788-353;Wago;788-353;;;1;stk;Schaltgerät / Relais / Schütz;;;788-353;Relais, Schütze;12 V;;;;;;;;;;4045454545864;;
+Wago 830-800/000-302 – Potentialverteilermodul,1 Potential,mit;WG.830-800/000-302;Wago;830-800/000-302;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-302;Relais, Schütze;;;;;;;;;;;4055143375993;;
+Wago 288-825 – Potentialverteilermodul 4 Potentiale mit;WG.288-825;Wago;288-825;;;1;stk;Schaltgerät / Relais / Schütz;;;288-825;Relais, Schütze;;;;;;;;;;;4045454423476;;
+Wago 2042-3004 – Relaismodul Eingangsnennspannung DC 24 V;WG.2042-3004;Wago;2042-3004;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-3004;Relais, Schütze;24 V;;;;;;;;;;4055143709477;;
+Wago 289-501 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-501;Wago;289-501;;;1;stk;Schaltgerät / Relais / Schütz;;;289-501;Relais, Schütze;;;;;;;;;;;4045454353452;;
+Wago 288-870/000-030 – Potentialverteilermodul 4 Potentiale mit;WG.288-870/000-030;Wago;288-870/000-030;;;1;stk;Schaltgerät / Relais / Schütz;;;288-870/000-030;Relais, Schütze;;;;;;;;;;;4055143107662;;
+Wago 2042-3064 – Relaismodul Eingangsnennspannung DC 24 V;WG.2042-3064;Wago;2042-3064;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-3064;Relais, Schütze;24 V;;;;;;;;;;4055143651714;;
+Wago 289-404 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-404;Wago;289-404;;;1;stk;Schaltgerät / Relais / Schütz;;;289-404;Relais, Schütze;;;;;;;;;;;4045454783112;;
+Wago 289-402 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-402;Wago;289-402;;;1;stk;Schaltgerät / Relais / Schütz;;;289-402;Relais, Schütze;;;;;;;;;;;4045454864781;;
+Wago 289-553 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-553;Wago;289-553;;;1;stk;Schaltgerät / Relais / Schütz;;;289-553;Relais, Schütze;;;;;;;;;;;4045454498559;;
+Wago 289-652 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-652;Wago;289-652;;;1;stk;Schaltgerät / Relais / Schütz;;;289-652;Relais, Schütze;;;;;;;;;;;4045454725747;;
+Wago 286-752/002-000 – Optokopplermodul,Eingangsnennspannung DC;WG.286-752/002-000;Wago;286-752/002-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-752/002-000;Relais, Schütze;;;;;;;;;;;4050821371472;;
+Wago 286-792 – Optokopplermodul Statusanzeige rot grau;WG.286-792;Wago;286-792;;;1;stk;Schaltgerät / Relais / Schütz;;;286-792;Relais, Schütze;;;;;;;;;;;4045454860448;;
+Wago 289-597 – Übergabemodul;WG.289-597;Wago;289-597;;;1;stk;Schaltgerät / Relais / Schütz;;;289-597;Relais, Schütze;;;;;;;;;;;4045454353551;;
+Wago 288-870/000-040 – Potentialverteilermodul 8 Potentiale mit;WG.288-870/000-040;Wago;288-870/000-040;;;1;stk;Schaltgerät / Relais / Schütz;;;288-870/000-040;Relais, Schütze;;;;;;;;;;;4055143107679;;
+Wago 859-722 – Optokopplermodul,Eingangsnennspannung DC;WG.859-722;Wago;859-722;;;1;stk;Schaltgerät / Relais / Schütz;;;859-722;Relais, Schütze;;;;;;;;;;;4066966181883;;
+Wago 830-800/000-305 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-305;Wago;830-800/000-305;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-305;Relais, Schütze;;;;;;;;;;;4055143379328;;
+Wago 859-407/000-006 – Brücker für Brückungsschacht 7-fach blau;WG.859-407/000-006;Wago;859-407/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-407/000-006;Relais, Schütze;;;;;;;;;;;4045454498405;;
+Wago 788-710 – Solid-State-Relaismodul Eingangsnennspan;WG.788-710;Wago;788-710;;;1;stk;Schaltgerät / Relais / Schütz;;;788-710;Relais, Schütze;;;;;;;;;;;4066966128055;;
+Wago 789-536 – Relaismodul Eingangsnennspannung AC/DC 2;WG.789-536;Wago;789-536;;;1;stk;Schaltgerät / Relais / Schütz;;;789-536;Relais, Schütze;;;;;;;;;;;4017332814850;;
+Wago 830-800/000-316 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-316;Wago;830-800/000-316;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-316;Relais, Schütze;;;;;;;;;;;4055143380096;;
+Wago 858-528 – Relaismodul Eingangsnennspannung AC 230;WG.858-528;Wago;858-528;;;1;stk;Schaltgerät / Relais / Schütz;;;858-528;Relais, Schütze;;;;;;;;;;;4055143567701;;
+Wago 859-306 – Relaismodul Eingangsnennspannung DC 60 V;WG.859-306;Wago;859-306;;;1;stk;Schaltgerät / Relais / Schütz;;;859-306;Relais, Schütze;60 V;;;;;;;;;;4055143602716;;
+Wago 289-650 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-650;Wago;289-650;;;1;stk;Schaltgerät / Relais / Schütz;;;289-650;Relais, Schütze;;;;;;;;;;;4045454013196;;
+Wago 289-707 – Übergabemodul HD-Sub-D Buchsenleiste;WG.289-707;Wago;289-707;;;1;stk;Schaltgerät / Relais / Schütz;;;289-707;Relais, Schütze;;;;;;;;;;;4050821328308;;
+Wago 857-164 – Elementar-Solid-State-Relais Eingangsnen;WG.857-164;Wago;857-164;;;1;stk;Schaltgerät / Relais / Schütz;;;857-164;Relais, Schütze;;;;;;;;;;;4045454997670;;
+Wago 289-708 – Übergabemodul HD-Sub-D Buchsenleiste;WG.289-708;Wago;289-708;;;1;stk;Schaltgerät / Relais / Schütz;;;289-708;Relais, Schütze;;;;;;;;;;;4045454344290;;
+Wago 286-336/001-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-336/001-000;Wago;286-336/001-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-336/001-000;Relais, Schütze;24 V;;;;;;;;;;4055143104746;;
+Wago 286-328/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-328/004-000;Wago;286-328/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-328/004-000;Relais, Schütze;24 V;;;;;;;;;;4055143104739;;
+Wago 288-320 – Relaismodul Eingangsnennspannung DC 24 V;WG.288-320;Wago;288-320;;;1;stk;Schaltgerät / Relais / Schütz;;;288-320;Relais, Schütze;24 V;;;;;;;;;;4045454362492;;
+Wago 830-800/000-306 – Potentialverteilermodul,2 Potentiale,mit;WG.830-800/000-306;Wago;830-800/000-306;;;1;stk;Schaltgerät / Relais / Schütz;;;830-800/000-306;Relais, Schütze;;;;;;;;;;;4055143379335;;
+Wago 787-785/000-040 – Redundanzmodul Eingangsspannung 2 x DC 9;WG.787-785/000-040;Wago;787-785/000-040;;;1;stk;Schaltgerät / Relais / Schütz;;;787-785/000-040;Relais, Schütze;;;;;;;;;;;4055143889704;;
+Wago 788-730 – Solid-State-Relaismodul Eingangsnennspan;WG.788-730;Wago;788-730;;;1;stk;Schaltgerät / Relais / Schütz;;;788-730;Relais, Schütze;;;;;;;;;;;4066966128062;;
+Wago 857-815 – Temperaturmessumformer für RTD-Sensoren;WG.857-815;Wago;857-815;;;1;stk;Schaltgerät / Relais / Schütz;;;857-815;Relais, Schütze;;;;;;;;;;;4055143475648;;
+Wago 788-179 – Elementarrelais Eingangsnennspannung AC;WG.788-179;Wago;788-179;;;1;stk;Schaltgerät / Relais / Schütz;;;788-179;Relais, Schütze;;;;;;;;;;;4050821867906;;
+Wago 286-320/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-320/004-000;Wago;286-320/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-320/004-000;Relais, Schütze;24 V;;;;;;;;;;4017332426923;;
+Wago 788-906 – Relaismodul mit zwangsgeführten Kontakte;WG.788-906;Wago;788-906;;;1;stk;Schaltgerät / Relais / Schütz;;;788-906;Relais, Schütze;;;;;;;;;;;4045454515126;;
+Wago 859-403/000-006 – Brücker für Brückungsschacht 3-fach blau;WG.859-403/000-006;Wago;859-403/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-403/000-006;Relais, Schütze;;;;;;;;;;;4066966271973;;
+Wago 289-541 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-541;Wago;289-541;;;1;stk;Schaltgerät / Relais / Schütz;;;289-541;Relais, Schütze;;;;;;;;;;;4045454413569;;
+Wago 286-664 – Stromflussüberwachungsbaustein AC-Ströme;WG.286-664;Wago;286-664;;;1;stk;Schaltgerät / Relais / Schütz;;;286-664;Relais, Schütze;;;;;;;;;;;4050821654407;;
+Wago 288-600 – Stangenprofil Größe 1 1 m lang grau;WG.288-600;Wago;288-600;;;1;stk;Schaltgerät / Relais / Schütz;;;288-600;Relais, Schütze;;;;;;;;;;;4017332639484;;
+Wago 288-601 – Seitenabschluss Größe 1 klein grau;WG.288-601;Wago;288-601;;;1;stk;Schaltgerät / Relais / Schütz;;;288-601;Relais, Schütze;;;;;;;;;;;4017332612180;;
+Wago 859-410/000-006 – Brücker für Brückungsschacht 10-fach bla;WG.859-410/000-006;Wago;859-410/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-410/000-006;Relais, Schütze;;;;;;;;;;;4066966273953;;
+Wago 859-797 – Optokopplermodul Eingangsnennspannung DC;WG.859-797;Wago;859-797;;;1;stk;Schaltgerät / Relais / Schütz;;;859-797;Relais, Schütze;;;;;;;;;;;4055143606424;;
+Wago 858-307 – Relaismodul Eingangsnennspannung DC 110;WG.858-307;Wago;858-307;;;1;stk;Schaltgerät / Relais / Schütz;;;858-307;Relais, Schütze;;;;;;;;;;;4055143567862;;
+Wago 787-1664/212-1000 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/212-10;Wago;787-1664/212-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/212-1000;Relais, Schütze;;;;;;;;;;;4055143319973;;
+Wago 788-154 – Elementarrelais Eingangsnennspannung DC;WG.788-154;Wago;788-154;;;1;stk;Schaltgerät / Relais / Schütz;;;788-154;Relais, Schütze;;;;;;;;;;;4045454396633;;
+Wago 289-713 – Übergabemodul HD-Sub-D Buchsenleiste;WG.289-713;Wago;289-713;;;1;stk;Schaltgerät / Relais / Schütz;;;289-713;Relais, Schütze;;;;;;;;;;;4050821087144;;
+Wago 286-376 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-376;Wago;286-376;;;1;stk;Schaltgerät / Relais / Schütz;;;286-376;Relais, Schütze;24 V;;;;;;;;;;4045454717933;;
+Wago 286-662 – Stromflussüberwachungsbaustein DC-Ströme;WG.286-662;Wago;286-662;;;1;stk;Schaltgerät / Relais / Schütz;;;286-662;Relais, Schütze;;;;;;;;;;;4045454415730;;
+Wago 859-500 – WAGO Prüfstift 1 mm 30 V AC / 60 V DC;WG.859-500;Wago;859-500;;;1;stk;Schaltgerät / Relais / Schütz;;;859-500;Relais, Schütze;30 V AC;;;;;;;;;;4050821226949;;
+Wago 857-358/006-000 – Relaismodul Eingangsnennspannung AC 230;WG.857-358/006-000;Wago;857-358/006-000;;;1;stk;Schaltgerät / Relais / Schütz;;;857-358/006-000;Relais, Schütze;;;;;;;;;;;4050821873396;;
+Wago 859-732 – Optokopplermodul,Eingangsnennspannung DC;WG.859-732;Wago;859-732;;;1;stk;Schaltgerät / Relais / Schütz;;;859-732;Relais, Schütze;;;;;;;;;;;4066966423457;;
+Wago 859-759 – Optokopplermodul,Eingangsnennspannung DC;WG.859-759;Wago;859-759;;;1;stk;Schaltgerät / Relais / Schütz;;;859-759;Relais, Schütze;;;;;;;;;;;4055143606141;;
+Wago 288-602 – Fuß für TS 35 grau;WG.288-602;Wago;288-602;;;1;stk;Schaltgerät / Relais / Schütz;;;288-602;Relais, Schütze;;;;;;;;;;;4017332612197;;
+Wago 859-758 – Optokopplermodul,Eingangsnennspannung DC;WG.859-758;Wago;859-758;;;1;stk;Schaltgerät / Relais / Schütz;;;859-758;Relais, Schütze;;;;;;;;;;;4055143606127;;
+Wago 859-737 – Optokopplermodul,Eingangsnennspannung DC;WG.859-737;Wago;859-737;;;1;stk;Schaltgerät / Relais / Schütz;;;859-737;Relais, Schütze;;;;;;;;;;;4055143605328;;
+Wago 859-392 – Relaismodul Eingangsnennspannung DC 24 V;WG.859-392;Wago;859-392;;;1;stk;Schaltgerät / Relais / Schütz;;;859-392;Relais, Schütze;24 V;;;;;;;;;;4055143604376;;
+Wago 288-936 – Bauteilmodul mit Widerstand;WG.288-936;Wago;288-936;;;1;stk;Schaltgerät / Relais / Schütz;;;288-936;Relais, Schütze;;;;;;;;;;;4045454526382;;
+Wago 289-128/002-000 – Bauteilmodul mit Widerstand mit 1 Stück;WG.289-128/002-000;Wago;289-128/002-000;;;1;stk;Schaltgerät / Relais / Schütz;;;289-128/002-000;Relais, Schütze;;;;;;;;;;;4055143324618;;
+Wago 788-357 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-357;Wago;788-357;;;1;stk;Schaltgerät / Relais / Schütz;;;788-357;Relais, Schütze;24 V;;;;;;;;;;4045454988586;;
+Wago 859-739 – Optokopplermodul Eingangsnennspannung DC;WG.859-739;Wago;859-739;;;1;stk;Schaltgerät / Relais / Schütz;;;859-739;Relais, Schütze;;;;;;;;;;;4055143605397;;
+Wago 859-410/000-005 – Brücker für Brückungsschacht 10-fach rot;WG.859-410/000-005;Wago;859-410/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-410/000-005;Relais, Schütze;;;;;;;;;;;4066966274820;;
+Wago 788-156 – Elementarrelais Eingangsnennspannung DC;WG.788-156;Wago;788-156;;;1;stk;Schaltgerät / Relais / Schütz;;;788-156;Relais, Schütze;;;;;;;;;;;4044918971881;;
+Wago 788-384 – Relaismodul mit zwangsgeführten Kontakte;WG.788-384;Wago;788-384;;;1;stk;Schaltgerät / Relais / Schütz;;;788-384;Relais, Schütze;;;;;;;;;;;4055143184175;;
+Wago 286-344/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-344/004-000;Wago;286-344/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-344/004-000;Relais, Schütze;24 V;;;;;;;;;;4055143104753;;
+Wago 788-751 – Elementar-Solid-State-Relais Eingangsnen;WG.788-751;Wago;788-751;;;1;stk;Schaltgerät / Relais / Schütz;;;788-751;Relais, Schütze;;;;;;;;;;;4045454729509;;
+Wago 787-1664/000-054 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-05;Wago;787-1664/000-05;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-054;Relais, Schütze;;;;;;;;;;;4055143318860;;
+Wago 2857-122 – Leergehäuse;WG.2857-122;Wago;2857-122;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-122;Relais, Schütze;;;;;;;;;;;4050821561439;;
+Wago 289-195 – Übergabemodul RJ-45 Schneidklemmtechnik;WG.289-195;Wago;289-195;;;1;stk;Schaltgerät / Relais / Schütz;;;289-195;Relais, Schütze;;;;;;;;;;;4055143292986;;
+Wago 859-734 – Optokopplermodul,Eingangsnennspannung DC;WG.859-734;Wago;859-734;;;1;stk;Schaltgerät / Relais / Schütz;;;859-734;Relais, Schütze;;;;;;;;;;;4066966181890;;
+Wago 788-512 – Relaismodul Eingangsnennspannung AC 24 V;WG.788-512;Wago;788-512;;;1;stk;Schaltgerät / Relais / Schütz;;;788-512;Relais, Schütze;24 V;;;;;;;;;;4045454424145;;
+Wago 788-113 – Brücker für Brückungsschacht 2-fach lich;WG.788-113;Wago;788-113;;;1;stk;Schaltgerät / Relais / Schütz;;;788-113;Relais, Schütze;;;;;;;;;;;4044918508605;;
+Wago 787-2861/100-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/100-00;Wago;787-2861/100-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/100-000;Relais, Schütze;;;;;;;;;;;4066966241839;;
+Wago 787-1668/106-054 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/106-05;Wago;787-1668/106-05;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/106-054;Relais, Schütze;;;;;;;;;;;4055143380423;;
+Wago 286-752 – Optokopplermodul Eingangsnennspannung DC;WG.286-752;Wago;286-752;;;1;stk;Schaltgerät / Relais / Schütz;;;286-752;Relais, Schütze;;;;;;;;;;;4050821336822;;
+Wago 288-001 – Montagesockel grau;WG.288-001;Wago;288-001;;;1;stk;Schaltgerät / Relais / Schütz;;;288-001;Relais, Schütze;;;;;;;;;;;4017332159548;;
+Wago 288-002 – Kombifuß anrastbar passend zu TS 15, TS;WG.288-002;Wago;288-002;;;1;stk;Schaltgerät / Relais / Schütz;;;288-002;Relais, Schütze;;;;;;;;;;;4017332159555;;
+Wago 289-121 – Bauteilmodul mit Diode mit 14 Stück Diod;WG.289-121;Wago;289-121;;;1;stk;Schaltgerät / Relais / Schütz;;;289-121;Relais, Schütze;;;;;;;;;;;4045454193027;;
+Wago 289-151 – Bauteilmodul mit Diode grau;WG.289-151;Wago;289-151;;;1;stk;Schaltgerät / Relais / Schütz;;;289-151;Relais, Schütze;;;;;;;;;;;4045454380960;;
+Wago 289-102 – Leiterplatte zum Selbstbestücken mit 8 B;WG.289-102;Wago;289-102;;;1;stk;Schaltgerät / Relais / Schütz;;;289-102;Relais, Schütze;;;;;;;;;;;4045454192754;;
+Wago 289-201 – Bauteilmodul mit LED mit 16 Stück LED ro;WG.289-201;Wago;289-201;;;1;stk;Schaltgerät / Relais / Schütz;;;289-201;Relais, Schütze;;;;;;;;;;;4045454532109;;
+Wago 289-456 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-456;Wago;289-456;;;1;stk;Schaltgerät / Relais / Schütz;;;289-456;Relais, Schütze;;;;;;;;;;;4045454417819;;
+Wago 289-547 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-547;Wago;289-547;;;1;stk;Schaltgerät / Relais / Schütz;;;289-547;Relais, Schütze;;;;;;;;;;;4045454362171;;
+Wago 289-548 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-548;Wago;289-548;;;1;stk;Schaltgerät / Relais / Schütz;;;289-548;Relais, Schütze;;;;;;;;;;;4045454366971;;
+Wago 787-1664/000-100 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-10;Wago;787-1664/000-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-100;Relais, Schütze;;;;;;;;;;;4055143894647;;
+Wago 787-3861/000-2000 – Potentialverteilermodul 1 Potential mit;WG.787-3861/000-20;Wago;787-3861/000-20;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/000-2000;Relais, Schütze;;;;;;;;;;;4066966392807;;
+Wago 787-3861/000-1000 – Potentialverteilermodul 1 Potential mit;WG.787-3861/000-10;Wago;787-3861/000-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/000-1000;Relais, Schütze;;;;;;;;;;;4066966392739;;
+Wago 858-171 – Elementarrelais Eingangsnennspannung DC;WG.858-171;Wago;858-171;;;1;stk;Schaltgerät / Relais / Schütz;;;858-171;Relais, Schütze;;;;;;;;;;;4055143532068;;
+Wago 858-170 – Elementarrelais Eingangsnennspannung DC;WG.858-170;Wago;858-170;;;1;stk;Schaltgerät / Relais / Schütz;;;858-170;Relais, Schütze;;;;;;;;;;;4055143531481;;
+Wago 787-1662/000-250 – Elektronischer Schutzschalter 2-kanalig;WG.787-1662/000-25;Wago;787-1662/000-25;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1662/000-250;Relais, Schütze;;;;;;;;;;;4055143355117;;
+Wago 788-152 – Elementarrelais Eingangsnennspannung DC;WG.788-152;Wago;788-152;;;1;stk;Schaltgerät / Relais / Schütz;;;788-152;Relais, Schütze;;;;;;;;;;;4050821867753;;
+Wago 787-2861/800-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/800-00;Wago;787-2861/800-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/800-000;Relais, Schütze;;;;;;;;;;;4066966241761;;
+Wago 787-1664/000-080 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-08;Wago;787-1664/000-08;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-080;Relais, Schütze;;;;;;;;;;;4055143899239;;
+Wago 787-1664/000-011 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-01;Wago;787-1664/000-01;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-011;Relais, Schütze;;;;;;;;;;;4055143727686;;
+Wago 787-1671 – Blei-Vlies-Akku-Modul Eingangsspannung D;WG.787-1671;Wago;787-1671;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1671;Relais, Schütze;;;;;;;;;;;4055143535724;;
+Wago 787-1664/004-1000 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/004-10;Wago;787-1664/004-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/004-1000;Relais, Schütze;;;;;;;;;;;4055143896467;;
+Wago 787-1668/000-054 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/000-05;Wago;787-1668/000-05;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/000-054;Relais, Schütze;;;;;;;;;;;4055143329590;;
+Wago 787-2861/108-020 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/108-02;Wago;787-2861/108-02;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/108-020;Relais, Schütze;;;;;;;;;;;4066966213348;;
+Wago 787-1662/004-1000 – Elektronischer Schutzschalter 2-kanalig;WG.787-1662/004-10;Wago;787-1662/004-10;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1662/004-1000;Relais, Schütze;;;;;;;;;;;4055143896320;;
+Wago 789-324 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-324;Wago;789-324;;;1;stk;Schaltgerät / Relais / Schütz;;;789-324;Relais, Schütze;24 V;;;;;;;;;;4050821640509;;
+Wago 788-172 – Elementarrelais Eingangsnennspannung AC;WG.788-172;Wago;788-172;;;1;stk;Schaltgerät / Relais / Schütz;;;788-172;Relais, Schütze;;;;;;;;;;;4045454620967;;
+Wago 787-2861/600-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/600-00;Wago;787-2861/600-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/600-000;Relais, Schütze;;;;;;;;;;;4066966241754;;
+Wago 787-1662/000-054 – Elektronischer Schutzschalter 2-kanalig;WG.787-1662/000-05;Wago;787-1662/000-05;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1662/000-054;Relais, Schütze;;;;;;;;;;;4055143373012;;
+Wago 787-1668/000-250 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/000-25;Wago;787-1668/000-25;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/000-250;Relais, Schütze;;;;;;;;;;;4055143329620;;
+Wago 787-980 – Funkentstörfilter, 1-phasig Funkentstörf;WG.787-980;Wago;787-980;;;1;stk;Schaltgerät / Relais / Schütz;;;787-980;Relais, Schütze;;;;;;;;;;;4055143364515;;
+Wago 788-180 – Elementarrelais Eingangsnennspannung AC;WG.788-180;Wago;788-180;;;1;stk;Schaltgerät / Relais / Schütz;;;788-180;Relais, Schütze;;;;;;;;;;;4050821867920;;
+Wago 787-1668/000-004 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/000-00;Wago;787-1668/000-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/000-004;Relais, Schütze;;;;;;;;;;;4050821804352;;
+Wago 787-2861/200-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/200-00;Wago;787-2861/200-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/200-000;Relais, Schütze;;;;;;;;;;;4066966241846;;
+Wago 787-2861/400-000 – Elektronischer Schutzschalter 1-kanalig;WG.787-2861/400-00;Wago;787-2861/400-00;;;1;stk;Schaltgerät / Relais / Schütz;;;787-2861/400-000;Relais, Schütze;;;;;;;;;;;4066966241747;;
+Wago 788-118 – Brücker für Brückungsschacht 2-fach lich;WG.788-118;Wago;788-118;;;1;stk;Schaltgerät / Relais / Schütz;;;788-118;Relais, Schütze;;;;;;;;;;;4066966274936;;
+Wago 788-150 – Elementarrelais Eingangsnennspannung DC;WG.788-150;Wago;788-150;;;1;stk;Schaltgerät / Relais / Schütz;;;788-150;Relais, Schütze;;;;;;;;;;;4045454303778;;
+Wago 789-520 – Relaismodul Eingangsnennspannung AC 24 V;WG.789-520;Wago;789-520;;;1;stk;Schaltgerät / Relais / Schütz;;;789-520;Relais, Schütze;24 V;;;;;;;;;;4050821421665;;
+Wago 857-560 – Spannungsmessumformer Spannungseingangss;WG.857-560;Wago;857-560;;;1;stk;Schaltgerät / Relais / Schütz;;;857-560;Relais, Schütze;;;;;;;;;;;4055143481571;;
+Wago 787-1664/000-250 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-25;Wago;787-1664/000-25;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-250;Relais, Schütze;;;;;;;;;;;4055143317559;;
+Wago 787-1668/000-080 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/000-08;Wago;787-1668/000-08;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/000-080;Relais, Schütze;;;;;;;;;;;4055143937030;;
+Wago 788-541 – Relaismodul Eingangsnennspannung AC 24 V;WG.788-541;Wago;788-541;;;1;stk;Schaltgerät / Relais / Schütz;;;788-541;Relais, Schütze;24 V;;;;;;;;;;4050821226895;;
+Wago 787-1668/000-200 – Elektronischer Schutzschalter 8-kanalig;WG.787-1668/000-20;Wago;787-1668/000-20;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1668/000-200;Relais, Schütze;;;;;;;;;;;4055143329606;;
+Wago 787-1664/000-200 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/000-20;Wago;787-1664/000-20;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/000-200;Relais, Schütze;;;;;;;;;;;4055143318884;;
+Wago 787-1664/106-011 – Elektronischer Schutzschalter 4-kanalig;WG.787-1664/106-01;Wago;787-1664/106-01;;;1;stk;Schaltgerät / Relais / Schütz;;;787-1664/106-011;Relais, Schütze;;;;;;;;;;;4055143727693;;
+Wago 2857-535/000-001 – Temperaturmessumformer Konfiguration per;WG.2857-535/000-00;Wago;2857-535/000-00;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-535/000-001;Relais, Schütze;;;;;;;;;;;4055143655514;;
+Wago 286-661 – Stromflussüberwachungsbaustein AC-Ströme;WG.286-661;Wago;286-661;;;1;stk;Schaltgerät / Relais / Schütz;;;286-661;Relais, Schütze;;;;;;;;;;;4017332157476;;
+Wago 289-966 – Übergabemodul,2xRJ-45,Leiterplattenklemm;WG.289-966;Wago;289-966;;;1;stk;Schaltgerät / Relais / Schütz;;;289-966;Relais, Schütze;;;;;;;;;;;4050821001218;;
+Wago 788-344 – Relaismodul Eingangsnennspannung DC 110;WG.788-344;Wago;788-344;;;1;stk;Schaltgerät / Relais / Schütz;;;788-344;Relais, Schütze;;;;;;;;;;;4050821226901;;
+Wago 858-355 – Relaismodul,Eingangsnennspannung DC 24 V;WG.858-355;Wago;858-355;;;1;stk;Schaltgerät / Relais / Schütz;;;858-355;Relais, Schütze;24 V;;;;;;;;;;4055143567879;;
+Wago 852-116 – Industrial-ECO-Switch 16 Ports 100Base-;WG.852-116;Wago;852-116;;;1;stk;Schaltgerät / Relais / Schütz;;;852-116;Relais, Schütze;;;;;;;;;;;4066966807424;;
+Wago 787-3861/004-020 – Elektronischer Schutzschalter,1-kanalig,;WG.787-3861/004-02;Wago;787-3861/004-02;;;1;stk;Schaltgerät / Relais / Schütz;;;787-3861/004-020;Relais, Schütze;;;;;;;;;;;4066966459975;;
+Wago 286-328 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-328;Wago;286-328;;;1;stk;Schaltgerät / Relais / Schütz;;;286-328;Relais, Schütze;24 V;;;;;;;;;;4045454319540;;
+Wago 286-368 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-368;Wago;286-368;;;1;stk;Schaltgerät / Relais / Schütz;;;286-368;Relais, Schütze;24 V;;;;;;;;;;4045454384036;;
+Wago 286-380 – Relaismodul bistabil Eingangsnennspannun;WG.286-380;Wago;286-380;;;1;stk;Schaltgerät / Relais / Schütz;;;286-380;Relais, Schütze;;;;;;;;;;;4045454198008;;
+Wago 286-640 – Zeitrelaismodul Eingangsnennspannung DC;WG.286-640;Wago;286-640;;;1;stk;Schaltgerät / Relais / Schütz;;;286-640;Relais, Schütze;;;;;;;;;;;4050821806349;;
+Wago 286-723 – Optokopplermodul Eingangsnennspannung DC;WG.286-723;Wago;286-723;;;1;stk;Schaltgerät / Relais / Schütz;;;286-723;Relais, Schütze;;;;;;;;;;;4045454413682;;
+Wago 286-791 – Optokopplermodul Eingangsnennspannung DC;WG.286-791;Wago;286-791;;;1;stk;Schaltgerät / Relais / Schütz;;;286-791;Relais, Schütze;;;;;;;;;;;4045454397470;;
+Wago 286-794 – Optokopplermodul Eingangsnennspannung DC;WG.286-794;Wago;286-794;;;1;stk;Schaltgerät / Relais / Schütz;;;286-794;Relais, Schütze;;;;;;;;;;;4045454586218;;
+Wago 286-895 – Schaltermodul mit Wechselschalter Schalt;WG.286-895;Wago;286-895;;;1;stk;Schaltgerät / Relais / Schütz;;;286-895;Relais, Schütze;;;;;;;;;;;4045454399801;;
+Wago 286-896 – Schaltermodul mit Wechseltaster Schaltsp;WG.286-896;Wago;286-896;;;1;stk;Schaltgerät / Relais / Schütz;;;286-896;Relais, Schütze;;;;;;;;;;;4045454198190;;
+Wago 288-304 – Relaismodul Eingangsnennspannung DC 24 V;WG.288-304;Wago;288-304;;;1;stk;Schaltgerät / Relais / Schütz;;;288-304;Relais, Schütze;24 V;;;;;;;;;;4045454468033;;
+Wago 288-380 – Relaismodul bistabil Eingangsnennspannun;WG.288-380;Wago;288-380;;;1;stk;Schaltgerät / Relais / Schütz;;;288-380;Relais, Schütze;;;;;;;;;;;4066966422979;;
+Wago 288-414 – Relaismodul mit zwangsgeführten Kontakte;WG.288-414;Wago;288-414;;;1;stk;Schaltgerät / Relais / Schütz;;;288-414;Relais, Schütze;;;;;;;;;;;4045454192563;;
+Wago 288-418 – Sicherheitsrelaismodul Eingangsnennspann;WG.288-418;Wago;288-418;;;1;stk;Schaltgerät / Relais / Schütz;;;288-418;Relais, Schütze;;;;;;;;;;;4017332160209;;
+Wago 288-512 – Relaismodul Eingangsnennspannung AC/DC 2;WG.288-512;Wago;288-512;;;1;stk;Schaltgerät / Relais / Schütz;;;288-512;Relais, Schütze;;;;;;;;;;;4045454413750;;
+Wago 289-448 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-448;Wago;289-448;;;1;stk;Schaltgerät / Relais / Schütz;;;289-448;Relais, Schütze;;;;;;;;;;;4045454366926;;
+Wago 289-455 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-455;Wago;289-455;;;1;stk;Schaltgerät / Relais / Schütz;;;289-455;Relais, Schütze;;;;;;;;;;;4045454371159;;
+Wago 289-458 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-458;Wago;289-458;;;1;stk;Schaltgerät / Relais / Schütz;;;289-458;Relais, Schütze;;;;;;;;;;;4045454480479;;
+Wago 289-505 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-505;Wago;289-505;;;1;stk;Schaltgerät / Relais / Schütz;;;289-505;Relais, Schütze;;;;;;;;;;;4045454353483;;
+Wago 289-507 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-507;Wago;289-507;;;1;stk;Schaltgerät / Relais / Schütz;;;289-507;Relais, Schütze;;;;;;;;;;;4045454353520;;
+Wago 289-522 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-522;Wago;289-522;;;1;stk;Schaltgerät / Relais / Schütz;;;289-522;Relais, Schütze;;;;;;;;;;;4045454385095;;
+Wago 289-542 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-542;Wago;289-542;;;1;stk;Schaltgerät / Relais / Schütz;;;289-542;Relais, Schütze;;;;;;;;;;;4045454362096;;
+Wago 289-546 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-546;Wago;289-546;;;1;stk;Schaltgerät / Relais / Schütz;;;289-546;Relais, Schütze;;;;;;;;;;;4045454413583;;
+Wago 289-550 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-550;Wago;289-550;;;1;stk;Schaltgerät / Relais / Schütz;;;289-550;Relais, Schütze;;;;;;;;;;;4045454371173;;
+Wago 289-552 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-552;Wago;289-552;;;1;stk;Schaltgerät / Relais / Schütz;;;289-552;Relais, Schütze;;;;;;;;;;;4045454460228;;
+Wago 289-556 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-556;Wago;289-556;;;1;stk;Schaltgerät / Relais / Schütz;;;289-556;Relais, Schütze;;;;;;;;;;;4045454417857;;
+Wago 289-557 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-557;Wago;289-557;;;1;stk;Schaltgerät / Relais / Schütz;;;289-557;Relais, Schütze;;;;;;;;;;;4045454432683;;
+Wago 289-558 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-558;Wago;289-558;;;1;stk;Schaltgerät / Relais / Schütz;;;289-558;Relais, Schütze;;;;;;;;;;;4045454501303;;
+Wago 289-559 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-559;Wago;289-559;;;1;stk;Schaltgerät / Relais / Schütz;;;289-559;Relais, Schütze;;;;;;;;;;;4045454409746;;
+Wago 288-003 – Montagesockel für Leiterplatten grau;WG.288-003;Wago;288-003;;;1;stk;Schaltgerät / Relais / Schütz;;;288-003;Relais, Schütze;;;;;;;;;;;4017332278317;;
+Wago 2857-570/024-000 – 3-Phasen-Leistungsmessumformer 3x277/480;WG.2857-570/024-00;Wago;2857-570/024-00;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-570/024-000;Relais, Schütze;;;;;;;;;;;4066966619928;;
+Wago 857-354 – Relaismodul Eingangsnennspannung AC/DC 2;WG.857-354;Wago;857-354;;;1;stk;Schaltgerät / Relais / Schütz;;;857-354;Relais, Schütze;;;;;;;;;;;4055143122061;;
+Wago 859-405/000-005 – Brücker für Brückungsschacht 5-fach rot;WG.859-405/000-005;Wago;859-405/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-405/000-005;Relais, Schütze;;;;;;;;;;;4066966270686;;
+Wago 859-405/000-006 – Brücker für Brückungsschacht 5-fach blau;WG.859-405/000-006;Wago;859-405/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-405/000-006;Relais, Schütze;;;;;;;;;;;4066966274042;;
+Wago 859-399 – Relaismodul,Eingangsnennspannung DC 110;WG.859-399;Wago;859-399;;;1;stk;Schaltgerät / Relais / Schütz;;;859-399;Relais, Schütze;;;;;;;;;;;4055143604598;;
+Wago 286-394/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-394/004-000;Wago;286-394/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-394/004-000;Relais, Schütze;24 V;;;;;;;;;;4045454496388;;
+Wago 859-744 – Optokopplermodul,Eingangsnennspannung DC;WG.859-744;Wago;859-744;;;1;stk;Schaltgerät / Relais / Schütz;;;859-744;Relais, Schütze;;;;;;;;;;;4055143605458;;
+Wago 289-620 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-620;Wago;289-620;;;1;stk;Schaltgerät / Relais / Schütz;;;289-620;Relais, Schütze;;;;;;;;;;;4045454362218;;
+Wago 857-151 – Elementarrelais,Eingangsnennspannung DC;WG.857-151;Wago;857-151;;;1;stk;Schaltgerät / Relais / Schütz;;;857-151;Relais, Schütze;;;;;;;;;;;4055143693257;;
+Wago 289-447 – Übergabemodul,Sub-Min-D,Stiftleiste;WG.289-447;Wago;289-447;;;1;stk;Schaltgerät / Relais / Schütz;;;289-447;Relais, Schütze;;;;;;;;;;;4045454560515;;
+Wago 2857-192/3140-000 – Lochrasterplatine 3-2-Anschlussebenen;WG.2857-192/3140-0;Wago;2857-192/3140-0;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-192/3140-000;Relais, Schütze;;;;;;;;;;;4055143080101;;
+Wago 289-128/006-000 – Bauteilmodul mit Widerstand mit 1 Stück;WG.289-128/006-000;Wago;289-128/006-000;;;1;stk;Schaltgerät / Relais / Schütz;;;289-128/006-000;Relais, Schütze;;;;;;;;;;;4050821253785;;
+Wago 286-573 – Stromstoßschaltermodul Eingangsnennspann;WG.286-573;Wago;286-573;;;1;stk;Schaltgerät / Relais / Schütz;;;286-573;Relais, Schütze;;;;;;;;;;;4050821485285;;
+Wago 2042-3859 – Relaismodul Eingangsnennspannung AC/DC 2;WG.2042-3859;Wago;2042-3859;;;1;stk;Schaltgerät / Relais / Schütz;;;2042-3859;Relais, Schütze;;;;;;;;;;;4055143709569;;
+Wago 788-314 – Relaismodul Eingangsnennspannung DC 60 V;WG.788-314;Wago;788-314;;;1;stk;Schaltgerät / Relais / Schütz;;;788-314;Relais, Schütze;60 V;;;;;;;;;;4045454550387;;
+Wago 859-317 – Relaismodul Eingangsnennspannung DC 110;WG.859-317;Wago;859-317;;;1;stk;Schaltgerät / Relais / Schütz;;;859-317;Relais, Schütze;;;;;;;;;;;4055143603522;;
+Wago 859-772 – Optokopplermodul,Eingangsnennspannung AC;WG.859-772;Wago;859-772;;;1;stk;Schaltgerät / Relais / Schütz;;;859-772;Relais, Schütze;;;;;;;;;;;4066966181906;;
+Wago 2585-344 – Relaismodul,Eingangsnennspannung DC 24 V;WG.2585-344;Wago;2585-344;;;1;stk;Schaltgerät / Relais / Schütz;;;2585-344;Relais, Schütze;24 V;;;;;;;;;;4066966667134;;
+Wago 2585-144 – Elementarrelais,Eingangsnennspannung DC;WG.2585-144;Wago;2585-144;;;1;stk;Schaltgerät / Relais / Schütz;;;2585-144;Relais, Schütze;;;;;;;;;;;4066966666861;;
+Wago 288-837 – Potentialverteilermodul 4 Potentiale mit;WG.288-837;Wago;288-837;;;1;stk;Schaltgerät / Relais / Schütz;;;288-837;Relais, Schütze;;;;;;;;;;;4045454287092;;
+Wago 288-627 – Abdeckprofil Größe 2 1 m lang transparen;WG.288-627;Wago;288-627;;;1;stk;Schaltgerät / Relais / Schütz;;;288-627;Relais, Schütze;;;;;;;;;;;4017332666374;;
+Wago 286-307/004-000 – Relaismodul Eingangsnennspannung DC 110;WG.286-307/004-000;Wago;286-307/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-307/004-000;Relais, Schütze;;;;;;;;;;;4045454709105;;
+Wago 289-554 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-554;Wago;289-554;;;1;stk;Schaltgerät / Relais / Schütz;;;289-554;Relais, Schütze;;;;;;;;;;;4045454409739;;
+Wago 857-369 – Relaismodul Eingangsnennspannung AC/DC 2;WG.857-369;Wago;857-369;;;1;stk;Schaltgerät / Relais / Schütz;;;857-369;Relais, Schütze;;;;;;;;;;;4050821854241;;
+Wago 788-170 – Elementarrelais Eingangsnennspannung AC;WG.788-170;Wago;788-170;;;1;stk;Schaltgerät / Relais / Schütz;;;788-170;Relais, Schütze;;;;;;;;;;;4050821867852;;
+Wago 788-178 – Elementarrelais Eingangsnennspannung AC;WG.788-178;Wago;788-178;;;1;stk;Schaltgerät / Relais / Schütz;;;788-178;Relais, Schütze;;;;;;;;;;;4045454300746;;
+Wago 2585-904 – Brücker,2-fach,isoliert;WG.2585-904;Wago;2585-904;;;1;stk;Schaltgerät / Relais / Schütz;;;2585-904;Relais, Schütze;;;;;;;;;;;4066966757255;;
+Wago 288-824 – Bauteilmodul mit Kondensator 1 Stück Kap;WG.288-824;Wago;288-824;;;1;stk;Schaltgerät / Relais / Schütz;;;288-824;Relais, Schütze;;;;;;;;;;;4045454649593;;
+Wago 787-878/000-2500 – Reinblei-Akku-Modul Eingangsspannung DC;WG.787-878/000-250;Wago;787-878/000-250;;;1;stk;Schaltgerät / Relais / Schütz;;;787-878/000-2500;Relais, Schütze;;;;;;;;;;;4055143738101;;
+Wago 859-712 – Optokopplermodul,Eingangsnennspannung AC;WG.859-712;Wago;859-712;;;1;stk;Schaltgerät / Relais / Schütz;;;859-712;Relais, Schütze;;;;;;;;;;;4066966831078;;
+Wago 286-352/004-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.286-352/004-000;Wago;286-352/004-000;;;1;stk;Schaltgerät / Relais / Schütz;;;286-352/004-000;Relais, Schütze;24 V;;;;;;;;;;4055143104760;;
+Wago 289-726 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-726;Wago;289-726;;;1;stk;Schaltgerät / Relais / Schütz;;;289-726;Relais, Schütze;;;;;;;;;;;4045454487751;;
+Wago 858-303 – Relaismodul Eingangsnennspannung DC 12 V;WG.858-303;Wago;858-303;;;1;stk;Schaltgerät / Relais / Schütz;;;858-303;Relais, Schütze;12 V;;;;;;;;;;4055143568326;;
+Wago 858-507 – Relaismodul Eingangsnennspannung AC 115;WG.858-507;Wago;858-507;;;1;stk;Schaltgerät / Relais / Schütz;;;858-507;Relais, Schütze;;;;;;;;;;;4055143567763;;
+Wago 788-515 – Relaismodul Eingangsnennspannung AC 115;WG.788-515;Wago;788-515;;;1;stk;Schaltgerät / Relais / Schütz;;;788-515;Relais, Schütze;;;;;;;;;;;4045454389512;;
+Wago 289-623 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-623;Wago;289-623;;;1;stk;Schaltgerät / Relais / Schütz;;;289-623;Relais, Schütze;;;;;;;;;;;4045454417192;;
+Wago 788-312/003-000 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-312/003-000;Wago;788-312/003-000;;;1;stk;Schaltgerät / Relais / Schütz;;;788-312/003-000;Relais, Schütze;24 V;;;;;;;;;;4045454606930;;
+Wago 2857-121 – Leergehäuse;WG.2857-121;Wago;2857-121;;;1;stk;Schaltgerät / Relais / Schütz;;;2857-121;Relais, Schütze;;;;;;;;;;;4050821561422;;
+Wago 788-120 – Zubehör für Relaismodule Betriebsanzeige;WG.788-120;Wago;788-120;;;1;stk;Schaltgerät / Relais / Schütz;;;788-120;Relais, Schütze;;;;;;;;;;;4045454351960;;
+Wago 788-125 – Zubehör für Relaismodule Betriebsanzeige;WG.788-125;Wago;788-125;;;1;stk;Schaltgerät / Relais / Schütz;;;788-125;Relais, Schütze;;;;;;;;;;;4045454484644;;
+Wago 858-110 – Auswerfer für Elementarrelais 25 mm brei;WG.858-110;Wago;858-110;;;1;stk;Schaltgerät / Relais / Schütz;;;858-110;Relais, Schütze;;;;;;;;;;;4055143718639;;
+Wago 858-100 – Relaissockel 4 Wechsler;WG.858-100;Wago;858-100;;;1;stk;Schaltgerät / Relais / Schütz;;;858-100;Relais, Schütze;;;;;;;;;;;4055143669078;;
+Wago 859-390 – Relaismodul Eingangsnennspannung DC 24 V;WG.859-390;Wago;859-390;;;1;stk;Schaltgerät / Relais / Schütz;;;859-390;Relais, Schütze;24 V;;;;;;;;;;4055143607629;;
+Wago 859-740 – Optokopplermodul,Eingangsnennspannung DC;WG.859-740;Wago;859-740;;;1;stk;Schaltgerät / Relais / Schütz;;;859-740;Relais, Schütze;;;;;;;;;;;4055143605427;;
+Wago 789-112 – Brücker 12-fach silberfarben;WG.789-112;Wago;789-112;;;1;stk;Schaltgerät / Relais / Schütz;;;789-112;Relais, Schütze;;;;;;;;;;;4055143926041;;
+Wago 286-112 – Leerstecker Typ 11 20 mm breit grau;WG.286-112;Wago;286-112;;;1;stk;Schaltgerät / Relais / Schütz;;;286-112;Relais, Schütze;;;;;;;;;;;4044918840118;;
+Wago 286-830 – Gleichrichtermodul Eingangsspannung AC 2;WG.286-830;Wago;286-830;;;1;stk;Schaltgerät / Relais / Schütz;;;286-830;Relais, Schütze;;;;;;;;;;;4045454549848;;
+Wago 288-437 – Relaismodul mit zwangsgeführten Kontakte;WG.288-437;Wago;288-437;;;1;stk;Schaltgerät / Relais / Schütz;;;288-437;Relais, Schütze;;;;;;;;;;;4045454560133;;
+Wago 288-620 – Stangenprofil Größe 2 1 m lang grau;WG.288-620;Wago;288-620;;;1;stk;Schaltgerät / Relais / Schütz;;;288-620;Relais, Schütze;;;;;;;;;;;4017332639477;;
+Wago 288-621 – Seitenabschluss Größe 2 klein grau;WG.288-621;Wago;288-621;;;1;stk;Schaltgerät / Relais / Schütz;;;288-621;Relais, Schütze;;;;;;;;;;;4017332639453;;
+Wago 288-622 – Fuß für TS 35 grau;WG.288-622;Wago;288-622;;;1;stk;Schaltgerät / Relais / Schütz;;;288-622;Relais, Schütze;;;;;;;;;;;4017332639460;;
+Wago 289-105 – Bauteilmodul mit Diode mit 9 Stück Diode;WG.289-105;Wago;289-105;;;1;stk;Schaltgerät / Relais / Schütz;;;289-105;Relais, Schütze;;;;;;;;;;;4045454198282;;
+Wago 289-576 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-576;Wago;289-576;;;1;stk;Schaltgerät / Relais / Schütz;;;289-576;Relais, Schütze;;;;;;;;;;;4045454417925;;
+Wago 787-872 – Blei-Vlies-Akku-Modul Eingangsspannung D;WG.787-872;Wago;787-872;;;1;stk;Schaltgerät / Relais / Schütz;;;787-872;Relais, Schütze;;;;;;;;;;;4045454909840;;
+Wago 787-871 – Blei-Vlies-Akku-Modul Eingangsspannung D;WG.787-871;Wago;787-871;;;1;stk;Schaltgerät / Relais / Schütz;;;787-871;Relais, Schütze;;;;;;;;;;;4045454916626;;
+Wago 787-873 – Blei-Vlies-Akku-Modul Eingangsspannung D;WG.787-873;Wago;787-873;;;1;stk;Schaltgerät / Relais / Schütz;;;787-873;Relais, Schütze;;;;;;;;;;;4045454993900;;
+Wago 787-890 – Kommunikationskabel RS-232 Länge 1,8 m;WG.787-890;Wago;787-890;;;1;stk;Schaltgerät / Relais / Schütz;;;787-890;Relais, Schütze;;;;;;;;;;;4045454909741;;
+Wago 857-980 – Interface Adapter 16-polig analog;WG.857-980;Wago;857-980;;;1;stk;Schaltgerät / Relais / Schütz;;;857-980;Relais, Schütze;;;;;;;;;;;4045454995164;;
+Wago 857-819 – Spannungsmessumformer bipolares Spannung;WG.857-819;Wago;857-819;;;1;stk;Schaltgerät / Relais / Schütz;;;857-819;Relais, Schütze;;;;;;;;;;;4045454665975;;
+Wago 787-860 – Elektronischer Schutzschalter 4-kanalig;WG.787-860;Wago;787-860;;;1;stk;Schaltgerät / Relais / Schütz;;;787-860;Relais, Schütze;;;;;;;;;;;4045454909888;;
+Wago 787-862 – Elektronischer Schutzschalter 4-kanalig;WG.787-862;Wago;787-862;;;1;stk;Schaltgerät / Relais / Schütz;;;787-862;Relais, Schütze;;;;;;;;;;;4045454909864;;
+Wago 787-880 – Kapazitives Puffermodul,Eingangsspannung;WG.787-880;Wago;787-880;;;1;stk;Schaltgerät / Relais / Schütz;;;787-880;Relais, Schütze;;;;;;;;;;;4045454909833;;
+Wago 787-881 – Kapazitives Puffermodul,Eingangsspannung;WG.787-881;Wago;787-881;;;1;stk;Schaltgerät / Relais / Schütz;;;787-881;Relais, Schütze;;;;;;;;;;;4045454909826;;
+Wago 787-895 – Befestigungsadapter,zur Schraubbefestigu;WG.787-895;Wago;787-895;;;1;stk;Schaltgerät / Relais / Schütz;;;787-895;Relais, Schütze;;;;;;;;;;;4050821099468;;
+Wago 857-104 – Relaissockel Eingangsnennspannung AC/DC;WG.857-104;Wago;857-104;;;1;stk;Schaltgerät / Relais / Schütz;;;857-104;Relais, Schütze;;;;;;;;;;;4055143093729;;
+Wago 857-152 – Elementarrelais Eingangsnennspannung DC;WG.857-152;Wago;857-152;;;1;stk;Schaltgerät / Relais / Schütz;;;857-152;Relais, Schütze;;;;;;;;;;;4045454550998;;
+Wago 859-730 – Optokopplermodul Eingangsnennspannung DC;WG.859-730;Wago;859-730;;;1;stk;Schaltgerät / Relais / Schütz;;;859-730;Relais, Schütze;;;;;;;;;;;4055143604987;;
+Wago 857-161 – Elementar-Solid-State-Relais Eingangsnen;WG.857-161;Wago;857-161;;;1;stk;Schaltgerät / Relais / Schütz;;;857-161;Relais, Schütze;;;;;;;;;;;4045454997632;;
+Wago 787-876 – Blei-Vlies-Akku-Modul Eingangsspannung D;WG.787-876;Wago;787-876;;;1;stk;Schaltgerät / Relais / Schütz;;;787-876;Relais, Schütze;;;;;;;;;;;4050821298243;;
+Wago 787-896 – Tragschienenadapter,zur Befestigung der;WG.787-896;Wago;787-896;;;1;stk;Schaltgerät / Relais / Schütz;;;787-896;Relais, Schütze;;;;;;;;;;;4050821445456;;
+Wago 787-897 – Tragschienenadapter aus Zinkdruckguss,zu;WG.787-897;Wago;787-897;;;1;stk;Schaltgerät / Relais / Schütz;;;787-897;Relais, Schütze;;;;;;;;;;;4050821445418;;
+Wago 788-700 – Solid-State-Relaismodul Eingangsnennspan;WG.788-700;Wago;788-700;;;1;stk;Schaltgerät / Relais / Schütz;;;788-700;Relais, Schütze;;;;;;;;;;;4045454743864;;
+Wago 857-704 – Solid-State-Relaismodul,Eingangsnennspan;WG.857-704;Wago;857-704;;;1;stk;Schaltgerät / Relais / Schütz;;;857-704;Relais, Schütze;;;;;;;;;;;4045454835491;;
+Wago 857-708 – Solid-State-Relaismodul Eingangsnennspan;WG.857-708;Wago;857-708;;;1;stk;Schaltgerät / Relais / Schütz;;;857-708;Relais, Schütze;;;;;;;;;;;4045454835514;;
+Wago 858-402 – Brücker 2-fach isoliert lichtblau;WG.858-402;Wago;858-402;;;1;stk;Schaltgerät / Relais / Schütz;;;858-402;Relais, Schütze;;;;;;;;;;;4045454868109;;
+Wago 857-314 – Relaismodul Eingangsnennspannung DC 24 V;WG.857-314;Wago;857-314;;;1;stk;Schaltgerät / Relais / Schütz;;;857-314;Relais, Schütze;24 V;;;;;;;;;;4050821809258;;
+Wago 857-368 – Relaismodul Eingangsnennspannung AC/DC 2;WG.857-368;Wago;857-368;;;1;stk;Schaltgerät / Relais / Schütz;;;857-368;Relais, Schütze;;;;;;;;;;;4045454673482;;
+Wago 289-549 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-549;Wago;289-549;;;1;stk;Schaltgerät / Relais / Schütz;;;289-549;Relais, Schütze;;;;;;;;;;;4045454322779;;
+Wago 289-611 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-611;Wago;289-611;;;1;stk;Schaltgerät / Relais / Schütz;;;289-611;Relais, Schütze;;;;;;;;;;;4045454471200;;
+Wago 289-612 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-612;Wago;289-612;;;1;stk;Schaltgerät / Relais / Schütz;;;289-612;Relais, Schütze;;;;;;;;;;;4045454353575;;
+Wago 289-613 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-613;Wago;289-613;;;1;stk;Schaltgerät / Relais / Schütz;;;289-613;Relais, Schütze;;;;;;;;;;;4045454405465;;
+Wago 289-614 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-614;Wago;289-614;;;1;stk;Schaltgerät / Relais / Schütz;;;289-614;Relais, Schütze;;;;;;;;;;;4045454011543;;
+Wago 289-615 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-615;Wago;289-615;;;1;stk;Schaltgerät / Relais / Schütz;;;289-615;Relais, Schütze;;;;;;;;;;;4045454353582;;
+Wago 289-616 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-616;Wago;289-616;;;1;stk;Schaltgerät / Relais / Schütz;;;289-616;Relais, Schütze;;;;;;;;;;;4045454353599;;
+Wago 289-617 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-617;Wago;289-617;;;1;stk;Schaltgerät / Relais / Schütz;;;289-617;Relais, Schütze;;;;;;;;;;;4045454353612;;
+Wago 289-618 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-618;Wago;289-618;;;1;stk;Schaltgerät / Relais / Schütz;;;289-618;Relais, Schütze;;;;;;;;;;;4045454353629;;
+Wago 289-619 – Übergabemodul Steckverbinder gemäß DIN 4;WG.289-619;Wago;289-619;;;1;stk;Schaltgerät / Relais / Schütz;;;289-619;Relais, Schütze;;;;;;;;;;;4045454329877;;
+Wago 788-355 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-355;Wago;788-355;;;1;stk;Schaltgerät / Relais / Schütz;;;788-355;Relais, Schütze;24 V;;;;;;;;;;4045454352103;;
+Wago 789-304 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-304;Wago;789-304;;;1;stk;Schaltgerät / Relais / Schütz;;;789-304;Relais, Schütze;24 V;;;;;;;;;;4045454313005;;
+Wago 789-312 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-312;Wago;789-312;;;1;stk;Schaltgerät / Relais / Schütz;;;789-312;Relais, Schütze;24 V;;;;;;;;;;4045454313043;;
+Wago 789-508 – Relaismodul Eingangsnennspannung AC 230;WG.789-508;Wago;789-508;;;1;stk;Schaltgerät / Relais / Schütz;;;789-508;Relais, Schütze;;;;;;;;;;;4017332819398;;
+Wago 859-359 – Relaismodul Eingangsnennspannung AC 230;WG.859-359;Wago;859-359;;;1;stk;Schaltgerät / Relais / Schütz;;;859-359;Relais, Schütze;;;;;;;;;;;4055143604185;;
+Wago 859-368 – Relaismodul Eingangsnennspannung AC 230;WG.859-368;Wago;859-368;;;1;stk;Schaltgerät / Relais / Schütz;;;859-368;Relais, Schütze;;;;;;;;;;;4055143604215;;
+Wago 789-323 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-323;Wago;789-323;;;1;stk;Schaltgerät / Relais / Schütz;;;789-323;Relais, Schütze;24 V;;;;;;;;;;4045454550608;;
+Wago 789-325 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-325;Wago;789-325;;;1;stk;Schaltgerät / Relais / Schütz;;;789-325;Relais, Schütze;24 V;;;;;;;;;;4050821110132;;
+Wago 789-329 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-329;Wago;789-329;;;1;stk;Schaltgerät / Relais / Schütz;;;789-329;Relais, Schütze;24 V;;;;;;;;;;4050821110149;;
+Wago 857-981 – Interface Adapter 14-polig Eingang pluss;WG.857-981;Wago;857-981;;;1;stk;Schaltgerät / Relais / Schütz;;;857-981;Relais, Schütze;;;;;;;;;;;4045454995171;;
+Wago 857-982 – Interface Adapter 14-polig Ausgang pluss;WG.857-982;Wago;857-982;;;1;stk;Schaltgerät / Relais / Schütz;;;857-982;Relais, Schütze;;;;;;;;;;;4045454995188;;
+Wago 788-341 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-341;Wago;788-341;;;1;stk;Schaltgerät / Relais / Schütz;;;788-341;Relais, Schütze;24 V;;;;;;;;;;4050821226758;;
+Wago 788-346 – Relaismodul Eingangsnennspannung DC 24 V;WG.788-346;Wago;788-346;;;1;stk;Schaltgerät / Relais / Schütz;;;788-346;Relais, Schütze;24 V;;;;;;;;;;4050821226864;;
+Wago 788-544 – Relaismodul Eingangsnennspannung AC 230;WG.788-544;Wago;788-544;;;1;stk;Schaltgerät / Relais / Schütz;;;788-544;Relais, Schütze;;;;;;;;;;;4050821226871;;
+Wago 789-1341 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-1341;Wago;789-1341;;;1;stk;Schaltgerät / Relais / Schütz;;;789-1341;Relais, Schütze;24 V;;;;;;;;;;4050821386728;;
+Wago 789-1346 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-1346;Wago;789-1346;;;1;stk;Schaltgerät / Relais / Schütz;;;789-1346;Relais, Schütze;24 V;;;;;;;;;;4050821386773;;
+Wago 789-1544 – Relaismodul Eingangsnennspannung AC 230;WG.789-1544;Wago;789-1544;;;1;stk;Schaltgerät / Relais / Schütz;;;789-1544;Relais, Schütze;;;;;;;;;;;4050821386780;;
+Wago 789-1549 – Relaismodul Eingangsnennspannung AC 230;WG.789-1549;Wago;789-1549;;;1;stk;Schaltgerät / Relais / Schütz;;;789-1549;Relais, Schütze;;;;;;;;;;;4050821386797;;
+Wago 857-552 – Strommessumformer Eingang für Rogowski-S;WG.857-552;Wago;857-552;;;1;stk;Schaltgerät / Relais / Schütz;;;857-552;Relais, Schütze;;;;;;;;;;;4050821476917;;
+Wago 857-809 – Potipositionsmessumformer Strom- und Spa;WG.857-809;Wago;857-809;;;1;stk;Schaltgerät / Relais / Schütz;;;857-809;Relais, Schütze;;;;;;;;;;;4050821480761;;
+Wago 788-114 – Brücker für Brückungsschacht 3-fach lich;WG.788-114;Wago;788-114;;;1;stk;Schaltgerät / Relais / Schütz;;;788-114;Relais, Schütze;;;;;;;;;;;4045454469351;;
+Wago 788-115 – Brücker für Brückungsschacht 4-fach lich;WG.788-115;Wago;788-115;;;1;stk;Schaltgerät / Relais / Schütz;;;788-115;Relais, Schütze;;;;;;;;;;;4045454469368;;
+Wago 788-116 – Brücker für Brückungsschacht 6-fach lich;WG.788-116;Wago;788-116;;;1;stk;Schaltgerät / Relais / Schütz;;;788-116;Relais, Schütze;;;;;;;;;;;4045454469382;;
+Wago 788-117 – Brücker für Brückungsschacht 8-fach lich;WG.788-117;Wago;788-117;;;1;stk;Schaltgerät / Relais / Schütz;;;788-117;Relais, Schütze;;;;;;;;;;;4066966274080;;
+Wago 788-100 – Relaissockel 1 Wechsler für Elementarrel;WG.788-100;Wago;788-100;;;1;stk;Schaltgerät / Relais / Schütz;;;788-100;Relais, Schütze;;;;;;;;;;;4050821591764;;
+Wago 788-101 – Relaissockel 1 Wechsler für Elementarrel;WG.788-101;Wago;788-101;;;1;stk;Schaltgerät / Relais / Schütz;;;788-101;Relais, Schütze;;;;;;;;;;;4050821591771;;
+Wago 788-102 – Relaissockel 2 Wechsler für Elementarrel;WG.788-102;Wago;788-102;;;1;stk;Schaltgerät / Relais / Schütz;;;788-102;Relais, Schütze;;;;;;;;;;;4050821591788;;
+Wago 788-103 – Relaissockel 2 Wechsler für Elementarrel;WG.788-103;Wago;788-103;;;1;stk;Schaltgerät / Relais / Schütz;;;788-103;Relais, Schütze;;;;;;;;;;;4050821591801;;
+Wago 788-121 – Zubehör für Relaismodule Betriebsanzeige;WG.788-121;Wago;788-121;;;1;stk;Schaltgerät / Relais / Schütz;;;788-121;Relais, Schütze;;;;;;;;;;;4045454550349;;
+Wago 788-122 – Zubehör für Relaismodule Betriebsanzeige;WG.788-122;Wago;788-122;;;1;stk;Schaltgerät / Relais / Schütz;;;788-122;Relais, Schütze;;;;;;;;;;;4045454520656;;
+Wago 788-123 – Zubehör für Relaismodule Betriebsanzeige;WG.788-123;Wago;788-123;;;1;stk;Schaltgerät / Relais / Schütz;;;788-123;Relais, Schütze;;;;;;;;;;;4045454424077;;
+Wago 788-124 – Zubehör für Relaismodule,Betriebsanzeige;WG.788-124;Wago;788-124;;;1;stk;Schaltgerät / Relais / Schütz;;;788-124;Relais, Schütze;;;;;;;;;;;4045454389499;;
+Wago 789-811 – Handbedienmodul 4 Analogausgänge;WG.789-811;Wago;789-811;;;1;stk;Schaltgerät / Relais / Schütz;;;789-811;Relais, Schütze;;;;;;;;;;;4050821233800;;
+Wago 859-720 – Optokopplermodul,Eingangsnennspannung DC;WG.859-720;Wago;859-720;;;1;stk;Schaltgerät / Relais / Schütz;;;859-720;Relais, Schütze;;;;;;;;;;;4066966423099;;
+Wago 858-152 – Elementarrelais Eingangsnennspannung DC;WG.858-152;Wago;858-152;;;1;stk;Schaltgerät / Relais / Schütz;;;858-152;Relais, Schütze;;;;;;;;;;;4055143532013;;
+Wago 858-153 – Elementarrelais Eingangsnennspannung AC;WG.858-153;Wago;858-153;;;1;stk;Schaltgerät / Relais / Schütz;;;858-153;Relais, Schütze;;;;;;;;;;;4055143531955;;
+Wago 789-810 – Handbedienmodul 4 Digitalausgänge;WG.789-810;Wago;789-810;;;1;stk;Schaltgerät / Relais / Schütz;;;789-810;Relais, Schütze;;;;;;;;;;;4050821108849;;
+Wago 289-551 – Übergabemodul Sub-Min-D Buchsenleiste;WG.289-551;Wago;289-551;;;1;stk;Schaltgerät / Relais / Schütz;;;289-551;Relais, Schütze;;;;;;;;;;;4045454417840;;
+Wago 789-326 – Relaismodul Eingangsnennspannung DC 24 V;WG.789-326;Wago;789-326;;;1;stk;Schaltgerät / Relais / Schütz;;;789-326;Relais, Schütze;24 V;;;;;;;;;;4045454594831;;
+Wago 857-153 – Elementarrelais Eingangsnennspannung DC;WG.857-153;Wago;857-153;;;1;stk;Schaltgerät / Relais / Schütz;;;857-153;Relais, Schütze;;;;;;;;;;;4045454551018;;
+Wago 289-544 – Übergabemodul Sub-Min-D Stiftleiste;WG.289-544;Wago;289-544;;;1;stk;Schaltgerät / Relais / Schütz;;;289-544;Relais, Schütze;;;;;;;;;;;4045454452216;;
+Wago 859-408/000-005 – Brücker für Brückungsschacht 8-fach rot;WG.859-408/000-005;Wago;859-408/000-005;;;1;stk;Schaltgerät / Relais / Schütz;;;859-408/000-005;Relais, Schütze;;;;;;;;;;;4045454429867;;
+Wago 859-408/000-006 – Brücker für Brückungsschacht 8-fach blau;WG.859-408/000-006;Wago;859-408/000-006;;;1;stk;Schaltgerät / Relais / Schütz;;;859-408/000-006;Relais, Schütze;;;;;;;;;;;4044918805827;;
+Wago 859-752 – Optokopplermodul,Eingangsnennspannung DC;WG.859-752;Wago;859-752;;;1;stk;Schaltgerät / Relais / Schütz;;;859-752;Relais, Schütze;;;;;;;;;;;4066966423396;;
+Wago 859-756 – Optokopplermodul,Eingangsnennspannung DC;WG.859-756;Wago;859-756;;;1;stk;Schaltgerät / Relais / Schütz;;;859-756;Relais, Schütze;;;;;;;;;;;4055143605489;;
+Wago 289-198 – Kopplermodul 2xRJ-45 Cat. 6A;WG.289-198;Wago;289-198;;;1;stk;Schaltgerät / Relais / Schütz;;;289-198;Relais, Schütze;;6A;;;;;;;;;4066966083491;;
+Wago 289-197 – Übergabemodul RJ-45 Schneidklemmtechnik;WG.289-197;Wago;289-197;;;1;stk;Schaltgerät / Relais / Schütz;;;289-197;Relais, Schütze;;;;;;;;;;;4066966083484;;
+Wago 787-916 – Kapazitives Puffermodul,Eingangsspannung;WG.787-916;Wago;787-916;;;1;stk;Schaltgerät / Relais / Schütz;;;787-916;Relais, Schütze;;;;;;;;;;;4066966455021;;
+Wago 289-128/001-000 – Bauteilmodul mit Widerstand mit 1 Stück;WG.289-128/001-000;Wago;289-128/001-000;;;1;stk;Schaltgerät / Relais / Schütz;;;289-128/001-000;Relais, Schütze;;;;;;;;;;;4055143311755;;
+Koppelrelais Serie 788, 2 Wechsler, 24V DC, Push-in, ohne Handbedienung;WAGO.788-312;Wago;788-312;;Wago;1;stk;;;;788-312;Relais, Schütze;24 V DC;8 A;;;15;86;54;;;;4055143184137;;
+Koppelrelais Serie 788, 2 Wechsler, 230V AC, Push-in, ohne Handbedienung;WAGO.788-516;Wago;788-516;;Wago;1;stk;;;;788-516;Relais, Schütze;230 V AC;8 A;;;15;86;54;;;;4055143192378;;
+Koppelrelais Serie 788, 2 Wechsler, 24V AC, Push-in, mit Handbedienung;WAGO.788-546;Wago;788-546;;Wago;1;stk;;;;788-546;Relais, Schütze;24 V AC;8 A;;;15;86;54;;;;4050821226826;;
+Koppelrelais Serie 788, 2 Wechsler, 230V AC, Push-in, mit Handbedienung;WAGO.788-549;Wago;788-549;;Wago;1;stk;;;;788-549;Relais, Schütze;230 V AC;8 A;;;15;86;54;;;;4050821226802;;
+Koppelrelais Serie 858, 4 Wechsler, 24V DC, Push-in, mit Handbedienung;WAGO.858-304;Wago;858-304;;Wago;1;stk;;;;858-304;Relais, Schütze;24 V DC;5 A;;;31;97;73;;;;4055143567770;;
+Koppelrelais Serie 858, 4 Wechsler, 230V AC, Push-in, mit Handbedienung;WAGO.858-508;Wago;858-508;;Wago;1;stk;;;;858-508;Relais, Schütze;230 V AC;5 A;;;31;97;73;;;;4055143568340;;
