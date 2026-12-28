@@ -1,0 +1,28 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Omron NX-AD2204 Analogeingangsmodul, 2 AI, 4-20mA, differential;OMRON.NX-AD2204;Omron;NX-AD2204;;;1;stk;SPS Analogmodul;;;NX-AD2204;SPS;;;;;12;;;;;;4548583353336;;
+Omron NX-AD2604 Analogeingangsmodul, 2 AI, ±10V, differential;OMRON.NX-AD2604;Omron;NX-AD2604;;;1;stk;SPS Analogmodul;;;NX-AD2604;SPS;;;;;12;;;;;;4548583353244;;
+Omron NX-AD3204 Analogeingangsmodul, 4 AI, 4-20mA, differential;OMRON.NX-AD3204;Omron;NX-AD3204;;;1;stk;SPS Analogmodul;;;NX-AD3204;SPS;;;;;12;;;;;;4548583353367;;
+Omron NX-AD3604 Analogeingangsmodul, 4 AI, ±10V, differential;OMRON.NX-AD3604;Omron;NX-AD3604;;;1;stk;SPS Analogmodul;;;NX-AD3604;SPS;;;;;12;;;;;;4548583353275;;
+Omron NX-AD4203 Analogeingangsmodul, 8 AI, 4-20mA, single-ended;OMRON.NX-AD4203;Omron;NX-AD4203;;;1;stk;SPS Analogmodul;;;NX-AD4203;SPS;;;;;12;;;;;;4548583353381;;
+Omron NX-AD4204 Analogeingangsmodul, 8 AI, 4-20mA, differential;OMRON.NX-AD4204;Omron;NX-AD4204;;;1;stk;SPS Analogmodul;;;NX-AD4204;SPS;;;;;12;;;;;;4548583353398;;
+Omron NX-AD4604 Analogeingangsmodul, 8 AI, ±10V;OMRON.NX-AD4604;Omron;NX-AD4604;;;1;stk;SPS Analogmodul;;;NX-AD4604;SPS;;;;;12;;;;;;4548583353305;;
+Omron NX-DA2203 Analoges Ausgangsmodul, 2 AO, 4-20mA;OMRON.NX-DA2203;Omron;NX-DA2203;;;1;stk;SPS Analogmodul;;;NX-DA2203;SPS;;;;;12;;;;;;4548583353459;;
+Omron NX-DA2603 Analoges Ausgangsmodul, 2 AO, ±10V;OMRON.NX-DA2603;Omron;NX-DA2603;;;1;stk;SPS Analogmodul;;;NX-DA2603;SPS;;;;;12;;;;;;4548583353411;;
+Omron NX-DA3203 Analoges Ausgangsmodul, 4 AO, 4-20mA;OMRON.NX-DA3203;Omron;NX-DA3203;;;1;stk;SPS Analogmodul;;;NX-DA3203;SPS;;;;;12;;;;;;4548583353473;;
+Omron NX-DA3603 Analoges Ausgangsmodul, 4 AO, ±10V;OMRON.NX-DA3603;Omron;NX-DA3603;;;1;stk;SPS Analogmodul;;;NX-DA3603;SPS;;;;;12;;;;;;4548583353435;;
+Omron NX-EC0222 Encoder-Eingangsmodul (inkremental), 2 Kanäle, PNP, 500 kHz, 24V DC;OMRON.NX-EC0222;Omron;NX-EC0222;;;1;stk;SPS Modul;;;NX-EC0222;SPS;24V DC;;;;12;;;;;;4548583353626;;
+Omron NX-ID4442 Digitaleingangsmodul, 8 DI, PNP, 24V DC, Push-In-Klemmen;OMRON.NX-ID4442;Omron;NX-ID4442;;;1;stk;SPS Eingangsmodul;;;NX-ID4442;SPS;24V DC;;;;12;;;;;;4548583353039;;
+Omron NX-ID5442 Digitaleingangsmodul, 16 DI, PNP, 24V DC, Push-In-Klemmen;OMRON.NX-ID5442;Omron;NX-ID5442;;;1;stk;SPS Eingangsmodul;;;NX-ID5442;SPS;24V DC;;;;12;;;;;;4548583353053;;
+Omron NX-ID6142-5 Digitaleingangsmodul, 32 DI, NPN/PNP, 24V DC, MIL-Steckverbinder;OMRON.NX-ID6142-5;Omron;NX-ID6142-5;;;1;stk;SPS Eingangsmodul;;;NX-ID6142-5;SPS;24V DC;;;;30;;;;;;;;
+Omron NX-ID6142-6 Digitaleingangsmodul, 32 DI, NPN/PNP, 24V DC, Fujitsu-Steckverbinder;OMRON.NX-ID6142-6;Omron;NX-ID6142-6;;;1;stk;SPS Eingangsmodul;;;NX-ID6142-6;SPS;24V DC;;;;30;;;;;;;;
+Omron NX-ILM400 IO-Link Master, 4 Kanäle;OMRON.NX-ILM400;Omron;NX-ILM400;;;1;stk;SPS Modul;;;NX-ILM400;SPS;;;;;12;;;;;;;;
+Omron NX-OD4256 Digitalausgangsmodul, 8 DO, PNP, 24V DC, 0,5A, Push-In-Klemmen;OMRON.NX-OD4256;Omron;NX-OD4256;;;1;stk;SPS Ausgangsmodul;;;NX-OD4256;SPS;24V DC;;;;12;;;;;;4548583353145;;
+Omron NX-OD5256 Digitalausgangsmodul, 16 DO, PNP, 24V DC, 0,5A, Push-In-Klemmen;OMRON.NX-OD5256;Omron;NX-OD5256;;;1;stk;SPS Ausgangsmodul;;;NX-OD5256;SPS;24V DC;;;;12;;;;;;4548583353169;;
+Omron NX-OD6256-5 Digitalausgangsmodul, 32 DO, PNP, 24V DC, 0,5A, MIL-Steckverbinder;OMRON.NX-OD6256-5;Omron;NX-OD6256-5;;;1;stk;SPS Ausgangsmodul;;;NX-OD6256-5;SPS;24V DC;;;;30;;;;;;;;
+Omron NX-PD1000 Einspeisemodul, NX-Bus;OMRON.NX-PD1000;Omron;NX-PD1000;;;1;stk;SPS-Einspeisung;;;NX-PD1000;SPS;;;;;12;;;;;;4548583353671;;
+Omron NX-PF0730 Einspeisemodul, E/A, 10A;OMRON.NX-PF0730;Omron;NX-PF0730;;;1;stk;SPS-Einspeisung;;;NX-PF0730;SPS;;;;;12;;;;;;;;
+Omron NX-RS1201 Wägezellen-Eingangsmodul, 1 Kanal;OMRON.NX-RS1201;Omron;NX-RS1201;;;1;stk;SPS Analogmodul;;;NX-RS1201;SPS;;;;;12;;;;;;;;
+Omron NX-TS2101 Temperatureingangsmodul, 2 Kanäle, Thermoelement;OMRON.NX-TS2101;Omron;NX-TS2101;;;1;stk;SPS Analogmodul;;;NX-TS2101;SPS;;;;;12;;;;;;;;
+Omron NX-TS2201 Temperatureingangsmodul, 2 Kanäle, Widerstandsthermometer;OMRON.NX-TS2201;Omron;NX-TS2201;;;1;stk;SPS Analogmodul;;;NX-TS2201;SPS;;;;;12;;;;;;4548583353558;;
+Omron NX-TS3201 Temperatureingangsmodul, 4 Kanäle, Widerstandsthermometer;OMRON.NX-TS3201;Omron;NX-TS3201;;;1;stk;SPS Analogmodul;;;NX-TS3201;SPS;;;;;24;;;;;;4548583353589;;
