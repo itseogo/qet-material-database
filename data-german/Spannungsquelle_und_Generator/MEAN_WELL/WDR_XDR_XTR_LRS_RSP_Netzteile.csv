@@ -1,0 +1,15 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+MEAN WELL HDR-100-24 Hutschienen-Netzteil 1-phasig 24V DC 3,83A 92W;MW.HDR-100-24;MEAN WELL;HDR-100-24;;;1;stk;Netzteil;;;HDR-100-24;Spannungsquelle und Generator;24V DC;3,83A;;;70;90;54.5;;;;;;
+MEAN WELL WDR-60-24 Hutschienen-Netzteil Weitbereich 180-550V AC 24V DC 2,5A 60W;MW.WDR-60-24;MEAN WELL;WDR-60-24;;;1;stk;Netzteil;;;WDR-60-24;Spannungsquelle und Generator;24V DC;2,5A;;;32;125.2;102;;;;;;
+MEAN WELL WDR-120-24 Hutschienen-Netzteil Weitbereich 180-550V AC 24V DC 5A 120W;MW.WDR-120-24;MEAN WELL;WDR-120-24;;;1;stk;Netzteil;;;WDR-120-24;Spannungsquelle und Generator;24V DC;5A;;;40;125.2;113.5;;;;;;
+MEAN WELL XDR-120-24 Hutschienen-Netzteil 1-phasig 24V DC 5A 120W;MW.XDR-120-24;MEAN WELL;XDR-120-24;;;1;stk;Netzteil;;;XDR-120-24;Spannungsquelle und Generator;24V DC;5A;;;30;125.2;116;;;;;;
+MEAN WELL XDR-240-24 Hutschienen-Netzteil 1-phasig 24V DC 10A 240W;MW.XDR-240-24;MEAN WELL;XDR-240-24;;;1;stk;Netzteil;;;XDR-240-24;Spannungsquelle und Generator;24V DC;10A;;;40;125.2;116;;;;;;
+MEAN WELL XDR-480-24 Hutschienen-Netzteil 1-phasig 24V DC 20A 480W;MW.XDR-480-24;MEAN WELL;XDR-480-24;;;1;stk;Netzteil;;;XDR-480-24;Spannungsquelle und Generator;24V DC;20A;;;48;125.2;125;;;;;;
+MEAN WELL XDR-480-36 Hutschienen-Netzteil 1-phasig 36V DC 13,3A 480W;MW.XDR-480-36;MEAN WELL;XDR-480-36;;;1;stk;Netzteil;;;XDR-480-36;Spannungsquelle und Generator;36V DC;13,3A;;;48;125.2;125;;;;;;
+MEAN WELL XTR-240-24 Hutschienen-Netzteil 3-phasig 24V DC 10A 240W;MW.XTR-240-24;MEAN WELL;XTR-240-24;;;1;stk;Netzteil;;;XTR-240-24;Spannungsquelle und Generator;24V DC;10A;;;48;125.2;125;;;;;;
+MEAN WELL XTR-480-24 Hutschienen-Netzteil 3-phasig 24V DC 20A 480W;MW.XTR-480-24;MEAN WELL;XTR-480-24;;;1;stk;Netzteil;;;XTR-480-24;Spannungsquelle und Generator;24V DC;20A;;;63;125.2;125;;;;;;
+MEAN WELL LRS-150-24 Einbau-Netzteil 1-phasig 24V DC 6,5A 156W;MW.LRS-150-24;MEAN WELL;LRS-150-24;;;1;stk;Netzteil;;;LRS-150-24;Spannungsquelle und Generator;24V DC;6,5A;;;97;159;30;;;;;;
+MEAN WELL NSP-750-12 Einbau-Netzteil 1-phasig 12V DC 62,5A 750W;MW.NSP-750-12;MEAN WELL;NSP-750-12;;;1;stk;Netzteil;;;NSP-750-12;Spannungsquelle und Generator;12V DC;62,5A;;;105;199;41;;;;;;
+MEAN WELL RSP-2400-24 Einbau-Netzteil 1-phasig 24V DC 100A 2400W;MW.RSP-2400-24;MEAN WELL;RSP-2400-24;;;1;stk;Netzteil;;;RSP-2400-24;Spannungsquelle und Generator;24V DC;100A;;;177.8;278;63.5;;;;;;
+MEAN WELL RST-5000-48 Einbau-Netzteil 3-phasig 48V DC 105A 5040W;MW.RST-5000-48;MEAN WELL;RST-5000-48;;;1;stk;Netzteil;;;RST-5000-48;Spannungsquelle und Generator;48V DC;105A;;;211;460;83.5;;;;;;
