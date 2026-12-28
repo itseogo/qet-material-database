@@ -61319,6 +61319,11 @@ Legrand 412926 Indicator light – green 110/400V;LG.412926;Legrand;412926;;;1;p
 Legrand 004917 Fork comb rail – 04917 3polig 12 mod. 10qmm;LG.004917;Legrand;004917;;;1;pce;Appareillage / Relais / Contacteur;;;004917;Relais, contacteurs;;;;;216;;;;;;3245060049171;;
 Legrand 412904 Toggle switch – 1NO 1NC 32A 1M;LG.412904;Legrand;412904;;;1;pce;Appareillage / Relais / Contacteur;;;412904;Relais, contacteurs;;32A;;;17,7;94;76;;;;3414970531346;;
 Legrand 412405 Remote switch – 16A 1polig 24V;LG.412405;Legrand;412405;;;1;pce;Appareillage / Relais / Contacteur;;;412405;Relais, contacteurs;24V;16A;;;17,8;95;70,2;;;;3245064124058;;
+Omron P2RF-05-PU Relay socket 5-pole Push-in DIN rail;OMRON.P2RF-05-PU;Omron;P2RF-05-PU;;;1;pce;Socle de relais;;;P2RF-05-PU;Relais, contacteurs;;;;;15,5;90;52,1;;;;;;
+Omron P2RF-05-S Relay socket 5-pole Federklemme DIN rail;OMRON.P2RF-05-S;Omron;P2RF-05-S;;;1;pce;Socle de relais;;;P2RF-05-S;Relais, contacteurs;;;;;18;92;32,6;;;;;;
+Omron P2RF-08-S Relay socket 8-pole Federklemme DIN rail;OMRON.P2RF-08-S;Omron;P2RF-08-S;;;1;pce;Socle de relais;;;P2RF-08-S;Relais, contacteurs;;;;;18;92;32,6;;;;;;
+Omron PYF08S Relay socket 8-pole Federklemme DIN rail;OMRON.PYF08S;Omron;PYF08S;;;1;pce;Socle de relais;;;PYF08S;Relais, contacteurs;;;;;23,2;85;38,2;;;;;;
+Omron PYF-14-PU Relay socket 14-pole Push-in DIN rail;OMRON.PYF-14-PU;Omron;PYF-14-PU;;;1;pce;Socle de relais;;;PYF-14-PU;Relais, contacteurs;;;;;31;90;67,5;;;;;;
 Omron G9SE-221-T05 DC24 safety relay, 24V DC, 4 safety outputs 5A, 2x 5s off-delay, PNP-auxiliary output;OMRON.679416;Omron;679416;;Omron;1;pce;Relais de sécurité;;;G9SE-221-T05 DC24;Relais, contacteurs;24V DC;5A;;;22,5;133;111,6;;;;4549734169356;;
 Phoenix Contact PLC-RSC-230AC/21-21/SO46/HI PLC-INTERFACE Coupling relay;PHX.1079387;Phoenix Contact;1079387;;;1;pce;Relais d'interface;;;PLC-RSC-230AC/21-21/SO46/HI;Relais, contacteurs;230 V AC/DC;6 A;;;14;80;92,6;;;;4055626798479;;
 Phoenix Contact PLC-RPT-230UC/21HC/SO46 PLC-INTERFACE Coupling relay;PHX.1136242;Phoenix Contact;1136242;;;1;pce;Relais d'interface;;;PLC-RPT-230UC/21HC/SO46;Relais, contacteurs;230 V AC/DC;6 A;;;14;80;92,6;;;;4063151070670;;
@@ -98961,6 +98966,32 @@ Legrand 419202 Miniature circuit breaker – RX3 C16A 1polig 6kA 1M;LG.419202;Le
 Legrand 404080 Miniature circuit breaker – TX3 B4A 1polig 10kA 1M;LG.404080;Legrand;404080;;;1;pce;Appareil de protection;;;404080;Appareils de protection;;;;;17,8;88;77,8;;;;3414970391773;;
 Legrand 409744 Miniature circuit breaker – 409744 DX3 B25A 4P 25KA 4M;LG.409744;Legrand;409744;;;1;pce;Appareil de protection;;;409744;Appareils de protection;;;;;70,8;94,8;77,8;;;;3245064097444;;
 Legrand 411957 Residual current circuit breaker (RCCB) – DX3 63A 2-pol.30mA Type B 230VAC N;LG.411957;Legrand;411957;;;1;pce;Appareil de protection;;;411957;Appareils de protection;230VAC;63A;;;71,2;83;77,8;;;;3414972087865;;
+Lovato GA016A Switch-disconnector 3-pole 16A AC21A Direct operating mechanism;LOV.GA016A;Lovato Electric;GA016A;;;1;pce;Interrupteur-sectionneur;;;GA016A;Appareils de protection;690V AC;16A;;;;;;;;;;;
+Lovato GA032A Switch-disconnector 3-pole 32A AC21A Direct operating mechanism;LOV.GA032A;Lovato Electric;GA032A;;;1;pce;Interrupteur-sectionneur;;;GA032A;Appareils de protection;690V AC;32A;;;;;;;;;;;
+Lovato GA040A Switch-disconnector 3-pole 40A AC21A Direct operating mechanism;LOV.GA040A;Lovato Electric;GA040A;;;1;pce;Interrupteur-sectionneur;;;GA040A;Appareils de protection;690V AC;40A;;;;;;;;;;;
+Lovato GA063A Switch-disconnector 3-pole 63A AC21A Direct operating mechanism;LOV.GA063A;Lovato Electric;GA063A;;;1;pce;Interrupteur-sectionneur;;;GA063A;Appareils de protection;690V AC;63A;;;;;;;;;;;
+Lovato GA080A Switch-disconnector 3-pole 80A AC21A Direct operating mechanism;LOV.GA080A;Lovato Electric;GA080A;;;1;pce;Interrupteur-sectionneur;;;GA080A;Appareils de protection;690V AC;80A;;;;;;;;;;;
+Lovato GA100A Switch-disconnector 3-pole 100A AC21A Direct operating mechanism;LOV.GA100A;Lovato Electric;GA100A;;;1;pce;Interrupteur-sectionneur;;;GA100A;Appareils de protection;690V AC;100A;;;;;;;;;;;
+Lovato GA016C Switch-disconnector 3-pole 16A AC21A Door assembly;LOV.GA016C;Lovato Electric;GA016C;;;1;pce;Interrupteur-sectionneur;;;GA016C;Appareils de protection;690V AC;16A;;;;;;;;;8013975177655;;
+Lovato GA032C Switch-disconnector 3-pole 32A AC21A Door assembly;LOV.GA032C;Lovato Electric;GA032C;;;1;pce;Interrupteur-sectionneur;;;GA032C;Appareils de protection;690V AC;32A;;;;;;;;;8013975177679;;
+Lovato GAX42040A Vierter Pol 40A for Switch-disconnector GA...A;LOV.GAX42040A;Lovato Electric;GAX42040A;;;1;pce;Accessoire;;;GAX42040A;Appareils de protection;;40A;;;;;;;;;;;
+Lovato GAX42040C Vierter Pol 40A for Switch-disconnector GA...C;LOV.GAX42040C;Lovato Electric;GAX42040C;;;1;pce;Accessoire;;;GAX42040C;Appareils de protection;;40A;;;;;;;;;8013975177846;;
+Lovato GAX42063A Vierter Pol 63A for Switch-disconnector GA...A;LOV.GAX42063A;Lovato Electric;GAX42063A;;;1;pce;Accessoire;;;GAX42063A;Appareils de protection;;63A;;;;;;;;;;;
+Lovato GAX391 Fuse holder 10,3x38 for GA016A to GA040A;LOV.GAX391;Lovato Electric;GAX391;;;1;pce;Accessoire;;;GAX391;Appareils de protection;;;;;;;;;;;;;
+Lovato GAX61 Türkupplungsgriff red/yellow lockable IP65;LOV.GAX61;Lovato Electric;GAX61;;;1;pce;Accessoire;;;GAX61;Appareils de protection;;;;;;;;;;;;;
+Lovato GAX61B Türkupplungsgriff black lockable IP65;LOV.GAX61B;Lovato Electric;GAX61B;;;1;pce;Accessoire;;;GAX61B;Appareils de protection;;;;;;;;;;;8013975178133;;
+Lovato GAX7070 extension shaft 70 mm for Türkupplungsgriffe GAX6;LOV.GAX7070;Lovato Electric;GAX7070;;;1;pce;Accessoire;;;GAX7070;Appareils de protection;;;;;;;;;;;8013975177952;;
+Lovato GAX7150 extension shaft 150 mm for Türkupplungsgriffe GAX6;LOV.GAX7150;Lovato Electric;GAX7150;;;1;pce;Accessoire;;;GAX7150;Appareils de protection;;;;;;;;;;;8013975177976;;
+Lovato GAX7200 extension shaft 200 mm for Türkupplungsgriffe GAX6;LOV.GAX7200;Lovato Electric;GAX7200;;;1;pce;Accessoire;;;GAX7200;Appareils de protection;;;;;;;;;;;8013975177983;;
+Lovato GAX7300 extension shaft 300 mm for Türkupplungsgriffe GAX6;LOV.GAX7300;Lovato Electric;GAX7300;;;1;pce;Accessoire;;;GAX7300;Appareils de protection;;;;;;;;;;;;;
+Lovato GAX81 Terminal cover 1-pole for vierten Pol, 2 pcs;LOV.GAX81;Lovato Electric;GAX81;;;1;pce;Accessoire;;;GAX81;Appareils de protection;;;;;;;;;;;8013975178249;;
+Lovato GAX83 Terminal cover 3-pole for GA016 to GA040, 2 pcs;LOV.GAX83;Lovato Electric;GAX83;;;1;pce;Accessoire;;;GAX83;Appareils de protection;;;;;;;;;;;8013975178225;;
+Lovato PMV10A440 Phasenfolge- and Phasenausfallrelais 208-480V AC;LOV.PMV10A440;Lovato Electric;PMV10A440;;;1;pce;Relais de surveillance;;;PMV10A440;Appareils de protection;208-480V AC;;;;17,5;104,7;63;;;;;;
+Lovato PMV20A240 Phasenfolge- and Phasenausfallrelais 100-240V AC;LOV.PMV20A240;Lovato Electric;PMV20A240;;;1;pce;Relais de surveillance;;;PMV20A240;Appareils de protection;100-240V AC;;;;35,8;104,7;64,9;;;;8013975125212;;
+Lovato PMV70A575 Network monitoring relay 3-phase Min/Max-tension Asymmetrie 380-575V AC;LOV.PMV70A575;Lovato Electric;PMV70A575;;;1;pce;Relais de surveillance;;;PMV70A575;Appareils de protection;380-575V AC;;;;35,8;104,7;64,9;;;;;;
+Lovato 31RM415 Fehlerstromrelais DIN rail externer converter 110V AC/DC 240-415V AC;LOV.31RM415;Lovato Electric;31RM415;;;1;pce;Relais différentiel;;;31RM415;Appareils de protection;;;;;;;;;;;8013975064474;;
+Lovato 31RT80 Toroidal converter 80mm for Fehlerstromrelais;LOV.31RT80;Lovato Electric;31RT80;;;1;pce;Transformateur de courant différentiel;;;31RT80;Appareils de protection;;;;;;;;;;;8013975064290;;
+Lovato FB01F3P Fuse holder 3-pole 10x38 32A 690V AC;LOV.FB01F3P;Lovato Electric;FB01F3P;;;1;pce;Porte-fusible;;;FB01F3P;Appareils de protection;690V AC;32A;;;;;;;;;8013975208748;;
 Mersen Linocur D02 Fuse switch-disconnector REG 1-pole 63A DIN rail;MER.05861.063000;Mersen;05861.063000;;;1;pce;Interrupteur-sectionneur à fusibles D02;;;Linocur 1P 63A;Appareils de protection;230V AC;63A;;;26.6;88;70;;;;3605340496000;;
 Mersen Linocur D02 Fuse switch-disconnector REG 3-pole 63A DIN rail;MER.05863.063000;Mersen;05863.063000;;;1;pce;Interrupteur-sectionneur à fusibles D02;;;Linocur 3P 63A;Appareils de protection;400V AC;63A;;;79.8;88;70;;;;3605340496024;;
 Mersen NEOZED D01 Fuse link gG 16A grey 400V AC;MER.01701.016000;Mersen;01701.016000;;;1;pce;Fusible D01;;;NEOZED D01 16A gG;Appareils de protection;400V AC;16A;;;;;;;;;;;
@@ -104027,6 +104058,11 @@ Siemens SENTRON 5ST3040 Undervoltage release UR 230V AC with Auxiliary switch 1 
 Siemens SENTRON 5ST3042 Undervoltage release UR 24V DC with Auxiliary switch 1 mod.;SIE.5ST3042;Siemens;5ST3042;;;1;pce;Déclencheur à minimum de tension;;;5ST3042;Appareils de protection;24V DC;;;;18;90;70;;;;4001869187501;;
 Siemens SENTRON 5ST3055 Remote operating mechanism RCA Power 12-30V AC / 12-48V DC;SIE.5ST3055;Siemens;5ST3055;;;1;pce;Commande à distance;;;5ST3055;Appareils de protection;24V DC;;;;36;90;70;;;;4001869533483;;
 Siemens SENTRON 5ST3056 Remote operating mechanism RCA Power 177-270V AC;SIE.5ST3056;Siemens;5ST3056;;;1;pce;Commande à distance;;;5ST3056;Appareils de protection;230V AC;;;;36;90;70;;;;4001869533490;;
+Siemens SENTRON 5SU1 RCBO Type AC 1P+N C6 30mA 6kA;SIE.5SU1356-1KK06;Siemens;5SU1356-1KK06;;;1;pce;Disjoncteur différentiel;;;5SU1356-1KK06;Appareils de protection;230V AC;6A;;;36;90;77;;;;4001869306599;;
+Siemens SENTRON 5SU1 RCBO Type AC 1P+N C10 30mA 6kA;SIE.5SU1356-1KK10;Siemens;5SU1356-1KK10;;;1;pce;Disjoncteur différentiel;;;5SU1356-1KK10;Appareils de protection;230V AC;10A;;;36;90;77;;;;4001869306612;;
+Siemens SENTRON 5SM2 FI-Block Type AC 3-pole 40A 30mA for 5SY;SIE.5SM2332-0;Siemens;5SM2332-0;;;1;pce;Bloc différentiel;;;5SM2332-0;Appareils de protection;400V AC;40A;;;54;90;70;;;;;;
+Siemens SENTRON 5SM2 FI-Block Type A 4-pole 63A 500mA for 5SY;SIE.5SM2745-6;Siemens;5SM2745-6;;;1;pce;Bloc différentiel;;;5SM2745-6;Appareils de protection;400V AC;63A;;;54;90;77;;;;;;
+Siemens SENTRON 5SM3 Residual current circuit breaker (RCCB) Type AC 2-pole 16A 10mA;SIE.5SM3111-0;Siemens;5SM3111-0;;;1;pce;Interrupteur différentiel;;;5SM3111-0;Appareils de protection;230V AC;16A;;;36;90;70;;;;4001869179810;;
 Siemens SENTRON 5TL1 Switch-disconnector Main switch REG 3-pole 32A 440V AC;SIE.5TL1332-0;Siemens;5TL1332-0;;;1;pce;Interrupteur général modulaire;;;5TL1332-0;Appareils de protection;440V AC;32A;;;54;90;70;;;;4001869468938;;
 Siemens SENTRON 5TL1 Switch-disconnector Main switch REG 3-pole 63A 440V AC;SIE.5TL1363-0;Siemens;5TL1363-0;;;1;pce;Interrupteur général modulaire;;;5TL1363-0;Appareils de protection;440V AC;63A;;;54;90;70;;;;4001869468952;;
 Siemens SENTRON 5TL1 Switch-disconnector Main switch REG 3-pole 80A 440V AC;SIE.5TL1380-0;Siemens;5TL1380-0;;;1;pce;Interrupteur général modulaire;;;5TL1380-0;Appareils de protection;440V AC;80A;;;54;90;70;;;;4001869468969;;
@@ -104101,6 +104137,35 @@ Siemens SENTRON 3VA9114-0RL21 Residual current device RCD520B Type B/B+ 4-pole b
 Siemens SENTRON 3VA9214-0RL20 Residual current device RCD520 Type A 4-pole bottom-mount for 3VA12;SIE.3VA9214-0RL20;Siemens;3VA9214-0RL20;;;1;pce;Dispositif différentiel (DDR);;;3VA9214-0RL20;Appareils de protection;480V AC;;;;;;;;;;4042949002079;;
 Siemens SENTRON 3VA9224-0RL30 Residual current device RCD820 Type A 4-pole bottom-mount for 3VA22;SIE.3VA9224-0RL30;Siemens;3VA9224-0RL30;;;1;pce;Dispositif différentiel (DDR);;;3VA9224-0RL30;Appareils de protection;690V AC;;;;;;;;;;4042949002093;;
 Siemens SENTRON 3VA9424-0RL30 Residual current device RCD820 Type A 4-pole bottom-mount for 3VA24;SIE.3VA9424-0RL30;Siemens;3VA9424-0RL30;;;1;pce;Dispositif différentiel (DDR);;;3VA9424-0RL30;Appareils de protection;690V AC;;;;;;;;;;4042949002192;;
+Siemens SENTRON 3VA9134-0QA00 Mutternhalter-Set 4 pcs for 3VA51;SIE.3VA9134-0QA00;Siemens;3VA9134-0QA00;;;1;pce;Accessoire;;;3VA9134-0QA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH00 3-pole 125A without operator;SIE.3KL7122-3DA00;Siemens;3KL7122-3DA00;;;1;pce;Interrupteur-sectionneur;;;3KL7122-3DA00;Appareils de protection;;125A;;;168;147;94.5;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH00 3-pole 160A without operator;SIE.3KL7123-3DA00;Siemens;3KL7123-3DA00;;;1;pce;Interrupteur-sectionneur;;;3KL7123-3DA00;Appareils de protection;;160A;;;168;147;94.5;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH00 4-pole 160A without operator;SIE.3KL7123-4DA00;Siemens;3KL7123-4DA00;;;1;pce;Interrupteur-sectionneur;;;3KL7123-4DA00;Appareils de protection;;160A;;;168;147;94.5;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH1 3-pole 250A without operator;SIE.3KL7132-3AA00;Siemens;3KL7132-3AA00;;;1;pce;Interrupteur-sectionneur;;;3KL7132-3AA00;Appareils de protection;;250A;;;235;196;113;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH1 4-pole 250A without operator;SIE.3KL7132-4AA00;Siemens;3KL7132-4AA00;;;1;pce;Interrupteur-sectionneur;;;3KL7132-4AA00;Appareils de protection;;250A;;;235;196;113;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH2 3-pole 400A without operator;SIE.3KL7142-3AA00;Siemens;3KL7142-3AA00;;;1;pce;Interrupteur-sectionneur;;;3KL7142-3AA00;Appareils de protection;;400A;;;280;230;140.5;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH2 4-pole 400A without operator;SIE.3KL7142-4AA00;Siemens;3KL7142-4AA00;;;1;pce;Interrupteur-sectionneur;;;3KL7142-4AA00;Appareils de protection;;400A;;;280;230;140.5;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH3 3-pole 630A without operator;SIE.3KL7151-3AA00;Siemens;3KL7151-3AA00;;;1;pce;Interrupteur-sectionneur;;;3KL7151-3AA00;Appareils de protection;;630A;;;356;286;164;;;;;;
+Siemens 3KX71 Door-coupling rotary operator size 1/2;SIE.3KX7113-2AA00;Siemens;3KX7113-2AA00;;;1;pce;Accessoire;;;3KX7113-2AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Door-coupling rotary operator size 3/4;SIE.3KX7113-4AA00;Siemens;3KX7113-4AA00;;;1;pce;Accessoire;;;3KX7113-4AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Door-coupling rotary operator size 5;SIE.3KX7113-5AA00;Siemens;3KX7113-5AA00;;;1;pce;Accessoire;;;3KX7113-5AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 extension shaft 400 mm size 1/2;SIE.3KX7116-2AD00;Siemens;3KX7116-2AD00;;;1;pce;Accessoire;;;3KX7116-2AD00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 extension shaft 400 mm size 4/5;SIE.3KX7116-5AD00;Siemens;3KX7116-5AD00;;;1;pce;Accessoire;;;3KX7116-5AD00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover oben size 1;SIE.3KX7131-1AA00;Siemens;3KX7131-1AA00;;;1;pce;Accessoire;;;3KX7131-1AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover bottom-mount size 1;SIE.3KX7131-1AB00;Siemens;3KX7131-1AB00;;;1;pce;Accessoire;;;3KX7131-1AB00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover oben size 2;SIE.3KX7131-2AA00;Siemens;3KX7131-2AA00;;;1;pce;Accessoire;;;3KX7131-2AA00;Appareils de protection;;;;;;;;;;;4011209550445;;
+Siemens 3KX71 Terminal cover bottom-mount size 2;SIE.3KX7131-2AB00;Siemens;3KX7131-2AB00;;;1;pce;Accessoire;;;3KX7131-2AB00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover oben size 3;SIE.3KX7131-3AA00;Siemens;3KX7131-3AA00;;;1;pce;Accessoire;;;3KX7131-3AA00;Appareils de protection;;;;;;;;;;;4011209550452;;
+Siemens 3KX71 Terminal cover bottom-mount size 3;SIE.3KX7131-3AB00;Siemens;3KX7131-3AB00;;;1;pce;Accessoire;;;3KX7131-3AB00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover oben size 4;SIE.3KX7131-4AA00;Siemens;3KX7131-4AA00;;;1;pce;Accessoire;;;3KX7131-4AA00;Appareils de protection;;;;;;;;;;;4011209550469;;
+Siemens 3KX71 Terminal cover bottom-mount size 4;SIE.3KX7131-4AB00;Siemens;3KX7131-4AB00;;;1;pce;Accessoire;;;3KX7131-4AB00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover oben size 5;SIE.3KX7131-5AA00;Siemens;3KX7131-5AA00;;;1;pce;Accessoire;;;3KX7131-5AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover bottom-mount size 5;SIE.3KX7131-5AB00;Siemens;3KX7131-5AB00;;;1;pce;Accessoire;;;3KX7131-5AB00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Fuse cover for 3KL71 size 1;SIE.3KX7132-1AA00;Siemens;3KX7132-1AA00;;;1;pce;Accessoire;;;3KX7132-1AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Fuse cover for 3KL71 size 2;SIE.3KX7132-2AA00;Siemens;3KX7132-2AA00;;;1;pce;Accessoire;;;3KX7132-2AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Fuse cover for 3KL71 size 3;SIE.3KX7132-3AA00;Siemens;3KX7132-3AA00;;;1;pce;Accessoire;;;3KX7132-3AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Fuse cover for 3KL71 size 4;SIE.3KX7132-4AA00;Siemens;3KX7132-4AA00;;;1;pce;Accessoire;;;3KX7132-4AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Fuse cover for 3KL71 size 5;SIE.3KX7132-5AA00;Siemens;3KX7132-5AA00;;;1;pce;Accessoire;;;3KX7132-5AA00;Appareils de protection;;;;;;;;;;;;;
 Siemens SENTRON 3LD2123-7UK01 Change-over switch 3-pole 25A front mounting rotary knob;SIE.3LD2123-7UK01;Siemens;3LD2123-7UK01;;;1;pce;Inverseur de charge;;;3LD21 25A 3p Front;Appareils de protection;400V AC;25A;;;;;;;;;4011209492196;;
 Siemens SENTRON 3LD2223-7UK01 Change-over switch 3-pole 32A front mounting rotary knob;SIE.3LD2223-7UK01;Siemens;3LD2223-7UK01;;;1;pce;Inverseur de charge;;;3LD22 32A 3p Front;Appareils de protection;400V AC;32A;;;;;;;;;4011209492202;;
 Siemens SENTRON 3LD2524-7UK01 Change-over switch 3-pole 63A front mounting rotary knob;SIE.3LD2524-7UK01;Siemens;3LD2524-7UK01;;;1;pce;Inverseur de charge;;;3LD25 63A 3p Front;Appareils de protection;400V AC;63A;;;;;;;;;4011209492219;;
@@ -124413,12 +124478,27 @@ Leuze LCS-2Q54P-F10NNO-K020P Capacitive sensor flush Sn=1-10mm NPN NO 50x20x5,5m
 Leuze LCS-2Q54P-F10NNC-K020P Capacitive sensor flush Sn=1-10mm NPN NC 50x20x5,5mm cable 2 m;LEUZE.50154118;Leuze electronic GmbH + Co. KG;50154118;;Leuze;1;pce;Capteur capacitif;cable 2 m, 3-core;;LCS-2Q54P-F10NNC-K020P;Capteurs, interrupteurs et boutons-poussoirs;10-30V DC;;;;50;20;5,5;;;;;;
 Leuze LCS-2Q54P-F10PNO-K020P Capacitive sensor flush Sn=1-10mm PNP NO 50x20x5,5mm cable 2 m;LEUZE.50154119;Leuze electronic GmbH + Co. KG;50154119;;Leuze;1;pce;Capteur capacitif;cable 2 m, 3-core;;LCS-2Q54P-F10PNO-K020P;Capteurs, interrupteurs et boutons-poussoirs;10-30V DC;;;;50;20;5,5;;;;;;
 Leuze LCS-2Q54P-F10PNC-K020P Capacitive sensor flush Sn=1-10mm PNP NC 50x20x5,5mm cable 2 m;LEUZE.50154120;Leuze electronic GmbH + Co. KG;50154120;;Leuze;1;pce;Capteur capacitif;cable 2 m, 3-core;;LCS-2Q54P-F10PNC-K020P;Capteurs, interrupteurs et boutons-poussoirs;10-30V DC;;;;50;20;5,5;;;;;;
+Lovato GX1613P Cam switch Dahlander 1-0-2 16A in enclosure 90x90mm;LOV.GX1613P;Lovato Electric;GX1613P;;;1;pce;Commutateur à cames;;;GX1613P;Capteurs, interrupteurs et boutons-poussoirs;440V AC;16A;;;;;;;;;8013975100509;;
+Lovato GX1613U Cam switch Dahlander 1-0-2 16A Front installation 48x48mm;LOV.GX1613U;Lovato Electric;GX1613U;;;1;pce;Commutateur à cames;;;GX1613U;Capteurs, interrupteurs et boutons-poussoirs;440V AC;16A;;;;;;;;;8013975100516;;
+Lovato LPXA130 blanking plug for unbenutzte Bohrungen grey;LOV.LPXA130;Lovato Electric;LPXA130;;;1;pce;Accessoire;;;LPXA130;Capteurs, interrupteurs et boutons-poussoirs;;;;;;;;;;;8013975207604;;
+Lovato LPZM4A8 Empty enclosure for 4 Command devices grey;LOV.LPZM4A8;Lovato Electric;LPZM4A8;;;1;pce;Coffret vide;;;LPZM4A8;Capteurs, interrupteurs et boutons-poussoirs;;;;;;;;;;;;;
 Merten MEG2301-8029 Socket, grey, surface-mount AP, 1 Fach, IP44;MERTEN.MEG2301-8029;Merten;MEG2301-8029;;Merten;1;pce;Prise en saillie IP44;IP44;;MEG2301-8029;Capteurs, interrupteurs et boutons-poussoirs;250 V AC;16 A;;;73;83;61;;;;4042811179717;;
 Merten MEG3116-8019 Aus/Changeover switch, 1-pole, polar white, AQUASTAR;MERTEN.MEG3116-8019;Merten;MEG3116-8019;;Merten;1;pce;Interrupteur modulaire;;;MEG3116-8019;Capteurs, interrupteurs et boutons-poussoirs;250 V AC;10 A;;;73;83;60;;;;4042811179458;;
 Merten MEG3116-8029 Aus/Changeover switch, 1-pole, light grey, AQUASTAR;MERTEN.MEG3116-8029;Merten;MEG3116-8029;;Merten;1;pce;Interrupteur modulaire;;;MEG3116-8029;Capteurs, interrupteurs et boutons-poussoirs;250 V AC;10 A;;;73;83;60;;;;4042811179465;;
 Merten MEG3494-8019 Kombination SCHUKO-Socket with BRS/ Changeover switch, polar white, AQUASTAR;MERTEN.MEG3494-8019;Merten;MEG3494-8019;;Merten;1;pce;Interrupteur modulaire;;;MEG3494-8019;Capteurs, interrupteurs et boutons-poussoirs;250 V AC;10 A;;;73;166;61;;;;4042811179359;;
 Merten MEG3494-8029 Kombination SCHUKO-Socket with BRS/ Changeover switch, light grey, AQUASTAR;MERTEN.MEG3494-8029;Merten;MEG3494-8029;;Merten;1;pce;Interrupteur modulaire;;;MEG3494-8029;Capteurs, interrupteurs et boutons-poussoirs;250 V AC;10 A;;;73;166;61;;;;4042811179373;;
 Merten MEG3495-8029 Kombination SCHUKO-Socket/ Changeover switch, light grey, AQUASTAR;MERTEN.MEG3495-8029;Merten;MEG3495-8029;;Merten;1;pce;Interrupteur modulaire;;;MEG3495-8029;Capteurs, interrupteurs et boutons-poussoirs;250 V AC;10 A;;;;;;;;;4042811179335;;
+Omron A22NE-M-P202-N Not-Halt-push button 40mm rotate to unlatch 2NC Push-in;OMRON.A22NE-M-P202-N;Omron;A22NE-M-P202-N;;;1;pce;Bouton d'arrêt d'urgence;;;A22NE-M-P202-N;Capteurs, interrupteurs et boutons-poussoirs;;;;;;;;;;;;;
+Omron A22NZ-2BM-NBA Selector switch 22mm 2 positions rastend black Actuator;OMRON.A22NZ-2BM-NBA;Omron;A22NZ-2BM-NBA;;;1;pce;Sélecteur rotatif;;;A22NZ-2BM-NBA;Capteurs, interrupteurs et boutons-poussoirs;;;;;;;;;;;;;
+Omron A22NZ-2BM-01AA Key-operated switch 22mm 2 positions Actuator;OMRON.A22NZ-2BM-01AA;Omron;A22NZ-2BM-01AA;;;1;pce;Interrupteur à clé;;;A22NZ-2BM-01AA;Capteurs, interrupteurs et boutons-poussoirs;;;;;;;;;;;;;
+Omron A22NZ-BNM-NBA Push button 22mm flat black Actuator;OMRON.A22NZ-BNM-NBA;Omron;A22NZ-BNM-NBA;;;1;pce;Bouton-poussoir;;;A22NZ-BNM-NBA;Capteurs, interrupteurs et boutons-poussoirs;;;;;;;;;;;;;
+Omron A22NZ-BGM-TAA Illuminated push button 22mm blue Actuator;OMRON.A22NZ-BGM-TAA;Omron;A22NZ-BGM-TAA;;;1;pce;Bouton-poussoir lumineux;;;A22NZ-BGM-TAA;Capteurs, interrupteurs et boutons-poussoirs;;;;;;;;;;;;;
+Omron A22NZ-BGM-TGA Illuminated push button 22mm green Actuator;OMRON.A22NZ-BGM-TGA;Omron;A22NZ-BGM-TGA;;;1;pce;Bouton-poussoir lumineux;;;A22NZ-BGM-TGA;Capteurs, interrupteurs et boutons-poussoirs;;;;;;;;;;;;;
+Omron M22N-BN-TGA-GC LED-Indicator light 22mm green 24V AC/DC;OMRON.M22N-BN-TGA-GC;Omron;M22N-BN-TGA-GC;;;1;pce;Voyant lumineux;;;M22N-BN-TGA-GC;Capteurs, interrupteurs et boutons-poussoirs;24V AC/DC;;;;;;;;;;;;
+Omron M22N-BN-TWA-WC LED-Indicator light 22mm white 24V AC/DC;OMRON.M22N-BN-TWA-WC;Omron;M22N-BN-TWA-WC;;;1;pce;Voyant lumineux;;;M22N-BN-TWA-WC;Capteurs, interrupteurs et boutons-poussoirs;24V AC/DC;;;;;;;;;;;;
+Omron E3FA-RP21 retro-reflective photoelectric sensor M18 4m PNP Plug M12;OMRON.E3FA-RP21;Omron;E3FA-RP21;;;1;pce;Barrière photoélectrique;;;E3FA-RP21;Capteurs, interrupteurs et boutons-poussoirs;10-30V DC;;;;;;;;;;;;
+Omron F3SG-4PGA1370-4L Sicherheits-Lichtgitter Type 4 4-strahlig 0,5-70m 1370mm;OMRON.F3SG-4PGA1370-4L;Omron;F3SG-4PGA1370-4L;;;1;pce;Barrière immatérielle de sécurité;;;F3SG-4PGA1370-4L;Capteurs, interrupteurs et boutons-poussoirs;24V DC;;;;;;;;;;;;
+Omron H7CC-AUD Digitalzähler 6-stellig 48x48mm relay and Transistor;OMRON.H7CC-AUD;Omron;H7CC-AUD;;;1;pce;Compteur;;;H7CC-AUD;Capteurs, interrupteurs et boutons-poussoirs;12-48V DC / 24V AC;;;;48;48;78;;;;;;
 Pilz PSEN cs3.1p safety switch RFID IP6K9K;PILZ.541060;Pilz GmbH & Co. KG;541060;;;1;pce;Interrupteur de sécurité;;;PSEN cs3.1p;Capteurs, interrupteurs et boutons-poussoirs;;;;;;;;;;;4046548066999;;
 Pilz PSEN cs3.1p / PSEN cs3.1 safety switch RFID IP6K9K;PILZ.541010;Pilz GmbH & Co. KG;541010;;;1;pce;Interrupteur de sécurité;;;PSEN cs3.1p / PSEN cs3.1;Capteurs, interrupteurs et boutons-poussoirs;;;;;;;;;;;4046548067217;;
 Pilz PSEN cs3.1 M12/8-0,15m safety switch RFID IP6K9K;PILZ.541009;Pilz GmbH & Co. KG;541009;;;1;pce;Interrupteur de sécurité;;;PSEN cs3.1 M12/8-0,15m;Capteurs, interrupteurs et boutons-poussoirs;;;;;;;;;;;4046548065688;;
@@ -129845,12 +129925,35 @@ MEAN WELL TDR-480-24 Industrie-DIN rails-Power supply 3-phase 340-550V AC on 24V
 MEAN WELL TDR-960-24 Industrie-DIN rails-Power supply 3-phase 340-550V AC on 24V DC 40A 960W;MW.TDR-960-24;MEAN WELL;TDR-960-24;;MEAN WELL;1;pce;Bloc d'alimentation;3-phase;;TDR-960-24;Sources de tension et générateurs;24V DC;40A;;;110;125,2;150;;;;;;
 MEAN WELL DUPS20 DC UPS-module DIN rail 24V DC 20A;MW.DUPS20;MEAN WELL;DUPS20;;MEAN WELL;1;pce;Alimentation secourue DC;24V DC UPS;;DUPS20;Sources de tension et générateurs;24V DC;20A;;;40;125,2;113,5;;;;;;
 MEAN WELL DUPS40 DC UPS-module DIN rail 24V DC 40A;MW.DUPS40;MEAN WELL;DUPS40;;MEAN WELL;1;pce;Alimentation secourue DC;24V DC UPS;;DUPS40;Sources de tension et générateurs;24V DC;40A;;;63;125,2;113,5;;;;;;
+MEAN WELL HDR-100-24 DIN rails-Power supply 1-phase 24V DC 3,83A 92W;MW.HDR-100-24;MEAN WELL;HDR-100-24;;;1;pce;Bloc d'alimentation;;;HDR-100-24;Sources de tension et générateurs;24V DC;3,83A;;;70;90;54.5;;;;;;
+MEAN WELL WDR-60-24 DIN rails-Power supply wide-range 180-550V AC 24V DC 2,5A 60W;MW.WDR-60-24;MEAN WELL;WDR-60-24;;;1;pce;Bloc d'alimentation;;;WDR-60-24;Sources de tension et générateurs;24V DC;2,5A;;;32;125.2;102;;;;;;
+MEAN WELL WDR-120-24 DIN rails-Power supply wide-range 180-550V AC 24V DC 5A 120W;MW.WDR-120-24;MEAN WELL;WDR-120-24;;;1;pce;Bloc d'alimentation;;;WDR-120-24;Sources de tension et générateurs;24V DC;5A;;;40;125.2;113.5;;;;;;
+MEAN WELL XDR-120-24 DIN rails-Power supply 1-phase 24V DC 5A 120W;MW.XDR-120-24;MEAN WELL;XDR-120-24;;;1;pce;Bloc d'alimentation;;;XDR-120-24;Sources de tension et générateurs;24V DC;5A;;;30;125.2;116;;;;;;
+MEAN WELL XDR-240-24 DIN rails-Power supply 1-phase 24V DC 10A 240W;MW.XDR-240-24;MEAN WELL;XDR-240-24;;;1;pce;Bloc d'alimentation;;;XDR-240-24;Sources de tension et générateurs;24V DC;10A;;;40;125.2;116;;;;;;
+MEAN WELL XDR-480-24 DIN rails-Power supply 1-phase 24V DC 20A 480W;MW.XDR-480-24;MEAN WELL;XDR-480-24;;;1;pce;Bloc d'alimentation;;;XDR-480-24;Sources de tension et générateurs;24V DC;20A;;;48;125.2;125;;;;;;
+MEAN WELL XDR-480-36 DIN rails-Power supply 1-phase 36V DC 13,3A 480W;MW.XDR-480-36;MEAN WELL;XDR-480-36;;;1;pce;Bloc d'alimentation;;;XDR-480-36;Sources de tension et générateurs;36V DC;13,3A;;;48;125.2;125;;;;;;
+MEAN WELL XTR-240-24 DIN rails-Power supply 3-phase 24V DC 10A 240W;MW.XTR-240-24;MEAN WELL;XTR-240-24;;;1;pce;Bloc d'alimentation;;;XTR-240-24;Sources de tension et générateurs;24V DC;10A;;;48;125.2;125;;;;;;
+MEAN WELL XTR-480-24 DIN rails-Power supply 3-phase 24V DC 20A 480W;MW.XTR-480-24;MEAN WELL;XTR-480-24;;;1;pce;Bloc d'alimentation;;;XTR-480-24;Sources de tension et générateurs;24V DC;20A;;;63;125.2;125;;;;;;
+MEAN WELL LRS-150-24 Installation-Power supply 1-phase 24V DC 6,5A 156W;MW.LRS-150-24;MEAN WELL;LRS-150-24;;;1;pce;Bloc d'alimentation;;;LRS-150-24;Sources de tension et générateurs;24V DC;6,5A;;;97;159;30;;;;;;
+MEAN WELL NSP-750-12 Installation-Power supply 1-phase 12V DC 62,5A 750W;MW.NSP-750-12;MEAN WELL;NSP-750-12;;;1;pce;Bloc d'alimentation;;;NSP-750-12;Sources de tension et générateurs;12V DC;62,5A;;;105;199;41;;;;;;
+MEAN WELL RSP-2400-24 Installation-Power supply 1-phase 24V DC 100A 2400W;MW.RSP-2400-24;MEAN WELL;RSP-2400-24;;;1;pce;Bloc d'alimentation;;;RSP-2400-24;Sources de tension et générateurs;24V DC;100A;;;177.8;278;63.5;;;;;;
+MEAN WELL RST-5000-48 Installation-Power supply 3-phase 48V DC 105A 5040W;MW.RST-5000-48;MEAN WELL;RST-5000-48;;;1;pce;Bloc d'alimentation;;;RST-5000-48;Sources de tension et générateurs;48V DC;105A;;;211;460;83.5;;;;;;
 Murrelektronik Emparro 5-100-240/24 Power supply 1-phase 24V DC 5A 120W;MURR.85440;Murrelektronik;85440;;;1;pce;Bloc d'alimentation;;;Emparro 5-100-240/24;Sources de tension et générateurs;24V DC;5A;;;50;123;138;;;;4048879402903;;
 Murrelektronik Emparro 10-100-240/24 Power supply 1-phase 24V DC 10A 240W;MURR.85441;Murrelektronik;85441;;;1;pce;Bloc d'alimentation;;;Emparro 10-100-240/24;Sources de tension et générateurs;24V DC;10A;;;65;123;138;;;;4048879381499;;
 Murrelektronik Emparro 20-100-240/24 Power supply 1-phase 24V DC 20A 480W;MURR.85442;Murrelektronik;85442;;;1;pce;Bloc d'alimentation;;;Emparro 20-100-240/24;Sources de tension et générateurs;24V DC;20A;;;85;123;138;;;;4048879402910;;
 Murrelektronik Emparro 3-phase 24V DC 10A 240W Power supply;MURR.85691;Murrelektronik;85691;;;1;pce;Bloc d'alimentation;;;Emparro 3AC 24V/10A;Sources de tension et générateurs;24V DC;10A;;;65;143;143;;;;4048879538558;;
 Murrelektronik Emparro 3-phase 24V DC 20A 480W Power supply;MURR.85692;Murrelektronik;85692;;;1;pce;Bloc d'alimentation;;;Emparro 3AC 24V/20A;Sources de tension et générateurs;24V DC;20A;;;65;143;167;;;;4048879538633;;
 Murrelektronik Emparro 3-phase 24V DC 40A 960W Power supply;MURR.85693;Murrelektronik;85693;;;1;pce;Bloc d'alimentation;;;Emparro 3AC 24V/40A;Sources de tension et générateurs;24V DC;40A;;;109;138;182;;;;4048879538657;;
+Omron S8VK-G06012 DIN rails-Power supply 1-phase 12V DC 4,5A 60W;OMRON.S8VK-G06012;Omron;S8VK-G06012;;;1;pce;Bloc d'alimentation;;;S8VK-G06012;Sources de tension et générateurs;12V DC;4,5A;;;32;90;110;;;;;;60 W
+Omron S8VK-C12024 DIN rails-Power supply 1-phase 24V DC 5A 120W;OMRON.S8VK-C12024;Omron;S8VK-C12024;;;1;pce;Bloc d'alimentation;;;S8VK-C12024;Sources de tension et générateurs;24V DC;5A;;;40;125;113;;;;;;120 W
+Omron S8VK-G06024 DIN rails-Power supply 1-phase 24V DC 2,5A 60W;OMRON.S8VK-G06024;Omron;S8VK-G06024;;;1;pce;Bloc d'alimentation;;;S8VK-G06024;Sources de tension et générateurs;24V DC;2,5A;;;32;90;110;;;;;;60 W
+Omron S8VK-G12024 DIN rails-Power supply 1-phase 24V DC 5A 120W;OMRON.S8VK-G12024;Omron;S8VK-G12024;;;1;pce;Bloc d'alimentation;;;S8VK-G12024;Sources de tension et générateurs;24V DC;5A;;;40;125;113;;;;;;120 W
+Omron S8VK-G48024 DIN rails-Power supply 1-phase 24V DC 20A 480W;OMRON.S8VK-G48024;Omron;S8VK-G48024;;;1;pce;Bloc d'alimentation;;;S8VK-G48024;Sources de tension et générateurs;24V DC;20A;;;95;125;140;;;;;;480 W
+Omron S8VK-G24024 DIN rails-Power supply 1-phase 24V DC 10A 240W;OMRON.S8VK-G24024;Omron;S8VK-G24024;;;1;pce;Bloc d'alimentation;;;S8VK-G24024;Sources de tension et générateurs;24V DC;10A;;;60;125;140;;;;;;240 W
+Omron S8VK-T12024 DIN rails-Power supply 3-phase 24V DC 5A 120W;OMRON.S8VK-T12024;Omron;S8VK-T12024;;;1;pce;Bloc d'alimentation;;;S8VK-T12024;Sources de tension et générateurs;24V DC;5A;;;40;125;113;;;;;;120 W
+Omron S8VK-T48024 DIN rails-Power supply 3-phase 24V DC 20A 480W;OMRON.S8VK-T48024;Omron;S8VK-T48024;;;1;pce;Bloc d'alimentation;;;S8VK-T48024;Sources de tension et générateurs;24V DC;20A;;;95;125;140;;;;;;480 W
+Omron S8VK-T24024 DIN rails-Power supply 3-phase 24V DC 10A 240W;OMRON.S8VK-T24024;Omron;S8VK-T24024;;;1;pce;Bloc d'alimentation;;;S8VK-T24024;Sources de tension et générateurs;24V DC;10A;;;60;125;140;;;;;;240 W
+Omron S8VK-T96024 DIN rails-Power supply 3-phase 24V DC 40A 960W;OMRON.S8VK-T96024;Omron;S8VK-T96024;;;1;pce;Bloc d'alimentation;;;S8VK-T96024;Sources de tension et générateurs;24V DC;40A;;;135;125;170;;;;;;960 W
 Phoenix Contact QUINT4-PS/1AC/24DC/2.5/SC Power supply 1-phase 24V DC 2,5A 60W;PXC.2904598;Phoenix Contact;2904598;;;1;pce;Bloc d'alimentation;;;QUINT4-PS/1AC/24DC/2.5/SC;Sources de tension et générateurs;24V DC;2,5A;;;32;99;90;;;;4055626156040;;
 Phoenix Contact QUINT4-PS/1AC/24DC/5 Power supply 1-phase 24V DC 5A 120W;PXC.2904600;Phoenix Contact;2904600;;;1;pce;Bloc d'alimentation;;;QUINT4-PS/1AC/24DC/5;Sources de tension et générateurs;24V DC;5A;;;36;130;125;;;;4046356985321;;
 Phoenix Contact QUINT4-PS/1AC/24DC/10 Power supply 1-phase 24V DC 10A 240W;PXC.2904601;Phoenix Contact;2904601;;;1;pce;Bloc d'alimentation;;;QUINT4-PS/1AC/24DC/10;Sources de tension et générateurs;24V DC;10A;;;50;130;125;;;;4046356985338;;
@@ -130962,6 +131065,8 @@ Moxa EDS-2008-EL Unmanaged Industrial Ethernet Switch 8x RJ45;MOXA.EDS-2008-EL;M
 Moxa EDS-G2005-EL Unmanaged Gigabit Switch 5x RJ45 metal;MOXA.EDS-G2005-EL;Moxa;EDS-G2005-EL;;;1;pce;Switch Ethernet;;;EDS-G2005-EL;Automates;24V DC;;;;18;81;65;;;;;;
 Moxa EDS-G2008-EL Unmanaged Gigabit Switch 8x RJ45 metal;MOXA.EDS-G2008-EL;Moxa;EDS-G2008-EL;;;1;pce;Switch Ethernet;;;EDS-G2008-EL;Automates;24V DC;;;;36;81;65;;;;;;
 Moxa EDS-208A Unmanaged Industrial Ethernet Switch 8x RJ45 Aluminium;MOXA.EDS-208A;Moxa;EDS-208A;;;1;pce;Switch Ethernet;;;EDS-208A;Automates;24V DC;;;;50;115;70;;;;;;
+Moxa ioLogik E1212 Ethernet Remote I/O 8DI 8DIO 2-Port-Switch;MOXA.E1212;Moxa;E1212;;;1;pce;E/S déportées;;;ioLogik E1212;Automates;12-36V DC;;;;27,8;124;84;;;;;;
+Moxa IMC-21GA Medienkonverter Gigabit-Ethernet on fibre optic;MOXA.IMC-21GA;Moxa;IMC-21GA;;;1;pce;Convertisseur de média;;;IMC-21GA;Automates;12-48V DC;;;;30;125;79;;;;;;
 Omron CJ1W-ID232 digital input module, 32x 24V DC, MIL-connector;OMRON.177394;Omron;177394;;Omron;1;pce;Module d'entrées automate;;;CJ1W-ID232;Automates;24V DC;;;;20;90;83,6;;;;4547648050319;;
 Omron CJ1W-AD041-V1 analog input module, 4 AI, 1-5V / 4-20mA;OMRON.CJ1W-AD041-V1;Omron;CJ1W-AD041-V1;;;1;pce;Module analogique automate;;;CJ1W-AD041-V1;Automates;;;;;31;;;;;;;;
 Omron CJ1W-AD04U analog input module, 4 AI, universal;OMRON.CJ1W-AD04U;Omron;CJ1W-AD04U;;;1;pce;Module analogique automate;;;CJ1W-AD04U;Automates;;;;;31;;;;;;;;
@@ -130985,6 +131090,65 @@ Omron CJ2M-CPU31 CPU, 2560 I/O, 5k Steps;OMRON.CJ2M-CPU31;Omron;CJ2M-CPU31;;;1;p
 Omron CJ2M-CPU32 CPU, 2560 I/O, 10k Steps;OMRON.CJ2M-CPU32;Omron;CJ2M-CPU32;;;1;pce;CPU automate;;;CJ2M-CPU32;Automates;;;;;62;90;84,5;;;;;;
 Omron CJ2M-CPU33 CPU, 2560 I/O, 20k Steps;OMRON.CJ2M-CPU33;Omron;CJ2M-CPU33;;;1;pce;CPU automate;;;CJ2M-CPU33;Automates;;;;;62;90;84,5;;;;;;
 Omron CJ2M-MD212 Pulse I/O module, 10 DI / 6 DO, PNP, MIL-connector;OMRON.CJ2M-MD212;Omron;CJ2M-MD212;;;1;pce;Module d'E/S automate;;;CJ2M-MD212;Automates;;;;;20;90;83,8;;;;;;
+Omron CP1L-EL20DR-D Kompakt-SPS with Ethernet 12DI 8DO relay 24V DC;OMRON.CP1L-EL20DR-D;Omron;CP1L-EL20DR-D;;;1;pce;CPU automate;;;CP1L-EL20DR-D;Automates;24V DC;;;;130;90;85;;;;4548583106604;;
+Omron CP1L-EL20DT1-D Kompakt-SPS with Ethernet 12DI 8DO PNP 24V DC;OMRON.CP1L-EL20DT1-D;Omron;CP1L-EL20DT1-D;;;1;pce;CPU automate;;;CP1L-EL20DT1-D;Automates;24V DC;;;;130;90;85;;;;4548583106628;;
+Omron CP1L-EM30DR-D Kompakt-SPS with Ethernet 18DI 12DO relay 24V DC;OMRON.CP1L-EM30DR-D;Omron;CP1L-EM30DR-D;;;1;pce;CPU automate;;;CP1L-EM30DR-D;Automates;24V DC;;;;130;90;85;;;;4548583106635;;
+Omron CP1L-EM30DT1-D Kompakt-SPS with Ethernet 18DI 12DO PNP 24V DC;OMRON.CP1L-EM30DT1-D;Omron;CP1L-EM30DT1-D;;;1;pce;CPU automate;;;CP1L-EM30DT1-D;Automates;24V DC;;;;130;90;85;;;;4548583106659;;
+Omron CP1L-EM40DR-D Kompakt-SPS with Ethernet 24DI 16DO relay 24V DC;OMRON.CP1L-EM40DR-D;Omron;CP1L-EM40DR-D;;;1;pce;CPU automate;;;CP1L-EM40DR-D;Automates;24V DC;;;;150;90;85;;;;4548583106666;;
+Omron CP1L-EM40DT1-D Kompakt-SPS with Ethernet 24DI 16DO PNP 24V DC;OMRON.CP1L-EM40DT1-D;Omron;CP1L-EM40DT1-D;;;1;pce;CPU automate;;;CP1L-EM40DT1-D;Automates;24V DC;;;;150;90;85;;;;4548583106680;;
+Omron CP2E-N20DR-D Kompakt-SPS with Ethernet 12DI 8DO relay 24V DC;OMRON.CP2E-N20DR-D;Omron;CP2E-N20DR-D;;;1;pce;CPU automate;;;CP2E-N20DR-D;Automates;24V DC;;;;86;90;80;;;;;;
+Omron CP2E-N14DR-D Kompakt-SPS with Ethernet 8DI 6DO relay 24V DC;OMRON.CP2E-N14DR-D;Omron;CP2E-N14DR-D;;;1;pce;CPU automate;;;CP2E-N14DR-D;Automates;24V DC;;;;86;90;80;;;;;;
+Omron CP2E-N30DR-D Kompakt-SPS with Ethernet 18DI 12DO relay 24V DC;OMRON.CP2E-N30DR-D;Omron;CP2E-N30DR-D;;;1;pce;CPU automate;;;CP2E-N30DR-D;Automates;24V DC;;;;130;90;80;;;;;;
+Omron CP2E-N40DR-D Kompakt-SPS with Ethernet 24DI 16DO relay 24V DC;OMRON.CP2E-N40DR-D;Omron;CP2E-N40DR-D;;;1;pce;CPU automate;;;CP2E-N40DR-D;Automates;24V DC;;;;150;90;80;;;;;;
+Omron CP1W-16ER expansion module 16DO relay;OMRON.CP1W-16ER;Omron;CP1W-16ER;;;1;pce;Extension automate;;;CP1W-16ER;Automates;;2A;;;86;90;50;;;;4547648359832;;
+Omron CP1W-16ET1 expansion module 16DO PNP;OMRON.CP1W-16ET1;Omron;CP1W-16ET1;;;1;pce;Extension automate;;;CP1W-16ET1;Automates;;0,3A;;;86;90;50;;;;4547648573085;;
+Omron CP1W-20EDR1 expansion module 12DI 24V DC 8DO relay;OMRON.CP1W-20EDR1;Omron;CP1W-20EDR1;;;1;pce;Extension automate;;;CP1W-20EDR1;Automates;24V DC;2A;;;86;90;50;;;;4547648359849;;
+Omron CP1W-20EDT1 expansion module 12DI 24V DC 8DO PNP;OMRON.CP1W-20EDT1;Omron;CP1W-20EDT1;;;1;pce;Extension automate;;;CP1W-20EDT1;Automates;24V DC;0,3A;;;86;90;50;;;;;;
+Omron CP1W-32ER expansion module 32DO relay;OMRON.CP1W-32ER;Omron;CP1W-32ER;;;1;pce;Extension automate;;;CP1W-32ER;Automates;;2A;;;150;90;50;;;;;;
+Omron CP1W-40EDR expansion module 24DI 24V DC 16DO relay;OMRON.CP1W-40EDR;Omron;CP1W-40EDR;;;1;pce;Extension automate;;;CP1W-40EDR;Automates;24V DC;2A;;;150;90;50;;;;4547648359856;;
+Omron CP1W-8ED expansion module 8DI 24V DC;OMRON.CP1W-8ED;Omron;CP1W-8ED;;;1;pce;Extension automate;;;CP1W-8ED;Automates;24V DC;;;;66;90;50;;;;4547648510950;;
+Omron CP1W-8ER expansion module 8DO relay;OMRON.CP1W-8ER;Omron;CP1W-8ER;;;1;pce;Extension automate;;;CP1W-8ER;Automates;;2A;;;66;90;50;;;;;;
+Omron CP1W-32ET1 expansion module 32DO PNP;OMRON.CP1W-32ET1;Omron;CP1W-32ET1;;;1;pce;Extension automate;;;CP1W-32ET1;Automates;;0,3A;;;150;90;50;;;;;;
+Omron CP1W-8ET1 expansion module 8DO PNP;OMRON.CP1W-8ET1;Omron;CP1W-8ET1;;;1;pce;Extension automate;;;CP1W-8ET1;Automates;;0,3A;;;66;;50;;;;;;
+Omron CP1W-AD042 Analoges expansion module 4AI;OMRON.CP1W-AD042;Omron;CP1W-AD042;;;1;pce;Module analogique automate;;;CP1W-AD042;Automates;;;;;86;90;50;;;;;;
+Omron CP1W-MAD11 Analoges expansion module 2AI 1AQ;OMRON.CP1W-MAD11;Omron;CP1W-MAD11;;;1;pce;Module analogique automate;;;CP1W-MAD11;Automates;;;;;86;90;50;;;;;;
+Omron CJ1W-CORT21 CAN-Interface module frei programmable;OMRON.CJ1W-CORT21;Omron;CJ1W-CORT21;;;1;pce;Module de communication API;;;CJ1W-CORT21;Automates;;;;;31;90;78,7;;;;;;
+Omron NX102-9000 Maschinensteuerung EtherCAT EtherNet/IP 4 PTP-Achsen;OMRON.NX102-9000;Omron;NX102-9000;;;1;pce;CPU automate;;;NX102-9000;Automates;24V DC;;;;66;100;100;;;;;;
+Omron NX1P2-1040DT1 Maschinensteuerung EtherCAT EtherNet/IP 24DI 16DO PNP;OMRON.NX1P2-1040DT1;Omron;NX1P2-1040DT1;;;1;pce;CPU automate;;;NX1P2-1040DT1;Automates;24V DC;;;;;100;71;;;;;;
+Omron NX1P2-9024DT1 Maschinensteuerung EtherCAT EtherNet/IP 14DI 10DO PNP;OMRON.NX1P2-9024DT1;Omron;NX1P2-9024DT1;;;1;pce;CPU automate;;;NX1P2-9024DT1;Automates;24V DC;;;;;100;71;;;;;;
+Omron NX1P2-9B24DT1 Maschinensteuerung EtherCAT EtherNet/IP 14DI 10DO PNP;OMRON.NX1P2-9B24DT1;Omron;NX1P2-9B24DT1;;;1;pce;CPU automate;;;NX1P2-9B24DT1;Automates;24V DC;;;;130;100;71;;;;;;
+Omron NX1P2-9B40DT1 Maschinensteuerung EtherCAT EtherNet/IP 24DI 16DO PNP;OMRON.NX1P2-9B40DT1;Omron;NX1P2-9B40DT1;;;1;pce;CPU automate;;;NX1P2-9B40DT1;Automates;24V DC;;;;154;100;71;;;;;;
+Omron NX-ECC203 EtherCAT coupler for NX-I/O 2 Ports;OMRON.NX-ECC203;Omron;NX-ECC203;;;1;pce;Module de communication API;;;NX-ECC203;Automates;24V DC;;;;46;100;80;;;;;;
+Omron NX-EIC202 EtherNet/IP-Koppler for NX-I/O 2 Ports;OMRON.NX-EIC202;Omron;NX-EIC202;;;1;pce;Module de communication API;;;NX-EIC202;Automates;24V DC;;;;46;100;80;;;;;;
+Omron NX-SL3300 Sicherheits-CPU;OMRON.NX-SL3300;Omron;NX-SL3300;;;1;pce;Automate de sécurité;;;NX-SL3300;Automates;;;;;30;100;71;;;;4548583377042;;
+Omron NX-SID800 Sicherheits-Input module 8DI PNP 24V DC;OMRON.NX-SID800;Omron;NX-SID800;;;1;pce;Module d'entrées automate;;;NX-SID800;Automates;24V DC;;;;12;104,5;80,1;;;;4548583377080;;
+Omron NX-SOD400 Sicherheits-Output module 4DO PNP 24V DC 0,5A;OMRON.NX-SOD400;Omron;NX-SOD400;;;1;pce;Module de sorties automate;;;NX-SOD400;Automates;24V DC;0,5A;;;12;104,5;80,1;;;;4548583377066;;
+Omron NX-AD2204 analog input module, 2 AI, 4-20mA, differential;OMRON.NX-AD2204;Omron;NX-AD2204;;;1;pce;Module analogique automate;;;NX-AD2204;Automates;;;;;12;;;;;;4548583353336;;
+Omron NX-AD2604 analog input module, 2 AI, ±10V, differential;OMRON.NX-AD2604;Omron;NX-AD2604;;;1;pce;Module analogique automate;;;NX-AD2604;Automates;;;;;12;;;;;;4548583353244;;
+Omron NX-AD3204 analog input module, 4 AI, 4-20mA, differential;OMRON.NX-AD3204;Omron;NX-AD3204;;;1;pce;Module analogique automate;;;NX-AD3204;Automates;;;;;12;;;;;;4548583353367;;
+Omron NX-AD3604 analog input module, 4 AI, ±10V, differential;OMRON.NX-AD3604;Omron;NX-AD3604;;;1;pce;Module analogique automate;;;NX-AD3604;Automates;;;;;12;;;;;;4548583353275;;
+Omron NX-AD4203 analog input module, 8 AI, 4-20mA, single-ended;OMRON.NX-AD4203;Omron;NX-AD4203;;;1;pce;Module analogique automate;;;NX-AD4203;Automates;;;;;12;;;;;;4548583353381;;
+Omron NX-AD4204 analog input module, 8 AI, 4-20mA, differential;OMRON.NX-AD4204;Omron;NX-AD4204;;;1;pce;Module analogique automate;;;NX-AD4204;Automates;;;;;12;;;;;;4548583353398;;
+Omron NX-AD4604 analog input module, 8 AI, ±10V;OMRON.NX-AD4604;Omron;NX-AD4604;;;1;pce;Module analogique automate;;;NX-AD4604;Automates;;;;;12;;;;;;4548583353305;;
+Omron NX-DA2203 analog output module, 2 AO, 4-20mA;OMRON.NX-DA2203;Omron;NX-DA2203;;;1;pce;Module analogique automate;;;NX-DA2203;Automates;;;;;12;;;;;;4548583353459;;
+Omron NX-DA2603 analog output module, 2 AO, ±10V;OMRON.NX-DA2603;Omron;NX-DA2603;;;1;pce;Module analogique automate;;;NX-DA2603;Automates;;;;;12;;;;;;4548583353411;;
+Omron NX-DA3203 analog output module, 4 AO, 4-20mA;OMRON.NX-DA3203;Omron;NX-DA3203;;;1;pce;Module analogique automate;;;NX-DA3203;Automates;;;;;12;;;;;;4548583353473;;
+Omron NX-DA3603 analog output module, 4 AO, ±10V;OMRON.NX-DA3603;Omron;NX-DA3603;;;1;pce;Module analogique automate;;;NX-DA3603;Automates;;;;;12;;;;;;4548583353435;;
+Omron NX-EC0222 Encoder-Input module (inkremental), 2 channels, PNP, 500 kHz, 24V DC;OMRON.NX-EC0222;Omron;NX-EC0222;;;1;pce;Module automate;;;NX-EC0222;Automates;24V DC;;;;12;;;;;;4548583353626;;
+Omron NX-ID4442 digital input module, 8 DI, PNP, 24V DC, Push-In-terminals;OMRON.NX-ID4442;Omron;NX-ID4442;;;1;pce;Module d'entrées automate;;;NX-ID4442;Automates;24V DC;;;;12;;;;;;4548583353039;;
+Omron NX-ID5442 digital input module, 16 DI, PNP, 24V DC, Push-In-terminals;OMRON.NX-ID5442;Omron;NX-ID5442;;;1;pce;Module d'entrées automate;;;NX-ID5442;Automates;24V DC;;;;12;;;;;;4548583353053;;
+Omron NX-ID6142-5 digital input module, 32 DI, NPN/PNP, 24V DC, MIL-connector;OMRON.NX-ID6142-5;Omron;NX-ID6142-5;;;1;pce;Module d'entrées automate;;;NX-ID6142-5;Automates;24V DC;;;;30;;;;;;;;
+Omron NX-ID6142-6 digital input module, 32 DI, NPN/PNP, 24V DC, Fujitsu-connector;OMRON.NX-ID6142-6;Omron;NX-ID6142-6;;;1;pce;Module d'entrées automate;;;NX-ID6142-6;Automates;24V DC;;;;30;;;;;;;;
+Omron NX-ILM400 IO-Link Master, 4 channels;OMRON.NX-ILM400;Omron;NX-ILM400;;;1;pce;Module automate;;;NX-ILM400;Automates;;;;;12;;;;;;;;
+Omron NX-OD4256 digital output module, 8 DO, PNP, 24V DC, 0,5A, Push-In-terminals;OMRON.NX-OD4256;Omron;NX-OD4256;;;1;pce;Module de sorties automate;;;NX-OD4256;Automates;24V DC;;;;12;;;;;;4548583353145;;
+Omron NX-OD5256 digital output module, 16 DO, PNP, 24V DC, 0,5A, Push-In-terminals;OMRON.NX-OD5256;Omron;NX-OD5256;;;1;pce;Module de sorties automate;;;NX-OD5256;Automates;24V DC;;;;12;;;;;;4548583353169;;
+Omron NX-OD6256-5 digital output module, 32 DO, PNP, 24V DC, 0,5A, MIL-connector;OMRON.NX-OD6256-5;Omron;NX-OD6256-5;;;1;pce;Module de sorties automate;;;NX-OD6256-5;Automates;24V DC;;;;30;;;;;;;;
+Omron NX-PD1000 Feed module, NX-Bus;OMRON.NX-PD1000;Omron;NX-PD1000;;;1;pce;Module d'alimentation automate;;;NX-PD1000;Automates;;;;;12;;;;;;4548583353671;;
+Omron NX-PF0730 Feed module, E/A, 10A;OMRON.NX-PF0730;Omron;NX-PF0730;;;1;pce;Module d'alimentation automate;;;NX-PF0730;Automates;;;;;12;;;;;;;;
+Omron NX-RS1201 Wägezellen-Input module, 1 Channel;OMRON.NX-RS1201;Omron;NX-RS1201;;;1;pce;Module analogique automate;;;NX-RS1201;Automates;;;;;12;;;;;;;;
+Omron NX-TS2101 temperature input module, 2 channels, thermocouple;OMRON.NX-TS2101;Omron;NX-TS2101;;;1;pce;Module analogique automate;;;NX-TS2101;Automates;;;;;12;;;;;;;;
+Omron NX-TS2201 temperature input module, 2 channels, RTD temperature probe;OMRON.NX-TS2201;Omron;NX-TS2201;;;1;pce;Module analogique automate;;;NX-TS2201;Automates;;;;;12;;;;;;4548583353558;;
+Omron NX-TS3201 temperature input module, 4 channels, RTD temperature probe;OMRON.NX-TS3201;Omron;NX-TS3201;;;1;pce;Module analogique automate;;;NX-TS3201;Automates;;;;;24;;;;;;4548583353589;;
 Panasonic FP0H C32ET Kompakt-SPS 16 DI / 16 DO Transistor Ethernet;PAN.AFP0HC32ET;Panasonic;AFP0HC32ET;;;1;pce;Automate programmable;64k Steps;;FP0H C32ET;Automates;24 V DC;;;;;;;;;;;;
 Panasonic FP0H C32P Kompakt-SPS 16 DI / 16 DO Transistor PNP Dual Ethernet;PAN.AFP0HC32P;Panasonic;AFP0HC32P;;;1;pce;Automate programmable;64k Steps;;FP0H C32P;Automates;24 V DC;;;;;;;;;;;;
 Panasonic FP0H C32T Kompakt-SPS 16 DI / 16 DO Transistor NPN Dual Ethernet;PAN.AFP0HC32T;Panasonic;AFP0HC32T;;;1;pce;Automate programmable;64k Steps;;FP0H C32T;Automates;24 V DC;;;;;;;;;;;;
@@ -135259,6 +135423,9 @@ Schneider Electric HMIEMSEVU32KBTA – EcoStruxure Machine SCADA Expert, Buildt;
 Schneider Electric HMIPEXCZLSRAZZ – EcoStruxure Operator Terminal Expert Bui;SE.HMIPEXCZLSRAZZ;Schneider Electric;HMIPEXCZLSRAZZ;;;1;pce;Automate / Commande / IHM;;;HMIPEXCZLSRAZZ;Automates;;;;;;;;;;;3606482237087;;
 Siemens SIMATIC AS-i IP67 K60, 2 A, M12;SIE.3RK1400-1DQ03-0AA3;Siemens;3RK1400-1DQ03-0AA3;;;1;pce;Module d'E/S TOR AS-i;;;K60 4E/4A;Automates;;2 A;;;60;;;;;;4011209406063;;
 Siemens SIMATIC AS-i IP67 K45, 200 mA, M12;SIE.3RK1200-0CQ20-0AA3;Siemens;3RK1200-0CQ20-0AA3;;;1;pce;Module d'entrées AS-i;;;K45 4E;Automates;;200 mA;;;45;;;;;;4011209448780;;
+Siemens LOGO! 24C logic module Display 8DI 4DO Transistor;SIE.6ED1052-1CC01-0BA6;Siemens;6ED1052-1CC01-0BA6;;;1;pce;Micro-automate;;;LOGO! 24C;Automates;24V DC;;;;72;90;55;;;;6940408100978;;
+Siemens LOGO! DM16 24R expansion module 8DI 8DO relay;SIE.6ED1055-1NB10-0BA0;Siemens;6ED1055-1NB10-0BA0;;;1;pce;Extension automate;;;LOGO! DM16 24R;Automates;24V DC;;;;72;90;53;;;;4025515071372;;
+Siemens LOGO! TD Textdisplay 4-zeilig for 0BA6 and 0BA7;SIE.6ED1055-4MH00-0BA0;Siemens;6ED1055-4MH00-0BA0;;;1;pce;Afficheur de texte;;;LOGO! TD;Automates;;;;;128.2;86;38.7;;;;6940408100084;;
 Siemens LOGO! 8 12/24RCE logic module Display 8DI 4DO relay Ethernet;SIE.6ED1052-1MD08-0BA2;Siemens;6ED1052-1MD08-0BA2;;;1;pce;Micro-automate;;;LOGO! 12/24RCE;Automates;12/24V DC;;;;71.5;90;60;;;;4034106034474;;
 Siemens LOGO! 8 230RCE logic module Display 8DI 4DO relay Ethernet;SIE.6ED1052-1FB08-0BA2;Siemens;6ED1052-1FB08-0BA2;;;1;pce;Micro-automate;;;LOGO! 230RCE;Automates;230V AC;;;;71.5;90;60;;;;4034106034436;;
 Siemens LOGO! DM8 12/24R expansion module 4DI 4DO relay;SIE.6ED1055-1MB00-0BA2;Siemens;6ED1055-1MB00-0BA2;;;1;pce;Extension automate;;;LOGO! DM8 12/24R;Automates;12/24V DC;;;;35.5;90;58;;;;4034106029456;;
@@ -135271,6 +135438,7 @@ Siemens 6GK5108-0BA00-2AC2, SCALANCE XC108,  unmanaged switch;SIE.6GK51080BA002A
 Siemens 6GK7277-1AA10-0AA0, SCALANCE CSM 1277,  unmanaged switch;SIE.6GK72771AA100AA0;Siemens;6GK72771AA100AA0;;;1;pce;Switch Ethernet;;;6GK72771AA100AA0;Automates;;;;;;;;;;;4019169854399;;
 Siemens 6GK7342-5DA03-0XE0, Kommunikationsprozessor CP 342-5,  connection SIMATIC S7-300 an PROFIBUS DP;SIE.6GK73425DA030XE0;Siemens;6GK73425DA030XE0;;;1;pce;Switch Ethernet;;;6GK73425DA030XE0;Automates;;;;;;;;;;;4019169190886;;
 Siemens 6GK7343-2AH01-0XA0, CP 343-2 Kommunikationsprozessor zum connection von S7-300 and ET 200M an AS-i;SIE.6GK73432AH010XA0;Siemens;6GK73432AH010XA0;;;1;pce;Switch Ethernet;;;6GK73432AH010XA0;Automates;;;;;;;;;;;4019169853293;;
+Siemens SCALANCE XB008 Unmanaged Industrial Ethernet Switch 8x RJ45;SIE.6GK5008-0BA00-1AB2;Siemens;6GK5008-0BA00-1AB2;;;1;pce;Switch Ethernet;;;SCALANCE XB008;Automates;24V DC;;;;45;100;87;;;;4019169246767;;
 Siemens SIMATIC ET 200SP IM 155-6 PN ST Interface module PROFINET;SIE.6ES7155-6AU01-0BN0;Siemens;6ES7155-6AU01-0BN0;;;1;pce;Module d'interface ET200SP;;;IM 155-6 PN ST;Automates;24V DC;;;;50;117;74;;;;4047623408147;;
 Siemens SIMATIC ET 200SP DI 8x24VDC ST digital input module;SIE.6ES7131-6BF01-0BA0;Siemens;6ES7131-6BF01-0BA0;;;1;pce;Module d'entrées ET200SP;;;DI 8x24VDC ST;Automates;24V DC;;;;15;73;58;;;;4047623408598;;
 Siemens SIMATIC ET 200SP DI 16x24VDC ST digital input module;SIE.6ES7131-6BH01-0BA0;Siemens;6ES7131-6BH01-0BA0;;;1;pce;Module d'entrées ET200SP;;;DI 16x24VDC ST;Automates;24V DC;;;;15;73;58;;;;4047623408550;;
@@ -135279,6 +135447,10 @@ Siemens SIMATIC ET 200SP DQ 16x24VDC/0,5A ST digital output module;SIE.6ES7132-6
 Siemens SIMATIC ET 200SP AI 4xI 2-/4-wire ST analog input module;SIE.6ES7134-6GD01-0BA1;Siemens;6ES7134-6GD01-0BA1;;;1;pce;Module analogique ET200SP;;;AI 4xI ST;Automates;24V DC;;;;15;73;58;;;;4047623409212;;
 Siemens SIMATIC ET 200SP BaseUnit BU15-P16+A0+2D Type A0 hell (neue Potenzialgruppe);SIE.6ES7193-6BP00-0DA0;Siemens;6ES7193-6BP00-0DA0;;;1;pce;BaseUnit ET200SP;;;BU15-P16+A0+2D;Automates;24V DC;;;;15;117;35;;;;4025515080855;;
 Siemens SIMATIC ET 200SP BaseUnit BU15-P16+A0+2B Type A0 dunkel (weitergeführt);SIE.6ES7193-6BP00-0BA0;Siemens;6ES7193-6BP00-0BA0;;;1;pce;BaseUnit ET200SP;;;BU15-P16+A0+2B;Automates;24V DC;;;;15;117;35;;;;4025515080848;;
+Siemens SIMATIC ET 200SP AI 4xI 2-/4-wire ST analog input module;SIE.6ES7134-6GD00-0BA1;Siemens;6ES7134-6GD00-0BA1;;;1;pce;Module analogique ET200SP;;;AI 4xI 2-/4-wire ST;Automates;24V DC;;;;15;73;58;;;;4025515080640;;
+Siemens SIMATIC ET 200SP F-DI 8x24VDC HF fehlersicheres digital input module;SIE.6ES7136-6BA00-0CA0;Siemens;6ES7136-6BA00-0CA0;;;1;pce;Module d'entrées ET200SP;;;F-DI 8x24VDC HF;Automates;24V DC;;;;15;73;58;;;;4025515082743;;
+Siemens SIMATIC ET 200SP TM Count 1x24V Counter module 3DI 2DQ;SIE.6ES7138-6AA00-0BA0;Siemens;6ES7138-6AA00-0BA0;;;1;pce;Module automate;;;TM Count 1x24V;Automates;24V DC;;;;15;73;58;;;;4047623402947;;
+Siemens SIMATIC ET 200SP CPU 1510SP F-1 PN fehlersicher;SIE.6ES7510-1SJ01-0AB0;Siemens;6ES7510-1SJ01-0AB0;;;1;pce;CPU automate;;;CPU 1510SP F-1 PN;Automates;24V DC;;;;100;117;75;;;;;;
 Siemens SIMATIC HMI KTP700 Basic color PN 7 inch Touch;SIE.6AV2123-2GB03-0AX0;Siemens;6AV2123-2GB03-0AX0;;;1;pce;Pupitre opérateur;Touch-Bedienung, PROFINET;;KTP700 Basic color PN;Automates;24V DC;;;;;;;;;;4034106029210;;
 Siemens 6ES7151-3AA23-0AB0, SIMATIC ET 200NO IM 151-3 PN ST;SIE.6ES71513AA230AB0;Siemens;6ES71513AA230AB0;;;1;pce;Module automate;;;6ES71513AA230AB0;Automates;;;;;;;;;;;4025515076339;;
 Siemens 6ES7153-1AA03-0XB0, SIMATIC ET 200M IM 153-1 DP ST for to zu 8 Peripheriemodule;SIE.6ES71531AA030XB0;Siemens;6ES71531AA030XB0;;;1;pce;Module automate;;;6ES71531AA030XB0;Automates;20,4...28,8 V DC;;;;;;;;;;4025515059134;;
@@ -135293,6 +135465,8 @@ Siemens 6ES7332-5HB01-0AB0, SIMATIC S7-300 SM 332,  AO 2x12 bit;SIE.6ES73325HB01
 Siemens 6ES7390-1AE80-0AA0, SIMATIC S7-300 profile rail 480 mm;SIE.6ES73901AE800AA0;Siemens;6ES73901AE800AA0;;;1;pce;Module automate;;;6ES73901AE800AA0;Automates;;;;;;;;;;;4025515061885;;
 Siemens 6ES7510-1DJ01-0AB0, SIMATIC ET 200SP CPU 1510SP-1 PN;SIE.6ES75101DJ010AB0;Siemens;6ES75101DJ010AB0;;;1;pce;Module automate;;;6ES75101DJ010AB0;Automates;;;;;;;;;;;4047623406044;;
 Siemens 6ES7511-1CK01-0AB0, SIMATIC S7-1500 CPU 1511C-1 PN 16DI/16DO/5AI/2AO;SIE.6ES75111CK010AB0;Siemens;6ES75111CK010AB0;;;1;pce;Module automate;;;6ES75111CK010AB0;Automates;19,2...28,8 V DC;;;;;;;;;;4047623409168;;
+Siemens SIMATIC S7 Memory Card 4 MB;SIE.6ES7954-8LC03-0AA0;Siemens;6ES7954-8LC03-0AA0;;;1;pce;Carte mémoire;;;6ES7954-8LC03-0AA0;Automates;;;;;24;32;2.1;;;;;;
+Siemens SIMATIC S7 Memory Card 12 MB;SIE.6ES7954-8LE03-0AA0;Siemens;6ES7954-8LE03-0AA0;;;1;pce;Carte mémoire;;;6ES7954-8LE03-0AA0;Automates;;;;;24;32;2.1;;;;;;
 Siemens SIMATIC S7-1200 CPU 1212C DC/DC/DC 8DI 6DQ 2AI PROFINET;SIE.6ES7212-1AE40-0XB0;Siemens;6ES7212-1AE40-0XB0;;;1;pce;CPU automate;;;CPU 1212C DC/DC/DC;Automates;24V DC;;;;90;100;75;;;;4047623402701;;
 Siemens SIMATIC S7-1200 CPU 1214C DC/DC/DC 14DI 10DQ 2AI PROFINET;SIE.6ES7214-1AG40-0XB0;Siemens;6ES7214-1AG40-0XB0;;;1;pce;CPU automate;;;CPU 1214C DC/DC/DC;Automates;24V DC;;;;110;100;75;;;;4047623402787;;
 Siemens SIMATIC S7-1200 CPU 1215C DC/DC/DC 14DI 10DQ 2AI 2AQ 2xPN;SIE.6ES7215-1AG40-0XB0;Siemens;6ES7215-1AG40-0XB0;;;1;pce;CPU automate;;;CPU 1215C DC/DC/DC;Automates;24V DC;;;;130;100;75;;;;4047623402756;;
@@ -142328,6 +142502,13 @@ HARTING Han 24E-BU-C female insert 24+PE cage clamp 16A;HARTING.09330242702;HART
 HARTING Han 24B-agg-QB bulkhead housing 2 double locking lever IP65;HARTING.09300240301;HARTING;09300240301;;;1;pce;Capot de connecteur;size 24B, bulkhead housing, 2 double locking lever;die-cast aluminum IP65;Han 24B-agg-QB;Connecteurs;;;;;;;;;;;5713140046771;;
 HARTING Han 24B-gs-M25 hood side entry M25;HARTING.19300241541;HARTING;19300241541;;;1;pce;Capot de connecteur;size 24B, hood side entry 1x M25;die-cast aluminum IP65;Han 24B-gs-M25;Connecteurs;;;;;;;;;;;;;
 HARTING Han 24B-gg-M25 hood top entry M25;HARTING.19300241441;HARTING;19300241441;;;1;pce;Capot de connecteur;size 24B, hood top entry 1x M25;die-cast aluminum IP65;Han 24B-gg-M25;Connecteurs;;;;;;;;;;;;;
+HARTING Han RJ45-module Pen for Patch cord;HARTING.09140014621;HARTING;09140014621;;;1;pce;Connecteur;;;;Connecteurs;;;;;;;;;;;;;
+HARTING Han RJ45-module Pen for RJ45-Plug;HARTING.09140014622;HARTING;09140014622;;;1;pce;Connecteur;;;;Connecteurs;50V;1A;;;;;;;;;;;
+HARTING Han RJ45-module socket Gender Changer Cat. 6A;HARTING.09140014721;HARTING;09140014721;;;1;pce;Connecteur;;;;Connecteurs;50V;1A;;;;;;;;;;;
+HARTING Han EE female insert 32+PE Crimpanschluss 16A;HARTING.09320323101;HARTING;09320323101;;;1;pce;Connecteur;;;;Connecteurs;500V;16A;;;;;;;;;;;
+HARTING D-Sub male insert 9-pole gedrehte Contacts Lötkelch;HARTING.09670095604;HARTING;09670095604;;;1;pce;Connecteur;;;;Connecteurs;;7,5A;;;;;;;;;;;
+HARTING D-Sub female insert 9-pole gestanzte Contacts Lötkelch;HARTING.09672094704;HARTING;09672094704;;;1;pce;Connecteur;;;;Connecteurs;;6,5A;;;;;;;;;;;
+HARTING D-Sub male insert 9-pole gestanzte Contacts Lötkelch;HARTING.09672095604;HARTING;09672095604;;;1;pce;Connecteur;;;;Connecteurs;;6,5A;;;;;;;;;;;
 Legrand 555259 CEE-Socket – 555259 AP 5P 32A 415V RT IP44;LG.555259;Legrand;555259;;;1;pce;Connecteur / CEE / RJ45;;;555259;Connecteurs;415V;32A;;;;;;;;;3245065552591;;
 Legrand 555439 CEE-Plug – 555439 5P 32A 415V red IP67;LG.555439;Legrand;555439;;;1;pce;Connecteur / CEE / RJ45;;;555439;Connecteurs;415V;32A;;;;;;;;;3245065554397;;
 Legrand 555289 CEE-Socket – CEE-SDO 5P 32A 415V ROT IP44;LG.555289;Legrand;555289;;;1;pce;Connecteur / CEE / RJ45;;;555289;Connecteurs;415V;32A;;;;;;;;;3245065552898;;
@@ -153569,6 +153750,18 @@ Chr. Mayr ROBA switch 017.110.2 fast-switching rectifier, 100-500 V AC, 1,5 A, I
 Chr. Mayr ROBA switch 24V 018.100.2 fast-switching module, 24 V DC, 5 A, IP00;MAYR.018.100.2;Chr. Mayr GmbH & Co. KG;018.100.2;;Mayr;1;pce;Module de commutation rapide;holding voltage 6/8/12/16 V;;ROBA switch 24V 018.100.2;Convertisseurs;24V DC;5 A;;;;;;;;;;;
 Chr. Mayr ROBA multiswitch 019.100.2 fast-switching rectifier, 100-500 V AC, 2 A, IP65/IP20;MAYR.019.100.2;Chr. Mayr GmbH & Co. KG;019.100.2;;Mayr;1;pce;Module redresseur;size 10, UO 90 V DC, UH 52 V DC;;ROBA multiswitch 019.100.2;Convertisseurs;100-500V AC;2 A;;;;;;;;;;;
 Omron JZAB0P7BAA Frequency inverter, 1,1kW, 5A, 230V AC, 1-phase, max. 400Hz;OMRON.246649;Omron;246649;;Omron;1;pce;Variateur de fréquence;IP20;;JZAB0P7BAA;Convertisseurs;230V AC;5A;;;108;128;137,5;;;;4547648550635;;1,1 kW
+Omron 3G3M1-A4030 Frequency inverter 3-phase 400V AC 3kW 7,2A (HD) STO;OMRON.3G3M1-A4030;Omron;3G3M1-A4030;;;1;pce;Variateur de fréquence;ND: 4 kW, 8,8 A;;3G3M1-A4030;Convertisseurs;400V AC;7,2 A;;;140;130;156;;;;;;3 kW
+Omron 3G3M1-A4004 Frequency inverter 3-phase 400V AC 0,4kW 1,8A (HD) STO;OMRON.3G3M1-A4004;Omron;3G3M1-A4004;;;1;pce;Variateur de fréquence;ND: 0,75 kW, 2,1 A;;3G3M1-A4004;Convertisseurs;400V AC;1,8 A;;;110;130;132;;;;;;0,4 kW
+Omron 3G3M1-A4022 Frequency inverter 3-phase 400V AC 2,2kW 5,5A (HD) STO;OMRON.3G3M1-A4022;Omron;3G3M1-A4022;;;1;pce;Variateur de fréquence;ND: 3 kW, 6,9 A;;3G3M1-A4022;Convertisseurs;400V AC;5,5 A;;;110;130;156;;;;;;2,2 kW
+Omron 3G3M1-A4015 Frequency inverter 3-phase 400V AC 1,5kW 4,8A (HD) STO;OMRON.3G3M1-A4015;Omron;3G3M1-A4015;;;1;pce;Variateur de fréquence;ND: 2,2 kW, 5,5 A;;3G3M1-A4015;Convertisseurs;400V AC;4,8 A;;;110;130;156;;;;;;1,5 kW
+Omron 3G3M1-A4040 Frequency inverter 3-phase 400V AC 4kW 9,2A (HD) STO;OMRON.3G3M1-A4040;Omron;3G3M1-A4040;;;1;pce;Variateur de fréquence;ND: 5,5 kW, 11,1 A;;3G3M1-A4040;Convertisseurs;400V AC;9,2 A;;;140;130;156;;;;;;4 kW
+Omron 3G3M1-A4185 Frequency inverter 3-phase 400V AC 18,5kW 39A (HD) STO;OMRON.3G3M1-A4185;Omron;3G3M1-A4185;;;1;pce;Variateur de fréquence;ND: 22 kW, 45 A;;3G3M1-A4185;Convertisseurs;400V AC;39 A;;;250;400;203;;;;;;18,5 kW
+Omron R88D-1SN01H-ECT Servoregler Series 1NO EtherCAT 1-phase 230V AC 100W;OMRON.R88D-1SN01H-ECT;Omron;R88D-1SN01H-ECT;;;1;pce;Servovariateur;;;R88D-1SN01H-ECT;Convertisseurs;230V AC;;;;40;223;196,05;;;;;;0,1 kW
+Omron R88D-1SN02H-ECT Servoregler Series 1NO EtherCAT 1-phase 230V AC 200W;OMRON.R88D-1SN02H-ECT;Omron;R88D-1SN02H-ECT;;;1;pce;Servovariateur;;;R88D-1SN02H-ECT;Convertisseurs;230V AC;;;;40;223;196,05;;;;;;0,2 kW
+Omron R88D-1SN04H-ECT Servoregler Series 1NO EtherCAT 1-phase 230V AC 400W;OMRON.R88D-1SN04H-ECT;Omron;R88D-1SN04H-ECT;;;1;pce;Servovariateur;;;R88D-1SN04H-ECT;Convertisseurs;230V AC;;;;55;223;196,05;;;;;;0,4 kW
+Omron R88D-1SN08H-ECT Servoregler Series 1NO EtherCAT 1-phase 230V AC 800W;OMRON.R88D-1SN08H-ECT;Omron;R88D-1SN08H-ECT;;;1;pce;Servovariateur;;;R88D-1SN08H-ECT;Convertisseurs;230V AC;;;;65;226,5;226,05;;;;;;0,8 kW
+Omron R88M-1M40030T-BS2 Servomotor Series 1NO 230V AC 400W 1,27Nm 3000 U/min with Bremse;OMRON.R88M-1M40030T-BS2;Omron;R88M-1M40030T-BS2;;;1;pce;Servomoteur;;;R88M-1M40030T-BS2;Convertisseurs;230V AC;;;;;;;;;;;;0,4 kW
+Omron R88M-1M75030T-BS2 Servomotor Series 1NO 230V AC 750W 2,39Nm 3000 U/min with Bremse;OMRON.R88M-1M75030T-BS2;Omron;R88M-1M75030T-BS2;;;1;pce;Servomoteur;;;R88M-1M75030T-BS2;Convertisseurs;230V AC;;;;;;;;;;;;0,75 kW
 3-way isolation amplifier MINI Analog Pro, konfigurierbar (mA/V), Push-in, 6,2mm;PXC.2902040;Phoenix Contact;2902040;;Phoenix Contact;1;pce;;;;MINI MCR-2-UI-UI-PT;Convertisseurs;24 V DC;;;;6,2;109,8;119,2;;;;4046356652063;;
 3-way isolation amplifier MINI Analog Pro, konfigurierbar (mA/V), screw, 6,2mm;PXC.2902037;Phoenix Contact;2902037;;Phoenix Contact;1;pce;;;;MINI MCR-2-UI-UI;Convertisseurs;24 V DC;;;;6,2;109,8;119,2;;;;4046356649728;;
 3-way isolation amplifier MINI Analog Pro, 0/4-20mA -> 0/4-20mA, Push-in, 6,2mm;PXC.2901999;Phoenix Contact;2901999;;Phoenix Contact;1;pce;;;;MINI MCR-2-I-I-PT;Convertisseurs;24 V DC;;;;6,2;109,8;119,2;;;;4046356649506;;
@@ -157641,6 +157834,7 @@ Siemens SIRIUS 3RW5234-6TC14 Soft starter 3-ph. 55kW 113A 200-480V 110-250V AC T
 Siemens SIRIUS 3RW5235-6TC14 Soft starter 3-ph. 75kW 143A 200-480V 110-250V AC Thermistor;SIE.3RW5235-6TC14;Siemens;3RW5235-6TC14;;;1;pce;Démarreur progressif;;;3RW5235 75kW 230V;Convertisseurs;400V AC;143A;;;;;;;;;4047621038636;;75 kW
 Siemens SIRIUS 3RW5236-6TC14 Soft starter 3-ph. 90kW 171A 200-480V 110-250V AC Thermistor;SIE.3RW5236-6TC14;Siemens;3RW5236-6TC14;;;1;pce;Démarreur progressif;;;3RW5236 90kW 230V;Convertisseurs;400V AC;171A;;;;;;;;;4047621038797;;90 kW
 Siemens SIRIUS 3RW5243-6TC14 Soft starter 3-ph. 110kW 210A 200-480V 110-250V AC Thermistor;SIE.3RW5243-6TC14;Siemens;3RW5243-6TC14;;;1;pce;Démarreur progressif;;;3RW5243 110kW 230V;Convertisseurs;400V AC;210A;;;;;;;;;4047621037523;;110 kW
+Siemens SINAMICS G120C Frequency inverter 0,55kW 3-phase 400V AC Filter A PROFINET;SIE.6SL3210-1KE11-8AF1;Siemens;6SL3210-1KE11-8AF1;;;1;pce;Variateur de fréquence;;;SINAMICS G120C 0,55kW 3~;Convertisseurs;400V AC;1,7 A;;;73;196;208;;;;4042948663776;;0,55 kW
 Siemens 6SL3000-0CE24-0AA0, Netzdrossel 74, 0 A;SIE.6SL30000CE240AA0;Siemens;6SL30000CE240AA0;;;1;pce;Inductance de ligne;;;6SL30000CE240AA0;Convertisseurs;;;;;;;;;;;;;
 Siemens SINAMICS V20 Frequency inverter 0,37kW 1-phase 230V AC ungefiltert;SIE.6SL3210-5BB13-7UV1;Siemens;6SL3210-5BB13-7UV1;;;1;pce;Variateur de fréquence;;;SINAMICS V20 0,37kW 1~;Convertisseurs;230V AC;;;;;;;;;;4042948669822;;0,37 kW
 Siemens SINAMICS V20 Frequency inverter 0,75kW 1-phase 230V AC ungefiltert;SIE.6SL3210-5BB17-5UV1;Siemens;6SL3210-5BB17-5UV1;;;1;pce;Variateur de fréquence;;;SINAMICS V20 0,75kW 1~;Convertisseurs;230V AC;;;;;;;;;;4042948669860;;0,75 kW
@@ -157652,6 +157846,8 @@ Siemens SINAMICS V20 Frequency inverter 4,0kW 3-phase 400V AC ungefiltert;SIE.6S
 Siemens SINAMICS V20 Frequency inverter 7,5kW 3-phase 400V AC ungefiltert;SIE.6SL3210-5BE27-5UV0;Siemens;6SL3210-5BE27-5UV0;;;1;pce;Variateur de fréquence;;;SINAMICS V20 7,5kW 3~;Convertisseurs;400V AC;;;;;;;;;;6940408102811;;7,5 kW
 Siemens SINAMICS V20 Frequency inverter 11kW 3-phase 400V AC ungefiltert;SIE.6SL3210-5BE31-1UV0;Siemens;6SL3210-5BE31-1UV0;;;1;pce;Variateur de fréquence;;;SINAMICS V20 11kW 3~;Convertisseurs;400V AC;;;;;;;;;;6940408102828;;11 kW
 Siemens SINAMICS V20 Frequency inverter 15kW 3-phase 400V AC ungefiltert;SIE.6SL3210-5BE31-5UV0;Siemens;6SL3210-5BE31-5UV0;;;1;pce;Variateur de fréquence;;;SINAMICS V20 15kW 3~;Convertisseurs;400V AC;;;;;;;;;;6940408102835;;15 kW
+Siemens SINAMICS V20 Frequency inverter 0,12kW 1-phase 230V AC ungefiltert;SIE.6SL3210-5BB11-2UV0;Siemens;6SL3210-5BB11-2UV0;;;1;pce;Variateur de fréquence;;;SINAMICS V20 0,12kW 1~;Convertisseurs;230V AC;0,9 A;;;90;150;145.5;;;;4042948664810;;0,12 kW
+Siemens SINAMICS V20 Frequency inverter 4kW 3-phase 400V AC gefiltert;SIE.6SL3210-5BE24-0CV0;Siemens;6SL3210-5BE24-0CV0;;;1;pce;Variateur de fréquence;;;SINAMICS V20 4kW 3~;Convertisseurs;400V AC;8,8 A;;;140;160;164.5;;;;;;4 kW
 Siemens UAC:FN344037115E2FAJ – Line Harmonics Filter, 3AC 380-415 V, 54;SI.UACFN344037115E2FAJ;Siemens;UACFN344037115E2FAJ;;;1;pce;Convertisseur / Entraînement;;;UAC:FN344037115E2FAJ;Convertisseurs;415 V;;;;;;;;;;4042948697191;;
 Siemens UAC:FN344075116E2FAJ – Line Harmonics Filter, 3AC 380-415 V, 11;SI.UACFN344075116E2FAJ;Siemens;UACFN344075116E2FAJ;;;1;pce;Convertisseur / Entraînement;;;UAC:FN344075116E2FAJ;Convertisseurs;415 V;;;;;;;;;;4042948697238;;
 Siemens UAC:FN344022115E2FAJ – Line Harmonics Filter, 3AC 380-415 V, 32;SI.UACFN344022115E2FAJ;Siemens;UACFN344022115E2FAJ;;;1;pce;Convertisseur / Entraînement;;;UAC:FN344022115E2FAJ;Convertisseurs;415 V;;;;;;;;;;4042948697177;;
@@ -163127,6 +163323,27 @@ Siemens 1FK2103-4AG00-2MA0 – SIMOTICS S-1FK2 HD, SINAMICS S210 1AC 23;SI.1FK21
 Siemens 1FK2205-2AF10-0MA0 – SIMOTICS S-1FK2 CT, SINAMICS S210 3AC 40;SI.1FK22052AF100MA0;Siemens;1FK22052AF100MA0;;;1;pce;Convertisseur / Entraînement;;;1FK2205-2AF10-0MA0;Convertisseurs;;;;;;;;;;;4025515676690;;
 Siemens 6FX5002-8QN11-1BA0 – MOTION-CONNECT 500, single-cable solution OCC,;SI.6FX50028QN111BA0;Siemens;6FX50028QN111BA0;;;1;pce;Convertisseur / Entraînement;;;6FX5002-8QN11-1BA0;Convertisseurs;;;;;;;;;;;4025515697282;;
 Siemens 6FX3002-5CL02-1AD0 – Power line konfektioniert;SI.6FX30025CL021AD0;Siemens;6FX30025CL021AD0;;;1;pce;Convertisseur / Entraînement;;;6FX3002-5CL02-1AD0;Convertisseurs;;;;;;;;;;;4042948696552;;
+Toshiba VFAS3-4185PC VF-AS3 Frequency inverter 3-phase 400V AC 18,5kW 39,2A;TOSHIBA.VFAS3-4185PC;Toshiba;VFAS3-4185PC;;;1;pce;Variateur de fréquence;;;VFAS3-4185PC;Convertisseurs;400V AC;39,2 A;;;195;534,5;232;;;;;;18,5 kW
+Toshiba VFAS3-4220PC VF-AS3 Frequency inverter 3-phase 400V AC 22kW 46,3A;TOSHIBA.VFAS3-4220PC;Toshiba;VFAS3-4220PC;;;1;pce;Variateur de fréquence;;;VFAS3-4220PC;Convertisseurs;400V AC;46,3 A;;;210;660;268;;;;;;22 kW
+Toshiba VFAS3-4300PC VF-AS3 Frequency inverter 3-phase 400V AC 30kW 61,5A;TOSHIBA.VFAS3-4300PC;Toshiba;VFAS3-4300PC;;;1;pce;Variateur de fréquence;;;VFAS3-4300PC;Convertisseurs;400V AC;61,5 A;;;210;660;268;;;;;;30 kW
+Toshiba VFAS3-4370PC VF-AS3 Frequency inverter 3-phase 400V AC 37kW 74,5A;TOSHIBA.VFAS3-4370PC;Toshiba;VFAS3-4370PC;;;1;pce;Variateur de fréquence;;;VFAS3-4370PC;Convertisseurs;400V AC;74,5 A;;;210;660;268;;;;;;37 kW
+Toshiba VFAS3-4450PC VF-AS3 Frequency inverter 3-phase 400V AC 45kW 88A;TOSHIBA.VFAS3-4450PC;Toshiba;VFAS3-4450PC;;;1;pce;Variateur de fréquence;;;VFAS3-4450PC;Convertisseurs;400V AC;88 A;;;265;908;313;;;;;;45 kW
+Toshiba VFAS3-4550PC VF-AS3 Frequency inverter 3-phase 400V AC 55kW 106A;TOSHIBA.VFAS3-4550PC;Toshiba;VFAS3-4550PC;;;1;pce;Variateur de fréquence;;;VFAS3-4550PC;Convertisseurs;400V AC;106 A;;;265;908;313;;;;;;55 kW
+Toshiba VFAS3-4750PC VF-AS3 Frequency inverter 3-phase 400V AC 75kW 145A;TOSHIBA.VFAS3-4750PC;Toshiba;VFAS3-4750PC;;;1;pce;Variateur de fréquence;;;VFAS3-4750PC;Convertisseurs;400V AC;145 A;;;265;908;313;;;;;;75 kW
+Toshiba VFAS3-4900PC VF-AS3 Frequency inverter 3-phase 400V AC 90kW 173A;TOSHIBA.VFAS3-4900PC;Toshiba;VFAS3-4900PC;;;1;pce;Variateur de fréquence;;;VFAS3-4900PC;Convertisseurs;400V AC;173 A;;;300;850;383;;;;;;90 kW
+Toshiba VFAS3-4110KPC VF-AS3 Frequency inverter 3-phase 400V AC 110kW 211A;TOSHIBA.VFAS3-4110KPC;Toshiba;VFAS3-4110KPC;;;1;pce;Variateur de fréquence;;;VFAS3-4110KPC;Convertisseurs;400V AC;211 A;;;300;850;383;;;;;;110 kW
+Toshiba VFAS3-4132KPC VF-AS3 Frequency inverter 3-phase 400V AC 132kW 250A;TOSHIBA.VFAS3-4132KPC;Toshiba;VFAS3-4132KPC;;;1;pce;Variateur de fréquence;;;VFAS3-4132KPC;Convertisseurs;400V AC;250 A;;;300;850;383;;;;;;132 kW
+Toshiba VFAS3-4160KPC VF-AS3 Frequency inverter 3-phase 400V AC 160kW 314A;TOSHIBA.VFAS3-4160KPC;Toshiba;VFAS3-4160KPC;;;1;pce;Variateur de fréquence;;;VFAS3-4160KPC;Convertisseurs;400V AC;314 A;;;430;1190;377;;;;;;160 kW
+Toshiba VFS15-4004PL-W1 VF-S15 Frequency inverter 3-phase 400V AC 0,4kW 1,5A;TOSHIBA.VFS15-4004PL-W1;Toshiba;VFS15-4004PL-W1;;;1;pce;Variateur de fréquence;;;VFS15-4004PL-W1;Convertisseurs;400V AC;1,5 A;;;107;130;153;;;;;;0,4 kW
+Toshiba VFS15-4007PL-W1 VF-S15 Frequency inverter 3-phase 400V AC 0,75kW 2,3A;TOSHIBA.VFS15-4007PL-W1;Toshiba;VFS15-4007PL-W1;;;1;pce;Variateur de fréquence;;;VFS15-4007PL-W1;Convertisseurs;400V AC;2,3 A;;;107;130;153;;;;;;0,75 kW
+Toshiba VFS15-4015PL-W1 VF-S15 Frequency inverter 3-phase 400V AC 1,5kW 4,1A;TOSHIBA.VFS15-4015PL-W1;Toshiba;VFS15-4015PL-W1;;;1;pce;Variateur de fréquence;;;VFS15-4015PL-W1;Convertisseurs;400V AC;4,1 A;;;107;130;153;;;;;;1,5 kW
+Toshiba VFS15-4022PL-W1 VF-S15 Frequency inverter 3-phase 400V AC 2,2kW 5,5A;TOSHIBA.VFS15-4022PL-W1;Toshiba;VFS15-4022PL-W1;;;1;pce;Variateur de fréquence;;;VFS15-4022PL-W1;Convertisseurs;400V AC;5,5 A;;;140;170;160;;;;;;2,2 kW
+Toshiba VFS15-4037PL-W1 VF-S15 Frequency inverter 3-phase 400V AC 4kW 9,5A;TOSHIBA.VFS15-4037PL-W1;Toshiba;VFS15-4037PL-W1;;;1;pce;Variateur de fréquence;;;VFS15-4037PL-W1;Convertisseurs;400V AC;9,5 A;;;140;170;160;;;;;;4 kW
+Toshiba VFS15-4055PL-W1 VF-S15 Frequency inverter 3-phase 400V AC 5,5kW 14,3A;TOSHIBA.VFS15-4055PL-W1;Toshiba;VFS15-4055PL-W1;;;1;pce;Variateur de fréquence;;;VFS15-4055PL-W1;Convertisseurs;400V AC;14,3 A;;;150;220;170;;;;;;5,5 kW
+Toshiba VFS15-4075PL-W1 VF-S15 Frequency inverter 3-phase 400V AC 7,5kW 17A;TOSHIBA.VFS15-4075PL-W1;Toshiba;VFS15-4075PL-W1;;;1;pce;Variateur de fréquence;;;VFS15-4075PL-W1;Convertisseurs;400V AC;17 A;;;150;220;170;;;;;;7,5 kW
+Toshiba VFS15-4110PL-W1 VF-S15 Frequency inverter 3-phase 400V AC 11kW 27,7A;TOSHIBA.VFS15-4110PL-W1;Toshiba;VFS15-4110PL-W1;;;1;pce;Variateur de fréquence;;;VFS15-4110PL-W1;Convertisseurs;400V AC;27,7 A;;;180;310;190;;;;;;11 kW
+Toshiba VFS15-4150PL-W1 VF-S15 Frequency inverter 3-phase 400V AC 15kW 33A;TOSHIBA.VFS15-4150PL-W1;Toshiba;VFS15-4150PL-W1;;;1;pce;Variateur de fréquence;;;VFS15-4150PL-W1;Convertisseurs;400V AC;33 A;;;180;310;190;;;;;;15 kW
+Toshiba VFS15S-2022PL-W1 VF-S15 Frequency inverter 1-phase 230V AC 2,2kW 11A;TOSHIBA.VFS15S-2022PL-W1;Toshiba;VFS15S-2022PL-W1;;;1;pce;Variateur de fréquence;;;VFS15S-2022PL-W1;Convertisseurs;230V AC;11 A;;;105;130;150;;;;;;2,2 kW
 VEGA VEGATRENN 141 Einkanaliger Ex-i Power supply isolator 4-20mA HART Wide range power supply;VEGA.TRENN141;VEGA;TRENN141;;;1;pce;Alimentation-séparateur ATEX;;;VEGATRENN 141;Convertisseurs;24-230V AC/DC;;;;;;;;;;;;
 VEGA VEGATRENN 142 Zweikanaliger Ex-i Power supply isolator 4-20mA HART Wide range power supply;VEGA.TRENN142;VEGA;TRENN142;;;1;pce;Alimentation-séparateur ATEX;;;VEGATRENN 142;Convertisseurs;24-230V AC/DC;;;;;;;;;;;;
 Victron Orion-Tr 48/24-16A (380W) Isolated DC-DC converter, 48 V on 24 V, 16 A, 380 W;VIC.ORI482441110;Victron Energy B.V.;ORI482441110;;Victron Energy;1;pce;Convertisseur DC-DC;isolated, 380 W;;Orion-Tr 48/24-16A (380W);Convertisseurs;48V/24V DC;16 A;;;;;;;;;;;
@@ -163292,3 +163509,8 @@ Weidmüller ACT20X-HDI-SDO-RNO-P – Signal converter/-separator, input : EX, Sc
 Weidmüller ACT20X-HAI-SAO-P – Signal converter/-separator, input : EX, 4-;WM.2456140000;Weidmüller;2456140000;;;1;pce;Amplificateur-séparateur / Convertisseur de signal;;;ACT20X-HAI-SAO-P;Convertisseurs;;;;;;;;;;;4050118471540;;
 Weidmüller ACT20X-HDI-SDO-P – Signal converter/-separator, input : EX, Sc;WM.2456070000;Weidmüller;2456070000;;;1;pce;Amplificateur-séparateur / Convertisseur de signal;;;ACT20X-HDI-SDO-P;Convertisseurs;;;;;;;;;;;4050118471267;;
 Weidmüller Signal converter EPAK-VI-CO;WM.7760054178;Weidmüller;7760054178;;;1;pce;Amplificateur-séparateur / Convertisseur de signal;;;Signalwandler EPAK-VI-CO;Convertisseurs;;;;;;;;;;;6944169701498;;
+Yaskawa GA50C4002EBA GA500 Frequency inverter 3-phase 400V AC 0,55kW 1,8A (HD) EMV-Filter;YASKAWA.GA50C4002EBA;Yaskawa;GA50C4002EBA;;;1;pce;Variateur de fréquence;ND: 0,75 kW, 2,1 A;;GA50C4002EBA;Convertisseurs;400V AC;1,8 A;;;108;128;144;;;;;;0,55 kW
+Yaskawa GA50C4004EBA GA500 Frequency inverter 3-phase 400V AC 1,1kW 3,4A (HD) EMV-Filter;YASKAWA.GA50C4004EBA;Yaskawa;GA50C4004EBA;;;1;pce;Variateur de fréquence;ND: 1,5 kW, 4,1 A;;GA50C4004EBA;Convertisseurs;400V AC;3,4 A;;;108;128;182,5;;;;;;1,1 kW
+Yaskawa GA50C4023EBA GA500 Frequency inverter 3-phase 400V AC 7,5kW 18A (HD) EMV-Filter;YASKAWA.GA50C4023EBA;Yaskawa;GA50C4023EBA;;;1;pce;Variateur de fréquence;ND: 11 kW, 23,4 A;;GA50C4023EBA;Convertisseurs;400V AC;18 A;;;140;260;196;;;;;;7,5 kW
+Yaskawa GA50C4038EBA GA500 Frequency inverter 3-phase 400V AC 15kW 31A (HD) EMV-Filter;YASKAWA.GA50C4038EBA;Yaskawa;GA50C4038EBA;;;1;pce;Variateur de fréquence;ND: 18,5 kW, 38 A;;GA50C4038EBA;Convertisseurs;400V AC;31 A;;;180;300;196;;;;;;15 kW
+Yaskawa GA70C4103BBA GA700 Frequency inverter 3-phase 400V AC 45kW 91A (HD) EMV-Filter;YASKAWA.GA70C4103BBA;Yaskawa;GA70C4103BBA;;;1;pce;Variateur de fréquence;ND: 55 kW, 103 A;;GA70C4103BBA;Convertisseurs;400V AC;91 A;;;255;450;280;;;;;;45 kW

@@ -20030,6 +20030,11 @@ Siemens SENTRON 5ST3040 Undervoltage release UR 230V AC with Auxiliary switch 1 
 Siemens SENTRON 5ST3042 Undervoltage release UR 24V DC with Auxiliary switch 1 mod.;SIE.5ST3042;Siemens;5ST3042;;;1;pce;Déclencheur à minimum de tension;;;5ST3042;Appareils de protection;24V DC;;;;18;90;70;;;;4001869187501;;
 Siemens SENTRON 5ST3055 Remote operating mechanism RCA Power 12-30V AC / 12-48V DC;SIE.5ST3055;Siemens;5ST3055;;;1;pce;Commande à distance;;;5ST3055;Appareils de protection;24V DC;;;;36;90;70;;;;4001869533483;;
 Siemens SENTRON 5ST3056 Remote operating mechanism RCA Power 177-270V AC;SIE.5ST3056;Siemens;5ST3056;;;1;pce;Commande à distance;;;5ST3056;Appareils de protection;230V AC;;;;36;90;70;;;;4001869533490;;
+Siemens SENTRON 5SU1 RCBO Type AC 1P+N C6 30mA 6kA;SIE.5SU1356-1KK06;Siemens;5SU1356-1KK06;;;1;pce;Disjoncteur différentiel;;;5SU1356-1KK06;Appareils de protection;230V AC;6A;;;36;90;77;;;;4001869306599;;
+Siemens SENTRON 5SU1 RCBO Type AC 1P+N C10 30mA 6kA;SIE.5SU1356-1KK10;Siemens;5SU1356-1KK10;;;1;pce;Disjoncteur différentiel;;;5SU1356-1KK10;Appareils de protection;230V AC;10A;;;36;90;77;;;;4001869306612;;
+Siemens SENTRON 5SM2 FI-Block Type AC 3-pole 40A 30mA for 5SY;SIE.5SM2332-0;Siemens;5SM2332-0;;;1;pce;Bloc différentiel;;;5SM2332-0;Appareils de protection;400V AC;40A;;;54;90;70;;;;;;
+Siemens SENTRON 5SM2 FI-Block Type A 4-pole 63A 500mA for 5SY;SIE.5SM2745-6;Siemens;5SM2745-6;;;1;pce;Bloc différentiel;;;5SM2745-6;Appareils de protection;400V AC;63A;;;54;90;77;;;;;;
+Siemens SENTRON 5SM3 Residual current circuit breaker (RCCB) Type AC 2-pole 16A 10mA;SIE.5SM3111-0;Siemens;5SM3111-0;;;1;pce;Interrupteur différentiel;;;5SM3111-0;Appareils de protection;230V AC;16A;;;36;90;70;;;;4001869179810;;
 Siemens SENTRON 5TL1 Switch-disconnector Main switch REG 3-pole 32A 440V AC;SIE.5TL1332-0;Siemens;5TL1332-0;;;1;pce;Interrupteur général modulaire;;;5TL1332-0;Appareils de protection;440V AC;32A;;;54;90;70;;;;4001869468938;;
 Siemens SENTRON 5TL1 Switch-disconnector Main switch REG 3-pole 63A 440V AC;SIE.5TL1363-0;Siemens;5TL1363-0;;;1;pce;Interrupteur général modulaire;;;5TL1363-0;Appareils de protection;440V AC;63A;;;54;90;70;;;;4001869468952;;
 Siemens SENTRON 5TL1 Switch-disconnector Main switch REG 3-pole 80A 440V AC;SIE.5TL1380-0;Siemens;5TL1380-0;;;1;pce;Interrupteur général modulaire;;;5TL1380-0;Appareils de protection;440V AC;80A;;;54;90;70;;;;4001869468969;;
@@ -20104,6 +20109,35 @@ Siemens SENTRON 3VA9114-0RL21 Residual current device RCD520B Type B/B+ 4-pole b
 Siemens SENTRON 3VA9214-0RL20 Residual current device RCD520 Type A 4-pole bottom-mount for 3VA12;SIE.3VA9214-0RL20;Siemens;3VA9214-0RL20;;;1;pce;Dispositif différentiel (DDR);;;3VA9214-0RL20;Appareils de protection;480V AC;;;;;;;;;;4042949002079;;
 Siemens SENTRON 3VA9224-0RL30 Residual current device RCD820 Type A 4-pole bottom-mount for 3VA22;SIE.3VA9224-0RL30;Siemens;3VA9224-0RL30;;;1;pce;Dispositif différentiel (DDR);;;3VA9224-0RL30;Appareils de protection;690V AC;;;;;;;;;;4042949002093;;
 Siemens SENTRON 3VA9424-0RL30 Residual current device RCD820 Type A 4-pole bottom-mount for 3VA24;SIE.3VA9424-0RL30;Siemens;3VA9424-0RL30;;;1;pce;Dispositif différentiel (DDR);;;3VA9424-0RL30;Appareils de protection;690V AC;;;;;;;;;;4042949002192;;
+Siemens SENTRON 3VA9134-0QA00 Mutternhalter-Set 4 pcs for 3VA51;SIE.3VA9134-0QA00;Siemens;3VA9134-0QA00;;;1;pce;Accessoire;;;3VA9134-0QA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH00 3-pole 125A without operator;SIE.3KL7122-3DA00;Siemens;3KL7122-3DA00;;;1;pce;Interrupteur-sectionneur;;;3KL7122-3DA00;Appareils de protection;;125A;;;168;147;94.5;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH00 3-pole 160A without operator;SIE.3KL7123-3DA00;Siemens;3KL7123-3DA00;;;1;pce;Interrupteur-sectionneur;;;3KL7123-3DA00;Appareils de protection;;160A;;;168;147;94.5;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH00 4-pole 160A without operator;SIE.3KL7123-4DA00;Siemens;3KL7123-4DA00;;;1;pce;Interrupteur-sectionneur;;;3KL7123-4DA00;Appareils de protection;;160A;;;168;147;94.5;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH1 3-pole 250A without operator;SIE.3KL7132-3AA00;Siemens;3KL7132-3AA00;;;1;pce;Interrupteur-sectionneur;;;3KL7132-3AA00;Appareils de protection;;250A;;;235;196;113;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH1 4-pole 250A without operator;SIE.3KL7132-4AA00;Siemens;3KL7132-4AA00;;;1;pce;Interrupteur-sectionneur;;;3KL7132-4AA00;Appareils de protection;;250A;;;235;196;113;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH2 3-pole 400A without operator;SIE.3KL7142-3AA00;Siemens;3KL7142-3AA00;;;1;pce;Interrupteur-sectionneur;;;3KL7142-3AA00;Appareils de protection;;400A;;;280;230;140.5;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH2 4-pole 400A without operator;SIE.3KL7142-4AA00;Siemens;3KL7142-4AA00;;;1;pce;Interrupteur-sectionneur;;;3KL7142-4AA00;Appareils de protection;;400A;;;280;230;140.5;;;;;;
+Siemens 3KL71 Switch-disconnector with fuses NH3 3-pole 630A without operator;SIE.3KL7151-3AA00;Siemens;3KL7151-3AA00;;;1;pce;Interrupteur-sectionneur;;;3KL7151-3AA00;Appareils de protection;;630A;;;356;286;164;;;;;;
+Siemens 3KX71 Door-coupling rotary operator size 1/2;SIE.3KX7113-2AA00;Siemens;3KX7113-2AA00;;;1;pce;Accessoire;;;3KX7113-2AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Door-coupling rotary operator size 3/4;SIE.3KX7113-4AA00;Siemens;3KX7113-4AA00;;;1;pce;Accessoire;;;3KX7113-4AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Door-coupling rotary operator size 5;SIE.3KX7113-5AA00;Siemens;3KX7113-5AA00;;;1;pce;Accessoire;;;3KX7113-5AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 extension shaft 400 mm size 1/2;SIE.3KX7116-2AD00;Siemens;3KX7116-2AD00;;;1;pce;Accessoire;;;3KX7116-2AD00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 extension shaft 400 mm size 4/5;SIE.3KX7116-5AD00;Siemens;3KX7116-5AD00;;;1;pce;Accessoire;;;3KX7116-5AD00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover oben size 1;SIE.3KX7131-1AA00;Siemens;3KX7131-1AA00;;;1;pce;Accessoire;;;3KX7131-1AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover bottom-mount size 1;SIE.3KX7131-1AB00;Siemens;3KX7131-1AB00;;;1;pce;Accessoire;;;3KX7131-1AB00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover oben size 2;SIE.3KX7131-2AA00;Siemens;3KX7131-2AA00;;;1;pce;Accessoire;;;3KX7131-2AA00;Appareils de protection;;;;;;;;;;;4011209550445;;
+Siemens 3KX71 Terminal cover bottom-mount size 2;SIE.3KX7131-2AB00;Siemens;3KX7131-2AB00;;;1;pce;Accessoire;;;3KX7131-2AB00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover oben size 3;SIE.3KX7131-3AA00;Siemens;3KX7131-3AA00;;;1;pce;Accessoire;;;3KX7131-3AA00;Appareils de protection;;;;;;;;;;;4011209550452;;
+Siemens 3KX71 Terminal cover bottom-mount size 3;SIE.3KX7131-3AB00;Siemens;3KX7131-3AB00;;;1;pce;Accessoire;;;3KX7131-3AB00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover oben size 4;SIE.3KX7131-4AA00;Siemens;3KX7131-4AA00;;;1;pce;Accessoire;;;3KX7131-4AA00;Appareils de protection;;;;;;;;;;;4011209550469;;
+Siemens 3KX71 Terminal cover bottom-mount size 4;SIE.3KX7131-4AB00;Siemens;3KX7131-4AB00;;;1;pce;Accessoire;;;3KX7131-4AB00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover oben size 5;SIE.3KX7131-5AA00;Siemens;3KX7131-5AA00;;;1;pce;Accessoire;;;3KX7131-5AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Terminal cover bottom-mount size 5;SIE.3KX7131-5AB00;Siemens;3KX7131-5AB00;;;1;pce;Accessoire;;;3KX7131-5AB00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Fuse cover for 3KL71 size 1;SIE.3KX7132-1AA00;Siemens;3KX7132-1AA00;;;1;pce;Accessoire;;;3KX7132-1AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Fuse cover for 3KL71 size 2;SIE.3KX7132-2AA00;Siemens;3KX7132-2AA00;;;1;pce;Accessoire;;;3KX7132-2AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Fuse cover for 3KL71 size 3;SIE.3KX7132-3AA00;Siemens;3KX7132-3AA00;;;1;pce;Accessoire;;;3KX7132-3AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Fuse cover for 3KL71 size 4;SIE.3KX7132-4AA00;Siemens;3KX7132-4AA00;;;1;pce;Accessoire;;;3KX7132-4AA00;Appareils de protection;;;;;;;;;;;;;
+Siemens 3KX71 Fuse cover for 3KL71 size 5;SIE.3KX7132-5AA00;Siemens;3KX7132-5AA00;;;1;pce;Accessoire;;;3KX7132-5AA00;Appareils de protection;;;;;;;;;;;;;
 Siemens SENTRON 3LD2123-7UK01 Change-over switch 3-pole 25A front mounting rotary knob;SIE.3LD2123-7UK01;Siemens;3LD2123-7UK01;;;1;pce;Inverseur de charge;;;3LD21 25A 3p Front;Appareils de protection;400V AC;25A;;;;;;;;;4011209492196;;
 Siemens SENTRON 3LD2223-7UK01 Change-over switch 3-pole 32A front mounting rotary knob;SIE.3LD2223-7UK01;Siemens;3LD2223-7UK01;;;1;pce;Inverseur de charge;;;3LD22 32A 3p Front;Appareils de protection;400V AC;32A;;;;;;;;;4011209492202;;
 Siemens SENTRON 3LD2524-7UK01 Change-over switch 3-pole 63A front mounting rotary knob;SIE.3LD2524-7UK01;Siemens;3LD2524-7UK01;;;1;pce;Inverseur de charge;;;3LD25 63A 3p Front;Appareils de protection;400V AC;63A;;;;;;;;;4011209492219;;
@@ -33107,6 +33141,9 @@ Siemens 6MF2864-0AA00 – PS-8640 STROMVERSORGUNG 24-60VDC 45W;SI.6MF28640AA00;S
 Siemens 6EP3447-7SB00-3AX0 – Power supply SITOP PSU6200, 3-phase;SI.6EP34477SB003AX0;Siemens;6EP34477SB003AX0;;;1;pce;Alimentation;;;6EP3447-7SB00-3AX0;Sources de tension et générateurs;;;;;;;;;;;4025515155355;;
 Siemens SIMATIC AS-i IP67 K60, 2 A, M12;SIE.3RK1400-1DQ03-0AA3;Siemens;3RK1400-1DQ03-0AA3;;;1;pce;Module d'E/S TOR AS-i;;;K60 4E/4A;Automates;;2 A;;;60;;;;;;4011209406063;;
 Siemens SIMATIC AS-i IP67 K45, 200 mA, M12;SIE.3RK1200-0CQ20-0AA3;Siemens;3RK1200-0CQ20-0AA3;;;1;pce;Module d'entrées AS-i;;;K45 4E;Automates;;200 mA;;;45;;;;;;4011209448780;;
+Siemens LOGO! 24C logic module Display 8DI 4DO Transistor;SIE.6ED1052-1CC01-0BA6;Siemens;6ED1052-1CC01-0BA6;;;1;pce;Micro-automate;;;LOGO! 24C;Automates;24V DC;;;;72;90;55;;;;6940408100978;;
+Siemens LOGO! DM16 24R expansion module 8DI 8DO relay;SIE.6ED1055-1NB10-0BA0;Siemens;6ED1055-1NB10-0BA0;;;1;pce;Extension automate;;;LOGO! DM16 24R;Automates;24V DC;;;;72;90;53;;;;4025515071372;;
+Siemens LOGO! TD Textdisplay 4-zeilig for 0BA6 and 0BA7;SIE.6ED1055-4MH00-0BA0;Siemens;6ED1055-4MH00-0BA0;;;1;pce;Afficheur de texte;;;LOGO! TD;Automates;;;;;128.2;86;38.7;;;;6940408100084;;
 Siemens LOGO! 8 12/24RCE logic module Display 8DI 4DO relay Ethernet;SIE.6ED1052-1MD08-0BA2;Siemens;6ED1052-1MD08-0BA2;;;1;pce;Micro-automate;;;LOGO! 12/24RCE;Automates;12/24V DC;;;;71.5;90;60;;;;4034106034474;;
 Siemens LOGO! 8 230RCE logic module Display 8DI 4DO relay Ethernet;SIE.6ED1052-1FB08-0BA2;Siemens;6ED1052-1FB08-0BA2;;;1;pce;Micro-automate;;;LOGO! 230RCE;Automates;230V AC;;;;71.5;90;60;;;;4034106034436;;
 Siemens LOGO! DM8 12/24R expansion module 4DI 4DO relay;SIE.6ED1055-1MB00-0BA2;Siemens;6ED1055-1MB00-0BA2;;;1;pce;Extension automate;;;LOGO! DM8 12/24R;Automates;12/24V DC;;;;35.5;90;58;;;;4034106029456;;
@@ -33119,6 +33156,7 @@ Siemens 6GK5108-0BA00-2AC2, SCALANCE XC108,  unmanaged switch;SIE.6GK51080BA002A
 Siemens 6GK7277-1AA10-0AA0, SCALANCE CSM 1277,  unmanaged switch;SIE.6GK72771AA100AA0;Siemens;6GK72771AA100AA0;;;1;pce;Switch Ethernet;;;6GK72771AA100AA0;Automates;;;;;;;;;;;4019169854399;;
 Siemens 6GK7342-5DA03-0XE0, Kommunikationsprozessor CP 342-5,  connection SIMATIC S7-300 an PROFIBUS DP;SIE.6GK73425DA030XE0;Siemens;6GK73425DA030XE0;;;1;pce;Switch Ethernet;;;6GK73425DA030XE0;Automates;;;;;;;;;;;4019169190886;;
 Siemens 6GK7343-2AH01-0XA0, CP 343-2 Kommunikationsprozessor zum connection von S7-300 and ET 200M an AS-i;SIE.6GK73432AH010XA0;Siemens;6GK73432AH010XA0;;;1;pce;Switch Ethernet;;;6GK73432AH010XA0;Automates;;;;;;;;;;;4019169853293;;
+Siemens SCALANCE XB008 Unmanaged Industrial Ethernet Switch 8x RJ45;SIE.6GK5008-0BA00-1AB2;Siemens;6GK5008-0BA00-1AB2;;;1;pce;Switch Ethernet;;;SCALANCE XB008;Automates;24V DC;;;;45;100;87;;;;4019169246767;;
 Siemens SIMATIC ET 200SP IM 155-6 PN ST Interface module PROFINET;SIE.6ES7155-6AU01-0BN0;Siemens;6ES7155-6AU01-0BN0;;;1;pce;Module d'interface ET200SP;;;IM 155-6 PN ST;Automates;24V DC;;;;50;117;74;;;;4047623408147;;
 Siemens SIMATIC ET 200SP DI 8x24VDC ST digital input module;SIE.6ES7131-6BF01-0BA0;Siemens;6ES7131-6BF01-0BA0;;;1;pce;Module d'entrées ET200SP;;;DI 8x24VDC ST;Automates;24V DC;;;;15;73;58;;;;4047623408598;;
 Siemens SIMATIC ET 200SP DI 16x24VDC ST digital input module;SIE.6ES7131-6BH01-0BA0;Siemens;6ES7131-6BH01-0BA0;;;1;pce;Module d'entrées ET200SP;;;DI 16x24VDC ST;Automates;24V DC;;;;15;73;58;;;;4047623408550;;
@@ -33127,6 +33165,10 @@ Siemens SIMATIC ET 200SP DQ 16x24VDC/0,5A ST digital output module;SIE.6ES7132-6
 Siemens SIMATIC ET 200SP AI 4xI 2-/4-wire ST analog input module;SIE.6ES7134-6GD01-0BA1;Siemens;6ES7134-6GD01-0BA1;;;1;pce;Module analogique ET200SP;;;AI 4xI ST;Automates;24V DC;;;;15;73;58;;;;4047623409212;;
 Siemens SIMATIC ET 200SP BaseUnit BU15-P16+A0+2D Type A0 hell (neue Potenzialgruppe);SIE.6ES7193-6BP00-0DA0;Siemens;6ES7193-6BP00-0DA0;;;1;pce;BaseUnit ET200SP;;;BU15-P16+A0+2D;Automates;24V DC;;;;15;117;35;;;;4025515080855;;
 Siemens SIMATIC ET 200SP BaseUnit BU15-P16+A0+2B Type A0 dunkel (weitergeführt);SIE.6ES7193-6BP00-0BA0;Siemens;6ES7193-6BP00-0BA0;;;1;pce;BaseUnit ET200SP;;;BU15-P16+A0+2B;Automates;24V DC;;;;15;117;35;;;;4025515080848;;
+Siemens SIMATIC ET 200SP AI 4xI 2-/4-wire ST analog input module;SIE.6ES7134-6GD00-0BA1;Siemens;6ES7134-6GD00-0BA1;;;1;pce;Module analogique ET200SP;;;AI 4xI 2-/4-wire ST;Automates;24V DC;;;;15;73;58;;;;4025515080640;;
+Siemens SIMATIC ET 200SP F-DI 8x24VDC HF fehlersicheres digital input module;SIE.6ES7136-6BA00-0CA0;Siemens;6ES7136-6BA00-0CA0;;;1;pce;Module d'entrées ET200SP;;;F-DI 8x24VDC HF;Automates;24V DC;;;;15;73;58;;;;4025515082743;;
+Siemens SIMATIC ET 200SP TM Count 1x24V Counter module 3DI 2DQ;SIE.6ES7138-6AA00-0BA0;Siemens;6ES7138-6AA00-0BA0;;;1;pce;Module automate;;;TM Count 1x24V;Automates;24V DC;;;;15;73;58;;;;4047623402947;;
+Siemens SIMATIC ET 200SP CPU 1510SP F-1 PN fehlersicher;SIE.6ES7510-1SJ01-0AB0;Siemens;6ES7510-1SJ01-0AB0;;;1;pce;CPU automate;;;CPU 1510SP F-1 PN;Automates;24V DC;;;;100;117;75;;;;;;
 Siemens SIMATIC HMI KTP700 Basic color PN 7 inch Touch;SIE.6AV2123-2GB03-0AX0;Siemens;6AV2123-2GB03-0AX0;;;1;pce;Pupitre opérateur;Touch-Bedienung, PROFINET;;KTP700 Basic color PN;Automates;24V DC;;;;;;;;;;4034106029210;;
 Siemens 6ES7151-3AA23-0AB0, SIMATIC ET 200NO IM 151-3 PN ST;SIE.6ES71513AA230AB0;Siemens;6ES71513AA230AB0;;;1;pce;Module automate;;;6ES71513AA230AB0;Automates;;;;;;;;;;;4025515076339;;
 Siemens 6ES7153-1AA03-0XB0, SIMATIC ET 200M IM 153-1 DP ST for to zu 8 Peripheriemodule;SIE.6ES71531AA030XB0;Siemens;6ES71531AA030XB0;;;1;pce;Module automate;;;6ES71531AA030XB0;Automates;20,4...28,8 V DC;;;;;;;;;;4025515059134;;
@@ -33141,6 +33183,8 @@ Siemens 6ES7332-5HB01-0AB0, SIMATIC S7-300 SM 332,  AO 2x12 bit;SIE.6ES73325HB01
 Siemens 6ES7390-1AE80-0AA0, SIMATIC S7-300 profile rail 480 mm;SIE.6ES73901AE800AA0;Siemens;6ES73901AE800AA0;;;1;pce;Module automate;;;6ES73901AE800AA0;Automates;;;;;;;;;;;4025515061885;;
 Siemens 6ES7510-1DJ01-0AB0, SIMATIC ET 200SP CPU 1510SP-1 PN;SIE.6ES75101DJ010AB0;Siemens;6ES75101DJ010AB0;;;1;pce;Module automate;;;6ES75101DJ010AB0;Automates;;;;;;;;;;;4047623406044;;
 Siemens 6ES7511-1CK01-0AB0, SIMATIC S7-1500 CPU 1511C-1 PN 16DI/16DO/5AI/2AO;SIE.6ES75111CK010AB0;Siemens;6ES75111CK010AB0;;;1;pce;Module automate;;;6ES75111CK010AB0;Automates;19,2...28,8 V DC;;;;;;;;;;4047623409168;;
+Siemens SIMATIC S7 Memory Card 4 MB;SIE.6ES7954-8LC03-0AA0;Siemens;6ES7954-8LC03-0AA0;;;1;pce;Carte mémoire;;;6ES7954-8LC03-0AA0;Automates;;;;;24;32;2.1;;;;;;
+Siemens SIMATIC S7 Memory Card 12 MB;SIE.6ES7954-8LE03-0AA0;Siemens;6ES7954-8LE03-0AA0;;;1;pce;Carte mémoire;;;6ES7954-8LE03-0AA0;Automates;;;;;24;32;2.1;;;;;;
 Siemens SIMATIC S7-1200 CPU 1212C DC/DC/DC 8DI 6DQ 2AI PROFINET;SIE.6ES7212-1AE40-0XB0;Siemens;6ES7212-1AE40-0XB0;;;1;pce;CPU automate;;;CPU 1212C DC/DC/DC;Automates;24V DC;;;;90;100;75;;;;4047623402701;;
 Siemens SIMATIC S7-1200 CPU 1214C DC/DC/DC 14DI 10DQ 2AI PROFINET;SIE.6ES7214-1AG40-0XB0;Siemens;6ES7214-1AG40-0XB0;;;1;pce;CPU automate;;;CPU 1214C DC/DC/DC;Automates;24V DC;;;;110;100;75;;;;4047623402787;;
 Siemens SIMATIC S7-1200 CPU 1215C DC/DC/DC 14DI 10DQ 2AI 2AQ 2xPN;SIE.6ES7215-1AG40-0XB0;Siemens;6ES7215-1AG40-0XB0;;;1;pce;CPU automate;;;CPU 1215C DC/DC/DC;Automates;24V DC;;;;130;100;75;;;;4047623402756;;
@@ -39085,6 +39129,7 @@ Siemens SIRIUS 3RW5234-6TC14 Soft starter 3-ph. 55kW 113A 200-480V 110-250V AC T
 Siemens SIRIUS 3RW5235-6TC14 Soft starter 3-ph. 75kW 143A 200-480V 110-250V AC Thermistor;SIE.3RW5235-6TC14;Siemens;3RW5235-6TC14;;;1;pce;Démarreur progressif;;;3RW5235 75kW 230V;Convertisseurs;400V AC;143A;;;;;;;;;4047621038636;;75 kW
 Siemens SIRIUS 3RW5236-6TC14 Soft starter 3-ph. 90kW 171A 200-480V 110-250V AC Thermistor;SIE.3RW5236-6TC14;Siemens;3RW5236-6TC14;;;1;pce;Démarreur progressif;;;3RW5236 90kW 230V;Convertisseurs;400V AC;171A;;;;;;;;;4047621038797;;90 kW
 Siemens SIRIUS 3RW5243-6TC14 Soft starter 3-ph. 110kW 210A 200-480V 110-250V AC Thermistor;SIE.3RW5243-6TC14;Siemens;3RW5243-6TC14;;;1;pce;Démarreur progressif;;;3RW5243 110kW 230V;Convertisseurs;400V AC;210A;;;;;;;;;4047621037523;;110 kW
+Siemens SINAMICS G120C Frequency inverter 0,55kW 3-phase 400V AC Filter A PROFINET;SIE.6SL3210-1KE11-8AF1;Siemens;6SL3210-1KE11-8AF1;;;1;pce;Variateur de fréquence;;;SINAMICS G120C 0,55kW 3~;Convertisseurs;400V AC;1,7 A;;;73;196;208;;;;4042948663776;;0,55 kW
 Siemens 6SL3000-0CE24-0AA0, Netzdrossel 74, 0 A;SIE.6SL30000CE240AA0;Siemens;6SL30000CE240AA0;;;1;pce;Inductance de ligne;;;6SL30000CE240AA0;Convertisseurs;;;;;;;;;;;;;
 Siemens SINAMICS V20 Frequency inverter 0,37kW 1-phase 230V AC ungefiltert;SIE.6SL3210-5BB13-7UV1;Siemens;6SL3210-5BB13-7UV1;;;1;pce;Variateur de fréquence;;;SINAMICS V20 0,37kW 1~;Convertisseurs;230V AC;;;;;;;;;;4042948669822;;0,37 kW
 Siemens SINAMICS V20 Frequency inverter 0,75kW 1-phase 230V AC ungefiltert;SIE.6SL3210-5BB17-5UV1;Siemens;6SL3210-5BB17-5UV1;;;1;pce;Variateur de fréquence;;;SINAMICS V20 0,75kW 1~;Convertisseurs;230V AC;;;;;;;;;;4042948669860;;0,75 kW
@@ -39096,6 +39141,8 @@ Siemens SINAMICS V20 Frequency inverter 4,0kW 3-phase 400V AC ungefiltert;SIE.6S
 Siemens SINAMICS V20 Frequency inverter 7,5kW 3-phase 400V AC ungefiltert;SIE.6SL3210-5BE27-5UV0;Siemens;6SL3210-5BE27-5UV0;;;1;pce;Variateur de fréquence;;;SINAMICS V20 7,5kW 3~;Convertisseurs;400V AC;;;;;;;;;;6940408102811;;7,5 kW
 Siemens SINAMICS V20 Frequency inverter 11kW 3-phase 400V AC ungefiltert;SIE.6SL3210-5BE31-1UV0;Siemens;6SL3210-5BE31-1UV0;;;1;pce;Variateur de fréquence;;;SINAMICS V20 11kW 3~;Convertisseurs;400V AC;;;;;;;;;;6940408102828;;11 kW
 Siemens SINAMICS V20 Frequency inverter 15kW 3-phase 400V AC ungefiltert;SIE.6SL3210-5BE31-5UV0;Siemens;6SL3210-5BE31-5UV0;;;1;pce;Variateur de fréquence;;;SINAMICS V20 15kW 3~;Convertisseurs;400V AC;;;;;;;;;;6940408102835;;15 kW
+Siemens SINAMICS V20 Frequency inverter 0,12kW 1-phase 230V AC ungefiltert;SIE.6SL3210-5BB11-2UV0;Siemens;6SL3210-5BB11-2UV0;;;1;pce;Variateur de fréquence;;;SINAMICS V20 0,12kW 1~;Convertisseurs;230V AC;0,9 A;;;90;150;145.5;;;;4042948664810;;0,12 kW
+Siemens SINAMICS V20 Frequency inverter 4kW 3-phase 400V AC gefiltert;SIE.6SL3210-5BE24-0CV0;Siemens;6SL3210-5BE24-0CV0;;;1;pce;Variateur de fréquence;;;SINAMICS V20 4kW 3~;Convertisseurs;400V AC;8,8 A;;;140;160;164.5;;;;;;4 kW
 Siemens UAC:FN344037115E2FAJ – Line Harmonics Filter, 3AC 380-415 V, 54;SI.UACFN344037115E2FAJ;Siemens;UACFN344037115E2FAJ;;;1;pce;Convertisseur / Entraînement;;;UAC:FN344037115E2FAJ;Convertisseurs;415 V;;;;;;;;;;4042948697191;;
 Siemens UAC:FN344075116E2FAJ – Line Harmonics Filter, 3AC 380-415 V, 11;SI.UACFN344075116E2FAJ;Siemens;UACFN344075116E2FAJ;;;1;pce;Convertisseur / Entraînement;;;UAC:FN344075116E2FAJ;Convertisseurs;415 V;;;;;;;;;;4042948697238;;
 Siemens UAC:FN344022115E2FAJ – Line Harmonics Filter, 3AC 380-415 V, 32;SI.UACFN344022115E2FAJ;Siemens;UACFN344022115E2FAJ;;;1;pce;Convertisseur / Entraînement;;;UAC:FN344022115E2FAJ;Convertisseurs;415 V;;;;;;;;;;4042948697177;;

@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-28T17:51:00Z",
-  "commit": "1773192",
+  "database_updated": "2026-12-28T19:45:16Z",
+  "commit": "8449fe6",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "3c837b06ef2303cbbcc4953c66e0ccf41b1cb0b415bfd63df0ac21e3585e16df",
+  "all_sha256": "b6fda63b54a0b77aa9d5e4d6e4533a8f509b710296db63171490e605e86fd68a",
   "manufacturers": [
     {
       "id": "abb",
@@ -448,9 +448,9 @@
       "id": "harting",
       "name": "HARTING",
       "file": "manufacturers_de/harting.csv",
-      "items": 34,
-      "updated": "2026-12-28T17:51:00Z",
-      "sha256": "ffebc653d8336dfadd65d01dffd02d3eb25687a2ab48ededeb3c4f2c37396472"
+      "items": 41,
+      "updated": "2026-12-28T19:00:53Z",
+      "sha256": "fcd75382e9e60a621dc211aabcab3c9a86e742a6d2b527cafaa3456ad728ddc3"
     },
     {
       "id": "heinrich_kopp_gmbh",
@@ -645,6 +645,14 @@
       "sha256": "21cd7d8fa1daac4cc5c22d966a1bbf4e16645eca8985a7e8b437b1258d8e93a3"
     },
     {
+      "id": "lovato_electric",
+      "name": "Lovato Electric",
+      "file": "manufacturers_de/lovato_electric.csv",
+      "items": 30,
+      "updated": "2026-12-28T19:45:16Z",
+      "sha256": "5b5691359b811d85a924b1a7d01ec59e04bfa650f4bdcf289f32db107e7a76f0"
+    },
+    {
       "id": "lucom",
       "name": "LUCOM",
       "file": "manufacturers_de/lucom.csv",
@@ -672,9 +680,9 @@
       "id": "mean_well",
       "name": "MEAN WELL",
       "file": "manufacturers_de/mean_well.csv",
-      "items": 34,
-      "updated": "2026-12-28T17:51:00Z",
-      "sha256": "6184ab8f625b11be1130bad454838a698089760d67a5dc2f538d05c713ae4f48"
+      "items": 47,
+      "updated": "2026-12-28T18:50:02Z",
+      "sha256": "81ded1d453b9a97e48e0c3c29e3adc2bd2d9bc010396894967c7b497ce460991"
     },
     {
       "id": "mennekes",
@@ -720,9 +728,9 @@
       "id": "moxa",
       "name": "Moxa",
       "file": "manufacturers_de/moxa.csv",
-      "items": 5,
-      "updated": "2026-12-28T17:51:00Z",
-      "sha256": "7ea3660ce11299d1ca93f0bbcfee0c00bb94616b4efde1e23e19dde767fef641"
+      "items": 7,
+      "updated": "2026-12-28T19:00:53Z",
+      "sha256": "cef004e71db094da47fc75fb342b9f20c821456e00d0ea854398fe5b6feb08da"
     },
     {
       "id": "murrelektronik",
@@ -768,9 +776,9 @@
       "id": "omron",
       "name": "Omron",
       "file": "manufacturers_de/omron.csv",
-      "items": 25,
-      "updated": "2026-12-28T17:51:00Z",
-      "sha256": "bee1d3dbac82e133d51504a4c1ad3078d6f1482529b4e7e9efbc6dfc3b3dc430"
+      "items": 122,
+      "updated": "2026-12-28T19:45:16Z",
+      "sha256": "16adc007b051468b24070f9dec1c48ba6ebde3a3add8edcb249c6e5067b2cab4"
     },
     {
       "id": "oppermann_regelgeraete",
@@ -968,9 +976,9 @@
       "id": "siemens",
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
-      "items": 44571,
-      "updated": "2026-12-28T17:51:00Z",
-      "sha256": "396aeca51f45e180e5eb50a46d0435464c107ee2463ffd5df64c7ab3ee3046bd"
+      "items": 44618,
+      "updated": "2026-12-28T18:50:02Z",
+      "sha256": "689b147273ae3eacbd5ade7fdc1ad4a5c87501bb35d4cfb2c94b00dd3b238d86"
     },
     {
       "id": "sma",
@@ -1083,6 +1091,14 @@
       "items": 6,
       "updated": "2026-12-28T17:51:00Z",
       "sha256": "46160fe644290215643761ba425c3b84e084380779f625b34fdd7e2c7bdba5c0"
+    },
+    {
+      "id": "toshiba",
+      "name": "Toshiba",
+      "file": "manufacturers_de/toshiba.csv",
+      "items": 21,
+      "updated": "2026-12-28T19:00:53Z",
+      "sha256": "c116f31c1d6d91e8365c5f2fea6f0b7a15904bcc2aa763b575ef8f1626ab4787"
     },
     {
       "id": "tp_link",
@@ -1243,6 +1259,14 @@
       "items": 25,
       "updated": "2026-12-28T17:51:00Z",
       "sha256": "8a7f9a7a089640248a6b16b0514378f0399ac8880924ee9d443a730ff76d187f"
+    },
+    {
+      "id": "yaskawa",
+      "name": "Yaskawa",
+      "file": "manufacturers_de/yaskawa.csv",
+      "items": 5,
+      "updated": "2026-12-28T19:00:53Z",
+      "sha256": "9ce05de3d72a4dddbed9dbe1638ef0c0b20f99bdd4390f5a38b845809d51332a"
     },
     {
       "id": "zennio",

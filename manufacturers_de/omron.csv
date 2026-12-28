@@ -1,6 +1,32 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Omron P2RF-05-PU Relaissockel 5-polig Push-in Hutschiene;OMRON.P2RF-05-PU;Omron;P2RF-05-PU;;;1;stk;Relaissockel;;;P2RF-05-PU;Relais, Schütze;;;;;15,5;90;52,1;;;;;;
+Omron P2RF-05-S Relaissockel 5-polig Federklemme Hutschiene;OMRON.P2RF-05-S;Omron;P2RF-05-S;;;1;stk;Relaissockel;;;P2RF-05-S;Relais, Schütze;;;;;18;92;32,6;;;;;;
+Omron P2RF-08-S Relaissockel 8-polig Federklemme Hutschiene;OMRON.P2RF-08-S;Omron;P2RF-08-S;;;1;stk;Relaissockel;;;P2RF-08-S;Relais, Schütze;;;;;18;92;32,6;;;;;;
+Omron PYF08S Relaissockel 8-polig Federklemme Hutschiene;OMRON.PYF08S;Omron;PYF08S;;;1;stk;Relaissockel;;;PYF08S;Relais, Schütze;;;;;23,2;85;38,2;;;;;;
+Omron PYF-14-PU Relaissockel 14-polig Push-in Hutschiene;OMRON.PYF-14-PU;Omron;PYF-14-PU;;;1;stk;Relaissockel;;;PYF-14-PU;Relais, Schütze;;;;;31;90;67,5;;;;;;
 Omron G9SE-221-T05 DC24 Sicherheitsrelais, 24V DC, 4 Sicherheitsausgänge 5A, 2x 5s Ausschaltverzögerung, PNP-Hilfsausgang;OMRON.679416;Omron;679416;;Omron;1;stk;Sicherheitsrelais;;;G9SE-221-T05 DC24;Relais, Schütze;24V DC;5A;;;22,5;133;111,6;;;;4549734169356;;
+Omron A22NE-M-P202-N Not-Halt-Taster 40mm Drehentriegelung 2NC Push-in;OMRON.A22NE-M-P202-N;Omron;A22NE-M-P202-N;;;1;stk;Not-Halt-Taster;;;A22NE-M-P202-N;Sensorik, Schalter und Taster;;;;;;;;;;;;;
+Omron A22NZ-2BM-NBA Wahlschalter 22mm 2 Stellungen rastend schwarz Betätiger;OMRON.A22NZ-2BM-NBA;Omron;A22NZ-2BM-NBA;;;1;stk;Wahlschalter;;;A22NZ-2BM-NBA;Sensorik, Schalter und Taster;;;;;;;;;;;;;
+Omron A22NZ-2BM-01AA Schlüsselschalter 22mm 2 Stellungen Betätiger;OMRON.A22NZ-2BM-01AA;Omron;A22NZ-2BM-01AA;;;1;stk;Schlüsselschalter;;;A22NZ-2BM-01AA;Sensorik, Schalter und Taster;;;;;;;;;;;;;
+Omron A22NZ-BNM-NBA Drucktaster 22mm flach schwarz Betätiger;OMRON.A22NZ-BNM-NBA;Omron;A22NZ-BNM-NBA;;;1;stk;Drucktaster;;;A22NZ-BNM-NBA;Sensorik, Schalter und Taster;;;;;;;;;;;;;
+Omron A22NZ-BGM-TAA Leuchtdrucktaster 22mm blau Betätiger;OMRON.A22NZ-BGM-TAA;Omron;A22NZ-BGM-TAA;;;1;stk;Leuchtdrucktaster;;;A22NZ-BGM-TAA;Sensorik, Schalter und Taster;;;;;;;;;;;;;
+Omron A22NZ-BGM-TGA Leuchtdrucktaster 22mm grün Betätiger;OMRON.A22NZ-BGM-TGA;Omron;A22NZ-BGM-TGA;;;1;stk;Leuchtdrucktaster;;;A22NZ-BGM-TGA;Sensorik, Schalter und Taster;;;;;;;;;;;;;
+Omron M22N-BN-TGA-GC LED-Meldeleuchte 22mm grün 24V AC/DC;OMRON.M22N-BN-TGA-GC;Omron;M22N-BN-TGA-GC;;;1;stk;Meldeleuchte;;;M22N-BN-TGA-GC;Sensorik, Schalter und Taster;24V AC/DC;;;;;;;;;;;;
+Omron M22N-BN-TWA-WC LED-Meldeleuchte 22mm weiß 24V AC/DC;OMRON.M22N-BN-TWA-WC;Omron;M22N-BN-TWA-WC;;;1;stk;Meldeleuchte;;;M22N-BN-TWA-WC;Sensorik, Schalter und Taster;24V AC/DC;;;;;;;;;;;;
+Omron E3FA-RP21 Reflexionslichtschranke M18 4m PNP Stecker M12;OMRON.E3FA-RP21;Omron;E3FA-RP21;;;1;stk;Lichtschranke;;;E3FA-RP21;Sensorik, Schalter und Taster;10-30V DC;;;;;;;;;;;;
+Omron F3SG-4PGA1370-4L Sicherheits-Lichtgitter Typ 4 4-strahlig 0,5-70m 1370mm;OMRON.F3SG-4PGA1370-4L;Omron;F3SG-4PGA1370-4L;;;1;stk;Lichtgitter;;;F3SG-4PGA1370-4L;Sensorik, Schalter und Taster;24V DC;;;;;;;;;;;;
+Omron H7CC-AUD Digitalzähler 6-stellig 48x48mm Relais und Transistor;OMRON.H7CC-AUD;Omron;H7CC-AUD;;;1;stk;Zähler;;;H7CC-AUD;Sensorik, Schalter und Taster;12-48V DC / 24V AC;;;;48;48;78;;;;;;
+Omron S8VK-G06012 Hutschienen-Netzteil 1-phasig 12V DC 4,5A 60W;OMRON.S8VK-G06012;Omron;S8VK-G06012;;;1;stk;Netzteil;;;S8VK-G06012;Spannungsquelle und Generator;12V DC;4,5A;;;32;90;110;;;;;;60 W
+Omron S8VK-C12024 Hutschienen-Netzteil 1-phasig 24V DC 5A 120W;OMRON.S8VK-C12024;Omron;S8VK-C12024;;;1;stk;Netzteil;;;S8VK-C12024;Spannungsquelle und Generator;24V DC;5A;;;40;125;113;;;;;;120 W
+Omron S8VK-G06024 Hutschienen-Netzteil 1-phasig 24V DC 2,5A 60W;OMRON.S8VK-G06024;Omron;S8VK-G06024;;;1;stk;Netzteil;;;S8VK-G06024;Spannungsquelle und Generator;24V DC;2,5A;;;32;90;110;;;;;;60 W
+Omron S8VK-G12024 Hutschienen-Netzteil 1-phasig 24V DC 5A 120W;OMRON.S8VK-G12024;Omron;S8VK-G12024;;;1;stk;Netzteil;;;S8VK-G12024;Spannungsquelle und Generator;24V DC;5A;;;40;125;113;;;;;;120 W
+Omron S8VK-G48024 Hutschienen-Netzteil 1-phasig 24V DC 20A 480W;OMRON.S8VK-G48024;Omron;S8VK-G48024;;;1;stk;Netzteil;;;S8VK-G48024;Spannungsquelle und Generator;24V DC;20A;;;95;125;140;;;;;;480 W
+Omron S8VK-G24024 Hutschienen-Netzteil 1-phasig 24V DC 10A 240W;OMRON.S8VK-G24024;Omron;S8VK-G24024;;;1;stk;Netzteil;;;S8VK-G24024;Spannungsquelle und Generator;24V DC;10A;;;60;125;140;;;;;;240 W
+Omron S8VK-T12024 Hutschienen-Netzteil 3-phasig 24V DC 5A 120W;OMRON.S8VK-T12024;Omron;S8VK-T12024;;;1;stk;Netzteil;;;S8VK-T12024;Spannungsquelle und Generator;24V DC;5A;;;40;125;113;;;;;;120 W
+Omron S8VK-T48024 Hutschienen-Netzteil 3-phasig 24V DC 20A 480W;OMRON.S8VK-T48024;Omron;S8VK-T48024;;;1;stk;Netzteil;;;S8VK-T48024;Spannungsquelle und Generator;24V DC;20A;;;95;125;140;;;;;;480 W
+Omron S8VK-T24024 Hutschienen-Netzteil 3-phasig 24V DC 10A 240W;OMRON.S8VK-T24024;Omron;S8VK-T24024;;;1;stk;Netzteil;;;S8VK-T24024;Spannungsquelle und Generator;24V DC;10A;;;60;125;140;;;;;;240 W
+Omron S8VK-T96024 Hutschienen-Netzteil 3-phasig 24V DC 40A 960W;OMRON.S8VK-T96024;Omron;S8VK-T96024;;;1;stk;Netzteil;;;S8VK-T96024;Spannungsquelle und Generator;24V DC;40A;;;135;125;170;;;;;;960 W
 Omron CJ1W-ID232 Digitaleingangsmodul, 32x 24V DC, MIL-Steckverbinder;OMRON.177394;Omron;177394;;Omron;1;stk;SPS Eingangsmodul;;;CJ1W-ID232;SPS;24V DC;;;;20;90;83,6;;;;4547648050319;;
 Omron CJ1W-AD041-V1 Analogeingangsmodul, 4 AI, 1-5V / 4-20mA;OMRON.CJ1W-AD041-V1;Omron;CJ1W-AD041-V1;;;1;stk;SPS Analogmodul;;;CJ1W-AD041-V1;SPS;;;;;31;;;;;;;;
 Omron CJ1W-AD04U Analogeingangsmodul, 4 AI, universal;OMRON.CJ1W-AD04U;Omron;CJ1W-AD04U;;;1;stk;SPS Analogmodul;;;CJ1W-AD04U;SPS;;;;;31;;;;;;;;
@@ -24,4 +50,75 @@ Omron CJ2M-CPU31 CPU, 2560 I/O, 5k Steps;OMRON.CJ2M-CPU31;Omron;CJ2M-CPU31;;;1;s
 Omron CJ2M-CPU32 CPU, 2560 I/O, 10k Steps;OMRON.CJ2M-CPU32;Omron;CJ2M-CPU32;;;1;stk;SPS CPU;;;CJ2M-CPU32;SPS;;;;;62;90;84,5;;;;;;
 Omron CJ2M-CPU33 CPU, 2560 I/O, 20k Steps;OMRON.CJ2M-CPU33;Omron;CJ2M-CPU33;;;1;stk;SPS CPU;;;CJ2M-CPU33;SPS;;;;;62;90;84,5;;;;;;
 Omron CJ2M-MD212 Pulse I/O Modul, 10 DI / 6 DO, PNP, MIL-Steckverbinder;OMRON.CJ2M-MD212;Omron;CJ2M-MD212;;;1;stk;SPS E/A-Modul;;;CJ2M-MD212;SPS;;;;;20;90;83,8;;;;;;
+Omron CP1L-EL20DR-D Kompakt-SPS mit Ethernet 12DI 8DO Relais 24V DC;OMRON.CP1L-EL20DR-D;Omron;CP1L-EL20DR-D;;;1;stk;SPS CPU;;;CP1L-EL20DR-D;SPS;24V DC;;;;130;90;85;;;;4548583106604;;
+Omron CP1L-EL20DT1-D Kompakt-SPS mit Ethernet 12DI 8DO PNP 24V DC;OMRON.CP1L-EL20DT1-D;Omron;CP1L-EL20DT1-D;;;1;stk;SPS CPU;;;CP1L-EL20DT1-D;SPS;24V DC;;;;130;90;85;;;;4548583106628;;
+Omron CP1L-EM30DR-D Kompakt-SPS mit Ethernet 18DI 12DO Relais 24V DC;OMRON.CP1L-EM30DR-D;Omron;CP1L-EM30DR-D;;;1;stk;SPS CPU;;;CP1L-EM30DR-D;SPS;24V DC;;;;130;90;85;;;;4548583106635;;
+Omron CP1L-EM30DT1-D Kompakt-SPS mit Ethernet 18DI 12DO PNP 24V DC;OMRON.CP1L-EM30DT1-D;Omron;CP1L-EM30DT1-D;;;1;stk;SPS CPU;;;CP1L-EM30DT1-D;SPS;24V DC;;;;130;90;85;;;;4548583106659;;
+Omron CP1L-EM40DR-D Kompakt-SPS mit Ethernet 24DI 16DO Relais 24V DC;OMRON.CP1L-EM40DR-D;Omron;CP1L-EM40DR-D;;;1;stk;SPS CPU;;;CP1L-EM40DR-D;SPS;24V DC;;;;150;90;85;;;;4548583106666;;
+Omron CP1L-EM40DT1-D Kompakt-SPS mit Ethernet 24DI 16DO PNP 24V DC;OMRON.CP1L-EM40DT1-D;Omron;CP1L-EM40DT1-D;;;1;stk;SPS CPU;;;CP1L-EM40DT1-D;SPS;24V DC;;;;150;90;85;;;;4548583106680;;
+Omron CP2E-N20DR-D Kompakt-SPS mit Ethernet 12DI 8DO Relais 24V DC;OMRON.CP2E-N20DR-D;Omron;CP2E-N20DR-D;;;1;stk;SPS CPU;;;CP2E-N20DR-D;SPS;24V DC;;;;86;90;80;;;;;;
+Omron CP2E-N14DR-D Kompakt-SPS mit Ethernet 8DI 6DO Relais 24V DC;OMRON.CP2E-N14DR-D;Omron;CP2E-N14DR-D;;;1;stk;SPS CPU;;;CP2E-N14DR-D;SPS;24V DC;;;;86;90;80;;;;;;
+Omron CP2E-N30DR-D Kompakt-SPS mit Ethernet 18DI 12DO Relais 24V DC;OMRON.CP2E-N30DR-D;Omron;CP2E-N30DR-D;;;1;stk;SPS CPU;;;CP2E-N30DR-D;SPS;24V DC;;;;130;90;80;;;;;;
+Omron CP2E-N40DR-D Kompakt-SPS mit Ethernet 24DI 16DO Relais 24V DC;OMRON.CP2E-N40DR-D;Omron;CP2E-N40DR-D;;;1;stk;SPS CPU;;;CP2E-N40DR-D;SPS;24V DC;;;;150;90;80;;;;;;
+Omron CP1W-16ER Erweiterungsmodul 16DO Relais;OMRON.CP1W-16ER;Omron;CP1W-16ER;;;1;stk;SPS-Erweiterung;;;CP1W-16ER;SPS;;2A;;;86;90;50;;;;4547648359832;;
+Omron CP1W-16ET1 Erweiterungsmodul 16DO PNP;OMRON.CP1W-16ET1;Omron;CP1W-16ET1;;;1;stk;SPS-Erweiterung;;;CP1W-16ET1;SPS;;0,3A;;;86;90;50;;;;4547648573085;;
+Omron CP1W-20EDR1 Erweiterungsmodul 12DI 24V DC 8DO Relais;OMRON.CP1W-20EDR1;Omron;CP1W-20EDR1;;;1;stk;SPS-Erweiterung;;;CP1W-20EDR1;SPS;24V DC;2A;;;86;90;50;;;;4547648359849;;
+Omron CP1W-20EDT1 Erweiterungsmodul 12DI 24V DC 8DO PNP;OMRON.CP1W-20EDT1;Omron;CP1W-20EDT1;;;1;stk;SPS-Erweiterung;;;CP1W-20EDT1;SPS;24V DC;0,3A;;;86;90;50;;;;;;
+Omron CP1W-32ER Erweiterungsmodul 32DO Relais;OMRON.CP1W-32ER;Omron;CP1W-32ER;;;1;stk;SPS-Erweiterung;;;CP1W-32ER;SPS;;2A;;;150;90;50;;;;;;
+Omron CP1W-40EDR Erweiterungsmodul 24DI 24V DC 16DO Relais;OMRON.CP1W-40EDR;Omron;CP1W-40EDR;;;1;stk;SPS-Erweiterung;;;CP1W-40EDR;SPS;24V DC;2A;;;150;90;50;;;;4547648359856;;
+Omron CP1W-8ED Erweiterungsmodul 8DI 24V DC;OMRON.CP1W-8ED;Omron;CP1W-8ED;;;1;stk;SPS-Erweiterung;;;CP1W-8ED;SPS;24V DC;;;;66;90;50;;;;4547648510950;;
+Omron CP1W-8ER Erweiterungsmodul 8DO Relais;OMRON.CP1W-8ER;Omron;CP1W-8ER;;;1;stk;SPS-Erweiterung;;;CP1W-8ER;SPS;;2A;;;66;90;50;;;;;;
+Omron CP1W-32ET1 Erweiterungsmodul 32DO PNP;OMRON.CP1W-32ET1;Omron;CP1W-32ET1;;;1;stk;SPS-Erweiterung;;;CP1W-32ET1;SPS;;0,3A;;;150;90;50;;;;;;
+Omron CP1W-8ET1 Erweiterungsmodul 8DO PNP;OMRON.CP1W-8ET1;Omron;CP1W-8ET1;;;1;stk;SPS-Erweiterung;;;CP1W-8ET1;SPS;;0,3A;;;66;;50;;;;;;
+Omron CP1W-AD042 Analoges Erweiterungsmodul 4AI;OMRON.CP1W-AD042;Omron;CP1W-AD042;;;1;stk;SPS Analogmodul;;;CP1W-AD042;SPS;;;;;86;90;50;;;;;;
+Omron CP1W-MAD11 Analoges Erweiterungsmodul 2AI 1AQ;OMRON.CP1W-MAD11;Omron;CP1W-MAD11;;;1;stk;SPS Analogmodul;;;CP1W-MAD11;SPS;;;;;86;90;50;;;;;;
+Omron CJ1W-CORT21 CAN-Schnittstellenmodul frei programmierbar;OMRON.CJ1W-CORT21;Omron;CJ1W-CORT21;;;1;stk;SPS Kommunikationsmodul;;;CJ1W-CORT21;SPS;;;;;31;90;78,7;;;;;;
+Omron NX102-9000 Maschinensteuerung EtherCAT EtherNet/IP 4 PTP-Achsen;OMRON.NX102-9000;Omron;NX102-9000;;;1;stk;SPS CPU;;;NX102-9000;SPS;24V DC;;;;66;100;100;;;;;;
+Omron NX1P2-1040DT1 Maschinensteuerung EtherCAT EtherNet/IP 24DI 16DO PNP;OMRON.NX1P2-1040DT1;Omron;NX1P2-1040DT1;;;1;stk;SPS CPU;;;NX1P2-1040DT1;SPS;24V DC;;;;;100;71;;;;;;
+Omron NX1P2-9024DT1 Maschinensteuerung EtherCAT EtherNet/IP 14DI 10DO PNP;OMRON.NX1P2-9024DT1;Omron;NX1P2-9024DT1;;;1;stk;SPS CPU;;;NX1P2-9024DT1;SPS;24V DC;;;;;100;71;;;;;;
+Omron NX1P2-9B24DT1 Maschinensteuerung EtherCAT EtherNet/IP 14DI 10DO PNP;OMRON.NX1P2-9B24DT1;Omron;NX1P2-9B24DT1;;;1;stk;SPS CPU;;;NX1P2-9B24DT1;SPS;24V DC;;;;130;100;71;;;;;;
+Omron NX1P2-9B40DT1 Maschinensteuerung EtherCAT EtherNet/IP 24DI 16DO PNP;OMRON.NX1P2-9B40DT1;Omron;NX1P2-9B40DT1;;;1;stk;SPS CPU;;;NX1P2-9B40DT1;SPS;24V DC;;;;154;100;71;;;;;;
+Omron NX-ECC203 EtherCAT-Koppler für NX-I/O 2 Ports;OMRON.NX-ECC203;Omron;NX-ECC203;;;1;stk;SPS Kommunikationsmodul;;;NX-ECC203;SPS;24V DC;;;;46;100;80;;;;;;
+Omron NX-EIC202 EtherNet/IP-Koppler für NX-I/O 2 Ports;OMRON.NX-EIC202;Omron;NX-EIC202;;;1;stk;SPS Kommunikationsmodul;;;NX-EIC202;SPS;24V DC;;;;46;100;80;;;;;;
+Omron NX-SL3300 Sicherheits-CPU;OMRON.NX-SL3300;Omron;NX-SL3300;;;1;stk;Sicherheitssteuerung;;;NX-SL3300;SPS;;;;;30;100;71;;;;4548583377042;;
+Omron NX-SID800 Sicherheits-Eingangsmodul 8DI PNP 24V DC;OMRON.NX-SID800;Omron;NX-SID800;;;1;stk;SPS Eingangsmodul;;;NX-SID800;SPS;24V DC;;;;12;104,5;80,1;;;;4548583377080;;
+Omron NX-SOD400 Sicherheits-Ausgangsmodul 4DO PNP 24V DC 0,5A;OMRON.NX-SOD400;Omron;NX-SOD400;;;1;stk;SPS Ausgangsmodul;;;NX-SOD400;SPS;24V DC;0,5A;;;12;104,5;80,1;;;;4548583377066;;
+Omron NX-AD2204 Analogeingangsmodul, 2 AI, 4-20mA, differential;OMRON.NX-AD2204;Omron;NX-AD2204;;;1;stk;SPS Analogmodul;;;NX-AD2204;SPS;;;;;12;;;;;;4548583353336;;
+Omron NX-AD2604 Analogeingangsmodul, 2 AI, ±10V, differential;OMRON.NX-AD2604;Omron;NX-AD2604;;;1;stk;SPS Analogmodul;;;NX-AD2604;SPS;;;;;12;;;;;;4548583353244;;
+Omron NX-AD3204 Analogeingangsmodul, 4 AI, 4-20mA, differential;OMRON.NX-AD3204;Omron;NX-AD3204;;;1;stk;SPS Analogmodul;;;NX-AD3204;SPS;;;;;12;;;;;;4548583353367;;
+Omron NX-AD3604 Analogeingangsmodul, 4 AI, ±10V, differential;OMRON.NX-AD3604;Omron;NX-AD3604;;;1;stk;SPS Analogmodul;;;NX-AD3604;SPS;;;;;12;;;;;;4548583353275;;
+Omron NX-AD4203 Analogeingangsmodul, 8 AI, 4-20mA, single-ended;OMRON.NX-AD4203;Omron;NX-AD4203;;;1;stk;SPS Analogmodul;;;NX-AD4203;SPS;;;;;12;;;;;;4548583353381;;
+Omron NX-AD4204 Analogeingangsmodul, 8 AI, 4-20mA, differential;OMRON.NX-AD4204;Omron;NX-AD4204;;;1;stk;SPS Analogmodul;;;NX-AD4204;SPS;;;;;12;;;;;;4548583353398;;
+Omron NX-AD4604 Analogeingangsmodul, 8 AI, ±10V;OMRON.NX-AD4604;Omron;NX-AD4604;;;1;stk;SPS Analogmodul;;;NX-AD4604;SPS;;;;;12;;;;;;4548583353305;;
+Omron NX-DA2203 Analoges Ausgangsmodul, 2 AO, 4-20mA;OMRON.NX-DA2203;Omron;NX-DA2203;;;1;stk;SPS Analogmodul;;;NX-DA2203;SPS;;;;;12;;;;;;4548583353459;;
+Omron NX-DA2603 Analoges Ausgangsmodul, 2 AO, ±10V;OMRON.NX-DA2603;Omron;NX-DA2603;;;1;stk;SPS Analogmodul;;;NX-DA2603;SPS;;;;;12;;;;;;4548583353411;;
+Omron NX-DA3203 Analoges Ausgangsmodul, 4 AO, 4-20mA;OMRON.NX-DA3203;Omron;NX-DA3203;;;1;stk;SPS Analogmodul;;;NX-DA3203;SPS;;;;;12;;;;;;4548583353473;;
+Omron NX-DA3603 Analoges Ausgangsmodul, 4 AO, ±10V;OMRON.NX-DA3603;Omron;NX-DA3603;;;1;stk;SPS Analogmodul;;;NX-DA3603;SPS;;;;;12;;;;;;4548583353435;;
+Omron NX-EC0222 Encoder-Eingangsmodul (inkremental), 2 Kanäle, PNP, 500 kHz, 24V DC;OMRON.NX-EC0222;Omron;NX-EC0222;;;1;stk;SPS Modul;;;NX-EC0222;SPS;24V DC;;;;12;;;;;;4548583353626;;
+Omron NX-ID4442 Digitaleingangsmodul, 8 DI, PNP, 24V DC, Push-In-Klemmen;OMRON.NX-ID4442;Omron;NX-ID4442;;;1;stk;SPS Eingangsmodul;;;NX-ID4442;SPS;24V DC;;;;12;;;;;;4548583353039;;
+Omron NX-ID5442 Digitaleingangsmodul, 16 DI, PNP, 24V DC, Push-In-Klemmen;OMRON.NX-ID5442;Omron;NX-ID5442;;;1;stk;SPS Eingangsmodul;;;NX-ID5442;SPS;24V DC;;;;12;;;;;;4548583353053;;
+Omron NX-ID6142-5 Digitaleingangsmodul, 32 DI, NPN/PNP, 24V DC, MIL-Steckverbinder;OMRON.NX-ID6142-5;Omron;NX-ID6142-5;;;1;stk;SPS Eingangsmodul;;;NX-ID6142-5;SPS;24V DC;;;;30;;;;;;;;
+Omron NX-ID6142-6 Digitaleingangsmodul, 32 DI, NPN/PNP, 24V DC, Fujitsu-Steckverbinder;OMRON.NX-ID6142-6;Omron;NX-ID6142-6;;;1;stk;SPS Eingangsmodul;;;NX-ID6142-6;SPS;24V DC;;;;30;;;;;;;;
+Omron NX-ILM400 IO-Link Master, 4 Kanäle;OMRON.NX-ILM400;Omron;NX-ILM400;;;1;stk;SPS Modul;;;NX-ILM400;SPS;;;;;12;;;;;;;;
+Omron NX-OD4256 Digitalausgangsmodul, 8 DO, PNP, 24V DC, 0,5A, Push-In-Klemmen;OMRON.NX-OD4256;Omron;NX-OD4256;;;1;stk;SPS Ausgangsmodul;;;NX-OD4256;SPS;24V DC;;;;12;;;;;;4548583353145;;
+Omron NX-OD5256 Digitalausgangsmodul, 16 DO, PNP, 24V DC, 0,5A, Push-In-Klemmen;OMRON.NX-OD5256;Omron;NX-OD5256;;;1;stk;SPS Ausgangsmodul;;;NX-OD5256;SPS;24V DC;;;;12;;;;;;4548583353169;;
+Omron NX-OD6256-5 Digitalausgangsmodul, 32 DO, PNP, 24V DC, 0,5A, MIL-Steckverbinder;OMRON.NX-OD6256-5;Omron;NX-OD6256-5;;;1;stk;SPS Ausgangsmodul;;;NX-OD6256-5;SPS;24V DC;;;;30;;;;;;;;
+Omron NX-PD1000 Einspeisemodul, NX-Bus;OMRON.NX-PD1000;Omron;NX-PD1000;;;1;stk;SPS-Einspeisung;;;NX-PD1000;SPS;;;;;12;;;;;;4548583353671;;
+Omron NX-PF0730 Einspeisemodul, E/A, 10A;OMRON.NX-PF0730;Omron;NX-PF0730;;;1;stk;SPS-Einspeisung;;;NX-PF0730;SPS;;;;;12;;;;;;;;
+Omron NX-RS1201 Wägezellen-Eingangsmodul, 1 Kanal;OMRON.NX-RS1201;Omron;NX-RS1201;;;1;stk;SPS Analogmodul;;;NX-RS1201;SPS;;;;;12;;;;;;;;
+Omron NX-TS2101 Temperatureingangsmodul, 2 Kanäle, Thermoelement;OMRON.NX-TS2101;Omron;NX-TS2101;;;1;stk;SPS Analogmodul;;;NX-TS2101;SPS;;;;;12;;;;;;;;
+Omron NX-TS2201 Temperatureingangsmodul, 2 Kanäle, Widerstandsthermometer;OMRON.NX-TS2201;Omron;NX-TS2201;;;1;stk;SPS Analogmodul;;;NX-TS2201;SPS;;;;;12;;;;;;4548583353558;;
+Omron NX-TS3201 Temperatureingangsmodul, 4 Kanäle, Widerstandsthermometer;OMRON.NX-TS3201;Omron;NX-TS3201;;;1;stk;SPS Analogmodul;;;NX-TS3201;SPS;;;;;24;;;;;;4548583353589;;
 Omron JZAB0P7BAA Frequenzumrichter, 1,1kW, 5A, 230V AC, 1-phasig, max. 400Hz;OMRON.246649;Omron;246649;;Omron;1;stk;Frequenzumrichter;IP20;;JZAB0P7BAA;Umformer;230V AC;5A;;;108;128;137,5;;;;4547648550635;;1,1 kW
+Omron 3G3M1-A4030 Frequenzumrichter 3-phasig 400V AC 3kW 7,2A (HD) STO;OMRON.3G3M1-A4030;Omron;3G3M1-A4030;;;1;stk;Frequenzumrichter;ND: 4 kW, 8,8 A;;3G3M1-A4030;Umformer;400V AC;7,2 A;;;140;130;156;;;;;;3 kW
+Omron 3G3M1-A4004 Frequenzumrichter 3-phasig 400V AC 0,4kW 1,8A (HD) STO;OMRON.3G3M1-A4004;Omron;3G3M1-A4004;;;1;stk;Frequenzumrichter;ND: 0,75 kW, 2,1 A;;3G3M1-A4004;Umformer;400V AC;1,8 A;;;110;130;132;;;;;;0,4 kW
+Omron 3G3M1-A4022 Frequenzumrichter 3-phasig 400V AC 2,2kW 5,5A (HD) STO;OMRON.3G3M1-A4022;Omron;3G3M1-A4022;;;1;stk;Frequenzumrichter;ND: 3 kW, 6,9 A;;3G3M1-A4022;Umformer;400V AC;5,5 A;;;110;130;156;;;;;;2,2 kW
+Omron 3G3M1-A4015 Frequenzumrichter 3-phasig 400V AC 1,5kW 4,8A (HD) STO;OMRON.3G3M1-A4015;Omron;3G3M1-A4015;;;1;stk;Frequenzumrichter;ND: 2,2 kW, 5,5 A;;3G3M1-A4015;Umformer;400V AC;4,8 A;;;110;130;156;;;;;;1,5 kW
+Omron 3G3M1-A4040 Frequenzumrichter 3-phasig 400V AC 4kW 9,2A (HD) STO;OMRON.3G3M1-A4040;Omron;3G3M1-A4040;;;1;stk;Frequenzumrichter;ND: 5,5 kW, 11,1 A;;3G3M1-A4040;Umformer;400V AC;9,2 A;;;140;130;156;;;;;;4 kW
+Omron 3G3M1-A4185 Frequenzumrichter 3-phasig 400V AC 18,5kW 39A (HD) STO;OMRON.3G3M1-A4185;Omron;3G3M1-A4185;;;1;stk;Frequenzumrichter;ND: 22 kW, 45 A;;3G3M1-A4185;Umformer;400V AC;39 A;;;250;400;203;;;;;;18,5 kW
+Omron R88D-1SN01H-ECT Servoregler Serie 1S EtherCAT 1-phasig 230V AC 100W;OMRON.R88D-1SN01H-ECT;Omron;R88D-1SN01H-ECT;;;1;stk;Servoregler;;;R88D-1SN01H-ECT;Umformer;230V AC;;;;40;223;196,05;;;;;;0,1 kW
+Omron R88D-1SN02H-ECT Servoregler Serie 1S EtherCAT 1-phasig 230V AC 200W;OMRON.R88D-1SN02H-ECT;Omron;R88D-1SN02H-ECT;;;1;stk;Servoregler;;;R88D-1SN02H-ECT;Umformer;230V AC;;;;40;223;196,05;;;;;;0,2 kW
+Omron R88D-1SN04H-ECT Servoregler Serie 1S EtherCAT 1-phasig 230V AC 400W;OMRON.R88D-1SN04H-ECT;Omron;R88D-1SN04H-ECT;;;1;stk;Servoregler;;;R88D-1SN04H-ECT;Umformer;230V AC;;;;55;223;196,05;;;;;;0,4 kW
+Omron R88D-1SN08H-ECT Servoregler Serie 1S EtherCAT 1-phasig 230V AC 800W;OMRON.R88D-1SN08H-ECT;Omron;R88D-1SN08H-ECT;;;1;stk;Servoregler;;;R88D-1SN08H-ECT;Umformer;230V AC;;;;65;226,5;226,05;;;;;;0,8 kW
+Omron R88M-1M40030T-BS2 Servomotor Serie 1S 230V AC 400W 1,27Nm 3000 U/min mit Bremse;OMRON.R88M-1M40030T-BS2;Omron;R88M-1M40030T-BS2;;;1;stk;Servomotor;;;R88M-1M40030T-BS2;Umformer;230V AC;;;;;;;;;;;;0,4 kW
+Omron R88M-1M75030T-BS2 Servomotor Serie 1S 230V AC 750W 2,39Nm 3000 U/min mit Bremse;OMRON.R88M-1M75030T-BS2;Omron;R88M-1M75030T-BS2;;;1;stk;Servomotor;;;R88M-1M75030T-BS2;Umformer;230V AC;;;;;;;;;;;;0,75 kW

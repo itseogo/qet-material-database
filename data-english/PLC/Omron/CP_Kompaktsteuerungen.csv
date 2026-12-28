@@ -1,0 +1,25 @@
+Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN;Coil voltage;Power rating
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Omron CP1L-EL20DR-D Kompakt-SPS with Ethernet 12DI 8DO relay 24V DC;OMRON.CP1L-EL20DR-D;Omron;CP1L-EL20DR-D;;;1;pcs;PLC CPU;;;CP1L-EL20DR-D;PLC;24V DC;;;;130;90;85;;;;4548583106604;;
+Omron CP1L-EL20DT1-D Kompakt-SPS with Ethernet 12DI 8DO PNP 24V DC;OMRON.CP1L-EL20DT1-D;Omron;CP1L-EL20DT1-D;;;1;pcs;PLC CPU;;;CP1L-EL20DT1-D;PLC;24V DC;;;;130;90;85;;;;4548583106628;;
+Omron CP1L-EM30DR-D Kompakt-SPS with Ethernet 18DI 12DO relay 24V DC;OMRON.CP1L-EM30DR-D;Omron;CP1L-EM30DR-D;;;1;pcs;PLC CPU;;;CP1L-EM30DR-D;PLC;24V DC;;;;130;90;85;;;;4548583106635;;
+Omron CP1L-EM30DT1-D Kompakt-SPS with Ethernet 18DI 12DO PNP 24V DC;OMRON.CP1L-EM30DT1-D;Omron;CP1L-EM30DT1-D;;;1;pcs;PLC CPU;;;CP1L-EM30DT1-D;PLC;24V DC;;;;130;90;85;;;;4548583106659;;
+Omron CP1L-EM40DR-D Kompakt-SPS with Ethernet 24DI 16DO relay 24V DC;OMRON.CP1L-EM40DR-D;Omron;CP1L-EM40DR-D;;;1;pcs;PLC CPU;;;CP1L-EM40DR-D;PLC;24V DC;;;;150;90;85;;;;4548583106666;;
+Omron CP1L-EM40DT1-D Kompakt-SPS with Ethernet 24DI 16DO PNP 24V DC;OMRON.CP1L-EM40DT1-D;Omron;CP1L-EM40DT1-D;;;1;pcs;PLC CPU;;;CP1L-EM40DT1-D;PLC;24V DC;;;;150;90;85;;;;4548583106680;;
+Omron CP2E-N20DR-D Kompakt-SPS with Ethernet 12DI 8DO relay 24V DC;OMRON.CP2E-N20DR-D;Omron;CP2E-N20DR-D;;;1;pcs;PLC CPU;;;CP2E-N20DR-D;PLC;24V DC;;;;86;90;80;;;;;;
+Omron CP2E-N14DR-D Kompakt-SPS with Ethernet 8DI 6DO relay 24V DC;OMRON.CP2E-N14DR-D;Omron;CP2E-N14DR-D;;;1;pcs;PLC CPU;;;CP2E-N14DR-D;PLC;24V DC;;;;86;90;80;;;;;;
+Omron CP2E-N30DR-D Kompakt-SPS with Ethernet 18DI 12DO relay 24V DC;OMRON.CP2E-N30DR-D;Omron;CP2E-N30DR-D;;;1;pcs;PLC CPU;;;CP2E-N30DR-D;PLC;24V DC;;;;130;90;80;;;;;;
+Omron CP2E-N40DR-D Kompakt-SPS with Ethernet 24DI 16DO relay 24V DC;OMRON.CP2E-N40DR-D;Omron;CP2E-N40DR-D;;;1;pcs;PLC CPU;;;CP2E-N40DR-D;PLC;24V DC;;;;150;90;80;;;;;;
+Omron CP1W-16ER expansion module 16DO relay;OMRON.CP1W-16ER;Omron;CP1W-16ER;;;1;pcs;PLC expansion module;;;CP1W-16ER;PLC;;2A;;;86;90;50;;;;4547648359832;;
+Omron CP1W-16ET1 expansion module 16DO PNP;OMRON.CP1W-16ET1;Omron;CP1W-16ET1;;;1;pcs;PLC expansion module;;;CP1W-16ET1;PLC;;0,3A;;;86;90;50;;;;4547648573085;;
+Omron CP1W-20EDR1 expansion module 12DI 24V DC 8DO relay;OMRON.CP1W-20EDR1;Omron;CP1W-20EDR1;;;1;pcs;PLC expansion module;;;CP1W-20EDR1;PLC;24V DC;2A;;;86;90;50;;;;4547648359849;;
+Omron CP1W-20EDT1 expansion module 12DI 24V DC 8DO PNP;OMRON.CP1W-20EDT1;Omron;CP1W-20EDT1;;;1;pcs;PLC expansion module;;;CP1W-20EDT1;PLC;24V DC;0,3A;;;86;90;50;;;;;;
+Omron CP1W-32ER expansion module 32DO relay;OMRON.CP1W-32ER;Omron;CP1W-32ER;;;1;pcs;PLC expansion module;;;CP1W-32ER;PLC;;2A;;;150;90;50;;;;;;
+Omron CP1W-40EDR expansion module 24DI 24V DC 16DO relay;OMRON.CP1W-40EDR;Omron;CP1W-40EDR;;;1;pcs;PLC expansion module;;;CP1W-40EDR;PLC;24V DC;2A;;;150;90;50;;;;4547648359856;;
+Omron CP1W-8ED expansion module 8DI 24V DC;OMRON.CP1W-8ED;Omron;CP1W-8ED;;;1;pcs;PLC expansion module;;;CP1W-8ED;PLC;24V DC;;;;66;90;50;;;;4547648510950;;
+Omron CP1W-8ER expansion module 8DO relay;OMRON.CP1W-8ER;Omron;CP1W-8ER;;;1;pcs;PLC expansion module;;;CP1W-8ER;PLC;;2A;;;66;90;50;;;;;;
+Omron CP1W-32ET1 expansion module 32DO PNP;OMRON.CP1W-32ET1;Omron;CP1W-32ET1;;;1;pcs;PLC expansion module;;;CP1W-32ET1;PLC;;0,3A;;;150;90;50;;;;;;
+Omron CP1W-8ET1 expansion module 8DO PNP;OMRON.CP1W-8ET1;Omron;CP1W-8ET1;;;1;pcs;PLC expansion module;;;CP1W-8ET1;PLC;;0,3A;;;66;;50;;;;;;
+Omron CP1W-AD042 Analoges expansion module 4AI;OMRON.CP1W-AD042;Omron;CP1W-AD042;;;1;pcs;PLC analog module;;;CP1W-AD042;PLC;;;;;86;90;50;;;;;;
+Omron CP1W-MAD11 Analoges expansion module 2AI 1AQ;OMRON.CP1W-MAD11;Omron;CP1W-MAD11;;;1;pcs;PLC analog module;;;CP1W-MAD11;PLC;;;;;86;90;50;;;;;;
+Omron CJ1W-CORT21 CAN-Interface module frei programmable;OMRON.CJ1W-CORT21;Omron;CJ1W-CORT21;;;1;pcs;PLC communication module;;;CJ1W-CORT21;PLC;;;;;31;90;78,7;;;;;;

@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-28T17:51:00Z",
-  "commit": "1773192",
+  "database_updated": "2026-12-28T19:45:16Z",
+  "commit": "8449fe6",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "c06321f8bdac3d466f620957ea557b0885554e7a8b5a251f901bf4adddf6797c",
+  "all_sha256": "da27f4f17aef3ae5ebe4562db9b48ad7becd4ba7c1785e9144dd0bca762015fa",
   "manufacturers": [
     {
       "id": "abb",
@@ -448,9 +448,9 @@
       "id": "harting",
       "name": "HARTING",
       "file": "manufacturers/harting.csv",
-      "items": 34,
-      "updated": "2026-12-28T17:51:00Z",
-      "sha256": "59e3a1abddd7fa3cf72a8d199aba1b9e5dfed921d616ed567068a49b8168660e"
+      "items": 41,
+      "updated": "2026-12-28T19:00:53Z",
+      "sha256": "f71f136fc7ef9da9505237385031667633a7c3c1a2cc510a6165a43c34aec09d"
     },
     {
       "id": "heinrich_kopp_gmbh",
@@ -645,6 +645,14 @@
       "sha256": "ac0617bd995591513b4d102b80184913d49d93eecb75386a486753e046d34746"
     },
     {
+      "id": "lovato_electric",
+      "name": "Lovato Electric",
+      "file": "manufacturers/lovato_electric.csv",
+      "items": 30,
+      "updated": "2026-12-28T19:45:16Z",
+      "sha256": "f7e1ca920dcc6b016da985d9c90c12b3886afcce8fd294fd6ff9ba0f05dcbd2f"
+    },
+    {
       "id": "lucom",
       "name": "LUCOM",
       "file": "manufacturers/lucom.csv",
@@ -672,9 +680,9 @@
       "id": "mean_well",
       "name": "MEAN WELL",
       "file": "manufacturers/mean_well.csv",
-      "items": 34,
-      "updated": "2026-12-28T17:51:00Z",
-      "sha256": "983164d8df7a96015d189fcc998c258085d80ba774629869b930a6d9c684f095"
+      "items": 47,
+      "updated": "2026-12-28T18:50:02Z",
+      "sha256": "7258e00d7b4ff11a49c93f7f6e0821843ddcf9349c3966d85ebe7110745072ad"
     },
     {
       "id": "mennekes",
@@ -720,9 +728,9 @@
       "id": "moxa",
       "name": "Moxa",
       "file": "manufacturers/moxa.csv",
-      "items": 5,
-      "updated": "2026-12-28T17:51:00Z",
-      "sha256": "13e1b0f8e47f7ca3113771f9c075f6442033a08de709e1744d767d1de7884f18"
+      "items": 7,
+      "updated": "2026-12-28T19:00:53Z",
+      "sha256": "9b5d07fc628c2ed7b740ecbe4dbb5c45363957ff933e15ae5c2d6a0119e45b13"
     },
     {
       "id": "murrelektronik",
@@ -768,9 +776,9 @@
       "id": "omron",
       "name": "Omron",
       "file": "manufacturers/omron.csv",
-      "items": 25,
-      "updated": "2026-12-28T17:51:00Z",
-      "sha256": "c1d51b8f20d5e77e91a03137d18eb48d5aaef4bf984ba7bbe69fe25762bd6878"
+      "items": 122,
+      "updated": "2026-12-28T19:45:16Z",
+      "sha256": "705aa85c98db1d6f11b8fd525a121acfda77d4a70ce46037798c0d00757a7c7b"
     },
     {
       "id": "oppermann_regelgeraete",
@@ -968,9 +976,9 @@
       "id": "siemens",
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
-      "items": 44571,
-      "updated": "2026-12-28T17:51:00Z",
-      "sha256": "d259c63d72f729172ff45e7047fa98f8bf18bc0962cc27dde1450172d803ed34"
+      "items": 44618,
+      "updated": "2026-12-28T18:50:02Z",
+      "sha256": "7accafa65b8484b8e1605f87123caccc34b0204bbc0dfa39a9e641e31869adca"
     },
     {
       "id": "sma",
@@ -1083,6 +1091,14 @@
       "items": 6,
       "updated": "2026-12-28T17:51:00Z",
       "sha256": "c59c4488724b966fdc1d8e59749f1c4d90da09ed030daf132a8247aa13a694b8"
+    },
+    {
+      "id": "toshiba",
+      "name": "Toshiba",
+      "file": "manufacturers/toshiba.csv",
+      "items": 21,
+      "updated": "2026-12-28T19:00:53Z",
+      "sha256": "659a6fc8ce86f1ffc5e1e74c4f74119bcfd95b49892df177dedca46ccaeade3e"
     },
     {
       "id": "tp_link",
@@ -1243,6 +1259,14 @@
       "items": 25,
       "updated": "2026-12-28T17:51:00Z",
       "sha256": "f8b5e80bb9533df913d509b8394349b7f29812f722ea13dc00c42c714186615a"
+    },
+    {
+      "id": "yaskawa",
+      "name": "Yaskawa",
+      "file": "manufacturers/yaskawa.csv",
+      "items": 5,
+      "updated": "2026-12-28T19:00:53Z",
+      "sha256": "a1a454f02fc8f1073e0858414745be43a70b24fa31c0c1590ae3790f91120d76"
     },
     {
       "id": "zennio",
