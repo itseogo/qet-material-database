@@ -1,0 +1,12 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Omron S8VK-G06012 Hutschienen-Netzteil 1-phasig 12V DC 4,5A 60W;OMRON.S8VK-G06012;Omron;S8VK-G06012;;;1;stk;Netzteil;;;S8VK-G06012;Spannungsquelle und Generator;12V DC;4,5A;;;32;90;110;;;;;;60 W
+Omron S8VK-C12024 Hutschienen-Netzteil 1-phasig 24V DC 5A 120W;OMRON.S8VK-C12024;Omron;S8VK-C12024;;;1;stk;Netzteil;;;S8VK-C12024;Spannungsquelle und Generator;24V DC;5A;;;40;125;113;;;;;;120 W
+Omron S8VK-G06024 Hutschienen-Netzteil 1-phasig 24V DC 2,5A 60W;OMRON.S8VK-G06024;Omron;S8VK-G06024;;;1;stk;Netzteil;;;S8VK-G06024;Spannungsquelle und Generator;24V DC;2,5A;;;32;90;110;;;;;;60 W
+Omron S8VK-G12024 Hutschienen-Netzteil 1-phasig 24V DC 5A 120W;OMRON.S8VK-G12024;Omron;S8VK-G12024;;;1;stk;Netzteil;;;S8VK-G12024;Spannungsquelle und Generator;24V DC;5A;;;40;125;113;;;;;;120 W
+Omron S8VK-G48024 Hutschienen-Netzteil 1-phasig 24V DC 20A 480W;OMRON.S8VK-G48024;Omron;S8VK-G48024;;;1;stk;Netzteil;;;S8VK-G48024;Spannungsquelle und Generator;24V DC;20A;;;95;125;140;;;;;;480 W
+Omron S8VK-G24024 Hutschienen-Netzteil 1-phasig 24V DC 10A 240W;OMRON.S8VK-G24024;Omron;S8VK-G24024;;;1;stk;Netzteil;;;S8VK-G24024;Spannungsquelle und Generator;24V DC;10A;;;60;125;140;;;;;;240 W
+Omron S8VK-T12024 Hutschienen-Netzteil 3-phasig 24V DC 5A 120W;OMRON.S8VK-T12024;Omron;S8VK-T12024;;;1;stk;Netzteil;;;S8VK-T12024;Spannungsquelle und Generator;24V DC;5A;;;40;125;113;;;;;;120 W
+Omron S8VK-T48024 Hutschienen-Netzteil 3-phasig 24V DC 20A 480W;OMRON.S8VK-T48024;Omron;S8VK-T48024;;;1;stk;Netzteil;;;S8VK-T48024;Spannungsquelle und Generator;24V DC;20A;;;95;125;140;;;;;;480 W
+Omron S8VK-T24024 Hutschienen-Netzteil 3-phasig 24V DC 10A 240W;OMRON.S8VK-T24024;Omron;S8VK-T24024;;;1;stk;Netzteil;;;S8VK-T24024;Spannungsquelle und Generator;24V DC;10A;;;60;125;140;;;;;;240 W
+Omron S8VK-T96024 Hutschienen-Netzteil 3-phasig 24V DC 40A 960W;OMRON.S8VK-T96024;Omron;S8VK-T96024;;;1;stk;Netzteil;;;S8VK-T96024;Spannungsquelle und Generator;24V DC;40A;;;135;125;170;;;;;;960 W

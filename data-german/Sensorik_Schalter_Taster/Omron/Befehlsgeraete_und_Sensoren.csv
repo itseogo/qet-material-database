@@ -1,0 +1,13 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Omron A22NE-M-P202-N Not-Halt-Taster 40mm Drehentriegelung 2NC Push-in;OMRON.A22NE-M-P202-N;Omron;A22NE-M-P202-N;;;1;stk;Not-Halt-Taster;;;A22NE-M-P202-N;Sensorik, Schalter, Taster;;;;;;;;;;;;;
+Omron A22NZ-2BM-NBA Wahlschalter 22mm 2 Stellungen rastend schwarz Betätiger;OMRON.A22NZ-2BM-NBA;Omron;A22NZ-2BM-NBA;;;1;stk;Wahlschalter;;;A22NZ-2BM-NBA;Sensorik, Schalter, Taster;;;;;;;;;;;;;
+Omron A22NZ-2BM-01AA Schlüsselschalter 22mm 2 Stellungen Betätiger;OMRON.A22NZ-2BM-01AA;Omron;A22NZ-2BM-01AA;;;1;stk;Schlüsselschalter;;;A22NZ-2BM-01AA;Sensorik, Schalter, Taster;;;;;;;;;;;;;
+Omron A22NZ-BNM-NBA Drucktaster 22mm flach schwarz Betätiger;OMRON.A22NZ-BNM-NBA;Omron;A22NZ-BNM-NBA;;;1;stk;Drucktaster;;;A22NZ-BNM-NBA;Sensorik, Schalter, Taster;;;;;;;;;;;;;
+Omron A22NZ-BGM-TAA Leuchtdrucktaster 22mm blau Betätiger;OMRON.A22NZ-BGM-TAA;Omron;A22NZ-BGM-TAA;;;1;stk;Leuchtdrucktaster;;;A22NZ-BGM-TAA;Sensorik, Schalter, Taster;;;;;;;;;;;;;
+Omron A22NZ-BGM-TGA Leuchtdrucktaster 22mm grün Betätiger;OMRON.A22NZ-BGM-TGA;Omron;A22NZ-BGM-TGA;;;1;stk;Leuchtdrucktaster;;;A22NZ-BGM-TGA;Sensorik, Schalter, Taster;;;;;;;;;;;;;
+Omron M22N-BN-TGA-GC LED-Meldeleuchte 22mm grün 24V AC/DC;OMRON.M22N-BN-TGA-GC;Omron;M22N-BN-TGA-GC;;;1;stk;Meldeleuchte;;;M22N-BN-TGA-GC;Sensorik, Schalter, Taster;24V AC/DC;;;;;;;;;;;;
+Omron M22N-BN-TWA-WC LED-Meldeleuchte 22mm weiß 24V AC/DC;OMRON.M22N-BN-TWA-WC;Omron;M22N-BN-TWA-WC;;;1;stk;Meldeleuchte;;;M22N-BN-TWA-WC;Sensorik, Schalter, Taster;24V AC/DC;;;;;;;;;;;;
+Omron E3FA-RP21 Reflexionslichtschranke M18 4m PNP Stecker M12;OMRON.E3FA-RP21;Omron;E3FA-RP21;;;1;stk;Lichtschranke;;;E3FA-RP21;Sensorik, Schalter, Taster;10-30V DC;;;;;;;;;;;;
+Omron F3SG-4PGA1370-4L Sicherheits-Lichtgitter Typ 4 4-strahlig 0,5-70m 1370mm;OMRON.F3SG-4PGA1370-4L;Omron;F3SG-4PGA1370-4L;;;1;stk;Lichtgitter;;;F3SG-4PGA1370-4L;Sensorik, Schalter, Taster;24V DC;;;;;;;;;;;;
+Omron H7CC-AUD Digitalzähler 6-stellig 48x48mm Relais und Transistor;OMRON.H7CC-AUD;Omron;H7CC-AUD;;;1;stk;Zähler;;;H7CC-AUD;Sensorik, Schalter, Taster;12-48V DC / 24V AC;;;;48;48;78;;;;;;

@@ -1,0 +1,12 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Omron NX102-9000 Maschinensteuerung EtherCAT EtherNet/IP 4 PTP-Achsen;OMRON.NX102-9000;Omron;NX102-9000;;;1;stk;SPS CPU;;;NX102-9000;SPS;24V DC;;;;66;100;100;;;;;;
+Omron NX1P2-1040DT1 Maschinensteuerung EtherCAT EtherNet/IP 24DI 16DO PNP;OMRON.NX1P2-1040DT1;Omron;NX1P2-1040DT1;;;1;stk;SPS CPU;;;NX1P2-1040DT1;SPS;24V DC;;;;;100;71;;;;;;
+Omron NX1P2-9024DT1 Maschinensteuerung EtherCAT EtherNet/IP 14DI 10DO PNP;OMRON.NX1P2-9024DT1;Omron;NX1P2-9024DT1;;;1;stk;SPS CPU;;;NX1P2-9024DT1;SPS;24V DC;;;;;100;71;;;;;;
+Omron NX1P2-9B24DT1 Maschinensteuerung EtherCAT EtherNet/IP 14DI 10DO PNP;OMRON.NX1P2-9B24DT1;Omron;NX1P2-9B24DT1;;;1;stk;SPS CPU;;;NX1P2-9B24DT1;SPS;24V DC;;;;130;100;71;;;;;;
+Omron NX1P2-9B40DT1 Maschinensteuerung EtherCAT EtherNet/IP 24DI 16DO PNP;OMRON.NX1P2-9B40DT1;Omron;NX1P2-9B40DT1;;;1;stk;SPS CPU;;;NX1P2-9B40DT1;SPS;24V DC;;;;154;100;71;;;;;;
+Omron NX-ECC203 EtherCAT-Koppler für NX-I/O 2 Ports;OMRON.NX-ECC203;Omron;NX-ECC203;;;1;stk;SPS Kommunikationsmodul;;;NX-ECC203;SPS;24V DC;;;;46;100;80;;;;;;
+Omron NX-EIC202 EtherNet/IP-Koppler für NX-I/O 2 Ports;OMRON.NX-EIC202;Omron;NX-EIC202;;;1;stk;SPS Kommunikationsmodul;;;NX-EIC202;SPS;24V DC;;;;46;100;80;;;;;;
+Omron NX-SL3300 Sicherheits-CPU;OMRON.NX-SL3300;Omron;NX-SL3300;;;1;stk;Sicherheitssteuerung;;;NX-SL3300;SPS;;;;;30;100;71;;;;4548583377042;;
+Omron NX-SID800 Sicherheits-Eingangsmodul 8DI PNP 24V DC;OMRON.NX-SID800;Omron;NX-SID800;;;1;stk;SPS Eingangsmodul;;;NX-SID800;SPS;24V DC;;;;12;104,5;80,1;;;;4548583377080;;
+Omron NX-SOD400 Sicherheits-Ausgangsmodul 4DO PNP 24V DC 0,5A;OMRON.NX-SOD400;Omron;NX-SOD400;;;1;stk;SPS Ausgangsmodul;;;NX-SOD400;SPS;24V DC;0,5A;;;12;104,5;80,1;;;;4548583377066;;
