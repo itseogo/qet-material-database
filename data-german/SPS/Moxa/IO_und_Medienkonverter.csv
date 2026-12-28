@@ -1,0 +1,4 @@
+Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Moxa ioLogik E1212 Ethernet Remote I/O 8DI 8DIO 2-Port-Switch;MOXA.E1212;Moxa;E1212;;;1;stk;Remote I/O;;;ioLogik E1212;SPS;12-36V DC;;;;27,8;124;84;;;;;;
+Moxa IMC-21GA Medienkonverter Gigabit-Ethernet auf Glasfaser;MOXA.IMC-21GA;Moxa;IMC-21GA;;;1;stk;Medienkonverter;;;IMC-21GA;SPS;12-48V DC;;;;30;125;79;;;;;;
