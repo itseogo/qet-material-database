@@ -1,6 +1,6 @@
 # QElectroTech Material & Cable Database
 
-[🇬🇧 English](#english) | [🇩🇪 Deutsch](#deutsch)
+[🇬🇧 English](#english) | [🇩🇪 Deutsch](#deutsch) | [🇫🇷 Français](#francais)
 
 ---
 
@@ -11,12 +11,12 @@ Open, modular parts and cable database in native **QElectroTech** CSV format (`;
 
 > **Direct download – complete database (all 163,514 items, English default):**
 > 👉 [Download `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Right-click → "Save link as…")*
-> *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder)*
+> *(Optional German edition: [`qet_material_list_de.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) & `data-german/` folder · Optional French edition: [`qet_material_list_fr.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_fr.csv))*
 > Or download the entire repository as a ZIP archive: **Code → Download ZIP**
 
 ### Online Material Catalog URLs (QElectroTech)
 
-This database is currently available in **English** and **German** (additional languages may be added in the future — community contributions are welcome).
+This database is currently available in **English**, **German**, and **French** (additional languages may be added in the future — community contributions are welcome).
 
 In QElectroTech's **Online Material Catalog** dialog, click the settings icon (gear/sliders) at the top right and enter one of the following **Data source URL (`index.json`)** links, then click **Apply**:
 
@@ -26,7 +26,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 | **French (Français)** – category, unit and function only, other texts in English | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_fr.json` |
 
-Both manifests provide the full **Manufacturers** tab (160 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
+All three manifests provide the full **Manufacturers** tab (160 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
 > [!NOTE]
 > **Community Database Disclaimer:** This is an independent, community-maintained database and is **not** affiliated with, endorsed by, or officially provided by any of the listed manufacturers. All trademarks, company names, and product designations belong to their respective owners and are used solely for identification. Always verify technical data against official manufacturer datasheets before use.
@@ -446,11 +446,12 @@ Offene, modulare Artikel- und Kabeldatenbank im nativen **QElectroTech**-CSV-For
 > **Direkt-Download komplette Datenbank (alle 163.514 Artikel):**
 > 👉 **Standard (Englisch):** [`qet_material_list.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv) *(Rechtsklick → „Ziel speichern unter…“)*
 > 👉 **Optional (Deutsch):** [`qet_material_list_de.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv) *(Ordner `data-german/`)*
+> 👉 **Optional (Französisch):** [`qet_material_list_fr.csv` herunterladen (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_fr.csv)
 > Oder gesamtes Repository als ZIP: **Code → Download ZIP**
 
 ### Online-Materialkatalog-URLs (QElectroTech)
 
-Diese Datenbank ist aktuell auf **Englisch** und **Deutsch** verfügbar (weitere Sprachen können in Zukunft hinzukommen – Beiträge aus der Community sind willkommen).
+Diese Datenbank ist aktuell auf **Englisch**, **Deutsch** und **Französisch** verfügbar (weitere Sprachen können in Zukunft hinzukommen – Beiträge aus der Community sind willkommen).
 
 Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellungs-Symbol klicken, eine der folgenden **Data source URL (`index.json`)**-Adressen eintragen und mit **Apply** bestätigen:
 
@@ -460,7 +461,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
 | **Französisch** – nur Kategorie, Einheit und Funktion, übrige Texte auf Englisch | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_fr.json` |
 
-Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 160 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
+Alle drei Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 160 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
 > [!NOTE]
 > **Rechtlicher Hinweis (Community-Datenbank):** Dies ist ein unabhängiges Community-Projekt. Es besteht **keine** Verbindung, Partnerschaft oder offizielle Freigabe durch die genannten Hersteller. Alle Marken-, Firmen- und Produktbezeichnungen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Artikelidentifikation. Technische Daten vor Verwendung stets anhand der offiziellen Herstellerdatenblätter prüfen.
@@ -869,3 +870,54 @@ Bitte nur sachliche, öffentlich zugängliche technische Daten eintragen – **k
 - **Build-Skript (`scripts/build_lists.py`):** `GPL-2.0-or-later`.
 - **Markenhinweis:** Dies ist ein unabhängiges Open-Source-Community-Projekt und steht in keiner Verbindung zu den genannten Herstellern. Alle genannten Marken-, Firmen- und Produktnamen sind Eigentum der jeweiligen Rechteinhaber und dienen ausschließlich der eindeutigen Identifikation realer Bauteile.
 - **Haftungsausschluss:** Alle Angaben (Artikelnummern, Querschnitte, Aderfarben, Abmessungen, Außendurchmesser) erfolgen nach bestem Wissen, jedoch **ohne Gewähr**. Für verbindliche Elektroplanung, Auslegung, Sicherheit und Bestellung sind ausschließlich die jeweils aktuellen offiziellen Herstellerdatenblätter maßgeblich.
+
+---
+
+<a id="francais"></a>
+## 🇫🇷 Français
+
+Base de données ouverte et modulaire de matériel électrique et de câbles au format CSV natif **QElectroTech** (séparateur `;`, 2 lignes d'en-tête, incluant le nombre d'âmes, les couleurs normalisées DIN/VDE, les diamètres extérieurs des câbles dans `Largeur [mm]` / `width`, les colonnes `GTIN`, `Tension de bobine` (`coil_voltage`) et `Puissance` (`power_rating`), ainsi que la validation des chiffres de contrôle GTIN-8/12/13/14).
+
+> **Téléchargement direct – base complète (163 514 articles, 160 fabricants) :**
+> 👉 **Français (optionnel) :** [Télécharger `qet_material_list_fr.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_fr.csv) *(Clic droit → « Enregistrer le lien sous… »)*
+> 👉 **Anglais (par défaut) :** [Télécharger `qet_material_list.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list.csv)
+> 👉 **Allemand (optionnel) :** [Télécharger `qet_material_list_de.csv` (Raw)](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_de.csv)
+
+### URLs du catalogue matériel en ligne (QElectroTech)
+
+Cette base de données est disponible en **anglais**, **allemand** et **français** (les contributions de la communauté pour d'autres langues sont les bienvenues).
+
+Dans la fenêtre **Catalogue matériel en ligne** de QElectroTech, cliquez sur l'icône des paramètres en haut à droite, saisissez l'une des adresses **URL de source de données (`index.json`)** ci-dessous, puis cliquez sur **Appliquer** :
+
+| Édition | URL de source de données (`index.json`) |
+| :--- | :--- |
+| **Français** – en-têtes, catégories, unités et fonctions en français (descriptions en anglais) | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_fr.json` |
+| **Anglais (par défaut)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
+| **Allemand (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
+
+Les trois manifestes donnent accès à l'onglet **Fabricants** (tous les **160 fabricants** téléchargeables individuellement avec vérification SHA-256 via `manufacturers_fr/*.csv`) ainsi qu'à l'onglet de recherche **Articles (Référence / GTIN)**. Vous pouvez revenir à l'édition anglaise par défaut à tout moment via **Réinitialiser**.
+
+> [!NOTE]
+> **Avertissement (base communautaire) :** Ce projet est une base de données communautaire indépendante et n'est **ni** affilié, **ni** approuvé, **ni** fourni officiellement par les fabricants cités. Toutes les marques, dénominations sociales et références produits appartiennent à leurs propriétaires respectifs et servent uniquement à l'identification des composants. Vérifiez toujours les caractéristiques techniques sur les fiches officielles des fabricants avant utilisation.
+
+### Utilisation dans QElectroTech
+
+1. Ouvrez le **Catalogue matériel en ligne** dans QElectroTech avec `index_fr.json` (recommandé), ou téléchargez [`qet_material_list_fr.csv`](https://raw.githubusercontent.com/itseogo/qet-material-database/main/qet_material_list_fr.csv) directement.
+2. Dans QElectroTech, sélectionnez le fichier sous **Configuration → Général → Collections → Fichier de la liste de matériel** (ou importez-le dans une liste existante).
+3. Pour partager la même base avec les types de câbles, activez l'option **Utiliser la liste de matériel pour les types de câbles**.
+
+### Contribuer
+
+Ajoutez les nouveaux articles ou séries dans le fichier source unique sous `data-german/<Catégorie>/<Fabricant>/<Série>.csv`, puis lancez le script de génération pour produire et valider automatiquement les trois éditions (EN, DE et FR) :
+
+```bash
+python scripts/build_lists.py
+```
+
+Merci de ne soumettre que des données techniques factuelles et publiques — **aucune** photo produit, **aucun** logo de fabricant, **aucune** fiche PDF, **aucun** texte marketing copié et **aucun** prix d'achat.
+
+### Licence & Mentions
+
+- **Données (`*.csv`) :** Licence **CC0 1.0 Universal** (voir [`LICENSE`](LICENSE)) — entièrement compatible avec QElectroTech (`GPL-2.0-or-later`).
+- **Script de génération (`scripts/build_lists.py`) :** `GPL-2.0-or-later`.
+- **Aucune garantie :** Toutes les caractéristiques techniques sont fournies **sans garantie**. Seules les fiches techniques officielles des fabricants font foi pour la conception, la sécurité et la commande.
