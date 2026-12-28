@@ -1,0 +1,27 @@
+Description textuelle;Numéro d'article;Fabricant;Numéro de commande;Numéro interne;Fournisseur;Quantité;Unité;Fonction;Commentaire;Notes;Modèle;Catégorie;Tension nominale;Courant nominal;Installation (=);Localisation (+);Largeur [mm];Hauteur [mm];Profondeur [mm];Bloc auxiliaire;Nombre d'âmes;Couleurs des âmes;GTIN;Tension de bobine;Puissance
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+Omron G9SE-221-T05 DC24 safety relay, 24V DC, 4 safety outputs 5A, 2x 5s off-delay, PNP-auxiliary output;OMRON.679416;Omron;679416;;Omron;1;pce;Relais de sécurité;;;G9SE-221-T05 DC24;Relais, contacteurs;24V DC;5A;;;22,5;133;111,6;;;;4549734169356;;
+Omron CJ1W-ID232 digital input module, 32x 24V DC, MIL-connector;OMRON.177394;Omron;177394;;Omron;1;pce;Module d'entrées automate;;;CJ1W-ID232;Automates;24V DC;;;;20;90;83,6;;;;4547648050319;;
+Omron CJ1W-AD041-V1 analog input module, 4 AI, 1-5V / 4-20mA;OMRON.CJ1W-AD041-V1;Omron;CJ1W-AD041-V1;;;1;pce;Module analogique automate;;;CJ1W-AD041-V1;Automates;;;;;31;;;;;;;;
+Omron CJ1W-AD04U analog input module, 4 AI, universal;OMRON.CJ1W-AD04U;Omron;CJ1W-AD04U;;;1;pce;Module analogique automate;;;CJ1W-AD04U;Automates;;;;;31;;;;;;;;
+Omron CJ1W-AD081-V1 analog input module, 8 AI, 1-5V / 4-20mA;OMRON.CJ1W-AD081-V1;Omron;CJ1W-AD081-V1;;;1;pce;Module analogique automate;;;CJ1W-AD081-V1;Automates;;;;;31;;;;;;;;
+Omron CJ1W-DA041 analog output module, 4 AO, 1-5V / 4-20mA;OMRON.CJ1W-DA041;Omron;CJ1W-DA041;;;1;pce;Module analogique automate;;;CJ1W-DA041;Automates;;;;;31;;;;;;;;
+Omron CJ1W-DA08V analog output module, 8 AO, 1-5V / 0-10V;OMRON.CJ1W-DA08V;Omron;CJ1W-DA08V;;;1;pce;Module analogique automate;;;CJ1W-DA08V;Automates;;;;;31;;;;;;;;
+Omron CJ1W-MAD42 Analog I/O module, 4 AI / 2 AO, 1-5V / 4-20mA;OMRON.CJ1W-MAD42;Omron;CJ1W-MAD42;;;1;pce;Module analogique automate;;;CJ1W-MAD42;Automates;;;;;31;;;;;;;;
+Omron CJ1W-ID211 digital input module, 16x 24V DC, screw terminals;OMRON.CJ1W-ID211;Omron;CJ1W-ID211;;;1;pce;Module d'entrées automate;;;CJ1W-ID211;Automates;24V DC;;;;31;90;89;;;;;;
+Omron CJ1W-OC201 digital output module, 8 relay outputs, 250V AC / 24V DC, 2A, separate contacts, screw terminals;OMRON.CJ1W-OC201;Omron;CJ1W-OC201;;;1;pce;Module de sorties automate;;;CJ1W-OC201;Automates;;;;;31;90;89;;;;;;
+Omron CJ1W-OC211 digital output module, 16 relay outputs, 250V AC / 24V DC, 2A, screw terminals;OMRON.CJ1W-OC211;Omron;CJ1W-OC211;;;1;pce;Module de sorties automate;;;CJ1W-OC211;Automates;;;;;31;90;89;;;;;;
+Omron CJ1W-OD212 digital output module, 16x 24V DC, 0,5A, PNP, screw terminals;OMRON.CJ1W-OD212;Omron;CJ1W-OD212;;;1;pce;Module de sorties automate;;;CJ1W-OD212;Automates;24V DC;;;;31;90;89;;;;;;
+Omron CJ1W-OD232 digital output module, 32x 24V DC, 0,5A, PNP, MIL-connector;OMRON.CJ1W-OD232;Omron;CJ1W-OD232;;;1;pce;Module de sorties automate;;;CJ1W-OD232;Automates;24V DC;;;;20;90;83,6;;;;;;
+Omron CJ1W-ETN21 Ethernet-module, 100Base-TX;OMRON.CJ1W-ETN21;Omron;CJ1W-ETN21;;;1;pce;Module automate;;;CJ1W-ETN21;Automates;;;;;31;;;;;;;;
+Omron CJ1W-IC101 I/O Control Unit;OMRON.CJ1W-IC101;Omron;CJ1W-IC101;;;1;pce;Extension automate;;;CJ1W-IC101;Automates;;;;;20;90;69,3;;;;;;
+Omron CJ1W-II101 I/O Interface Unit;OMRON.CJ1W-II101;Omron;CJ1W-II101;;;1;pce;Extension automate;;;CJ1W-II101;Automates;;;;;31;90;69,3;;;;;;
+Omron CJ1W-PA202 Power supply, 100-240V AC, 14W;OMRON.CJ1W-PA202;Omron;CJ1W-PA202;;;1;pce;Bloc d'alimentation;;;CJ1W-PA202;Automates;100-240V AC;;;;45;90;81,6;;;;;;
+Omron CJ1W-PA205R Power supply, 100-240V AC, 25W, RUN relay output;OMRON.CJ1W-PA205R;Omron;CJ1W-PA205R;;;1;pce;Bloc d'alimentation;;;CJ1W-PA205R;Automates;100-240V AC;;;;80;90;81,6;;;;;;
+Omron CJ1W-PD022 Power supply, 24V DC, 19,6W, not isolated;OMRON.CJ1W-PD022;Omron;CJ1W-PD022;;;1;pce;Bloc d'alimentation;;;CJ1W-PD022;Automates;24V DC;;;;27;90;81,6;;;;;;
+Omron CJ1W-PD025 Power supply, 24V DC, 25W;OMRON.CJ1W-PD025;Omron;CJ1W-PD025;;;1;pce;Bloc d'alimentation;;;CJ1W-PD025;Automates;24V DC;;;;60;90;81,6;;;;;;
+Omron CJ2M-CPU31 CPU, 2560 I/O, 5k Steps;OMRON.CJ2M-CPU31;Omron;CJ2M-CPU31;;;1;pce;CPU automate;;;CJ2M-CPU31;Automates;;;;;62;90;84,5;;;;;;
+Omron CJ2M-CPU32 CPU, 2560 I/O, 10k Steps;OMRON.CJ2M-CPU32;Omron;CJ2M-CPU32;;;1;pce;CPU automate;;;CJ2M-CPU32;Automates;;;;;62;90;84,5;;;;;;
+Omron CJ2M-CPU33 CPU, 2560 I/O, 20k Steps;OMRON.CJ2M-CPU33;Omron;CJ2M-CPU33;;;1;pce;CPU automate;;;CJ2M-CPU33;Automates;;;;;62;90;84,5;;;;;;
+Omron CJ2M-MD212 Pulse I/O module, 10 DI / 6 DO, PNP, MIL-connector;OMRON.CJ2M-MD212;Omron;CJ2M-MD212;;;1;pce;Module d'E/S automate;;;CJ2M-MD212;Automates;;;;;20;90;83,8;;;;;;
+Omron JZAB0P7BAA Frequency inverter, 1,1kW, 5A, 230V AC, 1-phase, max. 400Hz;OMRON.246649;Omron;246649;;Omron;1;pce;Variateur de fréquence;IP20;;JZAB0P7BAA;Convertisseurs;230V AC;5A;;;108;128;137,5;;;;4547648550635;;1,1 kW

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-2.0-or-later
 """
-Build combined QElectroTech material list CSV files (English default + optional German)
+Build combined QElectroTech material list CSV files (English default + optional German and French)
 from the single-source granular data-german/<Category>/<Manufacturer>/<Series>.csv files.
 
 Generates (English — default):
@@ -19,6 +19,12 @@ Generates (German — optional):
   - index_de.json (online catalog manifest for German catalog)
   - qet_material_list_de.csv
 
+Generates (French — optional; category, unit and function only, the other
+texts are the English ones):
+  - manufacturers_fr/<id>.csv (per-manufacturer combined French CSV for online catalog)
+  - index_fr.json (online catalog manifest for French catalog)
+  - qet_material_list_fr.csv
+
 Also validates column counts (26 columns, including GTIN, coil_voltage, power_rating), GTIN-8/12/13/14 check digits,
 unique article numbers, and complete German -> English category mappings.
 """
@@ -34,12 +40,14 @@ import subprocess
 import sys
 
 from i18n_en import translate_function, translate_text
+from i18n_fr import CATEGORY_TO_FR, FUNCTION_TO_FR, UNITY_TO_FR
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data-german"
 EN_DIR = REPO_ROOT / "data-english"
 MFR_DIR = REPO_ROOT / "manufacturers"
 MFR_DIR_DE = REPO_ROOT / "manufacturers_de"
+MFR_DIR_FR = REPO_ROOT / "manufacturers_fr"
 
 HEADER_LINES_DE = [
     "Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung",
@@ -49,6 +57,11 @@ HEADER_LINES_DE = [
 HEADER_LINES_EN = [
     "Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN;Coil voltage;Power rating",
     "description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating",
+]
+
+HEADER_LINES_FR = [
+    "Description textuelle;Numéro d'article;Fabricant;Numéro de commande;Numéro interne;Fournisseur;Quantité;Unité;Fonction;Commentaire;Notes;Modèle;Catégorie;Tension nominale;Courant nominal;Installation (=);Localisation (+);Largeur [mm];Hauteur [mm];Profondeur [mm];Bloc auxiliaire;Nombre d'âmes;Couleurs des âmes;GTIN;Tension de bobine;Puissance",
+    HEADER_LINES_EN[1],
 ]
 
 EXPECTED_COLS = 26
@@ -160,6 +173,23 @@ def translate_row_to_en(row: str, source_path: Path) -> str:
     return ";".join(cols)
 
 
+def translate_row_to_fr(row: str, row_en: str, untranslated: set[str]) -> str:
+    """The English row, with the category, the unit and the function in French."""
+    cols_de = row.split(";")
+    cols = row_en.split(";")
+    for col, table in (
+        (COL_CATEGORY, CATEGORY_TO_FR),
+        (COL_UNITY, UNITY_TO_FR),
+        (COL_FUNC, FUNCTION_TO_FR),
+    ):
+        value = cols_de[col].strip()
+        if value in table:
+            cols[col] = table[value]
+        elif value and col != COL_UNITY:
+            untranslated.add(value)
+    return ";".join(cols)
+
+
 def write_csv(path: Path, rows: list[str], header_lines: list[str]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="\n") as fh:
@@ -218,11 +248,18 @@ def main() -> int:
         shutil.rmtree(MFR_DIR_DE)
     MFR_DIR_DE.mkdir(parents=True, exist_ok=True)
 
+    if MFR_DIR_FR.exists():
+        shutil.rmtree(MFR_DIR_FR)
+    MFR_DIR_FR.mkdir(parents=True, exist_ok=True)
+
     all_rows_de: list[str] = []
     all_rows_en: list[str] = []
+    all_rows_fr: list[str] = []
+    untranslated_fr: set[str] = set()
     seen_global: dict[str, Path] = {}
     mfr_rows_by_id: dict[str, list[str]] = defaultdict(list)
     mfr_rows_by_id_de: dict[str, list[str]] = defaultdict(list)
+    mfr_rows_by_id_fr: dict[str, list[str]] = defaultdict(list)
     mfr_display_name: dict[str, str] = {}
     mfr_source_files: dict[str, list[Path]] = defaultdict(list)
 
@@ -264,11 +301,14 @@ def main() -> int:
                             seen_global[art] = csv_file
                     row_en = translate_row_to_en(row, csv_file)
                     rows_en.append(row_en)
+                    row_fr = translate_row_to_fr(row, row_en, untranslated_fr)
+                    all_rows_fr.append(row_fr)
 
                     mfr_name = cols[2].strip() or mfr_dir.name.replace("_", " ")
                     mfr_id = slugify_manufacturer(mfr_name)
                     mfr_rows_by_id[mfr_id].append(row_en)
                     mfr_rows_by_id_de[mfr_id].append(row)
+                    mfr_rows_by_id_fr[mfr_id].append(row_fr)
                     mfr_display_name.setdefault(mfr_id, mfr_name)
                     if csv_file not in mfr_source_files[mfr_id]:
                         mfr_source_files[mfr_id].append(csv_file)
@@ -293,10 +333,15 @@ def main() -> int:
     all_csv_de_path = REPO_ROOT / "qet_material_list_de.csv"
     write_csv(all_csv_path, all_rows_en, HEADER_LINES_EN)
     write_csv(all_csv_de_path, all_rows_de, HEADER_LINES_DE)
+    all_csv_fr_path = REPO_ROOT / "qet_material_list_fr.csv"
+    write_csv(all_csv_fr_path, all_rows_fr, HEADER_LINES_FR)
+    for value in sorted(untranslated_fr):
+        print(f"WARNING: no French translation for {value!r}, English kept", file=sys.stderr)
 
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     manufacturers_index: list[dict[str, object]] = []
     manufacturers_index_de: list[dict[str, object]] = []
+    manufacturers_index_fr: list[dict[str, object]] = []
     for mfr_id in sorted(mfr_rows_by_id.keys(), key=lambda k: mfr_display_name[k].casefold()):
         rows = mfr_rows_by_id[mfr_id]
         mfr_csv = MFR_DIR / f"{mfr_id}.csv"
@@ -329,6 +374,20 @@ def main() -> int:
             }
         )
 
+        rows_fr = mfr_rows_by_id_fr[mfr_id]
+        mfr_csv_fr = MFR_DIR_FR / f"{mfr_id}.csv"
+        write_csv(mfr_csv_fr, rows_fr, HEADER_LINES_FR)
+        manufacturers_index_fr.append(
+            {
+                "id": mfr_id,
+                "name": mfr_display_name[mfr_id],
+                "file": f"manufacturers_fr/{mfr_id}.csv",
+                "items": len(rows_fr),
+                "updated": updated,
+                "sha256": hashlib.sha256(mfr_csv_fr.read_bytes()).hexdigest(),
+            }
+        )
+
     db_updated = max(
         (str(entry["updated"]) for entry in manufacturers_index),
         default=now_utc,
@@ -358,8 +417,20 @@ def main() -> int:
         encoding="utf-8",
     )
 
+    index_payload_fr = {
+        "database_updated": db_updated,
+        "commit": commit_short,
+        "all_csv": "qet_material_list_fr.csv",
+        "all_sha256": hashlib.sha256(all_csv_fr_path.read_bytes()).hexdigest(),
+        "manufacturers": manufacturers_index_fr,
+    }
+    (REPO_ROOT / "index_fr.json").write_text(
+        json.dumps(index_payload_fr, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+
     print(
-        f"Built combined EN (default) + DE (optional) lists + index.json + index_de.json successfully: "
+        f"Built combined EN (default) + DE + FR (optional) lists and their index files successfully: "
         f"{len(all_rows_en)} total items across {len(manufacturers_index)} manufacturers."
     )
     return 0

@@ -1,0 +1,16 @@
+Description textuelle;Numéro d'article;Fabricant;Numéro de commande;Numéro interne;Fournisseur;Quantité;Unité;Fonction;Commentaire;Notes;Modèle;Catégorie;Tension nominale;Courant nominal;Installation (=);Localisation (+);Largeur [mm];Hauteur [mm];Profondeur [mm];Bloc auxiliaire;Nombre d'âmes;Couleurs des âmes;GTIN;Tension de bobine;Puissance
+description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
+CEE-Plug 16A, 5p, 400V, 6h, IP44, screw terminal;WAL.210;Walther-Werke;210;;Walther-Werke;1;pce;;;;210;Connecteurs;400 V;16 A;;;;;;;;;4015609000197;;
+CEE-Plug NEO 16A, 5p, 400V, 6h, IP54, screw terminal;WAL.FW210506SK;Walther-Werke;FW210506SK;;Walther-Werke;1;pce;;;;FW210506SK;Connecteurs;400 V;16 A;;;;;;;;;4015609049127;;
+CEE-Plug NEO 16A, 5p, 400V, 6h, IP54, spring-loaded (cage clamp);WAL.FW210506CC;Walther-Werke;FW210506CC;;Walther-Werke;1;pce;;;;FW210506CC;Connecteurs;400 V;16 A;;;;;;;;;4015609049110;;
+CEE-Coupler NEO 16A, 5p, 400V, 6h, IP54, screw terminal;WAL.FW310506SK;Walther-Werke;FW310506SK;;Walther-Werke;1;pce;;;;FW310506SK;Connecteurs;400 V;16 A;;;;;;;;;4015609049264;;
+CEE-Coupler NEO 16A, 5p, 400V, 6h, IP54, spring-loaded (cage clamp);WAL.FW310506CC;Walther-Werke;FW310506CC;;Walther-Werke;1;pce;;;;FW310506CC;Connecteurs;400 V;16 A;;;;;;;;;4015609049257;;
+CEE-Wandsteckdose NEO 16A, 5p, 400V, 6h, IP54, screw terminal;WAL.FW110506SK;Walther-Werke;FW110506SK;;Walther-Werke;1;pce;;;;FW110506SK;Connecteurs;400 V;16 A;;;;;;;;;4015609049042;;
+CEE-Plug 32A, 5p, 400V, 6h, IP44, screw terminal;WAL.230;Walther-Werke;230;;Walther-Werke;1;pce;;;;230;Connecteurs;400 V;32 A;;;;;;;;;4015609000265;;
+CEE-Plug NEO 32A, 5p, 400V, 6h, IP54, screw terminal;WAL.FW230506SK;Walther-Werke;FW230506SK;;Walther-Werke;1;pce;;;;FW230506SK;Connecteurs;400 V;32 A;;;;;;;;;;;
+CEE-Plug NEO 32A, 5p, 400V, 6h, IP54, spring-loaded (cage clamp);WAL.FW230506CC;Walther-Werke;FW230506CC;;Walther-Werke;1;pce;;;;FW230506CC;Connecteurs;400 V;32 A;;;;;;;;;4015609283958;;
+CEE-Coupler NEO 32A, 5p, 400V, 6h, IP54, screw terminal;WAL.FW330506SK;Walther-Werke;FW330506SK;;Walther-Werke;1;pce;;;;FW330506SK;Connecteurs;400 V;32 A;;;;;;;;;;;
+CEE-Coupler NEO 32A, 5p, 400V, 6h, IP54, spring-loaded (cage clamp);WAL.FW330506CC;Walther-Werke;FW330506CC;;Walther-Werke;1;pce;;;;FW330506CC;Connecteurs;400 V;32 A;;;;;;;;;4015609284887;;
+CEE-Wandsteckdose NEO 32A, 5p, 400V, 6h, IP54, screw terminal;WAL.FW130506SK;Walther-Werke;FW130506SK;;Walther-Werke;1;pce;;;;FW130506SK;Connecteurs;400 V;32 A;;;;;;;;;4015609043507;;
+CEE-Plug 63A, 5p, 400V, 6h, IP44/67, screw terminal;WAL.260;Walther-Werke;260;;Walther-Werke;1;pce;;;;260;Connecteurs;400 V;63 A;;;;;;;;;4015609000333;;
+CEE-Plug 125A, 5p, 400V, 6h, IP67, screw terminal;WAL.290;Walther-Werke;290;;Walther-Werke;1;pce;;;;290;Connecteurs;400 V;125 A;;;;;;;;;;;

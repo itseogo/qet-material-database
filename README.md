@@ -24,6 +24,7 @@ In QElectroTech's **Online Material Catalog** dialog, click the settings icon (g
 | :--- | :--- |
 | **English (default)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **German (Deutsch)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
+| **French (Français)** – category, unit and function only, other texts in English | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_fr.json` |
 
 Both manifests provide the full **Manufacturers** tab (157 manufacturers with individual CSV downloads and SHA-256 verification) as well as the **Articles (Article no. / GTIN)** search tab. Click **Reset to default** in the dialog at any time to switch back to the English default.
 
@@ -457,6 +458,7 @@ Im QElectroTech-Dialog **Online Material Catalog** oben rechts auf das Einstellu
 | :--- | :--- |
 | **Englisch (Standard)** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index.json` |
 | **Deutsch** | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_de.json` |
+| **Französisch** – nur Kategorie, Einheit und Funktion, übrige Texte auf Englisch | `https://raw.githubusercontent.com/itseogo/qet-material-database/main/index_fr.json` |
 
 Beide Manifeste unterstützen sowohl den **Hersteller-Tab** (alle 157 Hersteller einzeln ladbar inkl. SHA-256-Prüfung) als auch die **Einzelartikel-Suche (Artikelnummer / GTIN)**. Über **Reset to default** im Dialog lässt sich jederzeit wieder auf die englische Standard-URL zurückwechseln.
 
