@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-29T02:01:31Z",
-  "commit": "ad316d3",
+  "database_updated": "2026-12-29T02:09:29Z",
+  "commit": "c1e2127",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "9324bb67030c34cba2e12f863124e4ae3ad480722fd2a19f05ebf7fb6b235246",
+  "all_sha256": "678eb00c40313970b333f82f8d9ee62294df74d7078c78d7dd9e6b26bab79506",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_fr/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T02:01:31Z",
+      "updated": "2026-12-29T02:09:29Z",
       "sha256": "b39072750631e08f23cf617a9ab06e9baf4ee1f8bbe748c66ebd091ca96ae4cb"
     },
     {
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_fr/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T02:01:31Z",
+      "updated": "2026-12-29T02:09:29Z",
       "sha256": "846b5a18bea8d1a572db084319deb97105dad186b9a76f303111b6472b2e216f"
     },
     {
@@ -841,7 +841,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_fr/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T02:01:31Z",
+      "updated": "2026-12-29T02:09:29Z",
       "sha256": "8a3b97a78fc012f9e402fbe22e3aaf74c523fe37232b5874169b3fab71f0f889"
     },
     {
@@ -897,8 +897,8 @@
       "name": "Rittal",
       "file": "manufacturers_fr/rittal.csv",
       "items": 483,
-      "updated": "2026-12-28T17:51:00Z",
-      "sha256": "34b4a497483f388ca1d756815b0828847f1d6dfdeb2d3298eb1a6da8734b1ae0"
+      "updated": "2026-12-29T02:09:29Z",
+      "sha256": "ecc22d2351277d7416c7ca9d428c66ea9b4eb3e9716159f33be58b743d7d8f44"
     },
     {
       "id": "ritto",
@@ -929,7 +929,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers_fr/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T02:01:31Z",
+      "updated": "2026-12-29T02:09:29Z",
       "sha256": "75a7670848a80a8c7c575f50d3e006c545857b2e56fb2df3c2d4cc2897ad10d9"
     },
     {
@@ -977,7 +977,7 @@
       "name": "Siemens",
       "file": "manufacturers_fr/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T02:01:31Z",
+      "updated": "2026-12-29T02:09:29Z",
       "sha256": "9784fea29ef9b5e8fb189c27a224bc08cdbea4b046ee1af7c466a5c98bbd45b1"
     },
     {

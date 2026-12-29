@@ -1,6 +1,6 @@
 {
-  "database_updated": "2026-12-29T02:01:31Z",
-  "commit": "ad316d3",
+  "database_updated": "2026-12-29T02:09:29Z",
+  "commit": "c1e2127",
   "all_csv": "qet_material_list_de.csv",
   "all_sha256": "9ba2fa47c5ffeb4e8698854d5f569e78e5718f8bda62aa72e9496a6d072f8d07",
   "manufacturers": [
@@ -9,7 +9,7 @@
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T02:01:31Z",
+      "updated": "2026-12-29T02:09:29Z",
       "sha256": "3d1f346334a03131417f705d4a95e9169d46506e062112d10fdfaa20dbceb284"
     },
     {
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T02:01:31Z",
+      "updated": "2026-12-29T02:09:29Z",
       "sha256": "ca4d6800bf4d19137bf819a8d206786bcfb6c0f1882722c6fb9f3516401f0218"
     },
     {
@@ -841,7 +841,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T02:01:31Z",
+      "updated": "2026-12-29T02:09:29Z",
       "sha256": "3ee827532a8e1d8445d52158a7eff9671012ead0e86f297ada9bd7a8569e1388"
     },
     {
@@ -897,7 +897,7 @@
       "name": "Rittal",
       "file": "manufacturers_de/rittal.csv",
       "items": 483,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T02:09:29Z",
       "sha256": "5aaf4a2a9495a661bb7cc76cd42d25ae089b6ab4184d1004a53bfd3334f3aa74"
     },
     {
@@ -929,7 +929,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T02:01:31Z",
+      "updated": "2026-12-29T02:09:29Z",
       "sha256": "69bcd8a3a7f02ab26065d6a466f355132f9e959814d9f5378e4e18eb583a82a8"
     },
     {
@@ -977,7 +977,7 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T02:01:31Z",
+      "updated": "2026-12-29T02:09:29Z",
       "sha256": "8a65c11985ca80838c48ce7cdc1a5c63b92bf9c9a95c537544df4b1db576908c"
     },
     {
