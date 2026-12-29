@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T18:41:11Z",
-  "commit": "2b62701",
+  "database_updated": "2026-12-29T18:47:19Z",
+  "commit": "b85debb",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "64cfd8764b292f7030b6610abaa7045b6c14040cbe2c8202ba332150c7386767",
+  "all_sha256": "75a23a759c675678d4bc6c31fdb691c917ff52353bbe0a1beaa6238da5bc71e4",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
       "updated": "2026-12-29T18:21:15Z",
-      "sha256": "af807b01bab843b1cfcc2341a4f8896b49e73f222c4335b0287e2b7fecd3512e"
+      "sha256": "8b964bf4910b2aa80aec1aa8c11946ec0f97a044ccc2853d9b306b4d3c770b6d"
     },
     {
       "id": "abl",
@@ -258,7 +258,7 @@
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
       "updated": "2026-12-29T18:27:56Z",
-      "sha256": "4f05c8c41d7cdc86b4723a127ee344ab6c94c8cdf8a7505db5bcb6af42132b00"
+      "sha256": "c75c5be7e94944cb764a78b1ce83e0efbe239e013578c4bff493b971dc468034"
     },
     {
       "id": "efb_elektronik",
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T18:41:11Z",
-      "sha256": "6b96421296260567bc3e6528bf210d001ef6c365b88808356bb28ea7735ab1b0"
+      "updated": "2026-12-29T18:47:19Z",
+      "sha256": "943360e31f24fb88b172ab798a51571c8ad374240fdebf8ec0146568279c8dba"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -993,8 +993,8 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T18:27:56Z",
-      "sha256": "d97f8083bac8af629662baecdc491366d2094495114da5f7b339f9c738f83113"
+      "updated": "2026-12-29T18:47:19Z",
+      "sha256": "5694d184527e61808fbdc36fe4d37554eaea5cb315570010b5fa1bd875aa7741"
     },
     {
       "id": "sma",
@@ -1209,7 +1209,7 @@
       "name": "Weidmüller",
       "file": "manufacturers_de/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T18:41:11Z",
+      "updated": "2026-12-29T18:47:19Z",
       "sha256": "49416d09291810514c40c6477be19bd002f4acc05c321130d345de15a37b37d6"
     },
     {

@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T18:41:11Z",
-  "commit": "2b62701",
+  "database_updated": "2026-12-29T18:47:19Z",
+  "commit": "b85debb",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "56155cd89b52dfdc3b7e2e327ac5d5b377e2fb1c4a59912485d36828be7b840b",
+  "all_sha256": "58dda953d54cc5bae34eca5dce1fa7834b20f4c6dd02dba023972d91c8b643e2",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers/abb.csv",
       "items": 14982,
       "updated": "2026-12-29T18:21:15Z",
-      "sha256": "9d9415784c30957302b2ae5fd9724d6eca8f3a1c5512f624aa57b541e5da9289"
+      "sha256": "37bc5e09e6e7c818bc869ac2c64f3b4d6feb0775436f19299b1a38fbcfcfac58"
     },
     {
       "id": "abl",
@@ -258,7 +258,7 @@
       "file": "manufacturers/eaton.csv",
       "items": 14040,
       "updated": "2026-12-29T18:27:56Z",
-      "sha256": "7242afed7ce0abc3ef2955fc762b07fde9879c087481eed92f96c11de9756e9b"
+      "sha256": "1d594ff7740127af31eb78d9d0ce2ea18ccccc1d1a4515913e81cde81ac5760f"
     },
     {
       "id": "efb_elektronik",
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T18:41:11Z",
-      "sha256": "c20a223e7034a53c44e28a3edac545be9dec051a4b26f4de7cdea4e0aca7144b"
+      "updated": "2026-12-29T18:47:19Z",
+      "sha256": "0380cf52b4ecef32a8c8ab5346d745b87afc4468d43ed184a42ead746f0bf05a"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -993,8 +993,8 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T18:27:56Z",
-      "sha256": "cd55131c502cc615947ff662d44c7059b3f62920ee7134e5fb6e0aa4a3a0fa94"
+      "updated": "2026-12-29T18:47:19Z",
+      "sha256": "823a75f7f7a22aeaf2e1fd2a6ec4eac9fa4b8cc48dfdf3e14a14f84403e35501"
     },
     {
       "id": "sma",
@@ -1209,7 +1209,7 @@
       "name": "Weidmüller",
       "file": "manufacturers/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T18:41:11Z",
+      "updated": "2026-12-29T18:47:19Z",
       "sha256": "4b529e296aca9a8fa39957ec38775d111512096977b7f49a76e8acc12e674db1"
     },
     {
