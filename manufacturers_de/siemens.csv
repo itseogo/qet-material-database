@@ -5676,7 +5676,7 @@ Siemens 3RA2913-3K – 3Ph.-Einspeiseklemme für Schütz 3RT201.,;SI.3RA29133K;S
 Siemens 3RT2025-1AD00 – Schütz, AC-3e, 17 A/7,5 kW/400V, 3-polig;SI.3RT20251AD00;Siemens;3RT20251AD00;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2025-1AD00;Relais, Schütze;400V;17 A;;;45;85;97;;;;4011209865976;42 V AC;7,5 kW
 Siemens 3RF2320-1BA02 – Halbleiterschütz 3RF2, 1-ph. AC51 20A/AC;SI.3RF23201BA02;Siemens;3RF23201BA02;;;1;stk;Schaltgerät / Relais / Schütz;;;3RF2320-1BA02;Relais, Schütze;;20A;;;22,5;95;120;;;;4011209572478;;
 Siemens 3LD2113-1TL51 – SENTRON, Lasttrennschalter 3LD, Hauptsch;SI.3LD21131TL51;Siemens;3LD21131TL51;;;1;stk;Schaltgerät / Relais / Schütz;;;3LD2113-1TL51;Relais, Schütze;;;;;67;84;430;;;;4011209403048;;
-Siemens 5TT5000-8 – INSTA-Schütz 0/1-Automatik mit 2 Schließ;SI.5TT50008;Siemens;5TT50008;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5000-8;Relais, Schütze;;;;;;;;;;;4001869435022;;
+Siemens 5TT5000-8 – INSTA-Schütz 0/1-Automatik mit 2 Schließ;SI.5TT50008;Siemens;5TT50008;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5000-8;Relais, Schütze;;;;;18;90;71;;;;4001869435022;;
 Siemens 3SX3217 – Betätiger, getrennt für 3SE2243 und 3SE2;SI.3SX3217;Siemens;3SX3217;;;1;stk;Schaltgerät / Relais / Schütz;;;3SX3217;Relais, Schütze;;;;;;;;;;;4011209398511;;
 Siemens 3RF2340-1BA04 – Halbleiterschütz 3RF2, 1-ph. AC51 40A/AC;SI.3RF23401BA04;Siemens;3RF23401BA04;;;1;stk;Schaltgerät / Relais / Schütz;;;3RF2340-1BA04;Relais, Schütze;;40A;;;67,5;100;144,5;;;;4011209573116;;
 Siemens 3RT2025-2AC20 – Schütz, AC-3e, 17 A/7,5 kW/400V, 3-polig;SI.3RT20252AC20;Siemens;3RT20252AC20;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2025-2AC20;Relais, Schütze;400V;17 A;;;45;102;97;;;;4011209832510;24 V AC;7,5 kW
@@ -5840,7 +5840,7 @@ Siemens 3SE5212-0RV40 – Sicherheits-Positionsschalter mit getren;SI.3SE52120RV
 Siemens 3RT2025-2FB40 – Schütz, AC-3e, 17 A/7,5 kW/400V, 3-polig;SI.3RT20252FB40;Siemens;3RT20252FB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2025-2FB40;Relais, Schütze;400V;17 A;;;45;102;107;;;;4011209839373;24 V DC;7,5 kW
 Siemens 3SE5212-0CK21 – Positionsschalter, Metallg. EN50047, 31m;SI.3SE52120CK21;Siemens;3SE52120CK21;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5212-0CK21;Relais, Schütze;;;;;;;;;;;4011209862487;;
 Siemens 3RT2025-2BB44 – Schütz, AC-3e, 17 A/7,5 kW/400V, 3-polig;SI.3RT20252BB44;Siemens;3RT20252BB44;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2025-2BB44;Relais, Schütze;400V;17 A;;;45;102;154;;;;4011209837379;24 V DC;7,5 kW
-Siemens 5TT5001-0 – INSTA-Schütz mit 1 Schließer und 1 Öffne;SI.5TT50010;Siemens;5TT50010;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5001-0;Relais, Schütze;;;;;;;;;;;4001869434971;;
+Siemens 5TT5001-0 – INSTA-Schütz mit 1 Schließer und 1 Öffne;SI.5TT50010;Siemens;5TT50010;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5001-0;Relais, Schütze;;;;;18;90;71;;;;4001869434971;;
 Siemens 3RT2025-2AB04 – Schütz, AC-3e, 17 A/7,5 kW/400V, 3-polig;SI.3RT20252AB04;Siemens;3RT20252AB04;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2025-2AB04;Relais, Schütze;400V;17 A;;;45;102;144;;;;4011209837300;24 V AC;7,5 kW
 Siemens 8WD5320-0CB – Einbauleuchte Blitzlichtelement 24V rot;SI.8WD53200CB;Siemens;8WD53200CB;;;1;stk;Schaltgerät / Relais / Schütz;;;8WD5320-0CB;Relais, Schütze;24V;;;;;;;;;;4011209358256;;
 Siemens 3LD2545-0TK51 – SENTRON, Lasttrennschalter 3LD, Hauptsch;SI.3LD25450TK51;Siemens;3LD25450TK51;;;1;stk;Schaltgerät / Relais / Schütz;;;3LD2545-0TK51;Relais, Schütze;;;;;90;106;468,5;;;;4011209403413;;
@@ -16164,8 +16164,8 @@ Siemens 5SY1701-4 – Geräteschutzschalter 1-polig mit Hilfssc;SI.5SY17014;Siem
 Siemens 5TG8068 – Kappen-Set für Schalter 5TE8 Satz mit je;SI.5TG8068;Siemens;5TG8068;;;1;stk;Schaltgerät / Relais / Schütz;;;5TG8068;Relais, Schütze;;;;;;;;;;;4001869215594;;
 Siemens 5TT4217-6 – Schaltrelais mit 2 Wechslern Kontakt für;SI.5TT42176;Siemens;5TT42176;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4217-6;Relais, Schütze;;;;;;;;;;;4001869312965;;
 Siemens 5TG8057-2 – LED-Lampe gelb 115V;SI.5TG80572;Siemens;5TG80572;;;1;stk;Schaltgerät / Relais / Schütz;;;5TG8057-2;Relais, Schütze;115V;;;;;;;;;;4001869396866;;
-Siemens 5TT5000-6 – INSTA-Schütz 0/1-Automatik mit 2 Schließ;SI.5TT50006;Siemens;5TT50006;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5000-6;Relais, Schütze;;;;;;;;;;;4001869435015;;
-Siemens 5TT5030-6 – INSTA-Schütz 0/1-Automatik mit 4 Schließ;SI.5TT50306;Siemens;5TT50306;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5030-6;Relais, Schütze;;;;;;;;;;;4001869435145;;
+Siemens 5TT5000-6 – INSTA-Schütz 0/1-Automatik mit 2 Schließ;SI.5TT50006;Siemens;5TT50006;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5000-6;Relais, Schütze;;;;;18;90;71;;;;4001869435015;;
+Siemens 5TT5030-6 – INSTA-Schütz 0/1-Automatik mit 4 Schließ;SI.5TT50306;Siemens;5TT50306;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5030-6;Relais, Schütze;;;;;36;90;71;;;;4001869435145;;
 Siemens 5TT4466-2 – Fernschalter Kontakt für 40A Spannung AC;SI.5TT44662;Siemens;5TT44662;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4466-2;Relais, Schütze;;40A;;;;;;;;;4001869521138;;
 Siemens 5TT4458-0 – Fernschalter Kontakt für 32A Spannung AC;SI.5TT44580;Siemens;5TT44580;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4458-0;Relais, Schütze;;32A;;;;;;;;;4001869520988;;
 Siemens 5TT4425-2 – Fernschalter Kontakt für 25A Spannung AC;SI.5TT44252;Siemens;5TT44252;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4425-2;Relais, Schütze;;25A;;;;;;;;;4001869520872;;
@@ -16420,9 +16420,9 @@ Siemens 5TT4458-2 – Fernschalter Kontakt für 32A Spannung AC;SI.5TT44582;Siem
 Siemens 5TT4476-2 – Fernschalter Kontakt für 63A Spannung AC;SI.5TT44762;Siemens;5TT44762;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4476-2;Relais, Schütze;;63A;;;;;;;;;4001869521237;;
 Siemens 5TT4452-0 – Fernschalter Kontakt für 32A Spannung AC;SI.5TT44520;Siemens;5TT44520;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4452-0;Relais, Schütze;;32A;;;;;;;;;4001869520940;;
 Siemens 5TT4457-5 – Fernschalter Kontakt für 32A Spannung DC;SI.5TT44575;Siemens;5TT44575;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4457-5;Relais, Schütze;;32A;;;;;;;;;4001869521329;;
-Siemens 5TT5002-2 – INSTA-Schütz mit 2 Öffnern Kontakt für A;SI.5TT50022;Siemens;5TT50022;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5002-2;Relais, Schütze;;;;;;;;;;;4001869435008;;
+Siemens 5TT5002-2 – INSTA-Schütz mit 2 Öffnern Kontakt für A;SI.5TT50022;Siemens;5TT50022;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5002-2;Relais, Schütze;;;;;18;90;71;;;;4001869435008;;
 Siemens 5TT4207-1 – Schaltrelais mit 2 Wechslern Kontakt für;SI.5TT42071;Siemens;5TT42071;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4207-1;Relais, Schütze;;;;;;;;;;;4001869312897;;
-Siemens 5TT5001-6 – INSTA-Schütz 0/1-Automatik mit 1 Schließ;SI.5TT50016;Siemens;5TT50016;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5001-6;Relais, Schütze;;;;;;;;;;;4001869435039;;
+Siemens 5TT5001-6 – INSTA-Schütz 0/1-Automatik mit 1 Schließ;SI.5TT50016;Siemens;5TT50016;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5001-6;Relais, Schütze;;;;;18;90;71;;;;4001869435039;;
 Siemens 5TT4465-2 – Fernschalter Kontakt für 40A Spannung AC;SI.5TT44652;Siemens;5TT44652;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4465-2;Relais, Schütze;;40A;;;;;;;;;4001869521077;;
 Siemens 5TT4455-2 – Fernschalter Kontakt für 32A Spannung AC;SI.5TT44552;Siemens;5TT44552;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4455-2;Relais, Schütze;;32A;;;;;;;;;4001869520971;;
 Siemens 5TT4474-0 – Fernschalter Kontakt für 63A Spannung AC;SI.5TT44740;Siemens;5TT44740;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4474-0;Relais, Schütze;;63A;;;;;;;;;4001869521206;;
@@ -16506,7 +16506,7 @@ Siemens 5TT4102-1 – Fernschalter mit 2 Schließern, Kontakt f;SI.5TT41021;Siem
 Siemens 5TT4207-3 – Schaltrelais mit 2 Wechslern Kontakt für;SI.5TT42073;Siemens;5TT42073;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4207-3;Relais, Schütze;;;;;;;;;;;4001869312873;;
 Siemens 5TG8057-0 – LED-Lampe weiß 115V;SI.5TG80570;Siemens;5TG80570;;;1;stk;Schaltgerät / Relais / Schütz;;;5TG8057-0;Relais, Schütze;115V;;;;;;;;;;4001869396842;;
 Siemens 5TT4112-1 – Fernschalter mit 2 Schließern, Kontakt f;SI.5TT41121;Siemens;5TT41121;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4112-1;Relais, Schütze;;;;;;;;;;;4001869414836;;
-Siemens 5TT5001-2 – INSTA-Schütz mit 1 Schließer und 1 Öffne;SI.5TT50012;Siemens;5TT50012;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5001-2;Relais, Schütze;;;;;;;;;;;4001869434988;;
+Siemens 5TT5001-2 – INSTA-Schütz mit 1 Schließer und 1 Öffne;SI.5TT50012;Siemens;5TT50012;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5001-2;Relais, Schütze;;;;;18;90;71;;;;4001869434988;;
 Siemens 5TT4468-0 – Fernschalter Kontakt für 40A Spannung AC;SI.5TT44680;Siemens;5TT44680;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4468-0;Relais, Schütze;;40A;;;;;;;;;4001869521084;;
 Siemens 5TT4452-5 – Fernschalter Kontakt für 32A Spannung DC;SI.5TT44525;Siemens;5TT44525;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4452-5;Relais, Schütze;;32A;;;;;;;;;4001869521268;;
 Siemens 5TT4472-0 – Fernschalter Kontakt für 63A Spannung AC;SI.5TT44720;Siemens;5TT44720;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4472-0;Relais, Schütze;;63A;;;;;;;;;4001869521145;;
@@ -16521,11 +16521,11 @@ Siemens 5TT4204-3 – Schaltrelais mit 4 Schließern Kontakt fü;SI.5TT42043;Sie
 Siemens 5TT4202-1 – Schaltrelais mit 2 Schließern, Kontakt f;SI.5TT42021;Siemens;5TT42021;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4202-1;Relais, Schütze;;;;;;;;;;;4001869312743;;
 Siemens 5TT4142-2 – Fernschalter mit 2 Schließern, mit Jalou;SI.5TT41422;Siemens;5TT41422;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4142-2;Relais, Schütze;;;;;;;;;;;4001869312644;;
 Siemens 5TT5841-8 – INSTA-Schütz 0/1-Automatik mit 3 Schließ;SI.5TT58418;Siemens;5TT58418;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5841-8;Relais, Schütze;;;;;;;;;;;4001869351599;;
-Siemens 5TT5031-8 – INSTA-Schütz 0/1-Automatik mit 3 Schließ;SI.5TT50318;Siemens;5TT50318;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5031-8;Relais, Schütze;;;;;;;;;;;4001869435176;;
+Siemens 5TT5031-8 – INSTA-Schütz 0/1-Automatik mit 3 Schließ;SI.5TT50318;Siemens;5TT50318;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5031-8;Relais, Schütze;;;;;36;90;71;;;;4001869435176;;
 Siemens 5TT4105-1 – Fernschalter mit 1 Schließer, und 1Ö Kon;SI.5TT41051;Siemens;5TT41051;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4105-1;Relais, Schütze;;;;;;;;;;;4001869312538;;
-Siemens 5TT5043-2 – INSTA-Schütz mit 4 Öffnern Kontakt für A;SI.5TT50432;Siemens;5TT50432;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5043-2;Relais, Schütze;;;;;;;;;;;4001869435251;;
+Siemens 5TT5043-2 – INSTA-Schütz mit 4 Öffnern Kontakt für A;SI.5TT50432;Siemens;5TT50432;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5043-2;Relais, Schütze;;;;;54;90;71;;;;4001869435251;;
 Siemens 5TT4112-3 – Fernschalter mit 2 Schließern, Kontakt f;SI.5TT41123;Siemens;5TT41123;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4112-3;Relais, Schütze;;;;;;;;;;;4001869414850;;
-Siemens 5TT5002-0 – INSTA-Schütz mit 2 Öffnern Kontakt für A;SI.5TT50020;Siemens;5TT50020;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5002-0;Relais, Schütze;;;;;;;;;;;4001869434995;;
+Siemens 5TT5002-0 – INSTA-Schütz mit 2 Öffnern Kontakt für A;SI.5TT50020;Siemens;5TT50020;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5002-0;Relais, Schütze;;;;;18;90;71;;;;4001869434995;;
 Siemens 5TT4428-0 – Fernschalter Kontakt für 25A Spannung AC;SI.5TT44280;Siemens;5TT44280;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4428-0;Relais, Schütze;;25A;;;;;;;;;4001869520889;;
 Siemens 5TT4422-0 – Fernschalter Kontakt für 25A Spannung AC;SI.5TT44220;Siemens;5TT44220;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4422-0;Relais, Schütze;;25A;;;;;;;;;4001869520841;;
 Siemens 5TT4114-2 – Fernschalter mit 4 Schließern Kontakt fü;SI.5TT41142;Siemens;5TT41142;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4114-2;Relais, Schütze;;;;;;;;;;;4001869414904;;
@@ -16542,7 +16542,7 @@ Siemens 5TT4101-1 – Fernschalter mit 1 Schließer, Kontakt fü;SI.5TT41011;Sie
 Siemens 5TT4115-3 – Fernschalter mit 1 Schließer, und 1Ö Kon;SI.5TT41153;Siemens;5TT41153;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4115-3;Relais, Schütze;;;;;;;;;;;4001869337067;;
 Siemens 5TT4142-3 – Fernschalter mit 2 Schließern, mit Jalou;SI.5TT41423;Siemens;5TT41423;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4142-3;Relais, Schütze;;;;;;;;;;;4001869312651;;
 Siemens 5TT4152-0 – Fernschalter mit 2 Schließern, Zentral-;SI.5TT41520;Siemens;5TT41520;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4152-0;Relais, Schütze;;;;;;;;;;;4001869370545;;
-Siemens 5TT5031-6 – INSTA-Schütz 0/1-Automatik mit 3 Schließ;SI.5TT50316;Siemens;5TT50316;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5031-6;Relais, Schütze;;;;;;;;;;;4001869435169;;
+Siemens 5TT5031-6 – INSTA-Schütz 0/1-Automatik mit 3 Schließ;SI.5TT50316;Siemens;5TT50316;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5031-6;Relais, Schütze;;;;;36;90;71;;;;4001869435169;;
 Siemens 5TT4407-2 – Fernschalter Kontakt für 20A Spannung AC;SI.5TT44072;Siemens;5TT44072;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4407-2;Relais, Schütze;;20A;;;;;;;;;4001869520834;;
 Siemens 5TT4932 – Hilfsschalter, Gruppe halb Modul;SI.5TT4932;Siemens;5TT4932;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4932;Relais, Schütze;;;;;;;;;;;4001869521381;;
 Siemens 5TT4402-2 – Fernschalter Kontakt für 20A Spannung AC;SI.5TT44022;Siemens;5TT44022;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4402-2;Relais, Schütze;;20A;;;;;;;;;4001869520797;;
@@ -16630,7 +16630,7 @@ Siemens 5TT5850-6 – INSTA-Schütz 0/1-Automatik mit 4 Schließ;SI.5TT58506;Sie
 Siemens 5TT4201-1 – Schaltrelais mit 1S Kontakt für AC 230V;SI.5TT42011;Siemens;5TT42011;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4201-1;Relais, Schütze;230V;;;;;;;;;;4001869312699;;
 Siemens 5TT5801-8 – INSTA-Schütz 0/1-Automatik mit 1 Schließ;SI.5TT58018;Siemens;5TT58018;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5801-8;Relais, Schütze;;;;;;;;;;;4001869351513;;
 Siemens 5TG8057-4 – LED-Lampe blau 115V;SI.5TG80574;Siemens;5TG80574;;;1;stk;Schaltgerät / Relais / Schütz;;;5TG8057-4;Relais, Schütze;115V;;;;;;;;;;4001869396880;;
-Siemens 5TT5001-8 – INSTA-Schütz 0/1-Automatik mit 1 Schließ;SI.5TT50018;Siemens;5TT50018;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5001-8;Relais, Schütze;;;;;;;;;;;4001869435046;;
+Siemens 5TT5001-8 – INSTA-Schütz 0/1-Automatik mit 1 Schließ;SI.5TT50018;Siemens;5TT50018;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5001-8;Relais, Schütze;;;;;18;90;71;;;;4001869435046;;
 Siemens 5TT4426-0 – Fernschalter Kontakt für 25A Spannung AC;SI.5TT44260;Siemens;5TT44260;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4426-0;Relais, Schütze;;25A;;;;;;;;;4001869520926;;
 Siemens 5TT4478-2 – Fernschalter Kontakt für 63A Spannung AC;SI.5TT44782;Siemens;5TT44782;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4478-2;Relais, Schütze;;63A;;;;;;;;;4001869521190;;
 Siemens 5TT4931 – Hilfsschalter, Central halb Modul;SI.5TT4931;Siemens;5TT4931;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4931;Relais, Schütze;;;;;;;;;;;4001869521374;;
@@ -16646,7 +16646,7 @@ Siemens 5TT5841-6 – INSTA-Schütz 0/1-Automatik mit 3 Schließ;SI.5TT58416;Sie
 Siemens 5TT4204-4 – Schaltrelais mit 4 Schließern Kontakt fü;SI.5TT42044;Siemens;5TT42044;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4204-4;Relais, Schütze;;;;;;;;;;;4001869312767;;
 Siemens 5TT4204-1 – Schaltrelais mit 4 Schließern Kontakt fü;SI.5TT42041;Siemens;5TT42041;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4204-1;Relais, Schütze;;;;;;;;;;;4001869312798;;
 Siemens 5TT4217-1 – Schaltrelais mit 2 Wechslern Kontakt für;SI.5TT42171;Siemens;5TT42171;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4217-1;Relais, Schütze;;;;;;;;;;;4001869312958;;
-Siemens 5TT5030-8 – INSTA-Schütz 0/1-Automatik mit 4 Schließ;SI.5TT50308;Siemens;5TT50308;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5030-8;Relais, Schütze;;;;;;;;;;;4001869435152;;
+Siemens 5TT5030-8 – INSTA-Schütz 0/1-Automatik mit 4 Schließ;SI.5TT50308;Siemens;5TT50308;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5030-8;Relais, Schütze;;;;;36;90;71;;;;4001869435152;;
 Siemens 5TT4412-5 – Fernschalter Kontakt für 20A Spannung DC;SI.5TT44125;Siemens;5TT44125;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4412-5;Relais, Schütze;;20A;;;;;;;;;4001869521244;;
 Siemens 5TT4426-2 – Fernschalter Kontakt für 25A Spannung AC;SI.5TT44262;Siemens;5TT44262;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4426-2;Relais, Schütze;;25A;;;;;;;;;4001869520933;;
 Siemens 5TT4478-0 – Fernschalter Kontakt für 63A Spannung AC;SI.5TT44780;Siemens;5TT44780;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4478-0;Relais, Schütze;;63A;;;;;;;;;4001869521183;;
@@ -18632,7 +18632,7 @@ Siemens 8US1922-2EA00 – Restfeldträger 32mm für Sammelschienensy;SI.8US19222
 Siemens 3UG4651-1AA30 – Digitales Überwachungsrelais Drehzahlübe;SI.3UG46511AA30;Siemens;3UG46511AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4651-1AA30;Relais, Schütze;;;;;;;;;;;4011209667440;;
 Siemens 3SE5132-0LB01 – Positionsschalter, Kunststoffgeh. 40mm,;SI.3SE51320LB01;Siemens;3SE51320LB01;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5132-0LB01;Relais, Schütze;;;;;;;;;;;4011209874077;;
 Siemens 3NY1211 – Zubehör für Schalter 3NP5360 Bausatz für;SI.3NY1211;Siemens;3NY1211;;;1;stk;Schaltgerät / Relais / Schütz;;;3NY1211;Relais, Schütze;;;;;;;;;;;4011209006348;;
-Siemens 5TT5041-0 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50410;Siemens;5TT50410;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5041-0;Relais, Schütze;;;;;;;;;;;4001869435206;;
+Siemens 5TT5041-0 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50410;Siemens;5TT50410;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5041-0;Relais, Schütze;;;;;54;90;71;;;;4001869435206;;
 Siemens 3RH2911-1XA04-0MA0 – Hilfsschalter 4Ö, stromb.: 1Ö, 1Ö, 1Ö, 1;SI.3RH29111XA040MA0;Siemens;3RH29111XA040MA0;;;1;stk;Schaltgerät / Relais / Schütz;;;3RH2911-1XA04-0MA0;Relais, Schütze;;;;;;;;;;;4011209904453;;
 Siemens 3RH2911-1XA31-0MA0 – Hilfsschalter 3S+1Ö, stromb.: 1S, 1Ö, 1S;SI.3RH29111XA310MA0;Siemens;3RH29111XA310MA0;;;1;stk;Schaltgerät / Relais / Schütz;;;3RH2911-1XA31-0MA0;Relais, Schütze;;;;;;;;;;;4011209896031;;
 Siemens 3RH2911-1XA40-0MA0 – Hilfsschalter 4S, stromb.: 1S, 1S, 1S, 1;SI.3RH29111XA400MA0;Siemens;3RH29111XA400MA0;;;1;stk;Schaltgerät / Relais / Schütz;;;3RH2911-1XA40-0MA0;Relais, Schütze;;;;;;;;;;;4011209896048;;
@@ -18652,10 +18652,10 @@ Siemens 3RT2026-1AC20 – Schütz, AC-3e, 25 A/11 kW/400V, 3-polig,;SI.3RT20261A
 Siemens 3RT2526-1AP00 – Schütz 2S+2Ö, AC-3, 11kW AC230V 50Hz 4po;SI.3RT25261AP00;Siemens;3RT25261AP00;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2526-1AP00;Relais, Schütze;;;;;;;;;;;4011209834842;230 V AC;11 kW
 Siemens 3RT2024-1BM40 – Schütz, AC-3e, 12 A/5,5 kW/400V, 3-polig;SI.3RT20241BM40;Siemens;3RT20241BM40;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2024-1BM40;Relais, Schütze;400V;12 A;;;45;85;107;;;;4011209831896;220 V DC;5,5 kW
 Siemens 3RA2425-8XF32-1BB4 – Stern-Dreieck-Kombination AC3, 15/18,5kW;SI.3RA24258XF321BB4;Siemens;3RA24258XF321BB4;;;1;stk;Schaltgerät / Relais / Schütz;;;3RA2425-8XF32-1BB4;Relais, Schütze;;;;;;;;;;;4011209838642;;18,5 kW
-Siemens 5TT5040-2 – INSTA-Schütz mit 4 Schließern Kontakt fü;SI.5TT50402;Siemens;5TT50402;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5040-2;Relais, Schütze;;;;;;;;;;;4001869435190;;
-Siemens 5TT5031-0 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50310;Siemens;5TT50310;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5031-0;Relais, Schütze;;;;;;;;;;;4001869435084;;
+Siemens 5TT5040-2 – INSTA-Schütz mit 4 Schließern Kontakt fü;SI.5TT50402;Siemens;5TT50402;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5040-2;Relais, Schütze;;;;;54;90;71;;;;4001869435190;;
+Siemens 5TT5031-0 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50310;Siemens;5TT50310;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5031-0;Relais, Schütze;;;;;36;90;71;;;;4001869435084;;
 Siemens 3SE5132-0CD05 – Positionsschalter, Kunststoffgeh. 40mm,;SI.3SE51320CD05;Siemens;3SE51320CD05;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5132-0CD05;Relais, Schütze;;;;;;;;;;;4011209874466;;
-Siemens 5TT5032-0 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50320;Siemens;5TT50320;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5032-0;Relais, Schütze;;;;;;;;;;;4001869435107;;
+Siemens 5TT5032-0 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50320;Siemens;5TT50320;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5032-0;Relais, Schütze;;;;;36;90;71;;;;4001869435107;;
 Siemens 3RT1476-6AV36 – Schütz, AC-1, 690 A/690 V/40 C, 3-polig;SI.3RT14766AV36;Siemens;3RT14766AV36;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT1476-6AV36;Relais, Schütze;690 V;690 A;;;;;;;;;4011209510173;;
 Siemens 3RT2026-1AD00 – Schütz, AC-3e, 25 A/11 kW/400V, 3-polig,;SI.3RT20261AD00;Siemens;3RT20261AD00;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2026-1AD00;Relais, Schütze;400V;25 A;;;45;85;97;;;;4011209898196;42 V AC;11 kW
 Siemens 3UF7103-1BA00-0 – Stromerfassungsmodul Einstellstrom 20...;SI.3UF71031BA000;Siemens;3UF71031BA000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7103-1BA00-0;Relais, Schütze;;;;;;;;;;;4011209632455;;
@@ -18667,7 +18667,7 @@ Siemens 3SE5212-0CC05 – Positionsschalter, Metallg. EN50047, 31m;SI.3SE52120CC
 Siemens 3SE5000-0AF11 – Antriebskopf für Positionsschalter 3SE51;SI.3SE50000AF11;Siemens;3SE50000AF11;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5000-0AF11;Relais, Schütze;;;;;;;;;;;4011209695993;;
 Siemens 3SE5132-0BJ01 – SIRIUS Positionsschalter Kunststoffgehäu;SI.3SE51320BJ01;Siemens;3SE51320BJ01;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5132-0BJ01;Relais, Schütze;;;;;;;;;;;4011209876163;;
 Siemens 3RF3405-2BB24 – Halbleiterschütz 3RF3, 3-ph. AC53 5,2A 4;SI.3RF34052BB24;Siemens;3RF34052BB24;;;1;stk;Schaltgerät / Relais / Schütz;;;3RF3405-2BB24;Relais, Schütze;;5,2A;;;;;;;;;4011209863361;;
-Siemens 5TT5030-2 – INSTA-Schütz mit 4 Schließern Kontakt fü;SI.5TT50302;Siemens;5TT50302;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5030-2;Relais, Schütze;;;;;;;;;;;4001869435077;;
+Siemens 5TT5030-2 – INSTA-Schütz mit 4 Schließern Kontakt fü;SI.5TT50302;Siemens;5TT50302;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5030-2;Relais, Schütze;;;;;36;90;71;;;;4001869435077;;
 Siemens 3RA2120-4CH27-0BB4 – Verbraucherabzweig, Direktstarter, S0, 1;SI.3RA21204CH270BB4;Siemens;3RA21204CH270BB4;;;1;stk;Schaltgerät / Relais / Schütz;;;3RA2120-4CH27-0BB4;Relais, Schütze;;;;;;;;;;;4011209796973;;
 Siemens 3RT2016-2FB44-3MA0 – Schütz, AC-3e, 9 A/4 kW/400V, 3-polig, D;SI.3RT20162FB443MA0;Siemens;3RT20162FB443MA0;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2016-2FB44-3MA0;Relais, Schütze;400V;9 A;;;45;70;73;;;;4011209864948;;4 kW
 Siemens 3SE5122-0CH50 – Positionsschalter, Metallg. 56mm breit,;SI.3SE51220CH50;Siemens;3SE51220CH50;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5122-0CH50;Relais, Schütze;;;;;;;;;;;4011209693517;;
@@ -18725,8 +18725,8 @@ Siemens 3UG4513-2BR20 – Analoges Überwachungsrelais, Phasenausfa;SI.3UG45132B
 Siemens 3UG4614-2BR20 – Digitales Überwachungsrelais Asymmetrie;SI.3UG46142BR20;Siemens;3UG46142BR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4614-2BR20;Relais, Schütze;;;;;;;;;;;4011209642577;;
 Siemens 5TT4122-2 – Fernschalter mit 2 Schließern, mit zentr;SI.5TT41222;Siemens;5TT41222;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4122-2;Relais, Schütze;;;;;;;;;;;4001869402505;;
 Siemens 8UC7424-3BB44 – Türantrieb 8UC7 Handhabe rot/blaugrün Ba;SI.8UC74243BB44;Siemens;8UC74243BB44;;;1;stk;Schaltgerät / Relais / Schütz;;;8UC7424-3BB44;Relais, Schütze;;;;;;;;;;;4011209681729;;
-Siemens 5TT5052-0 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50520;Siemens;5TT50520;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5052-0;Relais, Schütze;;;;;;;;;;;4001869435305;;
-Siemens 5TT5051-0 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50510;Siemens;5TT50510;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5051-0;Relais, Schütze;;;;;;;;;;;4001869435282;;
+Siemens 5TT5052-0 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50520;Siemens;5TT50520;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5052-0;Relais, Schütze;;;;;54;90;71;;;;4001869435305;;
+Siemens 5TT5051-0 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50510;Siemens;5TT50510;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5051-0;Relais, Schütze;;;;;54;90;71;;;;4001869435282;;
 Siemens 5ST2604 – Sammelschiene, 63A 3-polig Teilungseinhe;SI.5ST2604;Siemens;5ST2604;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST2604;Relais, Schütze;;63A;;;;;;;;;4001869422381;;
 Siemens 3SE5242-0LE10 – Positionsschalter, Kunststoffgeh., EN500;SI.3SE52420LE10;Siemens;3SE52420LE10;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5242-0LE10;Relais, Schütze;;;;;;;;;;;4011209695139;;
 Siemens 3SK1111-1AB30 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11111AB30;Siemens;3SK11111AB30;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1111-1AB30;Relais, Schütze;;;;;;;;;;;4011209913509;;
@@ -18749,17 +18749,17 @@ Siemens 3RV1908-0P – Skalenabdeckung, plombierbar für Leistun;SI.3RV19080P;Si
 Siemens 3RB1900-0B – Einstecklaschen für 3RB und 3RB2906 Baug;SI.3RB19000B;Siemens;3RB19000B;;;1;stk;Schaltgerät / Relais / Schütz;;;3RB1900-0B;Relais, Schütze;;;;;;;;;;;4011209232181;;
 Siemens 3RT2018-2AB01 – Schütz, AC-3e, 16 A/7,5 kW/400V, 3-polig;SI.3RT20182AB01;Siemens;3RT20182AB01;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2018-2AB01;Relais, Schütze;400V;16 A;;;45;70;73;;;;4011209785540;24 V AC;7,5 kW
 Siemens 3RT2027-2AB00 – Schütz, AC-3e, 32 A/15 kW/400V, 3-polig,;SI.3RT20272AB00;Siemens;3RT20272AB00;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2027-2AB00;Relais, Schütze;400V;32 A;;;45;102;97;;;;4011209833388;24 V AC;15 kW
-Siemens 5TT5030-1 – INSTA-Schütz mit 4 Schließern Kontakt fü;SI.5TT50301;Siemens;5TT50301;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5030-1;Relais, Schütze;;;;;;;;;;;4001869435060;;
-Siemens 5TT5031-2 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50312;Siemens;5TT50312;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5031-2;Relais, Schütze;;;;;;;;;;;4001869435091;;
-Siemens 5TT5032-2 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50322;Siemens;5TT50322;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5032-2;Relais, Schütze;;;;;;;;;;;4001869435114;;
-Siemens 5TT5033-0 – INSTA-Schütz mit 4 Öffnern Kontakt für A;SI.5TT50330;Siemens;5TT50330;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5033-0;Relais, Schütze;;;;;;;;;;;4001869435121;;
-Siemens 5TT5033-2 – INSTA-Schütz mit 4 Öffnern Kontakt für A;SI.5TT50332;Siemens;5TT50332;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5033-2;Relais, Schütze;;;;;;;;;;;4001869435138;;
-Siemens 5TT5041-2 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50412;Siemens;5TT50412;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5041-2;Relais, Schütze;;;;;;;;;;;4001869435213;;
-Siemens 5TT5042-0 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50420;Siemens;5TT50420;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5042-0;Relais, Schütze;;;;;;;;;;;4001869435220;;
-Siemens 5TT5042-2 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50422;Siemens;5TT50422;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5042-2;Relais, Schütze;;;;;;;;;;;4001869435237;;
-Siemens 5TT5050-2 – INSTA-Schütz mit 4 Schließern Kontakt fü;SI.5TT50502;Siemens;5TT50502;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5050-2;Relais, Schütze;;;;;;;;;;;4001869435275;;
-Siemens 5TT5051-2 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50512;Siemens;5TT50512;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5051-2;Relais, Schütze;;;;;;;;;;;4001869435299;;
-Siemens 5TT5052-2 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50522;Siemens;5TT50522;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5052-2;Relais, Schütze;;;;;;;;;;;4001869435312;;
+Siemens 5TT5030-1 – INSTA-Schütz mit 4 Schließern Kontakt fü;SI.5TT50301;Siemens;5TT50301;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5030-1;Relais, Schütze;;;;;36;90;71;;;;4001869435060;;
+Siemens 5TT5031-2 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50312;Siemens;5TT50312;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5031-2;Relais, Schütze;;;;;36;90;71;;;;4001869435091;;
+Siemens 5TT5032-2 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50322;Siemens;5TT50322;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5032-2;Relais, Schütze;;;;;36;90;71;;;;4001869435114;;
+Siemens 5TT5033-0 – INSTA-Schütz mit 4 Öffnern Kontakt für A;SI.5TT50330;Siemens;5TT50330;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5033-0;Relais, Schütze;;;;;36;90;71;;;;4001869435121;;
+Siemens 5TT5033-2 – INSTA-Schütz mit 4 Öffnern Kontakt für A;SI.5TT50332;Siemens;5TT50332;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5033-2;Relais, Schütze;;;;;36;90;71;;;;4001869435138;;
+Siemens 5TT5041-2 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50412;Siemens;5TT50412;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5041-2;Relais, Schütze;;;;;54;90;71;;;;4001869435213;;
+Siemens 5TT5042-0 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50420;Siemens;5TT50420;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5042-0;Relais, Schütze;;;;;54;90;71;;;;4001869435220;;
+Siemens 5TT5042-2 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50422;Siemens;5TT50422;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5042-2;Relais, Schütze;;;;;54;90;71;;;;4001869435237;;
+Siemens 5TT5050-2 – INSTA-Schütz mit 4 Schließern Kontakt fü;SI.5TT50502;Siemens;5TT50502;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5050-2;Relais, Schütze;;;;;54;90;71;;;;4001869435275;;
+Siemens 5TT5051-2 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50512;Siemens;5TT50512;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5051-2;Relais, Schütze;;;;;54;90;71;;;;4001869435299;;
+Siemens 5TT5052-2 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50522;Siemens;5TT50522;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5052-2;Relais, Schütze;;;;;54;90;71;;;;4001869435312;;
 Siemens 3RT2017-1AP04-3MA0 – Schütz, AC-3e, 12 A/5,5 kW/400V, 3-polig;SI.3RT20171AP043MA0;Siemens;3RT20171AP043MA0;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2017-1AP04-3MA0;Relais, Schütze;400V;12 A;;;45;58;73;;;;4011209842854;;5,5 kW
 Siemens 3RV2917-5BA00 – Erweiterungsstecker zur Verbindung von 3;SI.3RV29175BA00;Siemens;3RV29175BA00;;;1;stk;Schaltgerät / Relais / Schütz;;;3RV2917-5BA00;Relais, Schütze;;;;;;;;;;;4011209719033;;
 Siemens 3RV2917-7AA00 – Schützsockel, für Schütz, S00 mit Schrau;SI.3RV29177AA00;Siemens;3RV29177AA00;;;1;stk;Schaltgerät / Relais / Schütz;;;3RV2917-7AA00;Relais, Schütze;;;;;;;;;;;4011209917781;;
@@ -18804,7 +18804,7 @@ Siemens 3SE5250-0KC05 – Positionsschalter, Kunststoffgeh. 30mm 1;SI.3SE52500KC
 Siemens 3SX3234 – Staubschutz+Schlitzabdeckungen für 3SE.2;SI.3SX3234;Siemens;3SX3234;;;1;stk;Schaltgerät / Relais / Schütz;;;3SX3234;Relais, Schütze;;;;;;;;;;;4011209534513;;
 Siemens 3UF7011-1AB00-0 – Grundgerät 3 SIMOCODE pro V PN Ethernet/;SI.3UF70111AB000;Siemens;3UF70111AB000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7011-1AB00-0;Relais, Schütze;;;;;;;;;;;4011209902640;;
 Siemens 5TT4112-2 – Fernschalter mit 2 Schließern, Kontakt f;SI.5TT41122;Siemens;5TT41122;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4112-2;Relais, Schütze;;;;;;;;;;;4001869414843;;
-Siemens 5TT5043-0 – INSTA-Schütz mit 4 Öffnern Kontakt für A;SI.5TT50430;Siemens;5TT50430;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5043-0;Relais, Schütze;;;;;;;;;;;4001869435244;;
+Siemens 5TT5043-0 – INSTA-Schütz mit 4 Öffnern Kontakt für A;SI.5TT50430;Siemens;5TT50430;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5043-0;Relais, Schütze;;;;;54;90;71;;;;4001869435244;;
 Siemens 6ES7923-0BB00-0DB0 – Rundleitung 16polig konfektioniert, gesc;SI.6ES79230BB000DB0;Siemens;6ES79230BB000DB0;;;1;stk;Schaltgerät / Relais / Schütz;;;6ES7923-0BB00-0DB0;Relais, Schütze;;;;;;;;;;;4025515142096;;
 Siemens 8UC7320-3BB – Handhabe rot Ersatzteil für 8UC73 23-3BB;SI.8UC73203BB;Siemens;8UC73203BB;;;1;stk;Schaltgerät / Relais / Schütz;;;8UC7320-3BB;Relais, Schütze;;;;;;;;;;;4011209681781;;
 Siemens 8US1921-2AA01 – Sammelschienensystem, Zubehör Schienenmi;SI.8US19212AA01;Siemens;8US19212AA01;;;1;stk;Schaltgerät / Relais / Schütz;;;8US1921-2AA01;Relais, Schütze;;;;;;;;;;;4011209659667;;
