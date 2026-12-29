@@ -337,7 +337,7 @@ Eaton P1-32/M4/SVB/N/HI11 – Hauptschalter, P1, 32 A, Zwischenbau, 3-;EA.172871
 Eaton NZM3/4-XDZ – Zusätzlicher Griff, für Größe 3/4;EA.266622;Eaton;266622;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM3/4-XDZ;Relais, Schütze;;;;;;;;;;;4015082666224;;
 Eaton PN2-200-BT – Trennschalter 3p, 200 A Anschlussklemmen;EA.110309;Eaton;110309;;;1;stk;Schaltgerät / Relais / Schütz;;;PN2-200-BT;Relais, Schütze;;200 A;;;;;;;;;4015081098576;;
 Eaton DILMP160(RAC24) – Leistungsschütz, 4-polig, 160 A, RAC 24:;EA.109914;Eaton;109914;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMP160(RAC24);Relais, Schütze;;160 A;;;;;;;;;4015081094806;;
-Eaton DILM95(208V60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239474;Eaton;239474;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(208V60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394745;;
+Eaton DILM95(208V60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239474;Eaton;239474;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(208V60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394745;;
 Eaton P3-100/I5/N – EIN-AUS-Schalter, P3, 100 A, Aufbau, 3-p;EA.207385;Eaton;207385;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/I5/N;Relais, Schütze;;100 A;;;;;;;;;4015082073855;;
 Eaton P1-25/E-RT/N – EIN-AUS-Schalter, P1, 25 A, Einbau, 3-po;EA.002425;Eaton;002425;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/E-RT/N;Relais, Schütze;;25 A;;;;;;;;;4015080024255;;
 Eaton P3-100/I5-SI/N – Sicherheitsschalter, P3, 100 A, 3-polig,;EA.207390;Eaton;207390;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/I5-SI/N;Relais, Schütze;;100 A;;;;;;;;;4015082073909;;
@@ -377,7 +377,7 @@ Eaton T5B-3-8222/E – Umschalter, 63 A, Einbau, 3 Kontakteinhe;EA.092378;Eaton;
 Eaton T0-2-15303/E – Ein-Schalter, 20 A, Einbau, 2 Kontaktein;EA.011328;Eaton;011328;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-15303/E;Relais, Schütze;;20 A;;;;;;;;;4015080113287;;
 Eaton DILM1000/22(RAC500) – Leistungsschütz, 380 V 400 V 560 kW, 2 S;EA.271990;Eaton;271990;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM1000/22(RAC500);Relais, Schütze;380 V;;;;;;;;;;4015082719906;;560 kW
 Eaton T3-1-8200/EZ – EIN-AUS-Schalter, T3, 32 A, Zentraleinba;EA.066581;Eaton;066581;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-1-8200/EZ;Relais, Schütze;;32 A;;;;;;;;;4015080665816;;
-Eaton DILM150(RAC500) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239590;Eaton;239590;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC500);Relais, Schütze;380 V;;;;;;;;;;4015082395902;;
+Eaton DILM150(RAC500) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239590;Eaton;239590;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC500);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395902;;
 Eaton T0-2-1/E/SVA(S)-RT – Panikschalter, T0, 20 A, Einbau, 3-polig;EA.228291;Eaton;228291;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-1/E/SVA(S)-RT;Relais, Schütze;;20 A;;;;;;;;;4015082282912;;
 Eaton C22S-D-X-K11 – Drucktaster, flach, tastend, 1 S, 1 Ö, S;EA.121528;Eaton;121528;;;1;stk;Schaltgerät / Relais / Schütz;;;C22S-D-X-K11;Relais, Schütze;;;;;;;;;;;4015081193462;;
 Eaton ZEB150-100 – Motorschutzrelais, Direktmontage, Erdsch;EA.136506;Eaton;136506;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB150-100;Relais, Schütze;;;;;;;;;;;4015081332861;;
@@ -1155,13 +1155,13 @@ Eaton DILM15-01(380V50HZ,4 – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.2900
 Eaton DILM32-01(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277308;Eaton;277308;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-01(RDC130);Relais, Schütze;380 V;;;;45;85;97;;;;4015082773083;;
 Eaton DILM7-10(190V50HZ,22 – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276548;Eaton;276548;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-10(190V50HZ,22;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765484;;
 Eaton DILM40(415V50HZ,480V – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.277769;Eaton;277769;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM40(415V50HZ,480V;Relais, Schütze;380 V;;;;;;;;;;4015082777692;;
-Eaton DILM170(RAC24) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107010;Eaton;107010;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC24);Relais, Schütze;380 V;;;;;;;;;;4015081064182;;
+Eaton DILM170(RAC24) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107010;Eaton;107010;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015081064182;;
 Eaton DILM7-01(190V50HZ,22 – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276583;Eaton;276583;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(190V50HZ,22;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765835;;
 Eaton DILM32-01(400V50HZ,4 – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277294;Eaton;277294;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-01(400V50HZ,4;Relais, Schütze;380 V;;;;45;85;97;;;;4015082772949;;
 Eaton DILM38-01(24V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112446;Eaton;112446;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-01(24V50HZ);Relais, Schütze;380 V;;;;45;85;97;;;;4015081120024;;
 Eaton DILM32-01(415V50HZ,4 – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277295;Eaton;277295;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-01(415V50HZ,4;Relais, Schütze;380 V;;;;45;85;97;;;;4015082772956;;
-Eaton DILM170(RAC120) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107012;Eaton;107012;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC120);Relais, Schütze;380 V;;;;;;;;;;4015081067800;;
-Eaton DILM170(RAC48) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107011;Eaton;107011;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC48);Relais, Schütze;380 V;;;;;;;;;;4015081064199;;
+Eaton DILM170(RAC120) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107012;Eaton;107012;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC120);Relais, Schütze;380 V;;;;90;170;160;;;;4015081067800;;
+Eaton DILM170(RAC48) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107011;Eaton;107011;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC48);Relais, Schütze;380 V;;;;90;170;160;;;;4015081064199;;
 Eaton DILM17-10(415V50HZ,4 – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.277007;Eaton;277007;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM17-10(415V50HZ,4;Relais, Schütze;380 V;;;;45;85;97;;;;4015082770075;;
 Eaton DILM38-01(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112471;Eaton;112471;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-01(RDC60);Relais, Schütze;380 V;;;;45;85;97;;;;4015081120253;;
 Eaton DILM7-01(110V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276591;Eaton;276591;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(110V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765910;;
@@ -1169,7 +1169,7 @@ Eaton DILM32-10(220V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.2772
 Eaton DILM38-01(400V50HZ,4 – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112458;Eaton;112458;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-01(400V50HZ,4;Relais, Schütze;380 V;;;;45;85;97;;;;4015081120147;;
 Eaton DILM25-01(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 11;EA.277181;Eaton;277181;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM25-01(RDC240);Relais, Schütze;380 V;;;;45;85;97;;;;4015082771812;;
 Eaton DILM250-S/22(110-120 – Leistungsschütz, 380 V 400 V 132 kW, 2 S;EA.274189;Eaton;274189;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM250-S/22(110-120;Relais, Schütze;380 V;;;;;;;;;;4015082741891;;132 kW
-Eaton DILM150(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239593;Eaton;239593;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RDC130);Relais, Schütze;380 V;;;;;;;;;;4015082395933;;
+Eaton DILM150(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239593;Eaton;239593;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RDC130);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395933;;
 Eaton DILM38-10(220V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112435;Eaton;112435;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-10(220V50/60H;Relais, Schütze;380 V;;;;45;85;97;;;;4015081119936;;
 Eaton DILM7-01(415V50HZ,48 – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276588;Eaton;276588;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(415V50HZ,48;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765880;;
 Eaton DILM25-10(415V50HZ,4 – Leistungsschütz, 3-polig, 380 V 400 V 11;EA.277135;Eaton;277135;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM25-10(415V50HZ,4;Relais, Schütze;380 V;;;;45;85;97;;;;4015082771355;;
@@ -1201,16 +1201,16 @@ Eaton DILM32-01(48V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277280
 Eaton DILM15-01(190V50HZ,2 – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290091;Eaton;290091;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-01(190V50HZ,2;Relais, Schütze;380 V;;;;45;68;75;;;;4015082900915;;
 Eaton DILM500/22(RA110) – Leistungsschütz, 380 V 400 V 265 kW, 2 S;EA.208212;Eaton;208212;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM500/22(RA110);Relais, Schütze;380 V;;;;;;;;;;4015082082123;;265 kW
 Eaton DILM17-01(208V60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.277030;Eaton;277030;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM17-01(208V60HZ);Relais, Schütze;380 V;;;;45;85;97;;;;4015082770303;;
-Eaton DILM170(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107019;Eaton;107019;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RDC240);Relais, Schütze;380 V;;;;;;;;;;4015081067879;;
+Eaton DILM170(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107019;Eaton;107019;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RDC240);Relais, Schütze;380 V;;;;90;170;160;;;;4015081067879;;
 Eaton DILM50(208V60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 22;EA.277824;Eaton;277824;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM50(208V60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082778248;;
-Eaton DILM115-22(RAC440) – Leistungsschütz, 380 V 400 V 55 kW, 2 S,;EA.239579;Eaton;239579;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115-22(RAC440);Relais, Schütze;380 V;;;;;;;;;;4015082395797;;55 kW
+Eaton DILM115-22(RAC440) – Leistungsschütz, 380 V 400 V 55 kW, 2 S,;EA.239579;Eaton;239579;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115-22(RAC440);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395797;;55 kW
 Eaton DILM7-10(415V50HZ,48 – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276553;Eaton;276553;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-10(415V50HZ,48;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765538;;
-Eaton DILM150(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239592;Eaton;239592;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RDC60);Relais, Schütze;380 V;;;;;;;;;;4015082395926;;
+Eaton DILM150(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239592;Eaton;239592;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RDC60);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395926;;
 Eaton DILM12-01(208V60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.276859;Eaton;276859;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-01(208V60HZ);Relais, Schütze;380 V;;;;45;68;75;;;;4015082768591;;
 Eaton DILM7-01(220VDC) – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276604;Eaton;276604;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(220VDC);Relais, Schütze;380 V;;;;45;68;75;;;;4015082766047;;
 Eaton DILM38-10(415V50HZ,4 – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112431;Eaton;112431;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-10(415V50HZ,4;Relais, Schütze;380 V;;;;45;85;97;;;;4015081119899;;
 Eaton DILM15-01(48VDC) – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290109;Eaton;290109;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-01(48VDC);Relais, Schütze;380 V;;;;45;68;75;;;;4015082901097;;
-Eaton DILM170(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107017;Eaton;107017;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RDC60);Relais, Schütze;380 V;;;;;;;;;;4015081067855;;
+Eaton DILM170(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107017;Eaton;107017;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RDC60);Relais, Schütze;380 V;;;;90;170;160;;;;4015081067855;;
 Eaton DILM7-01(42V50HZ,48V – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276581;Eaton;276581;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(42V50HZ,48V;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765811;;
 Eaton DILM17-01(48V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.277024;Eaton;277024;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM17-01(48V50HZ);Relais, Schütze;380 V;;;;45;85;97;;;;4015082770242;;
 Eaton DILM32-01(110V50HZ,1 – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277289;Eaton;277289;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-01(110V50HZ,1;Relais, Schütze;380 V;;;;45;85;97;;;;4015082772895;;
@@ -1227,20 +1227,20 @@ Eaton DILM15-01(415V50HZ,4 – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.2900
 Eaton DILM7-01(12VDC) – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276599;Eaton;276599;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(12VDC);Relais, Schütze;380 V;;;;45;68;75;;;;4015082765996;;
 Eaton DILM12-01(220V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.276872;Eaton;276872;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-01(220V50/60H;Relais, Schütze;380 V;;;;45;68;75;;;;4015082768720;;
 Eaton DILM7-01(220V50HZ,24 – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276584;Eaton;276584;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(220V50HZ,24;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765842;;
-Eaton DILM170(RAC500) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107015;Eaton;107015;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC500);Relais, Schütze;380 V;;;;;;;;;;4015081067831;;
+Eaton DILM170(RAC500) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107015;Eaton;107015;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC500);Relais, Schütze;380 V;;;;90;170;160;;;;4015081067831;;
 Eaton DILM15-01(42V50HZ,48 – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290089;Eaton;290089;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-01(42V50HZ,48;Relais, Schütze;380 V;;;;45;68;75;;;;4015082900892;;
 Eaton DILM15-10(48VDC) – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290074;Eaton;290074;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-10(48VDC);Relais, Schütze;380 V;;;;45;68;75;;;;4015082900748;;
 Eaton DILM15-01(220V50HZ,2 – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290092;Eaton;290092;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-01(220V50HZ,2;Relais, Schütze;380 V;;;;45;68;75;;;;4015082900922;;
 Eaton DILM17-01(110V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.277042;Eaton;277042;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM17-01(110V50/60H;Relais, Schütze;380 V;;;;45;85;97;;;;4015082770426;;
 Eaton DILM65(208V60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 30;EA.277888;Eaton;277888;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM65(208V60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082778880;;
-Eaton DILM170(RAC440) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107014;Eaton;107014;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC440);Relais, Schütze;380 V;;;;;;;;;;4015081067824;;
+Eaton DILM170(RAC440) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107014;Eaton;107014;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC440);Relais, Schütze;380 V;;;;90;170;160;;;;4015081067824;;
 Eaton DILM38-10(240V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112420;Eaton;112420;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-10(240V50HZ);Relais, Schütze;380 V;;;;45;85;97;;;;4015081119387;;
 Eaton DILM38-01(110V50HZ,1 – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112453;Eaton;112453;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-01(110V50HZ,1;Relais, Schütze;380 V;;;;45;85;97;;;;4015081120093;;
 Eaton DILM38-01(24V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112460;Eaton;112460;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-01(24V50/60HZ;Relais, Schütze;380 V;;;;45;85;97;;;;4015081120161;;
 Eaton DILM40-22(400V50HZ,4 – Leistungsschütz, 380 V 400 V 18,5 kW, 2;EA.277800;Eaton;277800;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM40-22(400V50HZ,4;Relais, Schütze;380 V;;;;55;115;132;;;;4015082778002;;18,5 kW
 Eaton DILM38-01(220V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112463;Eaton;112463;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-01(220V50/60H;Relais, Schütze;380 V;;;;45;85;97;;;;4015081120192;;
 Eaton DILM15-10(220V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290065;Eaton;290065;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-10(220V50/60H;Relais, Schütze;380 V;;;;45;68;75;;;;4015082900656;;
-Eaton DILM170(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107018;Eaton;107018;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RDC130);Relais, Schütze;380 V;;;;;;;;;;4015081067862;;
+Eaton DILM170(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107018;Eaton;107018;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RDC130);Relais, Schütze;380 V;;;;90;170;160;;;;4015081067862;;
 Eaton DILM65(500V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 30;EA.277884;Eaton;277884;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM65(500V50HZ);Relais, Schütze;380 V;;;;;;;;;;4015082778842;;
 Eaton DILM15-01(110V50HZ,1 – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290090;Eaton;290090;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-01(110V50HZ,1;Relais, Schütze;380 V;;;;45;68;75;;;;4015082900908;;
 Eaton DILM15-01(48V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290081;Eaton;290081;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-01(48V50HZ);Relais, Schütze;380 V;;;;45;68;75;;;;4015082900816;;
@@ -1249,7 +1249,7 @@ Eaton DILM38-01(110V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.1124
 Eaton DILM17-01(240V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.277025;Eaton;277025;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM17-01(240V50HZ);Relais, Schütze;380 V;;;;45;85;97;;;;4015082770259;;
 Eaton DILM38-01(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112472;Eaton;112472;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-01(RDC130);Relais, Schütze;380 V;;;;45;85;97;;;;4015081120260;;
 Eaton DILM65(220V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 30;EA.277901;Eaton;277901;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM65(220V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082779016;;
-Eaton DILM115(RAC48) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239546;Eaton;239546;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC48);Relais, Schütze;380 V;;;;;;;;;;4015082395469;;
+Eaton DILM115(RAC48) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239546;Eaton;239546;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC48);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395469;;
 Eaton DILM32-01(42V50HZ,48 – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277288;Eaton;277288;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-01(42V50HZ,48;Relais, Schütze;380 V;;;;45;85;97;;;;4015082772888;;
 Eaton DILM25-01(208V60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 11;EA.277158;Eaton;277158;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM25-01(208V60HZ);Relais, Schütze;380 V;;;;45;85;97;;;;4015082771584;;
 Eaton DILM15-01(220VDC) – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290112;Eaton;290112;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-01(220VDC);Relais, Schütze;380 V;;;;45;68;75;;;;4015082901127;;
@@ -1268,7 +1268,7 @@ Eaton DILM32-01(220V50HZ,2 – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.2772
 Eaton DILM15-01(240V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290082;Eaton;290082;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-01(240V50HZ);Relais, Schütze;380 V;;;;45;68;75;;;;4015082900823;;
 Eaton DILM7-10(208V60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276544;Eaton;276544;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-10(208V60HZ);Relais, Schütze;380 V;;;;45;68;75;;;;4015082765446;;
 Eaton DILM50(415V50HZ,480V – Leistungsschütz, 3-polig, 380 V 400 V 22;EA.277833;Eaton;277833;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM50(415V50HZ,480V;Relais, Schütze;380 V;;;;;;;;;;4015082778330;;
-Eaton DILM150-22(RAC440) – Leistungsschütz, 380 V 400 V 75 kW, 2 S,;EA.239599;Eaton;239599;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-22(RAC440);Relais, Schütze;380 V;;;;;;;;;;4015082395995;;75 kW
+Eaton DILM150-22(RAC440) – Leistungsschütz, 380 V 400 V 75 kW, 2 S,;EA.239599;Eaton;239599;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-22(RAC440);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395995;;75 kW
 Eaton DILM25-10(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 11;EA.277149;Eaton;277149;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM25-10(RDC240);Relais, Schütze;380 V;;;;45;85;97;;;;4015082771492;;
 Eaton DILM32-01(240V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277281;Eaton;277281;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-01(240V50HZ);Relais, Schütze;380 V;;;;45;85;97;;;;4015082772819;;
 Eaton DILM38-10(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112445;Eaton;112445;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-10(RDC240);Relais, Schütze;380 V;;;;45;85;97;;;;4015081120017;;
@@ -1281,12 +1281,12 @@ Eaton DILM7-01(380V50HZ,44 – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.27658
 Eaton DILM820/22(RA110) – Leistungsschütz, 380 V 400 V 450 kW, 2 S;EA.208224;Eaton;208224;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM820/22(RA110);Relais, Schütze;380 V;;;;;;;;;;4015082082246;;450 kW
 Eaton DILMF14-01(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104430;Eaton;104430;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF14-01(RAC24);Relais, Schütze;;;;;;;;;;;4015081042470;;
 Eaton DILMF95(RAC48) – Leistungsschütz für Halbleiterindustrie;EA.104475;Eaton;104475;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF95(RAC48);Relais, Schütze;;;;;;;;;;;4015081042920;;
-Eaton DILM95(190V50HZ,220V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239478;Eaton;239478;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(190V50HZ,220V;Relais, Schütze;380 V;;;;;;;;;;4015082394783;;
+Eaton DILM95(190V50HZ,220V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239478;Eaton;239478;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(190V50HZ,220V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394783;;
 Eaton DILMF115(RAC240) – Leistungsschütz für Halbleiterindustrie;EA.104481;Eaton;104481;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF115(RAC240);Relais, Schütze;;;;;;;;;;;4015081042982;;
 Eaton DILM500-S/22(110-120 – Leistungsschütz, 380 V 400 V 265 kW, 2 S;EA.274198;Eaton;274198;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM500-S/22(110-120;Relais, Schütze;380 V;;;;;;;;;;4015082741983;;265 kW
 Eaton DILM50(240V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 22;EA.277819;Eaton;277819;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM50(240V50HZ);Relais, Schütze;380 V;;;;;;;;;;4015082778194;;
 Eaton DILM580/22(RAC500) – Leistungsschütz, 380 V 400 V 315 kW, 2 S;EA.208217;Eaton;208217;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM580/22(RAC500);Relais, Schütze;380 V;;;;;;;;;;4015082082178;;315 kW
-Eaton DILM115(RAC500) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239550;Eaton;239550;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC500);Relais, Schütze;380 V;;;;;;;;;;4015082395506;;
+Eaton DILM115(RAC500) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239550;Eaton;239550;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC500);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395506;;
 Eaton DILM12-01(190V50HZ,2 – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.276863;Eaton;276863;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-01(190V50HZ,2;Relais, Schütze;380 V;;;;45;68;75;;;;4015082768638;;
 Eaton DILM17-10(220V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.277011;Eaton;277011;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM17-10(220V50/60H;Relais, Schütze;380 V;;;;45;85;97;;;;4015082770112;;
 Eaton DILM7-01(220V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276592;Eaton;276592;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(220V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765927;;
@@ -1296,7 +1296,7 @@ Eaton DILM25-01(48V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 11;EA.277152
 Eaton DILM17-01(42V50HZ,48 – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.277032;Eaton;277032;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM17-01(42V50HZ,48;Relais, Schütze;380 V;;;;45;85;97;;;;4015082770327;;
 Eaton DILM32-01(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277309;Eaton;277309;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-01(RDC240);Relais, Schütze;380 V;;;;45;85;97;;;;4015082773090;;
 Eaton EMS2-ROSF-Z-3-24VDC – Wendestarter, 24 V DC, 0,18 - 3 A, Schra;EA.192399;Eaton;192399;;;1;stk;Schaltgerät / Relais / Schütz;;;EMS2-ROSF-Z-3-24VDC;Relais, Schütze;24 V DC;3 A;;;;;;;;;4015081930968;;
-Eaton DILM80(240V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.235910;Eaton;235910;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(240V50HZ);Relais, Schütze;380 V;;;;;;;;;;4015082359102;;
+Eaton DILM80(240V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.235910;Eaton;235910;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(240V50HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082359102;;
 Eaton DILMF32-10(RAC48) – Leistungsschütz für Halbleiterindustrie;EA.104451;Eaton;104451;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF32-10(RAC48);Relais, Schütze;;;;;;;;;;;4015081042685;;
 Eaton DILMF14-10(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104426;Eaton;104426;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF14-10(RAC24);Relais, Schütze;;;;;;;;;;;4015081042432;;
 Eaton DILMF95(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104474;Eaton;104474;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF95(RAC24);Relais, Schütze;;;;;;;;;;;4015081042913;;
@@ -1312,7 +1312,7 @@ Eaton DILMF150(RAC48) – Leistungsschütz für Halbleiterindustrie;EA.104483;Ea
 Eaton DILM9-10(12VDC) – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.276704;Eaton;276704;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-10(12VDC);Relais, Schütze;380 V;;;;45;68;75;;;;4015082767044;;
 Eaton DILMF17-10(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104436;Eaton;104436;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF17-10(RAC120);Relais, Schütze;;;;;;;;;;;4015081042531;;
 Eaton ZEB225-175-GF – Motorschutzrelais, Direktmontage, Erdsch;EA.164308;Eaton;164308;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB225-175-GF;Relais, Schütze;;;;;;;;;;;4015081608393;;
-Eaton DILM80(190V50HZ,220V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239400;Eaton;239400;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(190V50HZ,220V;Relais, Schütze;380 V;;;;;;;;;;4015082394004;;
+Eaton DILM80(190V50HZ,220V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239400;Eaton;239400;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(190V50HZ,220V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394004;;
 Eaton PKM0-0,16 – Kurzschlussschutzschalter, Iu 0,16 A, Ir;EA.072720;Eaton;072720;;;1;stk;Schaltgerät / Relais / Schütz;;;PKM0-0,16;Relais, Schütze;;0,16 A;;;;;;;;;4015080727200;;
 Eaton ZEB150-175/KK – Motorschutzrelais, Einzelaufstellung, Er;EA.164305;Eaton;164305;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB150-175/KK;Relais, Schütze;;;;;;;;;;;4015081608362;;
 Eaton ZEB32-20-GF/KK – Motorschutzrelais, Einzelaufstellung, Er;EA.136500;Eaton;136500;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB32-20-GF/KK;Relais, Schütze;;;;;;;;;;;4015081332809;;
@@ -1325,7 +1325,7 @@ Eaton DILMS32-R23(110V50HZ – Sicherheitsschütz, 380 V 400 V: 15 kW, 2;EA.1917
 Eaton DILMF17-01(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104440;Eaton;104440;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF17-01(RAC120);Relais, Schütze;;;;;;;;;;;4015081042579;;
 Eaton DILMF25-01(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104446;Eaton;104446;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF25-01(RAC24);Relais, Schütze;;;;;;;;;;;4015081042630;;
 Eaton DILM9-01(190V50HZ,22 – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.276723;Eaton;276723;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-01(190V50HZ,22;Relais, Schütze;380 V;;;;45;68;75;;;;4015082767235;;
-Eaton DILM95(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239513;Eaton;239513;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(RDC240);Relais, Schütze;380 V;;;;;;;;;;4015082395131;;
+Eaton DILM95(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239513;Eaton;239513;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(RDC240);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395131;;
 Eaton ZEB12-1,65-GF – Motorschutzrelais, Direktmontage, Erdsch;EA.136483;Eaton;136483;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB12-1,65-GF;Relais, Schütze;;;;;;;;;;;4015081332632;;
 Eaton ZEB225-175 – Motorschutzrelais, Direktmontage, Erdsch;EA.164307;Eaton;164307;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB225-175;Relais, Schütze;;;;;;;;;;;4015081608386;;
 Eaton DILMS50-22(110V50HZ, – Sicherheitsschütz, 380 V 400 V: 22 kW, 2;EA.191708;Eaton;191708;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS50-22(110V50HZ,;Relais, Schütze;380 V;;;;;;;;;;4015081922215;;22 kW
@@ -1340,20 +1340,20 @@ Eaton DILM9-10(208V60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.276684;
 Eaton DILMF8-01(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104414;Eaton;104414;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF8-01(RAC24);Relais, Schütze;;;;;;;;;;;4015081042319;;
 Eaton DILM72(220V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.109200;Eaton;109200;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM72(220V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015081088201;;
 Eaton DILMF32-01(RAC48) – Leistungsschütz für Halbleiterindustrie;EA.104455;Eaton;104455;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF32-01(RAC48);Relais, Schütze;;;;;;;;;;;4015081042722;;
-Eaton DILM95(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239512;Eaton;239512;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(RDC130);Relais, Schütze;380 V;;;;;;;;;;4015082395124;;
+Eaton DILM95(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239512;Eaton;239512;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(RDC130);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395124;;
 Eaton DILMF80(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104472;Eaton;104472;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF80(RAC120);Relais, Schütze;;;;;;;;;;;4015081042890;;
-Eaton DILM95(220V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239487;Eaton;239487;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(220V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394875;;
+Eaton DILM95(220V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239487;Eaton;239487;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(220V50/60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394875;;
 Eaton DILMF80(RAC48) – Leistungsschütz für Halbleiterindustrie;EA.104471;Eaton;104471;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF80(RAC48);Relais, Schütze;;;;;;;;;;;4015081042883;;
 Eaton DILMS25-23(110V50HZ, – Sicherheitsschütz, 380 V 400 V: 11 kW, 2;EA.191705;Eaton;191705;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS25-23(110V50HZ,;Relais, Schütze;380 V;;;;;;;;;;4015081922185;;11 kW
 Eaton ZEB32-5 – Motorschutzrelais, Direktmontage, Erdsch;EA.136487;Eaton;136487;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB32-5;Relais, Schütze;;;;;;;;;;;4015081332670;;
 Eaton EMS2-DO-Z-2,4-24VDC – Direktstarter, 24 V DC, 0,18 - 2,4 A, Sc;EA.197160;Eaton;197160;;;1;stk;Schaltgerät / Relais / Schütz;;;EMS2-DO-Z-2,4-24VDC;Relais, Schütze;24 V DC;2,4 A;;;;;;;;;4015080895930;;
 Eaton DILMF25-01(RAC48) – Leistungsschütz für Halbleiterindustrie;EA.104447;Eaton;104447;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF25-01(RAC48);Relais, Schütze;;;;;;;;;;;4015081042647;;
 Eaton DILMF95(RAC240) – Leistungsschütz für Halbleiterindustrie;EA.104477;Eaton;104477;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF95(RAC240);Relais, Schütze;;;;;;;;;;;4015081042944;;
-Eaton DILM95(380V50HZ,440V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239481;Eaton;239481;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(380V50HZ,440V;Relais, Schütze;380 V;;;;;;;;;;4015082394813;;
+Eaton DILM95(380V50HZ,440V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239481;Eaton;239481;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(380V50HZ,440V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394813;;
 Eaton DILMF11-10(RAC240) – Leistungsschütz für Halbleiterindustrie;EA.104421;Eaton;104421;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF11-10(RAC240);Relais, Schütze;;;;;;;;;;;4015081042388;;
 Eaton DILMS9-23(230V50HZ,2 – Sicherheitsschütz, 380 V 400 V: 4 kW, 2;EA.191741;Eaton;191741;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS9-23(230V50HZ,2;Relais, Schütze;380 V;;;;;;;;;;4015081922543;;4 kW
 Eaton DILMF17-01(RAC48) – Leistungsschütz für Halbleiterindustrie;EA.104439;Eaton;104439;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF17-01(RAC48);Relais, Schütze;;;;;;;;;;;4015081042562;;
-Eaton DILM80(208V60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239384;Eaton;239384;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(208V60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082393847;;
+Eaton DILM80(208V60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239384;Eaton;239384;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(208V60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082393847;;
 Eaton DILMF115(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104480;Eaton;104480;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF115(RAC120);Relais, Schütze;;;;;;;;;;;4015081042975;;
 Eaton EMS2-DOS-Z-9-24VDC – Direktstarter, 24 V DC, 1,5 - 7 (AC-53a);EA.197166;Eaton;197166;;;1;stk;Schaltgerät / Relais / Schütz;;;EMS2-DOS-Z-9-24VDC;Relais, Schütze;24 V DC;;;;;;;;;;4015080896074;;
 Eaton DILMF32-10(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104450;Eaton;104450;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF32-10(RAC24);Relais, Schütze;;;;;;;;;;;4015081042678;;
@@ -1365,22 +1365,22 @@ Eaton DILMF32-01(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104454;
 Eaton DILMF65(RAC240) – Leistungsschütz für Halbleiterindustrie;EA.104469;Eaton;104469;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF65(RAC240);Relais, Schütze;;;;;;;;;;;4015081042869;;
 Eaton DILMF95(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104476;Eaton;104476;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF95(RAC120);Relais, Schütze;;;;;;;;;;;4015081042937;;
 Eaton DILMF14-01(RAC240) – Leistungsschütz für Halbleiterindustrie;EA.104433;Eaton;104433;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF14-01(RAC240);Relais, Schütze;;;;;;;;;;;4015081042500;;
-Eaton DILM80(24V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239406;Eaton;239406;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(24V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394066;;
+Eaton DILM80(24V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239406;Eaton;239406;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(24V50/60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394066;;
 Eaton EMS2-ROSF-Z-9-24VDC – Wendestarter, 24 V DC, 1,5 - 7 (AC-53a),;EA.192400;Eaton;192400;;;1;stk;Schaltgerät / Relais / Schütz;;;EMS2-ROSF-Z-9-24VDC;Relais, Schütze;24 V DC;;;;;;;;;;4015081930975;;
 Eaton DILMF25-10(RAC240) – Leistungsschütz für Halbleiterindustrie;EA.104445;Eaton;104445;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF25-10(RAC240);Relais, Schütze;;;;;;;;;;;4015081042623;;
 Eaton DILMS65-22(110V50HZ, – Sicherheitsschütz, 380 V 400 V: 30 kW, 2;EA.191727;Eaton;191727;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS65-22(110V50HZ,;Relais, Schütze;380 V;;;;;;;;;;4015081922406;;30 kW
-Eaton DILM95(110V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239486;Eaton;239486;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(110V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394868;;
+Eaton DILM95(110V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239486;Eaton;239486;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(110V50/60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394868;;
 Eaton DILMF11-01(RAC240) – Leistungsschütz für Halbleiterindustrie;EA.104425;Eaton;104425;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF11-01(RAC240);Relais, Schütze;;;;;;;;;;;4015081042425;;
 Eaton DILM9-01(220V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.276732;Eaton;276732;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-01(220V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015082767327;;
 Eaton DILMF80(RAC240) – Leistungsschütz für Halbleiterindustrie;EA.104473;Eaton;104473;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF80(RAC240);Relais, Schütze;;;;;;;;;;;4015081042906;;
 Eaton DILMF115(RAC48) – Leistungsschütz für Halbleiterindustrie;EA.104479;Eaton;104479;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF115(RAC48);Relais, Schütze;;;;;;;;;;;4015081042968;;
 Eaton DILMF25-10(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104444;Eaton;104444;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF25-10(RAC120);Relais, Schütze;;;;;;;;;;;4015081042616;;
-Eaton DILM95(48V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239468;Eaton;239468;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(48V50HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394684;;
+Eaton DILM95(48V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239468;Eaton;239468;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(48V50HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394684;;
 Eaton DILMF115(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104478;Eaton;104478;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF115(RAC24);Relais, Schütze;;;;;;;;;;;4015081042951;;
 Eaton DILMF32-10(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104452;Eaton;104452;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF32-10(RAC120);Relais, Schütze;;;;;;;;;;;4015081042692;;
 Eaton DILMS17-R23(230V50HZ – Sicherheitsschütz, 380 V 400 V: 7,5 kW,;EA.191757;Eaton;191757;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS17-R23(230V50HZ;Relais, Schütze;380 V;;;;;;;;;;4015081922703;;7,5 kW
 Eaton EMS2-DO-Z-9-24VDC – Direktstarter, 24 V DC, 1,5 - 6,5 (AC-53;EA.197164;Eaton;197164;;;1;stk;Schaltgerät / Relais / Schütz;;;EMS2-DO-Z-9-24VDC;Relais, Schütze;24 V DC;;;;;;;;;;4015080896050;;
-Eaton DILM80(220V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239409;Eaton;239409;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(220V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394097;;
+Eaton DILM80(220V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239409;Eaton;239409;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(220V50/60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394097;;
 Eaton DILMF11-10(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104420;Eaton;104420;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF11-10(RAC120);Relais, Schütze;;;;;;;;;;;4015081042371;;
 Eaton DILM72(400V50HZ,440V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.109195;Eaton;109195;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM72(400V50HZ,440V;Relais, Schütze;380 V;;;;;;;;;;4015081088157;;
 Eaton DILMF17-10(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104434;Eaton;104434;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF17-10(RAC24);Relais, Schütze;;;;;;;;;;;4015081042517;;
@@ -1395,15 +1395,15 @@ Eaton DILM9-01(48VDC) – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.276741;Eat
 Eaton DILMF50(RAC48) – Leistungsschütz für Halbleiterindustrie;EA.104463;Eaton;104463;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF50(RAC48);Relais, Schütze;;;;;;;;;;;4015081042807;;
 Eaton DILM9-01(110V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.276731;Eaton;276731;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-01(110V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015082767310;;
 Eaton DILMF8-10(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104410;Eaton;104410;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF8-10(RAC24);Relais, Schütze;;;;;;;;;;;4015081042272;;
-Eaton DILM95(415V50HZ,480V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239483;Eaton;239483;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(415V50HZ,480V;Relais, Schütze;380 V;;;;;;;;;;4015082394837;;
-Eaton DILM80(42V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239407;Eaton;239407;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(42V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394073;;
+Eaton DILM95(415V50HZ,480V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239483;Eaton;239483;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(415V50HZ,480V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394837;;
+Eaton DILM80(42V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239407;Eaton;239407;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(42V50/60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394073;;
 Eaton DILMF40(RAC240) – Leistungsschütz für Halbleiterindustrie;EA.104461;Eaton;104461;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF40(RAC240);Relais, Schütze;;;;;;;;;;;4015081042784;;
 Eaton ZEB150-100-GF/KK – Motorschutzrelais, Einzelaufstellung, Er;EA.136509;Eaton;136509;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB150-100-GF/KK;Relais, Schütze;;;;;;;;;;;4015081332892;;
 Eaton DILM72(24V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.109197;Eaton;109197;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM72(24V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015081088171;;
 Eaton PKZM0-XRM32 – Verdrahtungssatz, Für Wendestarter, DILM;EA.283189;Eaton;283189;;;1;stk;Schaltgerät / Relais / Schütz;;;PKZM0-XRM32;Relais, Schütze;;;;;;;;;;;4015082831899;;
 Eaton ZEB150-175-GF/KK – Motorschutzrelais, Einzelaufstellung, Er;EA.164306;Eaton;164306;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB150-175-GF/KK;Relais, Schütze;;;;;;;;;;;4015081608379;;
 Eaton DILMS7-R23(230V50HZ, – Sicherheitsschütz, 380 V 400 V: 3 kW, 2;EA.191754;Eaton;191754;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS7-R23(230V50HZ,;Relais, Schütze;380 V;;;;;;;;;;4015081922673;;3 kW
-Eaton DILM80(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239417;Eaton;239417;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(RDC60);Relais, Schütze;380 V;;;;;;;;;;4015082394172;;
+Eaton DILM80(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239417;Eaton;239417;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(RDC60);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394172;;
 Eaton DILM72(220V50HZ,240V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.109193;Eaton;109193;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM72(220V50HZ,240V;Relais, Schütze;380 V;;;;;;;;;;4015081088133;;
 Eaton DILMF50(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104462;Eaton;104462;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF50(RAC24);Relais, Schütze;;;;;;;;;;;4015081042791;;
 Eaton DILMS9-R23(24VDC) – Sicherheitsschütz, 380 V 400 V: 4 kW, 2;EA.191722;Eaton;191722;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS9-R23(24VDC);Relais, Schütze;380 V;;;;;;;;;;4015081922352;;4 kW
@@ -1428,26 +1428,26 @@ Eaton ZB150-35/KK – Motorschutzrelais, ZB150, Ir= 25 - 35 A,;EA.278467;Eaton;2
 Eaton DILMS95-22(110V50HZ, – Sicherheitsschütz, 380 V 400 V: 45 kW, 2;EA.191729;Eaton;191729;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS95-22(110V50HZ,;Relais, Schütze;380 V;;;;;;;;;;4015081922420;;45 kW
 Eaton EMS2-DOS-T-9-SWD – Direktstarter, 24 V DC, 1,5 - 7 (AC-53a);EA.192389;Eaton;192389;;;1;stk;Schaltgerät / Relais / Schütz;;;EMS2-DOS-T-9-SWD;Relais, Schütze;24 V DC;;;;;;;;;;4015081930869;;
 Eaton DILMF25-01(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104448;Eaton;104448;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF25-01(RAC120);Relais, Schütze;;;;;;;;;;;4015081042654;;
-Eaton DILM80-22(400V50HZ,4 – Leistungsschütz, 380 V 400 V 37 kW, 2 S,;EA.239451;Eaton;239451;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80-22(400V50HZ,4;Relais, Schütze;380 V;;;;;;;;;;4015082394516;;37 kW
-Eaton DILM80(415V50HZ,480V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239405;Eaton;239405;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(415V50HZ,480V;Relais, Schütze;380 V;;;;;;;;;;4015082394059;;
-Eaton DILM80(110V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239408;Eaton;239408;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(110V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394080;;
+Eaton DILM80-22(400V50HZ,4 – Leistungsschütz, 380 V 400 V 37 kW, 2 S,;EA.239451;Eaton;239451;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80-22(400V50HZ,4;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394516;;37 kW
+Eaton DILM80(415V50HZ,480V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239405;Eaton;239405;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(415V50HZ,480V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394059;;
+Eaton DILM80(110V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239408;Eaton;239408;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(110V50/60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394080;;
 Eaton DILMF25-10(RAC48) – Leistungsschütz für Halbleiterindustrie;EA.104443;Eaton;104443;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF25-10(RAC48);Relais, Schütze;;;;;;;;;;;4015081042609;;
 Eaton DILMF150(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104484;Eaton;104484;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF150(RAC120);Relais, Schütze;;;;;;;;;;;4015081043019;;
 Eaton ZEB65-100 – Motorschutzrelais, Direktmontage, Erdsch;EA.136504;Eaton;136504;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB65-100;Relais, Schütze;;;;;;;;;;;4015081332847;;
 Eaton DILMF17-01(RAC24) – Leistungsschütz für Halbleiterindustrie;EA.104438;Eaton;104438;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF17-01(RAC24);Relais, Schütze;;;;;;;;;;;4015081042555;;
-Eaton DILM95(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239511;Eaton;239511;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(RDC60);Relais, Schütze;380 V;;;;;;;;;;4015082395117;;
-Eaton DILM95-22(400V50HZ,4 – Leistungsschütz, 380 V 400 V 45 kW, 2 S,;EA.239529;Eaton;239529;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95-22(400V50HZ,4;Relais, Schütze;380 V;;;;;;;;;;4015082395292;;45 kW
+Eaton DILM95(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239511;Eaton;239511;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(RDC60);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395117;;
+Eaton DILM95-22(400V50HZ,4 – Leistungsschütz, 380 V 400 V 45 kW, 2 S,;EA.239529;Eaton;239529;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95-22(400V50HZ,4;Relais, Schütze;380 V;;;;90;170;160;;;;4015082395292;;45 kW
 Eaton DILMF11-01(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104424;Eaton;104424;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF11-01(RAC120);Relais, Schütze;;;;;;;;;;;4015081042418;;
 Eaton DILM72(110V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.109199;Eaton;109199;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM72(110V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015081088195;;
 Eaton DILMS95-22(RDC24) – Sicherheitsschütz, 380 V 400 V: 45 kW, 2;EA.191717;Eaton;191717;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS95-22(RDC24);Relais, Schütze;380 V;;;;;;;;;;4015081922307;;45 kW
 Eaton ZEB32-1,65-GF – Motorschutzrelais, Direktmontage, Erdsch;EA.136490;Eaton;136490;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB32-1,65-GF;Relais, Schütze;;;;;;;;;;;4015081332700;;
-Eaton DILM95(42V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239485;Eaton;239485;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(42V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394851;;
+Eaton DILM95(42V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239485;Eaton;239485;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(42V50/60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394851;;
 Eaton DILMF8-01(RAC48) – Leistungsschütz für Halbleiterindustrie;EA.104415;Eaton;104415;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF8-01(RAC48);Relais, Schütze;;;;;;;;;;;4015081042326;;
 Eaton DILMF8-01(RAC120) – Leistungsschütz für Halbleiterindustrie;EA.104416;Eaton;104416;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF8-01(RAC120);Relais, Schütze;;;;;;;;;;;4015081042333;;
 Eaton DILMS7-23(110V50HZ,1 – Sicherheitsschütz, 380 V 400 V: 3 kW, 2;EA.191701;Eaton;191701;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS7-23(110V50HZ,1;Relais, Schütze;380 V;;;;;;;;;;4015081922147;;3 kW
-Eaton DILM80(48V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.235909;Eaton;235909;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(48V50HZ);Relais, Schütze;380 V;;;;;;;;;;4015082359096;;
+Eaton DILM80(48V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.235909;Eaton;235909;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(48V50HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082359096;;
 Eaton EMS2-DO-Z-9-230VAC – Direktstarter, 230 V AC, 1,5 - 6,5 (AC-5;EA.197170;Eaton;197170;;;1;stk;Schaltgerät / Relais / Schütz;;;EMS2-DO-Z-9-230VAC;Relais, Schütze;230 V AC;;;;;;;;;;4015080896111;;
-Eaton DILM95(42V50HZ,48V60 – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239476;Eaton;239476;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(42V50HZ,48V60;Relais, Schütze;380 V;;;;;;;;;;4015082394769;;
+Eaton DILM95(42V50HZ,48V60 – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239476;Eaton;239476;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(42V50HZ,48V60;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394769;;
 Eaton DILMF25-01(RAC240) – Leistungsschütz für Halbleiterindustrie;EA.104449;Eaton;104449;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMF25-01(RAC240);Relais, Schütze;;;;;;;;;;;4015081042661;;
 Eaton DILM9-01(380V50HZ,44 – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.276726;Eaton;276726;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-01(380V50HZ,44;Relais, Schütze;380 V;;;;45;68;75;;;;4015082767266;;
 Eaton DILMS9-R23(230V50HZ, – Sicherheitsschütz, 380 V 400 V: 4 kW, 2;EA.191755;Eaton;191755;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS9-R23(230V50HZ,;Relais, Schütze;380 V;;;;;;;;;;4015081922680;;4 kW
@@ -1465,7 +1465,7 @@ Eaton ZEB150-175 – Motorschutzrelais, Direktmontage, Erdsch;EA.164303;Eaton;16
 Eaton T5-3-8901/EA/SVB-SW – Hauptschalter, T5, 100 A, Einbau, 3 Baue;EA.207409;Eaton;207409;;;1;stk;Schaltgerät / Relais / Schütz;;;T5-3-8901/EA/SVB-SW;Relais, Schütze;;100 A;;;;;;;;;4015082074098;;
 Eaton T0-2-148/E – Stufenschalter, 20 A, Einbau, 2 Baueinhe;EA.011145;Eaton;011145;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-148/E;Relais, Schütze;;20 A;;;;;;;;;4015080111450;;
 Eaton T0-1-15482/E – Ein/Aus-Taste, 20 A, Einbau, 1 Kontaktei;EA.009314;Eaton;009314;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-1-15482/E;Relais, Schütze;;20 A;;;;;;;;;4015080093145;;
-Eaton DILA-31(12VDC) – Hilfsschütz, 12 V DC, 3 S, 1 Ö, Schraubk;EA.276378;Eaton;276378;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(12VDC);Relais, Schütze;12 V DC;;;;;;;;;;4015082763787;;
+Eaton DILA-31(12VDC) – Hilfsschütz, 12 V DC, 3 S, 1 Ö, Schraubk;EA.276378;Eaton;276378;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(12VDC);Relais, Schütze;12 V DC;;;;45;68;75;;;;4015082763787;;
 Eaton DILMP20(48V50HZ) – Leistungsschütz, 4-polig, 22 A, 48 V 50;EA.276958;Eaton;276958;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMP20(48V50HZ);Relais, Schütze;48 V;22 A;;;;;;;;;4015082769581;;
 Eaton MSC-DE-1,2-M7(24VDC) – Direktstarter, 380 V 400 V 415 V: 0,37 k;EA.121736;Eaton;121736;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-DE-1,2-M7(24VDC);Relais, Schütze;380 V;;;;;;;;;;4015081195466;;
 Eaton MSC-R-12-M12(24VDC) – Wendestarter, 380 V 400 V 415 V: 5,5 kW,;EA.283203;Eaton;283203;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-12-M12(24VDC);Relais, Schütze;380 V;;;;90;180;95;;;;4015082832032;;5,5 kW
@@ -1628,7 +1628,7 @@ Eaton NZM2-XTVDVR-60-NA – Türkupplungsdrehgriff, rot-gelb max. 60-;EA.100672;
 Eaton DILM150-XVB – Verbinder, für DILM40-65;EA.281226;Eaton;281226;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-XVB;Relais, Schütze;;;;;;;;;;;4015082812263;;
 Eaton DILM7-10(110VDC) – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276568;Eaton;276568;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-10(110VDC);Relais, Schütze;380 V;;;;45;68;75;;;;4015082765682;;
 Eaton NZM4-XAHIV208-250AC/ – Arbeitsstromauslöser, 208-240VAC/DC, +1;EA.266475;Eaton;266475;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XAHIV208-250AC/;Relais, Schütze;240VAC;;;;;;;;;;4015082664756;;
-Eaton DILM115-22(RAC120) – Leistungsschütz, 380 V 400 V 55 kW, 2 S,;EA.239577;Eaton;239577;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115-22(RAC120);Relais, Schütze;380 V;;;;;;;;;;4015082395773;;55 kW
+Eaton DILM115-22(RAC120) – Leistungsschütz, 380 V 400 V 55 kW, 2 S,;EA.239577;Eaton;239577;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115-22(RAC120);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395773;;55 kW
 Eaton P1/P3-M400 – Antriebsachse, 6 mm, für P1, P3, L = 340;EA.172844;Eaton;172844;;;1;stk;Schaltgerät / Relais / Schütz;;;P1/P3-M400;Relais, Schütze;;;;;;;;;;;4015081694266;;
 Eaton DILM12-01(110V50HZ,1 – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.276862;Eaton;276862;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-01(110V50HZ,1;Relais, Schütze;380 V;;;;45;68;75;;;;4015082768621;;
 Eaton NZM4-XTVDVR-60 – Türkupplungsdrehgriff, rot-gelb, max. 60;EA.271515;Eaton;271515;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XTVDVR-60;Relais, Schütze;;;;;;;;;;;4015082715151;;
@@ -1844,7 +1844,7 @@ Eaton MSC-DM-10-M7(24VDC)/ – Direktstarter, 380 V 400 V 415 V: 3 kW,;EA.191110
 Eaton NZM1-XHB-DAR – Hauptschalterbausatz, +zusätzlicher Grif;EA.125957;Eaton;125957;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XHB-DAR;Relais, Schütze;;;;;;;;;;;4015081235636;;
 Eaton T0-1-15421/Z – Umschalter, 20 A, Rückseitenmontage, 1 K;EA.015125;Eaton;015125;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-1-15421/Z;Relais, Schütze;;20 A;;;;;;;;;4015080151258;;
 Eaton MSC-R-6,3-M7(230V50H – Wendestarter, 380 V 400 V 415 V: 2,2 kW,;EA.102988;Eaton;102988;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-6,3-M7(230V50H;Relais, Schütze;380 V;;;;90;180;95;;;;4015081028276;;2,2 kW
-Eaton DILA-40(240V50HZ) – Hilfsschütz, 240 V 50 Hz, 4 S, Schraubkl;EA.276318;Eaton;276318;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(240V50HZ);Relais, Schütze;240 V;;;;;;;;;;4015082763183;;
+Eaton DILA-40(240V50HZ) – Hilfsschütz, 240 V 50 Hz, 4 S, Schraubkl;EA.276318;Eaton;276318;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(240V50HZ);Relais, Schütze;240 V;;;;45;68;75;;;;4015082763183;;
 Eaton T0-2-10/Z – EIN-AUS-Schalter, 3-polig + N, 20 A, 90;EA.011110;Eaton;011110;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-10/Z;Relais, Schütze;;20 A;;;;;;;;;4015080111108;;
 Eaton T0-5-15133/EZ – Stufenschalter, 20 A, Zentraleinbau, 5 K;EA.014131;Eaton;014131;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-5-15133/EZ;Relais, Schütze;;20 A;;;;;;;;;4015080141310;;
 Eaton T0-5-15133/E – Stufenschalter, 20 A, Einbau, 5 Baueinhe;EA.014130;Eaton;014130;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-5-15133/E;Relais, Schütze;;20 A;;;;;;;;;4015080141303;;
@@ -1990,7 +1990,7 @@ Eaton T5B-6-15898/Z – Wende-Stern-Dreieck-Schalter, 63 A, Zwis;EA.091786;Eaton
 Eaton DIULM32/21(RDC24) – Wendeschützkombination, 380 V 400 V: 15;EA.107026;Eaton;107026;;;1;stk;Schaltgerät / Relais / Schütz;;;DIULM32/21(RDC24);Relais, Schütze;380 V;;;;;;;;;;4015081067947;;
 Eaton NZM1-XU48DC – Unterspannungsauslöser, 48 V DC;EA.262631;Eaton;262631;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XU48DC;Relais, Schütze;48 V DC;;;;;;;;;;4015082626310;;
 Eaton NZM1-XUHIVL380-440AC – Unterspannungsauslöser, 380-440 VAC, + 2;EA.259567;Eaton;259567;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XUHIVL380-440AC;Relais, Schütze;440 VAC;;;;;;;;;;4015082595678;;
-Eaton DILA-22(240V50HZ) – Hilfsschütz, 240 V 50 Hz, 2 S, 2 Ö, Schr;EA.276388;Eaton;276388;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(240V50HZ);Relais, Schütze;240 V;;;;;;;;;;4015082763886;;
+Eaton DILA-22(240V50HZ) – Hilfsschütz, 240 V 50 Hz, 2 S, 2 Ö, Schr;EA.276388;Eaton;276388;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(240V50HZ);Relais, Schütze;240 V;;;;45;68;75;;;;4015082763886;;
 Eaton NZM1-4-XKR – Anschluss, auf der Rückseite, 4p, 1 Seit;EA.266737;Eaton;266737;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-4-XKR;Relais, Schütze;;;;;;;;;;;4015082667375;;
 Eaton NZM4-XR48-60DC – Fernantrieb, 48 60VDC, für Größe 4;EA.266692;Eaton;266692;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XR48-60DC;Relais, Schütze;60VDC;;;;;;;;;;4015082666927;;
 Eaton NZM1-XAL110-130AC/DC – Arbeitsstromauslöser, 110 130 V AC/DC;EA.259742;Eaton;259742;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XAL110-130AC/DC;Relais, Schütze;130 V AC;;;;;;;;;;4015082597429;;
@@ -2084,7 +2084,7 @@ Eaton T0-2-149/EZ – Stufenschalter, 20 A, Zentraleinbau, 2 K;EA.011153;Eaton;0
 Eaton BBA-XLT-6-130 – Kabel, 6mm2, L=130mm;EA.116902;Eaton;116902;;;1;stk;Schaltgerät / Relais / Schütz;;;BBA-XLT-6-130;Relais, Schütze;;;;;;;;;;;4015081166428;;
 Eaton HI21-P5-250/315E – Hilfskontakt, 2S+1Ö, für P5, 250 A, Einb;EA.280965;Eaton;280965;;;1;stk;Schaltgerät / Relais / Schütz;;;HI21-P5-250/315E;Relais, Schütze;;250 A;;;;;;;;;4015082809652;;
 Eaton MSC-R-12-M12(230V50H – Wendestarter, 380 V 400 V 415 V: 5,5 kW,;EA.283184;Eaton;283184;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-12-M12(230V50H;Relais, Schütze;380 V;;;;90;180;95;;;;4015082831844;;5,5 kW
-Eaton DILA-22(415V50HZ,480 – Hilfsschütz, 415 V 50 Hz, 480 V 60 Hz, 2;EA.276402;Eaton;276402;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(415V50HZ,480;Relais, Schütze;415 V;;;;;;;;;;4015082764029;;
+Eaton DILA-22(415V50HZ,480 – Hilfsschütz, 415 V 50 Hz, 480 V 60 Hz, 2;EA.276402;Eaton;276402;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(415V50HZ,480;Relais, Schütze;415 V;;;;45;68;75;;;;4015082764029;;
 Eaton NZM1-XUHIVL208-240AC – Unterspannungsauslöser, 208-240 V AC, +;EA.259565;Eaton;259565;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XUHIVL208-240AC;Relais, Schütze;240 V AC;;;;;;;;;;4015082595654;;
 Eaton DILMP20(110V50HZ,120 – Leistungsschütz, 4-polig, Wechselstrombe;EA.276967;Eaton;276967;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMP20(110V50HZ,120;Relais, Schütze;;;;;;;;;;;4015082769673;;
 Eaton M-CI-K3 – Isolierstoffgehäuse, CI-K3, Montageplatt;EA.206907;Eaton;206907;;;1;stk;Schaltgerät / Relais / Schütz;;;M-CI-K3;Relais, Schütze;;;;;;;;;;;4015082069070;;
@@ -2112,8 +2112,8 @@ Eaton T0-8-8372/IVS – Umschalter, 20 A, Montage im Installatio;EA.069697;Eaton
 Eaton T5B-1-8200/E – EIN-AUS-Schalter, T5B, 63 A, Einbau, 1 B;EA.094281;Eaton;094281;;;1;stk;Schaltgerät / Relais / Schütz;;;T5B-1-8200/E;Relais, Schütze;;63 A;;;;;;;;;4015080942818;;
 Eaton T0-8-8484/Z – Stufenschalter, 20 A, Rückseitenmontage,;EA.016186;Eaton;016186;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-8-8484/Z;Relais, Schütze;;20 A;;;;;;;;;4015080161868;;
 Eaton NZM3-4-XAVS – Buchsengehäuse, 4p, 630A;EA.266712;Eaton;266712;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM3-4-XAVS;Relais, Schütze;;630A;;;;;;;;;4015082667122;;
-Eaton DILA-31(415V50HZ,480 – Hilfsschütz, 415 V 50 Hz, 480 V 60 Hz, 3;EA.276367;Eaton;276367;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(415V50HZ,480;Relais, Schütze;415 V;;;;;;;;;;4015082763671;;
-Eaton DILA-31(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 3;EA.276361;Eaton;276361;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(110V50HZ,120;Relais, Schütze;110 V;;;;;;;;;;4015082763619;;
+Eaton DILA-31(415V50HZ,480 – Hilfsschütz, 415 V 50 Hz, 480 V 60 Hz, 3;EA.276367;Eaton;276367;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(415V50HZ,480;Relais, Schütze;415 V;;;;45;68;75;;;;4015082763671;;
+Eaton DILA-31(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 3;EA.276361;Eaton;276361;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(110V50HZ,120;Relais, Schütze;110 V;;;;45;68;75;;;;4015082763619;;
 Eaton NZM1-XU60DC – Unterspannungsauslöser 60 V DC;EA.259454;Eaton;259454;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XU60DC;Relais, Schütze;60 V DC;;;;;;;;;;4015082594541;;
 Eaton T3-3-8212/EZ – Umschalter, 32 A, Zentraleinbau, 3 Konta;EA.003080;Eaton;003080;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-3-8212/EZ;Relais, Schütze;;32 A;;;;;;;;;4015080030805;;
 Eaton T0-3-15053/Z – Stufenschalter, 20 A, Rückseitenmontage,;EA.012838;Eaton;012838;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-3-15053/Z;Relais, Schütze;;20 A;;;;;;;;;4015080128380;;
@@ -2172,11 +2172,11 @@ Eaton CI-K2-PKZ0-NA-GRV – Isolierstoffgehäuse, HxBxT=160x100x 130m;EA.262683;
 Eaton RS4-02-Q4 – Berührungsloser Sicherheitsschalter RS-T;EA.177298;Eaton;177298;;;1;stk;Schaltgerät / Relais / Schütz;;;RS4-02-Q4;Relais, Schütze;;;;;;;;;;;4015081717514;;
 Eaton P3-100/EA/SVB-SW/N/H – Hauptschalter, P3, 100 A, Einbau, 3-poli;EA.079216;Eaton;079216;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/EA/SVB-SW/N/H;Relais, Schütze;;100 A;;;;;;;;;4015080792161;;
 Eaton DIULM32/21(110V50HZ, – Wendeschützkombination, 380 V 400 V: 15;EA.278183;Eaton;278183;;;1;stk;Schaltgerät / Relais / Schütz;;;DIULM32/21(110V50HZ,;Relais, Schütze;380 V;;;;;;;;;;4015082781835;;
-Eaton DILA-22(208V60HZ) – Hilfsschütz, 208 V 60 Hz, 2 S, 2 Ö, Schr;EA.276393;Eaton;276393;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(208V60HZ);Relais, Schütze;208 V;;;;;;;;;;4015082763930;;
+Eaton DILA-22(208V60HZ) – Hilfsschütz, 208 V 60 Hz, 2 S, 2 Ö, Schr;EA.276393;Eaton;276393;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(208V60HZ);Relais, Schütze;208 V;;;;45;68;75;;;;4015082763930;;
 Eaton TS-CI-K2 – Tragschiene, für Kleingehäuse CI-K-2;EA.206902;Eaton;206902;;;1;stk;Schaltgerät / Relais / Schütz;;;TS-CI-K2;Relais, Schütze;;;;;;;;;;;4015082069025;;
 Eaton NZM2-4-XSVS – Buchse 4p, 250A;EA.266700;Eaton;266700;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2-4-XSVS;Relais, Schütze;;250A;;;;;;;;;4015082667009;;
 Eaton T0-3-8250/IVS – Stufenschalter, 20 A, Installations-Vert;EA.013454;Eaton;013454;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-3-8250/IVS;Relais, Schütze;;20 A;;;;;;;;;4015080134541;;
-Eaton DILA-40(208V60HZ) – Hilfsschütz, 208 V 60 Hz, 4 S, Schraubkl;EA.276323;Eaton;276323;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(208V60HZ);Relais, Schütze;208 V;;;;;;;;;;4015082763237;;
+Eaton DILA-40(208V60HZ) – Hilfsschütz, 208 V 60 Hz, 4 S, Schraubkl;EA.276323;Eaton;276323;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(208V60HZ);Relais, Schütze;208 V;;;;45;68;75;;;;4015082763237;;
 Eaton T3-4-15682/E – EIN-AUS-Schalter, T3, 32 A, Einbau, 4 Ba;EA.023869;Eaton;023869;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-4-15682/E;Relais, Schütze;;32 A;;;;;;;;;4015080238690;;
 Eaton T0-3-8048/EZ – Amperemeter-Wahlschalter, 20 A, Zentrale;EA.036489;Eaton;036489;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-3-8048/EZ;Relais, Schütze;;20 A;;;;;;;;;4015080364894;;
 Eaton DS7-34DSX024N0-D – Softstarter, 24 A, 200 - 480 V AC, 24 V;EA.134949;Eaton;134949;;;1;stk;Schaltgerät / Relais / Schütz;;;DS7-34DSX024N0-D;Relais, Schütze;480 V AC;24 A;;;;;;;;;4015081317646;;
@@ -2186,7 +2186,7 @@ Eaton 13DILE-C – Hilfsschalterbaustein, 4-polig, 1 S, 3 Ö;EA.230259;Eaton;230
 Eaton T0-3-15683/I1 – EIN-AUS-Schalter, T0, 20 A, Aufbau, 3 Ba;EA.207118;Eaton;207118;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-3-15683/I1;Relais, Schütze;;20 A;;;;;;;;;4015082071189;;
 Eaton K1DB/P – Drehgriff, 6 mm, Türeinbau, blau, Vorhän;EA.1818029;Eaton;1818029;;;1;stk;Schaltgerät / Relais / Schütz;;;K1DB/P;Relais, Schütze;;;;;;;;;;;8711426742451;;
 Eaton T0-2-15303/I1 – Ein-Schalter, 20 A, Aufbau, 2 Kontaktein;EA.222603;Eaton;222603;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-15303/I1;Relais, Schütze;;20 A;;;;;;;;;4015082226039;;
-Eaton DILA-31(208V60HZ) – Hilfsschütz, 208 V 60 Hz, 3 S, 1 Ö, Schr;EA.276358;Eaton;276358;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(208V60HZ);Relais, Schütze;208 V;;;;;;;;;;4015082763589;;
+Eaton DILA-31(208V60HZ) – Hilfsschütz, 208 V 60 Hz, 3 S, 1 Ö, Schr;EA.276358;Eaton;276358;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(208V60HZ);Relais, Schütze;208 V;;;;45;68;75;;;;4015082763589;;
 Eaton NZM1-XUL24AC – Unterspannungsauslöser, 24 V AC;EA.259462;Eaton;259462;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XUL24AC;Relais, Schütze;24 V AC;;;;;;;;;;4015082594626;;
 Eaton RA-C3/C1-1,5HF – Energieadapterleitung, Flachleitung, L=1;EA.290210;Eaton;290210;;;1;stk;Schaltgerät / Relais / Schütz;;;RA-C3/C1-1,5HF;Relais, Schütze;;;;;;;;;;;4015082902100;;
 Eaton T0-1-15321/Z – Ein-Schalter, 20 A, Zwischenbau, 1 Konta;EA.095809;Eaton;095809;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-1-15321/Z;Relais, Schütze;;20 A;;;;;;;;;4015080958093;;
@@ -2203,10 +2203,10 @@ Eaton T0-3-8342/IVS – EIN-AUS-Schalter, T0, 20 A, Verteilerein;EA.050743;Eaton
 Eaton MSC-R-0,4-M7(24VDC) – Wendestarter, 380 V 400 V 415 V: 0,09 kW;EA.283191;Eaton;283191;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-0,4-M7(24VDC);Relais, Schütze;380 V;;;;90;180;95;;;;4015082831912;;0,09 kW
 Eaton T0-3-15453/EZ – Umschalter, 20 A, Zentraleinbau, 3 Konta;EA.017500;Eaton;017500;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-3-15453/EZ;Relais, Schütze;;20 A;;;;;;;;;4015080175001;;
 Eaton ZFS62-P3 – Träger mit Schild, Verwendbar für T5, T5;EA.205551;Eaton;205551;;;1;stk;Schaltgerät / Relais / Schütz;;;ZFS62-P3;Relais, Schütze;;;;;;;;;;;4015082055516;;
-Eaton DILA-40(190V50HZ,220 – Hilfsschütz, 190 V 50 Hz, 220 V 60 Hz, 4;EA.276327;Eaton;276327;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(190V50HZ,220;Relais, Schütze;190 V;;;;;;;;;;4015082763275;;
+Eaton DILA-40(190V50HZ,220 – Hilfsschütz, 190 V 50 Hz, 220 V 60 Hz, 4;EA.276327;Eaton;276327;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(190V50HZ,220;Relais, Schütze;190 V;;;;45;68;75;;;;4015082763275;;
 Eaton NZM1-XCIK5-TVD – Montageblech-Schirm, Kastengröße H x B x;EA.271521;Eaton;271521;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XCIK5-TVD;Relais, Schütze;;;;;;;;;;;4015082715212;;
 Eaton T5B-3-50/E – Polumschalter, 63 A, Einbau, 3 Kontaktei;EA.092402;Eaton;092402;;;1;stk;Schaltgerät / Relais / Schütz;;;T5B-3-50/E;Relais, Schütze;;63 A;;;;;;;;;4015080924029;;
-Eaton DILA-22(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 2 S, 2 Ö, S;EA.276406;Eaton;276406;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(220V50/60HZ);Relais, Schütze;220 V;;;;;;;;;;4015082764067;;
+Eaton DILA-22(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 2 S, 2 Ö, S;EA.276406;Eaton;276406;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(220V50/60HZ);Relais, Schütze;220 V;;;;45;68;75;;;;4015082764067;;
 Eaton T3-3-15681/I2/SVB-SW – Hauptschalter, T3, 32 A, Aufbau, 3 Bauei;EA.207205;Eaton;207205;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-3-15681/I2/SVB-SW;Relais, Schütze;;32 A;;;;;;;;;4015082072056;;
 Eaton T0-1-15511/Z – AN-/AUS-Knopf, 20 A, Zwischenbau, 1 Kont;EA.029367;Eaton;029367;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-1-15511/Z;Relais, Schütze;;20 A;;;;;;;;;4015080293675;;
 Eaton LS-11A – Positionsschalter, Kuppenstößel, Grundge;EA.116704;Eaton;116704;;;1;stk;Schaltgerät / Relais / Schütz;;;LS-11A;Relais, Schütze;;;;;;;;;;;4015081164493;;
@@ -2233,13 +2233,13 @@ Eaton T3-1-8210/Z – Umschalter, T3, 32 A, Zwischenbau, 1 Bau;EA.057091;Eaton;0
 Eaton T3-1-8200/V/SVB-SW – Hauptschalter, T3, 32 A, Zwischenbau, 1;EA.004882;Eaton;004882;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-1-8200/V/SVB-SW;Relais, Schütze;;32 A;;;;;;;;;4015080048824;;
 Eaton DILMP20(24V50HZ) – Leistungsschütz, 4-polig, 22 A, 24 V 50;EA.276957;Eaton;276957;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMP20(24V50HZ);Relais, Schütze;24 V;22 A;;;;;;;;;4015082769574;;
 Eaton T0-5-15144/IVS – Stufenschalter, 20 A, Installations-Vert;EA.014142;Eaton;014142;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-5-15144/IVS;Relais, Schütze;;20 A;;;;;;;;;4015080141426;;
-Eaton DILA-31(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 3 S, 1 Ö, S;EA.276371;Eaton;276371;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(220V50/60HZ);Relais, Schütze;220 V;;;;;;;;;;4015082763718;;
+Eaton DILA-31(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 3 S, 1 Ö, S;EA.276371;Eaton;276371;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(220V50/60HZ);Relais, Schütze;220 V;;;;45;68;75;;;;4015082763718;;
 Eaton DILM12-XSPV130 – Varistorschutzbeschaltung, 48 - 130 AC V;EA.281209;Eaton;281209;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-XSPV130;Relais, Schütze;;;;;45;68;75;;;;4015082812096;;
 Eaton T3-5-8369/I2 – Umschalter, 32 A, Aufbau, 5 Kontakteinhe;EA.207536;Eaton;207536;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-5-8369/I2;Relais, Schütze;;32 A;;;;;;;;;4015082075361;;
 Eaton DILMC40(230V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.277973;Eaton;277973;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMC40(230V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082779733;;
 Eaton T0-5-15054/E – Stufenschalter, 20 A, Einbau, 5 Baueinhe;EA.014120;Eaton;014120;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-5-15054/E;Relais, Schütze;;20 A;;;;;;;;;4015080141204;;
 Eaton T0-5-25/E – Stern-Dreieck-Schalter, 20 A, Einbau, 5;EA.014605;Eaton;014605;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-5-25/E;Relais, Schütze;;20 A;;;;;;;;;4015080146056;;
-Eaton DILA-31(220V50HZ,240 – Hilfsschütz, 220 V 50 Hz, 240 V 60 Hz, 3;EA.276363;Eaton;276363;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(220V50HZ,240;Relais, Schütze;220 V;;;;;;;;;;4015082763633;;
+Eaton DILA-31(220V50HZ,240 – Hilfsschütz, 220 V 50 Hz, 240 V 60 Hz, 3;EA.276363;Eaton;276363;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(220V50HZ,240;Relais, Schütze;220 V;;;;45;68;75;;;;4015082763633;;
 Eaton T3-1-8200/I2 – EIN-AUS-Schalter, T3, 32 A, Aufbau, 1 Ba;EA.207167;Eaton;207167;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-1-8200/I2;Relais, Schütze;;32 A;;;;;;;;;4015082071677;;
 Eaton TM-2-8215/E – Umschalter, 10 A, Einbau, 2 Kontakteinhe;EA.034537;Eaton;034537;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-2-8215/E;Relais, Schütze;;10 A;;;;;;;;;4015080345374;;
 Eaton T0-2-1/I1/SVA(S) – Panikschalter, T0, 20 A, Aufbau, 3-polig;EA.207084;Eaton;207084;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-1/I1/SVA(S);Relais, Schütze;;20 A;;;;;;;;;4015082070847;;
@@ -2251,14 +2251,14 @@ Eaton P5-XTKOV-UMBAU – Umrüstsatz, Türkupplung ohne Verriegelun;EA.294135;Ea
 Eaton T3-5-8361/Z – Umschalter, 32 A, Zwischenbau, 5 Kontakt;EA.085567;Eaton;085567;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-5-8361/Z;Relais, Schütze;;32 A;;;;;;;;;4015080855675;;
 Eaton P1-32/Z/N – EIN-AUS-Schalter, P1, 32 A, Zwischenbau,;EA.015148;Eaton;015148;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/Z/N;Relais, Schütze;;32 A;;;;;;;;;4015080151487;;
 Eaton DILM32-XTEY20(RA24) – Zeitbaustein, 24VAC/DC, 1-30s, Stern-Dre;EA.101446;Eaton;101446;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-XTEY20(RA24);Relais, Schütze;24VAC;;;;45;85;97;;;;4015081013661;;
-Eaton DILA-31(190V50HZ,220 – Hilfsschütz, 190 V 50 Hz, 220 V 60 Hz, 3;EA.276362;Eaton;276362;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(190V50HZ,220;Relais, Schütze;190 V;;;;;;;;;;4015082763626;;
+Eaton DILA-31(190V50HZ,220 – Hilfsschütz, 190 V 50 Hz, 220 V 60 Hz, 3;EA.276362;Eaton;276362;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(190V50HZ,220;Relais, Schütze;190 V;;;;45;68;75;;;;4015082763626;;
 Eaton MSC-R-16-M17(24VDC)/ – Wendestarter, 380 V 400 V 415 V: 7,5 kW,;EA.103010;Eaton;103010;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-16-M17(24VDC)/;Relais, Schütze;380 V;;;;;;;;;;4015081028498;;7,5 kW
 Eaton T0-2-15404/EZ – Ein/Aus-Taste, 20 A, Zentraleinbau, 2 Ko;EA.083941;Eaton;083941;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-15404/EZ;Relais, Schütze;;20 A;;;;;;;;;4015080839415;;
 Eaton T0-3-15131/E – Stufenschalter, 20 A, Einbau, 3 Baueinhe;EA.012947;Eaton;012947;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-3-15131/E;Relais, Schütze;;20 A;;;;;;;;;4015080129479;;
 Eaton T0-5-8252/E – Stufenschalter, 20 A, Einbau, 5 Kontakte;EA.014781;Eaton;014781;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-5-8252/E;Relais, Schütze;;20 A;;;;;;;;;4015080147817;;
 Eaton T5B-4-15682/E – EIN-AUS-Schalter, 6-polig + 1 Schließer;EA.207424;Eaton;207424;;;1;stk;Schaltgerät / Relais / Schütz;;;T5B-4-15682/E;Relais, Schütze;;;;;;;;;;;4015082074241;;
-Eaton DILA-40(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 4 S, Schrau;EA.276336;Eaton;276336;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(220V50/60HZ);Relais, Schütze;220 V;;;;;;;;;;4015082763367;;
-Eaton DILA-40(380V50HZ,440 – Hilfsschütz, 380 V 50 Hz, 440 V 60 Hz, 4;EA.276330;Eaton;276330;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(380V50HZ,440;Relais, Schütze;380 V;;;;;;;;;;4015082763305;;
+Eaton DILA-40(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 4 S, Schrau;EA.276336;Eaton;276336;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(220V50/60HZ);Relais, Schütze;220 V;;;;45;68;75;;;;4015082763367;;
+Eaton DILA-40(380V50HZ,440 – Hilfsschütz, 380 V 50 Hz, 440 V 60 Hz, 4;EA.276330;Eaton;276330;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(380V50HZ,440;Relais, Schütze;380 V;;;;45;68;75;;;;4015082763305;;
 Eaton BPF-NZM7 – Blitzsymbol + Klemmenmarkierung, für Hau;EA.217294;Eaton;217294;;;1;stk;Schaltgerät / Relais / Schütz;;;BPF-NZM7;Relais, Schütze;;;;;;;;;;;4015082172947;;
 Eaton T0-2-8242/Z – Stufenschalter, 20 A, Rückseitenmontage,;EA.076819;Eaton;076819;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-8242/Z;Relais, Schütze;;20 A;;;;;;;;;4015080768197;;
 Eaton LS-S02-SW – Positionsschalter, Kuppenstößel, Grundge;EA.106782;Eaton;106782;;;1;stk;Schaltgerät / Relais / Schütz;;;LS-S02-SW;Relais, Schütze;;;;;;;;;;;4015081064991;;
@@ -2273,10 +2273,10 @@ Eaton T0-3-15137/IVS – Stufenschalter, 20 A, Installations-Vert;EA.012956;Eato
 Eaton T0-1-8201/IVS – EIN-/AUS-Schalter, 20 A, Installations-V;EA.009479;Eaton;009479;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-1-8201/IVS;Relais, Schütze;;20 A;;;;;;;;;4015080094791;;
 Eaton NZM2/3-XUVHIV20 – Unterspannungsauslöser, + 2 Schließer, v;EA.259688;Eaton;259688;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XUVHIV20;Relais, Schütze;;;;;;;;;;;4015082596880;;
 Eaton DILMP20(42V50HZ,48V6 – Leistungsschütz, 4-polig, Wechselstrombe;EA.276966;Eaton;276966;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMP20(42V50HZ,48V6;Relais, Schütze;;;;;;;;;;;4015082769666;;
-Eaton DILA-31(110V50/60HZ) – Hilfsschütz, 110 V 50/60 Hz, 3 S, 1 Ö, S;EA.276370;Eaton;276370;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(110V50/60HZ);Relais, Schütze;110 V;;;;;;;;;;4015082763701;;
+Eaton DILA-31(110V50/60HZ) – Hilfsschütz, 110 V 50/60 Hz, 3 S, 1 Ö, S;EA.276370;Eaton;276370;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(110V50/60HZ);Relais, Schütze;110 V;;;;45;68;75;;;;4015082763701;;
 Eaton NZM2/3-XA48AC/DC – Arbeitsstromauslöser, 48 V AC/DC;EA.259756;Eaton;259756;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XA48AC/DC;Relais, Schütze;48 V AC;;;;;;;;;;4015082597566;;
 Eaton NZM4-XUHIV60AC – Unterspannungsauslöser, 60 V AC, + 2 vor;EA.266219;Eaton;266219;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XUHIV60AC;Relais, Schütze;60 V AC;;;;;;;;;;4015082662196;;
-Eaton DILA-40(220VDC) – Hilfsschütz, 220 V DC, 4 S, Schraubklemm;EA.276348;Eaton;276348;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(220VDC);Relais, Schütze;220 V DC;;;;;;;;;;4015082763480;;
+Eaton DILA-40(220VDC) – Hilfsschütz, 220 V DC, 4 S, Schraubklemm;EA.276348;Eaton;276348;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(220VDC);Relais, Schütze;220 V DC;;;;45;68;75;;;;4015082763480;;
 Eaton NZM2/3-XAHIV48AC/DC – Arbeitsstromauslöser, 48 V AC/DC, +1 Frü;EA.259812;Eaton;259812;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XAHIV48AC/DC;Relais, Schütze;48 V AC;;;;;;;;;;4015082598129;;
 Eaton HLR25/1H(DC)600V – Halbleiterrelais, Hockey-Puck, 1-phasig,;EA.360051;Eaton;360051;;;1;stk;Schaltgerät / Relais / Schütz;;;HLR25/1H(DC)600V;Relais, Schütze;;;;;;;;;;;4015081998180;;
 Eaton DILM17-01(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.277051;Eaton;277051;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM17-01(RDC60);Relais, Schütze;380 V;;;;45;85;97;;;;4015082770518;;
@@ -2327,7 +2327,7 @@ Eaton DILM150-XP2 – Parallelverbinder, für DILM80-150;EA.101685;Eaton;101685;
 Eaton T0-3-15475/E – EIN-/AUS-Schalter, 20 A, Einbau, 3 Konta;EA.013022;Eaton;013022;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-3-15475/E;Relais, Schütze;;20 A;;;;;;;;;4015080130222;;
 Eaton T0-2-15907/I1/SVA(C, – Umschalter, 20 A, Aufbau, 2 Kontakteinhe;EA.207096;Eaton;207096;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-15907/I1/SVA(C,;Relais, Schütze;;20 A;;;;;;;;;4015082070960;;
 Eaton T3-1-102/E-RT – EIN-AUS-Schalter, T3, 32 A, Einbau, 1 Ba;EA.016318;Eaton;016318;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-1-102/E-RT;Relais, Schütze;;32 A;;;;;;;;;4015080163183;;
-Eaton DILA-40(415V50HZ,480 – Hilfsschütz, 415 V 50 Hz, 480 V 60 Hz, 4;EA.276332;Eaton;276332;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(415V50HZ,480;Relais, Schütze;415 V;;;;;;;;;;4015082763329;;
+Eaton DILA-40(415V50HZ,480 – Hilfsschütz, 415 V 50 Hz, 480 V 60 Hz, 4;EA.276332;Eaton;276332;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(415V50HZ,480;Relais, Schütze;415 V;;;;45;68;75;;;;4015082763329;;
 Eaton NZM2/3-XU60DC – Unterspannungsauslöser 60 V DC;EA.259513;Eaton;259513;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XU60DC;Relais, Schütze;60 V DC;;;;;;;;;;4015082595135;;
 Eaton NZM4-XAHIV48AC/DC – Arbeitsstromauslöser, 48 V AC/DC, +1 Frü;EA.266472;Eaton;266472;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XAHIV48AC/DC;Relais, Schütze;48 V AC;;;;;;;;;;4015082664725;;
 Eaton NZM2/3-XUHIV110-130D – Unterspannungsauslöser, 110-130 V DC + 2;EA.259608;Eaton;259608;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XUHIV110-130D;Relais, Schütze;130 V DC;;;;;;;;;;4015082596088;;
@@ -2808,7 +2808,7 @@ Eaton P5-125/Z – EIN-AUS-Schalter, P5, 125 A, Zwischenbau;EA.280920;Eaton;2809
 Eaton DILAS-44(24VDC) – Sicherheitshilfsschütz, 24 V DC, S = Sch;EA.191760;Eaton;191760;;;1;stk;Schaltgerät / Relais / Schütz;;;DILAS-44(24VDC);Relais, Schütze;24 V DC;;;;;;;;;;4015081922734;;
 Eaton DILM1000-XSP/E(RA250 – Ersatzspule, RA 250: 110 - 250 V 40-60 H;EA.289145;Eaton;289145;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM1000-XSP/E(RA250;Relais, Schütze;250 V;;;;;;;;;;4015082891459;;
 Eaton DILAS-R44(24VDC) – Sicherheitshilfsschütz, 24 V DC, S = Sch;EA.191720;Eaton;191720;;;1;stk;Schaltgerät / Relais / Schütz;;;DILAS-R44(24VDC);Relais, Schütze;24 V DC;;;;;;;;;;4015081922338;;
-Eaton DILM150(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239594;Eaton;239594;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RDC240);Relais, Schütze;380 V;;;;;;;;;;4015082395940;;
+Eaton DILM150(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239594;Eaton;239594;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RDC240);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395940;;
 Eaton ESR5-NO-31-UC – Sicherheitsrelais zur NOT-HALT-/Schutztü;EA.191796;Eaton;191796;;;1;stk;Schaltgerät / Relais / Schütz;;;ESR5-NO-31-UC;Relais, Schütze;;;;;;;;;;;4015081923151;;
 Eaton +IZMX-CAS403-3200-1 – Kassette 3200 A, IZMX403;EA.183948;Eaton;183948;;;1;stk;Schaltgerät / Relais / Schütz;;;+IZMX-CAS403-3200-1;Relais, Schütze;;3200 A;;;;;;;;;4015081790814;;
 Eaton MSC-DM-25-M25(230V50 – Direktstarter, 380 V 400 V 415 V: 11 kW,;EA.192746;Eaton;192746;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-DM-25-M25(230V50;Relais, Schütze;380 V;;;;;;;;;;4015081934904;;11 kW
@@ -2854,7 +2854,7 @@ Eaton EMR6-R250-A-1 – Isolationswächter, 0 - 250 V AC, 0 - 300;EA.184772;Eato
 Eaton DILM32-10(24V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277264;Eaton;277264;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-10(24V50/60HZ;Relais, Schütze;380 V;;;;45;85;97;;;;4015082772642;;
 Eaton SVB-SW-P3/M – Handgriff, schwarz, abschließbar, für Me;EA.172843;Eaton;172843;;;1;stk;Schaltgerät / Relais / Schütz;;;SVB-SW-P3/M;Relais, Schütze;;;;;;;;;;;4015081694259;;
 Eaton P3-100/XM – Hauptschalter, P3, 100 A, Zwischenbau, 3;EA.172837;Eaton;172837;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/XM;Relais, Schütze;;100 A;;;;;;;;;4015081694204;;
-Eaton DILM150-22(RAC120) – Leistungsschütz, 380 V 400 V 75 kW, 2 S,;EA.239597;Eaton;239597;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-22(RAC120);Relais, Schütze;380 V;;;;;;;;;;4015082395971;;75 kW
+Eaton DILM150-22(RAC120) – Leistungsschütz, 380 V 400 V 75 kW, 2 S,;EA.239597;Eaton;239597;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-22(RAC120);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395971;;75 kW
 Eaton NZM2-XR110-130AC – Fernantrieb, 110-130VAC, für Größe 2;EA.259830;Eaton;259830;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2-XR110-130AC;Relais, Schütze;130VAC;;;;;;;;;;4015082598303;;
 Eaton T0-9-8365/E – Umschalter, 20 A, Einbau, 9 Kontakteinhe;EA.016298;Eaton;016298;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-9-8365/E;Relais, Schütze;;20 A;;;;;;;;;4015080162988;;
 Eaton T3-4-15700/V/SVB-SW – Hauptschalter, T3, 32 A, Zwischenbau, 4;EA.002689;Eaton;002689;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-4-15700/V/SVB-SW;Relais, Schütze;;32 A;;;;;;;;;4015080026891;;
@@ -2879,7 +2879,7 @@ Eaton M30-FI1 – Aufbaugehäuse, Kunststoff, mit Edelstahl;EA.197235;Eaton;1972
 Eaton NZM4-XBSM – Schnittstellenmodul für NZM4 PXR20, Ansc;EA.189827;Eaton;189827;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XBSM;Relais, Schütze;;;;;;;;;;;4015081878222;;
 Eaton IZMX-UVR60DC-1 – Unterspannungsauslöser 60 VDC;EA.184112;Eaton;184112;;;1;stk;Schaltgerät / Relais / Schütz;;;IZMX-UVR60DC-1;Relais, Schütze;60 VDC;;;;;;;;;;4015081783168;;
 Eaton T0-2-8260/IVS – Stufenschalter, 20 A, Installations-Vert;EA.011764;Eaton;011764;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-8260/IVS;Relais, Schütze;;20 A;;;;;;;;;4015080117643;;
-Eaton DILA-40(60VDC) – Hilfsschütz, 60 V DC, 4 S, Schraubklemme;EA.276346;Eaton;276346;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(60VDC);Relais, Schütze;60 V DC;;;;;;;;;;4015082763466;;
+Eaton DILA-40(60VDC) – Hilfsschütz, 60 V DC, 4 S, Schraubklemme;EA.276346;Eaton;276346;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(60VDC);Relais, Schütze;60 V DC;;;;45;68;75;;;;4015082763466;;
 Eaton C22-D-R-K01-P3 – Drucktaster, flach, tastend, 1 Ö, rot, K;EA.181633;Eaton;181633;;;1;stk;Schaltgerät / Relais / Schütz;;;C22-D-R-K01-P3;Relais, Schütze;;;;;;;;;;;4015081765003;;
 Eaton C22-DL-G-K10-24-P3 – Leuchtdrucktaste, flach, tastend, 1 S, g;EA.181625;Eaton;181625;;;1;stk;Schaltgerät / Relais / Schütz;;;C22-DL-G-K10-24-P3;Relais, Schütze;;;;;;;;;;;4015081764921;;
 Eaton C22-DL-W-K10-24-P3 – Leuchtdrucktaste, flach, tastend, 1 S, w;EA.181627;Eaton;181627;;;1;stk;Schaltgerät / Relais / Schütz;;;C22-DL-W-K10-24-P3;Relais, Schütze;;;;;;;;;;;4015081764945;;
@@ -3315,14 +3315,14 @@ Eaton T3-3-15683/EA/SVB-SW – Hauptschalter, T3, 32 A, Einbau, 3 Bauei;EA.04285
 Eaton T3-5-8345/EA/SVB-SW – Hauptschalter, T3, 32 A, Einbau, 5 Bauei;EA.003171;Eaton;003171;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-5-8345/EA/SVB-SW;Relais, Schütze;;32 A;;;;;;;;;4015080031710;;
 Eaton DILER-40-C(230V50HZ, – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, S;EA.230239;Eaton;230239;;;1;stk;Schaltgerät / Relais / Schütz;;;DILER-40-C(230V50HZ,;Relais, Schütze;230 V;;;;45;58;52;;;;4015082302399;;
 Eaton NZM1-4-XFIR – Erdschlussfreigabe, 0,03-3A, 4p, rechts;EA.104608;Eaton;104608;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-4-XFIR;Relais, Schütze;;3A;;;;;;;;;4015081044184;;
-Eaton DILM95(240V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239469;Eaton;239469;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(240V50HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394691;;
+Eaton DILM95(240V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239469;Eaton;239469;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(240V50HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394691;;
 Eaton T0-2-8900/IVS-RT – EIN-AUS-Schalter, T0, 20 A, Verteilerein;EA.207404;Eaton;207404;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-8900/IVS-RT;Relais, Schütze;;20 A;;;;;;;;;4015082074043;;
 Eaton NZM4-XDVR – Drehgriff, rot-gelb, abschließbar;EA.266610;Eaton;266610;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XDVR;Relais, Schütze;;;;;;;;;;;4015082666101;;
 Eaton C22-WRK-K10-P1 – Umschalter, mit Knebelgriff, rastend, 1;EA.186103;Eaton;186103;;;1;stk;Schaltgerät / Relais / Schütz;;;C22-WRK-K10-P1;Relais, Schütze;;;;;;;;;;;4015081816040;;
 Eaton DILEEM-10-C(230V50/6 – Leistungsschütz, 230 V 50/60 Hz, 3-polig;EA.230049;Eaton;230049;;;1;stk;Schaltgerät / Relais / Schütz;;;DILEEM-10-C(230V50/6;Relais, Schütze;230 V;;;;45;58;52;;;;4015082300494;;
 Eaton M30C-FD-W – Drucktaste, RMQ-Titan, flach, tastend, w;EA.182960;Eaton;182960;;;1;stk;Schaltgerät / Relais / Schütz;;;M30C-FD-W;Relais, Schütze;;;;;;;;;;;4015081778874;;
 Eaton M30C-FDL-W – Leuchtdrucktaste, RMQ-Titan, flach, tast;EA.182925;Eaton;182925;;;1;stk;Schaltgerät / Relais / Schütz;;;M30C-FDL-W;Relais, Schütze;;;;;;;;;;;4015081778522;;
-Eaton DILM95-22(230V50/60H – Leistungsschütz, 380 V 400 V 45 kW, 2 S,;EA.239535;Eaton;239535;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95-22(230V50/60H;Relais, Schütze;380 V;;;;;;;;;;4015082395353;;45 kW
+Eaton DILM95-22(230V50/60H – Leistungsschütz, 380 V 400 V 45 kW, 2 S,;EA.239535;Eaton;239535;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95-22(230V50/60H;Relais, Schütze;380 V;;;;90;170;160;;;;4015082395353;;45 kW
 Eaton NZM4-XA-230AC-MNS – Arbeitsstromauslöser, 230VAC, für Mesh-N;EA.274138;Eaton;274138;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XA-230AC-MNS;Relais, Schütze;230VAC;;;;;;;;;;4015082741389;;
 Eaton C22-DR-X-K11-P65 – Drucktaster, flach, rastend, 1 S, 1 Ö, K;EA.185632;Eaton;185632;;;1;stk;Schaltgerät / Relais / Schütz;;;C22-DR-X-K11-P65;Relais, Schütze;;;;;;;;;;;4015081811267;;
 Eaton NZM4-XKV95-2KB – Anschlussverbreiterung, 3p, 2 Bolzen, Gr;EA.119861;Eaton;119861;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XKV95-2KB;Relais, Schütze;;;;;;;;;;;4015081177127;;
@@ -3357,7 +3357,7 @@ Eaton T0-4-SOND*/I1 – Sonderschalter, T0, 20 A, Aufbau, 4 Baue;EA.207489;Eaton
 Eaton C22-DL-B-K10-24-P1 – Leuchtdrucktaste, flach, tastend, 1 S, K;EA.185553;Eaton;185553;;;1;stk;Schaltgerät / Relais / Schütz;;;C22-DL-B-K10-24-P1;Relais, Schütze;;;;;;;;;;;4015081810475;;
 Eaton T3-3-8901/I2/SVB – Hauptschalter, 3 pole + N + 1 S + 1 Ö, 3;EA.218987;Eaton;218987;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-3-8901/I2/SVB;Relais, Schütze;;;;;;;;;;;4015082189877;;
 Eaton T5-4-15682/V/SVB – Hauptschalter, T5, 100 A, Zwischenbau, 4;EA.207415;Eaton;207415;;;1;stk;Schaltgerät / Relais / Schütz;;;T5-4-15682/V/SVB;Relais, Schütze;;100 A;;;;;;;;;4015082074159;;
-Eaton DILM80-22(230V50/60H – Leistungsschütz, 380 V 400 V 37 kW, 2 S,;EA.239457;Eaton;239457;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80-22(230V50/60H;Relais, Schütze;380 V;;;;;;;;;;4015082394578;;37 kW
+Eaton DILM80-22(230V50/60H – Leistungsschütz, 380 V 400 V 37 kW, 2 S,;EA.239457;Eaton;239457;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80-22(230V50/60H;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394578;;37 kW
 Eaton DS7-34DSX032N0-D – Softstarter, 32 A, 200 - 480 V AC, 24 V;EA.134950;Eaton;134950;;;1;stk;Schaltgerät / Relais / Schütz;;;DS7-34DSX032N0-D;Relais, Schütze;480 V AC;32 A;;;;;;;;;4015081317653;;
 Eaton EMS2-ROS-T-9-SWD – Wendestarter, 24 V DC, 1,5 - 7 (AC-53a),;EA.192390;Eaton;192390;;;1;stk;Schaltgerät / Relais / Schütz;;;EMS2-ROS-T-9-SWD;Relais, Schütze;24 V DC;;;;;;;;;;4015081930876;;
 Eaton MSC-DEA-12-M12(24VDC – Direktstarter, 380 V 400 V 415 V: 5,5 kW;EA.121757;Eaton;121757;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-DEA-12-M12(24VDC;Relais, Schütze;380 V;;;;;;;;;;4015081195671;;5,5 kW
@@ -3439,7 +3439,7 @@ Eaton T0-3-150/E – Stufenschalter, 20 A, Einbau, 3 Baueinhe;EA.012331;Eaton;01
 Eaton P1-32/I2/SVB/HI11-NA – Hauptschalter, P1, 32 A, Aufbau, 3-polig;EA.255894;Eaton;255894;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/I2/SVB/HI11-NA;Relais, Schütze;;32 A;;;;;;;;;4015082558949;;
 Eaton P1-25/I2H/HI11 – EIN-AUS-Schalter, P1, 25 A, Aufbau, 3-po;EA.226899;Eaton;226899;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/I2H/HI11;Relais, Schütze;;25 A;;;;;;;;;4015082268992;;
 Eaton M30C-FDL-B – Leuchtdrucktaste, RMQ-Titan, flach, tast;EA.182940;Eaton;182940;;;1;stk;Schaltgerät / Relais / Schütz;;;M30C-FDL-B;Relais, Schütze;;;;;;;;;;;4015081778676;;
-Eaton DILM80(220V50HZ,240V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239401;Eaton;239401;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(220V50HZ,240V;Relais, Schütze;380 V;;;;;;;;;;4015082394011;;
+Eaton DILM80(220V50HZ,240V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239401;Eaton;239401;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(220V50HZ,240V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394011;;
 Eaton NZM1-XAL208-250AC/DC – Arbeitsstromauslöser, 208 240 V AC/DC;EA.259744;Eaton;259744;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XAL208-250AC/DC;Relais, Schütze;240 V AC;;;;;;;;;;4015082597443;;
 Eaton EMS2-DOS-T-3-24VDC – Direktstarter, 24 V DC, 0,18 - 3 A, Push;EA.192393;Eaton;192393;;;1;stk;Schaltgerät / Relais / Schütz;;;EMS2-DOS-T-3-24VDC;Relais, Schütze;24 V DC;3 A;;;;;;;;;4015081930906;;
 Eaton EMS2-DOS-T-9-24VDC – Direktstarter, 24 V DC, 1,5 - 7 (AC-53a);EA.192397;Eaton;192397;;;1;stk;Schaltgerät / Relais / Schütz;;;EMS2-DOS-T-9-24VDC;Relais, Schütze;24 V DC;;;;;;;;;;4015081930944;;
@@ -3524,7 +3524,7 @@ Eaton C22-PV-K02-P62 – NOT-HALT-/NOT-AUS-Taste, Pilzform, Klass;EA.185169;Eato
 Eaton T3-3-130/I2/SVB – Hauptschalter, 3 pole + N + 1 S + 1 Ö, 3;EA.222860;Eaton;222860;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-3-130/I2/SVB;Relais, Schütze;;;;;;;;;;;4015082228606;;
 Eaton DILM250/22(RDC48) – Leistungsschütz, 380 V 400 V 132 kW, 2 S;EA.208199;Eaton;208199;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM250/22(RDC48);Relais, Schütze;380 V;;;;;;;;;;4015082081997;;132 kW
 Eaton C22-DL-B-K10-24-P65 – Leuchtdrucktaste, flach, tastend, 1 S, K;EA.185593;Eaton;185593;;;1;stk;Schaltgerät / Relais / Schütz;;;C22-DL-B-K10-24-P65;Relais, Schütze;;;;;;;;;;;4015081810871;;
-Eaton DILM80(380V50HZ,440V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239403;Eaton;239403;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(380V50HZ,440V;Relais, Schütze;380 V;;;;;;;;;;4015082394035;;
+Eaton DILM80(380V50HZ,440V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239403;Eaton;239403;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(380V50HZ,440V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394035;;
 Eaton T0-2-8324/V/SVB-SW – Hauptschalter, T0, 20 A, Zwischenbau, 2;EA.098840;Eaton;098840;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-8324/V/SVB-SW;Relais, Schütze;;20 A;;;;;;;;;4015080988403;;
 Eaton T3-2-2092CH/I2/SVB-S – Sicherheitsschalter SUVA, T3, 32 A, Aufb;EA.172959;Eaton;172959;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-2-2092CH/I2/SVB-S;Relais, Schütze;;32 A;;;;;;;;;4015081695478;;
 Eaton T3-2-15679/I2/SVB-SW – Hauptschalter, T3, 32 A, Aufbau, 2 Bauei;EA.222840;Eaton;222840;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-2-15679/I2/SVB-SW;Relais, Schütze;;32 A;;;;;;;;;4015082228408;;
@@ -3533,13 +3533,13 @@ Eaton DILMF14-10(RAC240) – Leistungsschütz für Halbleiterindustrie;EA.104429
 Eaton T3-2-2092CH/I2/SVB-S – Sicherheitsschalter SUVA, T3, 32 A, Einb;EA.172958;Eaton;172958;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-2-2092CH/I2/SVB-S;Relais, Schütze;;32 A;;;;;;;;;4015081695461;;
 Eaton N3-4-400-BT – Trennschalter 4p 400 A Anschlussklemmen;EA.111651;Eaton;111651;;;1;stk;Schaltgerät / Relais / Schütz;;;N3-4-400-BT;Relais, Schütze;;400 A;;;;;;;;;4015081112111;;
 Eaton DILM32-XSPLW24 – Bürdenwiderstand;EA.112419;Eaton;112419;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-XSPLW24;Relais, Schütze;;;;;45;85;97;;;;4015081119769;;
-Eaton DILA-31(400V50HZ,440 – Hilfsschütz, 400 V 50 Hz, 440 V 60 Hz, 3;EA.276366;Eaton;276366;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(400V50HZ,440;Relais, Schütze;400 V;;;;;;;;;;4015082763664;;
+Eaton DILA-31(400V50HZ,440 – Hilfsschütz, 400 V 50 Hz, 440 V 60 Hz, 3;EA.276366;Eaton;276366;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(400V50HZ,440;Relais, Schütze;400 V;;;;45;68;75;;;;4015082763664;;
 Eaton DILMS80-22(230V50HZ, – Sicherheitsschütz, 380 V 400 V: 37 kW, 2;EA.191749;Eaton;191749;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS80-22(230V50HZ,;Relais, Schütze;380 V;;;;;;;;;;4015081922628;;37 kW
 Eaton DILMS115-22(RAC240) – Sicherheitsschütz, 380 V 400 V: 55 kW, 2;EA.191751;Eaton;191751;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS115-22(RAC240);Relais, Schütze;380 V;;;;;;;;;;4015081922642;;55 kW
 Eaton DILMS9-23(24VDC) – Sicherheitsschütz, 380 V 400 V: 4 kW, 2;EA.191762;Eaton;191762;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS9-23(24VDC);Relais, Schütze;380 V;;;;;;;;;;4015081922758;;4 kW
 Eaton DILER-40-C(24V50HZ) – Hilfsschütz, 24 V 50 Hz, S = Schließer:;EA.231834;Eaton;231834;;;1;stk;Schaltgerät / Relais / Schütz;;;DILER-40-C(24V50HZ);Relais, Schütze;24 V;;;;45;58;52;;;;4015082318345;;
 Eaton +NZM3-4-XKRO – Anschluss, auf der Rückseite, oben 4p, G;EA.266793;Eaton;266793;;;1;stk;Schaltgerät / Relais / Schütz;;;+NZM3-4-XKRO;Relais, Schütze;;;;;;;;;;;4015082667931;;
-Eaton DILM115(RAC120) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239547;Eaton;239547;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC120);Relais, Schütze;380 V;;;;;;;;;;4015082395476;;
+Eaton DILM115(RAC120) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239547;Eaton;239547;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC120);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395476;;
 Eaton NS4-800-NA – Molded Case Switch, 3p, 800A;EA.102689;Eaton;102689;;;1;stk;Schaltgerät / Relais / Schütz;;;NS4-800-NA;Relais, Schütze;;800A;;;;;;;;;4015081025497;;
 Eaton ZW7-630 – Wandlerrelais, 420-630A, 1S+1Ö;EA.050075;Eaton;050075;;;1;stk;Schaltgerät / Relais / Schütz;;;ZW7-630;Relais, Schütze;;630A;;;;;;;;;4015080500759;;
 Eaton T0-4-8344/E-RT – EIN-AUS-Schalter, T0, 20 A, Einbau, 4 Ba;EA.014001;Eaton;014001;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-4-8344/E-RT;Relais, Schütze;;20 A;;;;;;;;;4015080140016;;
@@ -3547,13 +3547,13 @@ Eaton P3-63/I4/MBS/SVB-SW – Hauptschalter, P3, 63 A, Aufbau, 3-polig;EA.182422
 Eaton T0-6-126/Z – Stern-Dreieck-Schalter, 20 A, Rückseiten;EA.015302;Eaton;015302;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-6-126/Z;Relais, Schütze;;20 A;;;;;;;;;4015080153023;;
 Eaton NZM3-XMVRL – Verriegelung, mechanisch, für den Fernan;EA.104550;Eaton;104550;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM3-XMVRL;Relais, Schütze;;;;;;;;;;;4015081043682;;
 Eaton DILM65(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 30;EA.277909;Eaton;277909;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM65(RDC60);Relais, Schütze;380 V;;;;;;;;;;4015082779092;;
-Eaton DILM115(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239560;Eaton;239560;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RDC60);Relais, Schütze;380 V;;;;;;;;;;4015082395605;;
+Eaton DILM115(RDC60) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239560;Eaton;239560;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RDC60);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395605;;
 Eaton T0-5-15876/EZ – Wende-Stern-Dreieck-Schalter, 20 A, Zent;EA.000900;Eaton;000900;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-5-15876/EZ;Relais, Schütze;;20 A;;;;;;;;;4015080009009;;
 Eaton T3-5-15876/EZ – Wende-Stern-Dreieck-Schalter, 32 A, Zent;EA.000797;Eaton;000797;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-5-15876/EZ;Relais, Schütze;;32 A;;;;;;;;;4015080007975;;
 Eaton C30C-FDL-B-K10-24-P6 – Leuchtdrucktaste, flach, tastend, 1 S, K;EA.186068;Eaton;186068;;;1;stk;Schaltgerät / Relais / Schütz;;;C30C-FDL-B-K10-24-P6;Relais, Schütze;;;;;;;;;;;4015081815692;;
 Eaton P3-63/EA/SVB-SW/N/HI – Hauptschalter, P3, 63 A, Einbau, 3-polig;EA.069724;Eaton;069724;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/EA/SVB-SW/N/HI;Relais, Schütze;;63 A;;;;;;;;;4015080697244;;
 Eaton ZEB32-45-GF – Motorschutzrelais, Direktmontage, Erdsch;EA.136493;Eaton;136493;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB32-45-GF;Relais, Schütze;;;;;;;;;;;4015081332731;;
-Eaton DILM115(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239572;Eaton;239572;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RDC240);Relais, Schütze;380 V;;;;;;;;;;4015082395728;;
+Eaton DILM115(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239572;Eaton;239572;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RDC240);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395728;;
 Eaton DILM12-10(12VDC) – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.276844;Eaton;276844;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-10(12VDC);Relais, Schütze;380 V;;;;45;68;75;;;;4015082768447;;
 Eaton NZM1-XHB-DA-OAG-VW – Hauptschalterbausatz ohne Abschließbarke;EA.179642;Eaton;179642;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XHB-DA-OAG-VW;Relais, Schütze;;;;;;;;;;;4015081747214;;
 Eaton T0-3-8232/IVS – Stufenschalter, 20 A, Installations-Vert;EA.034107;Eaton;034107;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-3-8232/IVS;Relais, Schütze;;20 A;;;;;;;;;4015080341079;;
@@ -3594,7 +3594,7 @@ Eaton C30C-FDL-B-K10-24-P6 – Leuchtdrucktaste, flach, tastend, 1 S, K;EA.18597
 Eaton M30I-FDL-W-SP – Leuchtdrucktaste, RMQ-Titan, flach, tast;EA.197011;Eaton;197011;;;1;stk;Schaltgerät / Relais / Schütz;;;M30I-FDL-W-SP;Relais, Schütze;;;;;;;;;;;4015080892724;;
 Eaton T0-4-8344/SE2/SVB-SW – Hauptschalter, T0, 20 A, Aufbau, 4 Bauei;EA.197413;Eaton;197413;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-4-8344/SE2/SVB-SW;Relais, Schütze;;20 A;;;;;;;;;4015080895503;;
 Eaton T3-1-8210/I2 – Umschalter, 32 A, Aufbau, 1 Kontakteinhe;EA.207169;Eaton;207169;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-1-8210/I2;Relais, Schütze;;32 A;;;;;;;;;4015082071691;;
-Eaton DILM115(RAC440) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239549;Eaton;239549;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC440);Relais, Schütze;380 V;;;;;;;;;;4015082395490;;
+Eaton DILM115(RAC440) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239549;Eaton;239549;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC440);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395490;;
 Eaton P1-25/I1/SVB – Hauptschalter, P1, 25 A, Aufbau, 3-polig;EA.233987;Eaton;233987;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/I1/SVB;Relais, Schütze;;25 A;;;;;;;;;4015082339876;;
 Eaton NZM2-XR220-250DC – Fernantrieb, 220-250VAC, für Größe 2;EA.259842;Eaton;259842;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2-XR220-250DC;Relais, Schütze;250VAC;;;;;;;;;;4015082598426;;
 Eaton ZEB65-45-GF – Motorschutzrelais, Direktmontage, Erdsch;EA.136503;Eaton;136503;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB65-45-GF;Relais, Schütze;;;;;;;;;;;4015081332830;;
@@ -3610,7 +3610,7 @@ Eaton T5-4-15682/I5-SI – Sicherheitsschalter, T5, 100 A, 6-polig,;EA.207285;Ea
 Eaton CI-K5X-160-M-NA – Isolierstoffgehäuse, H x B x T = 280 x 2;EA.231236;Eaton;231236;;;1;stk;Schaltgerät / Relais / Schütz;;;CI-K5X-160-M-NA;Relais, Schütze;;;;;;;280;;;;4015082312367;;
 Eaton NZM4-XTVDV-60 – Türkupplungsdrehgriff, schwarz, abschlie;EA.271511;Eaton;271511;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XTVDV-60;Relais, Schütze;;;;;;;;;;;4015082715113;;
 Eaton T0-8-15100/E – Polumschalter, 20 A, Einbau, 8 Kontaktei;EA.016074;Eaton;016074;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-8-15100/E;Relais, Schütze;;20 A;;;;;;;;;4015080160748;;
-Eaton DILM80(400V50HZ,440V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239404;Eaton;239404;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(400V50HZ,440V;Relais, Schütze;380 V;;;;;;;;;;4015082394042;;
+Eaton DILM80(400V50HZ,440V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239404;Eaton;239404;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(400V50HZ,440V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394042;;
 Eaton P3-63/M4/K2-PG – Hauptschalter, P3, 63 A, Zwischenbau, 3-;EA.172811;Eaton;172811;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/M4/K2-PG;Relais, Schütze;;63 A;;;;;;;;;4015081693962;;
 Eaton DMM-125/3-SK – Lasttrennschalter, DMM, 125 A, 3-polig,;EA.6083336;Eaton;6083336;;;1;stk;Schaltgerät / Relais / Schütz;;;DMM-125/3-SK;Relais, Schütze;;125 A;;;;;;;;;8711426108721;;
 Eaton K2SDG/C – Drehgriff, 6 mm, Türeinbau, grau, Zylind;EA.1818040;Eaton;1818040;;;1;stk;Schaltgerät / Relais / Schütz;;;K2SDG/C;Relais, Schütze;;;;;;;;;;;8711426101869;;
@@ -3692,13 +3692,13 @@ Eaton DILA-XHIV11 – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.276423;Eaton;27
 Eaton DILA-XHI20 – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.276422;Eaton;276422;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-XHI20;Relais, Schütze;;;;;;;;;;;4015082764227;;
 Eaton DILA-XHI11 – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.276421;Eaton;276421;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-XHI11;Relais, Schütze;;;;;;;;;;;4015082764210;;
 Eaton DILA-XHI02 – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.276420;Eaton;276420;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-XHI02;Relais, Schütze;;;;;;;;;;;4015082764203;;
-Eaton DILA-22(24VDC) – Hilfsschütz, 24 V DC, 2 S, 2 Ö, Schraubk;EA.276414;Eaton;276414;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(24VDC);Relais, Schütze;24 V DC;;;;;;;;;;4015082764142;;
-Eaton DILA-22(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 2;EA.276399;Eaton;276399;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(230V50HZ,240;Relais, Schütze;230 V;;;;;;;;;;4015082763992;;
-Eaton DILA-31(24VDC) – Hilfsschütz, 24 V DC, 3 S, 1 Ö, Schraubk;EA.276379;Eaton;276379;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(24VDC);Relais, Schütze;24 V DC;;;;;;;;;;4015082763794;;
-Eaton DILA-40(24VDC) – Hilfsschütz, 24 V DC, 4 S, Schraubklemme;EA.276344;Eaton;276344;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(24VDC);Relais, Schütze;24 V DC;;;;;;;;;;4015082763442;;
-Eaton DILA-40(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 4;EA.276329;Eaton;276329;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(230V50HZ,240;Relais, Schütze;230 V;;;;;;;;;;4015082763299;;
+Eaton DILA-22(24VDC) – Hilfsschütz, 24 V DC, 2 S, 2 Ö, Schraubk;EA.276414;Eaton;276414;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(24VDC);Relais, Schütze;24 V DC;;;;45;68;75;;;;4015082764142;;
+Eaton DILA-22(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 2;EA.276399;Eaton;276399;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(230V50HZ,240;Relais, Schütze;230 V;;;;45;68;75;;;;4015082763992;;
+Eaton DILA-31(24VDC) – Hilfsschütz, 24 V DC, 3 S, 1 Ö, Schraubk;EA.276379;Eaton;276379;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(24VDC);Relais, Schütze;24 V DC;;;;45;68;75;;;;4015082763794;;
+Eaton DILA-40(24VDC) – Hilfsschütz, 24 V DC, 4 S, Schraubklemme;EA.276344;Eaton;276344;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(24VDC);Relais, Schütze;24 V DC;;;;45;68;75;;;;4015082763442;;
+Eaton DILA-40(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 4;EA.276329;Eaton;276329;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(230V50HZ,240;Relais, Schütze;230 V;;;;45;68;75;;;;4015082763299;;
 Eaton DILM9-01(24VDC) – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.276740;Eaton;276740;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-01(24VDC);Relais, Schütze;380 V;;;;45;68;75;;;;4015082767402;;
-Eaton DILA-31(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 3;EA.276364;Eaton;276364;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(230V50HZ,240;Relais, Schütze;230 V;;;;;;;;;;4015082763640;;
+Eaton DILA-31(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 3;EA.276364;Eaton;276364;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(230V50HZ,240;Relais, Schütze;230 V;;;;45;68;75;;;;4015082763640;;
 Eaton E-PKZ01-PVT – Isolierstoffgehäuse, E-PKZ0, H x B x T =;EA.281636;Eaton;281636;;;1;stk;Schaltgerät / Relais / Schütz;;;E-PKZ01-PVT;Relais, Schütze;;;;;;;;;;;4015082816360;;
 Eaton E-PKZ01-SVB – Isolierstoffgehäuse, E-PKZ0, H x B x T =;EA.281635;Eaton;281635;;;1;stk;Schaltgerät / Relais / Schütz;;;E-PKZ01-SVB;Relais, Schütze;;;;;;;;;;;4015082816353;;
 Eaton E-PKZ01-G – Isolierstoffgehäuse, E-PKZ0, H x B x T =;EA.281634;Eaton;281634;;;1;stk;Schaltgerät / Relais / Schütz;;;E-PKZ01-G;Relais, Schütze;;;;;;;;;;;4015082816346;;
@@ -3876,31 +3876,31 @@ Eaton DILM7-10(110V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.27655
 Eaton DILM7-10(110V50HZ,12 – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276547;Eaton;276547;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-10(110V50HZ,12;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765477;;
 Eaton DILM7-10(42V50HZ,48V – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276546;Eaton;276546;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-10(42V50HZ,48V;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765460;;
 Eaton DILM7-10(240V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276539;Eaton;276539;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-10(240V50HZ);Relais, Schütze;380 V;;;;45;68;75;;;;4015082765392;;
-Eaton DILA-22(110VDC) – Hilfsschütz, 110 V DC, 2 S, 2 Ö, Schraub;EA.276417;Eaton;276417;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(110VDC);Relais, Schütze;110 V DC;;;;;;;;;;4015082764173;;
-Eaton DILA-22(48VDC) – Hilfsschütz, 48 V DC, 2 S, 2 Ö, Schraubk;EA.276415;Eaton;276415;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(48VDC);Relais, Schütze;48 V DC;;;;;;;;;;4015082764159;;
-Eaton DILA-22(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 2 S, 2 Ö, S;EA.276407;Eaton;276407;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(230V50/60HZ);Relais, Schütze;230 V;;;;;;;;;;4015082764074;;
-Eaton DILA-22(110V50/60HZ) – Hilfsschütz, 110 V 50/60 Hz, 2 S, 2 Ö, S;EA.276405;Eaton;276405;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(110V50/60HZ);Relais, Schütze;110 V;;;;;;;;;;4015082764050;;
-Eaton DILA-22(42V50/60HZ) – Hilfsschütz, 42 V 50/60 Hz, 2 S, 2 Ö, Sc;EA.276404;Eaton;276404;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(42V50/60HZ);Relais, Schütze;42 V;;;;;;;;;;4015082764043;;
-Eaton DILA-22(24V50/60HZ) – Hilfsschütz, 24 V 50/60 Hz, 2 S, 2 Ö, Sc;EA.276403;Eaton;276403;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(24V50/60HZ);Relais, Schütze;24 V;;;;;;;;;;4015082764036;;
-Eaton DILA-22(220V50HZ,240 – Hilfsschütz, 220 V 50 Hz, 240 V 60 Hz, 2;EA.276398;Eaton;276398;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(220V50HZ,240;Relais, Schütze;220 V;;;;;;;;;;4015082763985;;
-Eaton DILA-22(190V50HZ,220 – Hilfsschütz, 190 V 50 Hz, 220 V 60 Hz, 2;EA.276397;Eaton;276397;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(190V50HZ,220;Relais, Schütze;190 V;;;;;;;;;;4015082763978;;
-Eaton DILA-22(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 2;EA.276396;Eaton;276396;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(110V50HZ,120;Relais, Schütze;110 V;;;;;;;;;;4015082763961;;
-Eaton DILA-22(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 2 S;EA.276395;Eaton;276395;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(42V50HZ,48V6;Relais, Schütze;42 V;;;;;;;;;;4015082763954;;
-Eaton DILA-22(48V50HZ) – Hilfsschütz, 48 V 50 Hz, 2 S, 2 Ö, Schra;EA.276387;Eaton;276387;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(48V50HZ);Relais, Schütze;48 V;;;;;;;;;;4015082763879;;
-Eaton DILA-22(24V50HZ) – Hilfsschütz, 24 V 50 Hz, 2 S, 2 Ö, Schra;EA.276386;Eaton;276386;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(24V50HZ);Relais, Schütze;24 V;;;;;;;;;;4015082763862;;
-Eaton DILA-31(220VDC) – Hilfsschütz, 220 V DC, 3 S, 1 Ö, Schraub;EA.276383;Eaton;276383;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(220VDC);Relais, Schütze;220 V DC;;;;;;;;;;4015082763831;;
-Eaton DILA-31(110VDC) – Hilfsschütz, 110 V DC, 3 S, 1 Ö, Schraub;EA.276382;Eaton;276382;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(110VDC);Relais, Schütze;110 V DC;;;;;;;;;;4015082763824;;
-Eaton DILA-31(48VDC) – Hilfsschütz, 48 V DC, 3 S, 1 Ö, Schraubk;EA.276380;Eaton;276380;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(48VDC);Relais, Schütze;48 V DC;;;;;;;;;;4015082763800;;
-Eaton DILA-31(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 3 S, 1 Ö, S;EA.276372;Eaton;276372;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(230V50/60HZ);Relais, Schütze;230 V;;;;;;;;;;4015082763725;;
-Eaton DILA-31(24V50HZ) – Hilfsschütz, 24 V 50 Hz, 3 S, 1 Ö, Schra;EA.276351;Eaton;276351;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(24V50HZ);Relais, Schütze;24 V;;;;;;;;;;4015082763510;;
-Eaton DILA-40(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 4 S, Schrau;EA.276337;Eaton;276337;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(230V50/60HZ);Relais, Schütze;230 V;;;;;;;;;;4015082763374;;
-Eaton DILA-40(110V50/60HZ) – Hilfsschütz, 110 V 50/60 Hz, 4 S, Schrau;EA.276335;Eaton;276335;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(110V50/60HZ);Relais, Schütze;110 V;;;;;;;;;;4015082763350;;
-Eaton DILA-40(24V50/60HZ) – Hilfsschütz, 24 V 50/60 Hz, 4 S, Schraub;EA.276333;Eaton;276333;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(24V50/60HZ);Relais, Schütze;24 V;;;;;;;;;;4015082763336;;
-Eaton DILA-40(400V50HZ,440 – Hilfsschütz, 400 V 50 Hz, 440 V 60 Hz, 4;EA.276331;Eaton;276331;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(400V50HZ,440;Relais, Schütze;400 V;;;;;;;;;;4015082763312;;
-Eaton DILA-40(220V50HZ,240 – Hilfsschütz, 220 V 50 Hz, 240 V 60 Hz, 4;EA.276328;Eaton;276328;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(220V50HZ,240;Relais, Schütze;220 V;;;;;;;;;;4015082763282;;
-Eaton DILA-40(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 4;EA.276326;Eaton;276326;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(110V50HZ,120;Relais, Schütze;110 V;;;;;;;;;;4015082763268;;
-Eaton DILA-40(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 4 S;EA.276325;Eaton;276325;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(42V50HZ,48V6;Relais, Schütze;42 V;;;;;;;;;;4015082763251;;
-Eaton DILA-40(24V50HZ) – Hilfsschütz, 24 V 50 Hz, 4 S, Schraubkle;EA.276316;Eaton;276316;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(24V50HZ);Relais, Schütze;24 V;;;;;;;;;;4015082763169;;
+Eaton DILA-22(110VDC) – Hilfsschütz, 110 V DC, 2 S, 2 Ö, Schraub;EA.276417;Eaton;276417;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(110VDC);Relais, Schütze;110 V DC;;;;45;68;75;;;;4015082764173;;
+Eaton DILA-22(48VDC) – Hilfsschütz, 48 V DC, 2 S, 2 Ö, Schraubk;EA.276415;Eaton;276415;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(48VDC);Relais, Schütze;48 V DC;;;;45;68;75;;;;4015082764159;;
+Eaton DILA-22(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 2 S, 2 Ö, S;EA.276407;Eaton;276407;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(230V50/60HZ);Relais, Schütze;230 V;;;;45;68;75;;;;4015082764074;;
+Eaton DILA-22(110V50/60HZ) – Hilfsschütz, 110 V 50/60 Hz, 2 S, 2 Ö, S;EA.276405;Eaton;276405;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(110V50/60HZ);Relais, Schütze;110 V;;;;45;68;75;;;;4015082764050;;
+Eaton DILA-22(42V50/60HZ) – Hilfsschütz, 42 V 50/60 Hz, 2 S, 2 Ö, Sc;EA.276404;Eaton;276404;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(42V50/60HZ);Relais, Schütze;42 V;;;;45;68;75;;;;4015082764043;;
+Eaton DILA-22(24V50/60HZ) – Hilfsschütz, 24 V 50/60 Hz, 2 S, 2 Ö, Sc;EA.276403;Eaton;276403;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(24V50/60HZ);Relais, Schütze;24 V;;;;45;68;75;;;;4015082764036;;
+Eaton DILA-22(220V50HZ,240 – Hilfsschütz, 220 V 50 Hz, 240 V 60 Hz, 2;EA.276398;Eaton;276398;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(220V50HZ,240;Relais, Schütze;220 V;;;;45;68;75;;;;4015082763985;;
+Eaton DILA-22(190V50HZ,220 – Hilfsschütz, 190 V 50 Hz, 220 V 60 Hz, 2;EA.276397;Eaton;276397;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(190V50HZ,220;Relais, Schütze;190 V;;;;45;68;75;;;;4015082763978;;
+Eaton DILA-22(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 2;EA.276396;Eaton;276396;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(110V50HZ,120;Relais, Schütze;110 V;;;;45;68;75;;;;4015082763961;;
+Eaton DILA-22(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 2 S;EA.276395;Eaton;276395;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(42V50HZ,48V6;Relais, Schütze;42 V;;;;45;68;75;;;;4015082763954;;
+Eaton DILA-22(48V50HZ) – Hilfsschütz, 48 V 50 Hz, 2 S, 2 Ö, Schra;EA.276387;Eaton;276387;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(48V50HZ);Relais, Schütze;48 V;;;;45;68;75;;;;4015082763879;;
+Eaton DILA-22(24V50HZ) – Hilfsschütz, 24 V 50 Hz, 2 S, 2 Ö, Schra;EA.276386;Eaton;276386;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(24V50HZ);Relais, Schütze;24 V;;;;45;68;75;;;;4015082763862;;
+Eaton DILA-31(220VDC) – Hilfsschütz, 220 V DC, 3 S, 1 Ö, Schraub;EA.276383;Eaton;276383;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(220VDC);Relais, Schütze;220 V DC;;;;45;68;75;;;;4015082763831;;
+Eaton DILA-31(110VDC) – Hilfsschütz, 110 V DC, 3 S, 1 Ö, Schraub;EA.276382;Eaton;276382;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(110VDC);Relais, Schütze;110 V DC;;;;45;68;75;;;;4015082763824;;
+Eaton DILA-31(48VDC) – Hilfsschütz, 48 V DC, 3 S, 1 Ö, Schraubk;EA.276380;Eaton;276380;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(48VDC);Relais, Schütze;48 V DC;;;;45;68;75;;;;4015082763800;;
+Eaton DILA-31(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 3 S, 1 Ö, S;EA.276372;Eaton;276372;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(230V50/60HZ);Relais, Schütze;230 V;;;;45;68;75;;;;4015082763725;;
+Eaton DILA-31(24V50HZ) – Hilfsschütz, 24 V 50 Hz, 3 S, 1 Ö, Schra;EA.276351;Eaton;276351;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(24V50HZ);Relais, Schütze;24 V;;;;45;68;75;;;;4015082763510;;
+Eaton DILA-40(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 4 S, Schrau;EA.276337;Eaton;276337;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(230V50/60HZ);Relais, Schütze;230 V;;;;45;68;75;;;;4015082763374;;
+Eaton DILA-40(110V50/60HZ) – Hilfsschütz, 110 V 50/60 Hz, 4 S, Schrau;EA.276335;Eaton;276335;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(110V50/60HZ);Relais, Schütze;110 V;;;;45;68;75;;;;4015082763350;;
+Eaton DILA-40(24V50/60HZ) – Hilfsschütz, 24 V 50/60 Hz, 4 S, Schraub;EA.276333;Eaton;276333;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(24V50/60HZ);Relais, Schütze;24 V;;;;45;68;75;;;;4015082763336;;
+Eaton DILA-40(400V50HZ,440 – Hilfsschütz, 400 V 50 Hz, 440 V 60 Hz, 4;EA.276331;Eaton;276331;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(400V50HZ,440;Relais, Schütze;400 V;;;;45;68;75;;;;4015082763312;;
+Eaton DILA-40(220V50HZ,240 – Hilfsschütz, 220 V 50 Hz, 240 V 60 Hz, 4;EA.276328;Eaton;276328;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(220V50HZ,240;Relais, Schütze;220 V;;;;45;68;75;;;;4015082763282;;
+Eaton DILA-40(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 4;EA.276326;Eaton;276326;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(110V50HZ,120;Relais, Schütze;110 V;;;;45;68;75;;;;4015082763268;;
+Eaton DILA-40(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 4 S;EA.276325;Eaton;276325;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(42V50HZ,48V6;Relais, Schütze;42 V;;;;45;68;75;;;;4015082763251;;
+Eaton DILA-40(24V50HZ) – Hilfsschütz, 24 V 50 Hz, 4 S, Schraubkle;EA.276316;Eaton;276316;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(24V50HZ);Relais, Schütze;24 V;;;;45;68;75;;;;4015082763169;;
 Eaton DILM150-XHIAC22 – Hilfsschalterbaustein, 4-polig, Ith= 16;EA.283465;Eaton;283465;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-XHIAC22;Relais, Schütze;;;;;;;;;;;4015082834654;;
 Eaton DILM150-XHIA22 – Hilfsschalterbaustein, 4-polig, Ith= 16;EA.283464;Eaton;283464;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-XHIA22;Relais, Schütze;;;;;;;;;;;4015082834647;;
 Eaton DILM150-XHIA11 – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.283463;Eaton;283463;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-XHIA11;Relais, Schütze;;;;;;;;;;;4015082834630;;
@@ -4060,9 +4060,9 @@ Eaton DILM7-01(110VDC) – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276603;Ea
 Eaton DILM7-01(230V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276593;Eaton;276593;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(230V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765934;;
 Eaton DILM7-01(42V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276590;Eaton;276590;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(42V50/60HZ);Relais, Schütze;380 V;;;;45;68;75;;;;4015082765903;;
 Eaton DILM7-01(400V50HZ,44 – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276587;Eaton;276587;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(400V50HZ,44;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765873;;
-Eaton DILA-31(42V50/60HZ) – Hilfsschütz, 42 V 50/60 Hz, 3 S, 1 Ö, Sc;EA.276369;Eaton;276369;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(42V50/60HZ);Relais, Schütze;42 V;;;;;;;;;;4015082763695;;
-Eaton DILA-31(24V50/60HZ) – Hilfsschütz, 24 V 50/60 Hz, 3 S, 1 Ö, Sc;EA.276368;Eaton;276368;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(24V50/60HZ);Relais, Schütze;24 V;;;;;;;;;;4015082763688;;
-Eaton DILA-31(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 3 S;EA.276360;Eaton;276360;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(42V50HZ,48V6;Relais, Schütze;42 V;;;;;;;;;;4015082763602;;
+Eaton DILA-31(42V50/60HZ) – Hilfsschütz, 42 V 50/60 Hz, 3 S, 1 Ö, Sc;EA.276369;Eaton;276369;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(42V50/60HZ);Relais, Schütze;42 V;;;;45;68;75;;;;4015082763695;;
+Eaton DILA-31(24V50/60HZ) – Hilfsschütz, 24 V 50/60 Hz, 3 S, 1 Ö, Sc;EA.276368;Eaton;276368;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(24V50/60HZ);Relais, Schütze;24 V;;;;45;68;75;;;;4015082763688;;
+Eaton DILA-31(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 3 S;EA.276360;Eaton;276360;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(42V50HZ,48V6;Relais, Schütze;42 V;;;;45;68;75;;;;4015082763602;;
 Eaton ZB65-40 – Motorschutzrelais, ZB65, Ir= 24 - 40 A,;EA.278458;Eaton;278458;;;1;stk;Schaltgerät / Relais / Schütz;;;ZB65-40;Relais, Schütze;;40 A;;;;;;;;;4015082784584;;
 Eaton ZB65-24 – Motorschutzrelais, ZB65, Ir= 16 - 24 A,;EA.278457;Eaton;278457;;;1;stk;Schaltgerät / Relais / Schütz;;;ZB65-24;Relais, Schütze;;24 A;;;;;;;;;4015082784577;;
 Eaton ZB65-16 – Motorschutzrelais, ZB65, Ir= 10 - 16 A,;EA.278456;Eaton;278456;;;1;stk;Schaltgerät / Relais / Schütz;;;ZB65-16;Relais, Schütze;;16 A;;;;;;;;;4015082784560;;
@@ -4105,7 +4105,7 @@ Eaton DMVS-160N/4 – Lasttrennschalter, DMVS, 160 A, 4-polig,;EA.1814188;Eaton;
 Eaton LS-02-M12A – Positionsschalter, Kuppenstößel, Grundge;EA.178128;Eaton;178128;;;1;stk;Schaltgerät / Relais / Schütz;;;LS-02-M12A;Relais, Schütze;;;;;;;;;;;4015081734511;;
 Eaton NZM3-XDAV – Drehantrieb, abschliessbar, Baugrösse 3;EA.100753;Eaton;100753;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM3-XDAV;Relais, Schütze;;;;;;;;;;;4015081006533;;
 Eaton ZEB32-1,65/KK – Motorschutzrelais, Einzelaufstellung, Er;EA.136494;Eaton;136494;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB32-1,65/KK;Relais, Schütze;;;;;;;;;;;4015081332748;;
-Eaton DILM95(220V50HZ,240V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239479;Eaton;239479;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(220V50HZ,240V;Relais, Schütze;380 V;;;;;;;;;;4015082394790;;
+Eaton DILM95(220V50HZ,240V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239479;Eaton;239479;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(220V50HZ,240V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394790;;
 Eaton H-P5-250/315 – Klemmenabdeckung, verwendbar für 1-polig;EA.293978;Eaton;293978;;;1;stk;Schaltgerät / Relais / Schütz;;;H-P5-250/315;Relais, Schütze;;;;;;;;;;;4015082939786;;
 Eaton T0-2-8221/Z – Umschalter, 20 A, Zwischenbau, 2 Kontakt;EA.074450;Eaton;074450;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-8221/Z;Relais, Schütze;;20 A;;;;;;;;;4015080744504;;
 Eaton P1-32/XM – Hauptschalter, P1, 32 A, Zwischenbau, 3-;EA.172835;Eaton;172835;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/XM;Relais, Schütze;;32 A;;;;;;;;;4015081694181;;
@@ -4209,11 +4209,11 @@ Eaton P1-25/I2/SVB/N – Hauptschalter, P1, 25 A, Aufbau, 3-polig;EA.207298;Eato
 Eaton LS-11/RL-M12A – Positionsschalter, Schwenkhebel, Komplet;EA.178138;Eaton;178138;;;1;stk;Schaltgerät / Relais / Schütz;;;LS-11/RL-M12A;Relais, Schütze;;;;;;;;;;;4015081734610;;
 Eaton PKM0-0,4 – Kurzschlussschutzschalter, Iu 0,4 A, Irm;EA.072722;Eaton;072722;;;1;stk;Schaltgerät / Relais / Schütz;;;PKM0-0,4;Relais, Schütze;;0,4 A;;;;;;;;;4015080727224;;
 Eaton CI-PKZ0-GRM – Isolierstoffgehäuse, IP55_x, Drehgriff r;EA.260104;Eaton;260104;;;1;stk;Schaltgerät / Relais / Schütz;;;CI-PKZ0-GRM;Relais, Schütze;;;;;;;;;;;4015082601041;;
-Eaton DILM150(RAC440) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239589;Eaton;239589;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC440);Relais, Schütze;380 V;;;;;;;;;;4015082395896;;
+Eaton DILM150(RAC440) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239589;Eaton;239589;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC440);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395896;;
 Eaton DMV-630N/3 – Lasttrennschalter, DMV, 630 A, 3-polig,;EA.1814442;Eaton;1814442;;;1;stk;Schaltgerät / Relais / Schütz;;;DMV-630N/3;Relais, Schütze;;630 A;;;;;;;;;8711426211995;;
 Eaton DS7-34DSX016N0-D – Softstarter, 16 A, 200 - 480 V AC, 24 V;EA.134948;Eaton;134948;;;1;stk;Schaltgerät / Relais / Schütz;;;DS7-34DSX016N0-D;Relais, Schütze;480 V AC;16 A;;;;;;;;;4015081317639;;
 Eaton DS7-34DSX012N0-D – Softstarter, 12 A, 200 - 480 V AC, 24 V;EA.134947;Eaton;134947;;;1;stk;Schaltgerät / Relais / Schütz;;;DS7-34DSX012N0-D;Relais, Schütze;480 V AC;12 A;;;;;;;;;4015081317622;;
-Eaton DILA-40(48VDC) – Hilfsschütz, 48 V DC, 4 S, Schraubklemme;EA.276345;Eaton;276345;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(48VDC);Relais, Schütze;48 V DC;;;;;;;;;;4015082763459;;
+Eaton DILA-40(48VDC) – Hilfsschütz, 48 V DC, 4 S, Schraubklemme;EA.276345;Eaton;276345;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(48VDC);Relais, Schütze;48 V DC;;;;45;68;75;;;;4015082763459;;
 Eaton DILMS32-23(230V50HZ, – Sicherheitsschütz, 380 V 400 V: 15 kW, 2;EA.191745;Eaton;191745;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMS32-23(230V50HZ,;Relais, Schütze;380 V;;;;;;;;;;4015081922581;;15 kW
 Eaton DILM38-10(24V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.112378;Eaton;112378;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM38-10(24V50HZ);Relais, Schütze;380 V;;;;45;85;97;;;;4015081119363;;
 Eaton EZ/S-F-TM – Frontelement, für TM-Schalter, EZ-, schl;EA.046996;Eaton;046996;;;1;stk;Schaltgerät / Relais / Schütz;;;EZ/S-F-TM;Relais, Schütze;;;;;;;;;;;4015080469964;;
@@ -4261,7 +4261,7 @@ Eaton DILMS7-23(230V50HZ,2 – Sicherheitsschütz, 380 V 400 V: 3 kW, 2;EA.19174
 Eaton NZM4-XDGR – Drehgriff, rot-gelb, Baugrösse 4;EA.100774;Eaton;100774;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XDGR;Relais, Schütze;;;;;;;;;;;4015081006748;;
 Eaton M30C-FDL-X – Leuchtdrucktaste, RMQ-Titan, flach, tast;EA.182941;Eaton;182941;;;1;stk;Schaltgerät / Relais / Schütz;;;M30C-FDL-X;Relais, Schütze;;;;;;;;;;;4015081778683;;
 Eaton T3-5-8361/E – Umschalter, 32 A, Einbau, 5 Kontakteinhe;EA.083194;Eaton;083194;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-5-8361/E;Relais, Schütze;;32 A;;;;;;;;;4015080831945;;
-Eaton DILM95(400V50HZ,440V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239482;Eaton;239482;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(400V50HZ,440V;Relais, Schütze;380 V;;;;;;;;;;4015082394820;;
+Eaton DILM95(400V50HZ,440V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239482;Eaton;239482;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(400V50HZ,440V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394820;;
 Eaton M30C-FB – Blindverschluss, Frontring Metall;EA.187028;Eaton;187028;;;1;stk;Schaltgerät / Relais / Schütz;;;M30C-FB;Relais, Schütze;;;;;;;;;;;4015081820948;;
 Eaton DILM32-10(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277276;Eaton;277276;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-10(RDC130);Relais, Schütze;380 V;;;;45;85;97;;;;4015082772765;;
 Eaton T5B-4-8344/V/SVB – Hauptschalter, T5B, 63 A, Zwischenbau, 4;EA.092056;Eaton;092056;;;1;stk;Schaltgerät / Relais / Schütz;;;T5B-4-8344/V/SVB;Relais, Schütze;;63 A;;;;;;;;;4015080920564;;
@@ -4292,26 +4292,26 @@ Eaton NZM-XSTK – Steuerleitungsanschluss, Rahmenklemme;EA.266739;Eaton;266739;
 Eaton NZM3-XKC – Rahmenklemme, 3p, bis zu 630 A;EA.260042;Eaton;260042;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM3-XKC;Relais, Schütze;;630 A;;;;;;;;;4015082600426;;
 Eaton NZM3-XHB – Hauptschalterbausatz, Griff schwarz, Grö;EA.266628;Eaton;266628;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM3-XHB;Relais, Schütze;;;;;;;;;;;4015082666286;;
 Eaton NZM2-XHB – Hauptschalterbausatz, Griff schwarz, Grö;EA.266627;Eaton;266627;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2-XHB;Relais, Schütze;;;;;;;;;;;4015082666279;;
-Eaton DILM95-22(RDC24) – Leistungsschütz, 380 V 400 V 45 kW, 2 S,;EA.239541;Eaton;239541;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95-22(RDC24);Relais, Schütze;380 V;;;;;;;;;;4015082395414;;45 kW
-Eaton DILM95-22(230V50HZ,2 – Leistungsschütz, 380 V 400 V 45 kW, 2 S,;EA.239527;Eaton;239527;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95-22(230V50HZ,2;Relais, Schütze;380 V;;;;;;;;;;4015082395278;;45 kW
-Eaton DILM95(RDC24) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239510;Eaton;239510;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(RDC24);Relais, Schütze;380 V;;;;;;;;;;4015082395100;;
-Eaton DILM95(230V50HZ,240V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239480;Eaton;239480;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(230V50HZ,240V;Relais, Schütze;380 V;;;;;;;;;;4015082394806;;
-Eaton DILM80-22(RDC24) – Leistungsschütz, 380 V 400 V 37 kW, 2 S,;EA.239463;Eaton;239463;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80-22(RDC24);Relais, Schütze;380 V;;;;;;;;;;4015082394639;;37 kW
-Eaton DILM80-22(230V50HZ,2 – Leistungsschütz, 380 V 400 V 37 kW, 2 S,;EA.239449;Eaton;239449;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80-22(230V50HZ,2;Relais, Schütze;380 V;;;;;;;;;;4015082394493;;37 kW
-Eaton DILM80(RDC24) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239416;Eaton;239416;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(RDC24);Relais, Schütze;380 V;;;;;;;;;;4015082394165;;
-Eaton DILM80(230V50HZ,240V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239402;Eaton;239402;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(230V50HZ,240V;Relais, Schütze;380 V;;;;;;;;;;4015082394028;;
+Eaton DILM95-22(RDC24) – Leistungsschütz, 380 V 400 V 45 kW, 2 S,;EA.239541;Eaton;239541;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95-22(RDC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395414;;45 kW
+Eaton DILM95-22(230V50HZ,2 – Leistungsschütz, 380 V 400 V 45 kW, 2 S,;EA.239527;Eaton;239527;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95-22(230V50HZ,2;Relais, Schütze;380 V;;;;90;170;160;;;;4015082395278;;45 kW
+Eaton DILM95(RDC24) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239510;Eaton;239510;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(RDC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395100;;
+Eaton DILM95(230V50HZ,240V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239480;Eaton;239480;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(230V50HZ,240V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394806;;
+Eaton DILM80-22(RDC24) – Leistungsschütz, 380 V 400 V 37 kW, 2 S,;EA.239463;Eaton;239463;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80-22(RDC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394639;;37 kW
+Eaton DILM80-22(230V50HZ,2 – Leistungsschütz, 380 V 400 V 37 kW, 2 S,;EA.239449;Eaton;239449;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80-22(230V50HZ,2;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394493;;37 kW
+Eaton DILM80(RDC24) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239416;Eaton;239416;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(RDC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394165;;
+Eaton DILM80(230V50HZ,240V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239402;Eaton;239402;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(230V50HZ,240V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394028;;
 Eaton DILM32-XSL – Verdrahtungssatz, Hauptstromverdrahtung;EA.283131;Eaton;283131;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-XSL;Relais, Schütze;;;;;45;85;97;;;;4015082831318;;
 Eaton DILM32-XRL – Wendeverdrahtungssatz DILM17 bis DILM38;EA.283109;Eaton;283109;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-XRL;Relais, Schütze;;;;;45;85;97;;;;4015082831097;;
-Eaton DILM150-22(RDC24) – Leistungsschütz, 380 V 400 V 75 kW, 2 S,;EA.239601;Eaton;239601;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-22(RDC24);Relais, Schütze;380 V;;;;;;;;;;4015082396015;;75 kW
-Eaton DILM150-22(RAC240) – Leistungsschütz, 380 V 400 V 75 kW, 2 S,;EA.239598;Eaton;239598;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-22(RAC240);Relais, Schütze;380 V;;;;;;;;;;4015082395988;;75 kW
-Eaton DILM150(RDC24) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239591;Eaton;239591;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RDC24);Relais, Schütze;380 V;;;;;;;;;;4015082395919;;
-Eaton DILM150(RAC240) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239588;Eaton;239588;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC240);Relais, Schütze;380 V;;;;;;;;;;4015082395889;;
+Eaton DILM150-22(RDC24) – Leistungsschütz, 380 V 400 V 75 kW, 2 S,;EA.239601;Eaton;239601;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-22(RDC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015082396015;;75 kW
+Eaton DILM150-22(RAC240) – Leistungsschütz, 380 V 400 V 75 kW, 2 S,;EA.239598;Eaton;239598;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-22(RAC240);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395988;;75 kW
+Eaton DILM150(RDC24) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239591;Eaton;239591;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RDC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395919;;
+Eaton DILM150(RAC240) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239588;Eaton;239588;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC240);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395889;;
 Eaton DILM12-XSL – Verdrahtungssatz, Dreipunkt-Stern für DI;EA.283130;Eaton;283130;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-XSL;Relais, Schütze;;;;;45;68;75;;;;4015082831301;;
 Eaton DILM12-XRL – Wendeverdrahtungssatz DILM7 bis DILM15;EA.283108;Eaton;283108;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-XRL;Relais, Schütze;;;;;45;68;75;;;;4015082831080;;
-Eaton DILM115-22(RDC24) – Leistungsschütz, 380 V 400 V 55 kW, 2 S,;EA.239581;Eaton;239581;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115-22(RDC24);Relais, Schütze;380 V;;;;;;;;;;4015082395810;;55 kW
-Eaton DILM115-22(RAC240) – Leistungsschütz, 380 V 400 V 55 kW, 2 S,;EA.239578;Eaton;239578;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115-22(RAC240);Relais, Schütze;380 V;;;;;;;;;;4015082395780;;55 kW
-Eaton DILM115(RDC24) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239555;Eaton;239555;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RDC24);Relais, Schütze;380 V;;;;;;;;;;4015082395551;;
-Eaton DILM115(RAC240) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239548;Eaton;239548;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC240);Relais, Schütze;380 V;;;;;;;;;;4015082395483;;
+Eaton DILM115-22(RDC24) – Leistungsschütz, 380 V 400 V 55 kW, 2 S,;EA.239581;Eaton;239581;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115-22(RDC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395810;;55 kW
+Eaton DILM115-22(RAC240) – Leistungsschütz, 380 V 400 V 55 kW, 2 S,;EA.239578;Eaton;239578;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115-22(RAC240);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395780;;55 kW
+Eaton DILM115(RDC24) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239555;Eaton;239555;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RDC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395551;;
+Eaton DILM115(RAC240) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239548;Eaton;239548;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC240);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395483;;
 Eaton ZB150-35 – Motorschutzrelais, ZB150, Ir= 25 - 35 A,;EA.278461;Eaton;278461;;;1;stk;Schaltgerät / Relais / Schütz;;;ZB150-35;Relais, Schütze;;35 A;;;;;;;;;4015082784614;;
 Eaton ZB150-50 – Motorschutzrelais, ZB150, Ir= 35 - 50 A,;EA.278462;Eaton;278462;;;1;stk;Schaltgerät / Relais / Schütz;;;ZB150-50;Relais, Schütze;;50 A;;;;;;;;;4015082784621;;
 Eaton ZB150-70 – Motorschutzrelais, ZB150, Ir= 50 - 70 A,;EA.278463;Eaton;278463;;;1;stk;Schaltgerät / Relais / Schütz;;;ZB150-70;Relais, Schütze;;70 A;;;;;;;;;4015082784638;;
@@ -4325,8 +4325,8 @@ Eaton DILM65-XS1 – Sternpunktbrücke, Verwendbar für DILM40;EA.281192;Eaton;2
 Eaton T0-2-15121/I1 – Hilfsphasenschalter, 20 A, Aufbau, 2 Kon;EA.218964;Eaton;218964;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-2-15121/I1;Relais, Schütze;;20 A;;;;;;;;;4015082189648;;
 Eaton NZM2-250-XKC – Rahmenklemme, 3p, bis zu 300 A;EA.262244;Eaton;262244;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2-250-XKC;Relais, Schütze;;300 A;;;;;;;;;4015082622442;;
 Eaton NZM2-160-XKC – Rahmenklemme, 3p, bis zu 160 A;EA.262240;Eaton;262240;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2-160-XKC;Relais, Schütze;;160 A;;;;;;;;;4015082622404;;
-Eaton DILM95(230V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239488;Eaton;239488;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(230V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394882;;
-Eaton DILM80(230V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239410;Eaton;239410;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(230V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394103;;
+Eaton DILM95(230V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239488;Eaton;239488;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(230V50/60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394882;;
+Eaton DILM80(230V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239410;Eaton;239410;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(230V50/60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394103;;
 Eaton NZM1-XHB – Hauptschalterbausatz, Griff schwarz, Grö;EA.266626;Eaton;266626;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XHB;Relais, Schütze;;;;;;;;;;;4015082666262;;
 Eaton NZM3-XHBR – Hauptschalterbausatz, Griff rot, Größe 3;EA.266634;Eaton;266634;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM3-XHBR;Relais, Schütze;;;;;;;;;;;4015082666347;;
 Eaton NZM4-XHBR – Hauptschalterbausatz, rot;EA.271842;Eaton;271842;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-XHBR;Relais, Schütze;;;;;;;;;;;4015082718428;;
@@ -4426,7 +4426,7 @@ Eaton T5B-3-123/Z – Wendeschalter, 63 A, Rückseitenmontage,;EA.092847;Eaton;0
 Eaton T5-3-8401/I5 – Wendeschalter, T5, 100 A, Aufbau, 3 Baue;EA.207268;Eaton;207268;;;1;stk;Schaltgerät / Relais / Schütz;;;T5-3-8401/I5;Relais, Schütze;;100 A;;;;;;;;;4015082072681;;
 Eaton T0-5-15248/EZ – Stufenschalter, 20 A, Zentraleinbau, 5 B;EA.014211;Eaton;014211;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-5-15248/EZ;Relais, Schütze;;20 A;;;;;;;;;4015080142119;;
 Eaton N3-4-400 – Trennschalter 4p 400 A BG3;EA.266023;Eaton;266023;;;1;stk;Schaltgerät / Relais / Schütz;;;N3-4-400;Relais, Schütze;;400 A;;;;;;;;;4015082660239;;
-Eaton DILM170(RAC240) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107013;Eaton;107013;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC240);Relais, Schütze;380 V;;;;;;;;;;4015081067817;;
+Eaton DILM170(RAC240) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107013;Eaton;107013;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RAC240);Relais, Schütze;380 V;;;;90;170;160;;;;4015081067817;;
 Eaton DILK25-11(230V50HZ,2 – Kondensatorschütz, mit Vorwiderständen,;EA.294032;Eaton;294032;;;1;stk;Schaltgerät / Relais / Schütz;;;DILK25-11(230V50HZ,2;Relais, Schütze;;;;;;;;;;;4015082940324;;
 Eaton DILM15-22(24VDC) – Leistungsschütz, 380 V 400 V 7,5 kW, 2 S;EA.106370;Eaton;106370;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-22(24VDC);Relais, Schütze;380 V;;;;45;68;75;;;;4015081061402;;7,5 kW
 Eaton NZM1-XS-L – Hauptschalterbausatz, links, Rahmengröße;EA.266641;Eaton;266641;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XS-L;Relais, Schütze;;;;;;;;;;;4015082666415;;
@@ -4508,11 +4508,11 @@ Eaton CI-PKZ0-GVM – Isolierstoffgehäuse, IP55_x, Drehgriff s;EA.263526;Eaton;
 Eaton CI/E-PKZ01-XG – Bedienmembran, für Erweiterungs-/Einbaug;EA.289936;Eaton;289936;;;1;stk;Schaltgerät / Relais / Schütz;;;CI/E-PKZ01-XG;Relais, Schütze;;;;;;;;;;;4015082899363;;
 Eaton CI/E-PKZ01-XPVT – Not-Aus-Schalter, Dreh-Entriegelung, für;EA.289937;Eaton;289937;;;1;stk;Schaltgerät / Relais / Schütz;;;CI/E-PKZ01-XPVT;Relais, Schütze;;;;;;;;;;;4015082899370;;
 Eaton CMD(220-240VAC) – Schützüberwachungsrelais, 220-240VAC;EA.106172;Eaton;106172;;;1;stk;Schaltgerät / Relais / Schütz;;;CMD(220-240VAC);Relais, Schütze;240VAC;;;;;;;;;;4015081059423;;
-Eaton DILA-22(380V50HZ,440 – Hilfsschütz, 380 V 50 Hz, 440 V 60 Hz, 2;EA.276400;Eaton;276400;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(380V50HZ,440;Relais, Schütze;380 V;;;;;;;;;;4015082764005;;
-Eaton DILA-22(400V50HZ,440 – Hilfsschütz, 400 V 50 Hz, 440 V 60 Hz, 2;EA.276401;Eaton;276401;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(400V50HZ,440;Relais, Schütze;400 V;;;;;;;;;;4015082764012;;
-Eaton DILA-22(60VDC) – Hilfsschütz, 60 V DC, 2 S, 2 Ö, Schraubk;EA.276416;Eaton;276416;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(60VDC);Relais, Schütze;60 V DC;;;;;;;;;;4015082764166;;
-Eaton DILA-40(110VDC) – Hilfsschütz, 110 V DC, 4 S, Schraubklemm;EA.276347;Eaton;276347;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(110VDC);Relais, Schütze;110 V DC;;;;;;;;;;4015082763473;;
-Eaton DILA-40(42V50/60HZ) – Hilfsschütz, 42 V 50/60 Hz, 4 S, Schraub;EA.276334;Eaton;276334;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(42V50/60HZ);Relais, Schütze;42 V;;;;;;;;;;4015082763343;;
+Eaton DILA-22(380V50HZ,440 – Hilfsschütz, 380 V 50 Hz, 440 V 60 Hz, 2;EA.276400;Eaton;276400;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(380V50HZ,440;Relais, Schütze;380 V;;;;45;68;75;;;;4015082764005;;
+Eaton DILA-22(400V50HZ,440 – Hilfsschütz, 400 V 50 Hz, 440 V 60 Hz, 2;EA.276401;Eaton;276401;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(400V50HZ,440;Relais, Schütze;400 V;;;;45;68;75;;;;4015082764012;;
+Eaton DILA-22(60VDC) – Hilfsschütz, 60 V DC, 2 S, 2 Ö, Schraubk;EA.276416;Eaton;276416;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(60VDC);Relais, Schütze;60 V DC;;;;45;68;75;;;;4015082764166;;
+Eaton DILA-40(110VDC) – Hilfsschütz, 110 V DC, 4 S, Schraubklemm;EA.276347;Eaton;276347;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(110VDC);Relais, Schütze;110 V DC;;;;45;68;75;;;;4015082763473;;
+Eaton DILA-40(42V50/60HZ) – Hilfsschütz, 42 V 50/60 Hz, 4 S, Schraub;EA.276334;Eaton;276334;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(42V50/60HZ);Relais, Schütze;42 V;;;;45;68;75;;;;4015082763343;;
 Eaton DILA-XHI01-S – Hilfsschalterbaustein, 1-polig, Ith= 16;EA.115949;Eaton;115949;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-XHI01-S;Relais, Schütze;;;;;;;;;;;4015081156894;;
 Eaton DILA-XHI10-S – Hilfsschalterbaustein, 1-polig, Ith= 16;EA.115948;Eaton;115948;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-XHI10-S;Relais, Schütze;;;;;;;;;;;4015081156887;;
 Eaton DILEEM-01-C(230V50HZ – Leistungsschütz, 230 V 50 Hz, 240 V 60 H;EA.230135;Eaton;230135;;;1;stk;Schaltgerät / Relais / Schütz;;;DILEEM-01-C(230V50HZ;Relais, Schütze;230 V;;;;45;58;52;;;;4015082301354;;
@@ -4537,8 +4537,8 @@ Eaton DILM15-10(110V50HZ,1 – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.2900
 Eaton DILM15-10(24V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290045;Eaton;290045;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-10(24V50HZ);Relais, Schütze;380 V;;;;45;68;75;;;;4015082900458;;
 Eaton DILM15-10(400V50HZ,4 – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.290060;Eaton;290060;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-10(400V50HZ,4;Relais, Schütze;380 V;;;;45;68;75;;;;4015082900601;;
 Eaton DILM15-22(230V50HZ,2 – Leistungsschütz, 380 V 400 V 7,5 kW, 2 S;EA.106363;Eaton;106363;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-22(230V50HZ,2;Relais, Schütze;380 V;;;;45;68;75;;;;4015081061334;;7,5 kW
-Eaton DILM150(RAC24) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239585;Eaton;239585;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC24);Relais, Schütze;380 V;;;;;;;;;;4015082395858;;
-Eaton DILM150(RAC48) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239586;Eaton;239586;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC48);Relais, Schütze;380 V;;;;;;;;;;4015082395865;;
+Eaton DILM150(RAC24) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239585;Eaton;239585;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395858;;
+Eaton DILM150(RAC48) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239586;Eaton;239586;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC48);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395865;;
 Eaton DILM150-XCT – Schaltstücke, für DILM150;EA.100423;Eaton;100423;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-XCT;Relais, Schütze;;;;;;;;;;;4015081004003;;
 Eaton DILM150-XHI02 – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.277947;Eaton;277947;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-XHI02;Relais, Schütze;;;;;;;;;;;4015082779474;;
 Eaton DILM150-XHI20 – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.277945;Eaton;277945;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150-XHI20;Relais, Schütze;;;;;;;;;;;4015082779450;;
@@ -4588,11 +4588,11 @@ Eaton DILM7-10(24V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.27655
 Eaton DILM7-10(24V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276537;Eaton;276537;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-10(24V50HZ);Relais, Schütze;380 V;;;;45;68;75;;;;4015082765378;;
 Eaton DILM7-10(400V50HZ,44 – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.276552;Eaton;276552;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-10(400V50HZ,44;Relais, Schütze;380 V;;;;45;68;75;;;;4015082765521;;
 Eaton DILM7-22(230V50HZ,24 – Leistungsschütz, 380 V 400 V 3 kW, 2 S,;EA.106360;Eaton;106360;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-22(230V50HZ,24;Relais, Schütze;380 V;;;;45;68;75;;;;4015081061303;;3 kW
-Eaton DILM80(42V50HZ,48V60 – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239394;Eaton;239394;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(42V50HZ,48V60;Relais, Schütze;380 V;;;;;;;;;;4015082393946;;
-Eaton DILM80(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239419;Eaton;239419;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(RDC240);Relais, Schütze;380 V;;;;;;;;;;4015082394196;;
+Eaton DILM80(42V50HZ,48V60 – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239394;Eaton;239394;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(42V50HZ,48V60;Relais, Schütze;380 V;;;;90;170;160;;;;4015082393946;;
+Eaton DILM80(RDC240) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239419;Eaton;239419;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(RDC240);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394196;;
 Eaton DILM9-10(190V50HZ,22 – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.276688;Eaton;276688;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-10(190V50HZ,22;Relais, Schütze;380 V;;;;45;68;75;;;;4015082766887;;
-Eaton DILM95(110V50HZ,120V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239477;Eaton;239477;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(110V50HZ,120V;Relais, Schütze;380 V;;;;;;;;;;4015082394776;;
-Eaton DILM95(24V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239484;Eaton;239484;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(24V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394844;;
+Eaton DILM95(110V50HZ,120V – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239477;Eaton;239477;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(110V50HZ,120V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082394776;;
+Eaton DILM95(24V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239484;Eaton;239484;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(24V50/60HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394844;;
 Eaton DILM95-XSPR48 – RC-Schutzbeschaltung, 24 - 48 AC V, verw;EA.281205;Eaton;281205;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95-XSPR48;Relais, Schütze;;;;;;;;;;;4015082812058;;
 Eaton DILM95-XSPR500 – RC-Schutzbeschaltung, 240 - 500 AC V, ve;EA.281207;Eaton;281207;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95-XSPR500;Relais, Schütze;;;;;;;;;;;4015082812072;;
 Eaton DILM95-XSPV48 – Varistorschutzbeschaltung, 24 - 48 AC V,;EA.281216;Eaton;281216;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95-XSPV48;Relais, Schütze;;;;;;;;;;;4015082812164;;
@@ -4984,7 +4984,7 @@ Eaton T0-3-15683/E – EIN-AUS-Schalter, T0, 20 A, Einbau, 3 Ba;EA.016619;Eaton;
 Eaton T3-2-SOND*/I2/SVB – Sonderschalter, T3, 32 A, Aufbau, 2 Baue;EA.207496;Eaton;207496;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-2-SOND*/I2/SVB;Relais, Schütze;;32 A;;;;;;;;;;;
 Eaton T3-4-8294/EZ – Umschalter, 32 A, Zentraleinbau, 4 Konta;EA.001014;Eaton;001014;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-4-8294/EZ;Relais, Schütze;;32 A;;;;;;;;;4015080010142;;
 Eaton N3-4-320-S1-DC – Trennschalter 4p 320 A 1000 V DC;EA.127734;Eaton;127734;;;1;stk;Schaltgerät / Relais / Schütz;;;N3-4-320-S1-DC;Relais, Schütze;1000 V DC;320 A;;;;;;;;;4015081251445;;
-Eaton DILM170(RDC24) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107016;Eaton;107016;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RDC24);Relais, Schütze;380 V;;;;;;;;;;4015081067848;;
+Eaton DILM170(RDC24) – Leistungsschütz, 3-polig, 380 V 400 V 90;EA.107016;Eaton;107016;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM170(RDC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015081067848;;
 Eaton ZB150-175 – Motorschutzrelais, ZB150, Ir= 145 - 175;EA.107316;Eaton;107316;;;1;stk;Schaltgerät / Relais / Schütz;;;ZB150-175;Relais, Schütze;;;;;;;;;;;4015081070794;;
 Eaton DILEM-10(48V50HZ) – Leistungsschütz, 48 V 50 Hz, 3-polig, 38;EA.010020;Eaton;010020;;;1;stk;Schaltgerät / Relais / Schütz;;;DILEM-10(48V50HZ);Relais, Schütze;48 V;;;;45;58;52;;;;4015080100201;;
 Eaton MSC-D-25-M25(24VDC)/ – Direktstarter, 380 V 400 V 415 V: 11 kW,;EA.102979;Eaton;102979;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-25-M25(24VDC)/;Relais, Schütze;380 V;;;;;;;;;;4015081028184;;11 kW
@@ -5002,7 +5002,7 @@ Eaton P3-100/I5/HI11 – EIN-AUS-Schalter, P3, 100 A, Aufbau, 3-p;EA.207384;Eato
 Eaton B3.0/3-PKZ4 – Drehstromschienenblock, Schutzschalter:;EA.220221;Eaton;220221;;;1;stk;Schaltgerät / Relais / Schütz;;;B3.0/3-PKZ4;Relais, Schütze;;;;;;;;;;;4015082202217;;
 Eaton B3.0/4-PKZ4 – Drehstromschienenblock, Schutzschalter:;EA.220222;Eaton;220222;;;1;stk;Schaltgerät / Relais / Schütz;;;B3.0/4-PKZ4;Relais, Schütze;;;;;;;;;;;4015082202224;;
 Eaton P3-30/EA/SVB-SW-MCS – Hauptschalter, P3, 30 A, Einbau, 3-polig;EA.237893;Eaton;237893;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-30/EA/SVB-SW-MCS;Relais, Schütze;;30 A;;;;;;;;;4015082378936;;
-Eaton DILM80(110V50HZ,120V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239399;Eaton;239399;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(110V50HZ,120V;Relais, Schütze;380 V;;;;;;;;;;4015082393991;;
+Eaton DILM80(110V50HZ,120V – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239399;Eaton;239399;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(110V50HZ,120V;Relais, Schütze;380 V;;;;90;170;160;;;;4015082393991;;
 Eaton NZM1-XUHIV110-130AC – Unterspannungsauslöser, 110-130 V AC, +;EA.259537;Eaton;259537;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XUHIV110-130AC;Relais, Schütze;130 V AC;;;;;;;;;;4015082595371;;
 Eaton NZM2/3-XUHIV110-130A – Unterspannungsauslöser, 110-130 V AC, +;EA.259589;Eaton;259589;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XUHIV110-130A;Relais, Schütze;130 V AC;;;;;;;;;;4015082595890;;
 Eaton CI-K2-PKZ0-NA-G – Isolierstoffgehäuse, HxBxT=160x100x 130m;EA.262680;Eaton;262680;;;1;stk;Schaltgerät / Relais / Schütz;;;CI-K2-PKZ0-NA-G;Relais, Schütze;;;;;;;;;;;4015082626808;;
@@ -5034,7 +5034,7 @@ Eaton NZM2-XSRM-R – Hauptschalterbausatz, auf der rechten Se;EA.266674;Eaton;2
 Eaton NZM2-XTVD-NA – Türkupplungsdrehgriff, schwarz, abschlie;EA.271446;Eaton;271446;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2-XTVD-NA;Relais, Schütze;;;;;;;;;;;4015082714468;;
 Eaton T0-1-15321/I1 – Ein-Schalter, 20 A, Aufbau, 1 Kontaktein;EA.207064;Eaton;207064;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-1-15321/I1;Relais, Schütze;;20 A;;;;;;;;;4015082070649;;
 Eaton DS7-342SX009N0-N – Softstarter, 9 A, 200 - 480 V AC, Us= 11;EA.134928;Eaton;134928;;;1;stk;Schaltgerät / Relais / Schütz;;;DS7-342SX009N0-N;Relais, Schütze;480 V AC;9 A;;;;;;;;;4015081317431;;
-Eaton DILA-22(220VDC) – Hilfsschütz, 220 V DC, 2 S, 2 Ö, Schraub;EA.276418;Eaton;276418;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(220VDC);Relais, Schütze;220 V DC;;;;;;;;;;4015082764180;;
+Eaton DILA-22(220VDC) – Hilfsschütz, 220 V DC, 2 S, 2 Ö, Schraub;EA.276418;Eaton;276418;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(220VDC);Relais, Schütze;220 V DC;;;;45;68;75;;;;4015082764180;;
 Eaton P5-160/V/SVB/N – Hauptschalter, P5, 160 A, Zwischenbau, 3;EA.280930;Eaton;280930;;;1;stk;Schaltgerät / Relais / Schütz;;;P5-160/V/SVB/N;Relais, Schütze;;160 A;;;;;;;;;4015082809300;;
 Eaton NZM3-XTVDV-60 – Türkupplungsdrehgriff, schwarz, abschlie;EA.271510;Eaton;271510;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM3-XTVDV-60;Relais, Schütze;;;;;;;;;;;4015082715106;;
 Eaton NZM2/3-XUHIV480-525A – Unterspannungsauslöser, 480-525 V AC, +;EA.259598;Eaton;259598;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XUHIV480-525A;Relais, Schütze;525 V AC;;;;;;;;;;4015082595982;;
@@ -5145,9 +5145,9 @@ Eaton NZM3-XBR – Isolierhülle, für NZM3;EA.284645;Eaton;284645;;;1;stk;Schal
 Eaton P3-100/IVS/HI11 – EIN-AUS-Schalter, P3, 100 A, Verteilerei;EA.091085;Eaton;091085;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/IVS/HI11;Relais, Schütze;;100 A;;;;;;;;;4015080910855;;
 Eaton N3-400-BT – Trennschalter 3p 400 A Anschlussklemmen;EA.110316;Eaton;110316;;;1;stk;Schaltgerät / Relais / Schütz;;;N3-400-BT;Relais, Schütze;;400 A;;;;;;;;;4015081098644;;
 Eaton NZM3-XTVDV-0 – Türkupplungsdrehgriff, schwarz, Griff +;EA.279398;Eaton;279398;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM3-XTVDV-0;Relais, Schütze;;;;;;;;;;;4015082793982;;
-Eaton DILM80(24V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.235904;Eaton;235904;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(24V50HZ);Relais, Schütze;380 V;;;;;;;;;;4015082359041;;
-Eaton DILM115(RAC24) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239545;Eaton;239545;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC24);Relais, Schütze;380 V;;;;;;;;;;4015082395452;;
-Eaton DILM95(24V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239467;Eaton;239467;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(24V50HZ);Relais, Schütze;380 V;;;;;;;;;;4015082394677;;
+Eaton DILM80(24V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.235904;Eaton;235904;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(24V50HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082359041;;
+Eaton DILM115(RAC24) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239545;Eaton;239545;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RAC24);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395452;;
+Eaton DILM95(24V50HZ) – Leistungsschütz, 3-polig, 380 V 400 V 45;EA.239467;Eaton;239467;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM95(24V50HZ);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394677;;
 Eaton ZEB32-20 – Motorschutzrelais, Direktmontage, Erdsch;EA.136488;Eaton;136488;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB32-20;Relais, Schütze;;;;;;;;;;;4015081332687;;
 Eaton ZEB-XSC – Abdeckung, für ZEB;EA.136514;Eaton;136514;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB-XSC;Relais, Schütze;;;;;;;;;;;4015081332946;;
 Eaton P5-125/EA/SVB/HI10 – Hauptschalter, P5, 125 A, Einbau, 3-poli;EA.280899;Eaton;280899;;;1;stk;Schaltgerät / Relais / Schütz;;;P5-125/EA/SVB/HI10;Relais, Schütze;;125 A;;;;;;;;;4015082808990;;
@@ -5181,7 +5181,7 @@ Eaton MSC-D-16-M15(230V50H – Direktstarter, 380 V 400 V 415 V: 7,5 kW;EA.10041
 Eaton PKZM0-XM12DM – Verbinderbaustein, mechanisch, für DILM7;EA.112118;Eaton;112118;;;1;stk;Schaltgerät / Relais / Schütz;;;PKZM0-XM12DM;Relais, Schütze;;;;;;;;;;;4015081116782;;
 Eaton NZM3-XAP10 – Montage-Adapterplatte, NZM3/NZM10;EA.119382;Eaton;119382;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM3-XAP10;Relais, Schütze;;;;;;;;;;;4015081175086;;
 Eaton NZM3-4-XKA1 – Tunnelklemme, 4p, 1 Seite, max. 185 mm2,;EA.271460;Eaton;271460;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM3-4-XKA1;Relais, Schütze;;;;;;;;;;;4015082714604;;
-Eaton DILM150(RAC120) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239587;Eaton;239587;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC120);Relais, Schütze;380 V;;;;;;;;;;4015082395872;;
+Eaton DILM150(RAC120) – Leistungsschütz, 3-polig, 380 V 400 V 75;EA.239587;Eaton;239587;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM150(RAC120);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395872;;
 Eaton C22-D-W-K10-P3 – Drucktaster, flach, tastend, 1 S, weiß,;EA.181635;Eaton;181635;;;1;stk;Schaltgerät / Relais / Schütz;;;C22-D-W-K10-P3;Relais, Schütze;;;;;;;;;;;4015081765027;;
 Eaton NZM1-XDA – Drehantrieb, Standard;EA.100721;Eaton;100721;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM1-XDA;Relais, Schütze;;;;;;;;;;;4015081006212;;
 Eaton CI-K2X-100-M-NA – Isolierstoffgehäuse, H x B x T = 160 x 1;EA.231228;Eaton;231228;;;1;stk;Schaltgerät / Relais / Schütz;;;CI-K2X-100-M-NA;Relais, Schütze;;;;;;;160;;;;4015082312282;;
@@ -5314,8 +5314,8 @@ Eaton PL-PKZ0 – Plombiervorrichtung;EA.203599;Eaton;203599;;;1;stk;Schaltgerä
 Eaton T0-4-15682/SE2/SVB – Hauptschalter, T0, 20 A, Aufbau, 4 Bauei;EA.197447;Eaton;197447;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-4-15682/SE2/SVB;Relais, Schütze;;20 A;;;;;;;;;4015080895848;;
 Eaton T5B-8-8364/E – Umschalter, 63 A, Einbau, 8 Kontakteinhe;EA.091214;Eaton;091214;;;1;stk;Schaltgerät / Relais / Schütz;;;T5B-8-8364/E;Relais, Schütze;;63 A;;;;;;;;;4015080912149;;
 Eaton T0-6-15252/E – Stufenschalter, 20 A, Einbau, 6 Baueinhe;EA.015419;Eaton;015419;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-6-15252/E;Relais, Schütze;;20 A;;;;;;;;;4015080154198;;
-Eaton DILM115(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239567;Eaton;239567;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RDC130);Relais, Schütze;380 V;;;;;;;;;;4015082395674;;
-Eaton DILM80(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239418;Eaton;239418;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(RDC130);Relais, Schütze;380 V;;;;;;;;;;4015082394189;;
+Eaton DILM115(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239567;Eaton;239567;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM115(RDC130);Relais, Schütze;380 V;;;;90;170;160;;;;4015082395674;;
+Eaton DILM80(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 37;EA.239418;Eaton;239418;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM80(RDC130);Relais, Schütze;380 V;;;;90;170;160;;;;4015082394189;;
 Eaton DILM50(RDC130) – Leistungsschütz, 3-polig, 380 V 400 V 22;EA.277846;Eaton;277846;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM50(RDC130);Relais, Schütze;380 V;;;;;;;;;;4015082778460;;
 Eaton DMM-160/3/SE4/P-R – Lasttrennschalter, DMM, 160 A, 3-polig,;EA.197329;Eaton;197329;;;1;stk;Schaltgerät / Relais / Schütz;;;DMM-160/3/SE4/P-R;Relais, Schütze;;160 A;;;;;;;;;4015080897019;;
 Eaton MSC-DE-12-M12(24VDC) – Direktstarter, 380 V 400 V 415 V: 5,5 kW;EA.121744;Eaton;121744;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-DE-12-M12(24VDC);Relais, Schütze;380 V;;;;;;;;;;4015081195541;;5,5 kW
@@ -5348,7 +5348,7 @@ Eaton A-PKZ0(240V50HZ)-PI – Arbeitsstromauslöser PKZ0(4), PKE, AC, 2;EA.19934
 Eaton A-PKZ0(120V60HZ)-PI – Arbeitsstromauslöser PKZ0(4), PKE, AC, 1;EA.199338;Eaton;199338;;;1;stk;Schaltgerät / Relais / Schütz;;;A-PKZ0(120V60HZ)-PI;Relais, Schütze;;;;;;;;;;;4015081974221;;
 Eaton MSC-R-2,5-M7(230V50H – Wendestarter, 380 V 400 V 415 V: 0,75 kW;EA.199588;Eaton;199588;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-2,5-M7(230V50H;Relais, Schütze;380 V;;;;90;180;95;;;;4015081982899;;0,75 kW
 Eaton PKZM0-XDM32M-PI – Verdrahtungsset, Für Direktstarter, Push;EA.199462;Eaton;199462;;;1;stk;Schaltgerät / Relais / Schütz;;;PKZM0-XDM32M-PI;Relais, Schütze;;;;;;;;;;;4015081978687;;
-Eaton DILA-31(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 3 S, 1 Ö, P;EA.199638;Eaton;199638;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(230V50/60HZ);Relais, Schütze;230 V;;;;;;;;;;4015081983391;;
+Eaton DILA-31(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 3 S, 1 Ö, P;EA.199638;Eaton;199638;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(230V50/60HZ);Relais, Schütze;230 V;;;;45;68;75;;;;4015081983391;;
 Eaton DILM14-11(230V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 6,;EA.199664;Eaton;199664;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM14-11(230V50/60H;Relais, Schütze;380 V;;;;;;;;;;4015081983650;;
 Eaton DILM15-10(220V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.199655;Eaton;199655;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-10(220V50/60H;Relais, Schütze;380 V;;;;45;68;75;;;;4015081983568;;
 Eaton DILM12-01(24VDC)-PI – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.199248;Eaton;199248;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-01(24VDC)-PI;Relais, Schütze;380 V;;;;45;68;75;;;;4015081973323;;
@@ -5356,23 +5356,23 @@ Eaton DILM32-11(RDC24)-PI – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.19929
 Eaton DILM7-01(230V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.199644;Eaton;199644;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(230V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015081983452;;
 Eaton PKZM0-0,63-T-PI – Transformatorschutzschalter, 0,4 - 0,63;EA.199166;Eaton;199166;;;1;stk;Schaltgerät / Relais / Schütz;;;PKZM0-0,63-T-PI;Relais, Schütze;;;;;;;;;;;4015081972500;;
 Eaton DILM9-10(24V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.199231;Eaton;199231;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-10(24V50/60HZ);Relais, Schütze;380 V;;;;45;68;75;;;;4015081973156;;
-Eaton DILA-22(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 2 S;EA.199217;Eaton;199217;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(42V50HZ,48V6;Relais, Schütze;42 V;;;;;;;;;;4015081973019;;
+Eaton DILA-22(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 2 S;EA.199217;Eaton;199217;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(42V50HZ,48V6;Relais, Schütze;42 V;;;;45;68;75;;;;4015081973019;;
 Eaton DILM12-01(24V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.199246;Eaton;199246;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-01(24V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015081973309;;
 Eaton DILM25-11(42V50HZ,48 – Leistungsschütz, 3-polig, 380 V 400 V 11;EA.199287;Eaton;199287;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM25-11(42V50HZ,48;Relais, Schütze;380 V;;;;45;85;97;;;;4015081973712;;
 Eaton DILM15-01(24V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.199256;Eaton;199256;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-01(24V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015081973408;;
 Eaton DILM12-01(230V50HZ,2 – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.199244;Eaton;199244;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-01(230V50HZ,2;Relais, Schütze;380 V;;;;45;68;75;;;;4015081973286;;
-Eaton DILA-22(24V50/60HZ)- – Hilfsschütz, 24 V 50/60 Hz, 2 S, 2 Ö, Pu;EA.199216;Eaton;199216;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(24V50/60HZ)-;Relais, Schütze;24 V;;;;;;;;;;4015081973002;;
+Eaton DILA-22(24V50/60HZ)- – Hilfsschütz, 24 V 50/60 Hz, 2 S, 2 Ö, Pu;EA.199216;Eaton;199216;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(24V50/60HZ)-;Relais, Schütze;24 V;;;;45;68;75;;;;4015081973002;;
 Eaton DILM14-11(24V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 6,;EA.199276;Eaton;199276;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM14-11(24V50/60HZ;Relais, Schütze;380 V;;;;;;;;;;4015081973606;;
 Eaton DILM12-01(42V50HZ,48 – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.199247;Eaton;199247;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-01(42V50HZ,48;Relais, Schütze;380 V;;;;45;68;75;;;;4015081973316;;
 Eaton DILM32-XSL-PI – Verdrahtungssatz, Hauptstromverdrahtung;EA.199461;Eaton;199461;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-XSL-PI;Relais, Schütze;;;;;45;85;97;;;;4015081978670;;
-Eaton DILA-40(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 4 S, Push-i;EA.199637;Eaton;199637;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(220V50/60HZ);Relais, Schütze;220 V;;;;;;;;;;4015081983384;;
+Eaton DILA-40(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 4 S, Push-i;EA.199637;Eaton;199637;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(220V50/60HZ);Relais, Schütze;220 V;;;;45;68;75;;;;4015081983384;;
 Eaton MSC-D-16-M17(230V50H – Direktstarter, 380 V 400 V 415 V: 7,5 kW;EA.199607;Eaton;199607;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-16-M17(230V50H;Relais, Schütze;380 V;;;;;;;;;;4015081983087;;7,5 kW
 Eaton PKZM0-16-T-PI – Transformatorschutzschalter, 10 - 16 A,;EA.199174;Eaton;199174;;;1;stk;Schaltgerät / Relais / Schütz;;;PKZM0-16-T-PI;Relais, Schütze;;16 A;;;;;;;;;4015081972586;;
 Eaton DILM25-11(24V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 11;EA.199286;Eaton;199286;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM25-11(24V50/60HZ;Relais, Schütze;380 V;;;;45;85;97;;;;4015081973705;;
 Eaton MSC-D-10-M11(24VDC)- – Direktstarter, 380 V 400 V 415 V: 4 kW,;EA.199610;Eaton;199610;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-10-M11(24VDC)-;Relais, Schütze;380 V;;;;;;;;;;4015081983117;;4 kW
 Eaton DILM7-10(230V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.199642;Eaton;199642;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-10(230V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015081983438;;
 Eaton DILM7-10(220V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.199643;Eaton;199643;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-10(220V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015081983445;;
-Eaton DILA-31(24VDC)-PI – Hilfsschütz, 24 V DC, 3 S, 1 Ö, Push-in-;EA.199213;Eaton;199213;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(24VDC)-PI;Relais, Schütze;24 V DC;;;;;;;;;;4015081972975;;
+Eaton DILA-31(24VDC)-PI – Hilfsschütz, 24 V DC, 3 S, 1 Ö, Push-in-;EA.199213;Eaton;199213;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(24VDC)-PI;Relais, Schütze;24 V DC;;;;45;68;75;;;;4015081972975;;
 Eaton MSC-D-32-M32(24VDC)- – Direktstarter, 380 V 400 V 415 V: 15 kW,;EA.199614;Eaton;199614;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-32-M32(24VDC)-;Relais, Schütze;380 V;;;;;;;;;;4015081983155;;15 kW
 Eaton NZM2/3-XUHIV18DC-PI – Unterspannungsauslöser für NZM2/3, 1 vor;EA.189780;Eaton;189780;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XUHIV18DC-PI;Relais, Schütze;;;;;;;;;;;4015081877751;;
 Eaton NZM2/3-XU60DC-PI – Unterspannungsauslöser für NZM2/3, 60 DC;EA.189759;Eaton;189759;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XU60DC-PI;Relais, Schütze;;;;;;;;;;;4015081877546;;
@@ -5391,7 +5391,7 @@ Eaton DILA-XHI04-PI – Hilfsschalterbaustein, 4-polig, Ith= 16;EA.199321;Eaton;
 Eaton DILM12-10(24V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.199241;Eaton;199241;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-10(24V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015081973255;;
 Eaton PKZM0-12-T-PI – Transformatorschutzschalter, 8 - 12 A, P;EA.199173;Eaton;199173;;;1;stk;Schaltgerät / Relais / Schütz;;;PKZM0-12-T-PI;Relais, Schütze;;12 A;;;;;;;;;4015081972579;;
 Eaton MSC-R-4-M7(230V50HZ) – Wendestarter, 380 V 400 V 415 V: 1,1, 1,;EA.199589;Eaton;199589;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-4-M7(230V50HZ);Relais, Schütze;380 V;;;;90;180;95;;;;4015081982905;;
-Eaton DILA-40(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 4;EA.199204;Eaton;199204;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(230V50HZ,240;Relais, Schütze;230 V;;;;;;;;;;4015081972883;;
+Eaton DILA-40(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 4;EA.199204;Eaton;199204;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(230V50HZ,240;Relais, Schütze;230 V;;;;45;68;75;;;;4015081972883;;
 Eaton MSC-D-0,63-M7(24VDC) – Direktstarter, 380 V 400 V 415 V: 0,12,;EA.199574;Eaton;199574;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-0,63-M7(24VDC);Relais, Schütze;380 V;;;;45;180;95;;;;4015081982752;;
 Eaton DILA-XHI02-PI – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.199315;Eaton;199315;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-XHI02-PI;Relais, Schütze;;;;;;;;;;;4015081973996;;
 Eaton MSC-D-0,25-M7(230V50 – Direktstarter, 380 V 400 V 415 V: 0,06 k;EA.199561;Eaton;199561;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-0,25-M7(230V50;Relais, Schütze;380 V;;;;45;180;95;;;;4015081982622;;
@@ -5407,13 +5407,13 @@ Eaton NZM2/3-XU24AC-PI – Unterspannungsauslöser für NZM2/3, 24 AC;EA.189750;
 Eaton NZM2/3-XA48AC/DC-PI – Arbeitsstromauslöser für NZM2/3, 48 AC/D;EA.189800;Eaton;189800;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XA48AC/DC-PI;Relais, Schütze;;;;;;;;;;;4015081877959;;
 Eaton DILM25-11(RDC24)-PI – Leistungsschütz, 3-polig, 380 V 400 V 11;EA.199288;Eaton;199288;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM25-11(RDC24)-PI;Relais, Schütze;380 V;;;;45;85;97;;;;4015081973729;;
 Eaton DILM12-01(220V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.199653;Eaton;199653;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-01(220V50/60H;Relais, Schütze;380 V;;;;45;68;75;;;;4015081983544;;
-Eaton DILA-22(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 2 S, 2 Ö, P;EA.199641;Eaton;199641;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(220V50/60HZ);Relais, Schütze;220 V;;;;;;;;;;4015081983421;;
+Eaton DILA-22(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 2 S, 2 Ö, P;EA.199641;Eaton;199641;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(220V50/60HZ);Relais, Schütze;220 V;;;;45;68;75;;;;4015081983421;;
 Eaton NZM2/3-XA24AC/DC-PI – Arbeitsstromauslöser für NZM2/3, 24 AC/D;EA.189799;Eaton;189799;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XA24AC/DC-PI;Relais, Schütze;;;;;;;;;;;4015081877942;;
 Eaton DILM14-11(220V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 6,;EA.199665;Eaton;199665;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM14-11(220V50/60H;Relais, Schütze;380 V;;;;;;;;;;4015081983667;;
 Eaton AGM2-10-PKZ0-PI – Ausgelöstmelder, 2 x 1 S, Push-in-Klemme;EA.199329;Eaton;199329;;;1;stk;Schaltgerät / Relais / Schütz;;;AGM2-10-PKZ0-PI;Relais, Schütze;;;;;;;;;;;4015081974139;;
 Eaton DILM9-10(110V50HZ,12 – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.199230;Eaton;199230;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-10(110V50HZ,12;Relais, Schütze;380 V;;;;45;68;75;;;;4015081973149;;
 Eaton A-PKZ0(230V50HZ)-PI – Arbeitsstromauslöser PKZ0(4), PKE, AC, 2;EA.199339;Eaton;199339;;;1;stk;Schaltgerät / Relais / Schütz;;;A-PKZ0(230V50HZ)-PI;Relais, Schütze;;;;;;;;;;;4015081974238;;
-Eaton DILA-31(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 3;EA.199209;Eaton;199209;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(230V50HZ,240;Relais, Schütze;230 V;;;;;;;;;;4015081972937;;
+Eaton DILA-31(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 3;EA.199209;Eaton;199209;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(230V50HZ,240;Relais, Schütze;230 V;;;;45;68;75;;;;4015081972937;;
 Eaton DILM9-01(24VDC)-PI – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.199238;Eaton;199238;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-01(24VDC)-PI;Relais, Schütze;380 V;;;;45;68;75;;;;4015081973224;;
 Eaton DILM8-11(RDC24)-PI – Leistungsschütz, 3-polig, 380 V 400 V 3,;EA.199268;Eaton;199268;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM8-11(RDC24)-PI;Relais, Schütze;380 V;;;;;;;;;;4015081973521;;
 Eaton MSC-R-10-M9(230V50HZ – Wendestarter, 380 V 400 V 415 V: 4 kW, I;EA.199591;Eaton;199591;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-10-M9(230V50HZ;Relais, Schütze;380 V;;;;90;180;95;;;;4015081982929;;4 kW
@@ -5433,7 +5433,7 @@ Eaton DILA-XHI40-PI – Hilfsschalterbaustein, 4-polig, Ith= 16;EA.199317;Eaton;
 Eaton MSC-R-1-M7(24VDC)-PI – Wendestarter, 380 V 400 V 415 V: 0,25 kW;EA.199597;Eaton;199597;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-1-M7(24VDC)-PI;Relais, Schütze;380 V;;;;90;180;95;;;;4015081982981;;0,25 kW
 Eaton DILM25-11(230V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 11;EA.199668;Eaton;199668;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM25-11(230V50/60H;Relais, Schütze;380 V;;;;45;85;97;;;;4015081983698;;
 Eaton DILM11-11(220V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 5;EA.199663;Eaton;199663;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM11-11(220V50/60H;Relais, Schütze;380 V;;;;;;;;;;4015081983643;;
-Eaton DILA-40(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 4 S, Push-i;EA.199636;Eaton;199636;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(230V50/60HZ);Relais, Schütze;230 V;;;;;;;;;;4015081983377;;
+Eaton DILA-40(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 4 S, Push-i;EA.199636;Eaton;199636;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(230V50/60HZ);Relais, Schütze;230 V;;;;45;68;75;;;;4015081983377;;
 Eaton NZM2/3-XHIV-PI – Voreilender Hilfsschalter für NZM2/3, 1;EA.189748;Eaton;189748;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XHIV-PI;Relais, Schütze;;;;;;;;;;;4015081877430;;
 Eaton NZM2/3-XU24DC-PI – Unterspannungsauslöser für NZM2/3, 24 DC;EA.189757;Eaton;189757;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XU24DC-PI;Relais, Schütze;;;;;;;;;;;4015081877522;;
 Eaton NZM2/3-XU220-250DC-P – Unterspannungsauslöser für NZM2/3, 208-2;EA.189761;Eaton;189761;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XU220-250DC-P;Relais, Schütze;;;;;;;;;;;4015081877560;;
@@ -5452,13 +5452,13 @@ Eaton MSC-R-0,4-M7(230V50H – Wendestarter, 380 V 400 V 415 V: 0,09 kW;EA.19958
 Eaton DILM12-XHI02-PI – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.199457;Eaton;199457;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-XHI02-PI;Relais, Schütze;;;;;45;68;75;;;;4015081978632;;
 Eaton MSC-R-0,4-M7(24VDC)- – Wendestarter, 380 V 400 V 415 V: 0,09 kW;EA.199595;Eaton;199595;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-0,4-M7(24VDC)-;Relais, Schütze;380 V;;;;90;180;95;;;;4015081982967;;0,09 kW
 Eaton DILM9-01(220V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.199649;Eaton;199649;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-01(220V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015081983506;;
-Eaton DILA-31(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 3 S, 1 Ö, P;EA.199639;Eaton;199639;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(220V50/60HZ);Relais, Schütze;220 V;;;;;;;;;;4015081983407;;
+Eaton DILA-31(220V50/60HZ) – Hilfsschütz, 220 V 50/60 Hz, 3 S, 1 Ö, P;EA.199639;Eaton;199639;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(220V50/60HZ);Relais, Schütze;220 V;;;;45;68;75;;;;4015081983407;;
 Eaton DILM9-10(220V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.199647;Eaton;199647;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-10(220V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015081983483;;
 Eaton DILMP20(220V50/60HZ) – Leistungsschütz, 4-polig, Wechselstrombe;EA.199659;Eaton;199659;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMP20(220V50/60HZ);Relais, Schütze;;;;;;;;;;;4015081983605;;
 Eaton DILM12-10(230V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.199650;Eaton;199650;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-10(230V50/60H;Relais, Schütze;380 V;;;;45;68;75;;;;4015081983513;;
 Eaton MSC-D-32-M32(230V50H – Direktstarter, 380 V 400 V 415 V: 15 kW,;EA.199609;Eaton;199609;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-32-M32(230V50H;Relais, Schütze;380 V;;;;;;;;;;4015081983100;;15 kW
 Eaton MSC-R-2,5-M7(24VDC)- – Wendestarter, 380 V 400 V 415 V: 0,75 kW;EA.199599;Eaton;199599;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-2,5-M7(24VDC)-;Relais, Schütze;380 V;;;;90;180;95;;;;4015081983001;;0,75 kW
-Eaton DILA-22(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 2 S, 2 Ö, P;EA.199640;Eaton;199640;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(230V50/60HZ);Relais, Schütze;230 V;;;;;;;;;;4015081983414;;
+Eaton DILA-22(230V50/60HZ) – Hilfsschütz, 230 V 50/60 Hz, 2 S, 2 Ö, P;EA.199640;Eaton;199640;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(230V50/60HZ);Relais, Schütze;230 V;;;;45;68;75;;;;4015081983414;;
 Eaton DILM8-11(220V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 3,;EA.199661;Eaton;199661;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM8-11(220V50/60HZ;Relais, Schütze;380 V;;;;;;;;;;4015081983629;;
 Eaton DILM7-01(220V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 3;EA.199645;Eaton;199645;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM7-01(220V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015081983469;;
 Eaton MSC-D-10-M11(230V50H – Direktstarter, 380 V 400 V 415 V: 4 kW,;EA.199605;Eaton;199605;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-10-M11(230V50H;Relais, Schütze;380 V;;;;;;;;;;4015081983063;;4 kW
@@ -5483,7 +5483,7 @@ Eaton PKZM0-0,25-T-PI – Transformatorschutzschalter, 0,16 - 0,25;EA.199164;Eat
 Eaton DILM17-11(RDC24)-PI – Leistungsschütz, 3-polig, 380 V 400 V 8,;EA.199283;Eaton;199283;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM17-11(RDC24)-PI;Relais, Schütze;380 V;;;;45;85;97;;;;4015081973675;;
 Eaton DILM12-XHI22-PI – Hilfsschalterbaustein, 4-polig, Ith= 16;EA.199458;Eaton;199458;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-XHI22-PI;Relais, Schütze;;;;;45;68;75;;;;4015081978649;;
 Eaton DILM8-11(24V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 3,;EA.199266;Eaton;199266;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM8-11(24V50/60HZ);Relais, Schütze;380 V;;;;;;;;;;4015081973507;;
-Eaton DILA-40(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 4;EA.199205;Eaton;199205;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(110V50HZ,120;Relais, Schütze;110 V;;;;;;;;;;4015081972890;;
+Eaton DILA-40(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 4;EA.199205;Eaton;199205;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(110V50HZ,120;Relais, Schütze;110 V;;;;45;68;75;;;;4015081972890;;
 Eaton DILM15-01(42V50HZ,48 – Leistungsschütz, 3-polig, 380 V 400 V 7,;EA.199257;Eaton;199257;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM15-01(42V50HZ,48;Relais, Schütze;380 V;;;;45;68;75;;;;4015081973415;;
 Eaton PKZM0-1-T-PI – Transformatorschutzschalter, 0,63 - 1 A,;EA.199167;Eaton;199167;;;1;stk;Schaltgerät / Relais / Schütz;;;PKZM0-1-T-PI;Relais, Schütze;;1 A;;;;;;;;;4015081972517;;
 Eaton DILM9-01(42V50HZ,48V – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.199237;Eaton;199237;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-01(42V50HZ,48V;Relais, Schütze;380 V;;;;45;68;75;;;;4015081973217;;
@@ -5514,12 +5514,12 @@ Eaton MSC-R-10-M9(24VDC)-P – Wendestarter, 380 V 400 V 415 V: 4 kW, I;EA.19960
 Eaton MSC-R-12-M12(24VDC)- – Wendestarter, 380 V 400 V 415 V: 5,5 kW,;EA.199603;Eaton;199603;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-12-M12(24VDC)-;Relais, Schütze;380 V;;;;90;180;95;;;;4015081983049;;5,5 kW
 Eaton DILM12-10(42V50HZ,48 – Leistungsschütz, 3-polig, 380 V 400 V 5,;EA.199242;Eaton;199242;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-10(42V50HZ,48;Relais, Schütze;380 V;;;;45;68;75;;;;4015081973262;;
 Eaton NZM2/3-XU110-130DC-P – Unterspannungsauslöser für NZM2/3, 110-1;EA.189760;Eaton;189760;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XU110-130DC-P;Relais, Schütze;;;;;;;;;;;4015081877553;;
-Eaton DILA-31(24V50/60HZ)- – Hilfsschütz, 24 V 50/60 Hz, 3 S, 1 Ö, Pu;EA.199211;Eaton;199211;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(24V50/60HZ)-;Relais, Schütze;24 V;;;;;;;;;;4015081972951;;
+Eaton DILA-31(24V50/60HZ)- – Hilfsschütz, 24 V 50/60 Hz, 3 S, 1 Ö, Pu;EA.199211;Eaton;199211;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(24V50/60HZ)-;Relais, Schütze;24 V;;;;45;68;75;;;;4015081972951;;
 Eaton NZM2/3-XUHIV220-250D – Unterspannungsauslöser für NZM2/3, 1 vor;EA.189785;Eaton;189785;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XUHIV220-250D;Relais, Schütze;;;;;;;;;;;4015081877805;;
-Eaton DILA-22(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 2;EA.199214;Eaton;199214;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(230V50HZ,240;Relais, Schütze;230 V;;;;;;;;;;4015081972982;;
+Eaton DILA-22(230V50HZ,240 – Hilfsschütz, 230 V 50 Hz, 240 V 60 Hz, 2;EA.199214;Eaton;199214;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(230V50HZ,240;Relais, Schütze;230 V;;;;45;68;75;;;;4015081972982;;
 Eaton DILM32-XHI11-PI – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.199309;Eaton;199309;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-XHI11-PI;Relais, Schütze;;;;;45;85;97;;;;4015081973934;;
 Eaton DILA-XHI11-PI – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.199314;Eaton;199314;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-XHI11-PI;Relais, Schütze;;;;;;;;;;;4015081973989;;
-Eaton DILA-22(24VDC)-PI – Hilfsschütz, 24 V DC, 2 S, 2 Ö, Push-in-;EA.199218;Eaton;199218;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(24VDC)-PI;Relais, Schütze;24 V DC;;;;;;;;;;4015081973026;;
+Eaton DILA-22(24VDC)-PI – Hilfsschütz, 24 V DC, 2 S, 2 Ö, Push-in-;EA.199218;Eaton;199218;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(24VDC)-PI;Relais, Schütze;24 V DC;;;;45;68;75;;;;4015081973026;;
 Eaton DILM25-11(110V50HZ,1 – Leistungsschütz, 3-polig, 380 V 400 V 11;EA.199285;Eaton;199285;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM25-11(110V50HZ,1;Relais, Schütze;380 V;;;;45;85;97;;;;4015081973699;;
 Eaton MSC-D-25-M25(24VDC)- – Direktstarter, 380 V 400 V 415 V: 11 kW,;EA.199613;Eaton;199613;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-25-M25(24VDC)-;Relais, Schütze;380 V;;;;;;;;;;4015081983148;;11 kW
 Eaton NZM2/3-XU48DC-PI – Unterspannungsauslöser für NZM2/3, 48 DC;EA.189758;Eaton;189758;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2/3-XU48DC-PI;Relais, Schütze;;;;;;;;;;;4015081877539;;
@@ -5529,9 +5529,9 @@ Eaton DILM38-11(24V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.1992
 Eaton DILM8-11(42V50HZ,48V – Leistungsschütz, 3-polig, 380 V 400 V 3,;EA.199267;Eaton;199267;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM8-11(42V50HZ,48V;Relais, Schütze;380 V;;;;;;;;;;4015081973514;;
 Eaton DILM14-11(110V50HZ,1 – Leistungsschütz, 3-polig, 380 V 400 V 6,;EA.199275;Eaton;199275;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM14-11(110V50HZ,1;Relais, Schütze;380 V;;;;;;;;;;4015081973590;;
 Eaton DILM9-01(24V50/60HZ) – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.199236;Eaton;199236;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-01(24V50/60HZ);Relais, Schütze;380 V;;;;45;68;75;;;;4015081973200;;
-Eaton DILA-40(24V50/60HZ)- – Hilfsschütz, 24 V 50/60 Hz, 4 S, Push-in;EA.199206;Eaton;199206;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(24V50/60HZ)-;Relais, Schütze;24 V;;;;;;;;;;4015081972906;;
+Eaton DILA-40(24V50/60HZ)- – Hilfsschütz, 24 V 50/60 Hz, 4 S, Push-in;EA.199206;Eaton;199206;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(24V50/60HZ)-;Relais, Schütze;24 V;;;;45;68;75;;;;4015081972906;;
 Eaton DILM9-01(230V50/60HZ – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.199648;Eaton;199648;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM9-01(230V50/60HZ;Relais, Schütze;380 V;;;;45;68;75;;;;4015081983490;;
-Eaton DILA-40(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 4 S;EA.199207;Eaton;199207;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(42V50HZ,48V6;Relais, Schütze;42 V;;;;;;;;;;4015081972913;;
+Eaton DILA-40(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 4 S;EA.199207;Eaton;199207;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(42V50HZ,48V6;Relais, Schütze;42 V;;;;45;68;75;;;;4015081972913;;
 Eaton MSC-R-4-M7(24VDC)-PI – Wendestarter, 380 V 400 V 415 V: 1,1, 1,;EA.199600;Eaton;199600;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-4-M7(24VDC)-PI;Relais, Schütze;380 V;;;;90;180;95;;;;4015081983018;;
 Eaton MSC-R-6,3-M7(24VDC)- – Wendestarter, 380 V 400 V 415 V: 2,2 kW,;EA.199601;Eaton;199601;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-6,3-M7(24VDC)-;Relais, Schütze;380 V;;;;90;180;95;;;;4015081983025;;2,2 kW
 Eaton DILM32-11(230V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.199670;Eaton;199670;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-11(230V50/60H;Relais, Schütze;380 V;;;;45;85;97;;;;4015081983711;;
@@ -5550,15 +5550,15 @@ Eaton DILM9-01(230V50HZ,24 – Leistungsschütz, 3-polig, 380 V 400 V 4;EA.19923
 Eaton MSC-R-0,25-M7(230V50 – Wendestarter, 380 V 400 V 415 V: 0,06 kW;EA.199583;Eaton;199583;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-0,25-M7(230V50;Relais, Schütze;380 V;;;;90;180;95;;;;4015081982844;;0,06 kW
 Eaton A-PKZ0(24VDC)-PI – Arbeitsstromauslöser PKZ0(4), PKE, DC, 2;EA.199336;Eaton;199336;;;1;stk;Schaltgerät / Relais / Schütz;;;A-PKZ0(24VDC)-PI;Relais, Schütze;;;;;;;;;;;4015081974207;;
 Eaton PKZM0-XRM32-PI – Verdrahtungssatz, Für Wendestarter, Push;EA.199466;Eaton;199466;;;1;stk;Schaltgerät / Relais / Schütz;;;PKZM0-XRM32-PI;Relais, Schütze;;;;;;;;;;;4015081978724;;
-Eaton DILA-40(24VDC)-PI – Hilfsschütz, 24 V DC, 4 S, Push-in-Klemm;EA.199208;Eaton;199208;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(24VDC)-PI;Relais, Schütze;24 V DC;;;;;;;;;;4015081972920;;
+Eaton DILA-40(24VDC)-PI – Hilfsschütz, 24 V DC, 4 S, Push-in-Klemm;EA.199208;Eaton;199208;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-40(24VDC)-PI;Relais, Schütze;24 V DC;;;;45;68;75;;;;4015081972920;;
 Eaton DILM32-11(110V50HZ,1 – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.199290;Eaton;199290;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-11(110V50HZ,1;Relais, Schütze;380 V;;;;45;85;97;;;;4015081973743;;
 Eaton DILM17-11(110V50HZ,1 – Leistungsschütz, 3-polig, 380 V 400 V 8,;EA.199280;Eaton;199280;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM17-11(110V50HZ,1;Relais, Schütze;380 V;;;;45;85;97;;;;4015081973644;;
 Eaton DILM11-11(110V50HZ,1 – Leistungsschütz, 3-polig, 380 V 400 V 5;EA.199270;Eaton;199270;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM11-11(110V50HZ,1;Relais, Schütze;380 V;;;;;;;;;;4015081973545;;
-Eaton DILA-31(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 3;EA.199210;Eaton;199210;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(110V50HZ,120;Relais, Schütze;110 V;;;;;;;;;;4015081972944;;
+Eaton DILA-31(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 3;EA.199210;Eaton;199210;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(110V50HZ,120;Relais, Schütze;110 V;;;;45;68;75;;;;4015081972944;;
 Eaton DILM12-XHI11-PI – Hilfsschalterbaustein, 2-polig, Ith= 16;EA.199456;Eaton;199456;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM12-XHI11-PI;Relais, Schütze;;;;;45;68;75;;;;4015081978625;;
 Eaton PKZM0-XDM32-PI – Verdrahtungsset, Für Direktstarter, Push;EA.199465;Eaton;199465;;;1;stk;Schaltgerät / Relais / Schütz;;;PKZM0-XDM32-PI;Relais, Schütze;;;;;;;;;;;4015081978717;;
 Eaton DILA-XHIV22-PI – Hilfsschalterbaustein, 4-polig, Ith= 16;EA.199322;Eaton;199322;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-XHIV22-PI;Relais, Schütze;;;;;;;;;;;4015081974061;;
-Eaton DILA-31(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 3 S;EA.199212;Eaton;199212;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(42V50HZ,48V6;Relais, Schütze;42 V;;;;;;;;;;4015081972968;;
+Eaton DILA-31(42V50HZ,48V6 – Hilfsschütz, 42 V 50 Hz, 48 V 60 Hz, 3 S;EA.199212;Eaton;199212;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-31(42V50HZ,48V6;Relais, Schütze;42 V;;;;45;68;75;;;;4015081972968;;
 Eaton MSC-R-6,3-M7(230V50H – Wendestarter, 380 V 400 V 415 V: 2,2 kW,;EA.199590;Eaton;199590;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-6,3-M7(230V50H;Relais, Schütze;380 V;;;;90;180;95;;;;4015081982912;;2,2 kW
 Eaton PKZM0-0,16-T-PI – Transformatorschutzschalter, 0,1 - 0,16;EA.199163;Eaton;199163;;;1;stk;Schaltgerät / Relais / Schütz;;;PKZM0-0,16-T-PI;Relais, Schütze;;;;;;;;;;;4015081972470;;
 Eaton DILM8-11(110V50HZ,12 – Leistungsschütz, 3-polig, 380 V 400 V 3,;EA.199265;Eaton;199265;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM8-11(110V50HZ,12;Relais, Schütze;380 V;;;;;;;;;;4015081973491;;
@@ -5567,7 +5567,7 @@ Eaton DILM38-11(230V50HZ,2 – Leistungsschütz, 3-polig, 380 V 400 V 18;EA.1992
 Eaton MSC-R-16-M15(230V50H – Wendestarter, 380 V 400 V 415 V: 7,5 kW,;EA.199593;Eaton;199593;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-R-16-M15(230V50H;Relais, Schütze;380 V;;;;90;180;95;;;;4015081982943;;7,5 kW
 Eaton U-PKZ0(230V50HZ)-PI – Unterspannungsauslöser PKZ0(4), PKE, AC,;EA.199334;Eaton;199334;;;1;stk;Schaltgerät / Relais / Schütz;;;U-PKZ0(230V50HZ)-PI;Relais, Schütze;;;;;;;;;;;4015081974184;;
 Eaton PKZM0-0,4-T-PI – Transformatorschutzschalter, 0,25 - 0,4;EA.199165;Eaton;199165;;;1;stk;Schaltgerät / Relais / Schütz;;;PKZM0-0,4-T-PI;Relais, Schütze;;;;;;;;;;;4015081972494;;
-Eaton DILA-22(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 2;EA.199215;Eaton;199215;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(110V50HZ,120;Relais, Schütze;110 V;;;;;;;;;;4015081972999;;
+Eaton DILA-22(110V50HZ,120 – Hilfsschütz, 110 V 50 Hz, 120 V 60 Hz, 2;EA.199215;Eaton;199215;;;1;stk;Schaltgerät / Relais / Schütz;;;DILA-22(110V50HZ,120;Relais, Schütze;110 V;;;;45;68;75;;;;4015081972999;;
 Eaton MSC-D-0,4-M7(230V50H – Direktstarter, 380 V 400 V 415 V: 0,09 k;EA.199562;Eaton;199562;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-0,4-M7(230V50H;Relais, Schütze;380 V;;;;45;180;95;;;;4015081982639;;
 Eaton DILM14-11(230V50HZ,2 – Leistungsschütz, 3-polig, 380 V 400 V 6,;EA.199274;Eaton;199274;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM14-11(230V50HZ,2;Relais, Schütze;380 V;;;;;;;;;;4015081973583;;
 Eaton MSC-D-0,4-M7(24VDC)- – Direktstarter, 380 V 400 V 415 V: 0,09 k;EA.199573;Eaton;199573;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-0,4-M7(24VDC)-;Relais, Schütze;380 V;;;;45;180;95;;;;4015081982745;;
