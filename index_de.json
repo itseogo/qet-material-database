@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T18:59:59Z",
-  "commit": "03ea1c4",
+  "database_updated": "2026-12-29T19:07:35Z",
+  "commit": "cc1aa87",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "90b8551361cdb61283a0d336711c698fec9f245a76158a905d767cf393a12eb1",
+  "all_sha256": "1dda1ab67d36fef53a1b039b66d0953107db7eacdcd8ffdbbdae522926df7b1e",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
       "updated": "2026-12-29T18:53:28Z",
-      "sha256": "8b964bf4910b2aa80aec1aa8c11946ec0f97a044ccc2853d9b306b4d3c770b6d"
+      "sha256": "ad64394bbe0b23a28035a50fc4cc4cf453fe8bb1742d73019d40cdb0a687e357"
     },
     {
       "id": "abl",
@@ -258,7 +258,7 @@
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
       "updated": "2026-12-29T18:59:59Z",
-      "sha256": "1f61e13b4e9f43fb8759c66be731a813a85f77ae941af0289733518111e992d7"
+      "sha256": "51d629dc8c98687a186bd8ced03b077f86394e014f641c17d85c71a21c52a19f"
     },
     {
       "id": "efb_elektronik",
@@ -281,7 +281,7 @@
       "name": "ELMEKO",
       "file": "manufacturers_de/elmeko.csv",
       "items": 17,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T19:07:35Z",
       "sha256": "0971fd09e363e6df0ecf1605095f6cd4f1ce9b4c69ae7ded0f24fea4ef962d8a"
     },
     {
@@ -465,7 +465,7 @@
       "name": "Helios Ventilatoren GmbH + Co KG",
       "file": "manufacturers_de/helios_ventilatoren_gmbh_co_kg.csv",
       "items": 42,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T19:07:35Z",
       "sha256": "c437556e5e0f4f66392b10266a866ed44faa3a68f40cdd220fb64b8b2d7a08cb"
     },
     {
@@ -570,7 +570,7 @@
       "file": "manufacturers_de/k_a_schmersal_gmbh_co_kg.csv",
       "items": 65,
       "updated": "2026-12-29T17:24:42Z",
-      "sha256": "a82dc1054473835e0f9e09bad0de5cecb361b66e3cbcea9cd85e3d859261625a"
+      "sha256": "97b0e60b4af84b848658401cb07578c211b6c3c35a30681a9d667d67fa872cf2"
     },
     {
       "id": "keba",
@@ -833,7 +833,7 @@
       "name": "Pfannenberg GmbH",
       "file": "manufacturers_de/pfannenberg_gmbh.csv",
       "items": 24,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T19:07:35Z",
       "sha256": "f719d0d9f0ca4e285d9eb11978f349ca3fc870d98f35b2b4186e01f60beb33f8"
     },
     {
@@ -913,7 +913,7 @@
       "name": "Rittal",
       "file": "manufacturers_de/rittal.csv",
       "items": 4612,
-      "updated": "2026-12-29T04:49:30Z",
+      "updated": "2026-12-29T19:07:35Z",
       "sha256": "55cac1f318168b77925e00464084a79bd04c3fb88bb68f894bcf68ca49507afb"
     },
     {
@@ -946,7 +946,7 @@
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-29T18:59:59Z",
-      "sha256": "f1b4e32bde242d743f12ea64f2d37eb5de4cacd1b4ae20dfbc9ea9db594e192d"
+      "sha256": "913290132f8d33cb3a073641241f15386498cadb57adf2beff99826076ce8b8a"
     },
     {
       "id": "schuch",
@@ -1025,7 +1025,7 @@
       "name": "STEGO",
       "file": "manufacturers_de/stego.csv",
       "items": 33,
-      "updated": "2026-12-29T18:13:54Z",
+      "updated": "2026-12-29T19:07:35Z",
       "sha256": "3a6a697d22225453b8fe0cdc6d185a86451861023bbd70ab041843092f85265d"
     },
     {
