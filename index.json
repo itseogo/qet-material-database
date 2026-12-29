@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T04:13:56Z",
-  "commit": "e74d244",
+  "database_updated": "2026-12-29T04:20:47Z",
+  "commit": "8ee0533",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "33a79831050b2cac283658bd802f46957f3f955c0c5154ec45c4ed4fe384adfa",
+  "all_sha256": "ad67987b6395b7ae84dafa7fbe8979c6ac26f6da4a5d9d9c10655de4a8061408",
   "manufacturers": [
     {
       "id": "abb",
@@ -897,8 +897,8 @@
       "name": "Rittal",
       "file": "manufacturers/rittal.csv",
       "items": 4612,
-      "updated": "2026-12-29T03:48:06Z",
-      "sha256": "82d2123f7e4cc360506d087aa15adff684e0040c9c39db132cc7efbd3d7c14d7"
+      "updated": "2026-12-29T04:20:47Z",
+      "sha256": "e827c5f8b787fa5b9761e5e3f3407a6116982f8f672a2861d082b1cb20a92e56"
     },
     {
       "id": "ritto",
@@ -977,7 +977,7 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T04:13:56Z",
+      "updated": "2026-12-29T04:20:47Z",
       "sha256": "e13a61255c8153064e4b2cfa0774cda6875f33b3d915a8d2eee30485ab54fb34"
     },
     {
@@ -1169,7 +1169,7 @@
       "name": "Wago",
       "file": "manufacturers/wago.csv",
       "items": 9024,
-      "updated": "2026-12-29T02:32:58Z",
+      "updated": "2026-12-29T04:20:47Z",
       "sha256": "10cf85d3b6177d35cfeda699ab15fbd3a4e0162782f2309208422d16dbd6d973"
     },
     {
