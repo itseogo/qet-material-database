@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T18:27:56Z",
-  "commit": "15fe052",
+  "database_updated": "2026-12-29T18:34:44Z",
+  "commit": "dc1d4fb",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "41a4301032b409fbd82240caa3671f71e1970b01f0e9998481efd0bf348fe23f",
+  "all_sha256": "ff306789888a16c8db1517ea57da8273a203753f89f5404b5dd6d1e5b24fbaea",
   "manufacturers": [
     {
       "id": "abb",
@@ -785,7 +785,7 @@
       "name": "Omron",
       "file": "manufacturers_de/omron.csv",
       "items": 122,
-      "updated": "2026-12-28T20:03:56Z",
+      "updated": "2026-12-29T18:34:44Z",
       "sha256": "f81d6a5b18c2ec5825c89cd5c567a71fe1fffff4069466159c0dea11f27666c6"
     },
     {
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T18:13:54Z",
-      "sha256": "53de67e84c4defbd373072bbf3d8d10256e91204dcb412157d8118cf247b6cd4"
+      "updated": "2026-12-29T18:34:44Z",
+      "sha256": "7a1ddc71c0c27ee14d73d95dd136e304d66dc3bec34b766448f0970597c6aad0"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -945,7 +945,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T18:27:56Z",
+      "updated": "2026-12-29T18:34:44Z",
       "sha256": "63ba6f4545876c53ddd867fabf7a4df980c674da0043700a55364abe18a921f8"
     },
     {
@@ -1185,7 +1185,7 @@
       "name": "Wago",
       "file": "manufacturers_de/wago.csv",
       "items": 9024,
-      "updated": "2026-12-29T18:13:54Z",
+      "updated": "2026-12-29T18:34:44Z",
       "sha256": "5fea36506a160fc13d7cce369d936cf8fe01eb1e26c519addd1b4ef661fbaf51"
     },
     {
@@ -1210,7 +1210,7 @@
       "file": "manufacturers_de/weidmueller.csv",
       "items": 11799,
       "updated": "2026-12-29T18:27:56Z",
-      "sha256": "c0f051b9fd1dec7161ab5dc6b6fb95678a51d623baca7249e0f53b1745dc27df"
+      "sha256": "e78dc85c00c6dcd57934f855557262c252bc634b2e942219eb1f599172caa46a"
     },
     {
       "id": "weinzierl",
