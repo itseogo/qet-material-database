@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-29T20:12:59Z",
-  "commit": "a08a58a",
+  "database_updated": "2026-12-29T22:06:49Z",
+  "commit": "416af9c",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "5a2f32903dd946d75389e86b36aa00be7896b2845109b14807e1ca448ef7e16e",
+  "all_sha256": "822dfe0163263e1af81b70869a4e2538bee98a1b45e1d04deefcdca83ef7de8a",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_fr/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T20:12:59Z",
-      "sha256": "d600b25af7142dfce1fe22e961a33a367e6fe343bf3c619ce9ac14cc4af53a87"
+      "updated": "2026-12-29T22:06:49Z",
+      "sha256": "3986f03fd00e44ef37c1220b07810b3d95b07ff36a66b3768e2c63474b8e7ab4"
     },
     {
       "id": "abl",
@@ -258,7 +258,7 @@
       "file": "manufacturers_fr/eaton.csv",
       "items": 14040,
       "updated": "2026-12-29T19:52:11Z",
-      "sha256": "7c6c8fb042ffe7b401e18f128110b03607abc646e07b821b01904d0e84e6a066"
+      "sha256": "e3f91d6d1dfd0bf14e04cfe0c8b81b35773f351a9fae5e0718514924669293d1"
     },
     {
       "id": "efb_elektronik",
@@ -994,7 +994,7 @@
       "file": "manufacturers_fr/siemens.csv",
       "items": 44618,
       "updated": "2026-12-29T19:59:12Z",
-      "sha256": "cc3aee558c919a18c8cc97015340411304c7c23d7bc9d9afbc664c17493d883b"
+      "sha256": "715f7c634d45363f42553ffeccc422986b191fabf40e5bc2e9c13eb7fd3997b3"
     },
     {
       "id": "sma",
@@ -1209,7 +1209,7 @@
       "name": "Weidmüller",
       "file": "manufacturers_fr/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T18:47:19Z",
+      "updated": "2026-12-29T22:06:49Z",
       "sha256": "d19883f98b26bfb66df4f7cbd878b0ffdf2d996ab86724137a536396f7a4115f"
     },
     {
