@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T17:18:30Z",
-  "commit": "34c15b0",
+  "database_updated": "2026-12-29T17:24:42Z",
+  "commit": "52e51be",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "9230a9249dbb858299caa227d93dddf2d105990a0411c459dc14c069859039c8",
+  "all_sha256": "ff2f5d24238474fd7d28273545b87da202f9267804f6c6d6a581ad528218d3cd",
   "manufacturers": [
     {
       "id": "abb",
@@ -98,7 +98,7 @@
       "file": "manufacturers/beckhoff_automation.csv",
       "items": 29,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "5e99d41cea7aa0513e3f20f5fc664e19c4113f0935f2dba734a6f7ac54009f1c"
+      "sha256": "178a7f9959ceed71a4ede966811595c4ebbf40634462a8d018df8d39a9995dd2"
     },
     {
       "id": "berker",
@@ -209,7 +209,7 @@
       "name": "Doepke Schaltgeräte GmbH",
       "file": "manufacturers/doepke_schaltgeraete_gmbh.csv",
       "items": 28,
-      "updated": "2026-12-29T17:05:12Z",
+      "updated": "2026-12-29T17:24:42Z",
       "sha256": "9b652f401c9416ed217f60a6bf854942057de108b7a58e4721d903f820dd528a"
     },
     {
@@ -241,7 +241,7 @@
       "name": "E. Dold & Söhne GmbH & Co. KG",
       "file": "manufacturers/e_dold_soehne_gmbh_co_kg.csv",
       "items": 39,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T17:24:42Z",
       "sha256": "e40414d723c95dbd67ad753e4f4c767a5a965dcfdddb5c09d1111035bab9560f"
     },
     {
@@ -258,7 +258,7 @@
       "file": "manufacturers/eaton.csv",
       "items": 14040,
       "updated": "2026-12-29T17:18:30Z",
-      "sha256": "6849f091fc2685d1517e968dc2f17b334a0b234948baae621f675a8b9e3a13ce"
+      "sha256": "17c04a6265bcf633d7580b4fb87ec05cd3902b6848bca194c9f8e5ddd08860c9"
     },
     {
       "id": "efb_elektronik",
@@ -433,7 +433,7 @@
       "name": "Hager",
       "file": "manufacturers/hager.csv",
       "items": 15534,
-      "updated": "2026-12-29T17:11:50Z",
+      "updated": "2026-12-29T17:24:42Z",
       "sha256": "39d2c08bfa65b6d792280bad7cbd781ff01610ca77d95d5cee2676b80cb92f6d"
     },
     {
@@ -569,7 +569,7 @@
       "name": "K.A. Schmersal GmbH & Co. KG",
       "file": "manufacturers/k_a_schmersal_gmbh_co_kg.csv",
       "items": 65,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T17:24:42Z",
       "sha256": "a23b2b6d04f447dcf6a0f9a1e9074ddfff497105f7f72ab9ecad347bbc88b5fb"
     },
     {
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T17:11:50Z",
-      "sha256": "dac860e59021461ede9cce51307c93fe1f51800e912f1ebf845ca22ebecc9f11"
+      "updated": "2026-12-29T17:24:42Z",
+      "sha256": "e9109ff1d28f6d9359be4583236a24e769dac521b34e9c93e3350f325cbae596"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -946,7 +946,7 @@
       "file": "manufacturers/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-29T17:18:30Z",
-      "sha256": "1a42661ff4a43fccd2473ccc78150080beaad852d490f651647dc46b5b9c0d33"
+      "sha256": "d8a1b1d0d6bfcd1c37bd876a23564345789a2853a2484a36a96c59b7126dc27d"
     },
     {
       "id": "schuch",
@@ -994,7 +994,7 @@
       "file": "manufacturers/siemens.csv",
       "items": 44618,
       "updated": "2026-12-29T17:11:50Z",
-      "sha256": "ba846b1a639cbbc7bc7bb750e68f610fe06637c0e89f780725109422a1e23bc4"
+      "sha256": "eeffd7e7d6d13b609054a6631c3508d98481f7e8ff00cdd24ddc17ba7a5f78da"
     },
     {
       "id": "sma",
@@ -1185,8 +1185,8 @@
       "name": "Wago",
       "file": "manufacturers/wago.csv",
       "items": 9024,
-      "updated": "2026-12-29T04:20:47Z",
-      "sha256": "e97350e981ac8014a20b04b51c35fad2ed723d0464643bc5181581d77c69d10d"
+      "updated": "2026-12-29T17:24:42Z",
+      "sha256": "ce6a474861ac693240259bf6852867bfc4f8588089b971a641d02f5445e892dc"
     },
     {
       "id": "walther_werke",
@@ -1209,8 +1209,8 @@
       "name": "Weidmüller",
       "file": "manufacturers/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T17:11:50Z",
-      "sha256": "fb0e0eea6d4930131ca83f7bb9dc5676760489c526b48e680b600413e3207c49"
+      "updated": "2026-12-29T17:24:42Z",
+      "sha256": "c710e0f573576aec8d129ba1fbf95bbb2139f3964e363c2a69f1d17f7ef71e2c"
     },
     {
       "id": "weinzierl",
@@ -1297,7 +1297,7 @@
       "name": "ZIEHL",
       "file": "manufacturers/ziehl.csv",
       "items": 14,
-      "updated": "2026-12-29T17:05:12Z",
+      "updated": "2026-12-29T17:24:42Z",
       "sha256": "3127ec8bdffe655c3140782915d8efe47b4a2efee9d7d5100f657e06f1cc6ee3"
     }
   ]

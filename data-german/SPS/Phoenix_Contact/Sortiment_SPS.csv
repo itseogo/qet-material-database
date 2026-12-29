@@ -1,4 +1,4 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
 Phoenix Contact FL SWITCH 2506-2SFP – Industrial Ethernet Switch;PHX.1043491;Phoenix Contact;1043491;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 2506-2SFP;SPS;;;;;;;;;;;4055626611747;;
 Phoenix Contact VIP-2/PT/FLK50 (1-40 – Passivmodul;PHX.2903804;Phoenix Contact;2903804;;;1;stk;SPS / Automatisierungskomponente;;;VIP-2/PT/FLK50 (1-40;SPS;;;;;;;;;;;4046356796514;;
@@ -107,8 +107,8 @@ Phoenix Contact SUBCON-PLUS-CAN – D-SUB-Busstecker;PHX.2744694;Phoenix Contact
 Phoenix Contact FL MGUARD 2102 – Router;PHX.1357828;Phoenix Contact;1357828;;;1;stk;SPS / Automatisierungskomponente;;;FL MGUARD 2102;SPS;;;;;;;;;;;4063151685737;;
 Phoenix Contact RAD-ISM-900-ANT-YAGI – Antenne;PHX.2867814;Phoenix Contact;2867814;;;1;stk;SPS / Automatisierungskomponente;;;RAD-ISM-900-ANT-YAGI;SPS;;;;;;;;;;;4017918976699;;
 Phoenix Contact ANT-OMNI-0671-01 – Antenne;PHX.1396316;Phoenix Contact;1396316;;;1;stk;SPS / Automatisierungskomponente;;;ANT-OMNI-0671-01;SPS;;;;;;;;;;;4063151780616;;
-Phoenix Contact AXL F DI32/1 1F – Digitalmodul;PHX.2688035;Phoenix Contact;2688035;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DI32/1 1F;SPS;;;;;;;;;;;4046356501590;;
-Phoenix Contact AXL F DO32/1 1F – Digitalmodul;PHX.2688051;Phoenix Contact;2688051;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DO32/1 1F;SPS;;;;;;;;;;;4046356501576;;
+Phoenix Contact AXL F DI32/1 1F – Digitalmodul;PHX.2688035;Phoenix Contact;2688035;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DI32/1 1F;SPS;;;;;53.6;126.1;54;;;;4046356501590;;
+Phoenix Contact AXL F DO32/1 1F – Digitalmodul;PHX.2688051;Phoenix Contact;2688051;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DO32/1 1F;SPS;;;;;53.6;126.1;54;;;;4046356501576;;
 Phoenix Contact SUBCON 15 HD/F-SH – D-SUB-Busstecker;PHX.5604603;Phoenix Contact;5604603;;;1;stk;SPS / Automatisierungskomponente;;;SUBCON 15 HD/F-SH;SPS;;;;;;;;;;;4046356685221;;
 Phoenix Contact FL ISOLATOR 100-M12 – Netzwerktrenner;PHX.2902985;Phoenix Contact;2902985;;;1;stk;SPS / Automatisierungskomponente;;;FL ISOLATOR 100-M12;SPS;;;;;;;;;;;4046356727815;;
 Phoenix Contact AXL E IOL AI1 I M12 – Analogmodul;PHX.2700338;Phoenix Contact;2700338;;;1;stk;SPS / Automatisierungskomponente;;;AXL E IOL AI1 I M12;SPS;;;;;;;;;;;4046356782630;;
@@ -142,14 +142,14 @@ Phoenix Contact FL-PP-RJ45-SCC/SC041 – Patch-Panel;PHX.2903532;Phoenix Contact
 Phoenix Contact SUBCON-PLUS-PROFIB/A – D-SUB-Busstecker;PHX.2902321;Phoenix Contact;2902321;;;1;stk;SPS / Automatisierungskomponente;;;SUBCON-PLUS-PROFIB/A;SPS;;;;;;;;;;;4046356655057;;
 Phoenix Contact RAD-CABLE-USB – Programmierkabel;PHX.2903447;Phoenix Contact;2903447;;;1;stk;SPS / Automatisierungskomponente;;;RAD-CABLE-USB;SPS;;;;;;;;;;;4046356739429;;
 Phoenix Contact VFC-PT/D15SUB/M – Übergabemodul;PHX.1278800;Phoenix Contact;1278800;;;1;stk;SPS / Automatisierungskomponente;;;VFC-PT/D15SUB/M;SPS;;;;;;;;;;;4063151475758;;
-Phoenix Contact AXL F AI4 I 1H – Analogmodul;PHX.2688491;Phoenix Contact;2688491;;;1;stk;SPS / Automatisierungskomponente;;;AXL F AI4 I 1H;SPS;;;;;;;;;;;4046356744225;;
+Phoenix Contact AXL F AI4 I 1H – Analogmodul;PHX.2688491;Phoenix Contact;2688491;;;1;stk;SPS / Automatisierungskomponente;;;AXL F AI4 I 1H;SPS;;;;;35;126.1;54;;;;4046356744225;;
 Phoenix Contact RAD-RS485-IFS – Kommunikationsmodul;PHX.2702184;Phoenix Contact;2702184;;;1;stk;SPS / Automatisierungskomponente;;;RAD-RS485-IFS;SPS;;;;;;;;;;;4055626007373;;
 Phoenix Contact VIP-2/SC/PDM-2/48 – Potenzialverteiler;PHX.2903717;Phoenix Contact;2903717;;;1;stk;SPS / Automatisierungskomponente;;;VIP-2/SC/PDM-2/48;SPS;;;;;;;;;;;4046356813778;;
 Phoenix Contact RAD-DI4-IFS – I/O-Erweiterungsmodul;PHX.2901535;Phoenix Contact;2901535;;;1;stk;SPS / Automatisierungskomponente;;;RAD-DI4-IFS;SPS;;;;;;;;;;;4046356610490;;
 Phoenix Contact AXL F BK ETH – Buskoppler;PHX.2688459;Phoenix Contact;2688459;;;1;stk;SPS / Automatisierungskomponente;;;AXL F BK ETH;SPS;;;;;;;;;;;4046356710770;;
 Phoenix Contact SUBCON-PLUS-PROFIB/3 – D-SUB-Busstecker;PHX.2902320;Phoenix Contact;2902320;;;1;stk;SPS / Automatisierungskomponente;;;SUBCON-PLUS-PROFIB/3;SPS;;;;;;;;;;;4046356655064;;
-Phoenix Contact AXL F DI8/1 DO8/1 1H – Digitalmodul;PHX.2701916;Phoenix Contact;2701916;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DI8/1 DO8/1 1H;SPS;;;;;;;;;;;4046356872935;;
-Phoenix Contact AXL F AO4 1H – Analogmodul;PHX.2688527;Phoenix Contact;2688527;;;1;stk;SPS / Automatisierungskomponente;;;AXL F AO4 1H;SPS;;;;;;;;;;;4046356744256;;
+Phoenix Contact AXL F DI8/1 DO8/1 1H – Digitalmodul;PHX.2701916;Phoenix Contact;2701916;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DI8/1 DO8/1 1H;SPS;;;;;35;126.1;54;;;;4046356872935;;
+Phoenix Contact AXL F AO4 1H – Analogmodul;PHX.2688527;Phoenix Contact;2688527;;;1;stk;SPS / Automatisierungskomponente;;;AXL F AO4 1H;SPS;;;;;35;126.1;54;;;;4046356744256;;
 Phoenix Contact RAD-ADP-RSMA/M-RSMA/ – Adapter;PHX.2904790;Phoenix Contact;2904790;;;1;stk;SPS / Automatisierungskomponente;;;RAD-ADP-RSMA/M-RSMA/;SPS;;;;;;;;;;;4046356888264;;
 Phoenix Contact VIP-2/PT/FLK20 – Übergabemodul;PHX.2903790;Phoenix Contact;2903790;;;1;stk;SPS / Automatisierungskomponente;;;VIP-2/PT/FLK20;SPS;;;;;;;;;;;4046356796644;;
 Phoenix Contact RAD-DOR4-IFS – I/O-Erweiterungsmodul;PHX.2901536;Phoenix Contact;2901536;;;1;stk;SPS / Automatisierungskomponente;;;RAD-DOR4-IFS;SPS;;;;;;;;;;;4046356610483;;
@@ -229,7 +229,7 @@ Phoenix Contact AXC F XT ETH 1TX – SPS-Erweiterungsmodul;PHX.2403115;Phoenix C
 Phoenix Contact AXC F XT PB – SPS-Erweiterungsmodul;PHX.1091657;Phoenix Contact;1091657;;;1;stk;SPS / Automatisierungskomponente;;;AXC F XT PB;SPS;;;;;;;;;;;4055626904894;;
 Phoenix Contact TC ROUTER 4002T-4G E – Router;PHX.1234352;Phoenix Contact;1234352;;;1;stk;SPS / Automatisierungskomponente;;;TC ROUTER 4002T-4G E;SPS;;;;;;;;;;;4063151338725;;
 Phoenix Contact FL SWITCH 1104-4POE – Industrial Ethernet Switch;PHX.1473642;Phoenix Contact;1473642;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 1104-4POE;SPS;;;;;;;;;;;4063151884864;;
-Phoenix Contact AXL F AI2 AO2 1H – Analogmodul;PHX.2702072;Phoenix Contact;2702072;;;1;stk;SPS / Automatisierungskomponente;;;AXL F AI2 AO2 1H;SPS;;;;;;;;;;;4046356933124;;
+Phoenix Contact AXL F AI2 AO2 1H – Analogmodul;PHX.2702072;Phoenix Contact;2702072;;;1;stk;SPS / Automatisierungskomponente;;;AXL F AI2 AO2 1H;SPS;;;;;35;126.1;54;;;;4046356933124;;
 Phoenix Contact AXL F BS CAP – Schutzkappe;PHX.2702275;Phoenix Contact;2702275;;;1;stk;SPS / Automatisierungskomponente;;;AXL F BS CAP;SPS;;;;;;;;;;;4055626068060;;
 Phoenix Contact FL SWITCH 4000T-8POE – Industrial Ethernet Switch;PHX.1026923;Phoenix Contact;1026923;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 4000T-8POE;SPS;;;;;;;;;;;4055626519555;;
 Phoenix Contact ANT-OMNI-0671-02 – Antenne;PHX.1396318;Phoenix Contact;1396318;;;1;stk;SPS / Automatisierungskomponente;;;ANT-OMNI-0671-02;SPS;;;;;;;;;;;4063151780524;;
@@ -315,9 +315,9 @@ Phoenix Contact VISU+ 2 RT 2048 WEB1 – Visualisierungs-Software;PHX.2701699;Ph
 Phoenix Contact VISU+ 2 RT 512 WEB1 – Visualisierungs-Software;PHX.2701180;Phoenix Contact;2701180;;;1;stk;SPS / Automatisierungskomponente;;;VISU+ 2 RT 512 WEB1;SPS;;;;;;;;;;;4046356717137;;
 Phoenix Contact VISU+ 2 EXPRESS – Visualisierungs-Software;PHX.2402774;Phoenix Contact;2402774;;;1;stk;SPS / Automatisierungskomponente;;;VISU+ 2 EXPRESS;SPS;;;;;;;;;;;4055626131856;;
 Phoenix Contact VISU+ 2 RT-D 4096 AD – Visualisierungs-Software;PHX.2400244;Phoenix Contact;2400244;;;1;stk;SPS / Automatisierungskomponente;;;VISU+ 2 RT-D 4096 AD;SPS;;;;;;;;;;;4055626003559;;
-Phoenix Contact AXL F CNT2 INC2 1F – Funktionsmodul;PHX.2688093;Phoenix Contact;2688093;;;1;stk;SPS / Automatisierungskomponente;;;AXL F CNT2 INC2 1F;SPS;;;;;;;;;;;4046356501439;;
-Phoenix Contact AXL F AI4 U 1H – Analogmodul;PHX.2688501;Phoenix Contact;2688501;;;1;stk;SPS / Automatisierungskomponente;;;AXL F AI4 U 1H;SPS;;;;;;;;;;;4046356744232;;
-Phoenix Contact AXL F DI64/1 2F – Digitalmodul;PHX.2701450;Phoenix Contact;2701450;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DI64/1 2F;SPS;;;;;;;;;;;4046356753746;;
+Phoenix Contact AXL F CNT2 INC2 1F – Funktionsmodul;PHX.2688093;Phoenix Contact;2688093;;;1;stk;SPS / Automatisierungskomponente;;;AXL F CNT2 INC2 1F;SPS;;;;;53.6;126.1;54;;;;4046356501439;;
+Phoenix Contact AXL F AI4 U 1H – Analogmodul;PHX.2688501;Phoenix Contact;2688501;;;1;stk;SPS / Automatisierungskomponente;;;AXL F AI4 U 1H;SPS;;;;;35;126.1;54;;;;4046356744232;;
+Phoenix Contact AXL F DI64/1 2F – Digitalmodul;PHX.2701450;Phoenix Contact;2701450;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DI64/1 2F;SPS;;;;;53.6;129.9;54;;;;4046356753746;;
 Phoenix Contact CABLE-D-15SUB/M/OE/0 – Kabel;PHX.2926496;Phoenix Contact;2926496;;;1;stk;SPS / Automatisierungskomponente;;;CABLE-D-15SUB/M/OE/0;SPS;;;;;;;;;;;4046356546997;;
 Phoenix Contact FL EPA WMS – Montageadapter;PHX.2701134;Phoenix Contact;2701134;;;1;stk;SPS / Automatisierungskomponente;;;FL EPA WMS;SPS;;;;;;;;;;;4046356712385;;
 Phoenix Contact AXC 1050 – Steuerung;PHX.2700988;Phoenix Contact;2700988;;;1;stk;SPS / Automatisierungskomponente;;;AXC 1050;SPS;;;;;;;;;;;4046356731195;;
@@ -330,8 +330,8 @@ Phoenix Contact CABLE-D-25SUB/F/OE/0 – Kabel;PHX.2926205;Phoenix Contact;29262
 Phoenix Contact FLKM-2KS40/PMT/ST/YC – Passivmodul;PHX.2321981;Phoenix Contact;2321981;;;1;stk;SPS / Automatisierungskomponente;;;FLKM-2KS40/PMT/ST/YC;SPS;;;;;;;;;;;4046356450270;;
 Phoenix Contact FL SWITCH 1108 REG – Industrial Ethernet Switch;PHX.1473643;Phoenix Contact;1473643;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 1108 REG;SPS;;;;;;;;;;;4063151884093;;
 Phoenix Contact IB IL 24 PSDI 16-PAC – Sicherheitsmodul;PHX.2700994;Phoenix Contact;2700994;;;1;stk;SPS / Automatisierungskomponente;;;IB IL 24 PSDI 16-PAC;SPS;;;;;;;;;;;4046356678995;;
-Phoenix Contact AXL F PSDO8/3 1F – Sicherheitsmodul;PHX.2701560;Phoenix Contact;2701560;;;1;stk;SPS / Automatisierungskomponente;;;AXL F PSDO8/3 1F;SPS;;;;;;;;;;;4046356769938;;
-Phoenix Contact AXL F PSDI8/4 1F – Sicherheitsmodul;PHX.2701559;Phoenix Contact;2701559;;;1;stk;SPS / Automatisierungskomponente;;;AXL F PSDI8/4 1F;SPS;;;;;;;;;;;4046356770026;;
+Phoenix Contact AXL F PSDO8/3 1F – Sicherheitsmodul;PHX.2701560;Phoenix Contact;2701560;;;1;stk;SPS / Automatisierungskomponente;;;AXL F PSDO8/3 1F;SPS;;;;;53.6;126.1;54;;;;4046356769938;;
+Phoenix Contact AXL F PSDI8/4 1F – Sicherheitsmodul;PHX.2701559;Phoenix Contact;2701559;;;1;stk;SPS / Automatisierungskomponente;;;AXL F PSDI8/4 1F;SPS;;;;;53.6;126.1;54;;;;4046356770026;;
 Phoenix Contact CABLE-D-37SUB/M/OE/0 – Kabel;PHX.2926632;Phoenix Contact;2926632;;;1;stk;SPS / Automatisierungskomponente;;;CABLE-D-37SUB/M/OE/0;SPS;;;;;;;;;;;4046356548267;;
 Phoenix Contact RAD-868-CONF-RF1 – Konfigurationsspeicher;PHX.2702197;Phoenix Contact;2702197;;;1;stk;SPS / Automatisierungskomponente;;;RAD-868-CONF-RF1;SPS;;;;;;;;;;;4055626014517;;
 Phoenix Contact CABLE-D-25SUB/M/OE/0 – Kabel;PHX.2926522;Phoenix Contact;2926522;;;1;stk;SPS / Automatisierungskomponente;;;CABLE-D-25SUB/M/OE/0;SPS;;;;;;;;;;;4046356548205;;
@@ -353,7 +353,7 @@ Phoenix Contact PP-RJ-RJ-F – Patch-Panel;PHX.2703020;Phoenix Contact;2703020;;
 Phoenix Contact INJ 1000 – Injektor;PHX.2703005;Phoenix Contact;2703005;;;1;stk;SPS / Automatisierungskomponente;;;INJ 1000;SPS;;;;;;;;;;;4055626462936;;
 Phoenix Contact PP-RJ-SC – Patch-Panel;PHX.2703016;Phoenix Contact;2703016;;;1;stk;SPS / Automatisierungskomponente;;;PP-RJ-SC;SPS;;;;;;;;;;;4055626462875;;
 Phoenix Contact INJ 1000-T – Injektor;PHX.2703006;Phoenix Contact;2703006;;;1;stk;SPS / Automatisierungskomponente;;;INJ 1000-T;SPS;;;;;;;;;;;4055626462943;;
-Phoenix Contact AXL F RTD8 1F – Temperaturmodul;PHX.2688077;Phoenix Contact;2688077;;;1;stk;SPS / Automatisierungskomponente;;;AXL F RTD8 1F;SPS;;;;;;;;;;;4046356501453;;
+Phoenix Contact AXL F RTD8 1F – Temperaturmodul;PHX.2688077;Phoenix Contact;2688077;;;1;stk;SPS / Automatisierungskomponente;;;AXL F RTD8 1F;SPS;;;;;53.6;126.1;54;;;;4046356501453;;
 Phoenix Contact SCX 4POE 2LX – Industrial Ethernet Switch;PHX.1102626;Phoenix Contact;1102626;;;1;stk;SPS / Automatisierungskomponente;;;SCX 4POE 2LX;SPS;;;;;;;;;;;4055626964324;;
 Phoenix Contact AXL F BK EIP – Buskoppler;PHX.2688394;Phoenix Contact;2688394;;;1;stk;SPS / Automatisierungskomponente;;;AXL F BK EIP;SPS;;;;;;;;;;;4046356606486;;
 Phoenix Contact VL3 UPC 120 GB M.2 S – Speicher;PHX.1536236;Phoenix Contact;1536236;;;1;stk;SPS / Automatisierungskomponente;;;VL3 UPC 120 GB M.2 S;SPS;;;;;;;;;;;4067923008601;;
@@ -394,13 +394,13 @@ Phoenix Contact MC 1000-MM ST – LWL-Umsetzer;PHX.1329818;Phoenix Contact;13298
 Phoenix Contact MC 1000-MM WDM B – LWL-Umsetzer;PHX.1329823;Phoenix Contact;1329823;;;1;stk;SPS / Automatisierungskomponente;;;MC 1000-MM WDM B;SPS;;;;;;;;;;;4063151625429;;
 Phoenix Contact FL SWITCH 1008T – Industrial Ethernet Switch;PHX.1085094;Phoenix Contact;1085094;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 1008T;SPS;;;;;;;;;;;4055626834443;;
 Phoenix Contact FL SWITCH 1108T – Industrial Ethernet Switch;PHX.1085088;Phoenix Contact;1085088;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 1108T;SPS;;;;;;;;;;;4055626833170;;
-Phoenix Contact AXL F PSAI8 I 1F – Sicherheitsmodul;PHX.1061424;Phoenix Contact;1061424;;;1;stk;SPS / Automatisierungskomponente;;;AXL F PSAI8 I 1F;SPS;;;;;;;;;;;4055626715391;;
+Phoenix Contact AXL F PSAI8 I 1F – Sicherheitsmodul;PHX.1061424;Phoenix Contact;1061424;;;1;stk;SPS / Automatisierungskomponente;;;AXL F PSAI8 I 1F;SPS;;;;;53.6;126.1;54;;;;4055626715391;;
 Phoenix Contact MC 1000-MM LC – LWL-Umsetzer;PHX.1329819;Phoenix Contact;1329819;;;1;stk;SPS / Automatisierungskomponente;;;MC 1000-MM LC;SPS;;;;;;;;;;;4063151625719;;
 Phoenix Contact AXL SE AO4 U -10-10 – Analogmodul;PHX.1487835;Phoenix Contact;1487835;;;1;stk;SPS / Automatisierungskomponente;;;AXL SE AO4 U -10-10;SPS;;;;;;;;;;;4063151931254;;
 Phoenix Contact AXL SE AI4 U -10-10 – Analogmodul;PHX.1487836;Phoenix Contact;1487836;;;1;stk;SPS / Automatisierungskomponente;;;AXL SE AI4 U -10-10;SPS;;;;;;;;;;;4063151931650;;
 Phoenix Contact LPWAN GATEWAY ANT/CA – Zubehör;PHX.1629754;Phoenix Contact;1629754;;;1;stk;SPS / Automatisierungskomponente;;;LPWAN GATEWAY ANT/CA;SPS;;;;;;;;;;;4067923147492;;
 Phoenix Contact FL WLAN 1121 – Funkmodul;PHX.1386092;Phoenix Contact;1386092;;;1;stk;SPS / Automatisierungskomponente;;;FL WLAN 1121;SPS;;;;;;;;;;;4063151761721;;
-Phoenix Contact AXL F CNT2 1H – Funktionsmodul;PHX.1028066;Phoenix Contact;1028066;;;1;stk;SPS / Automatisierungskomponente;;;AXL F CNT2 1H;SPS;;;;;;;;;;;4055626524252;;
+Phoenix Contact AXL F CNT2 1H – Funktionsmodul;PHX.1028066;Phoenix Contact;1028066;;;1;stk;SPS / Automatisierungskomponente;;;AXL F CNT2 1H;SPS;;;;;35;126.1;54;;;;4055626524252;;
 Phoenix Contact AXL E IOL DI16 M12 6 – Digitalmodul;PHX.1480998;Phoenix Contact;1480998;;;1;stk;SPS / Automatisierungskomponente;;;AXL E IOL DI16 M12 6;SPS;;;;;;;;;;;4063151900502;;
 Phoenix Contact FL SWITCH EP7400-PNL – Montageplatte;PHX.1380736;Phoenix Contact;1380736;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH EP7400-PNL;SPS;;;;;;;;;;;4063151751067;;
 Phoenix Contact FL WLAN 1120 – Funkmodul;PHX.1386091;Phoenix Contact;1386091;;;1;stk;SPS / Automatisierungskomponente;;;FL WLAN 1120;SPS;;;;;;;;;;;4063151762308;;
@@ -503,7 +503,7 @@ Phoenix Contact UM 45-FLK50 – Übergabemodul;PHX.2962612;Phoenix Contact;29626
 Phoenix Contact IBS IL 24 BK-T/U-PAC – Buskoppler;PHX.2861580;Phoenix Contact;2861580;;;1;stk;SPS / Automatisierungskomponente;;;IBS IL 24 BK-T/U-PAC;SPS;;;;;;;;;;;4017918894436;;
 Phoenix Contact IBS IL 24 RB-T-PAC – Kommunikationsmodul;PHX.2861441;Phoenix Contact;2861441;;;1;stk;SPS / Automatisierungskomponente;;;IBS IL 24 RB-T-PAC;SPS;;;;;;;;;;;4017918894375;;
 Phoenix Contact SUBCON-PLUS-CAN/35/P – D-SUB-Busstecker;PHX.2902324;Phoenix Contact;2902324;;;1;stk;SPS / Automatisierungskomponente;;;SUBCON-PLUS-CAN/35/P;SPS;;;;;;;;;;;4046356655026;;
-Phoenix Contact AXL F PWR 1H – Einspeisemodul;PHX.2688297;Phoenix Contact;2688297;;;1;stk;SPS / Automatisierungskomponente;;;AXL F PWR 1H;SPS;;;;;;;;;;;4046356566209;;
+Phoenix Contact AXL F PWR 1H – Einspeisemodul;PHX.2688297;Phoenix Contact;2688297;;;1;stk;SPS / Automatisierungskomponente;;;AXL F PWR 1H;SPS;;;;;35;126.1;54;;;;4046356566209;;
 Phoenix Contact FLK 40/EZ-DR/ 300/KO – Kabel;PHX.2289036;Phoenix Contact;2289036;;;1;stk;SPS / Automatisierungskomponente;;;FLK 40/EZ-DR/ 300/KO;SPS;;;;;;;;;;;4017918057428;;
 Phoenix Contact CABLE-D25SUB/S/S/100 – Kabel;PHX.2305635;Phoenix Contact;2305635;;;1;stk;SPS / Automatisierungskomponente;;;CABLE-D25SUB/S/S/100;SPS;;;;;;;;;;;4046356011976;;
 Phoenix Contact GW DEVICE SERVER 2E/ – Schnittstellenwandler;PHX.2702763;Phoenix Contact;2702763;;;1;stk;SPS / Automatisierungskomponente;;;GW DEVICE SERVER 2E/;SPS;;;;;;;;;;;4055626339184;;
@@ -515,7 +515,7 @@ Phoenix Contact VFC-PT/D9SUB/M – Übergabemodul;PHX.1278825;Phoenix Contact;12
 Phoenix Contact IB IL 24 SEG/F-PAC – Segmentierungsmodul;PHX.2861373;Phoenix Contact;2861373;;;1;stk;SPS / Automatisierungskomponente;;;IB IL 24 SEG/F-PAC;SPS;;;;;;;;;;;4017918894313;;
 Phoenix Contact AXL SE AO4 U 0-10 – Analogmodul;PHX.1088126;Phoenix Contact;1088126;;;1;stk;SPS / Automatisierungskomponente;;;AXL SE AO4 U 0-10;SPS;;;;;;;;;;;4055626886367;;
 Phoenix Contact AXL F RTD4 XC 1H – Temperaturmodul;PHX.1035430;Phoenix Contact;1035430;;;1;stk;SPS / Automatisierungskomponente;;;AXL F RTD4 XC 1H;SPS;;;;;;;;;;;4055626541839;;
-Phoenix Contact AXL F IF CAN 1H – Kommunikationsmodul;PHX.2702668;Phoenix Contact;2702668;;;1;stk;SPS / Automatisierungskomponente;;;AXL F IF CAN 1H;SPS;;;;;;;;;;;4055626317175;;
+Phoenix Contact AXL F IF CAN 1H – Kommunikationsmodul;PHX.2702668;Phoenix Contact;2702668;;;1;stk;SPS / Automatisierungskomponente;;;AXL F IF CAN 1H;SPS;;;;;35;126.1;54;;;;4055626317175;;
 Phoenix Contact CABLE-D-15SUB/F/OE/0 – Kabel;PHX.2926137;Phoenix Contact;2926137;;;1;stk;SPS / Automatisierungskomponente;;;CABLE-D-15SUB/F/OE/0;SPS;;;;;;;;;;;4046356546812;;
 Phoenix Contact VL3 PPCS10 2430 – HMIs + Industrie-PC, Panel-PC;PHX.1494297;Phoenix Contact;1494297;;;1;stk;SPS / Automatisierungskomponente;;;VL3 PPCS10 2430;SPS;;;;;;;;;;;4063151942656;;
 Phoenix Contact RAD-MEMORY – Konfigurationsspeicher;PHX.2902828;Phoenix Contact;2902828;;;1;stk;SPS / Automatisierungskomponente;;;RAD-MEMORY;SPS;;;;;;;;;;;4046356726962;;
@@ -524,7 +524,7 @@ Phoenix Contact CABLE-D37SUB/B/B/150 – Kabel;PHX.2900763;Phoenix Contact;29007
 Phoenix Contact FLK 50/4X14/EZ-DR/ 3 – Kabel;PHX.2296728;Phoenix Contact;2296728;;;1;stk;SPS / Automatisierungskomponente;;;FLK 50/4X14/EZ-DR/ 3;SPS;;;;;;;;;;;4017918593742;;
 Phoenix Contact NEARFI 2000 R – Induktive Koppler;PHX.1433040;Phoenix Contact;1433040;;;1;stk;SPS / Automatisierungskomponente;;;NEARFI 2000 R;SPS;;;;;;;;;;;4063151805517;;
 Phoenix Contact NEARFI 2000 B – Induktive Koppler;PHX.1433041;Phoenix Contact;1433041;;;1;stk;SPS / Automatisierungskomponente;;;NEARFI 2000 B;SPS;;;;;;;;;;;4063151805807;;
-Phoenix Contact AXL F MA DALI2 1H – Kommunikationsmodul;PHX.2702864;Phoenix Contact;2702864;;;1;stk;SPS / Automatisierungskomponente;;;AXL F MA DALI2 1H;SPS;;;;;;;;;;;4055626463360;;
+Phoenix Contact AXL F MA DALI2 1H – Kommunikationsmodul;PHX.2702864;Phoenix Contact;2702864;;;1;stk;SPS / Automatisierungskomponente;;;AXL F MA DALI2 1H;SPS;;;;;35;126.1;54;;;;4055626463360;;
 Phoenix Contact VL3 UPC 1110 – HMIs + Industrie-PC, Box-PC;PHX.1433148;Phoenix Contact;1433148;;;1;stk;SPS / Automatisierungskomponente;;;VL3 UPC 1110;SPS;;;;;;;;;;;4063151799854;;
 Phoenix Contact ANT-OMNI-2459-04 – Antenne;PHX.1284780;Phoenix Contact;1284780;;;1;stk;SPS / Automatisierungskomponente;;;ANT-OMNI-2459-04;SPS;;;;;;;;;;;4063151490621;;
 Phoenix Contact FL SWITCH 4004T-8POE – Industrial Ethernet Switch;PHX.1026922;Phoenix Contact;1026922;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 4004T-8POE;SPS;;;;;;;;;;;4055626519548;;
@@ -635,8 +635,8 @@ Phoenix Contact PSI-TERMINATOR-PB-TB – Abschlusswiderstand;PHX.2702636;Phoenix
 Phoenix Contact FL SWITCH 2308 PN – Industrial Ethernet Switch;PHX.1009220;Phoenix Contact;1009220;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 2308 PN;SPS;;;;;;;;;;;4055626481913;;
 Phoenix Contact FL SWITCH 1924 – Industrial Ethernet Switch;PHX.2891057;Phoenix Contact;2891057;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 1924;SPS;;;;;;;;;;;4046356763158;;
 Phoenix Contact AXL F BK PN TPS – Buskoppler;PHX.2403869;Phoenix Contact;2403869;;;1;stk;SPS / Automatisierungskomponente;;;AXL F BK PN TPS;SPS;;;;;;;;;;;4055626345826;;
-Phoenix Contact AXL F DO8/2 2A 1H – Digitalmodul;PHX.2688381;Phoenix Contact;2688381;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DO8/2 2A 1H;SPS;;;;;;;;;;;4046356606479;;
-Phoenix Contact AXL F DI8/2 24DC 1F – Digitalmodul;PHX.2702783;Phoenix Contact;2702783;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DI8/2 24DC 1F;SPS;;;;;;;;;;;4055626320540;;
+Phoenix Contact AXL F DO8/2 2A 1H – Digitalmodul;PHX.2688381;Phoenix Contact;2688381;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DO8/2 2A 1H;SPS;;;;;35;126.1;54;;;;4046356606479;;
+Phoenix Contact AXL F DI8/2 24DC 1F – Digitalmodul;PHX.2702783;Phoenix Contact;2702783;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DI8/2 24DC 1F;SPS;;;;;53.6;126.1;54;;;;4055626320540;;
 Phoenix Contact AXL P TERM PAIR – Klemmenblock;PHX.2316402;Phoenix Contact;2316402;;;1;stk;SPS / Automatisierungskomponente;;;AXL P TERM PAIR;SPS;;;;;;;;;;;4055626368313;;
 Phoenix Contact VIP-3/PT/FLK40 – Übergabemodul;PHX.2903793;Phoenix Contact;2903793;;;1;stk;SPS / Automatisierungskomponente;;;VIP-3/PT/FLK40;SPS;;;;;;;;;;;4046356796675;;
 Phoenix Contact VIP-2/PT/D15SUB/F – Übergabemodul;PHX.2903780;Phoenix Contact;2903780;;;1;stk;SPS / Automatisierungskomponente;;;VIP-2/PT/D15SUB/F;SPS;;;;;;;;;;;4046356796552;;
@@ -729,7 +729,7 @@ Phoenix Contact GW HART USB MODEM – Kabeladapter;PHX.1003824;Phoenix Contact;1
 Phoenix Contact FL NAT 2304-2GC-2SFP – Industrial Ethernet Switch;PHX.2702981;Phoenix Contact;2702981;;;1;stk;SPS / Automatisierungskomponente;;;FL NAT 2304-2GC-2SFP;SPS;;;;;;;;;;;4055626446035;;
 Phoenix Contact GW PL ETH/UNI-BUS – HART-Ethernet-Multiplexer;PHX.2702233;Phoenix Contact;2702233;;;1;stk;SPS / Automatisierungskomponente;;;GW PL ETH/UNI-BUS;SPS;;;;;;;;;;;4055626067049;;
 Phoenix Contact GW PL HART4-R-BUS – Protokollkonverter;PHX.2702879;Phoenix Contact;2702879;;;1;stk;SPS / Automatisierungskomponente;;;GW PL HART4-R-BUS;SPS;;;;;;;;;;;4055626384788;;
-Phoenix Contact AXL F DO64/1 2F – Digitalmodul;PHX.2702053;Phoenix Contact;2702053;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DO64/1 2F;SPS;;;;;;;;;;;4046356932486;;
+Phoenix Contact AXL F DO64/1 2F – Digitalmodul;PHX.2702053;Phoenix Contact;2702053;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DO64/1 2F;SPS;;;;;53.6;129.9;54;;;;4046356932486;;
 Phoenix Contact IB IL 24 LPSDO 8 V3- – Sicherheitsmodul;PHX.2701625;Phoenix Contact;2701625;;;1;stk;SPS / Automatisierungskomponente;;;IB IL 24 LPSDO 8 V3-;SPS;;;;;;;;;;;4046356770033;;
 Phoenix Contact PSM-ME-RS485/RS485-P – Repeater;PHX.2744429;Phoenix Contact;2744429;;;1;stk;SPS / Automatisierungskomponente;;;PSM-ME-RS485/RS485-P;SPS;;;;;;;;;;;4017918171797;;
 Phoenix Contact PSI-MOS-PROFIB/FO 85 – LWL-Umsetzer;PHX.2708274;Phoenix Contact;2708274;;;1;stk;SPS / Automatisierungskomponente;;;PSI-MOS-PROFIB/FO 85;SPS;;;;;;;;;;;4017918973971;;
@@ -977,7 +977,7 @@ Phoenix Contact TP 6101-WXPS – Touchpanel;PHX.1190417;Phoenix Contact;1190417;
 Phoenix Contact FL SWITCH 1824 – Industrial Ethernet Switch;PHX.2891041;Phoenix Contact;2891041;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 1824;SPS;;;;;;;;;;;4046356587952;;
 Phoenix Contact ILB BT ADIO MUX – Funk-Set;PHX.2702875;Phoenix Contact;2702875;;;1;stk;SPS / Automatisierungskomponente;;;ILB BT ADIO MUX;SPS;;;;;;;;;;;4055626369846;;
 Phoenix Contact SUBCON-SHORT-SCREW – Schraube;PHX.2799694;Phoenix Contact;2799694;;;1;stk;SPS / Automatisierungskomponente;;;SUBCON-SHORT-SCREW;SPS;;;;;;;;;;;4017918155759;;
-Phoenix Contact AXL F UTH4 1H – Temperaturmodul;PHX.2688598;Phoenix Contact;2688598;;;1;stk;SPS / Automatisierungskomponente;;;AXL F UTH4 1H;SPS;;;;;;;;;;;4046356780117;;
+Phoenix Contact AXL F UTH4 1H – Temperaturmodul;PHX.2688598;Phoenix Contact;2688598;;;1;stk;SPS / Automatisierungskomponente;;;AXL F UTH4 1H;SPS;;;;;35;126.1;54;;;;4046356780117;;
 Phoenix Contact FL EPA RMS – Tragschienenadapter;PHX.2701133;Phoenix Contact;2701133;;;1;stk;SPS / Automatisierungskomponente;;;FL EPA RMS;SPS;;;;;;;;;;;4046356712378;;
 Phoenix Contact FL MC EF WDM-B SC – LWL-Umsetzer;PHX.2902659;Phoenix Contact;2902659;;;1;stk;SPS / Automatisierungskomponente;;;FL MC EF WDM-B SC;SPS;;;;;;;;;;;4046356669696;;
 Phoenix Contact SD FLASH 8GB PLCNEXT – Programm-/Konfigurationsspeicher;PHX.1061701;Phoenix Contact;1061701;;;1;stk;SPS / Automatisierungskomponente;;;SD FLASH 8GB PLCNEXT;SPS;;;;;;;;;;;4055626717012;;
@@ -998,7 +998,7 @@ Phoenix Contact FLK-MIL50/EZ-DR/KS/1 – Kabel;PHX.2314804;Phoenix Contact;23148
 Phoenix Contact FLK 40-PA/EZ-DR/KS/1 – Frontadapter;PHX.2314370;Phoenix Contact;2314370;;;1;stk;SPS / Automatisierungskomponente;;;FLK 40-PA/EZ-DR/KS/1;SPS;;;;;;;;;;;4046356102025;;
 Phoenix Contact UMK-RJ45/S/8PTDA – Passivmodul;PHX.2900682;Phoenix Contact;2900682;;;1;stk;SPS / Automatisierungskomponente;;;UMK-RJ45/S/8PTDA;SPS;;;;;;;;;;;4046356524353;;
 Phoenix Contact FL MGUARD 1102 – Router;PHX.1153079;Phoenix Contact;1153079;;;1;stk;SPS / Automatisierungskomponente;;;FL MGUARD 1102;SPS;;;;;;;;;;;4063151152413;;
-Phoenix Contact AXL F RS UNI 1H – Kommunikationsmodul;PHX.2688666;Phoenix Contact;2688666;;;1;stk;SPS / Automatisierungskomponente;;;AXL F RS UNI 1H;SPS;;;;;;;;;;;4046356730860;;
+Phoenix Contact AXL F RS UNI 1H – Kommunikationsmodul;PHX.2688666;Phoenix Contact;2688666;;;1;stk;SPS / Automatisierungskomponente;;;AXL F RS UNI 1H;SPS;;;;;35;126.1;54;;;;4046356730860;;
 Phoenix Contact RAD-CONF-RF3 – Konfigurationsspeicher;PHX.2902814;Phoenix Contact;2902814;;;1;stk;SPS / Automatisierungskomponente;;;RAD-CONF-RF3;SPS;;;;;;;;;;;4046356681568;;
 Phoenix Contact SCX 2POE 2LX – Industrial Ethernet Switch;PHX.1108543;Phoenix Contact;1108543;;;1;stk;SPS / Automatisierungskomponente;;;SCX 2POE 2LX;SPS;;;;;;;;;;;4063151013196;;
 Phoenix Contact SCX-CLAMP 14X51-127 – Mastschelle;PHX.1175556;Phoenix Contact;1175556;;;1;stk;SPS / Automatisierungskomponente;;;SCX-CLAMP 14X51-127;SPS;;;;;;;;;;;4063151205799;;
@@ -1035,7 +1035,7 @@ Phoenix Contact AXL F DI16/1 DO8/2-2 – Digitalmodul;PHX.2702291;Phoenix Contac
 Phoenix Contact BWP 2070W – Webpanel;PHX.1060632;Phoenix Contact;1060632;;;1;stk;SPS / Automatisierungskomponente;;;BWP 2070W;SPS;;;;;;;;;;;4055626711652;;
 Phoenix Contact AXL F DOR4/2 AC/220D – Relaismodul;PHX.2700608;Phoenix Contact;2700608;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DOR4/2 AC/220D;SPS;;;;;;;;;;;4046356916486;;
 Phoenix Contact AXL F IOL8 2H – Kommunikationsmodul;PHX.1027843;Phoenix Contact;1027843;;;1;stk;SPS / Automatisierungskomponente;;;AXL F IOL8 2H;SPS;;;;;;;;;;;4055626523552;;
-Phoenix Contact AXL F SGI2 1H – Analogmodul;PHX.2702911;Phoenix Contact;2702911;;;1;stk;SPS / Automatisierungskomponente;;;AXL F SGI2 1H;SPS;;;;;;;;;;;4055626459288;;
+Phoenix Contact AXL F SGI2 1H – Analogmodul;PHX.2702911;Phoenix Contact;2702911;;;1;stk;SPS / Automatisierungskomponente;;;AXL F SGI2 1H;SPS;;;;;35;126.1;54;;;;4055626459288;;
 Phoenix Contact FL SWITCH 1001T-4POE – Industrial Ethernet Switch;PHX.1026932;Phoenix Contact;1026932;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 1001T-4POE;SPS;;;;;;;;;;;4055626520346;;
 Phoenix Contact AXC 1050 XC – Steuerung;PHX.2701295;Phoenix Contact;2701295;;;1;stk;SPS / Automatisierungskomponente;;;AXC 1050 XC;SPS;;;;;;;;;;;4055626000091;;
 Phoenix Contact FL SWITCH 2314-2SFP – Industrial Ethernet Switch;PHX.1006191;Phoenix Contact;1006191;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 2314-2SFP;SPS;;;;;;;;;;;4055626477503;;
@@ -1056,8 +1056,8 @@ Phoenix Contact WP 6156-WHPS – Webpanel;PHX.1290803;Phoenix Contact;1290803;;;
 Phoenix Contact WP 6070-WVPS – Webpanel;PHX.1290800;Phoenix Contact;1290800;;;1;stk;SPS / Automatisierungskomponente;;;WP 6070-WVPS;SPS;;;;;;;;;;;4063151522568;;
 Phoenix Contact WP 6101-WXPS – Webpanel;PHX.1290801;Phoenix Contact;1290801;;;1;stk;SPS / Automatisierungskomponente;;;WP 6101-WXPS;SPS;;;;;;;;;;;4063151523039;;
 Phoenix Contact WP 6121-WXPS – HMIs + Industrie-PC, Webpanel;PHX.1290802;Phoenix Contact;1290802;;;1;stk;SPS / Automatisierungskomponente;;;WP 6121-WXPS;SPS;;;;;;;;;;;4063151522650;;
-Phoenix Contact AXL F DI16/1 HS 1H – Digitalmodul;PHX.2701722;Phoenix Contact;2701722;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DI16/1 HS 1H;SPS;;;;;;;;;;;4046356801645;;
-Phoenix Contact AXL F DO16 FLK 1H – Digitalmodul;PHX.2701813;Phoenix Contact;2701813;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DO16 FLK 1H;SPS;;;;;;;;;;;4046356881302;;
+Phoenix Contact AXL F DI16/1 HS 1H – Digitalmodul;PHX.2701722;Phoenix Contact;2701722;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DI16/1 HS 1H;SPS;;;;;35;126.1;54;;;;4046356801645;;
+Phoenix Contact AXL F DO16 FLK 1H – Digitalmodul;PHX.2701813;Phoenix Contact;2701813;;;1;stk;SPS / Automatisierungskomponente;;;AXL F DO16 FLK 1H;SPS;;;;;35;126.1;54;;;;4046356881302;;
 Phoenix Contact AXL F AI8 XC 1F – Analogmodul;PHX.2701232;Phoenix Contact;2701232;;;1;stk;SPS / Automatisierungskomponente;;;AXL F AI8 XC 1F;SPS;;;;;;;;;;;4046356730495;;
 Phoenix Contact AXL F UTH8 XC 1F – Temperaturmodul;PHX.2702464;Phoenix Contact;2702464;;;1;stk;SPS / Automatisierungskomponente;;;AXL F UTH8 XC 1F;SPS;;;;;;;;;;;4055626459264;;
 Phoenix Contact FL SWITCH 2204-2TC-2 – Industrial Ethernet Switch;PHX.2702334;Phoenix Contact;2702334;;;1;stk;SPS / Automatisierungskomponente;;;FL SWITCH 2204-2TC-2;SPS;;;;;;;;;;;4055626129006;;
