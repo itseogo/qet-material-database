@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-29T22:06:49Z",
-  "commit": "416af9c",
+  "database_updated": "2026-12-29T22:26:47Z",
+  "commit": "095b7c8",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "08d74531fb241d412c05efc421cbf2b40b885547d268dddbaff8c009145602c8",
+  "all_sha256": "4bb6211e170632451952416802712f2949f84e4e50ec0d0326a9e0f583f6ecc8",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T22:06:49Z",
-      "sha256": "173473cd51ce56656a2daa41e6c4948b8b9eefe28241758cd4f3744f26c5ec93"
+      "updated": "2026-12-29T22:26:47Z",
+      "sha256": "4cc873b86a3985017a7435b0512638e4edd981d480702db0eba16a28f2239d9c"
     },
     {
       "id": "abl",
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T19:52:11Z",
+      "updated": "2026-12-29T22:26:47Z",
       "sha256": "10631a155d5b787d6d6a4d349e31075691b5827c3067d87f31751fcdfe6f341d"
     },
     {
@@ -993,7 +993,7 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T19:59:12Z",
+      "updated": "2026-12-29T22:26:47Z",
       "sha256": "b3026be5be5d25849d74f8c4415169cf29ea402b3d03c91b7e9659b10db95985"
     },
     {
