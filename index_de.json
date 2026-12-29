@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T23:37:05Z",
-  "commit": "9643c61",
+  "database_updated": "2026-12-29T23:52:10Z",
+  "commit": "e3527b8",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "8c9b2f067bed43bf1a9fde349c358b0035f6f31bd0e551fe39e0c1b809214756",
+  "all_sha256": "f5cbeaa0481bca225f280d051c258f57d891cd1b8ce0450bda5bba37ae3174f5",
   "manufacturers": [
     {
       "id": "abb",
@@ -945,7 +945,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T19:59:12Z",
+      "updated": "2026-12-29T23:52:10Z",
       "sha256": "679f94df30d7c121cfee5261625bc1a9b54203c62d43ed395b87d6a374091728"
     },
     {
@@ -994,7 +994,7 @@
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
       "updated": "2026-12-29T22:26:47Z",
-      "sha256": "7c4c9733dd02db4f6a182f0c447c887eb329ad8e580ad41ec1217ea9792238c5"
+      "sha256": "4a1c5d85894da1e6a1617abac4addccdf983db52504bbabc23b65090c5e24682"
     },
     {
       "id": "sma",
