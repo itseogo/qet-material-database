@@ -1,8 +1,8 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
 Rittal 3052.000 Sammelschienenhalter 3-polig, 185 mm Mittenabstand, für E-Cu 50-80x10 mm;RIT.3052.000;Rittal;3052.000;;;1;stk;Sammelschienenhalter;;;SV 3052.000;Klemmen;;;;;24;515;51;;;;4028177035751;;
-Rittal 3085.000 Sammelschienen-Abdeckprofil für E-Cu 40x10 bis 60x10 mm, L=1000 mm;RIT.3085.000;Rittal;3085.000;;;1;stk;Abdeckprofil;;;SV 3085.000;Klemmen;;;;;;;;;;;4028177036239;;
-Rittal 3092.000 Sammelschienen-Abdeckprofil für E-Cu 12x5 bis 30x10 mm, L=1000 mm;RIT.3092.000;Rittal;3092.000;;;1;stk;Abdeckprofil;;;SV 3092.000;Klemmen;;;;;;;;;;;4028177036383;;
+Rittal 3085.000 Sammelschienen-Abdeckprofil für E-Cu 40x10 bis 60x10 mm, L=1000 mm;RIT.3085.000;Rittal;3085.000;;;1;stk;Abdeckprofil;;;SV 3085.000;Klemmen;;;;;895;;;;;;4028177036239;;
+Rittal 3092.000 Sammelschienen-Abdeckprofil für E-Cu 12x5 bis 30x10 mm, L=1000 mm;RIT.3092.000;Rittal;3092.000;;;1;stk;Abdeckprofil;;;SV 3092.000;Klemmen;;;;;895;;;;;;4028177036383;;
 Rittal 3439.010 Anschlussadapter 600A, 3-polig, Leitungsabgang oben/unten (60 mm);RIT.3439.010;Rittal;3439.010;;;1;stk;Anschlussadapter;;;SV 3439.010;Klemmen;;600 A;;;180;247;;;;;4028177236295;;
 Rittal 3526.000 PLS Spezial-Sammelschiene E-Cu (PLS800), L=1095 mm, 5 mm Schienenstärke;RIT.3526.000;Rittal;3526.000;;;1;stk;Sammelschiene;;;SV 3526.000;Klemmen;;800 A;;;1200;40;;;;;4028177043725;;
 Rittal 3580.000 Sammelschiene E-Cu 12x5 mm, L=2400 mm;RIT.3580.000;Rittal;3580.000;;;1;stk;Sammelschiene;;;SV 3580.000;Klemmen;;204 A;;;12;5;;;;;4028177044746;;
@@ -28,8 +28,8 @@ Rittal 9340.200 Abdeckprofil L=700 mm (60 mm Flachschienensystem, 3-polig);RIT.9
 Rittal 9340.210 Abdeckprofil L=1100 mm (60 mm Flachschienensystem, 3-polig);RIT.9340.210;Rittal;9340.210;;;1;stk;Abdeckprofil;;;SV 9340.210;Klemmen;;;;;;;;;;;4028177502437;;
 Rittal 9340.214 Abdeckprofil L=1100 mm (60 mm Flachschienensystem, 4-polig);RIT.9340.214;Rittal;9340.214;;;1;stk;Abdeckprofil;;;SV 9340.214;Klemmen;;;;;;;;;;;4028177536746;;
 Rittal 9340.510 OM-Adapter 32A, 3-polig, BxH 45x208mm, TS45C (60 mm);RIT.9340.510;Rittal;9340.510;;;1;stk;Geräteadapter;;;SV 9340.510;Klemmen;;32 A;;;45;208;;;;;4028177502611;;
-Rittal 9341.000 Sammelschienenhalter PLS800, 3-polig, 60 mm Mittenabstand;RIT.9341.000;Rittal;9341.000;;;1;stk;Sammelschienenhalter;;;SV 9341.000;Klemmen;;;;;;;;;;;4028177502772;;
-Rittal 9341.050 Sammelschienenhalter PLS800 (UL), 3-polig, 60 mm Mittenabstand;RIT.9341.050;Rittal;9341.050;;;1;stk;Sammelschienenhalter;;;SV 9341.050;Klemmen;;;;;;;;;;;4028177525634;;
+Rittal 9341.000 Sammelschienenhalter PLS800, 3-polig, 60 mm Mittenabstand;RIT.9341.000;Rittal;9341.000;;;1;stk;Sammelschienenhalter;;;SV 9341.000;Klemmen;;;;;25;208;60;;;;4028177502772;;
+Rittal 9341.050 Sammelschienenhalter PLS800 (UL), 3-polig, 60 mm Mittenabstand;RIT.9341.050;Rittal;9341.050;;;1;stk;Sammelschienenhalter;;;SV 9341.050;Klemmen;;;;;25;208;60;;;;4028177525634;;
 Rittal 9341.100 Bodenwanne L=500 mm (PLS800, 3-polig);RIT.9341.100;Rittal;9341.100;;;1;stk;Bodenwanne;;;SV 9341.100;Klemmen;;;;;;;;;;;4028177502796;;
 Rittal 9341.110 Bodenwanne L=700 mm (PLS800, 3-polig);RIT.9341.110;Rittal;9341.110;;;1;stk;Bodenwanne;;;SV 9341.110;Klemmen;;;;;;;;;;;4028177502802;;
 Rittal 9341.120 Bodenwanne L=900 mm (PLS800, 3-polig);RIT.9341.120;Rittal;9341.120;;;1;stk;Bodenwanne;;;SV 9341.120;Klemmen;;;;;;;;;;;4028177502819;;
@@ -49,7 +49,7 @@ Rittal 9342.310 Anschlussadapter 800A (3x1-polig), Leitungsabgang oben/unten (60
 Rittal 9342.410 CB Geräteadapter 100A, 3-polig, Leitungsabgang unten (60 mm);RIT.9342.410;Rittal;9342.410;;;1;stk;Geräteadapter;;;SV 9342.410;Klemmen;;100 A;;;72;210;;;;;4028177503762;;
 Rittal 9345.610 CB-Geräteadapter 250A, 3-polig, Leitungsabgang unten (60 mm);RIT.9345.610;Rittal;9345.610;;;1;stk;Geräteadapter;;;SV 9345.610;Klemmen;;250 A;;;105;240;;;;;4028177679986;;
 Rittal 9350.010 Sammelschienen-Abdeckprofil für E-Cu 12/15x5 mm, L=1000 mm;RIT.9350.010;Rittal;9350.010;;;1;stk;Abdeckprofil;;;SV 9350.010;Klemmen;;;;;12;;;;;;4028177219557;;
-Rittal 9350.060 Sammelschienen-Abdeckprofil für E-Cu 12/15x10 mm, L=1000 mm;RIT.9350.060;Rittal;9350.060;;;1;stk;Abdeckprofil;;;SV 9350.060;Klemmen;;;;;;;;;;;4028177219540;;
+Rittal 9350.060 Sammelschienen-Abdeckprofil für E-Cu 12/15x10 mm, L=1000 mm;RIT.9350.060;Rittal;9350.060;;;1;stk;Abdeckprofil;;;SV 9350.060;Klemmen;;;;;895;;;;;;4028177219540;;
 Rittal 9360.220 RiLineX Anschlussadapter 3-pole, B: 90 mm, max. 150 mm², Klemmraum BH: 20x20 mm;RIT.9360.220;Rittal;9360.220;;;1;stk;Anschlussadapter;;;RX 9360.220;Klemmen;;250 A;;;90;239.4;94.6;;;;4028177997240;;
 Rittal 9360.720 Geräteadapter 25 A, AWG 12, 3-polig, B: 45 mm;RIT.9360.720;Rittal;9360.720;;;1;stk;Geräteadapter;;;RX 9360.720;Klemmen;;25 A;;;45;239.4;36.2;;;;4028177997028;;
 Rittal 9360.740 Geräteadapter 45 A, AWG 8, 3-polig, B: 54 mm;RIT.9360.740;Rittal;9360.740;;;1;stk;Geräteadapter;;;RX 9360.740;Klemmen;;45 A;;;54;239.4;36.2;;;;4028177997004;;

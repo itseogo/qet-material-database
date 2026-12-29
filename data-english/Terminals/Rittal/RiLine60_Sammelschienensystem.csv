@@ -1,8 +1,8 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN;Coil voltage;Power rating
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
 Rittal 3052.000 busbar support 3-pole, 185 mm bar centre distance, for E-Cu 50-80x10 mm;RIT.3052.000;Rittal;3052.000;;;1;pcs;Busbar support;;;SV 3052.000;Terminals;;;;;24;515;51;;;;4028177035751;;
-Rittal 3085.000 busbar cover section for E-Cu 40x10 to 60x10 mm, L=1000 mm;RIT.3085.000;Rittal;3085.000;;;1;pcs;Cover section;;;SV 3085.000;Terminals;;;;;;;;;;;4028177036239;;
-Rittal 3092.000 busbar cover section for E-Cu 12x5 to 30x10 mm, L=1000 mm;RIT.3092.000;Rittal;3092.000;;;1;pcs;Cover section;;;SV 3092.000;Terminals;;;;;;;;;;;4028177036383;;
+Rittal 3085.000 busbar cover section for E-Cu 40x10 to 60x10 mm, L=1000 mm;RIT.3085.000;Rittal;3085.000;;;1;pcs;Cover section;;;SV 3085.000;Terminals;;;;;895;;;;;;4028177036239;;
+Rittal 3092.000 busbar cover section for E-Cu 12x5 to 30x10 mm, L=1000 mm;RIT.3092.000;Rittal;3092.000;;;1;pcs;Cover section;;;SV 3092.000;Terminals;;;;;895;;;;;;4028177036383;;
 Rittal 3439.010 connection adaptor 600A, 3-pole, top/bottom cable outlet (60 mm);RIT.3439.010;Rittal;3439.010;;;1;pcs;Connection adaptor;;;SV 3439.010;Terminals;;600 A;;;180;247;;;;;4028177236295;;
 Rittal 3526.000 PLS special busbar E-Cu (PLS800), L=1095 mm, 5 mm Rail thickness;RIT.3526.000;Rittal;3526.000;;;1;pcs;Busbar;;;SV 3526.000;Terminals;;800 A;;;1200;40;;;;;4028177043725;;
 Rittal 3580.000 busbar E-Cu 12x5 mm, L=2400 mm;RIT.3580.000;Rittal;3580.000;;;1;pcs;Busbar;;;SV 3580.000;Terminals;;204 A;;;12;5;;;;;4028177044746;;
@@ -28,8 +28,8 @@ Rittal 9340.200 cover section L=700 mm (60 mm flat bar system, 3-pole);RIT.9340.
 Rittal 9340.210 cover section L=1100 mm (60 mm flat bar system, 3-pole);RIT.9340.210;Rittal;9340.210;;;1;pcs;Cover section;;;SV 9340.210;Terminals;;;;;;;;;;;4028177502437;;
 Rittal 9340.214 cover section L=1100 mm (60 mm flat bar system, 4-pole);RIT.9340.214;Rittal;9340.214;;;1;pcs;Cover section;;;SV 9340.214;Terminals;;;;;;;;;;;4028177536746;;
 Rittal 9340.510 OM-Adapter 32A, 3-pole, BxH 45x208mm, TS45C (60 mm);RIT.9340.510;Rittal;9340.510;;;1;pcs;Component adaptor;;;SV 9340.510;Terminals;;32 A;;;45;208;;;;;4028177502611;;
-Rittal 9341.000 busbar support PLS800, 3-pole, 60 mm bar centre distance;RIT.9341.000;Rittal;9341.000;;;1;pcs;Busbar support;;;SV 9341.000;Terminals;;;;;;;;;;;4028177502772;;
-Rittal 9341.050 busbar support PLS800 (UL), 3-pole, 60 mm bar centre distance;RIT.9341.050;Rittal;9341.050;;;1;pcs;Busbar support;;;SV 9341.050;Terminals;;;;;;;;;;;4028177525634;;
+Rittal 9341.000 busbar support PLS800, 3-pole, 60 mm bar centre distance;RIT.9341.000;Rittal;9341.000;;;1;pcs;Busbar support;;;SV 9341.000;Terminals;;;;;25;208;60;;;;4028177502772;;
+Rittal 9341.050 busbar support PLS800 (UL), 3-pole, 60 mm bar centre distance;RIT.9341.050;Rittal;9341.050;;;1;pcs;Busbar support;;;SV 9341.050;Terminals;;;;;25;208;60;;;;4028177525634;;
 Rittal 9341.100 base tray L=500 mm (PLS800, 3-pole);RIT.9341.100;Rittal;9341.100;;;1;pcs;Base tray;;;SV 9341.100;Terminals;;;;;;;;;;;4028177502796;;
 Rittal 9341.110 base tray L=700 mm (PLS800, 3-pole);RIT.9341.110;Rittal;9341.110;;;1;pcs;Base tray;;;SV 9341.110;Terminals;;;;;;;;;;;4028177502802;;
 Rittal 9341.120 base tray L=900 mm (PLS800, 3-pole);RIT.9341.120;Rittal;9341.120;;;1;pcs;Base tray;;;SV 9341.120;Terminals;;;;;;;;;;;4028177502819;;
@@ -49,7 +49,7 @@ Rittal 9342.310 connection adaptor 800A (3x1-pole), top/bottom cable outlet (60 
 Rittal 9342.410 CB component adaptor 100A, 3-pole, bottom cable outlet (60 mm);RIT.9342.410;Rittal;9342.410;;;1;pcs;Component adaptor;;;SV 9342.410;Terminals;;100 A;;;72;210;;;;;4028177503762;;
 Rittal 9345.610 CB-component adaptor 250A, 3-pole, bottom cable outlet (60 mm);RIT.9345.610;Rittal;9345.610;;;1;pcs;Component adaptor;;;SV 9345.610;Terminals;;250 A;;;105;240;;;;;4028177679986;;
 Rittal 9350.010 busbar cover section for E-Cu 12/15x5 mm, L=1000 mm;RIT.9350.010;Rittal;9350.010;;;1;pcs;Cover section;;;SV 9350.010;Terminals;;;;;12;;;;;;4028177219557;;
-Rittal 9350.060 busbar cover section for E-Cu 12/15x10 mm, L=1000 mm;RIT.9350.060;Rittal;9350.060;;;1;pcs;Cover section;;;SV 9350.060;Terminals;;;;;;;;;;;4028177219540;;
+Rittal 9350.060 busbar cover section for E-Cu 12/15x10 mm, L=1000 mm;RIT.9350.060;Rittal;9350.060;;;1;pcs;Cover section;;;SV 9350.060;Terminals;;;;;895;;;;;;4028177219540;;
 Rittal 9360.220 RiLineX connection adaptor 3-pole, B: 90 mm, max. 150 mm², clamping area BH: 20x20 mm;RIT.9360.220;Rittal;9360.220;;;1;pcs;Connection adaptor;;;RX 9360.220;Terminals;;250 A;;;90;239.4;94.6;;;;4028177997240;;
 Rittal 9360.720 component adaptor 25 A, AWG 12, 3-pole, B: 45 mm;RIT.9360.720;Rittal;9360.720;;;1;pcs;Component adaptor;;;RX 9360.720;Terminals;;25 A;;;45;239.4;36.2;;;;4028177997028;;
 Rittal 9360.740 component adaptor 45 A, AWG 8, 3-pole, B: 54 mm;RIT.9360.740;Rittal;9360.740;;;1;pcs;Component adaptor;;;RX 9360.740;Terminals;;45 A;;;54;239.4;36.2;;;;4028177997004;;
