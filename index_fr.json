@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-29T00:27:49Z",
-  "commit": "846e1a6",
+  "database_updated": "2026-12-29T00:33:51Z",
+  "commit": "d4a3427",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "a5a1c6860bb5940141d3bc3b8a5fc63924f6e44091cc2957ae97bb8b91435644",
+  "all_sha256": "b9b60934b5f1d61477fa9bb65c16af4df9ea293762bef5f46ec30bf63a6def40",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_fr/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T00:27:49Z",
+      "updated": "2026-12-29T00:33:51Z",
       "sha256": "4e3f48797311418f3a286420d19a00f6c6fe300c5d3e86d341fb09fe210ff806"
     },
     {
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_fr/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T00:08:04Z",
+      "updated": "2026-12-29T00:33:51Z",
       "sha256": "39825b9387c3792dacc59be2bb430e85a72b868918124916a33509c93767686c"
     },
     {
@@ -842,7 +842,7 @@
       "file": "manufacturers_fr/phoenix_contact.csv",
       "items": 17044,
       "updated": "2026-12-29T00:21:28Z",
-      "sha256": "0f2d8e84859a31d4f4afe776e67fdb58911f6185db23d2ba34c74fe9563741c9"
+      "sha256": "a46036a6bd9b2de107b7b82c153bb81ba650470fd2cc97ead860210fc0c5543f"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -929,8 +929,8 @@
       "name": "Schneider Electric",
       "file": "manufacturers_fr/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T00:21:28Z",
-      "sha256": "79bfd1dfb218eae1f52f5a617c136f4da53747ec69beb02057579113a6f86f80"
+      "updated": "2026-12-29T00:33:51Z",
+      "sha256": "07c225a308a558d608a92a0625b4b843af2fb8611363d91d6f3260a5fae909af"
     },
     {
       "id": "schuch",
@@ -977,8 +977,8 @@
       "name": "Siemens",
       "file": "manufacturers_fr/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T00:27:49Z",
-      "sha256": "fdb3408be8a4c036e1afd9bc78f775ffb7fbc24c9bf9e804d1e0f717c7833e66"
+      "updated": "2026-12-29T00:33:51Z",
+      "sha256": "399df39ec0edf44bf86de25365866bc02f18fa6c7170b39cab9a4347e86aaf2f"
     },
     {
       "id": "sma",
@@ -1194,7 +1194,7 @@
       "file": "manufacturers_fr/weidmueller.csv",
       "items": 11799,
       "updated": "2026-12-29T00:08:04Z",
-      "sha256": "7c8b2238c742c7f631582040de395b7eb721d810662e7069b6f3aeb920c3e8d2"
+      "sha256": "f7880ef79b7142c20d49805ae46548906f989e335cb90db73d7f51b19b4550fc"
     },
     {
       "id": "weinzierl",
