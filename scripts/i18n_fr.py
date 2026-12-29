@@ -604,6 +604,7 @@ FUNCTION_TO_FR: dict[str, str] = {
     "Servomotor": "Servomoteur",
     "Servoregler": "Servovariateur",
     "Sicherheitssteuerung": "Automate de sécurité",
+    "NH-Sicherungslasttrenner": "Interrupteur-sectionneur à fusibles NH",
     "NH-Sicherungslasttrenner / Sicherungselement": "Interrupteur-sectionneur à fusibles NH / Élément fusible",
     "Sammelschienensystem / Anschlussklemme": "Système de barres omnibus / Borne de raccordement",
     "Schaltschrank / Gehäuse / Zubehör": "Armoire électrique / Coffret / Accessoire",

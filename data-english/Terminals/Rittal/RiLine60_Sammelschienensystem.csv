@@ -12,12 +12,12 @@ Rittal 3585.005 busbar E-Cu 20x10 mm, L=2400 mm;RIT.3585.005;Rittal;3585.005;;;1
 Rittal 3586.005 busbar E-Cu 30x10 mm, L=2400 mm;RIT.3586.005;Rittal;3586.005;;;1;pcs;Busbar;;;SV 3586.005;Terminals;;573 A;;;30;10;;;;;4028177684584;;
 Rittal 3587.000 busbar E-Cu 40x10 mm, L=2400 mm;RIT.3587.000;Rittal;3587.000;;;1;pcs;Busbar;;;SV 3587.000;Terminals;;715 A;;;40;10;;;;;4028177044883;;
 Rittal 3588.005 busbar E-Cu 50x10 mm, L=2400 mm;RIT.3588.005;Rittal;3588.005;;;1;pcs;Busbar;;;SV 3588.005;Terminals;;852 A;;;50;10;;;;;4028177684591;;
-Rittal 9340.000 busbar support 3-pole, 60 mm bar centre distance, for E-Cu 12x5-30x10 mm;RIT.9340.000;Rittal;9340.000;;;1;pcs;Busbar support;;;SV 9340.000;Terminals;;;;;;;;;;;4028177502321;;
-Rittal 9340.010 busbar support 3-pole, 60 mm bar centre distance, for E-Cu 12x5-30x10 mm (Except.);RIT.9340.010;Rittal;9340.010;;;1;pcs;Busbar support;;;SV 9340.010;Terminals;;;;;;;;;;;4028177502338;;
-Rittal 9340.030 busbar support, 1-pole, for E-Cu 12x5-30x10 mm;RIT.9340.030;Rittal;9340.030;;;1;pcs;Busbar support;;;SV 9340.030;Terminals;;;;;;;;;;;4028177583580;;
-Rittal 9340.040 busbar support 2-pole, 60 mm bar centre distance, for E-Cu 12x5-30x10 mm;RIT.9340.040;Rittal;9340.040;;;1;pcs;Busbar support;;;SV 9340.040;Terminals;;;;;;;;;;;4028177565623;;
-Rittal 9340.050 busbar support (UL), 3-pole, 60 mm bar centre distance, for E-Cu 15x5-30x10 mm;RIT.9340.050;Rittal;9340.050;;;1;pcs;Busbar support;;;SV 9340.050;Terminals;;;;;;;;;;;4028177525573;;
-Rittal 9340.090 spacer for busbar support SV 9340000/004/030;RIT.9340.090;Rittal;9340.090;;;1;pcs;Busbar support;;;SV 9340.090;Terminals;;;;;;;;;;;4028177551916;;
+Rittal 9340.000 busbar support 3-pole, 60 mm bar centre distance, for E-Cu 12x5-30x10 mm;RIT.9340.000;Rittal;9340.000;;;1;pcs;Busbar support;;;SV 9340.000;Terminals;;;;;25;208;60;;;;4028177502321;;
+Rittal 9340.010 busbar support 3-pole, 60 mm bar centre distance, for E-Cu 12x5-30x10 mm (Except.);RIT.9340.010;Rittal;9340.010;;;1;pcs;Busbar support;;;SV 9340.010;Terminals;;;;;25;208;60;;;;4028177502338;;
+Rittal 9340.030 busbar support, 1-pole, for E-Cu 12x5-30x10 mm;RIT.9340.030;Rittal;9340.030;;;1;pcs;Busbar support;;;SV 9340.030;Terminals;;;;;25;208;60;;;;4028177583580;;
+Rittal 9340.040 busbar support 2-pole, 60 mm bar centre distance, for E-Cu 12x5-30x10 mm;RIT.9340.040;Rittal;9340.040;;;1;pcs;Busbar support;;;SV 9340.040;Terminals;;;;;25;208;60;;;;4028177565623;;
+Rittal 9340.050 busbar support (UL), 3-pole, 60 mm bar centre distance, for E-Cu 15x5-30x10 mm;RIT.9340.050;Rittal;9340.050;;;1;pcs;Busbar support;;;SV 9340.050;Terminals;;;;;25;208;60;;;;4028177525573;;
+Rittal 9340.090 spacer for busbar support SV 9340000/004/030;RIT.9340.090;Rittal;9340.090;;;1;pcs;Busbar support;;;SV 9340.090;Terminals;;;;;25;208;60;;;;4028177551916;;
 Rittal 9340.100 base tray L=500 mm (60 mm flat bar system, 3-pole);RIT.9340.100;Rittal;9340.100;;;1;pcs;Base tray;;;SV 9340.100;Terminals;;;;;;;;;;;4028177502352;;
 Rittal 9340.110 base tray L=700 mm (60 mm flat bar system, 3-pole);RIT.9340.110;Rittal;9340.110;;;1;pcs;Base tray;;;SV 9340.110;Terminals;;;;;;;;;;;4028177502369;;
 Rittal 9340.120 base tray L=900 mm (60 mm flat bar system, 3-pole);RIT.9340.120;Rittal;9340.120;;;1;pcs;Base tray;;;SV 9340.120;Terminals;;;;;;;;;;;4028177502376;;
@@ -35,7 +35,7 @@ Rittal 9341.110 base tray L=700 mm (PLS800, 3-pole);RIT.9341.110;Rittal;9341.110
 Rittal 9341.120 base tray L=900 mm (PLS800, 3-pole);RIT.9341.120;Rittal;9341.120;;;1;pcs;Base tray;;;SV 9341.120;Terminals;;;;;;;;;;;4028177502819;;
 Rittal 9341.130 base tray L=1100 mm (PLS800, 3-pole);RIT.9341.130;Rittal;9341.130;;;1;pcs;Base tray;;;SV 9341.130;Terminals;;;;;;;;;;;4028177502826;;
 Rittal 9341.140 base tray infill L=100 mm (PLS800);RIT.9341.140;Rittal;9341.140;;;1;pcs;Base tray;;;SV 9341.140;Terminals;;;;;;;;;;;4028177502833;;
-Rittal 9342.000 busbar support PLS1600, 3-pole, 60 mm bar centre distance;RIT.9342.000;Rittal;9342.000;;;1;pcs;Busbar support;;;SV 9342.000;Terminals;;;;;;;;;;;4028177503502;;
+Rittal 9342.000 busbar support PLS1600, 3-pole, 60 mm bar centre distance;RIT.9342.000;Rittal;9342.000;;;1;pcs;Busbar support;;;SV 9342.000;Terminals;;;;;30;216;65;;;;4028177503502;;
 Rittal 9342.130 base tray L=1100 mm (PLS1600, 3-pole);RIT.9342.130;Rittal;9342.130;;;1;pcs;Base tray;;;SV 9342.130;Terminals;;;;;;;;;;;4028177503557;;
 Rittal 9342.140 base tray infill L=100 mm (PLS1600);RIT.9342.140;Rittal;9342.140;;;1;pcs;Base tray;;;SV 9342.140;Terminals;;;;;;;;;;;4028177503564;;
 Rittal 9342.210 connection adaptor 63A, 3-pole, bottom cable outlet (60 mm);RIT.9342.210;Rittal;9342.210;;;1;pcs;Connection adaptor;;;SV 9342.210;Terminals;;63 A;;;20;215;;;;;4028177503601;;
