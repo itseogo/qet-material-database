@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-29T02:26:49Z",
-  "commit": "e46a230",
+  "database_updated": "2026-12-29T02:32:58Z",
+  "commit": "caa4f06",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "90082272a3cf626fad54c51b463d8fe24f7ba62c614f8c562e05bf6cc0302765",
+  "all_sha256": "99edc27a3826b5ea94b6fb389054826473ec8d74f65e4aa48651b50d9297ba46",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_fr/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T02:26:49Z",
+      "updated": "2026-12-29T02:32:58Z",
       "sha256": "c95196ec1e9fcfece238ed7045056d20e8baee525f7fd7953d02fd48d587c6e2"
     },
     {
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_fr/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T02:26:49Z",
+      "updated": "2026-12-29T02:32:58Z",
       "sha256": "1b7ccbaecc98bee17208efb80a382ba64937bb6f82cc140368dc422fa239d285"
     },
     {
@@ -929,8 +929,8 @@
       "name": "Schneider Electric",
       "file": "manufacturers_fr/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T02:26:49Z",
-      "sha256": "0acd88133656a5ba9246f482d531b70e5b54d2876c39b29c9027276d8666f3e2"
+      "updated": "2026-12-29T02:32:58Z",
+      "sha256": "61f4fc471b3866de7f1b9abf9cd7175a576c56ad850e46fe35822e7a2be7ef5c"
     },
     {
       "id": "schuch",
@@ -977,7 +977,7 @@
       "name": "Siemens",
       "file": "manufacturers_fr/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T02:26:49Z",
+      "updated": "2026-12-29T02:32:58Z",
       "sha256": "7dfb83bb873276213dcf6aa296ee04b12366880d3e48c53683f40b1d8ca81249"
     },
     {
@@ -1169,7 +1169,7 @@
       "name": "Wago",
       "file": "manufacturers_fr/wago.csv",
       "items": 9024,
-      "updated": "2026-12-29T00:21:28Z",
+      "updated": "2026-12-29T02:32:58Z",
       "sha256": "9c33acf38be66b8c99944585a028e4d0094dee0b0a3d70d6543b331307383f4c"
     },
     {
@@ -1193,7 +1193,7 @@
       "name": "Weidmüller",
       "file": "manufacturers_fr/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T02:20:34Z",
+      "updated": "2026-12-29T02:32:58Z",
       "sha256": "ace3ae700332a27c2ba4a783d009368a60fc295fbd235db65ec673e7f21e16b5"
     },
     {
