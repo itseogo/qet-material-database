@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-29T17:37:51Z",
-  "commit": "ed265bc",
+  "database_updated": "2026-12-29T17:44:34Z",
+  "commit": "0f698e2",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "15928f53243e91645e0f944c8e3a9281759eb69e937f0b45352a9445cd7be608",
+  "all_sha256": "4e99b8641e91a02c19573908aaf0cf7cdf4f341fe42fafaca0691392cd5f0f7c",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T17:18:30Z",
-      "sha256": "85fe66f7e93cb8cf287fce642b4c26ae778bf616d4dd23dda579f9b46de8a354"
+      "updated": "2026-12-29T17:44:34Z",
+      "sha256": "d937b596bb274ee2ad950feef605e03af7c46d4d834ff0df9dc5393313996a3f"
     },
     {
       "id": "abl",
@@ -257,8 +257,8 @@
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T17:31:13Z",
-      "sha256": "618f9a02f3b033df709a79b32ddb2b586521d1e53fbcb375aa5a6a11de3174b5"
+      "updated": "2026-12-29T17:44:34Z",
+      "sha256": "c67448a506b6e1c700c415955f0e5ca8988aee2433ba45add5e4501839f8b96f"
     },
     {
       "id": "efb_elektronik",
@@ -434,7 +434,7 @@
       "file": "manufacturers_de/hager.csv",
       "items": 15534,
       "updated": "2026-12-29T17:24:42Z",
-      "sha256": "5154db37362f7e318b7d4c3eb232fc7fd624719ce3717f3a67feb08d48b32d10"
+      "sha256": "a752529da7e07f1dc25ba17c91fd8c36ddd2debd7aea0a0cd8a44a9fb4b6c050"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -946,7 +946,7 @@
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-29T17:31:13Z",
-      "sha256": "22b4e4d4dcf1ce6921c941de11c90babda0d76430b2c5bfa288188ed31acc9e9"
+      "sha256": "52d9a9a14b55672cba71d27ea54a0ed7db8be122424e1c4a7e53e70a9eec9dbe"
     },
     {
       "id": "schuch",
@@ -961,7 +961,7 @@
       "name": "SEW-EURODRIVE",
       "file": "manufacturers_de/sew_eurodrive.csv",
       "items": 13,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T17:44:34Z",
       "sha256": "f1e9cf28fbbb85be1ef1a0919f03de1256e5f8609b453d3d93422afe04263145"
     },
     {
@@ -993,7 +993,7 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T17:37:51Z",
+      "updated": "2026-12-29T17:44:34Z",
       "sha256": "1be413a7e4f5bc8fd5e7e12f15392dfecec4dae6e70209c2c822f8b33993c0b8"
     },
     {

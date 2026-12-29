@@ -1,4 +1,4 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
 Eaton CI45E-200 Isolierstoffgehäuse, +Vorprägungen, HxBxT=500x375x225mm;EAT.001891;Eaton;001891;;;1;stk;Isolierstoffgehäuse;;;CI45E-200;Mechanik;;;;;375;500;225;;;;4015080018919;;
 Eaton CI45-200 Isolierstoffgehäuse unten und oben offen, HxBxT=500x375x225mm;EAT.001896;Eaton;001896;;;1;stk;Isolierstoffgehäuse;;;CI45-200;Mechanik;;;;;375;500;225;;;;4015080018964;;
@@ -13,7 +13,7 @@ Eaton M3-CI44 Montageplatte, liegt auf der Hand, es werden jedoch auch viele and
 Eaton CI44E-150 Isolierstoffgehäuse, +Vorprägungen, HxBxT=375x375x175mm;EAT.033809;Eaton;033809;;;1;stk;Isolierstoffgehäuse;;;CI44E-150;Mechanik;;;;;375;375;175;;;;4015080338093;;
 Eaton CI44E-200 Isolierstoffgehäuse, +Vorprägungen, HxBxT=375x375x225mm;EAT.036182;Eaton;036182;;;1;stk;Isolierstoffgehäuse;;;CI44E-200;Mechanik;;;;;375;375;225;;;;4015080361824;;
 Eaton CI48-200 Isolierstoffgehäuse, oben und unten offen, HxBxT=750x375x225mm;EAT.078896;Eaton;078896;;;1;stk;Isolierstoffgehäuse;;;CI48-200;Mechanik;;;;;375;750;225;;;;4015080788966;;
-Eaton CI43E-125 Isolierstoffgehäuse, +Vorprägungen, HxBxT=250x375x150mm;EAT.093133;Eaton;093133;;;1;stk;Isolierstoffgehäuse;;;CI43E-125;Mechanik;;;;;;;;;;;4015080931331;;
+Eaton CI43E-125 Isolierstoffgehäuse, +Vorprägungen, HxBxT=250x375x150mm;EAT.093133;Eaton;093133;;;1;stk;Isolierstoffgehäuse;;;CI43E-125;Mechanik;;;;;375;250;150;;;;4015080931331;;
 Eaton CI43E-150 Isolierstoffgehäuse, +Vorprägungen, HxBxT=250x375x175mm;EAT.095506;Eaton;095506;;;1;stk;Isolierstoffgehäuse;;;CI43E-150;Mechanik;;;;;375;250;175;;;;4015080955061;;
 Eaton CI43E-200 Isolierstoffgehäuse, +Vorprägungen, HxBxT=250x375x225mm;EAT.097879;Eaton;097879;;;1;stk;Isolierstoffgehäuse;;;CI43E-200;Mechanik;;;;;375;250;225;;;;4015080978794;;
 Eaton NAS125-CI-1-K95 Netz- und Anlagenschutzgerätekombination im Gehäuse, + Klemmen K95, 125A, 4p;EAT.168110;Eaton;168110;;;1;stk;Isolierstoffgehäuse;;;NAS125-CI-1-K95;Mechanik;;;;;;;;;;;4015081646869;;
@@ -27,12 +27,12 @@ Eaton DMM-125/3/I5/P-G Lasttrennschalter, DMM, 125 A, 3-polig, HALT-Funktion, mi
 Eaton DMM-125/3/I5/P-R Lasttrennschalter, DMM, 125 A, 3-polig, NOT-AUS-Funktion, mit rotem Drehgriff und gelbem Sperrkranz, im CI-K5-Gehäuse;EAT.172851;Eaton;172851;;;1;stk;Isolierstoffgehäuse;;;DMM-125/3/I5/P-R;Mechanik;;;;;200;160;280;;;;4015081694327;;
 Eaton DMM-125/3/I5/C-G Lasttrennschalter, DMM, 125 A, 3-polig, mit grauem Drehgriff, Zylinderschloss, im CI-K5-Gehäuse;EAT.172859;Eaton;172859;;;1;stk;Isolierstoffgehäuse;;;DMM-125/3/I5/C-G;Mechanik;;;;;200;160;280;;;;4015081694396;;
 Eaton DMM-125/3/I5/C-R Lasttrennschalter, DMM, 125 A, 3-polig, NOT-AUS-Funktion, roter Drehgriff, gelber Sperrkranz, Zylinderschloss, im CI-K5-Gehäuse;EAT.172860;Eaton;172860;;;1;stk;Isolierstoffgehäuse;;;DMM-125/3/I5/C-R;Mechanik;;;;;200;160;280;;;;4015081694402;;
-Eaton KLV-36UPP-F Kleinverteiler zur Unterputzmontage, 3-reihig, Stahlblechtür flach;EAT.178802;Eaton;178802;;;1;stk;Kleinverteiler;;;KLV-36UPP-F;Mechanik;;;;;;;;;;;4015081741311;;
+Eaton KLV-36UPP-F Kleinverteiler zur Unterputzmontage, 3-reihig, Stahlblechtür flach;EAT.178802;Eaton;178802;;;1;stk;Kleinverteiler;;;KLV-36UPP-F;Mechanik;;;;;360;590;100;;;;4015081741311;;
 Eaton KLV-48UPP-F Kleinverteiler zur Unterputzmontage, 4-reihig, Stahlblechtür flach;EAT.178804;Eaton;178804;;;1;stk;Kleinverteiler;;;KLV-48UPP-F;Mechanik;;;;;360;715;100;;;;4015081741335;;
 Eaton KLV-36HWP-F Hohlwand-Kleinverteiler, 3-reihig, Stahlblechtür flach;EAT.178810;Eaton;178810;;;1;stk;Kleinverteiler;;;KLV-36HWP-F;Mechanik;;;;;360;590;100;;;;4015081741397;;
 Eaton KLV-48HWP-F Hohlwand-Kleinverteiler , 4-reihig, Stahlblechtür flach;EAT.178812;Eaton;178812;;;1;stk;Kleinverteiler;;;KLV-48HWP-F;Mechanik;;;;;360;715;100;;;;4015081741410;;
-Eaton KLV-36UPP-F-2PXF-16PLI Bestückter Unterputz-Kleinverteiler, 3-reihig, Stahlblechtür flach;EAT.189575;Eaton;189575;;;1;stk;Kleinverteiler;;;KLV-36UPP-F-2PXF-16PLI;Mechanik;;;;;;;;;;;4015081874606;;
-Eaton KLV-48HWP-F-2AFDD-1PXF-10PLI-1IS Bestückter Hohlwand-Kleinverteiler, 4-reihig, Stahlblechtür flach;EAT.191062;Eaton;191062;;;1;stk;Kleinverteiler;;;KLV-48HWP-F-2AFDD-1PXF-10PLI-1IS;Mechanik;;;;;;;;;;;4015081915576;;
+Eaton KLV-36UPP-F-2PXF-16PLI Bestückter Unterputz-Kleinverteiler, 3-reihig, Stahlblechtür flach;EAT.189575;Eaton;189575;;;1;stk;Kleinverteiler;;;KLV-36UPP-F-2PXF-16PLI;Mechanik;;;;;360;590;100;;;;4015081874606;;
+Eaton KLV-48HWP-F-2AFDD-1PXF-10PLI-1IS Bestückter Hohlwand-Kleinverteiler, 4-reihig, Stahlblechtür flach;EAT.191062;Eaton;191062;;;1;stk;Kleinverteiler;;;KLV-48HWP-F-2AFDD-1PXF-10PLI-1IS;Mechanik;;;;;360;715;100;;;;4015081915576;;
 Eaton APW4-KLV Oberflächenwanne für 4-reihige KLV in der flachen oder superflachen Ausführung;EAT.193386;Eaton;193386;;;1;stk;Kleinverteiler;;;APW4-KLV;Mechanik;;;;;;;;;;;9010238019775;;
 Eaton CI44-S60-250/3-8D02-LTS D02 Verteilergehäuse 8x D02-LTS, MB 250 A, 3-polig;EAT.194600;Eaton;194600;;;1;stk;Isolierstoffgehäuse;;;CI44-S60-250/3-8D02-LTS;Mechanik;;;;;;;;;;;9010238059023;;
 Eaton CI43E-125-RAL7035 Montageblech-Schirm, +Vorprägungen, RAL7035, HxBxT=250x375x150mm;EAT.194611;Eaton;194611;;;1;stk;Isolierstoffgehäuse;;;CI43E-125-RAL7035;Mechanik;;;;;250;375;150;;;;9010238058293;;
