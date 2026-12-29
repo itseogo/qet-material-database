@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T03:48:06Z",
-  "commit": "c36037e",
+  "database_updated": "2026-12-29T03:54:40Z",
+  "commit": "d49fa4f",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "fb3192298e7755899ad5ddaa5af7e4184d561770455b7330211077da50c2d054",
+  "all_sha256": "29cc39a32a72123d2ba5e17023628c725e3bc2aabbccf27f63c01a706c912261",
   "manufacturers": [
     {
       "id": "abb",
@@ -929,7 +929,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T03:48:06Z",
+      "updated": "2026-12-29T03:54:40Z",
       "sha256": "6b11887e21b145d70b5077d0c74d69fa41b8323cc7ab37ec08059457ba735eae"
     },
     {
@@ -978,7 +978,7 @@
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
       "updated": "2026-12-29T03:48:06Z",
-      "sha256": "2b356165b3ff02364c577b557a4def1f7ed1a8a243e2cf4382d0ec63d96dbc51"
+      "sha256": "ebb08f42a1f68e6b3893ec9b7662fcf6d6ae6aa6aca8b96d43943cff3a847a14"
     },
     {
       "id": "sma",
@@ -1193,7 +1193,7 @@
       "name": "Weidmüller",
       "file": "manufacturers_de/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T03:48:06Z",
+      "updated": "2026-12-29T03:54:40Z",
       "sha256": "5e4965348186ed8269b9b396ee6d1aa911df9b9616dc00b7e392eeb651f2c28a"
     },
     {
