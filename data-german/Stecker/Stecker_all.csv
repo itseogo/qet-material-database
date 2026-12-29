@@ -7163,8 +7163,6 @@ Rittal SZ 2500.450 – Anschlussleitung für Durchgangsverdrahtu;RT.2500.450;Rit
 Rittal SZ 2500.500 – Anschlussleitung für Einspeisung, 3-poli;RT.2500.500;Rittal;2500.500;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;SZ 2500.500;Stecker;240V;;;;;;;;;;4028177811379;;
 Rittal SZ 2500.520 – Anschlussleitung, für Einspeisung, 2-pol;RT.2500.520;Rittal;2500.520;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;SZ 2500.520;Stecker;;;;;;;;;;;4028177921207;;
 Rittal SZ 2500.530 – Anschlussleitung für Durchgangsverdrahtu;RT.2500.530;Rittal;2500.530;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;SZ 2500.530;Stecker;240V;;;;;;;;;;4028177811362;;
-Rittal 4051.114 – Steckdosenleiste AS WS 540 5-fach;RT.4051.114;Rittal;4051.114;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;4051.114;Stecker;;;;;;;;;;;4028177957527;;
-Rittal AS 4051.122 – AS WS 540 Steckdosenleiste US 110 V;RT.4051.122;Rittal;4051.122;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;AS 4051.122;Stecker;110 V;;;;;;;;;;4028177962644;;
 Rittal DK 7000.630 – TE Steckdosenleiste 8 fach, Schuko TE St;RT.7000.630;Rittal;7000.630;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7000.630;Stecker;;;;;;;;;;;4028177438569;;
 Rittal DK 7000.688 – PDU Montageadapter, zur Befestigung der;RT.7000.688;Rittal;7000.688;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7000.688;Stecker;;;;;;;;;;;4028177705814;;
 Rittal DK 7240.110 – Steckdosenleiste 3 Dosen ohne Schalter 2;RT.7240.110;Rittal;7240.110;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7240.110;Stecker;;;;;;;;;;;4028177255272;;
@@ -7203,11 +7201,11 @@ Rittal DK 7856.321 – PSM Stromschiene, 1x1-phasig, 32 A, 6 St;RT.7856.321;Ritt
 Rittal DK 7856.323 – PSM Stromschiene, 1x3-phasig, 32 A, 6 St;RT.7856.323;Rittal;7856.323;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7856.323;Stecker;;32 A;;;;;;;;;4028177552913;;
 Rittal DK 7859.060 – PSM Befestigungssatz für VX IT zur Monta;RT.7859.060;Rittal;7859.060;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.060;Stecker;;;;;;;;;;;4028177952744;;
 Rittal DK 7859.065 – PSM Einbausatz VX IT, Zero-U-Space zur M;RT.7859.065;Rittal;7859.065;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.065;Stecker;;;;;;;;;;;4028177952751;;
-Rittal DK 7859.080 – PSM Zero-U-Space, Länge: 1695 mm, Einspe;RT.7859.080;Rittal;7859.080;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.080;Stecker;;16A;;;;;;;;;4028177956650;;
-Rittal DK 7859.081 – PSM Zero-U-Space, Länge: 1695 mm, Einspe;RT.7859.081;Rittal;7859.081;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.081;Stecker;;;;;;;;;;;4028177956636;;
-Rittal DK 7859.090 – PSM Zero-U-Space, Länge: 1695 mm, Einspe;RT.7859.090;Rittal;7859.090;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.090;Stecker;;32A;;;;;;;;;4028177956643;;
+Rittal DK 7859.080 – PSM Zero-U-Space, Länge: 1695 mm, Einspe;RT.7859.080;Rittal;7859.080;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.080;Stecker;;16A;;;1695;;;;;;4028177956650;;
+Rittal DK 7859.081 – PSM Zero-U-Space, Länge: 1695 mm, Einspe;RT.7859.081;Rittal;7859.081;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.081;Stecker;;;;;1695;;;;;;4028177956636;;
+Rittal DK 7859.090 – PSM Zero-U-Space, Länge: 1695 mm, Einspe;RT.7859.090;Rittal;7859.090;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.090;Stecker;;32A;;;1695;;;;;;4028177956643;;
 Rittal DK 7859.120 – PSM 6-fach Kaltgerätebuchse C13, mit LED;RT.7859.120;Rittal;7859.120;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.120;Stecker;;;;;;;;;;;4028177597990;;
-Rittal 7859.130 – Stromverteilung PSM 4fach C19" mit LED ohne Sicherung;RT.7859.130;Rittal;7859.130;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;7859.130;Stecker;;;;;;;;;;;4028177598027;;
+"Rittal 7859.130 – Stromverteilung PSM 4fach C19"" mit LED ohne Sicherung";RT.7859.130;Rittal;7859.130;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;7859.130;Stecker;;;;;;;;;;;4028177598027;;
 Rittal DK 7859.410 – PSM Messmodul mit CAN-Bus, 8x C13 schalt;RT.7859.410;Rittal;7859.410;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.410;Stecker;;;;;;;;;;;4028177801844;;
 Rittal DK 7859.420 – PSM Messmodul mit CAN-Bus, 4xC19 schaltb;RT.7859.420;Rittal;7859.420;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.420;Stecker;;;;;;;;;;;4028177801851;;
 Rittal DK 7859.430 – PSM Messmodul mit CAN-Bus, 4xCEE 7/3 sch;RT.7859.430;Rittal;7859.430;;;1;stk;Steckdosenleiste / PDU / Steckverbinder;;;DK 7859.430;Stecker;;;;;;;;;;;4028177801868;;

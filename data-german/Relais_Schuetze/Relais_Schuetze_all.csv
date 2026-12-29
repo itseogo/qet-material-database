@@ -3,8 +3,8 @@ description;designation;manufacturer;manufacturer_reference;machine_manufacturer
 ABB E290-16-10/230 Stromstoßschalter 16A 1S 230V AC / 110V DC REG;ABB.E290-16-10-230;ABB;2TAZ312000R2011;;;1;stk;Stromstoßschalter;;;E290-16-10/230;Relais, Schütze;230V AC;16A;;;;;;;;;7612270939602;;
 ABB E290-16-20/230 Stromstoßschalter 16A 2S 230V AC / 110V DC REG;ABB.E290-16-20-230;ABB;2TAZ312000R2012;;;1;stk;Stromstoßschalter;;;E290-16-20/230;Relais, Schütze;230V AC;16A;;;;;;;;;7612270939725;;
 ABB E290-16-10/24 Stromstoßschalter 16A 1S 24V AC / 12V DC REG;ABB.E290-16-10-24;ABB;2TAZ312000R2041;;;1;stk;Stromstoßschalter;;;E290-16-10/24;Relais, Schütze;24V AC;16A;;;;;;;;;7612270939572;;
-ABB CT-MFS.21S Multifunktions-Zeitrelais 2W 24-240V AC/DC;ABB.CT-MFS.21S;ABB;1SVR730010R0200;;;1;stk;Zeitrelais;;;CT-MFS.21S;Relais, Schütze;24-240V AC/DC;;;;;;;;;;4016779851367;;
-ABB CT-ERD.12 Einschaltverzögertes Zeitrelais 1W 24-240V AC / 24-48V DC;ABB.CT-ERD.12;ABB;1SVR500100R0000;;;1;stk;Zeitrelais;;;CT-ERD.12;Relais, Schütze;24-240V AC/DC;;;;;;;;;;4013614350658;;
+ABB CT-MFS.21S Multifunktions-Zeitrelais 2W 24-240V AC/DC;ABB.CT-MFS.21S;ABB;1SVR730010R0200;;;1;stk;Zeitrelais;;;CT-MFS.21S;Relais, Schütze;24-240V AC/DC;;;;22,5;85,6;103,7;;;;4016779851367;;
+ABB CT-ERD.12 Einschaltverzögertes Zeitrelais 1W 24-240V AC / 24-48V DC;ABB.CT-ERD.12;ABB;1SVR500100R0000;;;1;stk;Zeitrelais;;;CT-ERD.12;Relais, Schütze;24-240V AC/DC;;;;17,5;70;63;;;;4013614350658;;
 ABB CR-M024DC4L Steckbares Interface-Relais 4W 24V DC mit LED und Prüftaste;ABB.CR-M024DC4L;ABB;1SVR405613R1100;;;1;stk;Koppelrelais;;;CR-M024DC4L;Relais, Schütze;24V DC;;;;;;;;;;4013614497728;;
 ABB CR-M230AC4L Steckbares Interface-Relais 4W 230V AC mit LED und Prüftaste;ABB.CR-M230AC4L;ABB;1SVR405613R3100;;;1;stk;Koppelrelais;;;CR-M230AC4L;Relais, Schütze;230V AC;;;;;;;;;;4013614497766;;
 ABB CR-P024DC2 Steckbares Interface-Relais 2W 24V DC 8A;ABB.CR-P024DC2;ABB;1SVR405601R1000;;;1;stk;Koppelrelais;;;CR-P024DC2;Relais, Schütze;24V DC;8A;;;;;;;;;4013614498237;;
@@ -114,10 +114,10 @@ ABB OT200KTRR3TZ – EMV-Sicherheitsschalter im Stahlblechgeh;ABB.1SCA022513R745
 ABB OT315KTRR3TZ – EMV-Sicherheitsschalter im Stahlblechgeh;ABB.1SCA022513R7610;ABB;1SCA022513R7610;;;1;stk;Schaltgerät / Relais / Schütz;;;OT315KTRR3TZ;Relais, Schütze;;;;;;;;;;;6417019168227;;
 ABB OEZXPE240 – Kabeleinführung für Stahlblechgehäuse Gr;ABB.1SCA022399R0040;ABB;1SCA022399R0040;;;1;stk;Schaltgerät / Relais / Schütz;;;OEZXPE240;Relais, Schütze;;;;;;;;;;;6417019146492;;
 ABB OTM63F2C21D230C – Automatischer Umschalter 2-polig 63 A, 2;ABB.1SCA151422R1001;ABB;1SCA151422R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTM63F2C21D230C;Relais, Schütze;;63 A;;;;;;;;;6417019818276;;
-ABB CT-TGD.22 – Zeitrelais, taktgebend 2We, 24-48VDC, 24;ABB.1SVR500160R0100;ABB;1SVR500160R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-TGD.22;Relais, Schütze;48VDC;;;;;;;;;;4016779657693;;
+ABB CT-TGD.22 – Zeitrelais, taktgebend 2We, 24-48VDC, 24;ABB.1SVR500160R0100;ABB;1SVR500160R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-TGD.22;Relais, Schütze;48VDC;;;;17,5;70;63;;;;4016779657693;;
 ABB OT315E12P – Lasttrennschalter 3-polig 315 A, mit Gri;ABB.1SCA022727R4190;ABB;1SCA022727R4190;;;1;stk;Schaltgerät / Relais / Schütz;;;OT315E12P;Relais, Schütze;;315 A;;;;;;;;;6417019235578;;
 ABB OT250E13CP – Lastumschalter 4-polig 250 A, mit Griff;ABB.1SCA022777R0330;ABB;1SCA022777R0330;;;1;stk;Schaltgerät / Relais / Schütz;;;OT250E13CP;Relais, Schütze;;250 A;;;;;;;;;6417019270180;;
-ABB CT-MFD.12 – Zeitrelais, multifunktion 1We, 24-240VAC;ABB.1SVR500020R0000;ABB;1SVR500020R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MFD.12;Relais, Schütze;240VAC;;;;;;;;;;4013614350634;;
+ABB CT-MFD.12 – Zeitrelais, multifunktion 1We, 24-240VAC;ABB.1SVR500020R0000;ABB;1SVR500020R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MFD.12;Relais, Schütze;240VAC;;;;17,5;70;63;;;;4013614350634;;
 ABB OZXA41 – Parallelverbindungssatz Querschnitt 50 m;ABB.1SCA022790R4040;ABB;1SCA022790R4040;;;1;stk;Schaltgerät / Relais / Schütz;;;OZXA41;Relais, Schütze;;;;;;;;;;;6417019274737;;
 ABB AF96-30-22-11 – Schütz, 45 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL407001R1122;ABB;1SBL407001R1122;;;1;stk;Schaltgerät / Relais / Schütz;;;AF96-30-22-11;Relais, Schütze;60 V;;;;;;;;;;3471523133419;;45 kW
 ABB RA4 – Interface Relais, 24-250 V 50/60 Hz / 24;ABB.1SBN060100R1000;ABB;1SBN060100R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;RA4;Relais, Schütze;250 V;;;;;;;;;;3471523131149;;
@@ -152,7 +152,7 @@ ABB MO132-1.6 – Kurzschlussschutzschalter MO132, 1.6A;ABB.1SAM360000R1006;ABB;
 ABB MO132-2.5 – Kurzschlussschutzschalter MO132, 2.5A;ABB.1SAM360000R1007;ABB;1SAM360000R1007;;;1;stk;Schaltgerät / Relais / Schütz;;;MO132-2.5;Relais, Schütze;;2.5A;;;;;;;;;4013614400223;;
 ABB MO165-54 – Kurzschlussschutzschalter MO165, 54 A;ABB.1SAM461000R1016;ABB;1SAM461000R1016;;;1;stk;Schaltgerät / Relais / Schütz;;;MO165-54;Relais, Schütze;;54 A;;;;;;;;;4013614486173;;
 ABB TM-I 160/115-230 P – Steuer/Trenntrafo Einphasig, 160 VA, Sek;ABB.2CSM204533R0801;ABB;2CSM204533R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-I 160/115-230 P;Relais, Schütze;;;;;;;;;;;8012542045335;;
-ABB CM-MPS.23S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730885R4300;ABB;1SVR730885R4300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.23S;Relais, Schütze;;;;;;;;;;;4016779851909;;
+ABB CM-MPS.23S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730885R4300;ABB;1SVR730885R4300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.23S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851909;;
 ABB E204/40R – Trennschalter 4P, 40 A, Schaltgriff rot,;ABB.2CDE284001R0040;ABB;2CDE284001R0040;;;1;stk;Schaltgerät / Relais / Schütz;;;E204/40R;Relais, Schütze;;40 A;;;;;;;;;4016779646222;;
 ABB OT200E04CP – Lastumschalter 4-polig 200 A, mit Griff;ABB.1SCA022771R7280;ABB;1SCA022771R7280;;;1;stk;Schaltgerät / Relais / Schütz;;;OT200E04CP;Relais, Schütze;;200 A;;;;;;;;;6417019251882;;
 ABB OTE16T6M – EMV-Sicherheitsschalter im Kunststoffgeh;ABB.1SCA022613R8980;ABB;1SCA022613R8980;;;1;stk;Schaltgerät / Relais / Schütz;;;OTE16T6M;Relais, Schütze;;;;;;;;;;;6417019199986;;
@@ -232,7 +232,7 @@ ABB OTP25A4M – Sicherheitsschalter im Kunststoffgehäuse;ABB.1SCA022401R1220;A
 ABB OTP25T3M – Sicherheitsschalter im Kunststoffgehäuse;ABB.1SCA022401R0090;ABB;1SCA022401R0090;;;1;stk;Schaltgerät / Relais / Schütz;;;OTP25T3M;Relais, Schütze;;;;;;;;;;;6417019130859;;
 ABB OTP16T3M – Sicherheitsschalter im Kunststoffgehäuse;ABB.1SCA022400R9910;ABB;1SCA022400R9910;;;1;stk;Schaltgerät / Relais / Schütz;;;OTP16T3M;Relais, Schütze;;;;;;;;;;;6417019130842;;
 ABB OTP63A3M – Sicherheitsschalter im Kunststoffgehäuse;ABB.1SCA022613R1200;ABB;1SCA022613R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;OTP63A3M;Relais, Schütze;;;;;;;;;;;6417019199566;;
-ABB CM-ESS.MS – Spannungsüberwachungsrelais 2We, B-C=3-6;ABB.1SVR730830R0500;ABB;1SVR730830R0500;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.MS;Relais, Schütze;;;;;;;;;;;4016779852173;;
+ABB CM-ESS.MS – Spannungsüberwachungsrelais 2We, B-C=3-6;ABB.1SVR730830R0500;ABB;1SVR730830R0500;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.MS;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852173;;
 ABB OTP75T4M – Sicherheitsschalter im Kunststoffgehäuse;ABB.1SCA022812R3010;ABB;1SCA022812R3010;;;1;stk;Schaltgerät / Relais / Schütz;;;OTP75T4M;Relais, Schütze;;;;;;;;;;;6417019274461;;
 ABB OTP90T3M – Sicherheitsschalter im Kunststoffgehäuse;ABB.1SCA022812R2970;ABB;1SCA022812R2970;;;1;stk;Schaltgerät / Relais / Schütz;;;OTP90T3M;Relais, Schütze;;;;;;;;;;;6417019274454;;
 ABB OTP36T4M – Sicherheitsschalter im Kunststoffgehäuse;ABB.1SCA022401R0760;ABB;1SCA022401R0760;;;1;stk;Schaltgerät / Relais / Schütz;;;OTP36T4M;Relais, Schütze;;;;;;;;;;;6417019130927;;
@@ -364,7 +364,7 @@ ABB OTL75T6B – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA022546R1040;A
 ABB AF116-30-00-13 – Schütz, 55 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL427001R1300;ABB;1SFL427001R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116-30-00-13;Relais, Schütze;250 V;;;;90;150;126;;;;7320500476406;;55 kW
 ABB LT140-30L – Klemmenabdeckung, für AF116...AF146 mit;ABB.1SFN124203R1000;ABB;1SFN124203R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;LT140-30L;Relais, Schütze;;;;;;;;;;;7320500482339;;
 ABB AF116-30-22-13 – Schütz, 55 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL427001R1322;ABB;1SFL427001R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116-30-22-13;Relais, Schütze;250 V;;;;90;150;126;;;;7320500476307;;55 kW
-ABB CM-PAS.41S – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR730774R3300;ABB;1SVR730774R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PAS.41S;Relais, Schütze;;;;;;;;;;;4016779851800;;
+ABB CM-PAS.41S – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR730774R3300;ABB;1SVR730774R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PAS.41S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851800;;
 ABB EMSKV40/8 – Klemmverschraubung Gewinde M40 Kabel- 1;ABB.1SCA022722R3280;ABB;1SCA022722R3280;;;1;stk;Schaltgerät / Relais / Schütz;;;EMSKV40/8;Relais, Schütze;;;;;;;;;;;6417019248608;;
 ABB EMSKV32/8 – Klemmverschraubung Gewinde M32 Kabel- 1;ABB.1SCA022722R3100;ABB;1SCA022722R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;EMSKV32/8;Relais, Schütze;;;;;;;;;;;6417019248592;;
 ABB OTL90T6B – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA022546R1390;ABB;1SCA022546R1390;;;1;stk;Schaltgerät / Relais / Schütz;;;OTL90T6B;Relais, Schütze;;;;;;;;;;;6417019174600;;
@@ -392,7 +392,7 @@ ABB EMCM20SET – EMV Klemmverschraubung Gewinde M20 Kabel;ABB.1SCA022713R3610;A
 ABB ESKV16 – Klemmverschraubung Gewinde M16 Kabel- 4;ABB.1SCA022715R5930;ABB;1SCA022715R5930;;;1;stk;Schaltgerät / Relais / Schütz;;;ESKV16;Relais, Schütze;;;;;;;;;;;6417019232966;;
 ABB OTL75T3B – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA022546R0820;ABB;1SCA022546R0820;;;1;stk;Schaltgerät / Relais / Schütz;;;OTL75T3B;Relais, Schütze;;;;;;;;;;;6417019174556;;
 ABB YU XT5-XT6 24...30 V – Unterspannungsspule, unverdrahtet 24 ...;ABB.1SDA104941R1;ABB;1SDA104941R1;;;1;stk;Schaltgerät / Relais / Schütz;;;YU XT5-XT6 24...30 V;Relais, Schütze;;;;;;;;;;;8015644070335;;
-ABB CM-ENS.11P – Niveauüberwachung 1We, Empfindlichk. 5-1;ABB.1SVR740850R0100;ABB;1SVR740850R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.11P;Relais, Schütze;;;;;;;;;;;4013614502873;;
+ABB CM-ENS.11P – Niveauüberwachung 1We, Empfindlichk. 5-1;ABB.1SVR740850R0100;ABB;1SVR740850R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.11P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614502873;;
 ABB B6-40-00-F-01 – Kleinschütz, 4-polig, 24 V 40-450 Hz;ABB.GJL1211203R0001;ABB;GJL1211203R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;B6-40-00-F-01;Relais, Schütze;24 V;;;;52,5;57,5;46,7;;;;4013614051913;;
 ABB KIT EF FP XT6 3pcs – Vorderseitig verlängertes Anschlusszubeh;ABB.1SDA104768R1;ABB;1SDA104768R1;;;1;stk;Schaltgerät / Relais / Schütz;;;KIT EF FP XT6 3pcs;Relais, Schütze;;;;;;;;;;;8015644068608;;
 ABB AFS16-30-22-11 – SafetySchütz, 7,5 kW, 24-60 V 50/60 Hz,;ABB.1SBL177082R1122;ABB;1SBL177082R1122;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS16-30-22-11;Relais, Schütze;60 V;;;;;;;;;;3471523005464;;7,5 kW
@@ -413,13 +413,13 @@ ABB CR-M110AC2 – Steckbares Interface-Relais 2We, A1-A2=1;ABB.1SVR405611R7000;
 ABB OTDCP32S22MD – DC-Lasttrennschalter 4-pole 32A mit schw;ABB.1SCA131732R1001;ABB;1SCA131732R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTDCP32S22MD;Relais, Schütze;;32A;;;;;;;;;6417019609928;;
 ABB OTDC32F4 – DC-Lasttrennschalter 4-polig 32A mit sch;ABB.1SCA121463R1001;ABB;1SCA121463R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTDC32F4;Relais, Schütze;;32A;;;;;;;;;6417019526188;;
 ABB OTDCP32S11M – DC-Lasttrennschalter 2-polig 32A mit sch;ABB.1SCA125131R1001;ABB;1SCA125131R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTDCP32S11M;Relais, Schütze;;32A;;;;;;;;;6417019553870;;
-ABB CM-MPS.21P – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR740885R3300;ABB;1SVR740885R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.21P;Relais, Schütze;;;;;;;;;;;4016779852074;;
+ABB CM-MPS.21P – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR740885R3300;ABB;1SVR740885R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.21P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852074;;
 ABB VB7-30-01-03 – Wendeschütz, 48 V 40-450 Hz;ABB.GJL1311901R0013;ABB;GJL1311901R0013;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-30-01-03;Relais, Schütze;48 V;;;;;;;;;;4013614191268;;
 ABB B7-30-01-03 – Kleinschütz, 5,5 kW, 48 V 40-450 Hz;ABB.GJL1311001R0013;ABB;GJL1311001R0013;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-30-01-03;Relais, Schütze;48 V;;;;52,5;57,5;46,7;;;;4013614157400;;5,5 kW
 ABB BC6-30-01-05 – Kleinschütz, 4 kW, 220-240 V DC;ABB.GJL1213001R0015;ABB;GJL1213001R0015;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-30-01-05;Relais, Schütze;240 V DC;;;;52,5;57,5;46,7;;;;4013614052866;;4 kW
 ABB EN25-30N-06 – Installationsschütz 3S/0Ö, 230-240 V AC/;ABB.1SAE232111R0630;ABB;1SAE232111R0630;;;1;stk;Schaltgerät / Relais / Schütz;;;EN25-30N-06;Relais, Schütze;240 V AC;;;;;;;;;;4013614518225;;
 ABB XT1D 160 4p F F – Kompaktlasttrennschalter Tmax XT1D mit v;ABB.1SDA068209R1;ABB;1SDA068209R1;;;1;stk;Schaltgerät / Relais / Schütz;;;XT1D 160 4p F F;Relais, Schütze;;;;;;;;;;;8015644021054;;
-ABB CM-MPS.23P – Spannungsüberwachungsrelais 2We, Multif.;ABB.1SVR740885R4300;ABB;1SVR740885R4300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.23P;Relais, Schütze;;;;;;;;;;;4016779852081;;
+ABB CM-MPS.23P – Spannungsüberwachungsrelais 2We, Multif.;ABB.1SVR740885R4300;ABB;1SVR740885R4300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.23P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852081;;
 ABB B6-31-00-80 – Kleinschütz, 4-polig, 220-240 V 40-450 H;ABB.GJL1211401R8000;ABB;GJL1211401R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;B6-31-00-80;Relais, Schütze;240 V;;;;52,5;57,5;46,7;;;;4013614189258;;
 ABB NS53E-26 – Hilfsschütz, 230 V 50/60 Hz, 5S+3Ö;ABB.1SBH101001R2653;ABB;1SBH101001R2653;;;1;stk;Schaltgerät / Relais / Schütz;;;NS53E-26;Relais, Schütze;230 V;;;;;;;;;;3471523006263;;
 ABB OT160G04K – Lasttrennschalter 4-polig 160 A, mit sch;ABB.1SCA138215R1001;ABB;1SCA138215R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT160G04K;Relais, Schütze;;160 A;;;;;;;;;6417019666259;;
@@ -473,9 +473,9 @@ ABB AF190-40-22-13 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SFL487102R
 ABB OT630E04P – Lasttrennschalter 4-polig 630 A, mit Gri;ABB.1SCA022719R2030;ABB;1SCA022719R2030;;;1;stk;Schaltgerät / Relais / Schütz;;;OT630E04P;Relais, Schütze;;630 A;;;;;;;;;6417019230801;;
 ABB OTM40F4CB21D400C – Automatisch. Umschalter 4-polig 40 A, 21;ABB.1SCA150580R1001;ABB;1SCA150580R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTM40F4CB21D400C;Relais, Schütze;;40 A;;;;;;;;;6417019807072;;
 ABB OHBS12/1 – Knebelgriff schwarz 37 mm Direktmontage;ABB.1SCA109094R1001;ABB;1SCA109094R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OHBS12/1;Relais, Schütze;;;;;;;;;;;6417019424811;;
-ABB CM-MSS.51S – Thermistor-Motorschutzrelais 2x1We, 24-2;ABB.1SVR730712R1300;ABB;1SVR730712R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.51S;Relais, Schütze;;;;;;;;;;;4013614496660;;
-ABB CM-MSS.41P – Thermistor-Motorschutzrelais 2We, 24-240;ABB.1SVR740712R1200;ABB;1SVR740712R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.41P;Relais, Schütze;;;;;;;;;;;4013614496561;;
-ABB CM-MSS.51P – Thermistor-Motorschutzrelais 2x1We, 24-2;ABB.1SVR740712R1300;ABB;1SVR740712R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.51P;Relais, Schütze;;;;;;;;;;;4013614496554;;
+ABB CM-MSS.51S – Thermistor-Motorschutzrelais 2x1We, 24-2;ABB.1SVR730712R1300;ABB;1SVR730712R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.51S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614496660;;
+ABB CM-MSS.41P – Thermistor-Motorschutzrelais 2We, 24-240;ABB.1SVR740712R1200;ABB;1SVR740712R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.41P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614496561;;
+ABB CM-MSS.51P – Thermistor-Motorschutzrelais 2x1We, 24-2;ABB.1SVR740712R1300;ABB;1SVR740712R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.51P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614496554;;
 ABB OT1000E03P – Lasttrennschalter 3-polig 1000 A, mit Gr;ABB.1SCA022860R5930;ABB;1SCA022860R5930;;;1;stk;Schaltgerät / Relais / Schütz;;;OT1000E03P;Relais, Schütze;;1000 A;;;;;;;;;6417019309309;;
 ABB OTS1600G1L/3 – Klemmenabdeckung Schnappbefestigung grau;ABB.1SCA022871R9510;ABB;1SCA022871R9510;;;1;stk;Schaltgerät / Relais / Schütz;;;OTS1600G1L/3;Relais, Schütze;;;;;;;;;;;6417019338781;;
 ABB KIT FC CuAl 1x70...1 – Anschlüsse Kupfer/Alu-Kabel 4 Stück Zube;ABB.1SDA067168R1;ABB;1SDA067168R1;;;1;stk;Schaltgerät / Relais / Schütz;;;KIT FC CuAl 1x70...1;Relais, Schütze;;;;;;;;;;;8015644010829;;
@@ -492,25 +492,25 @@ ABB MS132-20T – Transformatorschutzschalter MS132 primär;ABB.1SAM340000R1013;
 ABB AF12Z-30-01-30 – Schütz, 5,5 kW, 24 V DC, Low Power Consu;ABB.1SBL156001R3001;ABB;1SBL156001R3001;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12Z-30-01-30;Relais, Schütze;24 V DC;;;;;;;;;;3471523113695;;5,5 kW
 ABB AF12ZB-30-10-22 – Schütz, 5,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL156061R2210;ABB;1SBL156061R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10-22;Relais, Schütze;130 V;;;;;;;;;;3471523123724;;5,5 kW
 ABB AF190-30-22-13 – Schütz, 90 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL487002R1322;ABB;1SFL487002R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF190-30-22-13;Relais, Schütze;250 V;;;;105;196;152;;;;7320500480489;;90 kW
-ABB CM-PVS.31S – Dreiphasenüberwachungsrelais 2We, Einfun;ABB.1SVR730794R1300;ABB;1SVR730794R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.31S;Relais, Schütze;;;;;;;;;;;4016779851831;;
-ABB CT-ERS.22S – Zeitrelais, ansprechverzögert 2 WE, 24-4;ABB.1SVR730100R3300;ABB;1SVR730100R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.22S;Relais, Schütze;;;;;;;;;;;4016779851466;;
-ABB CM-MPS.11S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730885R1300;ABB;1SVR730885R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.11S;Relais, Schütze;;;;;;;;;;;4016779851886;;
-ABB CM-PAS.31S – Dreiphasenüberwachungsrelais 2We, Einfun;ABB.1SVR730774R1300;ABB;1SVR730774R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PAS.31S;Relais, Schütze;;;;;;;;;;;4016779851794;;
+ABB CM-PVS.31S – Dreiphasenüberwachungsrelais 2We, Einfun;ABB.1SVR730794R1300;ABB;1SVR730794R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.31S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851831;;
+ABB CT-ERS.22S – Zeitrelais, ansprechverzögert 2 WE, 24-4;ABB.1SVR730100R3300;ABB;1SVR730100R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.22S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851466;;
+ABB CM-MPS.11S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730885R1300;ABB;1SVR730885R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.11S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851886;;
+ABB CM-PAS.31S – Dreiphasenüberwachungsrelais 2We, Einfun;ABB.1SVR730774R1300;ABB;1SVR730774R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PAS.31S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851794;;
 ABB TEF4-OFF – Elektronischer Timer, passend für AF09 .;ABB.1SBN020114R1000;ABB;1SBN020114R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;TEF4-OFF;Relais, Schütze;;;;;;;;;;;3471523130654;;
 ABB CM-EFS.2S – Spannungsüberwachungsrelais 2We, B-C=3-6;ABB.1SVR730750R0400;ABB;1SVR730750R0400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-EFS.2S;Relais, Schütze;;;;;;;;;;;4016779852128;;
-ABB CT-MVS.23S – Zeitrelais, multifunktion 2We, 380-440VA;ABB.1SVR730021R2300;ABB;1SVR730021R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.23S;Relais, Schütze;;;;;;;;;;;4016779851411;;
+ABB CT-MVS.23S – Zeitrelais, multifunktion 2We, 380-440VA;ABB.1SVR730021R2300;ABB;1SVR730021R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.23S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851411;;
 ABB AF09-40-00-13 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SBL137201R1300;ABB;1SBL137201R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09-40-00-13;Relais, Schütze;250 V;;;;45;86;77;;;;3471523115033;;
 ABB CM-SFS.21S – Stromüberwachungsrelais 2We, B-C=3mA-1A;ABB.1SVR730760R0400;ABB;1SVR730760R0400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-SFS.21S;Relais, Schütze;;3mA;;;;;;;;;4016779852135;;
-ABB CT-MVS.12S – Zeitrelais, multifunktion 1We, 24-48VDC,;ABB.1SVR730020R3100;ABB;1SVR730020R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.12S;Relais, Schütze;48VDC;;;;;;;;;;4016779851398;;
-ABB CM-PSS.31S – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR730784R2300;ABB;1SVR730784R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PSS.31S;Relais, Schütze;;;;;;;;;;;4016779851817;;
-ABB CM-ESS.2S – Spannungsüberwachungsrelais 2We, B-C=3-6;ABB.1SVR730830R0400;ABB;1SVR730830R0400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.2S;Relais, Schütze;;;;;;;;;;;4016779852166;;
+ABB CT-MVS.12S – Zeitrelais, multifunktion 1We, 24-48VDC,;ABB.1SVR730020R3100;ABB;1SVR730020R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.12S;Relais, Schütze;48VDC;;;;22,5;85,6;103,7;;;;4016779851398;;
+ABB CM-PSS.31S – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR730784R2300;ABB;1SVR730784R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PSS.31S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851817;;
+ABB CM-ESS.2S – Spannungsüberwachungsrelais 2We, B-C=3-6;ABB.1SVR730830R0400;ABB;1SVR730830R0400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.2S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852166;;
 ABB DR-XLP00-2R – Befestigung für Doppel-DIN-Schiene für X;ABB.1SEP407897R0001;ABB;1SEP407897R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;DR-XLP00-2R;Relais, Schütze;;;;;;;;;;;7025840014706;;
 ABB IB132-Y – Isolierstoffgehäuse rot/gelb, NOT-AUS, I;ABB.1SAM201911R1011;ABB;1SAM201911R1011;;;1;stk;Schaltgerät / Relais / Schütz;;;IB132-Y;Relais, Schütze;;;;;;;;;;;4013614421624;;
 ABB TEF4-ON – Elektronischer Timer, passend für AF09;ABB.1SBN020112R1000;ABB;1SBN020112R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;TEF4-ON;Relais, Schütze;;;;;;;;;;;3471523130630;;
 ABB OT125F4N2 – Lasttrennschalter 4-polig 125 A, mit sch;ABB.1SCA105051R1001;ABB;1SCA105051R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT125F4N2;Relais, Schütze;;125 A;;;;;;;;;6417019391816;;
-ABB CM-MPS.43S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730884R4300;ABB;1SVR730884R4300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.43S;Relais, Schütze;;;;;;;;;;;4016779851879;;
-ABB CM-ESS.1S – Spannungsüberwachungsrelais 1We, B-C=3-6;ABB.1SVR730830R0300;ABB;1SVR730830R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.1S;Relais, Schütze;;;;;;;;;;;4016779852159;;
-ABB CT-SDS.23S – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR730211R2300;ABB;1SVR730211R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SDS.23S;Relais, Schütze;;;;;;;;;;;4016779851541;;
+ABB CM-MPS.43S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730884R4300;ABB;1SVR730884R4300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.43S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851879;;
+ABB CM-ESS.1S – Spannungsüberwachungsrelais 1We, B-C=3-6;ABB.1SVR730830R0300;ABB;1SVR730830R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.1S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852159;;
+ABB CT-SDS.23S – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR730211R2300;ABB;1SVR730211R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SDS.23S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851541;;
 ABB CM-MPN.52S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR750487R8300;ABB;1SVR750487R8300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPN.52S;Relais, Schütze;;;;;;;;;;;4016779851916;;
 ABB CM-SFS.22S – Stromüberwachungsrelais 2We,B-C=0,3-15A;ABB.1SVR730760R0500;ABB;1SVR730760R0500;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-SFS.22S;Relais, Schütze;;15A;;;;;;;;;4016779852142;;
 ABB TAL16-40-00 17-32V D – Schütz, 17-32 V DC, mit Bahnzulassung;ABB.1SBL183261R5100;ABB;1SBL183261R5100;;;1;stk;Schaltgerät / Relais / Schütz;;;TAL16-40-00 17-32V D;Relais, Schütze;32 V DC;;;;;;;;;;3471522317513;;
@@ -569,7 +569,7 @@ ABB CR-PSS – Standard Relaissockel für 1We oder 2We C;ABB.1SVR405650R1000;ABB
 ABB CR-P/M 42BV – Steckmodul Diode und LED grün für CR-P/M;ABB.1SVR405652R4100;ABB;1SVR405652R4100;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-P/M 42BV;Relais, Schütze;;;;;;;;;;;4013614528538;;
 ABB E290-16-10/12 – Stromstoßschalter Spule 12 V AC, 16 A, 1;ABB.2TAZ312000R2051;ABB;2TAZ312000R2051;;;1;stk;Schaltgerät / Relais / Schütz;;;E290-16-10/12;Relais, Schütze;12 V AC;16 A;;;;;;;;;7612270939565;12 V AC;
 ABB AF146-30-22-13 – Schütz, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL467001R1322;ABB;1SFL467001R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-22-13;Relais, Schütze;250 V;;;;90;150;126;;;;7320500478349;;75 kW
-ABB CM-ENS.31S – Niveauüberwachungsrelais 2We, Empfindlic;ABB.1SVR730850R0300;ABB;1SVR730850R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.31S;Relais, Schütze;;;;;;;;;;;4013614502910;;
+ABB CM-ENS.31S – Niveauüberwachungsrelais 2We, Empfindlic;ABB.1SVR730850R0300;ABB;1SVR730850R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.31S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614502910;;
 ABB KIT FC Cu XT1 6pcs – Anschlüsse für Kupferkabel 6 Stück Zubeh;ABB.1SDA066907R1;ABB;1SDA066907R1;;;1;stk;Schaltgerät / Relais / Schütz;;;KIT FC Cu XT1 6pcs;Relais, Schütze;;;;;;;;;;;8015644008116;;
 ABB ESB40-20N-01 – Installationsschütz 40A, 2S/0Ö, 24 V AC/;ABB.1SAE341111R0120;ABB;1SAE341111R0120;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB40-20N-01;Relais, Schütze;24 V AC;40A;;;54;85;65;;;;4013614518287;;
 ABB OZ331P67B – Rundgriff schwarz Wellen- 6 mm IP67 für;ABB.1SCA111427R1001;ABB;1SCA111427R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OZ331P67B;Relais, Schütze;;;;;;;;;;;4034656512811;;
@@ -610,7 +610,7 @@ ABB E290-16-20/8 – Stromstoßschalter Spule 8 V AC, 16 A, 2;ABB.2TAZ312000R206
 ABB E290-16-10/48 – Stromstoßschalter Spule 48 V AC/24 V DC,;ABB.2TAZ312000R2031;ABB;2TAZ312000R2031;;;1;stk;Schaltgerät / Relais / Schütz;;;E290-16-10/48;Relais, Schütze;48 V AC;;;;;;;;;;7612270939589;48 V AC;
 ABB E290-32-20/24 – Stromstoßschalter Spule 24 V AC/12 V DC,;ABB.2TAZ322000R2042;ABB;2TAZ322000R2042;;;1;stk;Schaltgerät / Relais / Schütz;;;E290-32-20/24;Relais, Schütze;24 V AC;;;;;;;;;;7612270939756;24 V AC;
 ABB CM-SRS.12S – Stromüberwachungsrelais 1We,B-C=0,3-15A;ABB.1SVR730840R0300;ABB;1SVR730840R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-SRS.12S;Relais, Schütze;;15A;;;;;;;;;4016779852234;;
-ABB CM-MSS.21P – Thermistor-Motorschutzrelais 1S+1Ö, 24-2;ABB.1SVR740722R1400;ABB;1SVR740722R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.21P;Relais, Schütze;;;;;;;;;;;4013614496516;;
+ABB CM-MSS.21P – Thermistor-Motorschutzrelais 1S+1Ö, 24-2;ABB.1SVR740722R1400;ABB;1SVR740722R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.21P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614496516;;
 ABB S1-M1-25 – 3-Phasen-Einspeiseblock Flach, für MS116;ABB.1SAM201907R1101;ABB;1SAM201907R1101;;;1;stk;Schaltgerät / Relais / Schütz;;;S1-M1-25;Relais, Schütze;;;;;;;;;;;4013614400803;;
 ABB PS1-5-0-65 – 3-Phasen-Sammelschiene für 5 MS116 / MS1;ABB.1SAM201906R1105;ABB;1SAM201906R1105;;;1;stk;Schaltgerät / Relais / Schütz;;;PS1-5-0-65;Relais, Schütze;;;;;;;;;;;4013614400711;;
 ABB E202/40R – Trennschalter 2P, 40 A, Schaltgriff rot;ABB.2CDE282001R0040;ABB;2CDE282001R0040;;;1;stk;Schaltgerät / Relais / Schütz;;;E202/40R;Relais, Schütze;;40 A;;;;;;;;;4016779645867;;
@@ -711,23 +711,23 @@ ABB OHB4 – Griff schwarz Wellen- 6 mm abschließbar;ABB.1SCA022439R4050;ABB;1S
 ABB TC-XLP00/3 – Dreifachklemme Kabelquerschnitt 1,0-10 m;ABB.1SEP407787R0001;ABB;1SEP407787R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;TC-XLP00/3;Relais, Schütze;;;;;;;;;;;7025840013693;;
 ABB RC Inst HV 85...690V – RC Sel Fehlerstroms., Festeinbau, steckb;ABB.1SDA067124R1;ABB;1SDA067124R1;;;1;stk;Schaltgerät / Relais / Schütz;;;RC Inst HV 85...690V;Relais, Schütze;;;;;;;;;;;8015644010317;;
 ABB KIT EF FP XT1 4pcs – Vorderseitig verlängertes Anschlusszubeh;ABB.1SDA066261R1;ABB;1SDA066261R1;;;1;stk;Schaltgerät / Relais / Schütz;;;KIT EF FP XT1 4pcs;Relais, Schütze;;;;;;;;;;;8015644001711;;
-ABB CT-ARS.11P – Zeitrelais, rückfall. o.H-spg 1We, 24-24;ABB.1SVR740120R3100;ABB;1SVR740120R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ARS.11P;Relais, Schütze;;;;;;;;;;;4016779851695;;
+ABB CT-ARS.11P – Zeitrelais, rückfall. o.H-spg 1We, 24-24;ABB.1SVR740120R3100;ABB;1SVR740120R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ARS.11P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851695;;
 ABB CT-APS.12P – Zeitrelais, rückfallverzögert 1We, 24-48;ABB.1SVR740180R3100;ABB;1SVR740180R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-APS.12P;Relais, Schütze;;;;;;;;;;;4016779851725;;
-ABB CT-ERS.22P – Zeitrelais, ansprechverzögert 2 WE, 24-4;ABB.1SVR740100R3300;ABB;1SVR740100R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.22P;Relais, Schütze;;;;;;;;;;;4016779851671;;
+ABB CT-ERS.22P – Zeitrelais, ansprechverzögert 2 WE, 24-4;ABB.1SVR740100R3300;ABB;1SVR740100R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.22P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851671;;
 ABB CM-IWN.1P – Isolationsüberwachungsrelais 2We, 1-100k;ABB.1SVR760660R0200;ABB;1SVR760660R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-IWN.1P;Relais, Schütze;;;;;;;;;;;4016779852661;;
 ABB BC6-30-10-P-07 – Kleinschütz, 4 kW, 12 V DC;ABB.GJL1213009R0107;ABB;GJL1213009R0107;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-30-10-P-07;Relais, Schütze;12 V DC;;;;;;;;;;4013614053382;;4 kW
 ABB BC6-40-00-1.4-81 – Kleinschütz, 4-polig, 24 V DC, 1,4 W;ABB.GJL1213201R8001;ABB;GJL1213201R8001;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-40-00-1.4-81;Relais, Schütze;24 V DC;;;;52,5;57,5;46,7;;;;4013614053528;;
 ABB E203/45R – Trennschalter 3P, 45 A, Schaltgriff rot;ABB.2CDE283001R0045;ABB;2CDE283001R0045;;;1;stk;Schaltgerät / Relais / Schütz;;;E203/45R;Relais, Schütze;;45 A;;;;;;;;;4016779646062;;
-ABB CT-ARS.21P – Zeitrelais, rückfall. o.H-spg 2We, 24-24;ABB.1SVR740120R3300;ABB;1SVR740120R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ARS.21P;Relais, Schütze;;;;;;;;;;;4016779851701;;
+ABB CT-ARS.21P – Zeitrelais, rückfall. o.H-spg 2We, 24-24;ABB.1SVR740120R3300;ABB;1SVR740120R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ARS.21P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851701;;
 ABB RBR121G-115VUC – Interface-Relais R600 1We,A1-A2=115V AC/;ABB.1SNA645507R0300;ABB;1SNA645507R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;RBR121G-115VUC;Relais, Schütze;115V AC;;;;;;;;;;4013614508233;;
 ABB E203/40G – Trennschalter 3P, 40 A, Schaltgriff grau;ABB.2CDE283001R1040;ABB;2CDE283001R1040;;;1;stk;Schaltgerät / Relais / Schütz;;;E203/40G;Relais, Schütze;;40 A;;;;;;;;;4016779646031;;
 ABB B6-30-01-02 – Kleinschütz, 4 kW, 42 V 40-450 Hz;ABB.GJL1211001R0012;ABB;GJL1211001R0012;;;1;stk;Schaltgerät / Relais / Schütz;;;B6-30-01-02;Relais, Schütze;42 V;;;;52,5;57,5;46,7;;;;4013614051142;;4 kW
-ABB CT-SDS.23P – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR740211R2300;ABB;1SVR740211R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SDS.23P;Relais, Schütze;;;;;;;;;;;4016779851756;;
+ABB CT-SDS.23P – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR740211R2300;ABB;1SVR740211R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SDS.23P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851756;;
 ABB BC6-30-01-F-1.4-81 – Kleinschütz, 4 kW, 24 V DC, 1,4 W;ABB.GJL1213003R8011;ABB;GJL1213003R8011;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-30-01-F-1.4-81;Relais, Schütze;24 V DC;;;;52,5;57,5;46,7;;;;4013614053245;;4 kW
 ABB KC6-31Z-07 – Kleinhilfsschütz, 12 V DC;ABB.GJH1213001R0317;ABB;GJH1213001R0317;;;1;stk;Schaltgerät / Relais / Schütz;;;KC6-31Z-07;Relais, Schütze;12 V DC;;;;;;;;;;4013614049750;;
 ABB B6S-30-01-P-1.7-71 – Kleinschütz, 4 kW, 24 V DC, 1,7 W;ABB.GJL1213009R7011;ABB;GJL1213009R7011;;;1;stk;Schaltgerät / Relais / Schütz;;;B6S-30-01-P-1.7-71;Relais, Schütze;24 V DC;;;;;;;;;;4013614141362;;4 kW
 ABB CR-M230AC4SS92CV – Interface-Relais komplett, Sockel, Funkt;ABB.1SVR405613R3110;ABB;1SVR405613R3110;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M230AC4SS92CV;Relais, Schütze;;;;;;;;;;;4016779927789;;
-ABB CT-MVS.12P – Zeitrelais, multifunktion 1We, 24-48VDC,;ABB.1SVR740020R3100;ABB;1SVR740020R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.12P;Relais, Schütze;48VDC;;;;;;;;;;4016779851602;;
+ABB CT-MVS.12P – Zeitrelais, multifunktion 1We, 24-48VDC,;ABB.1SVR740020R3100;ABB;1SVR740020R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.12P;Relais, Schütze;48VDC;;;;22,5;85,6;103,7;;;;4016779851602;;
 ABB CR-M024AC4 – Steckbares Interface-Relais 4We, A1-A2=2;ABB.1SVR405613R0000;ABB;1SVR405613R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M024AC4;Relais, Schütze;;;;;;;;;;;4013614497698;;
 ABB CR-M110AC3 – Steckbares Interface-Relais 3We, A1-A2=1;ABB.1SVR405612R7000;ABB;1SVR405612R7000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M110AC3;Relais, Schütze;;;;;;;;;;;4013614497612;;
 ABB CR-M060DC4 – Steckbares Interface-Relais 4We, A1-A2=6;ABB.1SVR405613R4200;ABB;1SVR405613R4200;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M060DC4;Relais, Schütze;;;;;;;;;;;4013614497797;;
@@ -741,11 +741,11 @@ ABB CR-M012DC4 – Steckbares Interface-Relais 4We, A1-A2=1;ABB.1SVR405613R4000;
 ABB RBR121P-12VDC – Interface-Relais R600 1We,A1-A2=12VDC,25;ABB.1SNA645535R2600;ABB;1SNA645535R2600;;;1;stk;Schaltgerät / Relais / Schütz;;;RBR121P-12VDC;Relais, Schütze;12VDC;;;;;;;;;;4013614508417;;
 ABB CT-APS.22P – Zeitrelais, rückfallverzögert 2We, 24-48;ABB.1SVR740180R3300;ABB;1SVR740180R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-APS.22P;Relais, Schütze;;;;;;;;;;;4016779851732;;
 ABB CM-MPN.62P – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR760488R8300;ABB;1SVR760488R8300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPN.62P;Relais, Schütze;;;;;;;;;;;4016779852104;;
-ABB CT-MVS.23P – Zeitrelais, multifunktion 2We, 380-440VA;ABB.1SVR740021R2300;ABB;1SVR740021R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.23P;Relais, Schütze;;;;;;;;;;;4016779851626;;
-ABB CM-MPS.31P – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR740884R1300;ABB;1SVR740884R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.31P;Relais, Schütze;;;;;;;;;;;4016779852036;;
+ABB CT-MVS.23P – Zeitrelais, multifunktion 2We, 380-440VA;ABB.1SVR740021R2300;ABB;1SVR740021R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.23P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851626;;
+ABB CM-MPS.31P – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR740884R1300;ABB;1SVR740884R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.31P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852036;;
 ABB TS 8/4-6-8SW – Klingeltransformator 230 V, 8 VA,4-6-8V,;ABB.2CSM081012R0811;ABB;2CSM081012R0811;;;1;stk;Schaltgerät / Relais / Schütz;;;TS 8/4-6-8SW;Relais, Schütze;230 V;;;;;;;;;;8012542368601;;
 ABB BC7-30-01-F-01 – Kleinschütz, 5,5 kW, 24 V DC;ABB.GJL1313003R0011;ABB;GJL1313003R0011;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-01-F-01;Relais, Schütze;24 V DC;;;;52,5;57,5;46,7;;;;4013614150166;;5,5 kW
-ABB CT-AHS.22P – Zeitrelais, rückfallverzögert 2We, 24-48;ABB.1SVR740110R3300;ABB;1SVR740110R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-AHS.22P;Relais, Schütze;;;;;;;;;;;4016779851688;;
+ABB CT-AHS.22P – Zeitrelais, rückfallverzögert 2We, 24-48;ABB.1SVR740110R3300;ABB;1SVR740110R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-AHS.22P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851688;;
 ABB B7D-30-01-01 – Kleinschütz, 5,5 kW, 24 V DC mit Diode;ABB.GJL1317001R0011;ABB;GJL1317001R0011;;;1;stk;Schaltgerät / Relais / Schütz;;;B7D-30-01-01;Relais, Schütze;24 V DC;;;;;;;;;;4013614262913;;5,5 kW
 ABB B7D-30-01-05 – Kleinschütz, 5,5 kW, 220-240 V DC mit Di;ABB.GJL1317001R0015;ABB;GJL1317001R0015;;;1;stk;Schaltgerät / Relais / Schütz;;;B7D-30-01-05;Relais, Schütze;240 V DC;;;;;;;;;;4013614262920;;5,5 kW
 ABB CM-SE-600 – Stabelektrode, 600mm zum Einschrauben in;ABB.1SVR450056R0100;ABB;1SVR450056R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-SE-600;Relais, Schütze;;;;;;;;;;;4013614347115;;
@@ -753,20 +753,20 @@ ABB CR-M110AC4LG – Steckbares Interface-Relais 4We, A1-A2=1;ABB.1SVR405618R710
 ABB CM-GM-1 – Gegenmutter für Elektrode mit 1 Gewinde;ABB.1SVR450056R8000;ABB;1SVR450056R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-GM-1;Relais, Schütze;;;;;;;;;;;4013614347153;;
 ABB CR-S230VADC1CRGS – Interface-Relais komplett, 1We, A1-A2=23;ABB.1SVR405541R7120;ABB;1SVR405541R7120;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-S230VADC1CRGS;Relais, Schütze;;;;;;;;;;;4013614499371;;
 ABB CR-P024AC1 – Steckbares Interface-Relais 1We, A1-A2=2;ABB.1SVR405600R0000;ABB;1SVR405600R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-P024AC1;Relais, Schütze;;;;;;;;;;;4013614498138;;
-ABB CT-WBS.22P – Zeitrelais, Wischer u.Blinker 2We, 24-48;ABB.1SVR740040R3300;ABB;1SVR740040R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-WBS.22P;Relais, Schütze;;;;;;;;;;;4016779851640;;
+ABB CT-WBS.22P – Zeitrelais, Wischer u.Blinker 2We, 24-48;ABB.1SVR740040R3300;ABB;1SVR740040R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-WBS.22P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851640;;
 ABB RB121-24VDC – Interface-Relais R600 1We,A1-A2=24VDC,25;ABB.1SNA645071R0000;ABB;1SNA645071R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;RB121-24VDC;Relais, Schütze;24VDC;;;;;;;;;;4013614508134;;
 ABB VBC7-30-10-01 – Wendeschütz, 24 V DC;ABB.GJL1313901R0101;ABB;GJL1313901R0101;;;1;stk;Schaltgerät / Relais / Schütz;;;VBC7-30-10-01;Relais, Schütze;24 V DC;;;;;;;;;;4013614171468;;
-ABB CM-MPS.43P – Spannungsüberwachungsrelais 2We, Multifk;ABB.1SVR740884R4300;ABB;1SVR740884R4300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.43P;Relais, Schütze;;;;;;;;;;;4016779852050;;
+ABB CM-MPS.43P – Spannungsüberwachungsrelais 2We, Multifk;ABB.1SVR740884R4300;ABB;1SVR740884R4300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.43P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852050;;
 ABB VBC7-30-01-16 – Wendeschütz, 48 V DC;ABB.GJL1313901R1016;ABB;GJL1313901R1016;;;1;stk;Schaltgerät / Relais / Schütz;;;VBC7-30-01-16;Relais, Schütze;48 V DC;;;;;;;;;;4013614191589;;
 ABB CR-SJB20-BLACK – Kammbrücke 20-polig, schwarz;ABB.1SVR405598R0900;ABB;1SVR405598R0900;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-SJB20-BLACK;Relais, Schütze;;;;;;;;;;;4013614499425;;
 ABB CT-MBS.22P – Zeitrelais, multifunktion 2We, 24-48VDC,;ABB.1SVR740010R3200;ABB;1SVR740010R3200;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MBS.22P;Relais, Schütze;48VDC;;;;;;;;;;4016779851589;;
 ABB VB7A-30-10-P-01 – Wendeschütz, 24 V 40-450 Hz;ABB.GJL1311919R0101;ABB;GJL1311919R0101;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7A-30-10-P-01;Relais, Schütze;24 V;;;;;;;;;;4013614157493;;
-ABB CT-MVS.22P – Zeitrelais, multifunktion 2We, 24-48VDC,;ABB.1SVR740020R3300;ABB;1SVR740020R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.22P;Relais, Schütze;48VDC;;;;;;;;;;4016779851619;;
+ABB CT-MVS.22P – Zeitrelais, multifunktion 2We, 24-48VDC,;ABB.1SVR740020R3300;ABB;1SVR740020R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.22P;Relais, Schütze;48VDC;;;;22,5;85,6;103,7;;;;4016779851619;;
 ABB CR-SJB20-RED – Kammbrücke 20-polig, rot;ABB.1SVR405598R0800;ABB;1SVR405598R0800;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-SJB20-RED;Relais, Schütze;;;;;;;;;;;4013614499418;;
 ABB VBC7-30-10-05 – Wendeschütz, 220-240 V DC;ABB.GJL1313901R0105;ABB;GJL1313901R0105;;;1;stk;Schaltgerät / Relais / Schütz;;;VBC7-30-10-05;Relais, Schütze;240 V DC;;;;;;;;;;4013614191558;;
 ABB E201/125R – Trennschalter 1P, 125 A, Schaltgriff rot;ABB.2CDE281001R0125;ABB;2CDE281001R0125;;;1;stk;Schaltgerät / Relais / Schütz;;;E201/125R;Relais, Schütze;;125 A;;;;;;;;;4016779645782;;
 ABB CR-S024VADC1CRZ – Interface-Relais komplett, 1We, A1-A2=24;ABB.1SVR405541R3210;ABB;1SVR405541R3210;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-S024VADC1CRZ;Relais, Schütze;;;;;;;;;;;4013614499302;;
-ABB CM-MPS.11P – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR740885R1300;ABB;1SVR740885R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.11P;Relais, Schütze;;;;;;;;;;;4016779852067;;
+ABB CM-MPS.11P – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR740885R1300;ABB;1SVR740885R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.11P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852067;;
 ABB K6-22Z-P-80 – Kleinhilfsschütz, 220-240 V 40-450 Hz;ABB.GJH1211009R8220;ABB;GJH1211009R8220;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-22Z-P-80;Relais, Schütze;240 V;;;;;;;;;;4013614153341;;
 ABB CR-SSEP – Separator Zubehör für CR-S;ABB.1SVR405599R0000;ABB;1SVR405599R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-SSEP;Relais, Schütze;;;;;;;;;;;4013614499432;;
 ABB CR-M024AC3L – Steckbares Interface-Relais 3We, A1-A2=2;ABB.1SVR405612R0100;ABB;1SVR405612R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M024AC3L;Relais, Schütze;;;;;;;;;;;4013614497452;;
@@ -783,13 +783,13 @@ ABB CR-S220/240VADC1SS – Relaissockel 1We, A1-A2=220-240V AC/DC,;ABB.1SVR40552
 ABB B7-30-01-F-80 – Kleinschütz, 5,5 kW, 220-240 V 40-450 Hz;ABB.GJL1311003R8010;ABB;GJL1311003R8010;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-30-01-F-80;Relais, Schütze;240 V;;;;52,5;57,5;46,7;;;;4013614153853;;5,5 kW
 ABB CM-AH-3 – Abstandshalter für drei Stabelektroden;ABB.1SVR450056R7000;ABB;1SVR450056R7000;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-AH-3;Relais, Schütze;;;;;;;;;;;4013614347146;;
 ABB RB121PG-5VDC – Interface-Relais R600 1We,A1-A2=5VDC,250;ABB.1SNA645036R2500;ABB;1SNA645036R2500;;;1;stk;Schaltgerät / Relais / Schütz;;;RB121PG-5VDC;Relais, Schütze;5VDC;;;;;;;;;;4013614507991;;
-ABB CM-PAS.41P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740774R3300;ABB;1SVR740774R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PAS.41P;Relais, Schütze;;;;;;;;;;;4016779851985;;
+ABB CM-PAS.41P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740774R3300;ABB;1SVR740774R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PAS.41P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851985;;
 ABB BC7-30-10-P-1.4-81 – Kleinschütz, 5,5 kW, 24 V DC, 1,4 W;ABB.GJL1313009R8101;ABB;GJL1313009R8101;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-10-P-1.4-81;Relais, Schütze;24 V DC;;;;;;;;;;4013614192548;;5,5 kW
 ABB KC6-22Z-07 – Kleinhilfsschütz, 12 V DC;ABB.GJH1213001R0227;ABB;GJH1213001R0227;;;1;stk;Schaltgerät / Relais / Schütz;;;KC6-22Z-07;Relais, Schütze;12 V DC;;;;;;;;;;4013614049699;;
 ABB RB121-60-230VUC – Interface-Relais R600 1We,A1-A2=60-230V;ABB.1SNA645020R0100;ABB;1SNA645020R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;RB121-60-230VUC;Relais, Schütze;230V;;;;;;;;;;4013614507885;;
 ABB CR-S110VADC1CRGS – Interface-Relais komplett, 1We, A1-A2=11;ABB.1SVR405541R6120;ABB;1SVR405541R6120;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-S110VADC1CRGS;Relais, Schütze;;;;;;;;;;;4013614499333;;
 ABB KC6-31Z-02 – Kleinhilfsschütz, 42 V DC;ABB.GJH1213001R0312;ABB;GJH1213001R0312;;;1;stk;Schaltgerät / Relais / Schütz;;;KC6-31Z-02;Relais, Schütze;42 V DC;;;;;;;;;;4013614049712;;
-ABB CM-ESS.2P – Spannungsüberwachungsrelais 2We, 3-600VR;ABB.1SVR740830R0400;ABB;1SVR740830R0400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.2P;Relais, Schütze;;;;;;;;;;;4016779852401;;
+ABB CM-ESS.2P – Spannungsüberwachungsrelais 2We, 3-600VR;ABB.1SVR740830R0400;ABB;1SVR740830R0400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.2P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852401;;
 ABB KC6-22Z-02 – Kleinhilfsschütz, 42 V DC;ABB.GJH1213001R0222;ABB;GJH1213001R0222;;;1;stk;Schaltgerät / Relais / Schütz;;;KC6-22Z-02;Relais, Schütze;42 V DC;;;;;;;;;;4013614049651;;
 ABB KC6-22Z-03 – Kleinhilfsschütz, 60 V DC;ABB.GJH1213001R0223;ABB;GJH1213001R0223;;;1;stk;Schaltgerät / Relais / Schütz;;;KC6-22Z-03;Relais, Schütze;60 V DC;;;;;;;;;;4013614049668;;
 ABB CR-S110VADC1CRZ – Interface-Relais komplett, 1We, A1-A2=11;ABB.1SVR405541R6210;ABB;1SVR405541R6210;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-S110VADC1CRZ;Relais, Schütze;;;;;;;;;;;4013614499340;;
@@ -811,11 +811,11 @@ ABB VBC6A-30-10-05 – Wendeschütz, 220-240 V DC;ABB.GJL1213911R0105;ABB;GJL121
 ABB CR-P/M 62 – Steckmodul LED rot für CR-P/M, 6-24V AC/;ABB.1SVR405654R0000;ABB;1SVR405654R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-P/M 62;Relais, Schütze;24V AC;;;;;;;;;;4013614528781;;
 ABB CR-S012VDC1RG – Steckbares Interface-Relais 1We, A1-A2=1;ABB.1SVR405501R2020;ABB;1SVR405501R2020;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-S012VDC1RG;Relais, Schütze;;;;;;;;;;;4013614499111;;
 ABB VBC6A-30-01-07 – Wendeschütz, 12 V DC;ABB.GJL1213911R0017;ABB;GJL1213911R0017;;;1;stk;Schaltgerät / Relais / Schütz;;;VBC6A-30-01-07;Relais, Schütze;12 V DC;;;;;;;;;;4013614225376;;
-ABB CM-PVS.31P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740794R1300;ABB;1SVR740794R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.31P;Relais, Schütze;;;;;;;;;;;4016779852012;;
-ABB CM-PVS.81P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740794R2300;ABB;1SVR740794R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.81P;Relais, Schütze;;;;;;;;;;;4016779876490;;
+ABB CM-PVS.31P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740794R1300;ABB;1SVR740794R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.31P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852012;;
+ABB CM-PVS.81P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740794R2300;ABB;1SVR740794R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.81P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779876490;;
 ABB CR-M230AC4G – Steckbares Interface-Relais 4We, A1-A2=2;ABB.1SVR405618R3000;ABB;1SVR405618R3000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M230AC4G;Relais, Schütze;;;;;;;;;;;4013614498008;;
 ABB RB122G-48-60VUC – Interface-Relais R600 2We,A1-A2=48-60V A;ABB.1SNA645040R1500;ABB;1SNA645040R1500;;;1;stk;Schaltgerät / Relais / Schütz;;;RB122G-48-60VUC;Relais, Schütze;60V;;;;;;;;;;4013614508004;;
-ABB CM-PSS.31P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740784R2300;ABB;1SVR740784R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PSS.31P;Relais, Schütze;;;;;;;;;;;4016779851992;;
+ABB CM-PSS.31P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740784R2300;ABB;1SVR740784R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PSS.31P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851992;;
 ABB CR-P/M 62CV – Steckmodul Varistor und LED grün für CR-;ABB.1SVR405655R1000;ABB;1SVR405655R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-P/M 62CV;Relais, Schütze;;;;;;;;;;;4013614528866;;
 ABB CR-P/M 72A – Steckmodul Varistor für CR-P/M, ohne LED;ABB.1SVR405656R1000;ABB;1SVR405656R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-P/M 72A;Relais, Schütze;;;;;;;;;;;4013614528910;;
 ABB CR-S024VADC1CRGZ – Interface-Relais komplett, 1We, A1-A2=24;ABB.1SVR405541R3220;ABB;1SVR405541R3220;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-S024VADC1CRGZ;Relais, Schütze;;;;;;;;;;;4013614499319;;
@@ -829,7 +829,7 @@ ABB KC6-22Z-F-01 – Kleinhilfsschütz, 24 V DC;ABB.GJH1213003R0221;ABB;GJH12130
 ABB RB121R-230VUC – Interface-Relais R600 1We,A1-A2=230V AC/;ABB.1SNA645011R2400;ABB;1SNA645011R2400;;;1;stk;Schaltgerät / Relais / Schütz;;;RB121R-230VUC;Relais, Schütze;230V AC;;;;;;;;;;4013614507809;;
 ABB VBC6A-30-01-P-01 – Wendeschütz, 24 V DC;ABB.GJL1213919R0011;ABB;GJL1213919R0011;;;1;stk;Schaltgerät / Relais / Schütz;;;VBC6A-30-01-P-01;Relais, Schütze;24 V DC;;;;;;;;;;4013614053887;;
 ABB RB121-115VUC – Interface-Relais R600 1We,A1-A2=115V AC/;ABB.1SNA645003R0500;ABB;1SNA645003R0500;;;1;stk;Schaltgerät / Relais / Schütz;;;RB121-115VUC;Relais, Schütze;115V AC;;;;;;;;;;4013614507731;;
-ABB CM-PAS.31P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740774R1300;ABB;1SVR740774R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PAS.31P;Relais, Schütze;;;;;;;;;;;4016779851978;;
+ABB CM-PAS.31P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740774R1300;ABB;1SVR740774R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PAS.31P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851978;;
 ABB CM-ENE MIN – Niveaurelais MIN, 1S, 110-130VAC, Trocke;ABB.1SVR550850R9500;ABB;1SVR550850R9500;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENE MIN;Relais, Schütze;130VAC;;;;;;;;;;4013614348068;;
 ABB CR-P/M 52C – Steckmodul RC Glied für CR-P/M, 110-230V;ABB.1SVR405653R1000;ABB;1SVR405653R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-P/M 52C;Relais, Schütze;230V;;;;;;;;;;4013614528767;;
 ABB RB121G-115VUC – Interface-Relais R600 1We,A1-A2=115V AC/;ABB.1SNA645007R0100;ABB;1SNA645007R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;RB121G-115VUC;Relais, Schütze;115V AC;;;;;;;;;;4013614507786;;
@@ -846,7 +846,7 @@ ABB CM-ENE MIN – Niveaurelais MIN, 1S, 24VAC, Trockenlauf;ABB.1SVR550855R9500;
 ABB B6-30-01-F-84 – Kleinschütz, 4 kW, 110-127 V 40-450 Hz;ABB.GJL1211003R8014;ABB;GJL1211003R8014;;;1;stk;Schaltgerät / Relais / Schütz;;;B6-30-01-F-84;Relais, Schütze;127 V;;;;52,5;57,5;46,7;;;;4013614189289;;4 kW
 ABB CR-S012VDC1R – Steckbares Interface-Relais 1We, A1-A2=1;ABB.1SVR405501R2010;ABB;1SVR405501R2010;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-S012VDC1R;Relais, Schütze;;;;;;;;;;;4013614499104;;
 ABB CR-S048VDC1R – Steckbares Interface-Relais 1We, A1-A2=4;ABB.1SVR405501R4010;ABB;1SVR405501R4010;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-S048VDC1R;Relais, Schütze;;;;;;;;;;;4013614499142;;
-ABB CM-PVS.81S – Dreiphasenüberwachungsrelais 2We, Schrau;ABB.1SVR730794R2300;ABB;1SVR730794R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.81S;Relais, Schütze;;;;;;;;;;;4016779876483;;
+ABB CM-PVS.81S – Dreiphasenüberwachungsrelais 2We, Schrau;ABB.1SVR730794R2300;ABB;1SVR730794R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.81S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779876483;;
 ABB B6-30-10-F-84 – Kleinschütz, 4 kW, 110-127 V 40-450 Hz;ABB.GJL1211003R8104;ABB;GJL1211003R8104;;;1;stk;Schaltgerät / Relais / Schütz;;;B6-30-10-F-84;Relais, Schütze;127 V;;;;52,5;57,5;46,7;;;;4013614185717;;4 kW
 ABB B6-30-10-P-02 – Kleinschütz, 4 kW, 42 V 40-450 Hz;ABB.GJL1211009R0102;ABB;GJL1211009R0102;;;1;stk;Schaltgerät / Relais / Schütz;;;B6-30-10-P-02;Relais, Schütze;42 V;;;;;;;;;;4013614051630;;4 kW
 ABB VBC6-30-01-P-01 – Wendeschütz, 24 V DC;ABB.GJL1213909R0011;ABB;GJL1213909R0011;;;1;stk;Schaltgerät / Relais / Schütz;;;VBC6-30-01-P-01;Relais, Schütze;24 V DC;;;;;;;;;;4013614053795;;
@@ -896,7 +896,7 @@ ABB AF96-30-22-13 – Schütz, 45 kW, 100-250 V 50/60 Hz / DC;ABB.1SBL407001R132
 ABB MSHD-LY – Drehgriff, IP64, rot/gelb, 3fach abschli;ABB.1SAM201920R1002;ABB;1SAM201920R1002;;;1;stk;Schaltgerät / Relais / Schütz;;;MSHD-LY;Relais, Schütze;;;;;;;;;;;4013614441837;;
 ABB TAL30-30-10 17-32V D – Schütz, 15 kW, 17-32 V DC, mit Bahnzulas;ABB.1SBL283061R5110;ABB;1SBL283061R5110;;;1;stk;Schaltgerät / Relais / Schütz;;;TAL30-30-10 17-32V D;Relais, Schütze;32 V DC;;;;;;;;;;3471522323514;;15 kW
 ABB ASL12-30-01-81 – Schütz, 5,5 kW, 24 V DC;ABB.1SBL113001R8101;ABB;1SBL113001R8101;;;1;stk;Schaltgerät / Relais / Schütz;;;ASL12-30-01-81;Relais, Schütze;24 V DC;;;;;;;;;;3471523059511;;5,5 kW
-ABB CM-MSS.33S – Thermistor-Motorschutzrelais 2We, 110-13;ABB.1SVR730712R2200;ABB;1SVR730712R2200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.33S;Relais, Schütze;;;;;;;;;;;4013614496646;;
+ABB CM-MSS.33S – Thermistor-Motorschutzrelais 2We, 110-13;ABB.1SVR730712R2200;ABB;1SVR730712R2200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.33S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614496646;;
 ABB RBR121G-24VUC – Interface-Relais R600 1We,A1-A2=24V AC/D;ABB.1SNA645505R0100;ABB;1SNA645505R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;RBR121G-24VUC;Relais, Schütze;24V AC;;;;;;;;;;4013614508219;;
 ABB LT200/A – Klemmenabdeckung, passend für TA200DU;ABB.1SAZ401901R1001;ABB;1SAZ401901R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;LT200/A;Relais, Schütze;;;;;;;;;;;4013614286421;;
 ABB EPD24-TB-101-2A – Schutzgerät 1Kanal, 2A, 1S;ABB.2CDE601101R2002;ABB;2CDE601101R2002;;;1;stk;Schaltgerät / Relais / Schütz;;;EPD24-TB-101-2A;Relais, Schütze;;2A;;;;;;;;;4016779830003;;
@@ -905,11 +905,11 @@ ABB PLL XT1-XT3 PADLOCKS – Schlossverriegelung, fest in AUS-Positio;ABB.1SDA06
 ABB AF116-40-22-13 – Schütz, 4-polig, 100-250 V 50/60Hz / DC,;ABB.1SFL427101R1322;ABB;1SFL427101R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116-40-22-13;Relais, Schütze;250 V;;;;120;150;128;;;;7320500503942;;
 ABB PLL XT1-XT3 REMOV.PA – Schlossverriegelung, fest in AUS-Positio;ABB.1SDA066588R1;ABB;1SDA066588R1;;;1;stk;Schaltgerät / Relais / Schütz;;;PLL XT1-XT3 REMOV.PA;Relais, Schütze;;;;;;;;;;;8015644004989;;
 ABB CE-XR00-50-3P – XR00 Kontaktverlängerung für 50mm 3-poli;ABB.1SEP102127R0001;ABB;1SEP102127R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;CE-XR00-50-3P;Relais, Schütze;;;;;;;;;;;7025840065395;;
-ABB CM-MPS.41S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730884R3300;ABB;1SVR730884R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.41S;Relais, Schütze;;;;;;;;;;;4016779851862;;
-ABB CM-MSS.13S – Thermistor-Motorschutzrelais 1We, 110-13;ABB.1SVR730700R2100;ABB;1SVR730700R2100;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.13S;Relais, Schütze;;;;;;;;;;;4013614496707;;
+ABB CM-MPS.41S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730884R3300;ABB;1SVR730884R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.41S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851862;;
+ABB CM-MSS.13S – Thermistor-Motorschutzrelais 1We, 110-13;ABB.1SVR730700R2100;ABB;1SVR730700R2100;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.13S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614496707;;
 ABB TBC7-30-10-51 – Kleinschütz, 5,5 kW, 17-32 V DC;ABB.GJL1313061R5101;ABB;GJL1313061R5101;;;1;stk;Schaltgerät / Relais / Schütz;;;TBC7-30-10-51;Relais, Schütze;32 V DC;;;;;;;;;;4013614224713;;5,5 kW
-ABB CM-MPS.21S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730885R3300;ABB;1SVR730885R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.21S;Relais, Schütze;;;;;;;;;;;4016779851893;;
-ABB CT-MVS.21S – Zeitrelais, multifunktion 2We, 24-240V A;ABB.1SVR730020R0200;ABB;1SVR730020R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.21S;Relais, Schütze;240V;;;;;;;;;;4016779851381;;
+ABB CM-MPS.21S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730885R3300;ABB;1SVR730885R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.21S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851893;;
+ABB CT-MVS.21S – Zeitrelais, multifunktion 2We, 24-240V A;ABB.1SVR730020R0200;ABB;1SVR730020R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.21S;Relais, Schütze;240V;;;;22,5;85,6;103,7;;;;4016779851381;;
 ABB B6-30-01-P-85 – Kleinschütz, 4 kW, 380-415 V 40-450 Hz;ABB.GJL1211009R8015;ABB;GJL1211009R8015;;;1;stk;Schaltgerät / Relais / Schütz;;;B6-30-01-P-85;Relais, Schütze;415 V;;;;;;;;;;4013614155383;;4 kW
 ABB SPC-XLP00/3 – XLP00 Prismenklemme Kabelquerschnitt 1,5;ABB.1SEP407732R0001;ABB;1SEP407732R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;SPC-XLP00/3;Relais, Schütze;;;;;;;;;;;7025840013686;;
 ABB AF1650-30-22-70 – Schütz, 560 kW, 100-250 V 50/60 Hz / DC;ABB.1SFL677001R7022;ABB;1SFL677001R7022;;;1;stk;Schaltgerät / Relais / Schütz;;;AF1650-30-22-70;Relais, Schütze;250 V;;;;;;;;;;7320500249710;;560 kW
@@ -920,11 +920,11 @@ ABB CAL19-11B – Hilfskontaktblock, seitlich anrastbar 1S;ABB.1SFN010820R3311;A
 ABB SPC-ZLBM/ZHBM00 – ZLBM/ZHBM Einzel-Prismenklemme Kabelquer;ABB.1SEP407732R0005;ABB;1SEP407732R0005;;;1;stk;Schaltgerät / Relais / Schütz;;;SPC-ZLBM/ZHBM00;Relais, Schütze;;;;;;;;;;;7025840022602;;
 ABB CR-P024DC1 – Steckbares Interface-Relais 1We, A1-A2=2;ABB.1SVR405600R1000;ABB;1SVR405600R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-P024DC1;Relais, Schütze;;;;;;;;;;;4013614498145;;
 ABB LT205-30L – Klemmenabdeckung, lang, für AF190, AF205;ABB.1SFN124803R1000;ABB;1SFN124803R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;LT205-30L;Relais, Schütze;;;;;;;;;;;7320500481486;;
-ABB CM-MSS.11S – Thermistor-Motorschutzrelais 1S+1Ö, 24-2;ABB.1SVR730720R1400;ABB;1SVR730720R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.11S;Relais, Schütze;;;;;;;;;;;4013614496639;;
+ABB CM-MSS.11S – Thermistor-Motorschutzrelais 1S+1Ö, 24-2;ABB.1SVR730720R1400;ABB;1SVR730720R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.11S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614496639;;
 ABB AF09ZB-40-00-22 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL136261R2200;ABB;1SBL136261R2200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-40-00-22;Relais, Schütze;130 V;;;;;;;;;;3471523124424;;
 ABB ASL16-30-01-81 – Schütz, 7,5 kW, 24 V DC;ABB.1SBL123001R8101;ABB;1SBL123001R8101;;;1;stk;Schaltgerät / Relais / Schütz;;;ASL16-30-01-81;Relais, Schütze;24 V DC;;;;;;;;;;3471523059719;;7,5 kW
 ABB AF26ZB-40-00-22 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL236261R2200;ABB;1SBL236261R2200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF26ZB-40-00-22;Relais, Schütze;130 V;;;;;;;;;;3471523124622;;
-ABB CM-PVS.41S – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR730794R3300;ABB;1SVR730794R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.41S;Relais, Schütze;;;;;;;;;;;4016779851848;;
+ABB CM-PVS.41S – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR730794R3300;ABB;1SVR730794R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.41S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851848;;
 ABB OBOC5000-24VDC – Optokoppler R600 5A,A1-A2=24VDC,MOS-FET;ABB.1SNA645024R2100;ABB;1SNA645024R2100;;;1;stk;Schaltgerät / Relais / Schütz;;;OBOC5000-24VDC;Relais, Schütze;24VDC;5A;;;;;;;;;4013614507915;;
 ABB BC6-22-00-01 – Kleinschütz, 4-polig, 24 V DC;ABB.GJL1213501R0001;ABB;GJL1213501R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-22-00-01;Relais, Schütze;24 V DC;;;;52,5;57,5;46,7;;;;4013614053610;;
 ABB BC7-30-01-03 – Kleinschütz, 5,5 kW, 60 V DC;ABB.GJL1313001R0013;ABB;GJL1313001R0013;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-01-03;Relais, Schütze;60 V DC;;;;52,5;57,5;46,7;;;;4013614190971;;5,5 kW
@@ -932,7 +932,7 @@ ABB LS43M51B11 – Standard-Positionsschalter Metall-Gehäus;ABB.1SBV011651R1211
 ABB VB7-30-01-01 – Wendeschütz, 24 V 40-450 Hz;ABB.GJL1311901R0011;ABB;GJL1311901R0011;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-30-01-01;Relais, Schütze;24 V;;;;;;;;;;4013614191251;;
 ABB OHB45J6 – Pistolengriff schwarz 45 mm Wellen- 6 m;ABB.1SCA022380R8770;ABB;1SCA022380R8770;;;1;stk;Schaltgerät / Relais / Schütz;;;OHB45J6;Relais, Schütze;;;;;;;;;;;6417019124025;;
 ABB B7-40-00-F-01 – Kleinschütz, 4-polig, 24 V 40-450 Hz;ABB.GJL1311203R0001;ABB;GJL1311203R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-40-00-F-01;Relais, Schütze;24 V;;;;52,5;57,5;46,7;;;;4013614190872;;
-ABB CM-ENS.31P – Niveauüberwachungsrelais 2We, Empfindlic;ABB.1SVR740850R0300;ABB;1SVR740850R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.31P;Relais, Schütze;;;;;;;;;;;4013614502859;;
+ABB CM-ENS.31P – Niveauüberwachungsrelais 2We, Empfindlic;ABB.1SVR740850R0300;ABB;1SVR740850R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.31P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614502859;;
 ABB RB111-230VUC – Interface-Relais R600 1S,A1-A2=230V AC/D;ABB.1SNA645017R2200;ABB;1SNA645017R2200;;;1;stk;Schaltgerät / Relais / Schütz;;;RB111-230VUC;Relais, Schütze;230V AC;;;;;;;;;;4013614507854;;
 ABB K6-31Z-F-80 – Kleinhilfsschütz, 220-240 V 40-450 Hz;ABB.GJH1211003R8310;ABB;GJH1211003R8310;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-31Z-F-80;Relais, Schütze;240 V;;;;;;;;;;4013614153303;;
 ABB CE5-10W0.1 – Hilfskontakt, 1S, integrierter Mikroscha;ABB.1SBN010016R1010;ABB;1SBN010016R1010;;;1;stk;Schaltgerät / Relais / Schütz;;;CE5-10W0.1;Relais, Schütze;;;;;;;;;;;3471522199171;;
@@ -946,7 +946,7 @@ ABB NFZB22E-22 – Hilfsschütz, 48-130 V 50/60 Hz / DC, 2S+;ABB.1SBH136061R2222
 ABB CR-M230AC2L – Steckbares Interface-Relais 2We, A1-A2=2;ABB.1SVR405611R3100;ABB;1SVR405611R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M230AC2L;Relais, Schütze;;;;;;;;;;;4013614497278;;
 ABB RB121G-230VUC – Interface-Relais R600 1We,A1-A2=230V AC/;ABB.1SNA645008R1200;ABB;1SNA645008R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;RB121G-230VUC;Relais, Schütze;230V AC;;;;;;;;;;4013614507793;;
 ABB AF09ZB-30-10-23 – Schütz, 4 kW, 100-250 V 50/60 Hz / DC, m;ABB.1SBL136061R2310;ABB;1SBL136061R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10-23;Relais, Schütze;250 V;;;;;;;;;;3471523123533;;4 kW
-ABB CM-ENS.13S – Niveauüberwachungsrelais 1We, Empfindlic;ABB.1SVR730850R2100;ABB;1SVR730850R2100;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.13S;Relais, Schütze;;;;;;;;;;;4013614502903;;
+ABB CM-ENS.13S – Niveauüberwachungsrelais 1We, Empfindlic;ABB.1SVR730850R2100;ABB;1SVR730850R2100;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.13S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614502903;;
 ABB NFZB22E-21 – Hilfsschütz, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBH136061R2122;ABB;1SBH136061R2122;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZB22E-21;Relais, Schütze;60 V;;;;;;;;;;3471523105515;;
 ABB CR-M024DC4LS42V – Interface-Relais komplett, log. Sockel,;ABB.1SVR405613R1011;ABB;1SVR405613R1011;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M024DC4LS42V;Relais, Schütze;;;;;;;;;;;4013614403149;;
 ABB E201/25R – Trennschalter 1P, 25 A, Schaltgriff rot,;ABB.2CDE281001R0025;ABB;2CDE281001R0025;;;1;stk;Schaltgerät / Relais / Schütz;;;E201/25R;Relais, Schütze;;25 A;;;;;;;;;4016779645645;;
@@ -967,13 +967,13 @@ ABB AF116-30-22-14 – Schütz, 55 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL427001R1
 ABB CR-P/M 92V – Steckmodul LED grün für CR-P/M, 110-230V;ABB.1SVR405654R1100;ABB;1SVR405654R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-P/M 92V;Relais, Schütze;230V;;;;;;;;;;4013614528811;;
 ABB AF190-30-00-13 – Schütz, 90 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL487002R1300;ABB;1SFL487002R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF190-30-00-13;Relais, Schütze;250 V;;;;105;196;152;;;;7320500480397;;90 kW
 ABB LS32M11B11 – Standard-Positionsschalter Metall-Gehäus;ABB.1SBV011911R1211;ABB;1SBV011911R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;LS32M11B11;Relais, Schütze;;;;;;;;;;;3471522621009;;
-ABB CM-ESS.1P – Spannungsüberwachungsrelais 1We, B-C=3-6;ABB.1SVR740830R0300;ABB;1SVR740830R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.1P;Relais, Schütze;;;;;;;;;;;4016779852395;;
+ABB CM-ESS.1P – Spannungsüberwachungsrelais 1We, B-C=3-6;ABB.1SVR740830R0300;ABB;1SVR740830R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.1P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852395;;
 ABB TF96-60 – Thermisches Überlastrelais, 48-60 A, Aus;ABB.1SAZ911201R1002;ABB;1SAZ911201R1002;;;1;stk;Schaltgerät / Relais / Schütz;;;TF96-60;Relais, Schütze;;60 A;;;;;;;;;4013614482991;;
 ABB VB6A-30-10-P-01 – Wendeschütz, 24 V 40-450 Hz;ABB.GJL1211919R0101;ABB;GJL1211919R0101;;;1;stk;Schaltgerät / Relais / Schütz;;;VB6A-30-10-P-01;Relais, Schütze;24 V;;;;;;;;;;4013614052781;;
 ABB EPD24-TB-101-10A – Schutzgerät 1Kanal, 10A, 1S;ABB.2CDE601101R2010;ABB;2CDE601101R2010;;;1;stk;Schaltgerät / Relais / Schütz;;;EPD24-TB-101-10A;Relais, Schütze;;10A;;;;;;;;;4016779830102;;
 ABB E219-3CDE – Leuchtmelder LED rot/gelb/grün, 415/230;ABB.2CCA703902R0001;ABB;2CCA703902R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E219-3CDE;Relais, Schütze;;;;;;;;;;;7612271413323;;
-ABB CM-MSS.31S – Thermistor-Motorschutzrelais 1S+1Ö, 24-2;ABB.1SVR730712R1400;ABB;1SVR730712R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.31S;Relais, Schütze;;;;;;;;;;;4013614496653;;
-ABB CT-WBS.22S – Zeitrelais, Wischer u.Blinker 2We, 24-48;ABB.1SVR730040R3300;ABB;1SVR730040R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-WBS.22S;Relais, Schütze;;;;;;;;;;;4016779851435;;
+ABB CM-MSS.31S – Thermistor-Motorschutzrelais 1S+1Ö, 24-2;ABB.1SVR730712R1400;ABB;1SVR730712R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MSS.31S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614496653;;
+ABB CT-WBS.22S – Zeitrelais, Wischer u.Blinker 2We, 24-48;ABB.1SVR730040R3300;ABB;1SVR730040R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-WBS.22S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851435;;
 ABB E201/80R – Trennschalter 1P, 80 A, Schaltgriff rot,;ABB.2CDE281001R0080;ABB;2CDE281001R0080;;;1;stk;Schaltgerät / Relais / Schütz;;;E201/80R;Relais, Schütze;;80 A;;;;;;;;;4016779645744;;
 ABB B6-30-10-P-85 – Kleinschütz, 4 kW, 380-415 V 40-450 Hz;ABB.GJL1211009R8105;ABB;GJL1211009R8105;;;1;stk;Schaltgerät / Relais / Schütz;;;B6-30-10-P-85;Relais, Schütze;415 V;;;;;;;;;;4013614156618;;4 kW
 ABB TMG 500-2500 XT5 3p – Thermomagnetischer Schutzauslöser, XT5 E;ABB.1SDA100630R1;ABB;1SDA100630R1;;;1;stk;Schaltgerät / Relais / Schütz;;;TMG 500-2500 XT5 3p;Relais, Schütze;;;;;;;;;;;8056221007061;;
@@ -1008,7 +1008,7 @@ ABB TVOC-2-DP4 – Lichtdetektor Länge 4m, für TVOC-2;ABB.1SFA664003R1040;ABB;
 ABB TVOC-2-DP10 – Lichtdetektor Länge 10m, für TVOC-2;ABB.1SFA664003R1100;ABB;1SFA664003R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;TVOC-2-DP10;Relais, Schütze;;;;;;;;;;;7320500382318;;
 ABB CS-XLP1-1P – XLP1-1P Kabelabdeckung für 1- u. 2-polig;ABB.1SEP618709R0001;ABB;1SEP618709R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;CS-XLP1-1P;Relais, Schütze;;;;;;;;;;;7025840087311;;
 ABB OEZXC11L – Kabelflansch für Kunststoffgehäuse Durch;ABB.1SCA022560R5570;ABB;1SCA022560R5570;;;1;stk;Schaltgerät / Relais / Schütz;;;OEZXC11L;Relais, Schütze;;;;;;;;;;;6417019217345;;
-ABB CT-AHS.22S – Zeitrelais, rückfallverzögert 2We, 24-48;ABB.1SVR730110R3300;ABB;1SVR730110R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-AHS.22S;Relais, Schütze;;;;;;;;;;;4016779851473;;
+ABB CT-AHS.22S – Zeitrelais, rückfallverzögert 2We, 24-48;ABB.1SVR730110R3300;ABB;1SVR730110R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-AHS.22S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851473;;
 ABB CM-HC – Hängeelektrode crimpbar, Standard;ABB.1SVR402902R1000;ABB;1SVR402902R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-HC;Relais, Schütze;;;;;;;;;;;4013614509810;;
 ABB OT160GT03P – Lasttrennschalter 3-polig 160 A, mit Gri;ABB.1SCA135141R1001;ABB;1SCA135141R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT160GT03P;Relais, Schütze;;160 A;;;;;;;;;6417019638720;;
 ABB LT750-AL – Klemmenabdeckung, lang, für AF580, (G)AF;ABB.1SFN126103R1000;ABB;1SFN126103R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;LT750-AL;Relais, Schütze;;;;;;;;;;;7320500222140;;
@@ -1025,7 +1025,7 @@ ABB TKC6-40E-62 – Kleinhilfsschütz, 77-143 V DC;ABB.GJH1213061R6402;ABB;GJH12
 ABB CT-APS.21S – Zeitrelais, rückfallverzögert 2We, 24-24;ABB.1SVR730180R0300;ABB;1SVR730180R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-APS.21S;Relais, Schütze;;;;;;;;;;;4016779851503;;
 ABB KIT FB XT3 6pcs – Anschlüsse für Flexibar Kupfer 6 Stück Z;ABB.1SDA066967R1;ABB;1SDA066967R1;;;1;stk;Schaltgerät / Relais / Schütz;;;KIT FB XT3 6pcs;Relais, Schütze;;;;;;;;;;;8015644008734;;
 ABB AF205-30-00-13 – Schütz, 110 kW, 100-250 V 50/60 Hz / DC;ABB.1SFL527002R1300;ABB;1SFL527002R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF205-30-00-13;Relais, Schütze;250 V;;;;105;196;152;;;;7320500480526;;110 kW
-ABB CM-ENS.11S – Niveauüberwachungsrelais 1We, Empfindlic;ABB.1SVR730850R0100;ABB;1SVR730850R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.11S;Relais, Schütze;;;;;;;;;;;4013614502934;;
+ABB CM-ENS.11S – Niveauüberwachungsrelais 1We, Empfindlic;ABB.1SVR730850R0100;ABB;1SVR730850R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.11S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614502934;;
 ABB OHRS3/1 – Knebelgriff rot 39 mm Direktmontage nich;ABB.1SCA108688R1001;ABB;1SCA108688R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OHRS3/1;Relais, Schütze;;;;;;;;;;;6417019434735;;
 ABB VB6SA-30-10-P-2.8 – Wendeschütz, 17-32 V DC, 2,8 W;ABB.GJL1213919R7102;ABB;GJL1213919R7102;;;1;stk;Schaltgerät / Relais / Schütz;;;VB6SA-30-10-P-2.8;Relais, Schütze;32 V DC;;;;;;;;;;4013614156731;;
 ABB CR-S024VADC1CRS – Interface-Relais komplett, 1We, A1-A2=24;ABB.1SVR405541R3110;ABB;1SVR405541R3110;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-S024VADC1CRS;Relais, Schütze;;;;;;;;;;;4013614499289;;
@@ -1041,8 +1041,8 @@ ABB OT160EV03P – Lasttrennschalter 3-polig 160 A, mit Gri;ABB.1SCA120514R1001;
 ABB AF140-30-22B-14 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL447002R1422;ABB;1SFL447002R1422;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140-30-22B-14;Relais, Schütze;500 V;;;;90;150;126;;;;7320500482049;;75 kW
 ABB K6-31Z-P-80 – Kleinhilfsschütz, 220-240 V 40-450 Hz;ABB.GJH1211009R8310;ABB;GJH1211009R8310;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-31Z-P-80;Relais, Schütze;240 V;;;;;;;;;;4013614153334;;
 ABB BKE-A KLD – eHZ-Adapter mit Klemmdeckel;ABB.2CDL900001R7610;ABB;2CDL900001R7610;;;1;stk;Schaltgerät / Relais / Schütz;;;BKE-A KLD;Relais, Schütze;;;;;;;;;;;4016779876674;;
-ABB CM-ENS.21P – Niveauüberwachungsrelais 1We, Empfindlic;ABB.1SVR740850R0200;ABB;1SVR740850R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.21P;Relais, Schütze;;;;;;;;;;;4013614502866;;
-ABB CM-ENS.21S – Niveauüberwachungsrelais 1We, Empfindlic;ABB.1SVR730850R0200;ABB;1SVR730850R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.21S;Relais, Schütze;;;;;;;;;;;4013614502927;;
+ABB CM-ENS.21P – Niveauüberwachungsrelais 1We, Empfindlic;ABB.1SVR740850R0200;ABB;1SVR740850R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.21P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614502866;;
+ABB CM-ENS.21S – Niveauüberwachungsrelais 1We, Empfindlic;ABB.1SVR730850R0200;ABB;1SVR730850R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.21S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614502927;;
 ABB T16-5.7 – Thermisches Überlastrelais, 4.20-5.70 A,;ABB.1SAZ711201R1038;ABB;1SAZ711201R1038;;;1;stk;Schaltgerät / Relais / Schütz;;;T16-5.7;Relais, Schütze;;5.70 A;;;;;;;;;4013614397936;;
 ABB T16-10 – Thermisches Überlastrelais, 7.60-10.0 A,;ABB.1SAZ711201R1043;ABB;1SAZ711201R1043;;;1;stk;Schaltgerät / Relais / Schütz;;;T16-10;Relais, Schütze;;10.0 A;;;;;;;;;4013614397950;;
 ABB T16-4.2 – Thermisches Überlastrelais, 3.10-4.20 A,;ABB.1SAZ711201R1035;ABB;1SAZ711201R1035;;;1;stk;Schaltgerät / Relais / Schütz;;;T16-4.2;Relais, Schütze;;4.20 A;;;;;;;;;4013614397929;;
@@ -1172,12 +1172,12 @@ ABB AF265B-40-22-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SFL547263
 ABB MS132-6.3T – Transformatorschutzschalter MS132 primär;ABB.1SAM340000R1009;ABB;1SAM340000R1009;;;1;stk;Schaltgerät / Relais / Schütz;;;MS132-6.3T;Relais, Schütze;;;;;;;;;;;4013614484995;;
 ABB MS132-4.0T – Transformatorschutzschalter MS132 primär;ABB.1SAM340000R1008;ABB;1SAM340000R1008;;;1;stk;Schaltgerät / Relais / Schütz;;;MS132-4.0T;Relais, Schütze;;;;;;;;;;;4013614484988;;
 ABB CA4-40N – Hilfskontaktblock, 4-polig, 4S, frontsei;ABB.1SBN010140R1240;ABB;1SBN010140R1240;;;1;stk;Schaltgerät / Relais / Schütz;;;CA4-40N;Relais, Schütze;;;;;;;;;;;3471523130265;;
-ABB CT-MVS.22S – Zeitrelais, multifunktion 2We, 24-48VDC,;ABB.1SVR730020R3300;ABB;1SVR730020R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.22S;Relais, Schütze;48VDC;;;;;;;;;;4016779851404;;
+ABB CT-MVS.22S – Zeitrelais, multifunktion 2We, 24-48VDC,;ABB.1SVR730020R3300;ABB;1SVR730020R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.22S;Relais, Schütze;48VDC;;;;22,5;85,6;103,7;;;;4016779851404;;
 ABB MS132-1.0T – Transformatorschutzschalter MS132 primär;ABB.1SAM340000R1005;ABB;1SAM340000R1005;;;1;stk;Schaltgerät / Relais / Schütz;;;MS132-1.0T;Relais, Schütze;;;;;;;;;;;4013614484957;;
 ABB MS132-10T – Transformatorschutzschalter MS132 primär;ABB.1SAM340000R1010;ABB;1SAM340000R1010;;;1;stk;Schaltgerät / Relais / Schütz;;;MS132-10T;Relais, Schütze;;;;;;;;;;;4013614485008;;
 ABB RHD_EM XT2-XT4 W EME – Direktantrieb, rot/gelb, ausfahrbar Zube;ABB.1SDA066478R1;ABB;1SDA066478R1;;;1;stk;Schaltgerät / Relais / Schütz;;;RHD_EM XT2-XT4 W EME;Relais, Schütze;;;;;;;;;;;8015644003845;;
 ABB BEA26-4 – Direktadapter, MS116/MS132 - AF26 ... AF;ABB.1SBN082306T1000;ABB;1SBN082306T1000;;;1;stk;Schaltgerät / Relais / Schütz;;;BEA26-4;Relais, Schütze;;;;;;;;;;;3471523130746;;
-ABB CM-MPS.31S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730884R1300;ABB;1SVR730884R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.31S;Relais, Schütze;;;;;;;;;;;4016779851855;;
+ABB CM-MPS.31S – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR730884R1300;ABB;1SVR730884R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.31S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851855;;
 ABB OT160G04 – Lasttrennschalter 4-polig 160 A, ohne Gr;ABB.1SCA135135R1001;ABB;1SCA135135R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT160G04;Relais, Schütze;;160 A;;;;;;;;;6417019638362;;
 ABB ZAF750 – Schützspulen-Modul, 250-500 V 50/60 Hz /;ABB.1SFN156170R7106;ABB;1SFN156170R7106;;;1;stk;Schaltgerät / Relais / Schütz;;;ZAF750;Relais, Schütze;500 V;;;;;;;;;;7320500222638;;
 ABB RC4-1/260 – Löschglied, 110-260 V AC 50/60Hz, RC-Typ;ABB.1SBN050400R1002;ABB;1SBN050400R1002;;;1;stk;Schaltgerät / Relais / Schütz;;;RC4-1/260;Relais, Schütze;260 V AC;;;;;;;;;;3471523013711;;
@@ -4776,7 +4776,7 @@ ABB AF140-30-00-11 – Schütz, 75 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SFL447001R1
 ABB AF190-30-00-11 – Schütz, 90 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SFL487002R1100;ABB;1SFL487002R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF190-30-00-11;Relais, Schütze;60 V;;;;105;196;152;;;;7320500480373;;90 kW
 ABB AF205-30-00-11 – Schütz, 110 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SFL527002R1100;ABB;1SFL527002R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF205-30-00-11;Relais, Schütze;60 V;;;;105;196;152;;;;7320500480502;;110 kW
 ABB AF80-30-11-11 – Schütz, 37 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL397001R1111;ABB;1SBL397001R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80-30-11-11;Relais, Schütze;60 V;;;;;;;;;;3471523133013;;37 kW
-ABB CM-PSS.41S – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR730784R3300;ABB;1SVR730784R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PSS.41S;Relais, Schütze;;;;;;;;;;;4016779851824;;
+ABB CM-PSS.41S – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR730784R3300;ABB;1SVR730784R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PSS.41S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851824;;
 ABB AF52-30-11-11 – Schütz, 22 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL367001R1111;ABB;1SBL367001R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52-30-11-11;Relais, Schütze;60 V;;;;55;119,5;111;;;;3471523132412;;22 kW
 ABB B6S-30-01-2.8-72 – Kleinschütz, 4 kW, 17-32 V DC, 2,8 W;ABB.GJL1213001R7012;ABB;GJL1213001R7012;;;1;stk;Schaltgerät / Relais / Schütz;;;B6S-30-01-2.8-72;Relais, Schütze;32 V DC;;;;;;;;;;4013614053023;;4 kW
 ABB BC6-30-10-F-01 – Kleinschütz, 4 kW, 24 V DC;ABB.GJL1213003R0101;ABB;GJL1213003R0101;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-30-10-F-01;Relais, Schütze;24 V DC;;;;52,5;57,5;46,7;;;;4013614053160;;4 kW
@@ -4884,7 +4884,7 @@ ABB OXES250G1S/3 – Klemmenabdeckung, 3-polig Schnappbefesti;ABB.1SCA150193R100
 ABB CR-M230AC3L – Steckbares Interface-Relais 3We, A1-A2=2;ABB.1SVR405612R3100;ABB;1SVR405612R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M230AC3L;Relais, Schütze;;;;;;;;;;;4013614497513;;
 ABB HC-ZLBM00 – ZLBM00 Hakenklemmen Kit VPE 3;ABB.1SEP619499R0001;ABB;1SEP619499R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;HC-ZLBM00;Relais, Schütze;;;;;;;;;;;7025840089643;;
 ABB B7-40-00-01 – Kleinschütz, 4-polig, 24 V 40-450 Hz;ABB.GJL1311201R0001;ABB;GJL1311201R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-40-00-01;Relais, Schütze;24 V;;;;52,5;57,5;46,7;;;;4013614189593;;
-ABB CM-PVS.41P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740794R3300;ABB;1SVR740794R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.41P;Relais, Schütze;;;;;;;;;;;4016779852029;;
+ABB CM-PVS.41P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740794R3300;ABB;1SVR740794R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.41P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852029;;
 ABB AF30Z-30-22-20 – Schütz, 15 kW, 12-20 V DC, Low Power Con;ABB.1SBL276001R2022;ABB;1SBL276001R2022;;;1;stk;Schaltgerät / Relais / Schütz;;;AF30Z-30-22-20;Relais, Schütze;20 V DC;;;;;;;;;;3471523114609;;15 kW
 ABB AF16Z-30-22-20 – Schütz, 7,5 kW, 12-20 V DC, Low Power Co;ABB.1SBL176001R2022;ABB;1SBL176001R2022;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16Z-30-22-20;Relais, Schütze;20 V DC;;;;;;;;;;3471523114005;;7,5 kW
 ABB OXP6X161 – Welle Länge 161 mm Wellen- 6 mm für Pis;ABB.1SCA022067R1760;ABB;1SCA022067R1760;;;1;stk;Schaltgerät / Relais / Schütz;;;OXP6X161;Relais, Schütze;;;;;;;;;;;6417019188102;;
@@ -5010,7 +5010,7 @@ ABB OT315E04P – Lasttrennschalter 4-polig 315 A, mit Gri;ABB.1SCA022719R1730;A
 ABB LT205-30C – Klemmenabdeckung, kurz, für AF190, AF205;ABB.1SFN124801R1000;ABB;1SFN124801R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;LT205-30C;Relais, Schütze;;;;;;;;;;;7320500481226;;
 ABB LY140 – Verbinder, passend für AF116 AF146;ABB.1SFN074203R1000;ABB;1SFN074203R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;LY140;Relais, Schütze;;;;;;;;;;;7320500492543;;
 ABB AF38-22-00-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL297501R1100;ABB;1SBL297501R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38-22-00-11;Relais, Schütze;60 V;;;;45;86;86;;;;3471523116511;;
-ABB CT-MVS.21P – Zeitrelais, multifunktion 2We, 24-240V A;ABB.1SVR740020R0200;ABB;1SVR740020R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.21P;Relais, Schütze;240V;;;;;;;;;;4016779851596;;
+ABB CT-MVS.21P – Zeitrelais, multifunktion 2We, 24-240V A;ABB.1SVR740020R0200;ABB;1SVR740020R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MVS.21P;Relais, Schütze;240V;;;;22,5;85,6;103,7;;;;4016779851596;;
 ABB OTR16A3M – Sicherheitsschalter im Edelstahlgehäuse;ABB.1SCA022613R2860;ABB;1SCA022613R2860;;;1;stk;Schaltgerät / Relais / Schütz;;;OTR16A3M;Relais, Schütze;;;;;;;;;;;6417019199726;;
 ABB OTR16A6M – Sicherheitsschalter im Edelstahlgehäuse;ABB.1SCA022613R3670;ABB;1SCA022613R3670;;;1;stk;Schaltgerät / Relais / Schütz;;;OTR16A6M;Relais, Schütze;;;;;;;;;;;6417019199801;;
 ABB DWTL1 – Wochenzeitschaltuhr 1 Kanal Bluetooth Pr;ABB.2CSM222491R1000;ABB;2CSM222491R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;DWTL1;Relais, Schütze;;;;;;;;;;;8012542224914;;
@@ -5069,7 +5069,7 @@ ABB AF16-40-00-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL177201R1
 ABB AF38-40-00-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL297201R1100;ABB;1SBL297201R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38-40-00-11;Relais, Schütze;60 V;;;;45;86;86;;;;3471523115316;;
 ABB BC6-30-01-F-01 – Kleinschütz, 4 kW, 24 V DC;ABB.GJL1213003R0011;ABB;GJL1213003R0011;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-30-01-F-01;Relais, Schütze;24 V DC;;;;52,5;57,5;46,7;;;;4013614053108;;4 kW
 ABB OBIC0100-5-12VDC – Optokoppler R600 100mA,A1-A2=5-12VDC,Tra;ABB.1SNA645047R0000;ABB;1SNA645047R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;OBIC0100-5-12VDC;Relais, Schütze;12VDC;100mA;;;;;;;;;4013614508035;;
-ABB CM-MPS.41P – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR740884R3300;ABB;1SVR740884R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.41P;Relais, Schütze;;;;;;;;;;;4016779852043;;
+ABB CM-MPS.41P – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR740884R3300;ABB;1SVR740884R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.41P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852043;;
 ABB AF140-30-22B-13 – Schütz, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL447002R1322;ABB;1SFL447002R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140-30-22B-13;Relais, Schütze;250 V;;;;90;150;126;;;;7320500482018;;75 kW
 ABB NSL31E-81 – Hilfsschütz, 24 V DC, 3S+1Ö;ABB.1SBH103001R8131;ABB;1SBH103001R8131;;;1;stk;Schaltgerät / Relais / Schütz;;;NSL31E-81;Relais, Schütze;24 V DC;;;;;;;;;;3471523056114;;
 ABB RC B Type x XT3 4 p – RC Sel Fehlerstroms., Festeinbau, steckb;ABB.1SDA067132R1;ABB;1SDA067132R1;;;1;stk;Schaltgerät / Relais / Schütz;;;RC B Type x XT3 4 p;Relais, Schütze;;;;;;;;;;;8015644010393;;
@@ -5234,7 +5234,7 @@ ABB VM19 – Mechanische Verriegelung, passend für AF;ABB.1SFN030300R1000;ABB;1
 ABB XT6D 630 3p F F – Kompaktlasttrennschalter Tmax XT6D mit v;ABB.1SDA107600R1;ABB;1SDA107600R1;;;1;stk;Schaltgerät / Relais / Schütz;;;XT6D 630 3p F F;Relais, Schütze;;;;;;;;;;;8015644102531;;
 ABB YU-C XT5-XT6 F/P 220 – Unterspannungsspule, verdrahtet Zubehör;ABB.1SDA104958R1;ABB;1SDA104958R1;;;1;stk;Schaltgerät / Relais / Schütz;;;YU-C XT5-XT6 F/P 220;Relais, Schütze;;;;;;;;;;;8015644070502;;
 ABB RHE XT6 F/P STAND. R – Drehantrieb, grau, Festeinbau, steckbar;ABB.1SDA104853R1;ABB;1SDA104853R1;;;1;stk;Schaltgerät / Relais / Schütz;;;RHE XT6 F/P STAND. R;Relais, Schütze;;;;;;;;;;;8015644069452;;
-ABB CT-ERS.12P – Zeitrelais, ansprechverzögert 1 WE, 24-4;ABB.1SVR740100R3100;ABB;1SVR740100R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.12P;Relais, Schütze;;;;;;;;;;;4016779851664;;
+ABB CT-ERS.12P – Zeitrelais, ansprechverzögert 1 WE, 24-4;ABB.1SVR740100R3100;ABB;1SVR740100R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.12P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851664;;
 ABB AS12-30-10-26 – Schütz, 5,5 kW, 230 V 50/60 Hz;ABB.1SBL111001R2610;ABB;1SBL111001R2610;;;1;stk;Schaltgerät / Relais / Schütz;;;AS12-30-10-26;Relais, Schütze;230 V;;;;;;;;;;3471523034266;;5,5 kW
 ABB DB16 – Einzelaufstellung, passend für T16;ABB.1SAZ701901R0001;ABB;1SAZ701901R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;DB16;Relais, Schütze;;;;;;;;;;;4013614407819;;
 ABB TKC6-40E-51 – Kleinhilfsschütz, 17-32 V DC;ABB.GJH1213061R5401;ABB;GJH1213061R5401;;;1;stk;Schaltgerät / Relais / Schütz;;;TKC6-40E-51;Relais, Schütze;32 V DC;;;;;;;;;;4013614224652;;
@@ -5245,7 +5245,7 @@ ABB OT400E04CP – Lastumschalter 4-polig 400 A, mit Griff;ABB.1SCA022771R8680;A
 ABB SOR-C XT1..XT4 F/P 2 – Arbeitsstromauslöser, verdrahtet, Festei;ABB.1SDA066322R1;ABB;1SDA066322R1;;;1;stk;Schaltgerät / Relais / Schütz;;;SOR-C XT1..XT4 F/P 2;Relais, Schütze;;;;;;;;;;;8015644002305;;
 ABB KC6-22Z-04 – Kleinhilfsschütz, 110-125 V DC;ABB.GJH1213001R0224;ABB;GJH1213001R0224;;;1;stk;Schaltgerät / Relais / Schütz;;;KC6-22Z-04;Relais, Schütze;125 V DC;;;;;;;;;;4013614049675;;
 ABB AF146-30-22B-13 – Schütz, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL467002R1322;ABB;1SFL467002R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-22B-13;Relais, Schütze;250 V;;;;90;150;126;;;;7320500478455;;75 kW
-ABB CM-PSS.41P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740784R3300;ABB;1SVR740784R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PSS.41P;Relais, Schütze;;;;;;;;;;;4016779852005;;
+ABB CM-PSS.41P – Dreiphasenüberwachungsrelais 2We, 0,0,1-;ABB.1SVR740784R3300;ABB;1SVR740784R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PSS.41P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852005;;
 ABB OT250E04WCFP – Lastumschalter 4-polig 250 A, mit Griff;ABB.1SCA108606R1001;ABB;1SCA108606R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT250E04WCFP;Relais, Schütze;;250 A;;;;;;;;;6417019399553;;
 ABB AM-XR-0-250-300/5 – XR Bimetall Amp remeter 0-250-300/5A mit;ABB.NHSN714003P1250;ABB;NHSN714003P1250;;;1;stk;Schaltgerät / Relais / Schütz;;;AM-XR-0-250-300/5;Relais, Schütze;;5A;;;;;;;;;7025840005773;;
 ABB RB121-24VUC – Interface-Relais R600 1We,A1-A2=24V AC/D;ABB.1SNA645001R0300;ABB;1SNA645001R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;RB121-24VUC;Relais, Schütze;24V AC;;;;;;;;;;4013614507717;;
@@ -5299,7 +5299,7 @@ ABB EF205-210 – Elektronisches Überlastrelais, 63-210 A,;ABB.1SAX531001R1101;
 ABB WRH-F – Halter, für TF und EF;ABB.1SAZ701903R1001;ABB;1SAZ701903R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;WRH-F;Relais, Schütze;;;;;;;;;;;4013614486944;;
 ABB LP300 – Parallelverbinder, passend für AF265 A;ABB.1SFN075112R1000;ABB;1SFN075112R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;LP300;Relais, Schütze;;;;;;;;;;;7320500204405;;
 ABB AF16-30-22-14 – Schütz, 7,5 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL177001R1422;ABB;1SBL177001R1422;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16-30-22-14;Relais, Schütze;500 V;;;;45;86;77;;;;3471523110847;;7,5 kW
-ABB CT-SDD.22 – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR500211R0100;ABB;1SVR500211R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SDD.22;Relais, Schütze;;;;;;;;;;;4016779657709;;
+ABB CT-SDD.22 – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR500211R0100;ABB;1SVR500211R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SDD.22;Relais, Schütze;;;;;17,5;70;63;;;;4016779657709;;
 ABB B7-22-00-80 – Kleinschütz, 4-polig, 220-240 V 40-450 H;ABB.GJL1311501R8000;ABB;GJL1311501R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-22-00-80;Relais, Schütze;240 V;;;;52,5;57,5;46,7;;;;4013614289019;;
 ABB B7D-40-00-01 – Kleinschütz, 5,5 kW, 4-polig, 24 V DC mi;ABB.GJL1317201R0001;ABB;GJL1317201R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;B7D-40-00-01;Relais, Schütze;24 V DC;;;;;;;;;;4013614262876;;5,5 kW
 ABB WRB-1000 – Bowdenzug, Länge 1000 mm;ABB.1SAZ701903R1013;ABB;1SAZ701903R1013;;;1;stk;Schaltgerät / Relais / Schütz;;;WRB-1000;Relais, Schütze;;;;;;;;;;;4013614486937;;
@@ -5312,7 +5312,7 @@ ABB XLP00-A40/95-B-3BC-b – Sich. Lasttrennsch.160A m. 3 Brückenklem;ABB.1SEP1
 ABB M1175-C – SCHUKO-Steckdose mit Klappdeckel;ABB.2CSM211000R0721;ABB;2CSM211000R0721;;;1;stk;Schaltgerät / Relais / Schütz;;;M1175-C;Relais, Schütze;;;;;;;;;;;8012542029052;;
 ABB OHB145J12 – Pistolengriff schwarz 145 mm Wellen- 12;ABB.1SCA022381R2110;ABB;1SCA022381R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;OHB145J12;Relais, Schütze;;;;;;;;;;;6417019124353;;
 ABB BKE-A – eHZ-Adapterplatte;ABB.2CDL900001R7600;ABB;2CDL900001R7600;;;1;stk;Schaltgerät / Relais / Schütz;;;BKE-A;Relais, Schütze;;;;;;;;;;;4016779667197;;
-ABB CT-AHD.22 – Zeitrelais, rückfallverzögert 2We, 24-48;ABB.1SVR500110R0100;ABB;1SVR500110R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-AHD.22;Relais, Schütze;;;;;;;;;;;4016779657686;;
+ABB CT-AHD.22 – Zeitrelais, rückfallverzögert 2We, 24-48;ABB.1SVR500110R0100;ABB;1SVR500110R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-AHD.22;Relais, Schütze;;;;;17,5;70;63;;;;4016779657686;;
 ABB VBC7-30-01-P-01 – Wendeschütz, 24 V DC;ABB.GJL1313909R0011;ABB;GJL1313909R0011;;;1;stk;Schaltgerät / Relais / Schütz;;;VBC7-30-01-P-01;Relais, Schütze;24 V DC;;;;;;;;;;4013614217326;;
 ABB AF400-30-22-70 – Schütz, 200 kW, 100-250 V 50/60 Hz / DC;ABB.1SFL577001R7022;ABB;1SFL577001R7022;;;1;stk;Schaltgerät / Relais / Schütz;;;AF400-30-22-70;Relais, Schütze;250 V;;;;;;;;;;7320500217795;;200 kW
 ABB CAL18-11 – Hilfskontaktblock, 2-polig, 1S+1Ö;ABB.1SFN010720R1011;ABB;1SFN010720R1011;;;1;stk;Schaltgerät / Relais / Schütz;;;CAL18-11;Relais, Schütze;;;;;;;;;;;7320500256305;;
@@ -5398,7 +5398,7 @@ ABB OHBS12 – Knebelgriff schwarz 37 mm Direktmontage;ABB.1SCA108252R1001;ABB;1
 ABB E201/16G – Trennschalter 1P, 16 A, Schaltgriff grau;ABB.2CDE281001R1016;ABB;2CDE281001R1016;;;1;stk;Schaltgerät / Relais / Schütz;;;E201/16G;Relais, Schütze;;16 A;;;;;;;;;4016779645614;;
 ABB HK1-02 – Hilfsschalter 2Ö rechtsseitiger Anbau;ABB.1SAM201902R1003;ABB;1SAM201902R1003;;;1;stk;Schaltgerät / Relais / Schütz;;;HK1-02;Relais, Schütze;;;;;;;;;;;4013614320385;;
 ABB SK1-02 – Signalkontakt 2Ö für ausgelöst-Meldung,;ABB.1SAM201903R1003;ABB;1SAM201903R1003;;;1;stk;Schaltgerät / Relais / Schütz;;;SK1-02;Relais, Schütze;;;;;;;;;;;4013614320415;;
-ABB CT-MFD.21 – Zeitrelais, multifunktion 2We, 12-240V A;ABB.1SVR500020R1100;ABB;1SVR500020R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MFD.21;Relais, Schütze;240V;;;;;;;;;;4016779657662;;
+ABB CT-MFD.21 – Zeitrelais, multifunktion 2We, 12-240V A;ABB.1SVR500020R1100;ABB;1SVR500020R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MFD.21;Relais, Schütze;240V;;;;17,5;70;63;;;;4016779657662;;
 ABB CM-PBE – Phasenausfallüberwachungsrelais 1S, L1,2;ABB.1SVR550882R9500;ABB;1SVR550882R9500;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PBE;Relais, Schütze;;;;;;;;;;;4013614348136;;
 ABB CM-PBE – Phasenausfallüberwachungsrelais 1S, L1,2;ABB.1SVR550881R9400;ABB;1SVR550881R9400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PBE;Relais, Schütze;;;;;;;;;;;4013614350498;;
 ABB OTPL40FD – 4. Pol für OT16FT3-OT40FT3 montierbar au;ABB.1SCA105716R1001;ABB;1SCA105716R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTPL40FD;Relais, Schütze;;;;;;;;;;;6417019396231;;
@@ -5413,10 +5413,10 @@ ABB CM-PFE – Phasenfolgeüberwachungsrelais 1We, L1-L2;ABB.1SVR550824R9100;ABB
 ABB CM-SE-1000 – Stabelektrode, 1000mm zum Einschrauben i;ABB.1SVR450056R0200;ABB;1SVR450056R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-SE-1000;Relais, Schütze;;;;;;;;;;;4013614347122;;
 ABB CM-SE-300 – Stabelektrode, 300mm zum Einschrauben in;ABB.1SVR450056R0000;ABB;1SVR450056R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-SE-300;Relais, Schütze;;;;;;;;;;;4013614347108;;
 ABB CR-M024DC3L – Steckbares Interface-Relais 3We, A1-A2=2;ABB.1SVR405612R1100;ABB;1SVR405612R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M024DC3L;Relais, Schütze;;;;;;;;;;;4013614497476;;
-ABB CT-AHD.12 – Zeitrelais, rückfallverzögert 1We, 24-24;ABB.1SVR500110R0000;ABB;1SVR500110R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-AHD.12;Relais, Schütze;;;;;;;;;;;4013614350665;;
-ABB CT-ERD.22 – Zeitrelais, ansprechverzögert 2 WE, 24-4;ABB.1SVR500100R0100;ABB;1SVR500100R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERD.22;Relais, Schütze;;;;;;;;;;;4016779657679;;
-ABB CT-TGD.12 – Zeitrelais, taktgebend 1We, 24-240VAC, 2;ABB.1SVR500160R0000;ABB;1SVR500160R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-TGD.12;Relais, Schütze;240VAC;;;;;;;;;;4013614350696;;
-ABB CT-VWD.12 – Zeitrelais, einschaltwischend 1We, 24-24;ABB.1SVR500130R0000;ABB;1SVR500130R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-VWD.12;Relais, Schütze;;;;;;;;;;;4013614350672;;
+ABB CT-AHD.12 – Zeitrelais, rückfallverzögert 1We, 24-24;ABB.1SVR500110R0000;ABB;1SVR500110R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-AHD.12;Relais, Schütze;;;;;17,5;70;63;;;;4013614350665;;
+ABB CT-ERD.22 – Zeitrelais, ansprechverzögert 2 WE, 24-4;ABB.1SVR500100R0100;ABB;1SVR500100R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERD.22;Relais, Schütze;;;;;17,5;70;63;;;;4016779657679;;
+ABB CT-TGD.12 – Zeitrelais, taktgebend 1We, 24-240VAC, 2;ABB.1SVR500160R0000;ABB;1SVR500160R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-TGD.12;Relais, Schütze;240VAC;;;;17,5;70;63;;;;4013614350696;;
+ABB CT-VWD.12 – Zeitrelais, einschaltwischend 1We, 24-24;ABB.1SVR500130R0000;ABB;1SVR500130R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-VWD.12;Relais, Schütze;;;;;17,5;70;63;;;;4013614350672;;
 ABB E202/45R – Trennschalter 2P, 45 A, Schaltgriff rot;ABB.2CDE282001R0045;ABB;2CDE282001R0045;;;1;stk;Schaltgerät / Relais / Schütz;;;E202/45R;Relais, Schütze;;45 A;;;;;;;;;4016779645881;;
 ABB E203/100G – Trennschalter 3P, 100 A Schaltgriff grau;ABB.2CDE283001R1100;ABB;2CDE283001R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;E203/100G;Relais, Schütze;;100 A;;;;;;;;;4016779646116;;
 ABB E203/125G – Trennschalter 3P, 125 A, Schaltgriff gra;ABB.2CDE283001R1125;ABB;2CDE283001R1125;;;1;stk;Schaltgerät / Relais / Schütz;;;E203/125G;Relais, Schütze;;125 A;;;;;;;;;4016779646130;;
@@ -5719,11 +5719,11 @@ ABB AF75-30-00 100-250V – AF75-30-00-70 Schütz 100-250V 50/60Hz /D;ABB.1SBL41
 ABB OHB45J6E311 – Pistolengriff schwarz 45 mm Wellen- 6 m;ABB.1SCA022817R2130;ABB;1SCA022817R2130;;;1;stk;Schaltgerät / Relais / Schütz;;;OHB45J6E311;Relais, Schütze;;;;;;;;;;;6417019430997;;
 ABB T16-1.3 – Thermisches Überlastrelais, 1.00-1.30 A,;ABB.1SAZ711201R1025;ABB;1SAZ711201R1025;;;1;stk;Schaltgerät / Relais / Schütz;;;T16-1.3;Relais, Schütze;;1.30 A;;;;;;;;;4013614397882;;
 ABB T16-1.7 – Thermisches Überlastrelais, 1.30-1.70 A,;ABB.1SAZ711201R1028;ABB;1SAZ711201R1028;;;1;stk;Schaltgerät / Relais / Schütz;;;T16-1.7;Relais, Schütze;;1.70 A;;;;;;;;;4013614397899;;
-ABB CT-ERS.21S – Zeitrelais, ansprechverzögert 2 WE, 24-2;ABB.1SVR730100R0300;ABB;1SVR730100R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.21S;Relais, Schütze;;;;;;;;;;;4016779851442;;
-ABB CT-SDS.22S – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR730210R3300;ABB;1SVR730210R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SDS.22S;Relais, Schütze;;;;;;;;;;;4016779851534;;
-ABB CT-MFS.21P – Zeitrelais, multifunktion 2We, 24-240V A;ABB.1SVR740010R0200;ABB;1SVR740010R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MFS.21P;Relais, Schütze;240V;;;;;;;;;;4016779851572;;
-ABB CT-ERS.21P – Zeitrelais, ansprechverzögert 2 WE, 24-2;ABB.1SVR740100R0300;ABB;1SVR740100R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.21P;Relais, Schütze;;;;;;;;;;;4016779851657;;
-ABB CT-SDS.22P – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR740210R3300;ABB;1SVR740210R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SDS.22P;Relais, Schütze;;;;;;;;;;;4016779851749;;
+ABB CT-ERS.21S – Zeitrelais, ansprechverzögert 2 WE, 24-2;ABB.1SVR730100R0300;ABB;1SVR730100R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.21S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851442;;
+ABB CT-SDS.22S – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR730210R3300;ABB;1SVR730210R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SDS.22S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851534;;
+ABB CT-MFS.21P – Zeitrelais, multifunktion 2We, 24-240V A;ABB.1SVR740010R0200;ABB;1SVR740010R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MFS.21P;Relais, Schütze;240V;;;;22,5;85,6;103,7;;;;4016779851572;;
+ABB CT-ERS.21P – Zeitrelais, ansprechverzögert 2 WE, 24-2;ABB.1SVR740100R0300;ABB;1SVR740100R0300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.21P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851657;;
+ABB CT-SDS.22P – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR740210R3300;ABB;1SVR740210R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SDS.22P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851749;;
 ABB CM-SRS.11S – Stromüberwachungsrelais 1We, B-C=3mA-1A;ABB.1SVR730840R0200;ABB;1SVR730840R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-SRS.11S;Relais, Schütze;;3mA;;;;;;;;;4016779852227;;
 ABB CM-SRS.M1S – Stromüberwachungsrelais 2We, B-C=3mA-1A;ABB.1SVR730840R0600;ABB;1SVR730840R0600;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-SRS.M1S;Relais, Schütze;;3mA;;;;;;;;;4016779852265;;
 ABB CM-SRS.11P – Stromüberwachungsrelais 1We, B-C=3mA-1A;ABB.1SVR740840R0200;ABB;1SVR740840R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-SRS.11P;Relais, Schütze;;3mA;;;;;;;;;4016779852463;;
@@ -5731,11 +5731,11 @@ ABB CM-SRS.M1P – Stromüberwachungsrelais 2We, B-C=3mA-1A;ABB.1SVR740840R0600;
 ABB HK1-20L – Hilfsschalter 2S, voreilend rechtsseitig;ABB.1SAM201902R1004;ABB;1SAM201902R1004;;;1;stk;Schaltgerät / Relais / Schütz;;;HK1-20L;Relais, Schütze;;;;;;;;;;;4013614365881;;
 ABB CT-MXS.22S – Zeitrelais, multifunktion 2We, 24-48VDC,;ABB.1SVR730030R3300;ABB;1SVR730030R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MXS.22S;Relais, Schütze;48VDC;;;;;;;;;;4016779851428;;
 ABB CT-MBS.22S – Zeitrelais, multifunktion 2We, 24-48VDC,;ABB.1SVR730010R3200;ABB;1SVR730010R3200;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MBS.22S;Relais, Schütze;48VDC;;;;;;;;;;4016779851374;;
-ABB CT-ERS.12S – Zeitrelais, ansprechverzögert 1 WE, 24-4;ABB.1SVR730100R3100;ABB;1SVR730100R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.12S;Relais, Schütze;;;;;;;;;;;4016779851459;;
+ABB CT-ERS.12S – Zeitrelais, ansprechverzögert 1 WE, 24-4;ABB.1SVR730100R3100;ABB;1SVR730100R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.12S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851459;;
 ABB CM-SRS.22S – Stromüberwachungsrelais 2We,B-C=0,3-15A;ABB.1SVR730840R0500;ABB;1SVR730840R0500;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-SRS.22S;Relais, Schütze;;15A;;;;;;;;;4016779852258;;
 ABB OTPS80FP – 4. Pol für OT63_-OT80FT3 montierbar auf;ABB.1SCA105461R1001;ABB;1SCA105461R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTPS80FP;Relais, Schütze;;;;;;;;;;;6417019394022;;
 ABB BC7-30-10-P-2.4-51 – Kleinschütz, 5,5 kW, 17-32 V DC, 2,4 W;ABB.GJL1313009R5101;ABB;GJL1313009R5101;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-10-P-2.4-51;Relais, Schütze;32 V DC;;;;;;;;;;4013614185700;;5,5 kW
-ABB CT-ARS.21S – Zeitrelais, rückfall. o.H-spg 2We, 24-24;ABB.1SVR730120R3300;ABB;1SVR730120R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ARS.21S;Relais, Schütze;;;;;;;;;;;4016779851497;;
+ABB CT-ARS.21S – Zeitrelais, rückfall. o.H-spg 2We, 24-24;ABB.1SVR730120R3300;ABB;1SVR730120R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ARS.21S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851497;;
 ABB CM-IWS.2S – Isolationsüberwachungsrelais 1We, 1-100k;ABB.1SVR730670R0200;ABB;1SVR730670R0200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-IWS.2S;Relais, Schütze;;;;;;;;;;;4016779852616;;
 ABB TA200DU-90-V1000 – Thermisches Überlastrelais, 66.0-90.0 A,;ABB.1SAZ421301R1001;ABB;1SAZ421301R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;TA200DU-90-V1000;Relais, Schütze;;90.0 A;;;;;;;;;4013614305894;;
 ABB E204/32R – Trennschalter 4P, 32 A, Schaltgriff rot;ABB.2CDE284001R0032;ABB;2CDE284001R0032;;;1;stk;Schaltgerät / Relais / Schütz;;;E204/32R;Relais, Schütze;;32 A;;;;;;;;;4016779646208;;
@@ -5796,9 +5796,9 @@ ABB TS 40/12-24 C – Sicherheitstransformator 40 VA, 12-24 V;ABB.2CSM401043R081
 ABB TS 63/12-24 C – Sicherheitstransformator 63 VA, 12-24 V;ABB.2CSM631043R0811;ABB;2CSM631043R0811;;;1;stk;Schaltgerät / Relais / Schütz;;;TS 63/12-24 C;Relais, Schütze;24 V;;;;;;;;;;8012542928706;;
 ABB E204/63G – Trennschalter 4P, 63 A, Schaltgriff grau;ABB.2CDE284001R1063;ABB;2CDE284001R1063;;;1;stk;Schaltgerät / Relais / Schütz;;;E204/63G;Relais, Schütze;;63 A;;;;;;;;;4016779646253;;
 ABB CM-UFD.M31 – NA-Schutzrelais Netzeinspeiseüberwachung;ABB.1SVR560730R3401;ABB;1SVR560730R3401;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-UFD.M31;Relais, Schütze;;;;;;;;;;;4013614492914;;
-ABB CT-ARS.11S – Zeitrelais, rückfall. o.H-spg 1We, 24-24;ABB.1SVR730120R3100;ABB;1SVR730120R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ARS.11S;Relais, Schütze;;;;;;;;;;;4016779851480;;
+ABB CT-ARS.11S – Zeitrelais, rückfall. o.H-spg 1We, 24-24;ABB.1SVR730120R3100;ABB;1SVR730120R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ARS.11S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851480;;
 ABB OXS6X85 – Welle Länge 85 mm Wellen- 6 mm für Sele;ABB.1SCA101647R1001;ABB;1SCA101647R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OXS6X85;Relais, Schütze;;;;;;;;;;;6417019365718;;
-ABB CT-EBD.12 – Zeitrelais, blinkend 1 WE, 24-240 VAC, 2;ABB.1SVR500150R0000;ABB;1SVR500150R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-EBD.12;Relais, Schütze;240 VAC;;;;;;;;;;4013614350689;;
+ABB CT-EBD.12 – Zeitrelais, blinkend 1 WE, 24-240 VAC, 2;ABB.1SVR500150R0000;ABB;1SVR500150R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-EBD.12;Relais, Schütze;240 VAC;;;;17,5;70;63;;;;4013614350689;;
 ABB KC6-31Z-01 – Kleinhilfsschütz, 24 V DC;ABB.GJH1213001R0311;ABB;GJH1213001R0311;;;1;stk;Schaltgerät / Relais / Schütz;;;KC6-31Z-01;Relais, Schütze;24 V DC;;;;;;;;;;4013614049705;;
 ABB KC6-40E-01 – Kleinhilfsschütz, 24 V DC;ABB.GJH1213001R0401;ABB;GJH1213001R0401;;;1;stk;Schaltgerät / Relais / Schütz;;;KC6-40E-01;Relais, Schütze;24 V DC;;;;;;;;;;4013614049767;;
 ABB PS1-3-1-100 – 3-Phasen-Sammelschiene für 3 MS116 / MS1;ABB.1SAM201916R1113;ABB;1SAM201916R1113;;;1;stk;Schaltgerät / Relais / Schütz;;;PS1-3-1-100;Relais, Schütze;;;;;;;;;;;4013614400643;;
@@ -5854,7 +5854,7 @@ ABB RHE_EM XT5 F EMER. R – Drehantrieb, rot/gelb, Festeinbau Zubehö;ABB.1SDA1
 ABB KIT ES XT5 4pcs – Vorderseitig verbreitertes Anschlusszube;ABB.1SDA104739R1;ABB;1SDA104739R1;;;1;stk;Schaltgerät / Relais / Schütz;;;KIT ES XT5 4pcs;Relais, Schütze;;;;;;;;;;;8015644068318;;
 ABB OT160E04CP – Lastumschalter 4-polig 160 A, mit Griff;ABB.1SCA022775R9440;ABB;1SCA022775R9440;;;1;stk;Schaltgerät / Relais / Schütz;;;OT160E04CP;Relais, Schütze;;160 A;;;;;;;;;6417019252551;;
 ABB RBR101R-24VUC – Interface-Relais R600 1Ö+RC,A1-A2=24V AC;ABB.1SNA645519R0600;ABB;1SNA645519R0600;;;1;stk;Schaltgerät / Relais / Schütz;;;RBR101R-24VUC;Relais, Schütze;24V AC;;;;;;;;;;4013614508301;;
-ABB CM-ENS.23S – Niveauüberwachungsrelais 1We, Empfindlic;ABB.1SVR730850R2200;ABB;1SVR730850R2200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.23S;Relais, Schütze;;;;;;;;;;;4013614502897;;
+ABB CM-ENS.23S – Niveauüberwachungsrelais 1We, Empfindlic;ABB.1SVR730850R2200;ABB;1SVR730850R2200;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.23S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614502897;;
 ABB AF65-30-11-13 – Schütz, 30 kW, 100-250 V 50/60 Hz / DC;ABB.1SBL387001R1311;ABB;1SBL387001R1311;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65-30-11-13;Relais, Schütze;250 V;;;;55;119,5;111;;;;3471523132733;;30 kW
 ABB LL146-30 – Anschlussstücke, passend für AF116 ... A;ABB.1SFN074211R1000;ABB;1SFN074211R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;LL146-30;Relais, Schütze;;;;;;;;;;;7320500471333;;
 ABB AF140-30-00B-13 – Schütz, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL447002R1300;ABB;1SFL447002R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140-30-00B-13;Relais, Schütze;250 V;;;;90;150;126;;;;7320500481370;;75 kW
@@ -6033,7 +6033,7 @@ ABB PDAL2/230AC50HZ – AC-Spule 230 V AC 50 Hz;ABB.1SCA107102R1001;ABB;1SCA1071
 ABB OT1250EM03P – Erdungsschalter 3-polig mit Griff und We;ABB.1SCA115708R1001;ABB;1SCA115708R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT1250EM03P;Relais, Schütze;;;;;;;;;;;6417019480121;;
 ABB OTZM4L – Elektrischer Verriegelungssatz Verriegel;ABB.1SCA118511R1001;ABB;1SCA118511R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTZM4L;Relais, Schütze;;;;;;;;;;;6417019502601;;
 ABB AF370-40-22-13 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SFL607102R1322;ABB;1SFL607102R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF370-40-22-13;Relais, Schütze;250 V;;;;184;225;180;;;;7320500504406;;
-ABB CT-SAD.22 – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR500210R0100;ABB;1SVR500210R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SAD.22;Relais, Schütze;;;;;;;;;;;4016779657716;;
+ABB CT-SAD.22 – Zeitrelais Stern-Dreieck-Umschaltung, 2S;ABB.1SVR500210R0100;ABB;1SVR500210R0100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-SAD.22;Relais, Schütze;;;;;17,5;70;63;;;;4016779657716;;
 ABB B7-30-01-P-80 – Kleinschütz, 5,5 kW, 220-240 V 40-450 Hz;ABB.GJL1311009R8010;ABB;GJL1311009R8010;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-30-01-P-80;Relais, Schütze;240 V;;;;;;;;;;4013614156359;;5,5 kW
 ABB ESB63-22N-06 – Installationsschütz 63A, 2S/2Ö, 230 V AC;ABB.1SAE351111R0622;ABB;1SAE351111R0622;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB63-22N-06;Relais, Schütze;230 V AC;63A;;;54;85;65;;;;4013614519208;;
 ABB OT250E04 – Lasttrennschalter 4-polig 250 A, ohne Gr;ABB.1SCA022720R0910;ABB;1SCA022720R0910;;;1;stk;Schaltgerät / Relais / Schütz;;;OT250E04;Relais, Schütze;;250 A;;;;;;;;;6417019231341;;
@@ -6206,7 +6206,7 @@ ABB OT250E13CFP – Lastumschalter 4-polig 250 A, mit Griff;ABB.1SCA108615R1001;
 ABB OT400E13CFP – Lastumschalter 4-polig 400 A, mit Griff;ABB.1SCA106441R1001;ABB;1SCA106441R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT400E13CFP;Relais, Schütze;;400 A;;;;;;;;;6417019402383;;
 ABB OT800E30 – Lasttrennschalter 3-polig 800 A, ohne Gr;ABB.1SCA022753R6140;ABB;1SCA022753R6140;;;1;stk;Schaltgerät / Relais / Schütz;;;OT800E30;Relais, Schütze;;800 A;;;;;;;;;6417019245218;;
 ABB YU-C XT5-XT6 F/P 24. – Unterspannungsspule, verdrahtet Zubehör;ABB.1SDA104955R1;ABB;1SDA104955R1;;;1;stk;Schaltgerät / Relais / Schütz;;;YU-C XT5-XT6 F/P 24.;Relais, Schütze;;;;;;;;;;;8056221027212;;
-ABB CM-ESS.MP – Spannungsüberwachungsrelais 2We, 3-600VR;ABB.1SVR740830R0500;ABB;1SVR740830R0500;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.MP;Relais, Schütze;;;;;;;;;;;4016779852418;;
+ABB CM-ESS.MP – Spannungsüberwachungsrelais 2We, 3-600VR;ABB.1SVR740830R0500;ABB;1SVR740830R0500;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ESS.MP;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852418;;
 ABB AFS09Z-30-22-30 – SafetySchütz, 4 kW, 24 V DC, 2S+2Ö, Low;ABB.1SBL136082R3022;ABB;1SBL136082R3022;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS09Z-30-22-30;Relais, Schütze;24 V DC;;;;;;;;;;3471523158191;;4 kW
 ABB DRS-F-04 – Fernrückstellspule, 220-240 V 50/60Hz /;ABB.1SAX101911R1004;ABB;1SAX101911R1004;;;1;stk;Schaltgerät / Relais / Schütz;;;DRS-F-04;Relais, Schütze;240 V;;;;;;;;;;4013614488436;;
 ABB AF116B-40-22-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SFL427263R1122;ABB;1SFL427263R1122;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116B-40-22-11;Relais, Schütze;60 V;;;;;;;;;;7320500511466;;
@@ -26763,9 +26763,9 @@ Siemens 3TY6443-0BP4 – Magnetspule für Schütze3TB44, 3TC44, DC2;SI.3TY64430B
 Siemens 3TK2810-1KA42 – Sicherheitsschaltgerät sicherheitsgerich;SI.3TK28101KA42;Siemens;3TK28101KA42;;;1;stk;Schaltgerät / Relais / Schütz;;;3TK2810-1KA42;Relais, Schütze;;;;;45;107,7;124,3;;;;4011209860353;;
 Siemens 3TH4373-0AN2 – Hilfsschütz 73E, 7NO+3NC, AC-Bet., AC220;SI.3TH43730AN2;Siemens;3TH43730AN2;;;1;stk;Schaltgerät / Relais / Schütz;;;3TH4373-0AN2;Relais, Schütze;;;;;55;78;102;;;;4011209136748;;
 Siemens 3TY7693-0QL7 – Magnetspule für Schütze3TF6933-.Q.. mit;SI.3TY76930QL7;Siemens;3TY76930QL7;;;1;stk;Schaltgerät / Relais / Schütz;;;3TY7693-0QL7;Relais, Schütze;;;;;;;;;;;4011209505377;;
-Siemens 3UG4621-2AA30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46212AA30;Siemens;3UG46212AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4621-2AA30;Relais, Schütze;;;;;;;;;;;4011209642621;;
+Siemens 3UG4621-2AA30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46212AA30;Siemens;3UG46212AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4621-2AA30;Relais, Schütze;;;;;22,5;92;91;;;;4011209642621;;
 Siemens 3UG4822-2AA40 – Überwachungsrelais, digital, Stromüberwa;SI.3UG48222AA40;Siemens;3UG48222AA40;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4822-2AA40;Relais, Schütze;;;;;;;;;;;4011209895812;;
-Siemens 3UG4651-2AW30 – Digitales Überwachungsrelais Drehzahlübe;SI.3UG46512AW30;Siemens;3UG46512AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4651-2AW30;Relais, Schütze;;;;;;;;;;;4011209682047;;
+Siemens 3UG4651-2AW30 – Digitales Überwachungsrelais Drehzahlübe;SI.3UG46512AW30;Siemens;3UG46512AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4651-2AW30;Relais, Schütze;;;;;22,5;92;91;;;;4011209682047;;
 Siemens 3RQ4052-2SM50 – Ausgangs-Optokoppler, DC 24 V, 1 Schließ;SI.3RQ40522SM50;Siemens;3RQ40522SM50;;;1;stk;Schaltgerät / Relais / Schütz;;;3RQ4052-2SM50;Relais, Schütze;24 V;;;;;;;;;;4047621143538;;
 Siemens 3UG5533-2AL30 – Analoges Überwachungsrelais 17-275V AC/D;SI.3UG55332AL30;Siemens;3UG55332AL30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG5533-2AL30;Relais, Schütze;275V AC;;;;;;;;;;4047621114156;;
 Siemens 3UF7111-1AA01-0 – Strom-/Spannungserfassungsmodul V2, 3-40;SI.3UF71111AA010;Siemens;3UF71111AA010;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7111-1AA01-0;Relais, Schütze;;;;;;;;;;;4047621025766;;
@@ -28909,9 +28909,9 @@ Siemens 3UF7600-1AB01-0 – Multifunktionsmodul, 4 Ein- und 2 Relais;SI.3UF76001
 Siemens 3UF1900-1KA00 – Busabschlussbaustein für L2-RS 485 und P;SI.3UF19001KA00;Siemens;3UF19001KA00;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF1900-1KA00;Relais, Schütze;;;;;;;;;;;4011209065284;;
 Siemens 3TK2810-1BA42-0AA0 – Sicherheitsschaltgerät sicherheitsgerich;SI.3TK28101BA420AA0;Siemens;3TK28101BA420AA0;;;1;stk;Schaltgerät / Relais / Schütz;;;3TK2810-1BA42-0AA0;Relais, Schütze;;;;;;;;;;;4011209896130;;
 Siemens 3TY7683-0CP7 – Magnetspule für Schütze3TF6844-.C.., AC2;SI.3TY76830CP7;Siemens;3TY76830CP7;;;1;stk;Schaltgerät / Relais / Schütz;;;3TY7683-0CP7;Relais, Schütze;;;;;;;;;;;4011209061767;;
-Siemens 3UG4511-2BN20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45112BN20;Siemens;3UG45112BN20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-2BN20;Relais, Schütze;;;;;;;;;;;4011209642515;;
+Siemens 3UG4511-2BN20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45112BN20;Siemens;3UG45112BN20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-2BN20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642515;;
 Siemens 3UF7925-0AA00-0 – Beschriftungsstreifen für Bedienbaustein;SI.3UF79250AA000;Siemens;3UF79250AA000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7925-0AA00-0;Relais, Schütze;;;;;;;;;;;4011209679313;;
-Siemens 3UG4511-2BQ20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45112BQ20;Siemens;3UG45112BQ20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-2BQ20;Relais, Schütze;;;;;;;;;;;4011209642539;;
+Siemens 3UG4511-2BQ20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45112BQ20;Siemens;3UG45112BQ20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-2BQ20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642539;;
 Siemens 3UF7011-1AB00-2 – Grundgerät SIMOCODE pro V PN GP, Etherne;SI.3UF70111AB002;Siemens;3UF70111AB002;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7011-1AB00-2;Relais, Schütze;;;;;;;;;;;4047621058566;;
 Siemens 3UF7013-1AU00-0 – Grundgerät SIMOCODE pro V EtherNet/IP Me;SI.3UF70131AU000;Siemens;3UF70131AU000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7013-1AU00-0;Relais, Schütze;;;;;;;;;;;4047621014869;;
 Siemens 3UF7110-1AA01-0 – Strom-/Spannungserfassungsmodul V2, 0,3-;SI.3UF71101AA010;Siemens;3UF71101AA010;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7110-1AA01-0;Relais, Schütze;;;;;;;;;;;4047621025773;;
@@ -29968,10 +29968,10 @@ Siemens 3TK2810-1B – Adapter für 3TK2810-1 zum Anschluss von;SI.3TK28101B;Sie
 Siemens 3TH4271-0LF4 – Hilfsschütz 44E, 7NO+1NC, DC110V;SI.3TH42710LF4;Siemens;3TH42710LF4;;;1;stk;Schaltgerät / Relais / Schütz;;;3TH4271-0LF4;Relais, Schütze;;;;;;;;;;;4011209455900;;
 Siemens 3TK2810-1BA41-0AA0 – Sicherheitsschaltgerät sicherheitsgerich;SI.3TK28101BA410AA0;Siemens;3TK28101BA410AA0;;;1;stk;Schaltgerät / Relais / Schütz;;;3TK2810-1BA41-0AA0;Relais, Schütze;;;;;;;;;;;4011209896116;;
 Siemens 3TY7693-0CF7 – Magnetspule für Schütze3TF6944-.C.., AC1;SI.3TY76930CF7;Siemens;3TY76930CF7;;;1;stk;Schaltgerät / Relais / Schütz;;;3TY7693-0CF7;Relais, Schütze;;;;;;;;;;;4011209178717;;
-Siemens 3UG4511-1AQ20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45111AQ20;Siemens;3UG45111AQ20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-1AQ20;Relais, Schütze;;;;;;;;;;;4011209642201;;
-Siemens 3UG4651-2AA30 – Digitales Überwachungsrelais Drehzahlübe;SI.3UG46512AA30;Siemens;3UG46512AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4651-2AA30;Relais, Schütze;;;;;;;;;;;4011209667464;;
+Siemens 3UG4511-1AQ20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45111AQ20;Siemens;3UG45111AQ20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-1AQ20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642201;;
+Siemens 3UG4651-2AA30 – Digitales Überwachungsrelais Drehzahlübe;SI.3UG46512AA30;Siemens;3UG46512AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4651-2AA30;Relais, Schütze;;;;;22,5;92;91;;;;4011209667464;;
 Siemens 3UG4625-2CW30 – Überwachungsrelais, digital, zur Fehlers;SI.3UG46252CW30;Siemens;3UG46252CW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4625-2CW30;Relais, Schütze;;;;;;;;;;;4011209912519;;
-Siemens 3UG4511-2AP20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45112AP20;Siemens;3UG45112AP20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-2AP20;Relais, Schütze;;;;;;;;;;;4011209642492;;
+Siemens 3UG4511-2AP20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45112AP20;Siemens;3UG45112AP20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-2AP20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642492;;
 Siemens 3RU2116-4AC1 – Überlastrelais 11-16A Motorschutz S00, C;SI.3RU21164AC1;Siemens;3RU21164AC1;;;1;stk;Schaltgerät / Relais / Schütz;;;3RU2116-4AC1;Relais, Schütze;;16A;;;45;76;70;;;;4011209782334;;
 Siemens 3RT2926-5AP01 – Magnetspule für Schütze 18,5kW AC230V, 5;SI.3RT29265AP01;Siemens;3RT29265AP01;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2926-5AP01;Relais, Schütze;;;;;;;;;;;4011209861626;;18,5 kW
 Siemens 3RT2926-5AV01 – Magnetspule für Schütze 18,5kW AC400V, 5;SI.3RT29265AV01;Siemens;3RT29265AV01;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2926-5AV01;Relais, Schütze;;;;;;;;;;;4011209861640;;18,5 kW
@@ -30043,7 +30043,7 @@ Siemens 3TY7683-0CF7 – Magnetspule für Schütze3TF6844-.C.., AC1;SI.3TY76830C
 Siemens 3TY7683-0CQ7 – Magnetspule für Schütze3TF6844-.C.., AC3;SI.3TY76830CQ7;Siemens;3TY76830CQ7;;;1;stk;Schaltgerät / Relais / Schütz;;;3TY7683-0CQ7;Relais, Schütze;;;;;;;;;;;4011209061774;;
 Siemens 3TY7561-1EA00 – Hilfsschalter für Bgr.2-14 Hilfsschalter;SI.3TY75611EA00;Siemens;3TY75611EA00;;;1;stk;Schaltgerät / Relais / Schütz;;;3TY7561-1EA00;Relais, Schütze;;;;;;;;;;;4011209363717;;
 Siemens 3TK2810-0GA01 – Sicherheitsschaltgerät sicherheitsgerich;SI.3TK28100GA01;Siemens;3TK28100GA01;;;1;stk;Schaltgerät / Relais / Schütz;;;3TK2810-0GA01;Relais, Schütze;;;;;;;;;;;4011209717374;;
-Siemens 3UG4511-2AN20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45112AN20;Siemens;3UG45112AN20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-2AN20;Relais, Schütze;;;;;;;;;;;4011209642485;;
+Siemens 3UG4511-2AN20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45112AN20;Siemens;3UG45112AN20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-2AN20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642485;;
 Siemens 3UF7902-0AA00-0 – Initialisierungsmodul zur autom. Paramet;SI.3UF79020AA000;Siemens;3UF79020AA000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7902-0AA00-0;Relais, Schütze;;;;;;;;;;;4011209902602;;
 Siemens 3UF7960-0AA00-0 – Busanschlussklemme zum Anschluss eines P;SI.3UF79600AA000;Siemens;3UF79600AA000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7960-0AA00-0;Relais, Schütze;;;;;;;;;;;4011209914346;;
 Siemens 3UF7123-1AA01-0 – Strom-/Spannungserfassungsmodul 20-200A,;SI.3UF71231AA010;Siemens;3UF71231AA010;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7123-1AA01-0;Relais, Schütze;;200A;;;;;;;;;4047621058221;;
@@ -31367,7 +31367,7 @@ Siemens 3UL2900 – Adapter zur Hutschienenmontage der Diffe;SI.3UL2900;Siemens;
 Siemens 3UF7931-0CA00-0 – Y-Verbindungskabel, zur Verwendung in Ve;SI.3UF79310CA000;Siemens;3UF79310CA000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7931-0CA00-0;Relais, Schütze;;;;;;;;;;;4011209900219;;
 Siemens 3UF7510-1AA00-0 – Erdschlussmodule, mit analoger FEHLERSTR;SI.3UF75101AA000;Siemens;3UF75101AA000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7510-1AA00-0;Relais, Schütze;;;;;;;;;;;4011209912496;;
 Siemens 3UF7932-0CA00-0 – Y-Verbindungskabel, zur Verwendung in Ve;SI.3UF79320CA000;Siemens;3UF79320CA000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7932-0CA00-0;Relais, Schütze;;;;;;;;;;;4011209900226;;
-Siemens 3UG4622-2AA30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46222AA30;Siemens;3UG46222AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4622-2AA30;Relais, Schütze;;;;;;;;;;;4011209642645;;
+Siemens 3UG4622-2AA30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46222AA30;Siemens;3UG46222AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4622-2AA30;Relais, Schütze;;;;;22,5;92;91;;;;4011209642645;;
 Siemens 3UF7011-1AU00-2 – Grundgerät SIMOCODE pro V PN GP, Etherne;SI.3UF70111AU002;Siemens;3UF70111AU002;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7011-1AU00-2;Relais, Schütze;;;;;;;;;;;4047621058580;;
 Siemens 3UF7901-0AA01-0 – Speichermodul, zur Parametrierung von SI;SI.3UF79010AA010;Siemens;3UF79010AA010;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7901-0AA01-0;Relais, Schütze;;;;;;;;;;;4047621014708;;
 Siemens 3UF7122-1AA01-0 – Strom-/Spannungserfassungsmodul 10-115A,;SI.3UF71221AA010;Siemens;3UF71221AA010;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7122-1AA01-0;Relais, Schütze;;115A;;;;;;;;;4047621058214;;
@@ -32991,7 +32991,7 @@ Siemens 3TY7500-0A – Hauptschaltglieder für 3TF50 3 beweglich;SI.3TY75000A;Si
 Siemens 3TY7510-0A – Hauptschaltglieder für 3TF51 3 beweglich;SI.3TY75100A;Siemens;3TY75100A;;;1;stk;Schaltgerät / Relais / Schütz;;;3TY7510-0A;Relais, Schütze;;;;;;;;;;;4011209060579;;
 Siemens 3TY7520-0A – Hauptschaltglieder für 3TF52 3 beweglich;SI.3TY75200A;Siemens;3TY75200A;;;1;stk;Schaltgerät / Relais / Schütz;;;3TY7520-0A;Relais, Schütze;;;;;;;;;;;4011209060586;;
 Siemens 3TY7550-0A – Hauptschaltglieder für 3TF55 3 beweglich;SI.3TY75500A;Siemens;3TY75500A;;;1;stk;Schaltgerät / Relais / Schütz;;;3TY7550-0A;Relais, Schütze;;;;;;;;;;;4011209061194;;
-Siemens 3RP2505-1RW30 – Zeitrelais, 2W, 13 Funktionen, 7 Zeitber;SI.3RP25051RW30;Siemens;3RP25051RW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3RP2505-1RW30;Relais, Schütze;;;;;;;;;;;4047621010946;;
+Siemens 3RP2505-1RW30 – Zeitrelais, 2W, 13 Funktionen, 7 Zeitber;SI.3RP25051RW30;Siemens;3RP25051RW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3RP2505-1RW30;Relais, Schütze;;;;;22,5;100;90;;;;4047621010946;;
 Siemens 3SB2000-0AB01 – Drucktaster, 16mm, rund Kunststoff, schw;SI.3SB20000AB01;Siemens;3SB20000AB01;;;1;stk;Schaltgerät / Relais / Schütz;;;3SB2000-0AB01;Relais, Schütze;;;;;;;;;;;4011209027527;;
 Siemens 3SB2000-0AC01 – Drucktaster, 16mm, rund Kunststoff, rot;SI.3SB20000AC01;Siemens;3SB20000AC01;;;1;stk;Schaltgerät / Relais / Schütz;;;3SB2000-0AC01;Relais, Schütze;;;;;;;;;;;4011209027534;;
 Siemens 3SB2000-0AE01 – Drucktaster, 16mm, rund Kunststoff, grün;SI.3SB20000AE01;Siemens;3SB20000AE01;;;1;stk;Schaltgerät / Relais / Schütz;;;3SB2000-0AE01;Relais, Schütze;;;;;;;;;;;4011209027558;;
@@ -33560,11 +33560,11 @@ Siemens 3LD2154-1TP53 – SENTRON, Lasttrennschalter 3LD, Not-Aus-;SI.3LD21541TP
 Siemens 8US1251-5CM47 – Sammelschienen-System Schienenmittenabst;SI.8US12515CM47;Siemens;8US12515CM47;;;1;stk;Schaltgerät / Relais / Schütz;;;8US1251-5CM47;Relais, Schütze;;;;;;;;;;;4011209365650;;
 Siemens 3RK1901-2DA00 – AS-I Montagepl. K45 für Hutschienenbef.;SI.3RK19012DA00;Siemens;3RK19012DA00;;;1;stk;Schaltgerät / Relais / Schütz;;;3RK1901-2DA00;Relais, Schütze;;;;;;;;;;;4011209449954;;
 Siemens 7LF6310 – Treppenlichtzeitschalter 230V 1 Schließe;SI.7LF6310;Siemens;7LF6310;;;1;stk;Schaltgerät / Relais / Schütz;;;7LF6310;Relais, Schütze;230V;;;;;;;;;;4001869568010;;
-Siemens 3RP2505-1AB30-0AC1 – Zeitrelais, 1W, 2 Funktionen (B, K), 7 Z;SI.3RP25051AB300AC1;Siemens;3RP25051AB300AC1;;;1;stk;Schaltgerät / Relais / Schütz;;;3RP2505-1AB30-0AC1;Relais, Schütze;;;;;;;;;;;4047621071688;;
+Siemens 3RP2505-1AB30-0AC1 – Zeitrelais, 1W, 2 Funktionen (B, K), 7 Z;SI.3RP25051AB300AC1;Siemens;3RP25051AB300AC1;;;1;stk;Schaltgerät / Relais / Schütz;;;3RP2505-1AB30-0AC1;Relais, Schütze;;;;;22,5;100;90;;;;4047621071688;;
 Siemens 8US1211-4SS00 – Geräteadapter, 3-polig, 125 A, ohne Befe;SI.8US12114SS00;Siemens;8US12114SS00;;;1;stk;Schaltgerät / Relais / Schütz;;;8US1211-4SS00;Relais, Schütze;;125 A;;;;;;;;;4001869521954;;
 Siemens 3SU1401-1BF24-1AA0 – Ampel LED-Modul mit integrierter LED AC;SI.3SU14011BF241AA0;Siemens;3SU14011BF241AA0;;;1;stk;Schaltgerät / Relais / Schütz;;;3SU1401-1BF24-1AA0;Relais, Schütze;;;;;9.8;33.2;29.4;;;;4047621068541;;
 Siemens 3RT2018-1FB47 – Schütz, AC-3e, 16 A/7,5 kW/400V, 3-polig;SI.3RT20181FB47;Siemens;3RT20181FB47;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2018-1FB47;Relais, Schütze;400V;16 A;;;45;58;73;;;;4011209929333;24 V DC;7,5 kW
-Siemens 3RP2505-2RW30 – Zeitrelais, 2W, 13 Funktionen, 7 Zeitber;SI.3RP25052RW30;Siemens;3RP25052RW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3RP2505-2RW30;Relais, Schütze;;;;;;;;;;;4047621010953;;
+Siemens 3RP2505-2RW30 – Zeitrelais, 2W, 13 Funktionen, 7 Zeitber;SI.3RP25052RW30;Siemens;3RP25052RW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3RP2505-2RW30;Relais, Schütze;;;;;22,5;100;90;;;;4047621010953;;
 Siemens 3VA1463-1AA32-0AA0 – Lasttrennschalter, IEC, Frame 630, 630 A;SI.3VA14631AA320AA0;Siemens;3VA14631AA320AA0;;;1;stk;Schaltgerät / Relais / Schütz;;;3VA1463-1AA32-0AA0;Relais, Schütze;;630 A;;;;;;;;;4042948800423;;
 Siemens 3RK1908-0AP00-0KP0 – Base-Unit ET 200SP mit F-DI-Einspeisung;SI.3RK19080AP000KP0;Siemens;3RK19080AP000KP0;;;1;stk;Schaltgerät / Relais / Schütz;;;3RK1908-0AP00-0KP0;Relais, Schütze;;;;;;;;;;;4047621067759;;
 Siemens 3RK1908-0AP00-0HP0 – Base-Unit ET 200SP mit F-DI-Weiterleitun;SI.3RK19080AP000HP0;Siemens;3RK19080AP000HP0;;;1;stk;Schaltgerät / Relais / Schütz;;;3RK1908-0AP00-0HP0;Relais, Schütze;;;;;;;;;;;4047621066219;;
@@ -33754,16 +33754,16 @@ Siemens 5TT4103-2 – Fernschalter mit 3 Schließern Kontakt fü;SI.5TT41032;Sie
 Siemens 5TT4103-0 – Fernschalter mit 3 Schließern Kontakt fü;SI.5TT41030;Siemens;5TT41030;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4103-0;Relais, Schütze;;;;;18;90;70;;;;4001869312477;;
 Siemens 5TT4102-3 – Fernschalter mit 2 Schließern, Kontakt f;SI.5TT41023;Siemens;5TT41023;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4102-3;Relais, Schütze;;;;;18;90;70;;;;4001869312422;;
 Siemens 5TT4102-2 – Fernschalter mit 2 Schließern, Kontakt f;SI.5TT41022;Siemens;5TT41022;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4102-2;Relais, Schütze;;;;;18;90;70;;;;4001869312439;;
-Siemens 3UG4616-1CR20 – Digitales Überwachungsrelais für dreiph.;SI.3UG46161CR20;Siemens;3UG46161CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4616-1CR20;Relais, Schütze;;;;;;;;;;;4011209642379;;
-Siemens 3UG4614-1BR20 – Digitales Überwachungsrelais Asymmetrie;SI.3UG46141BR20;Siemens;3UG46141BR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4614-1BR20;Relais, Schütze;;;;;;;;;;;4011209648388;;
-Siemens 3UG4511-1BP20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45111BP20;Siemens;3UG45111BP20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-1BP20;Relais, Schütze;;;;;;;;;;;4011209642225;;
+Siemens 3UG4616-1CR20 – Digitales Überwachungsrelais für dreiph.;SI.3UG46161CR20;Siemens;3UG46161CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4616-1CR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642379;;
+Siemens 3UG4614-1BR20 – Digitales Überwachungsrelais Asymmetrie;SI.3UG46141BR20;Siemens;3UG46141BR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4614-1BR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209648388;;
+Siemens 3UG4511-1BP20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45111BP20;Siemens;3UG45111BP20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-1BP20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642225;;
 Siemens 3SE2902-0AB20 – Fußtaster Einpedalig Kabeleinführung Met;SI.3SE29020AB20;Siemens;3SE29020AB20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE2902-0AB20;Relais, Schütze;;;;;;;;;;;4011209575042;;
 Siemens 3TH4346-0AN2 – Hilfsschütz 73E, 7NO+3NC, 1U, AC-Bet., A;SI.3TH43460AN2;Siemens;3TH43460AN2;;;1;stk;Schaltgerät / Relais / Schütz;;;3TH4346-0AN2;Relais, Schütze;;;;;55;78;102;;;;4011209049130;;
 Siemens 3TH4280-0AN2 – Hilfsschütz 80E, 8 NO, AC-Bet. AC220V;SI.3TH42800AN2;Siemens;3TH42800AN2;;;1;stk;Schaltgerät / Relais / Schütz;;;3TH4280-0AN2;Relais, Schütze;;;;;45;78;102;;;;4011209048805;;
 Siemens 3TH4262-0AN2 – Hilfsschütz 62E, 6NO+2NC, AC-Bet. AC220V;SI.3TH42620AN2;Siemens;3TH42620AN2;;;1;stk;Schaltgerät / Relais / Schütz;;;3TH4262-0AN2;Relais, Schütze;;;;;45;78;102;;;;4011209048447;;
-Siemens 3UG4622-1AW30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46221AW30;Siemens;3UG46221AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4622-1AW30;Relais, Schütze;;;;;;;;;;;4011209642423;;
-Siemens 3UG4513-1BR20 – Analoges Überwachungsrelais, Phasenausfa;SI.3UG45131BR20;Siemens;3UG45131BR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4513-1BR20;Relais, Schütze;;;;;;;;;;;4011209642263;;
-Siemens 3UG4512-1AR20 – Überwachungsrelais, analog, Phasenausfal;SI.3UG45121AR20;Siemens;3UG45121AR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4512-1AR20;Relais, Schütze;;;;;;;;;;;4011209642249;;
+Siemens 3UG4622-1AW30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46221AW30;Siemens;3UG46221AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4622-1AW30;Relais, Schütze;;;;;22,5;92;91;;;;4011209642423;;
+Siemens 3UG4513-1BR20 – Analoges Überwachungsrelais, Phasenausfa;SI.3UG45131BR20;Siemens;3UG45131BR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4513-1BR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642263;;
+Siemens 3UG4512-1AR20 – Überwachungsrelais, analog, Phasenausfal;SI.3UG45121AR20;Siemens;3UG45121AR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4512-1AR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642249;;
 Siemens 3RT1955-4G – Rahmenkl.block für Schütz Bgr.S6, 3RT105;SI.3RT19554G;Siemens;3RT19554G;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT1955-4G;Relais, Schütze;;;;;;;;;;;4011209512450;;
 Siemens LZX:RT424024 – Steckrelais, 2 Wechsler, Relais 15 mm, 2;SI.LZX:RT424024;Siemens;LZX:RT424024;;;1;stk;Schaltgerät / Relais / Schütz;;;LZX:RT424024;Relais, Schütze;;;;;;;;;;;4011209570979;;
 Siemens 8US1998-7CA16 – Sammelschienensystem, Zubehör Schienenmi;SI.8US19987CA16;Siemens;8US19987CA16;;;1;stk;Schaltgerät / Relais / Schütz;;;8US1998-7CA16;Relais, Schütze;;;;;;;;;;;4011209443266;;
@@ -33773,8 +33773,8 @@ Siemens 3SE7941-1AB – Seilklemme, Eiform, 3 mm;SI.3SE79411AB;Siemens;3SE79411A
 Siemens 3RV1913-4C – Isolierstoff-Frontpl. IP55, Bet.smembran;SI.3RV19134C;Siemens;3RV19134C;;;1;stk;Schaltgerät / Relais / Schütz;;;3RV1913-4C;Relais, Schütze;;;;;;;;;;;4011209346802;;
 Siemens 3RH1921-2DA11 – Hilfsschalter 1S+1Ö, DIN EN50012, seitli;SI.3RH19212DA11;Siemens;3RH19212DA11;;;1;stk;Schaltgerät / Relais / Schütz;;;3RH1921-2DA11;Relais, Schütze;;;;;;;;;;;4011209407107;;
 Siemens 3RF2320-1DA02 – Halbleiterschütz 3RF2, 1-ph. AC51 20A 24;SI.3RF23201DA02;Siemens;3RF23201DA02;;;1;stk;Schaltgerät / Relais / Schütz;;;3RF2320-1DA02;Relais, Schütze;;20A;;;22,5;100;135,5;;;;4011209572522;;
-Siemens 3UG4615-1CR20 – Digitales Überwachungsrelais für dreipha;SI.3UG46151CR20;Siemens;3UG46151CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4615-1CR20;Relais, Schütze;;;;;;;;;;;4011209648326;;
-Siemens 3UG4511-1AP20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45111AP20;Siemens;3UG45111AP20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-1AP20;Relais, Schütze;;;;;;;;;;;4011209642195;;
+Siemens 3UG4615-1CR20 – Digitales Überwachungsrelais für dreipha;SI.3UG46151CR20;Siemens;3UG46151CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4615-1CR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209648326;;
+Siemens 3UG4511-1AP20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45111AP20;Siemens;3UG45111AP20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-1AP20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642195;;
 Siemens 3RB2066-1MC2 – Überlastrelais, 160-630A, Motorschutz, S;SI.3RB20661MC2;Siemens;3RB20661MC2;;;1;stk;Schaltgerät / Relais / Schütz;;;3RB2066-1MC2;Relais, Schütze;;630A;;;;;;;;;4011209638396;;
 Siemens 3RB2066-1GC2 – Überlastrelais, 55-250A, Motorschutz, S1;SI.3RB20661GC2;Siemens;3RB20661GC2;;;1;stk;Schaltgerät / Relais / Schütz;;;3RB2066-1GC2;Relais, Schütze;;250A;;;;;;;;;4011209638389;;
 Siemens 3RB2056-1FC2 – Überlastrelais, 50-200A, für Motorschutz;SI.3RB20561FC2;Siemens;3RB20561FC2;;;1;stk;Schaltgerät / Relais / Schütz;;;3RB2056-1FC2;Relais, Schütze;;200A;;;;;;;;;4011209638235;;
@@ -33795,11 +33795,11 @@ Siemens 3RB2066-2GC2 – Überlastrelais, 55-250A, Motorschutz, S1;SI.3RB20662GC
 Siemens 3RB2383-4AA1 – Auswerteeinheit für Motorvollschutz (bis;SI.3RB23834AA1;Siemens;3RB23834AA1;;;1;stk;Schaltgerät / Relais / Schütz;;;3RB2383-4AA1;Relais, Schütze;;;;;;;;;;;4011209641990;;
 Siemens 3RB2985-2CB1 – Speichermodul basic 2 GF für 3RB22/23 S0;SI.3RB29852CB1;Siemens;3RB29852CB1;;;1;stk;Schaltgerät / Relais / Schütz;;;3RB2985-2CB1;Relais, Schütze;;;;;;;;;;;4011209632622;;
 Siemens 3SE5112-0CH82 – Positionsschalter, Metallg. 40mm, EN5004;SI.3SE51120CH82;Siemens;3SE51120CH82;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5112-0CH82;Relais, Schütze;;;;;40;85.7;37.3;;;;4011209692312;;
-Siemens 3UG4651-1AW30 – Digitales Überwachungsrelais Drehzahlübe;SI.3UG46511AW30;Siemens;3UG46511AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4651-1AW30;Relais, Schütze;;;;;;;;;;;4011209667457;;
-Siemens 3UG4621-1AW30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46211AW30;Siemens;3UG46211AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4621-1AW30;Relais, Schütze;;;;;;;;;;;4011209642409;;
+Siemens 3UG4651-1AW30 – Digitales Überwachungsrelais Drehzahlübe;SI.3UG46511AW30;Siemens;3UG46511AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4651-1AW30;Relais, Schütze;;;;;22,5;92;91;;;;4011209667457;;
+Siemens 3UG4621-1AW30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46211AW30;Siemens;3UG46211AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4621-1AW30;Relais, Schütze;;;;;22,5;92;91;;;;4011209642409;;
 Siemens 3RT1064-6AB36 – Schütz,AC-3e,225A/110kW/400V,3-polig,AC/;SI.3RT10646AB36;Siemens;3RT10646AB36;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT1064-6AB36;Relais, Schütze;400V;225A;;;145;210;202;;;;4011209507692;;110 kW
 Siemens 3LD2044-0TK53 – SENTRON, Lasttrennschalter 3LD, Not-Aus-;SI.3LD20440TK53;Siemens;3LD20440TK53;;;1;stk;Schaltgerät / Relais / Schütz;;;3LD2044-0TK53;Relais, Schütze;;;;;;;;;;;4011209511989;;
-Siemens 3UG4631-1AA30 – Digitales Überwachungsrelais Spannungsüb;SI.3UG46311AA30;Siemens;3UG46311AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4631-1AA30;Relais, Schütze;;;;;;;;;;;4011209642430;;
+Siemens 3UG4631-1AA30 – Digitales Überwachungsrelais Spannungsüb;SI.3UG46311AA30;Siemens;3UG46311AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4631-1AA30;Relais, Schütze;;;;;22,5;92;91;;;;4011209642430;;
 Siemens 3SE5114-0CA00-1AC5 – Basisschalter für Positionsschalter 3SE5;SI.3SE51140CA001AC5;Siemens;3SE51140CA001AC5;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5114-0CA00-1AC5;Relais, Schütze;;;;;40;85.7;37.3;;;;4011209692770;;
 Siemens 8UC7414-1BF44 – Türantrieb 8UC7 Handhabe einseitig Handh;SI.8UC74141BF44;Siemens;8UC74141BF44;;;1;stk;Schaltgerät / Relais / Schütz;;;8UC7414-1BF44;Relais, Schütze;;;;;;;;;;;4011209681705;;
 Siemens 8UC7414-1FG44 – Türantrieb 8UC7 Handhabe Ti-grey/blaugrü;SI.8UC74141FG44;Siemens;8UC74141FG44;;;1;stk;Schaltgerät / Relais / Schütz;;;8UC7414-1FG44;Relais, Schütze;;;;;;;;;;;4011209681712;;
@@ -33920,7 +33920,7 @@ Siemens 5ST3617 – Stiftsammelschiene 10mm2, 3-phasig, 4x (;SI.5ST3617;Siemens;
 Siemens 5ST3620 – Stiftsammelschiene 10mm2, 3-phasig, 9x (;SI.5ST3620;Siemens;5ST3620;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3620;Relais, Schütze;;;;;;;;;;;4001869318363;;
 Siemens 5ST3630 – Stiftsammelschiene 16mm2, 1-phasig, 2x 1;SI.5ST3630;Siemens;5ST3630;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3630;Relais, Schütze;;;;;;;;;;;4001869318417;;
 Siemens 5ST3631 – Stiftsammelschiene 16mm2, 1-phasig, 6x 1;SI.5ST3631;Siemens;5ST3631;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3631;Relais, Schütze;;;;;;;;;;;4001869318424;;
-Siemens 3UG4512-1BR20 – Überwachungsrelais, analog, Phasenausfal;SI.3UG45121BR20;Siemens;3UG45121BR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4512-1BR20;Relais, Schütze;;;;;;;;;;;4011209642256;;
+Siemens 3UG4512-1BR20 – Überwachungsrelais, analog, Phasenausfal;SI.3UG45121BR20;Siemens;3UG45121BR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4512-1BR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642256;;
 Siemens 3SE6604-2BA01 – Magnetschalter Schaltelement, 25x88mm, 2;SI.3SE66042BA01;Siemens;3SE66042BA01;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE6604-2BA01;Relais, Schütze;;;;;;;;;;;4011209642751;;
 Siemens 8US1921-2BA01 – Sammelschienensystem, Zubehör Schienenmi;SI.8US19212BA01;Siemens;8US19212BA01;;;1;stk;Schaltgerät / Relais / Schütz;;;8US1921-2BA01;Relais, Schütze;;;;;;;;;;;4011209659698;;
 Siemens 8US1922-2CA00 – Sammelschienensystem, Zubehör Schienenmi;SI.8US19222CA00;Siemens;8US19222CA00;;;1;stk;Schaltgerät / Relais / Schütz;;;8US1922-2CA00;Relais, Schütze;;;;;;;;;;;4011209659988;;
@@ -33992,7 +33992,7 @@ Siemens 3SE7150-1BD00 – SIRIUS-Seilzugschalter Metallg., 2x M20x;SI.3SE71501BD
 Siemens 3SE7150-1BD04 – Seilzugschalter, 2x M20x1,5 1S+1Ö, Rastu;SI.3SE71501BD04;Siemens;3SE71501BD04;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE7150-1BD04;Relais, Schütze;;;;;;;;;;;4011209567894;;
 Siemens 3TC5217-0AB4 – Schütz Bgr.8, 2pol. DC-3 und 5, 220A Hil;SI.3TC52170AB4;Siemens;3TC52170AB4;;;1;stk;Schaltgerät / Relais / Schütz;;;3TC5217-0AB4;Relais, Schütze;;220A;;;;;;;;;4011209094024;;
 Siemens 3UF7937-0BA00-0 – Verbindungskabel, Länge 1,0m, rund, zur;SI.3UF79370BA000;Siemens;3UF79370BA000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7937-0BA00-0;Relais, Schütze;;;;;;;;;;;4011209656932;;
-Siemens 3UG4631-1AW30 – Digitales Überwachungsrelais Spannungsüb;SI.3UG46311AW30;Siemens;3UG46311AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4631-1AW30;Relais, Schütze;;;;;;;;;;;4011209642447;;
+Siemens 3UG4631-1AW30 – Digitales Überwachungsrelais Spannungsüb;SI.3UG46311AW30;Siemens;3UG46311AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4631-1AW30;Relais, Schütze;;;;;22,5;92;91;;;;4011209642447;;
 Siemens 5TE6810 – SCHUKO-Steckdose 16A gelb nach DIN VDE 0;SI.5TE6810;Siemens;5TE6810;;;1;stk;Schaltgerät / Relais / Schütz;;;5TE6810;Relais, Schütze;;16A;;;;;;;;;4001869374048;;
 Siemens 5TT5830-6 – INSTA-Schütz 0/1-Automatik mit 4 Schließ;SI.5TT58306;Siemens;5TT58306;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5830-6;Relais, Schütze;;;;;;;;;;;4001869351520;;
 Siemens 8WD4220-5AC – Dauerlichtelement, mit integrierter LED,;SI.8WD42205AC;Siemens;8WD42205AC;;;1;stk;Schaltgerät / Relais / Schütz;;;8WD4220-5AC;Relais, Schütze;;;;;;;;;;;4011209375239;;
@@ -34041,11 +34041,11 @@ Siemens 3SE5322-0SB21 – Sicherheitspositionsschalter Zuhaltekr.;SI.3SE53220SB2
 Siemens 3SE7160-1BD00 – SIRIUS-Seilzugschalter+Hebel Metallg., 2;SI.3SE71601BD00;Siemens;3SE71601BD00;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE7160-1BD00;Relais, Schütze;;;;;;;;;;;4011209576063;;
 Siemens 3UF7300-1AU00-0 – Digitalmodul, 4 Ein- und 2 Relais-Ausg.,;SI.3UF73001AU000;Siemens;3UF73001AU000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7300-1AU00-0;Relais, Schütze;;;;;;;;;;;4011209606203;;
 Siemens 3UF7932-0BA00-0 – Verbindungskabel, Länge 0,5m, rund, zur;SI.3UF79320BA000;Siemens;3UF79320BA000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7932-0BA00-0;Relais, Schütze;;;;;;;;;;;4011209656925;;
-Siemens 3UG4501-1AA30 – Analoges Überwachungsrelais, Widerstands;SI.3UG45011AA30;Siemens;3UG45011AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4501-1AA30;Relais, Schütze;;;;;;;;;;;4011209665293;;
-Siemens 3UG4616-2CR20 – Digitales Überwachungsrelais für dreiph.;SI.3UG46162CR20;Siemens;3UG46162CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4616-2CR20;Relais, Schütze;;;;;;;;;;;4011209642591;;
-Siemens 3UG4617-2CR20 – Überwachungsrelais für 3-phasige Netzspa;SI.3UG46172CR20;Siemens;3UG46172CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4617-2CR20;Relais, Schütze;;;;;;;;;;;4011209642607;;
-Siemens 3UG4622-1AA30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46221AA30;Siemens;3UG46221AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4622-1AA30;Relais, Schütze;;;;;;;;;;;4011209642416;;
-Siemens 3UG4633-2AL30 – Digitales Überwachungsrelais Spannungsüb;SI.3UG46332AL30;Siemens;3UG46332AL30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4633-2AL30;Relais, Schütze;;;;;;;;;;;4011209642706;;
+Siemens 3UG4501-1AA30 – Analoges Überwachungsrelais, Widerstands;SI.3UG45011AA30;Siemens;3UG45011AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4501-1AA30;Relais, Schütze;;;;;22,5;92;91;;;;4011209665293;;
+Siemens 3UG4616-2CR20 – Digitales Überwachungsrelais für dreiph.;SI.3UG46162CR20;Siemens;3UG46162CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4616-2CR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642591;;
+Siemens 3UG4617-2CR20 – Überwachungsrelais für 3-phasige Netzspa;SI.3UG46172CR20;Siemens;3UG46172CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4617-2CR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642607;;
+Siemens 3UG4622-1AA30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46221AA30;Siemens;3UG46221AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4622-1AA30;Relais, Schütze;;;;;22,5;92;91;;;;4011209642416;;
+Siemens 3UG4633-2AL30 – Digitales Überwachungsrelais Spannungsüb;SI.3UG46332AL30;Siemens;3UG46332AL30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4633-2AL30;Relais, Schütze;;;;;22,5;92;91;;;;4011209642706;;
 Siemens 5ST3742 – Stiftsammelschiene 10mm2, 3-phasig, 16x;SI.5ST3742;Siemens;5ST3742;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3742;Relais, Schütze;;;;;;;;;;;4001869313108;;
 Siemens 5SW3006 – Wandgehäuse, grau IP40, für Unterputzmon;SI.5SW3006;Siemens;5SW3006;;;1;stk;Schaltgerät / Relais / Schütz;;;5SW3006;Relais, Schütze;;;;;;;;;;;4001869069234;;
 Siemens 5TE4805 – Taster, 1S/1Ö 20A, 1 Taste rot ohne Rast;SI.5TE4805;Siemens;5TE4805;;;1;stk;Schaltgerät / Relais / Schütz;;;5TE4805;Relais, Schütze;;20A;;;;;;;;;4001869318677;;
@@ -34273,7 +34273,7 @@ Siemens 3TH4293-0AD2 – Hilfsschütz 44E, 4NO+4NC, 1U, AC-Bet. AC;SI.3TH42930AD
 Siemens 3TH4373-0BM4 – Hilfsschütz 73E, 7NO+3NC, DC-Bet., DC220;SI.3TH43730BM4;Siemens;3TH43730BM4;;;1;stk;Schaltgerät / Relais / Schütz;;;3TH4373-0BM4;Relais, Schütze;;;;;55;78;135;;;;4011209049567;;
 Siemens 3UF7010-1AU00-0 – Grundgerät 2 SIMOCODE pro V, PROFIBUS-DP;SI.3UF70101AU000;Siemens;3UF70101AU000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7010-1AU00-0;Relais, Schütze;;;;;;;;;;;4011209593848;;
 Siemens 3UF7922-0AA00-0 – Adapter für Bedienbaustein 3UF720;SI.3UF79220AA000;Siemens;3UF79220AA000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7922-0AA00-0;Relais, Schütze;;;;;;;;;;;4011209680210;;
-Siemens 3UG4501-2AA30 – Analoges Überwachungsrelais, Widerstands;SI.3UG45012AA30;Siemens;3UG45012AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4501-2AA30;Relais, Schütze;;;;;;;;;;;4011209665316;;
+Siemens 3UG4501-2AA30 – Analoges Überwachungsrelais, Widerstands;SI.3UG45012AA30;Siemens;3UG45012AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4501-2AA30;Relais, Schütze;;;;;22,5;92;91;;;;4011209665316;;
 Siemens 5ST3605 – Stiftsammelschiene 10mm2, 1-phasig, 9x (;SI.5ST3605;Siemens;5ST3605;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3605;Relais, Schütze;;;;;;;;;;;4001869318233;;
 Siemens 5ST3635 – Stiftsammelschiene 16mm2, 1-phasig, 9x (;SI.5ST3635;Siemens;5ST3635;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3635;Relais, Schütze;;;;;;;;;;;4001869318462;;
 Siemens 5ST3636 – Stiftsammelschiene 16mm2, 2-phasig, 2x (;SI.5ST3636;Siemens;5ST3636;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3636;Relais, Schütze;;;;;;;;;;;4001869318479;;
@@ -34340,7 +34340,7 @@ Siemens 3RT2025-1NP30 – Schütz, AC-3e, 17 A/7,5 kW/400V, 3-polig;SI.3RT20251N
 Siemens 3SE2924-3AA20 – Sicherheits-Fußtaster 1-pedalig, 2S+2Ö,;SI.3SE29243AA20;Siemens;3SE29243AA20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE2924-3AA20;Relais, Schütze;;;;;;;;;;;4011209576636;;
 Siemens 3SE5112-0CA00-1AJ0 – Positionsschalter, Basisschalter, 40mm,;SI.3SE51120CA001AJ0;Siemens;3SE51120CA001AJ0;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5112-0CA00-1AJ0;Relais, Schütze;;;;;40;85.7;37.3;;;;4011209822023;;
 Siemens 3SE5232-0HF10 – Positionsschalter, Kunststoffgeh., EN500;SI.3SE52320HF10;Siemens;3SE52320HF10;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5232-0HF10;Relais, Schütze;;;;;31;68;30;;;;4011209694323;;
-Siemens 3UG4511-1AN20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45111AN20;Siemens;3UG45111AN20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-1AN20;Relais, Schütze;;;;;;;;;;;4011209642188;;
+Siemens 3UG4511-1AN20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45111AN20;Siemens;3UG45111AN20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-1AN20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642188;;
 Siemens 8UC7220-3BD – Handhabe rot/blaugrün Basic Sichtblende;SI.8UC72203BD;Siemens;8UC72203BD;;;1;stk;Schaltgerät / Relais / Schütz;;;8UC7220-3BD;Relais, Schütze;;;;;;;;;;;4011209782785;;
 Siemens 3LD9286-4A – Bezeichnungsschild, ohne Beschriftung, 1;SI.3LD92864A;Siemens;3LD92864A;;;1;stk;Schaltgerät / Relais / Schütz;;;3LD9286-4A;Relais, Schütze;;;;;;;;;;;4011209563926;;
 Siemens 3NJ4911-1AA00 – Bausatz Prismenklemme für Cu für Sicheru;SI.3NJ49111AA00;Siemens;3NJ49111AA00;;;1;stk;Schaltgerät / Relais / Schütz;;;3NJ4911-1AA00;Relais, Schütze;;;;;;;;;;;4011209401402;;
@@ -34363,8 +34363,8 @@ Siemens 3SE5122-0BA00 – Basisschalter für Positionsschalter 3SE5;SI.3SE51220B
 Siemens 3SE5242-0HC05 – Positionsschalter, Kunststoffgeh., EN500;SI.3SE52420HC05;Siemens;3SE52420HC05;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5242-0HC05;Relais, Schütze;;;;;40;78;37.3;;;;4011209694958;;
 Siemens 3SE5250-0CC05 – Positionsschalter, Kunststoffgeh. 30mm 1;SI.3SE52500CC05;Siemens;3SE52500CC05;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5250-0CC05;Relais, Schütze;;;;;30;68;30;;;;4011209725058;;
 Siemens 3TH4244-0BF4 – Hilfsschütz 44E, 4NO+4NC, DC-Bet., DC110;SI.3TH42440BF4;Siemens;3TH42440BF4;;;1;stk;Schaltgerät / Relais / Schütz;;;3TH4244-0BF4;Relais, Schütze;;;;;45;78;135;;;;4011209047976;;
-Siemens 3UG4618-2CR20 – Überwachungsrelais für 3Ph.-Spannung mit;SI.3UG46182CR20;Siemens;3UG46182CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4618-2CR20;Relais, Schütze;;;;;;;;;;;4011209642614;;
-Siemens 3UG4621-2AW30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46212AW30;Siemens;3UG46212AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4621-2AW30;Relais, Schütze;;;;;;;;;;;4011209642638;;
+Siemens 3UG4618-2CR20 – Überwachungsrelais für 3Ph.-Spannung mit;SI.3UG46182CR20;Siemens;3UG46182CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4618-2CR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642614;;
+Siemens 3UG4621-2AW30 – Digitales Überwachungsrelais Stromüberwa;SI.3UG46212AW30;Siemens;3UG46212AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4621-2AW30;Relais, Schütze;;;;;22,5;92;91;;;;4011209642638;;
 Siemens 5ST3737 – Stiftsammelschiene 10mm2, 2-phasig, 23x;SI.5ST3737;Siemens;5ST3737;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3737;Relais, Schütze;;;;;;;;;;;4001869313061;;
 Siemens 5ST3744 – Stiftsammelschiene 10mm2, 3-phasig, 37x;SI.5ST3744;Siemens;5ST3744;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3744;Relais, Schütze;;;;;;;;;;;4001869313122;;
 Siemens 5TE8212 – Ein-Aus-Schalter 32A 2S Klemme 6mm2;SI.5TE8212;Siemens;5TE8212;;;1;stk;Schaltgerät / Relais / Schütz;;;5TE8212;Relais, Schütze;;32A;;;;;;;;;4001869210124;;
@@ -34589,8 +34589,8 @@ Siemens 3TF6833-1QL7 – Schütz Bgr.14 3pol. AC-3 335kW, 400/380V;SI.3TF68331QL
 Siemens 3TH4244-5MB4 – Hilfsschütz 44E, 4NO+4NC, Flachsteckansc;SI.3TH42445MB4;Siemens;3TH42445MB4;;;1;stk;Schaltgerät / Relais / Schütz;;;3TH4244-5MB4;Relais, Schütze;;;;;;;;;;;4011209048089;;
 Siemens 3TH4391-0AN2 – Hilfsschütz 91E, 9NO+1NC, AC-Bet., AC220;SI.3TH43910AN2;Siemens;3TH43910AN2;;;1;stk;Schaltgerät / Relais / Schütz;;;3TH4391-0AN2;Relais, Schütze;;;;;55;78;102;;;;4011209109605;;
 Siemens 3TK2810-1BA42 – Sicherheitsschaltgerät sicherheitsgerich;SI.3TK28101BA42;Siemens;3TK28101BA42;;;1;stk;Schaltgerät / Relais / Schütz;;;3TK2810-1BA42;Relais, Schütze;;;;;;;;;;;4011209860346;;
-Siemens 3UG4501-2AW30 – Analoges Überwachungsrelais, Widerstands;SI.3UG45012AW30;Siemens;3UG45012AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4501-2AW30;Relais, Schütze;;;;;;;;;;;4011209665323;;
-Siemens 3UG4511-1BN20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45111BN20;Siemens;3UG45111BN20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-1BN20;Relais, Schütze;;;;;;;;;;;4011209642218;;
+Siemens 3UG4501-2AW30 – Analoges Überwachungsrelais, Widerstands;SI.3UG45012AW30;Siemens;3UG45012AW30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4501-2AW30;Relais, Schütze;;;;;22,5;92;91;;;;4011209665323;;
+Siemens 3UG4511-1BN20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45111BN20;Siemens;3UG45111BN20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-1BN20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642218;;
 Siemens 5SH3538 – Anschlussmodul 3-phasig mit Abdeckung F;SI.5SH3538;Siemens;5SH3538;;;1;stk;Schaltgerät / Relais / Schütz;;;5SH3538;Relais, Schütze;;;;;;;;;;;4001869392387;;
 Siemens 5ST3010-2 – Hilfsschalter mit Prüftaste 1S+1Ö für LS;SI.5ST30102;Siemens;5ST30102;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3010-2;Relais, Schütze;;;;;;;;;;;4001869395616;;
 Siemens 5ST3651 – Stiftsammelschiene 16mm2, 4-phasig, 2x (;SI.5ST3651;Siemens;5ST3651;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3651;Relais, Schütze;;;;;;;;;;;4001869318608;;
@@ -34814,7 +34814,7 @@ Siemens 3SE5132-0CJ82 – Positionsschalter, Kunststoffgeh. 40mm,;SI.3SE51320CJ8
 Siemens 3TF6944-0CM7 – Schütz Bgr.14, 3pol., AC-3, 450kW, 400/3;SI.3TF69440CM7;Siemens;3TF69440CM7;;;1;stk;Schaltgerät / Relais / Schütz;;;3TF6944-0CM7;Relais, Schütze;;;;;;;;;;;4011209044517;;450 kW
 Siemens 3UF7150-1AA00-0 – Entkoppelmodul, zum Vorschalten vor das;SI.3UF71501AA000;Siemens;3UF71501AA000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7150-1AA00-0;Relais, Schütze;;;;;;;;;;;4011209674240;;
 Siemens 3LD2254-0TK51 – SENTRON, Lasttrennschalter 3LD, Hauptsch;SI.3LD22540TK51;Siemens;3LD22540TK51;;;1;stk;Schaltgerät / Relais / Schütz;;;3LD2254-0TK51;Relais, Schütze;;;;;;;;;;;4011209403239;;
-Siemens 3UG4615-2CR20 – Digitales Überwachungsrelais für dreipha;SI.3UG46152CR20;Siemens;3UG46152CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4615-2CR20;Relais, Schütze;;;;;;;;;;;4011209642584;;
+Siemens 3UG4615-2CR20 – Digitales Überwachungsrelais für dreipha;SI.3UG46152CR20;Siemens;3UG46152CR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4615-2CR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642584;;
 Siemens 3RV2917-6A – Endabdeckung für 3Ph.-Sammelschiene 3RV2;SI.3RV29176A;Siemens;3RV29176A;;;1;stk;Schaltgerät / Relais / Schütz;;;3RV2917-6A;Relais, Schütze;;;;;;;;;;;4011209718982;;
 Siemens 3RA2110-1JD16-1BB4 – Verbraucherabzweig, Direktstarter, S00,;SI.3RA21101JD161BB4;Siemens;3RA21101JD161BB4;;;1;stk;Schaltgerät / Relais / Schütz;;;3RA2110-1JD16-1BB4;Relais, Schütze;;;;;;;;;;;4011209796744;;
 Siemens 3RA2120-4ED27-0BB4 – Verbraucherabzweig, Direktstarter, S0, 2;SI.3RA21204ED270BB4;Siemens;3RA21204ED270BB4;;;1;stk;Schaltgerät / Relais / Schütz;;;3RA2120-4ED27-0BB4;Relais, Schütze;;;;;;;;;;;4011209860834;;
@@ -34825,7 +34825,7 @@ Siemens 3RT1054-6AU36 – Schütz,AC-3e,115A/55kW/400V,3-polig,AC/D;SI.3RT10546A
 Siemens 3RA6911-1A – Hilfsschalter, 2S, Anschluss Steuerstrom;SI.3RA69111A;Siemens;3RA69111A;;;1;stk;Schaltgerät / Relais / Schütz;;;3RA6911-1A;Relais, Schütze;;;;;;;;;;;4011209684263;;
 Siemens BVP:261487 – BD2A-3-400-SB-1 STANDARDLAENGE 1,25M 400;SI.BVP:261487;Siemens;BVP:261487;;;1;stk;Schaltgerät / Relais / Schütz;;;BVP:261487;Relais, Schütze;;;;;;;;;;;4019169785853;;
 Siemens 8US1922-2EA00 – Restfeldträger 32mm für Sammelschienensy;SI.8US19222EA00;Siemens;8US19222EA00;;;1;stk;Schaltgerät / Relais / Schütz;;;8US1922-2EA00;Relais, Schütze;;;;;;;;;;;4011209900516;;
-Siemens 3UG4651-1AA30 – Digitales Überwachungsrelais Drehzahlübe;SI.3UG46511AA30;Siemens;3UG46511AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4651-1AA30;Relais, Schütze;;;;;;;;;;;4011209667440;;
+Siemens 3UG4651-1AA30 – Digitales Überwachungsrelais Drehzahlübe;SI.3UG46511AA30;Siemens;3UG46511AA30;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4651-1AA30;Relais, Schütze;;;;;22,5;92;91;;;;4011209667440;;
 Siemens 3SE5132-0LB01 – Positionsschalter, Kunststoffgeh. 40mm,;SI.3SE51320LB01;Siemens;3SE51320LB01;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5132-0LB01;Relais, Schütze;;;;;40;85.7;37.3;;;;4011209874077;;
 Siemens 3NY1211 – Zubehör für Schalter 3NP5360 Bausatz für;SI.3NY1211;Siemens;3NY1211;;;1;stk;Schaltgerät / Relais / Schütz;;;3NY1211;Relais, Schütze;;;;;;;;;;;4011209006348;;
 Siemens 5TT5041-0 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50410;Siemens;5TT50410;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5041-0;Relais, Schütze;;;;;54;90;71;;;;4001869435206;;
@@ -34917,22 +34917,22 @@ Siemens 3SE5312-1SD11 – Sicherheitspositionsschalter Zuhaltekr.;SI.3SE53121SD1
 Siemens 3TH4364-0BF4 – Hilfsschütz 64E, 6NO+4NC, DC-Bet., DC110;SI.3TH43640BF4;Siemens;3TH43640BF4;;;1;stk;Schaltgerät / Relais / Schütz;;;3TH4364-0BF4;Relais, Schütze;;;;;55;78;135;;;;4011209049468;;
 Siemens 3TK2810-0BA02 – Sicherheitsschaltgerät sicherheitsgerich;SI.3TK28100BA02;Siemens;3TK28100BA02;;;1;stk;Schaltgerät / Relais / Schütz;;;3TK2810-0BA02;Relais, Schütze;;;;;;;;;;;4011209717398;;
 Siemens 3UF7000-1AU00-0 – Grundgerät 1 SIMOCODE pro C, PROFIBUS-DP;SI.3UF70001AU000;Siemens;3UF70001AU000;;;1;stk;Schaltgerät / Relais / Schütz;;;3UF7000-1AU00-0;Relais, Schütze;;;;;;;;;;;4011209593824;;
-Siemens 3UG4513-2BR20 – Analoges Überwachungsrelais, Phasenausfa;SI.3UG45132BR20;Siemens;3UG45132BR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4513-2BR20;Relais, Schütze;;;;;;;;;;;4011209642560;;
-Siemens 3UG4614-2BR20 – Digitales Überwachungsrelais Asymmetrie;SI.3UG46142BR20;Siemens;3UG46142BR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4614-2BR20;Relais, Schütze;;;;;;;;;;;4011209642577;;
+Siemens 3UG4513-2BR20 – Analoges Überwachungsrelais, Phasenausfa;SI.3UG45132BR20;Siemens;3UG45132BR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4513-2BR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642560;;
+Siemens 3UG4614-2BR20 – Digitales Überwachungsrelais Asymmetrie;SI.3UG46142BR20;Siemens;3UG46142BR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4614-2BR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642577;;
 Siemens 5TT4122-2 – Fernschalter mit 2 Schließern, mit zentr;SI.5TT41222;Siemens;5TT41222;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT4122-2;Relais, Schütze;;;;;18;90;70;;;;4001869402505;;
 Siemens 8UC7424-3BB44 – Türantrieb 8UC7 Handhabe rot/blaugrün Ba;SI.8UC74243BB44;Siemens;8UC74243BB44;;;1;stk;Schaltgerät / Relais / Schütz;;;8UC7424-3BB44;Relais, Schütze;;;;;;;;;;;4011209681729;;
 Siemens 5TT5052-0 – INSTA-Schütz mit 2 Schließern, und 2Ö Ko;SI.5TT50520;Siemens;5TT50520;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5052-0;Relais, Schütze;;;;;54;90;71;;;;4001869435305;;
 Siemens 5TT5051-0 – INSTA-Schütz mit 3 Schließern und 1Ö Kon;SI.5TT50510;Siemens;5TT50510;;;1;stk;Schaltgerät / Relais / Schütz;;;5TT5051-0;Relais, Schütze;;;;;54;90;71;;;;4001869435282;;
 Siemens 5ST2604 – Sammelschiene, 63A 3-polig Teilungseinhe;SI.5ST2604;Siemens;5ST2604;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST2604;Relais, Schütze;;63A;;;;;;;;;4001869422381;;
 Siemens 3SE5242-0LE10 – Positionsschalter, Kunststoffgeh., EN500;SI.3SE52420LE10;Siemens;3SE52420LE10;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5242-0LE10;Relais, Schütze;;;;;40;78;37.3;;;;4011209695139;;
-Siemens 3SK1111-1AB30 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11111AB30;Siemens;3SK11111AB30;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1111-1AB30;Relais, Schütze;;;;;;;;;;;4011209913509;;
-Siemens 3SK1111-1AW20 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11111AW20;Siemens;3SK11111AW20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1111-1AW20;Relais, Schütze;;;;;;;;;;;4011209913516;;
-Siemens 3SK1112-1BB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11121BB40;Siemens;3SK11121BB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1112-1BB40;Relais, Schütze;;;;;;;;;;;4011209913547;;
-Siemens 3SK1121-1AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11211AB40;Siemens;3SK11211AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-1AB40;Relais, Schütze;;;;;;;;;;;4011209913585;;
-Siemens 3SK1121-1CB41 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11211CB41;Siemens;3SK11211CB41;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-1CB41;Relais, Schütze;;;;;;;;;;;4011209913592;;
-Siemens 3SK1121-1CB42 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11211CB42;Siemens;3SK11211CB42;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-1CB42;Relais, Schütze;;;;;;;;;;;4011209913608;;
-Siemens 3SK1122-1AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11221AB40;Siemens;3SK11221AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-1AB40;Relais, Schütze;;;;;;;;;;;4011209913660;;
-Siemens 3SK1213-1AB40 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12131AB40;Siemens;3SK12131AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-1AB40;Relais, Schütze;;;;;;;;;;;4011209913806;;
+Siemens 3SK1111-1AB30 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11111AB30;Siemens;3SK11111AB30;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1111-1AB30;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913509;;
+Siemens 3SK1111-1AW20 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11111AW20;Siemens;3SK11111AW20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1111-1AW20;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913516;;
+Siemens 3SK1112-1BB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11121BB40;Siemens;3SK11121BB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1112-1BB40;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913547;;
+Siemens 3SK1121-1AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11211AB40;Siemens;3SK11211AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-1AB40;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913585;;
+Siemens 3SK1121-1CB41 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11211CB41;Siemens;3SK11211CB41;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-1CB41;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913592;;
+Siemens 3SK1121-1CB42 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11211CB42;Siemens;3SK11211CB42;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-1CB42;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913608;;
+Siemens 3SK1122-1AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11221AB40;Siemens;3SK11221AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-1AB40;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913660;;
+Siemens 3SK1213-1AB40 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12131AB40;Siemens;3SK12131AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-1AB40;Relais, Schütze;;;;;90;100;121,6;;;;4011209913806;;
 Siemens 3SK1211-1BB40 – SIRIUS Sicherheitsschaltgerät Ausgangser;SI.3SK12111BB40;Siemens;3SK12111BB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1211-1BB40;Relais, Schütze;;;;;;;;;;;4011209913752;;
 Siemens 3RA2415-8XF31-1BB4 – Stern-Dreieck-Kombination AC3, 5,5kW/400;SI.3RA24158XF311BB4;Siemens;3RA24158XF311BB4;;;1;stk;Schaltgerät / Relais / Schütz;;;3RA2415-8XF31-1BB4;Relais, Schütze;;;;;;;;;;;4011209838123;;5,5 kW
 Siemens 3RA2110-0KA15-1BB4 – Verbraucherabzweig, Direktstarter, S00,;SI.3RA21100KA151BB4;Siemens;3RA21100KA151BB4;;;1;stk;Schaltgerät / Relais / Schütz;;;3RA2110-0KA15-1BB4;Relais, Schütze;;;;;;;;;;;4011209793750;;
@@ -35013,33 +35013,33 @@ Siemens 3RH2140-1AH00 – Hilfsschütz, 4S, AC 48V, 50/60Hz, S00, S;SI.3RH21401A
 Siemens 3RH2921-1DA02 – Hilfsschalter seitlich, 2Ö, stromb.:1Ö,;SI.3RH29211DA02;Siemens;3RH29211DA02;;;1;stk;Schaltgerät / Relais / Schütz;;;3RH2921-1DA02;Relais, Schütze;;;;;;;;;;;4011209790278;;
 Siemens 3NJ4913-1AA01 – Zubehör für 3-polig schaltbare Leisten G;SI.3NJ49131AA01;Siemens;3NJ49131AA01;;;1;stk;Schaltgerät / Relais / Schütz;;;3NJ4913-1AA01;Relais, Schütze;;;;;;;;;;;4011209519534;;
 Siemens 3RF2950-0GA13 – Lastüberw. Strombereich 50A 110-230V/24V;SI.3RF29500GA13;Siemens;3RF29500GA13;;;1;stk;Schaltgerät / Relais / Schütz;;;3RF2950-0GA13;Relais, Schütze;230V;50A;;;;;;;;;4011209581081;;
-Siemens 3SK1111-2AB30 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11112AB30;Siemens;3SK11112AB30;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1111-2AB30;Relais, Schütze;;;;;;;;;;;4011209913523;;
-Siemens 3SK1111-2AW20 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11112AW20;Siemens;3SK11112AW20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1111-2AW20;Relais, Schütze;;;;;;;;;;;4011209913530;;
-Siemens 3SK1112-2BB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11122BB40;Siemens;3SK11122BB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1112-2BB40;Relais, Schütze;;;;;;;;;;;4011209913554;;
-Siemens 3SK1120-1AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11201AB40;Siemens;3SK11201AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1120-1AB40;Relais, Schütze;;;;;;;;;;;4011209913561;;
-Siemens 3SK1120-2AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11202AB40;Siemens;3SK11202AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1120-2AB40;Relais, Schütze;;;;;;;;;;;4011209913578;;
-Siemens 3SK1121-1CB44 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11211CB44;Siemens;3SK11211CB44;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-1CB44;Relais, Schütze;;;;;;;;;;;4011209913615;;
-Siemens 3SK1121-2AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11212AB40;Siemens;3SK11212AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-2AB40;Relais, Schütze;;;;;;;;;;;4011209913622;;
-Siemens 3SK1121-2CB41 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11212CB41;Siemens;3SK11212CB41;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-2CB41;Relais, Schütze;;;;;;;;;;;4011209913639;;
-Siemens 3SK1121-2CB42 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11212CB42;Siemens;3SK11212CB42;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-2CB42;Relais, Schütze;;;;;;;;;;;4011209913646;;
-Siemens 3SK1121-2CB44 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11212CB44;Siemens;3SK11212CB44;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-2CB44;Relais, Schütze;;;;;;;;;;;4011209913653;;
-Siemens 3SK1122-1CB41 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11221CB41;Siemens;3SK11221CB41;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-1CB41;Relais, Schütze;;;;;;;;;;;4011209913677;;
-Siemens 3SK1122-1CB42 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11221CB42;Siemens;3SK11221CB42;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-1CB42;Relais, Schütze;;;;;;;;;;;4011209913684;;
-Siemens 3SK1122-1CB44 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11221CB44;Siemens;3SK11221CB44;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-1CB44;Relais, Schütze;;;;;;;;;;;4011209913691;;
-Siemens 3SK1122-2AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11222AB40;Siemens;3SK11222AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-2AB40;Relais, Schütze;;;;;;;;;;;4011209913707;;
-Siemens 3SK1122-2CB41 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11222CB41;Siemens;3SK11222CB41;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-2CB41;Relais, Schütze;;;;;;;;;;;4011209913714;;
-Siemens 3SK1122-2CB42 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11222CB42;Siemens;3SK11222CB42;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-2CB42;Relais, Schütze;;;;;;;;;;;4011209913721;;
-Siemens 3SK1122-2CB44 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11222CB44;Siemens;3SK11222CB44;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-2CB44;Relais, Schütze;;;;;;;;;;;4011209913738;;
+Siemens 3SK1111-2AB30 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11112AB30;Siemens;3SK11112AB30;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1111-2AB30;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913523;;
+Siemens 3SK1111-2AW20 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11112AW20;Siemens;3SK11112AW20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1111-2AW20;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913530;;
+Siemens 3SK1112-2BB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11122BB40;Siemens;3SK11122BB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1112-2BB40;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913554;;
+Siemens 3SK1120-1AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11201AB40;Siemens;3SK11201AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1120-1AB40;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913561;;
+Siemens 3SK1120-2AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11202AB40;Siemens;3SK11202AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1120-2AB40;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913578;;
+Siemens 3SK1121-1CB44 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11211CB44;Siemens;3SK11211CB44;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-1CB44;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913615;;
+Siemens 3SK1121-2AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11212AB40;Siemens;3SK11212AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-2AB40;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913622;;
+Siemens 3SK1121-2CB41 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11212CB41;Siemens;3SK11212CB41;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-2CB41;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913639;;
+Siemens 3SK1121-2CB42 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11212CB42;Siemens;3SK11212CB42;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-2CB42;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913646;;
+Siemens 3SK1121-2CB44 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11212CB44;Siemens;3SK11212CB44;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1121-2CB44;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913653;;
+Siemens 3SK1122-1CB41 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11221CB41;Siemens;3SK11221CB41;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-1CB41;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913677;;
+Siemens 3SK1122-1CB42 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11221CB42;Siemens;3SK11221CB42;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-1CB42;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913684;;
+Siemens 3SK1122-1CB44 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11221CB44;Siemens;3SK11221CB44;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-1CB44;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913691;;
+Siemens 3SK1122-2AB40 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11222AB40;Siemens;3SK11222AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-2AB40;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913707;;
+Siemens 3SK1122-2CB41 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11222CB41;Siemens;3SK11222CB41;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-2CB41;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913714;;
+Siemens 3SK1122-2CB42 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11222CB42;Siemens;3SK11222CB42;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-2CB42;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913721;;
+Siemens 3SK1122-2CB44 – SIRIUS Sicherheitsschaltgerät Grundgerät;SI.3SK11222CB44;Siemens;3SK11222CB44;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1122-2CB44;Relais, Schütze;;;;;22,5;100;121,6;;;;4011209913738;;
 Siemens 3SK1211-1BB00 – SIRIUS Sicherheitsschaltgerät Ausgangser;SI.3SK12111BB00;Siemens;3SK12111BB00;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1211-1BB00;Relais, Schütze;;;;;;;;;;;4011209913745;;
 Siemens 3SK1211-1BW20 – SIRIUS Sicherheitsschaltgerät Ausgangser;SI.3SK12111BW20;Siemens;3SK12111BW20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1211-1BW20;Relais, Schütze;;;;;;;;;;;4011209913769;;
 Siemens 3SK1211-2BB00 – SIRIUS Sicherheitsschaltgerät Ausgangser;SI.3SK12112BB00;Siemens;3SK12112BB00;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1211-2BB00;Relais, Schütze;;;;;;;;;;;4011209913776;;
 Siemens 3SK1211-2BB40 – SIRIUS Sicherheitsschaltgerät Ausgangser;SI.3SK12112BB40;Siemens;3SK12112BB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1211-2BB40;Relais, Schütze;;;;;;;;;;;4011209913783;;
 Siemens 3SK1211-2BW20 – SIRIUS Sicherheitsschaltgerät Ausgangser;SI.3SK12112BW20;Siemens;3SK12112BW20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1211-2BW20;Relais, Schütze;;;;;;;;;;;4011209913790;;
-Siemens 3SK1213-1AJ20 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12131AJ20;Siemens;3SK12131AJ20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-1AJ20;Relais, Schütze;;;;;;;;;;;4011209913813;;
-Siemens 3SK1213-1AL20 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12131AL20;Siemens;3SK12131AL20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-1AL20;Relais, Schütze;;;;;;;;;;;4011209913820;;
-Siemens 3SK1213-2AB40 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12132AB40;Siemens;3SK12132AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-2AB40;Relais, Schütze;;;;;;;;;;;4011209913837;;
-Siemens 3SK1213-2AJ20 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12132AJ20;Siemens;3SK12132AJ20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-2AJ20;Relais, Schütze;;;;;;;;;;;4011209913844;;
-Siemens 3SK1213-2AL20 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12132AL20;Siemens;3SK12132AL20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-2AL20;Relais, Schütze;;;;;;;;;;;4011209913851;;
+Siemens 3SK1213-1AJ20 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12131AJ20;Siemens;3SK12131AJ20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-1AJ20;Relais, Schütze;;;;;90;100;121,6;;;;4011209913813;;
+Siemens 3SK1213-1AL20 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12131AL20;Siemens;3SK12131AL20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-1AL20;Relais, Schütze;;;;;90;100;121,6;;;;4011209913820;;
+Siemens 3SK1213-2AB40 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12132AB40;Siemens;3SK12132AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-2AB40;Relais, Schütze;;;;;90;100;121,6;;;;4011209913837;;
+Siemens 3SK1213-2AJ20 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12132AJ20;Siemens;3SK12132AJ20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-2AJ20;Relais, Schütze;;;;;90;100;121,6;;;;4011209913844;;
+Siemens 3SK1213-2AL20 – Sicherheitsschaltgerät Ausgangserweiteru;SI.3SK12132AL20;Siemens;3SK12132AL20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1213-2AL20;Relais, Schütze;;;;;90;100;121,6;;;;4011209913851;;
 Siemens 3SK1220-1AB40 – SIRIUS Sicherheitsschaltgerät advanced-E;SI.3SK12201AB40;Siemens;3SK12201AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1220-1AB40;Relais, Schütze;;;;;;;;;;;4011209913868;;
 Siemens 3SK1220-2AB40 – SIRIUS Sicherheitsschaltgerät advanced-E;SI.3SK12202AB40;Siemens;3SK12202AB40;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1220-2AB40;Relais, Schütze;;;;;;;;;;;4011209913875;;
 Siemens 3SK1230-1AW20 – Sicherheitsschaltgerät Stromvers. für 3S;SI.3SK12301AW20;Siemens;3SK12301AW20;;;1;stk;Schaltgerät / Relais / Schütz;;;3SK1230-1AW20;Relais, Schütze;;;;;;;;;;;4011209913882;;
@@ -35107,8 +35107,8 @@ Siemens 3SE5212-0CF10 – Positionsschalter, Metallg. EN50047, 31m;SI.3SE52120CF
 Siemens 3SE5232-0BK50 – Positionsschalter, Kunststoffgeh., EN500;SI.3SE52320BK50;Siemens;3SE52320BK50;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5232-0BK50;Relais, Schütze;;;;;31;68;30;;;;4011209694071;;
 Siemens 3SE5312-3SB13 – Sicherheitspositionsschalter Zuhaltekr.;SI.3SE53123SB13;Siemens;3SE53123SB13;;;1;stk;Schaltgerät / Relais / Schütz;;;3SE5312-3SB13;Relais, Schütze;;;;;;;;;;;4011209683174;;
 Siemens 3TH4280-0BM4 – Hilfsschütz 80E, 8NO, DC-Bet., DC220V;SI.3TH42800BM4;Siemens;3TH42800BM4;;;1;stk;Schaltgerät / Relais / Schütz;;;3TH4280-0BM4;Relais, Schütze;;;;;45;78;135;;;;4011209048850;;
-Siemens 3UG4511-2BP20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45112BP20;Siemens;3UG45112BP20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-2BP20;Relais, Schütze;;;;;;;;;;;4011209642522;;
-Siemens 3UG4512-2AR20 – Überwachungsrelais, analog, Phasenausfal;SI.3UG45122AR20;Siemens;3UG45122AR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4512-2AR20;Relais, Schütze;;;;;;;;;;;4011209642546;;
+Siemens 3UG4511-2BP20 – Überwachungsrelais, analog, Phasenfolgeü;SI.3UG45112BP20;Siemens;3UG45112BP20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4511-2BP20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642522;;
+Siemens 3UG4512-2AR20 – Überwachungsrelais, analog, Phasenausfal;SI.3UG45122AR20;Siemens;3UG45122AR20;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4512-2AR20;Relais, Schütze;;;;;22,5;92;91;;;;4011209642546;;
 Siemens 3ZY1212-2BA00 – Geräteverbinder Typ 1, 7-polig, 22,5 mm,;SI.3ZY12122BA00;Siemens;3ZY12122BA00;;;1;stk;Schaltgerät / Relais / Schütz;;;3ZY1212-2BA00;Relais, Schütze;;;;;;;;;;;4011209913417;;
 Siemens 3ZY1212-2DA00 – Geräteabschlussverbinder Typ 1, 7-polig,;SI.3ZY12122DA00;Siemens;3ZY12122DA00;;;1;stk;Schaltgerät / Relais / Schütz;;;3ZY1212-2DA00;Relais, Schütze;;;;;;;;;;;4011209913424;;
 Siemens 5ST3013-2 – Hilfsschalter mit Prüftaste 1S+1Ö für LS;SI.5ST30132;Siemens;5ST30132;;;1;stk;Schaltgerät / Relais / Schütz;;;5ST3013-2;Relais, Schütze;;;;;;;;;;;4001869395647;;
@@ -35375,7 +35375,7 @@ Siemens 3RK1308-0CA00-0CP0 – Fehlersicherer Direktstarter ET 200SP, b;SI.3RK13
 Siemens 3LD5000-0TK11 – SENTRON, Lasttrennschalter 3LD5 UL, Haup;SI.3LD50000TK11;Siemens;3LD50000TK11;;;1;stk;Schaltgerät / Relais / Schütz;;;3LD5000-0TK11;Relais, Schütze;;;;;;;;;;;4001869575384;;
 Siemens FDB227-W – Sockel tief (Wandmontage), weiss;SI.S54364B4A1;Siemens;S54364B4A1;;;1;stk;Schaltgerät / Relais / Schütz;;;FDB227-W;Relais, Schütze;;;;;;;;;;;4047625015763;;
 Siemens 3RS2800-2BA40 – Temperaturrelais, universell, Display, I;SI.3RS28002BA40;Siemens;3RS28002BA40;;;1;stk;Schaltgerät / Relais / Schütz;;;3RS2800-2BA40;Relais, Schütze;;;;;;;;;;;4047621058849;;
-Siemens 3UG4582-1AW31 – Analog einstellbares Isolationsüberwachu;SI.3UG45821AW31;Siemens;3UG45821AW31;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4582-1AW31;Relais, Schütze;;;;;;;;;;;4047621080451;;
+Siemens 3UG4582-1AW31 – Analog einstellbares Isolationsüberwachu;SI.3UG45821AW31;Siemens;3UG45821AW31;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4582-1AW31;Relais, Schütze;;;;;22,5;92;91;;;;4047621080451;;
 Siemens 7KG9501-0AA01-2AA1 – SICAM Q100, multifunktionaler Netzqualit;SI.7KG95010AA012AA1;Siemens;7KG95010AA012AA1;;;1;stk;Schaltgerät / Relais / Schütz;;;7KG9501-0AA01-2AA1;Relais, Schütze;;;;;;;;;;;4025515637912;;
 Siemens 3RQ1000-1LW00 – Zwangsgeführtes Koppelrelais, 4S+1Ö, AC/;SI.3RQ10001LW00;Siemens;3RQ10001LW00;;;1;stk;Schaltgerät / Relais / Schütz;;;3RQ1000-1LW00;Relais, Schütze;;;;;;;;;;;4047621055473;;
 Siemens 3LD5810-0TL11 – SENTRON, Lasttrennschalter 3LD5 UL, Haup;SI.3LD58100TL11;Siemens;3LD58100TL11;;;1;stk;Schaltgerät / Relais / Schütz;;;3LD5810-0TL11;Relais, Schütze;;;;;;;;;;;4001869575681;;
@@ -36030,8 +36030,8 @@ Siemens 3RT2446-1NB30 – Schütz, AC-1, 140 A/690 V/40 C, 3-polig;SI.3RT24461NB
 Siemens 3RT2927-2PR01 – Pneumatischer Zeitrelaisblock rückfallve;SI.3RT29272PR01;Siemens;3RT29272PR01;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2927-2PR01;Relais, Schütze;;;;;;;;;;;4047621078458;;
 Siemens 3VA9137-0FK21 – Türkupplungsdrehantrieb Standard IEC IP6;SI.3VA91370FK21;Siemens;3VA91370FK21;;;1;stk;Schaltgerät / Relais / Schütz;;;3VA9137-0FK21;Relais, Schütze;;;;;;;;;;;4042949014645;;
 Siemens LZS:PT2D5T30 – Steckrelais Komplettgerät AC230V, 2W, LE;SI.LZS:PT2D5T30;Siemens;LZS:PT2D5T30;;;1;stk;Schaltgerät / Relais / Schütz;;;LZS:PT2D5T30;Relais, Schütze;;;;;;;;;;;4011209777781;;
-Siemens 3UG4583-1CW31 – Analog einstellbares Isolationsüberwachu;SI.3UG45831CW31;Siemens;3UG45831CW31;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4583-1CW31;Relais, Schütze;;;;;;;;;;;4047621080475;;
-Siemens 3UG4581-1AW31 – Analog einstellbares Isolationsüberwachu;SI.3UG45811AW31;Siemens;3UG45811AW31;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4581-1AW31;Relais, Schütze;;;;;;;;;;;4047621080437;;
+Siemens 3UG4583-1CW31 – Analog einstellbares Isolationsüberwachu;SI.3UG45831CW31;Siemens;3UG45831CW31;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4583-1CW31;Relais, Schütze;;;;;22,5;92;91;;;;4047621080475;;
+Siemens 3UG4581-1AW31 – Analog einstellbares Isolationsüberwachu;SI.3UG45811AW31;Siemens;3UG45811AW31;;;1;stk;Schaltgerät / Relais / Schütz;;;3UG4581-1AW31;Relais, Schütze;;;;;22,5;92;91;;;;4047621080437;;
 Siemens 3RT2025-2DB44-3MA0 – Schütz, AC-3e, 17 A/7,5 kW/400V, 3-polig;SI.3RT20252DB443MA0;Siemens;3RT20252DB443MA0;;;1;stk;Schaltgerät / Relais / Schütz;;;3RT2025-2DB44-3MA0;Relais, Schütze;400V;17 A;;;45;102;97;;;;4011209914162;;7,5 kW
 Siemens 3KD0433-2LG20-3 – Lasttrennschalter 80A, Baugr. 02, 3-poli;SI.3KD04332LG203;Siemens;3KD04332LG203;;;1;stk;Schaltgerät / Relais / Schütz;;;3KD0433-2LG20-3;Relais, Schütze;;80A;;;;;;;;;4001869586571;;
 Siemens 3LD5620-0TK11 – SENTRON, Lasttrennschalter 3LD5 UL, Haup;SI.3LD56200TK11;Siemens;3LD56200TK11;;;1;stk;Schaltgerät / Relais / Schütz;;;3LD5620-0TK11;Relais, Schütze;;;;;;;;;;;4001869575742;;

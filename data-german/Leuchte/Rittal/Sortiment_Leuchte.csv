@@ -1,19 +1,19 @@
 Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
-Rittal SZ 2500.104 – Systemleuchte LED 400, 100-230 V, L: 262;RT.2500.104;Rittal;2500.104;;;1;stk;Schaltschrankleuchte;;;SZ 2500.104;Leuchte;230 V;;;;;;;;;;4028177920538;;
-Rittal SZ 2500.110 – Systemleuchte LED 600, 100-230 V, L: 337;RT.2500.110;Rittal;2500.110;;;1;stk;Schaltschrankleuchte;;;SZ 2500.110;Leuchte;230 V;;;;;;;;;;4028177806948;;
-Rittal SZ 2500.114 – Systemleuchte LED 600, 100-230 V, L: 337;RT.2500.114;Rittal;2500.114;;;1;stk;Schaltschrankleuchte;;;SZ 2500.114;Leuchte;230 V;;;;;;;;;;4028177920545;;
-Rittal SZ 2500.210 – Systemleuchte LED 900, 100-230 V, L: 437;RT.2500.210;Rittal;2500.210;;;1;stk;Schaltschrankleuchte;;;SZ 2500.210;Leuchte;230 V;;;;;;;;;;4028177806962;;
-Rittal SZ 2500.211 – Systemleuchte LED 900, 100-230 V, L: 437;RT.2500.211;Rittal;2500.211;;;1;stk;Schaltschrankleuchte;;;SZ 2500.211;Leuchte;230 V;;;;;;;;;;4028177811355;;
-Rittal SZ 2500.212 – Systemleuchte LED 900, 100-230 V, L: 437;RT.2500.212;Rittal;2500.212;;;1;stk;Schaltschrankleuchte;;;SZ 2500.212;Leuchte;230 V;;;;;;;;;;4028177811348;;
-Rittal SZ 2500.213 – Systemleuchte LED 900, 100-230 V, L: 437;RT.2500.213;Rittal;2500.213;;;1;stk;Schaltschrankleuchte;;;SZ 2500.213;Leuchte;230 V;;;;;;;;;;4028177811331;;
-Rittal SZ 2500.214 – Systemleuchte LED 900, 100-125 V, L: 437;RT.2500.214;Rittal;2500.214;;;1;stk;Schaltschrankleuchte;;;SZ 2500.214;Leuchte;125 V;;;;;;;;;;4028177811324;;
-Rittal SZ 2500.220 – Systemleuchte LED 900, 24 V DC, L: 437 m;RT.2500.220;Rittal;2500.220;;;1;stk;Schaltschrankleuchte;;;SZ 2500.220;Leuchte;24 V DC;;;;;;;;;;4028177806979;;
-Rittal SZ 2500.311 – Systemleuchte LED 1200, 100-230 V, L: 43;RT.2500.311;Rittal;2500.311;;;1;stk;Schaltschrankleuchte;;;SZ 2500.311;Leuchte;230 V;;;;;;;;;;4028177811317;;
-Rittal SZ 2500.312 – Systemleuchte LED 1200, 100-230 V, L: 43;RT.2500.312;Rittal;2500.312;;;1;stk;Schaltschrankleuchte;;;SZ 2500.312;Leuchte;230 V;;;;;;;;;;4028177811300;;
-Rittal SZ 2500.313 – Systemleuchte LED 1200, 100-230 V, L: 43;RT.2500.313;Rittal;2500.313;;;1;stk;Schaltschrankleuchte;;;SZ 2500.313;Leuchte;230 V;;;;;;;;;;4028177811294;;
-Rittal SZ 2500.314 – Systemleuchte LED 1200, 100-125 V, L: 43;RT.2500.314;Rittal;2500.314;;;1;stk;Schaltschrankleuchte;;;SZ 2500.314;Leuchte;125 V;;;;;;;;;;4028177811287;;
-Rittal SZ 2500.320 – Systemleuchte LED 1200, 24 V DC, L: 437;RT.2500.320;Rittal;2500.320;;;1;stk;Schaltschrankleuchte;;;SZ 2500.320;Leuchte;24 V DC;;;;;;;;;;4028177918818;;
+Rittal SZ 2500.104 – Systemleuchte LED 400, 100-230 V, L: 262;RT.2500.104;Rittal;2500.104;;;1;stk;Schaltschrankleuchte;;;SZ 2500.104;Leuchte;230 V;;;;262;55;23;;;;4028177920538;;
+Rittal SZ 2500.110 – Systemleuchte LED 600, 100-230 V, L: 337;RT.2500.110;Rittal;2500.110;;;1;stk;Schaltschrankleuchte;;;SZ 2500.110;Leuchte;230 V;;;;337;55;23;;;;4028177806948;;
+Rittal SZ 2500.114 – Systemleuchte LED 600, 100-230 V, L: 337;RT.2500.114;Rittal;2500.114;;;1;stk;Schaltschrankleuchte;;;SZ 2500.114;Leuchte;230 V;;;;337;55;23;;;;4028177920545;;
+Rittal SZ 2500.210 – Systemleuchte LED 900, 100-230 V, L: 437;RT.2500.210;Rittal;2500.210;;;1;stk;Schaltschrankleuchte;;;SZ 2500.210;Leuchte;230 V;;;;437;55;23;;;;4028177806962;;
+Rittal SZ 2500.211 – Systemleuchte LED 900, 100-230 V, L: 437;RT.2500.211;Rittal;2500.211;;;1;stk;Schaltschrankleuchte;;;SZ 2500.211;Leuchte;230 V;;;;437;55;23;;;;4028177811355;;
+Rittal SZ 2500.212 – Systemleuchte LED 900, 100-230 V, L: 437;RT.2500.212;Rittal;2500.212;;;1;stk;Schaltschrankleuchte;;;SZ 2500.212;Leuchte;230 V;;;;437;55;23;;;;4028177811348;;
+Rittal SZ 2500.213 – Systemleuchte LED 900, 100-230 V, L: 437;RT.2500.213;Rittal;2500.213;;;1;stk;Schaltschrankleuchte;;;SZ 2500.213;Leuchte;230 V;;;;437;55;23;;;;4028177811331;;
+Rittal SZ 2500.214 – Systemleuchte LED 900, 100-125 V, L: 437;RT.2500.214;Rittal;2500.214;;;1;stk;Schaltschrankleuchte;;;SZ 2500.214;Leuchte;125 V;;;;437;55;23;;;;4028177811324;;
+Rittal SZ 2500.220 – Systemleuchte LED 900, 24 V DC, L: 437 m;RT.2500.220;Rittal;2500.220;;;1;stk;Schaltschrankleuchte;;;SZ 2500.220;Leuchte;24 V DC;;;;437;55;23;;;;4028177806979;;
+Rittal SZ 2500.311 – Systemleuchte LED 1200, 100-230 V, L: 43;RT.2500.311;Rittal;2500.311;;;1;stk;Schaltschrankleuchte;;;SZ 2500.311;Leuchte;230 V;;;;43;55;23;;;;4028177811317;;
+Rittal SZ 2500.312 – Systemleuchte LED 1200, 100-230 V, L: 43;RT.2500.312;Rittal;2500.312;;;1;stk;Schaltschrankleuchte;;;SZ 2500.312;Leuchte;230 V;;;;43;55;23;;;;4028177811300;;
+Rittal SZ 2500.313 – Systemleuchte LED 1200, 100-230 V, L: 43;RT.2500.313;Rittal;2500.313;;;1;stk;Schaltschrankleuchte;;;SZ 2500.313;Leuchte;230 V;;;;43;55;23;;;;4028177811294;;
+Rittal SZ 2500.314 – Systemleuchte LED 1200, 100-125 V, L: 43;RT.2500.314;Rittal;2500.314;;;1;stk;Schaltschrankleuchte;;;SZ 2500.314;Leuchte;125 V;;;;43;55;23;;;;4028177811287;;
+Rittal SZ 2500.320 – Systemleuchte LED 1200, 24 V DC, L: 437;RT.2500.320;Rittal;2500.320;;;1;stk;Schaltschrankleuchte;;;SZ 2500.320;Leuchte;24 V DC;;;;437;55;23;;;;4028177918818;;
 Rittal SZ 2500.460 – Türpositionsschalter mit Anschlussleitun;RT.2500.460;Rittal;2500.460;;;1;stk;Schaltschrankleuchte;;;SZ 2500.460;Leuchte;230V;;;;;;;;;;4028177809178;;
 Rittal SZ 2500.490 – SZ Befestigungssatz Magnet, Systemleucht;RT.2500.490;Rittal;2500.490;;;1;stk;Schaltschrankleuchte;;;SZ 2500.490;Leuchte;;;;;;;;;;;4028177918986;;
 Rittal SZ 2500.710 – SZ Steckdosenbox für Systemleuchte LED,;RT.2500.710;Rittal;2500.710;;;1;stk;Schaltschrankleuchte;;;SZ 2500.710;Leuchte;;;;;;;;;;;4028177956896;;

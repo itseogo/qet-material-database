@@ -7163,8 +7163,6 @@ Rittal SZ 2500.450 – connecting cable for Durchgangsverdrahtu;RT.2500.450;Ritt
 Rittal SZ 2500.500 – connecting cable for feed, 3-poli;RT.2500.500;Rittal;2500.500;;;1;pcs;Power strip / PDU / connector;;;SZ 2500.500;Plugs;240V;;;;;;;;;;4028177811379;;
 Rittal SZ 2500.520 – connecting cable, for feed, 2-pol;RT.2500.520;Rittal;2500.520;;;1;pcs;Power strip / PDU / connector;;;SZ 2500.520;Plugs;;;;;;;;;;;4028177921207;;
 Rittal SZ 2500.530 – connecting cable for Durchgangsverdrahtu;RT.2500.530;Rittal;2500.530;;;1;pcs;Power strip / PDU / connector;;;SZ 2500.530;Plugs;240V;;;;;;;;;;4028177811362;;
-Rittal 4051.114 – Power strip AS WS 540 5-way;RT.4051.114;Rittal;4051.114;;;1;pcs;Power strip / PDU / connector;;;4051.114;Plugs;;;;;;;;;;;4028177957527;;
-Rittal AS 4051.122 – AS WS 540 Power strip US 110 V;RT.4051.122;Rittal;4051.122;;;1;pcs;Power strip / PDU / connector;;;AS 4051.122;Plugs;110 V;;;;;;;;;;4028177962644;;
 Rittal DK 7000.630 – TE Power strip 8 fach, Schuko TE St;RT.7000.630;Rittal;7000.630;;;1;pcs;Power strip / PDU / connector;;;DK 7000.630;Plugs;;;;;;;;;;;4028177438569;;
 Rittal DK 7000.688 – PDU mounting adapter, zur Fastening der;RT.7000.688;Rittal;7000.688;;;1;pcs;Power strip / PDU / connector;;;DK 7000.688;Plugs;;;;;;;;;;;4028177705814;;
 Rittal DK 7240.110 – Power strip 3 Dosen without switch 2;RT.7240.110;Rittal;7240.110;;;1;pcs;Power strip / PDU / connector;;;DK 7240.110;Plugs;;;;;;;;;;;4028177255272;;
@@ -7203,11 +7201,11 @@ Rittal DK 7856.321 – PSM busbar, 1x1-phase, 32 A, 6 St;RT.7856.321;Rittal;7856
 Rittal DK 7856.323 – PSM busbar, 1x3-phase, 32 A, 6 St;RT.7856.323;Rittal;7856.323;;;1;pcs;Power strip / PDU / connector;;;DK 7856.323;Plugs;;32 A;;;;;;;;;4028177552913;;
 Rittal DK 7859.060 – PSM Fastening kit for VX IT zur Monta;RT.7859.060;Rittal;7859.060;;;1;pcs;Power strip / PDU / connector;;;DK 7859.060;Plugs;;;;;;;;;;;4028177952744;;
 Rittal DK 7859.065 – PSM Installation kit VX IT, Zero-U-Space zur M;RT.7859.065;Rittal;7859.065;;;1;pcs;Power strip / PDU / connector;;;DK 7859.065;Plugs;;;;;;;;;;;4028177952751;;
-Rittal DK 7859.080 – PSM Zero-U-Space, length: 1695 mm, Einspe;RT.7859.080;Rittal;7859.080;;;1;pcs;Power strip / PDU / connector;;;DK 7859.080;Plugs;;16A;;;;;;;;;4028177956650;;
-Rittal DK 7859.081 – PSM Zero-U-Space, length: 1695 mm, Einspe;RT.7859.081;Rittal;7859.081;;;1;pcs;Power strip / PDU / connector;;;DK 7859.081;Plugs;;;;;;;;;;;4028177956636;;
-Rittal DK 7859.090 – PSM Zero-U-Space, length: 1695 mm, Einspe;RT.7859.090;Rittal;7859.090;;;1;pcs;Power strip / PDU / connector;;;DK 7859.090;Plugs;;32A;;;;;;;;;4028177956643;;
+Rittal DK 7859.080 – PSM Zero-U-Space, length: 1695 mm, Einspe;RT.7859.080;Rittal;7859.080;;;1;pcs;Power strip / PDU / connector;;;DK 7859.080;Plugs;;16A;;;1695;;;;;;4028177956650;;
+Rittal DK 7859.081 – PSM Zero-U-Space, length: 1695 mm, Einspe;RT.7859.081;Rittal;7859.081;;;1;pcs;Power strip / PDU / connector;;;DK 7859.081;Plugs;;;;;1695;;;;;;4028177956636;;
+Rittal DK 7859.090 – PSM Zero-U-Space, length: 1695 mm, Einspe;RT.7859.090;Rittal;7859.090;;;1;pcs;Power strip / PDU / connector;;;DK 7859.090;Plugs;;32A;;;1695;;;;;;4028177956643;;
 Rittal DK 7859.120 – PSM 6-way Kaltgerätebuchse C13, with LED;RT.7859.120;Rittal;7859.120;;;1;pcs;Power strip / PDU / connector;;;DK 7859.120;Plugs;;;;;;;;;;;4028177597990;;
-Rittal 7859.130 – Stromverteilung PSM 4fach C19" with LED without fuse;RT.7859.130;Rittal;7859.130;;;1;pcs;Power strip / PDU / connector;;;7859.130;Plugs;;;;;;;;;;;4028177598027;;
+"Rittal 7859.130 – Stromverteilung PSM 4fach C19"" with LED without fuse";RT.7859.130;Rittal;7859.130;;;1;pcs;Power strip / PDU / connector;;;7859.130;Plugs;;;;;;;;;;;4028177598027;;
 Rittal DK 7859.410 – PSM Measuring module with CAN-Bus, 8x C13 schalt;RT.7859.410;Rittal;7859.410;;;1;pcs;Power strip / PDU / connector;;;DK 7859.410;Plugs;;;;;;;;;;;4028177801844;;
 Rittal DK 7859.420 – PSM Measuring module with CAN-Bus, 4xC19 schaltb;RT.7859.420;Rittal;7859.420;;;1;pcs;Power strip / PDU / connector;;;DK 7859.420;Plugs;;;;;;;;;;;4028177801851;;
 Rittal DK 7859.430 – PSM Measuring module with CAN-Bus, 4xCEE 7/3 sch;RT.7859.430;Rittal;7859.430;;;1;pcs;Power strip / PDU / connector;;;DK 7859.430;Plugs;;;;;;;;;;;4028177801868;;

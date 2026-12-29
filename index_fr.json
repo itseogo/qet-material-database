@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T02:49:40Z",
-  "commit": "383c599",
+  "database_updated": "2026-12-29T03:08:54Z",
+  "commit": "59a19f2",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "0b9f279b9ee612417c5a777f4544c5985489220af0c3d2e114833fcd81644a5d",
+  "all_sha256": "df4b49c8641c9cd54fcf273473f3acc280b3dfa1f7749e986841e353a85b5838",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers_fr/abb.csv",
       "items": 14982,
       "updated": "2026-12-29T02:40:48Z",
-      "sha256": "c6e70c0ac137cde8ec5072996620e29f98e6e30f357bba02e74e156bb0448c28"
+      "sha256": "f854cbc0cb67cff5f828a8391c30475cba8fe6323c5338311a1723e7a3ffeef4"
     },
     {
       "id": "abl",
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_fr/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T02:32:58Z",
+      "updated": "2026-12-29T03:08:54Z",
       "sha256": "e3de7dbd8d8f0e53209994ef6696b319db57bf199bfe6cb9bf9ea667be7b4c89"
     },
     {
@@ -433,7 +433,7 @@
       "name": "Hager",
       "file": "manufacturers_fr/hager.csv",
       "items": 15534,
-      "updated": "2026-12-29T02:26:49Z",
+      "updated": "2026-12-29T03:08:54Z",
       "sha256": "3a04f08c872137a86cd50e45b49a34e986d4abc1c7e304d7a01a222486e865b9"
     },
     {
@@ -841,7 +841,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_fr/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T02:09:29Z",
+      "updated": "2026-12-29T03:08:54Z",
       "sha256": "bcf351b1ed33378d95c0d8919da4a4621990363988b02482941dd01baea32c6c"
     },
     {
@@ -896,9 +896,9 @@
       "id": "rittal",
       "name": "Rittal",
       "file": "manufacturers_fr/rittal.csv",
-      "items": 4861,
+      "items": 4612,
       "updated": "2026-12-29T02:49:40Z",
-      "sha256": "75f193d8f0a1f9f75a1dc04384396bf7261c7c27b8edef250d4cb047b09b23dc"
+      "sha256": "3495a46ceb175dc3e8b7c7397c7e833f974f970caa52463e3a72ff21a75ca2c2"
     },
     {
       "id": "ritto",
@@ -977,8 +977,8 @@
       "name": "Siemens",
       "file": "manufacturers_fr/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T02:40:48Z",
-      "sha256": "cca6ba05a991ce80571a03653cda5a2494c97701176782b5eb379b4ea35098c8"
+      "updated": "2026-12-29T03:08:54Z",
+      "sha256": "e6deea9c901df2a5f57d72bfd0bd744abedd0af91f4a80ba0a0c2ad7e9be8895"
     },
     {
       "id": "sma",
@@ -1194,7 +1194,7 @@
       "file": "manufacturers_fr/weidmueller.csv",
       "items": 11799,
       "updated": "2026-12-29T02:40:48Z",
-      "sha256": "385bd2a8647ff99845e775cf42d64ee1d2a7e25bc1eb00269fdfe3ac9f558c4e"
+      "sha256": "9b06f573437617688d181518b4fe2cd848d39adadb50f17b3defd6f02df4636e"
     },
     {
       "id": "weinzierl",
