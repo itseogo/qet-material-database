@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T04:49:30Z",
-  "commit": "86d0558",
+  "database_updated": "2026-12-29T04:51:31Z",
+  "commit": "a4f7913",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "71f394e0fe761eb6e4796acac1eaa86c5ea2acd8877017e3a6db5490133c0e20",
+  "all_sha256": "79dc2f84219b9d0f1439f2499fcd9e4af82f1c08e3b5fb2c3df97ac756c785c6",
   "manufacturers": [
     {
       "id": "abb",
@@ -841,8 +841,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T04:13:56Z",
-      "sha256": "ab121a2937fed4aa1be20a8f9aa90d33f9f373470f0ccb04b15bde60e1cc3542"
+      "updated": "2026-12-29T04:51:31Z",
+      "sha256": "8916c7c543ce733a58fb370da46f8a615a553ffe2c079334c5e78989da7770d2"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -929,7 +929,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T04:42:23Z",
+      "updated": "2026-12-29T04:51:31Z",
       "sha256": "2dc53945a274dfdc4d1ae2a5100fffab81e041486627767eabc98bccedc7c269"
     },
     {
@@ -1193,8 +1193,8 @@
       "name": "Weidmüller",
       "file": "manufacturers/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T04:49:30Z",
-      "sha256": "a879ccc64b350dda50f417c3991e1c6c5d5e08d4ab88fdf43116aaf1ca4c9689"
+      "updated": "2026-12-29T04:51:31Z",
+      "sha256": "42e6fc4749281e7b1b10e0850f1c91d917e811570598f86ba704d84d22e7aac7"
     },
     {
       "id": "weinzierl",
