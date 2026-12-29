@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T02:40:48Z",
-  "commit": "86d2f27",
+  "database_updated": "2026-12-29T02:49:40Z",
+  "commit": "383c599",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "e2c82e94be5ccfc66289357639e11ab2ecd5c1067de5b8cf2104277104937966",
+  "all_sha256": "b7ad53075cb303464c6f134cb26aa48d9bfe3d0f8105ba04cd88c3083b9fa097",
   "manufacturers": [
     {
       "id": "abb",
@@ -258,7 +258,7 @@
       "file": "manufacturers/eaton.csv",
       "items": 14040,
       "updated": "2026-12-29T02:32:58Z",
-      "sha256": "f3b7d98565ba38152a42245941011716939c165b921090195ea653822ddbd5a1"
+      "sha256": "a02808cfd6d7b72fea3205521a3c2c41fbd3786656aedf48a4630730be0b4eb4"
     },
     {
       "id": "efb_elektronik",
@@ -434,7 +434,7 @@
       "file": "manufacturers/hager.csv",
       "items": 15534,
       "updated": "2026-12-29T02:26:49Z",
-      "sha256": "b8105215c37b8f19df01e5c889f0d7bc3eabc746f797166d7a9e5289b2faf911"
+      "sha256": "50c71810834d1bda73a178eba9ee9f04829d7309ec5f4026f6fa49efc63d6ddb"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -842,7 +842,7 @@
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
       "updated": "2026-12-29T02:09:29Z",
-      "sha256": "8787ec68ac49c4d6f2b6f79a406f670811b1a25b54fc8e79ff4ad0c0020da1de"
+      "sha256": "3a6d4ed5f41a56b06a2f98575395d18f632f2ac25d6a3f942d552905dafdc7c7"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -897,7 +897,7 @@
       "name": "Rittal",
       "file": "manufacturers/rittal.csv",
       "items": 4861,
-      "updated": "2026-12-29T02:40:48Z",
+      "updated": "2026-12-29T02:49:40Z",
       "sha256": "d7c0fe9ca29a82dbc48271454bb819daf52ffbe702a8842db0b2c3a0d56f8cd3"
     },
     {
@@ -978,7 +978,7 @@
       "file": "manufacturers/siemens.csv",
       "items": 44618,
       "updated": "2026-12-29T02:40:48Z",
-      "sha256": "6b1c65fa3e11709f881eac41a779490513d8b162488f6cfcebecdc48dd5a6e91"
+      "sha256": "298c27cea30fbc6a66d206dd8f0aa3eab409f1845a856d0039c344496b71a265"
     },
     {
       "id": "sma",
