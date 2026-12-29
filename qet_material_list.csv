@@ -9835,7 +9835,7 @@ Rittal SV 3590.015 – busbar E-Cu 100x10 mm, L=2400 mm;RT.3590.015;Rittal;3590.
 Rittal SV 3590.020 – busbar E-Cu 120x10 mm, L=2400 mm;RT.3590.020;Rittal;3590.020;;;1;pcs;busbar system / Connection terminal;;;SV 3590.020;Terminals;;;;;120;10;;;;;4028177705135;;
 Rittal IT 7100.120 – OCP ORV3 Rack, with busbar, 44 OU,;RT.7100.120;Rittal;7100.120;;;1;pcs;busbar system / Connection terminal;;;IT 7100.120;Terminals;;;;;;;;;;;4028177997738;;
 Rittal SV 9340.004 – busbar support (UL), 4-pole, 60 m;RT.9340.004;Rittal;9340.004;;;1;pcs;busbar system / Connection terminal;;;SV 9340.004;Terminals;;;;;30;10;;;;;4028177536715;;
-Rittal SV 9340.074 – End cover for SV 9340004;RT.9340.074;Rittal;9340.074;;;1;pcs;busbar system / Connection terminal;;;SV 9340.074;Terminals;;;;;;;;;;;4028177536722;;
+Rittal SV 9340.074 – End cover for SV 9340004;RT.9340.074;Rittal;9340.074;;;1;pcs;busbar system / Connection terminal;;;SV 9340.074;Terminals;;;;;25;208;60;;;;4028177536722;;
 Rittal SV 9340.134 – base tray L=1100 mm (60 mm flat busbar;RT.9340.134;Rittal;9340.134;;;1;pcs;busbar system / Connection terminal;;;SV 9340.134;Terminals;;;;;1100;;;;;;4028177536739;;
 Rittal SV 9340.220 – Stützblende for SV 9340200/210;RT.9340.220;Rittal;9340.220;;;1;pcs;busbar system / Connection terminal;;;SV 9340.220;Terminals;;;;;;;;;;;4028177502444;;
 Rittal SV 9340.224 – Stützblende for SV 9340214;RT.9340.224;Rittal;9340.224;;;1;pcs;busbar system / Connection terminal;;;SV 9340.224;Terminals;;;;;;;;;;;4028177536753;;
@@ -9844,8 +9844,8 @@ Rittal SV 9341.170 – base tray L=2400 mm (PLS800, 3-pole);RT.9341.170;Rittal;9
 Rittal SV 9342.004 – busbar support PLS1600 PLUS, 4-pol;RT.9342.004;Rittal;9342.004;;;1;pcs;busbar system / Connection terminal;;;SV 9342.004;Terminals;;;;;30;276;65;;;;4028177536760;;
 Rittal SV 9342.030 – busbar support PLS1600, 1-pole;RT.9342.030;Rittal;9342.030;;;1;pcs;busbar system / Connection terminal;;;SV 9342.030;Terminals;;;;;30;216;65;;;;4028177614925;;
 Rittal SV 9342.050 – busbar support PLS1600 (UL), 3-pol;RT.9342.050;Rittal;9342.050;;;1;pcs;busbar system / Connection terminal;;;SV 9342.050;Terminals;;;;;30;216;65;;;;4028177525641;;
-Rittal SV 9342.070 – End cover for SV 9342000;RT.9342.070;Rittal;9342.070;;;1;pcs;busbar system / Connection terminal;;;SV 9342.070;Terminals;;;;;;;;;;;4028177503519;;
-Rittal SV 9342.074 – End cover for SV 9342004/014;RT.9342.074;Rittal;9342.074;;;1;pcs;busbar system / Connection terminal;;;SV 9342.074;Terminals;;;;;;;;;;;4028177536784;;
+Rittal SV 9342.070 – End cover for SV 9342000;RT.9342.070;Rittal;9342.070;;;1;pcs;busbar system / Connection terminal;;;SV 9342.070;Terminals;;;;;30;216;65;;;;4028177503519;;
+Rittal SV 9342.074 – End cover for SV 9342004/014;RT.9342.074;Rittal;9342.074;;;1;pcs;busbar system / Connection terminal;;;SV 9342.074;Terminals;;;;;30;216;65;;;;4028177536784;;
 Rittal SV 9342.100 – base tray L=500 mm (PLS1600, 3-pole);RT.9342.100;Rittal;9342.100;;;1;pcs;busbar system / Connection terminal;;;SV 9342.100;Terminals;;;;;500;;;;;;4028177503526;;
 Rittal SV 9342.110 – base tray L=700 mm (PLS1600, 3-pole);RT.9342.110;Rittal;9342.110;;;1;pcs;busbar system / Connection terminal;;;SV 9342.110;Terminals;;;;;700;;;;;;4028177503533;;
 Rittal SV 9342.120 – base tray L=900 mm (PLS1600, 3-pole);RT.9342.120;Rittal;9342.120;;;1;pcs;busbar system / Connection terminal;;;SV 9342.120;Terminals;;;;;900;;;;;;4028177503540;;
@@ -10062,9 +10062,9 @@ Rittal SV 9677.750 – Connection set for component adaptor 9677.71;RT.9677.750;
 Rittal SV 9677.760 – Connection set for component adaptor 9677.71;RT.9677.760;Rittal;9677.760;;;1;pcs;busbar system / Connection terminal;;;SV 9677.760;Terminals;;;;;;;;;;;4028177707023;;
 Rittal SV 9677.770 – component adaptor 630A, 3-pole, Klemmbefest;RT.9677.770;Rittal;9677.770;;;1;pcs;busbar system / Connection terminal;;;SV 9677.770;Terminals;;630A;;;;;;;;;4028177802322;;
 Rittal SV 9677.780 – component adaptor 630A, 3-pole, Schraubbefe;RT.9677.780;Rittal;9677.780;;;1;pcs;busbar system / Connection terminal;;;SV 9677.780;Terminals;690V;630A;;;;;;;;;4028177802315;;
-Rittal SV 9677.790 – Touch protection cover for Geräteadap;RT.9677.790;Rittal;9677.790;;;1;pcs;busbar system / Connection terminal;;;SV 9677.790;Terminals;;;;;;;;;;;4028177707016;;
-Rittal SV 9677.794 – Touch protection cover for Geräteadap;RT.9677.794;Rittal;9677.794;;;1;pcs;busbar system / Connection terminal;;;SV 9677.794;Terminals;;;;;;;;;;;4028177805354;;
-Rittal SV 9677.798 – Touch protection cover for Geräteadap;RT.9677.798;Rittal;9677.798;;;1;pcs;busbar system / Connection terminal;;;SV 9677.798;Terminals;;;;;;;;;;;4028177805378;;
+Rittal SV 9677.790 – Touch protection cover for Geräteadap;RT.9677.790;Rittal;9677.790;;;1;pcs;busbar system / Connection terminal;;;SV 9677.790;Terminals;;;;;100;200;140;;;;4028177707016;;
+Rittal SV 9677.794 – Touch protection cover for Geräteadap;RT.9677.794;Rittal;9677.794;;;1;pcs;busbar system / Connection terminal;;;SV 9677.794;Terminals;;;;;100;200;140;;;;4028177805354;;
+Rittal SV 9677.798 – Touch protection cover for Geräteadap;RT.9677.798;Rittal;9677.798;;;1;pcs;busbar system / Connection terminal;;;SV 9677.798;Terminals;;;;;100;200;140;;;;4028177805378;;
 Rittal SV 9677.900 – connection adaptor 800A, 3-pole, Leitungs;RT.9677.900;Rittal;9677.900;;;1;pcs;busbar system / Connection terminal;;;SV 9677.900;Terminals;;800A;;;;;;;;;4028177705289;;
 Rittal SV 9677.905 – connection adaptor 1400A, 3-pole, cable;RT.9677.905;Rittal;9677.905;;;1;pcs;busbar system / Connection terminal;;;SV 9677.905;Terminals;;1400A;;;;;;;;;4028177705296;;
 Rittal SV 9683.200 – SV Halteplatte for Maxi-PLS Sammelschien;RT.9683.200;Rittal;9683.200;;;1;pcs;busbar system / Connection terminal;;;SV 9683.200;Terminals;;;;;;;600;;;;4028177936249;;
@@ -24883,10 +24883,10 @@ Rittal SK 3286.110 – Filtermatte;RT.3286.110;Rittal;3286.110;;;1;pcs;Schaltsch
 Rittal SK 3286.300 – Filtermatte for SK 3302.../3303... BxHxT;RT.3286.300;Rittal;3286.300;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.300;Climate Control;;;;;265;200;10;;;;4028177325326;;
 Rittal SK 3286.400 – Filtermatte for SK 3304/3305/3328/ 3329/;RT.3286.400;Rittal;3286.400;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.400;Climate Control;;;;;334;268;10;;;;4028177325333;;
 Rittal SK 3286.500 – Filtermatte for SK 3359./3382./3383./338;RT.3286.500;Rittal;3286.500;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.500;Climate Control;;;;;530;255;10;;;;4028177325340;;
-Rittal SK 3286.580 – Metallfilter for Blue e Chiller;RT.3286.580;Rittal;3286.580;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.580;Climate Control;;;;;;;;;;;4028177976498;;
-Rittal SK 3286.590 – Metallfilter for Blue e Chiller;RT.3286.590;Rittal;3286.590;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.590;Climate Control;;;;;;;;;;;4028177976481;;
+Rittal SK 3286.580 – Metallfilter for Blue e Chiller;RT.3286.580;Rittal;3286.580;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.580;Climate Control;;;;;480;350;10;;;;4028177976498;;
+Rittal SK 3286.590 – Metallfilter for Blue e Chiller;RT.3286.590;Rittal;3286.590;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.590;Climate Control;;;;;480;350;10;;;;4028177976481;;
 Rittal SK 3286.600 – Filtermatte for SK 3386.../3387... BxHxT;RT.3286.600;Rittal;3286.600;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.600;Climate Control;;;;;720;300;10;;;;4028177325357;;
-Rittal SK 3286.620 – Metallfilter for VX25 TopTherm Chiller;RT.3286.620;Rittal;3286.620;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.620;Climate Control;;;;;;;;;;;4028177976474;;
+Rittal SK 3286.620 – Metallfilter for VX25 TopTherm Chiller;RT.3286.620;Rittal;3286.620;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.620;Climate Control;;;;;480;350;10;;;;4028177976474;;
 Rittal SK 3286.700 – Schnellwechselrahmen for Rittal TopTherm;RT.3286.700;Rittal;3286.700;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.700;Climate Control;;;;;;;;;;;4028177325401;;
 Rittal SK 3286.800 – Schnellwechselrahmen for Rittal TopTherm;RT.3286.800;Rittal;3286.800;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.800;Climate Control;;;;;;;;;;;4028177325418;;
 Rittal SK 3286.900 – Schnellwechselrahmen for Rittal TopTherm;RT.3286.900;Rittal;3286.900;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3286.900;Climate Control;;;;;;;;;;;4028177325425;;
@@ -24962,18 +24962,18 @@ Rittal SK 3335.930 – TopTherm Chiller in VX25 enclosure, 7,8 kW;RT.3335.930;Ri
 Rittal SK 3335.940 – TopTherm Chiller in VX25 enclosure, 11,7 k;RT.3335.940;Rittal;3335.940;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3335.940;Climate Control;;;;;;;;;;;4028177953468;;
 Rittal SK 3335.950 – TopTherm Chiller in VX25 enclosure, 15,6 k;RT.3335.950;Rittal;3335.950;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3335.950;Climate Control;;;;;;;;;;;4028177953475;;15,6 kW
 Rittal SK 3335.960 – TopTherm Chiller in VX25 enclosure, 19,4 k;RT.3335.960;Rittal;3335.960;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3335.960;Climate Control;;;;;;;;;;;4028177953482;;
-Rittal SK 3336.390 – SK Blue e Chiller 7,35/8,68 kW;RT.3336.390;Rittal;3336.390;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.390;Climate Control;;;;;;;;;;;4028177974500;;8,68 kW
-Rittal SK 3336.400 – SK Blue e Chiller 11,01/12,67 kW;RT.3336.400;Rittal;3336.400;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.400;Climate Control;;;;;;;;;;;4028177817470;;12,67 kW
-Rittal SK 3336.405 – SK Blue e Chiller 11,01/12,67 kW;RT.3336.405;Rittal;3336.405;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.405;Climate Control;;;;;;;;;;;4028177926967;;12,67 kW
-Rittal SK 3336.410 – SK Blue e Chiller 14,0/14,4 kW;RT.3336.410;Rittal;3336.410;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.410;Climate Control;;;;;;;;;;;4028177817449;;14,4 kW
-Rittal SK 3336.415 – SK Blue e Chiller 14,0/14,4 kW;RT.3336.415;Rittal;3336.415;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.415;Climate Control;;;;;;;;;;;4028177926950;;14,4 kW
-Rittal SK 3336.430 – SK Blue e Chiller 18,7/21,2 kW;RT.3336.430;Rittal;3336.430;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.430;Climate Control;;;;;;;;;;;4028177817463;;21,2 kW
-Rittal SK 3336.435 – SK Blue e Chiller 18,7/21,2 kW;RT.3336.435;Rittal;3336.435;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.435;Climate Control;;;;;;;;;;;4028177926899;;21,2 kW
-Rittal SK 3336.450 – SK Blue e Chiller 22,93/25,29 kW;RT.3336.450;Rittal;3336.450;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.450;Climate Control;;;;;;;;;;;4028177817456;;25,29 kW
-Rittal SK 3336.455 – SK Blue e Chiller 24,0/26,0 kW;RT.3336.455;Rittal;3336.455;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.455;Climate Control;;;;;;;;;;;4028177926905;;26,0 kW
-Rittal SK 3336.460 – SK Blue e Chiller 30,8/35,9 kW;RT.3336.460;Rittal;3336.460;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.460;Climate Control;;;;;;;;;;;4028177974531;;35,9 kW
-Rittal SK 3336.470 – SK Blue e Chiller 36,5/46,6 kW;RT.3336.470;Rittal;3336.470;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.470;Climate Control;;;;;;;;;;;4028177974548;;46,6 kW
-Rittal SK 3336.480 – SK Blue e Chiller 44,7/50,5 kW;RT.3336.480;Rittal;3336.480;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.480;Climate Control;;;;;;;;;;;4028177974555;;50,5 kW
+Rittal SK 3336.390 – SK Blue e Chiller 7,35/8,68 kW;RT.3336.390;Rittal;3336.390;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.390;Climate Control;;;;;605;1265;700;;;;4028177974500;;8,68 kW
+Rittal SK 3336.400 – SK Blue e Chiller 11,01/12,67 kW;RT.3336.400;Rittal;3336.400;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.400;Climate Control;;;;;705;1365;800;;;;4028177817470;;12,67 kW
+Rittal SK 3336.405 – SK Blue e Chiller 11,01/12,67 kW;RT.3336.405;Rittal;3336.405;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.405;Climate Control;;;;;705;1365;800;;;;4028177926967;;12,67 kW
+Rittal SK 3336.410 – SK Blue e Chiller 14,0/14,4 kW;RT.3336.410;Rittal;3336.410;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.410;Climate Control;;;;;705;1365;800;;;;4028177817449;;14,4 kW
+Rittal SK 3336.415 – SK Blue e Chiller 14,0/14,4 kW;RT.3336.415;Rittal;3336.415;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.415;Climate Control;;;;;705;1365;800;;;;4028177926950;;14,4 kW
+Rittal SK 3336.430 – SK Blue e Chiller 18,7/21,2 kW;RT.3336.430;Rittal;3336.430;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.430;Climate Control;;;;;705;1365;800;;;;4028177817463;;21,2 kW
+Rittal SK 3336.435 – SK Blue e Chiller 18,7/21,2 kW;RT.3336.435;Rittal;3336.435;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.435;Climate Control;;;;;705;1365;800;;;;4028177926899;;21,2 kW
+Rittal SK 3336.450 – SK Blue e Chiller 22,93/25,29 kW;RT.3336.450;Rittal;3336.450;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.450;Climate Control;;;;;705;1365;800;;;;4028177817456;;25,29 kW
+Rittal SK 3336.455 – SK Blue e Chiller 24,0/26,0 kW;RT.3336.455;Rittal;3336.455;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.455;Climate Control;;;;;705;1365;800;;;;4028177926905;;26,0 kW
+Rittal SK 3336.460 – SK Blue e Chiller 30,8/35,9 kW;RT.3336.460;Rittal;3336.460;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.460;Climate Control;;;;;705;1365;800;;;;4028177974531;;35,9 kW
+Rittal SK 3336.470 – SK Blue e Chiller 36,5/46,6 kW;RT.3336.470;Rittal;3336.470;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.470;Climate Control;;;;;705;1365;800;;;;4028177974548;;46,6 kW
+Rittal SK 3336.480 – SK Blue e Chiller 44,7/50,5 kW;RT.3336.480;Rittal;3336.480;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3336.480;Climate Control;;;;;705;1365;800;;;;4028177974555;;50,5 kW
 Rittal SK 3355.210 – SK cover for Anschlussbox;RT.3355.210;Rittal;3355.210;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3355.210;Climate Control;;;;;;;;;;;4028177976764;;
 Rittal SK 3359.510 – RTT Blue e roof-mounted cooling unit, 750 W,;RT.3359.510;Rittal;3359.510;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3359.510;Climate Control;;;;;;;;;;;4028177429628;;750 W
 Rittal SK 3359.640 – RTT Blue e Cooling unit in stainless steel Dach.;RT.3359.640;Rittal;3359.640;;;1;pcs;Schaltschrankklimatisierung / Filter fan;;;SK 3359.640;Climate Control;;;;;;;;;;;4028177433731;;

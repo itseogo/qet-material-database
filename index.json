@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T04:20:47Z",
-  "commit": "8ee0533",
+  "database_updated": "2026-12-29T04:27:28Z",
+  "commit": "471d39c",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "ad67987b6395b7ae84dafa7fbe8979c6ac26f6da4a5d9d9c10655de4a8061408",
+  "all_sha256": "aeb5535988ba6e4e6cd9c430c96fae4e5ded5d2904ed3c801712fffeec0711f5",
   "manufacturers": [
     {
       "id": "abb",
@@ -897,8 +897,8 @@
       "name": "Rittal",
       "file": "manufacturers/rittal.csv",
       "items": 4612,
-      "updated": "2026-12-29T04:20:47Z",
-      "sha256": "e827c5f8b787fa5b9761e5e3f3407a6116982f8f672a2861d082b1cb20a92e56"
+      "updated": "2026-12-29T04:27:28Z",
+      "sha256": "2660661bddd4b620ba38211e96e907aa6a91e83685757a280021a808538fc178"
     },
     {
       "id": "ritto",
