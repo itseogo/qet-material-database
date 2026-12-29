@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-29T00:40:15Z",
-  "commit": "6837247",
+  "database_updated": "2026-12-29T00:48:16Z",
+  "commit": "e58d420",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "8698f8e988ca2842b282240d338deaa7115401d5f3a905cf54f79761a62dd1cb",
+  "all_sha256": "937be216ade0cdfee48e8b4ddcd6449f4e1a565f1b190515bdc2ef740e6e24c4",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T00:33:51Z",
-      "sha256": "68be2d91ed000b8672c54a2f20a564255087c15e5f316b8727bd35b83c34d6cd"
+      "updated": "2026-12-29T00:48:16Z",
+      "sha256": "5d95558226cc8c3b8b0a63f013e42262b471e74c248e54a102855628732ce7ee"
     },
     {
       "id": "abl",
@@ -257,8 +257,8 @@
       "name": "Eaton",
       "file": "manufacturers/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T00:33:51Z",
-      "sha256": "3b9511264da5470bd9cf6736f824fe2b1e4f9bb8f03011ed2ca97271aa379aab"
+      "updated": "2026-12-29T00:48:16Z",
+      "sha256": "18f7305da6c2be3918a22a5028d50d92b7ce1c0ce58d12615eae2430815bc4a7"
     },
     {
       "id": "efb_elektronik",
@@ -842,7 +842,7 @@
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
       "updated": "2026-12-29T00:40:15Z",
-      "sha256": "91ebebe370210cdf91a8b9b978820d60e9060f481fc1a32b2ba9c64f057ff846"
+      "sha256": "1738ed82200d4935c3749ec95a5fe6dd7713f9ba5f28984358c755cfaaf6e38c"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -930,7 +930,7 @@
       "file": "manufacturers/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-29T00:40:15Z",
-      "sha256": "3e166627c34720504ecab358110cac892be2b2dd878d7f498b092a5b61e088a6"
+      "sha256": "a75ef45997aadf1b6ebffae1b7bf7fc1ca4951c707de858d56caffa4340733cf"
     },
     {
       "id": "schuch",
@@ -977,8 +977,8 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T00:40:15Z",
-      "sha256": "8b2bf00d997b4c65480aa8e020c28256cb55d03706a6687ff1760573f0323e02"
+      "updated": "2026-12-29T00:48:16Z",
+      "sha256": "c05e9e4484eb33f60c15ee2eb3c758052501e685a3d389369c68139a1052197f"
     },
     {
       "id": "sma",
