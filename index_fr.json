@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T04:51:31Z",
-  "commit": "bb325fe",
+  "database_updated": "2026-12-29T05:17:44Z",
+  "commit": "19dc137",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "3346e44e4d480d34ff2c40ab408ebb125cc1a34ad5fd6ba582691b2e42871154",
+  "all_sha256": "7b265cab2f6b13832cb6cb6e4f939a427d0595c16351a48ba2ecf3e3674317df",
   "manufacturers": [
     {
       "id": "abb",
@@ -605,6 +605,14 @@
       "sha256": "49d772208e7d1f0b784c6541bc0365c2a33038729486dae74f41b0d996ab57ed"
     },
     {
+      "id": "kunbus",
+      "name": "KUNBUS",
+      "file": "manufacturers_fr/kunbus.csv",
+      "items": 13,
+      "updated": "2026-12-29T05:17:44Z",
+      "sha256": "61ba2d1bc30546999036737baf2c673d4d75c312b12c2375f7ebb0c1942f5b7f"
+    },
+    {
       "id": "lapp",
       "name": "Lapp",
       "file": "manufacturers_fr/lapp.csv",
@@ -842,7 +850,7 @@
       "file": "manufacturers_fr/phoenix_contact.csv",
       "items": 17044,
       "updated": "2026-12-29T04:51:31Z",
-      "sha256": "0145c4bfa7e050dfae88a4f380f7d7d0b3bcd5b6e05a0ecae6781d3799c09b19"
+      "sha256": "a0bc6974b2cb093a2c4ed658c53e44b6499823a278d7dd80969e7fbe4cbfaeee"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -893,6 +901,14 @@
       "sha256": "28762f46014326b8b8ca59efb0033f0b5a3b747271fcd519ea3ae1b04cf95443"
     },
     {
+      "id": "raspberry_pi",
+      "name": "Raspberry Pi",
+      "file": "manufacturers_fr/raspberry_pi.csv",
+      "items": 11,
+      "updated": "2026-12-29T05:17:44Z",
+      "sha256": "c8c98fad91c73248284e21d5824fe7b74b54fab916ae13d81f00fef5ea211982"
+    },
+    {
       "id": "rittal",
       "name": "Rittal",
       "file": "manufacturers_fr/rittal.csv",
@@ -929,7 +945,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers_fr/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T04:51:31Z",
+      "updated": "2026-12-29T05:04:54Z",
       "sha256": "c44a7bf409e550ebc4c672002e641abe8930dc79e71e4272a43f825b61b02e9c"
     },
     {
@@ -977,7 +993,7 @@
       "name": "Siemens",
       "file": "manufacturers_fr/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T04:42:23Z",
+      "updated": "2026-12-29T05:04:54Z",
       "sha256": "5d9122cb78e6dc41509411218594f298d1a02742f713633d4bb17de44872683b"
     },
     {
@@ -1193,7 +1209,7 @@
       "name": "Weidmüller",
       "file": "manufacturers_fr/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T04:51:31Z",
+      "updated": "2026-12-29T05:04:54Z",
       "sha256": "373dd362300d47ca06b0656fd30dda01081b9e58bf2466d79f46ed15c7ac4b05"
     },
     {
