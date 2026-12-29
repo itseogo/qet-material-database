@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-29T20:06:46Z",
-  "commit": "1a743a9",
+  "database_updated": "2026-12-29T20:12:59Z",
+  "commit": "a08a58a",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "5c7bd141864b55ce4810b1cb7daccf183adb37665c817469de36f6c0e8782430",
+  "all_sha256": "5a2f32903dd946d75389e86b36aa00be7896b2845109b14807e1ca448ef7e16e",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_fr/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T19:31:04Z",
-      "sha256": "620351e6a804e490aea1afcaf7b7e8c62644b676615a8df2ac6073acc32661f9"
+      "updated": "2026-12-29T20:12:59Z",
+      "sha256": "d600b25af7142dfce1fe22e961a33a367e6fe343bf3c619ce9ac14cc4af53a87"
     },
     {
       "id": "abl",
@@ -241,7 +241,7 @@
       "name": "E. Dold & Söhne GmbH & Co. KG",
       "file": "manufacturers_fr/e_dold_soehne_gmbh_co_kg.csv",
       "items": 39,
-      "updated": "2026-12-29T17:24:42Z",
+      "updated": "2026-12-29T20:12:59Z",
       "sha256": "132f3b613dc945d15d162a4f7de4852c3d31efafde1c8b936e37164a33528a14"
     },
     {
@@ -849,7 +849,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_fr/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T20:06:46Z",
+      "updated": "2026-12-29T20:12:59Z",
       "sha256": "0586aff15bffcb550fd8834b6afeeddfbc3ef40077b477fc0fff167df41e49f0"
     },
     {
@@ -1185,7 +1185,7 @@
       "name": "Wago",
       "file": "manufacturers_fr/wago.csv",
       "items": 9024,
-      "updated": "2026-12-29T19:59:12Z",
+      "updated": "2026-12-29T20:12:59Z",
       "sha256": "84bbcf65c88fd7261d8ff300f50bfb24d8846b15612f498905cd07aba466f9ec"
     },
     {
@@ -1210,7 +1210,7 @@
       "file": "manufacturers_fr/weidmueller.csv",
       "items": 11799,
       "updated": "2026-12-29T18:47:19Z",
-      "sha256": "b8d7c70dadf37a8c3b62e706f34d0e38b77b6c299eabc594b86c4370febc75c2"
+      "sha256": "d19883f98b26bfb66df4f7cbd878b0ffdf2d996ab86724137a536396f7a4115f"
     },
     {
       "id": "weinzierl",
