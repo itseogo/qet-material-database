@@ -1,4 +1,4 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
 Hager TG008 – Bussteckklemmen KNX, 2polig, rot/schwarz;HG.TG008;Hager;TG008;;;1;stk;KNX-Gerät;;;TG008;KNX;;;;;;;;;;;3250615870087;;
 Hager TG018 – KNX Systemleitung, Y(ST)Y, 2x2x0,8mm2 ,L;HG.TG018;Hager;TG018;;;1;stk;KNX-Gerät;;;TG018;KNX;;;;;;;;;;;3250615870186;;
@@ -41,8 +41,8 @@ Hager EK088 – Temperaturfühler AP für TE3xx u.Sensorik;HG.EK088;Hager;EK088;
 Hager TYC120 – EnOcean Funk KNX- Gateway;HG.TYC120;Hager;TYC120;;;1;stk;KNX-Gerät;;;TYC120;KNX;;;;;;;;;;;3250617577342;;
 Hager TYF642F – Fan Coil Ausgang 2fach KNX, 10A;HG.TYF642F;Hager;TYF642F;;;1;stk;KNX-Gerät;;;TYF642F;KNX;;10A;;;;;;;;;3250616059924;;
 Hager TYA624A – Rollladenaktor 4fach KNX, 230V;HG.TYA624A;Hager;TYA624A;;;1;stk;KNX-Gerät;;;TYA624A;KNX;230V;;;;;;;;;;3250616059672;;
-Hager TYA604C – KNX Schalt-/Jalousieaktor 4/2fach,16A, f;HG.TYA604C;Hager;TYA604C;;;1;stk;KNX-Gerät;;;TYA604C;KNX;;16A;;;;;;;;;3250616059849;;
-Hager TYA604D – KNX Schalt-/Jalousieaktor 4/2-fach, 16A,;HG.TYA604D;Hager;TYA604D;;;1;stk;KNX-Gerät;;;TYA604D;KNX;;16A;;;;;;;;;3250616059832;;
+Hager TYA604C – KNX Schalt-/Jalousieaktor 4/2fach,16A, f;HG.TYA604C;Hager;TYA604C;;;1;stk;KNX-Gerät;;;TYA604C;KNX;;16A;;;70;90;65;;;;3250616059849;;
+Hager TYA604D – KNX Schalt-/Jalousieaktor 4/2-fach, 16A,;HG.TYA604D;Hager;TYA604D;;;1;stk;KNX-Gerät;;;TYA604D;KNX;;16A;;;70;90;65;;;;3250616059832;;
 Hager TYA624B – Rollladenaktor 4fach KNX, 24V;HG.TYA624B;Hager;TYA624B;;;1;stk;KNX-Gerät;;;TYA624B;KNX;24V;;;;;;;;;;3250616059658;;
 Hager TYA624D – Rolll.-/Jalousieaktor 4fach KNX, 24V;HG.TYA624D;Hager;TYA624D;;;1;stk;KNX-Gerät;;;TYA624D;KNX;24V;;;;;;;;;;3250616059641;;
 Hager TXA116 – Spg. Versorg. 2 Ausg, 2 Drosseln,2x320mA;HG.TXA116;Hager;TXA116;;;1;stk;KNX-Gerät;;;TXA116;KNX;;;;;;;;;;;3250616049000;;
@@ -77,7 +77,7 @@ Hager TXE531 – KNX easy Wetterstation mit GPS für Zeit-;HG.TXE531;Hager;TXE53
 Hager TXF121 – KNX-Schnittstelle für Energiezähler;HG.TXF121;Hager;TXF121;;;1;stk;KNX-Gerät;;;TXF121;KNX;;;;;;;;;;;3250615881212;;
 Hager HTG911H – Spannungsversorgung, 24 V DC, 2,5 A, 70;HG.HTG911H;Hager;HTG911H;;;1;stk;KNX-Gerät;;;HTG911H;KNX;24 V DC;2,5 A;;;;;;;;;3250613114480;;
 Hager TGZ185 – KNX Systemleitung, J-H(St)Hh, 2x2x0,8mm2;HG.TGZ185;Hager;TGZ185;;;1;stk;KNX-Gerät;;;TGZ185;KNX;;;;;;;;;;;3250618502527;;
-Hager TYFS122 – USB-Schnittstelle KNX, REG (Bussystem-Da;HG.TYFS122;Hager;TYFS122;;;1;stk;KNX-Gerät;;;TYFS122;KNX;;;;;;;;;;;3250618502503;;
+Hager TYFS122 – USB-Schnittstelle KNX, REG (Bussystem-Da;HG.TYFS122;Hager;TYFS122;;;1;stk;KNX-Gerät;;;TYFS122;KNX;;;;;35;90;65;;;;3250618502503;;
 Hager TYFS120 – KNX/IP Schnittstelle Secure, Medien-Gate;HG.TYFS120;Hager;TYFS120;;;1;stk;KNX-Gerät;;;TYFS120;KNX;;;;;;;;;;;3250618502534;;
 Hager TYFS121 – KNX/IP Router Secure, Medien-Gateway REG;HG.TYFS121;Hager;TYFS121;;;1;stk;KNX-Gerät;;;TYFS121;KNX;;;;;;;;;;;3250618502541;;
 Hager TGM600E – Endkappen für TGM6xx (20 Stk);HG.TGM600E;Hager;TGM600E;;;1;stk;KNX-Gerät;;;TGM600E;KNX;;;;;;;;;;;3250615879769;;

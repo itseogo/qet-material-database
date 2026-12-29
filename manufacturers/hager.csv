@@ -406,7 +406,7 @@ Hager TRM692G flush-mount wireless KNX Blind actuator 1-way/Binary input 2-way 3
 Hager TXA111 Power supply KNX with 1 Ausgang and 1 Drossel, 320mA;HAG.TXA111;Hager;TXA111;;;1;pcs;KNX power supply;;;TXA111;KNX;230 V AC;;;;;;;;;;3250616049451;;
 Hager TXA114 KNX Power supply, 1-for Ausg. with Drossel 320mA and 1-for Ausg. 24VDC 640mA;HAG.TXA114;Hager;TXA114;;;1;pcs;KNX power supply;;;TXA114;KNX;230 V AC;;;;;;;;;;3250616048997;;
 Hager TXA604D KNX Schalt-/Blind actuator 4/2-way KNX easy, 16A, C-Last, for Blind control;HAG.TXA604D;Hager;TXA604D;;;1;pcs;KNX switch/blind actuator;;;TXA604D;KNX;230 V AC;16 A;;;72;;;;;;3250616048867;;
-Hager TXA606B KNX Schalt-/Blind actuator 6/3-way KNX easy/ETS, 10A, for Blind control;HAG.TXA606B;Hager;TXA606B;;;1;pcs;KNX switch/blind actuator;;;TXA606B;KNX;230 V AC;10 A;;;;;;;;;3250616048850;;
+Hager TXA606B KNX Schalt-/Blind actuator 6/3-way KNX easy/ETS, 10A, for Blind control;HAG.TXA606B;Hager;TXA606B;;;1;pcs;KNX switch/blind actuator;;;TXA606B;KNX;230 V AC;10 A;;;70;90;65;;;;3250616048850;;
 Hager TXA606D KNX Schalt-/Blind actuator 6/3-way KNX easy, 16A, C-Last, for Blind control;HAG.TXA606D;Hager;TXA606D;;;1;pcs;KNX switch/blind actuator;;;TXA606D;KNX;230 V AC;16 A;;;72;;;;;;3250616048843;;
 Hager TXA610B Schalt-/Jal.aktor 10/5fach KNX easy,10A;HAG.TXA610B;Hager;TXA610B;;;1;pcs;KNX switch/blind actuator;;;TXA610B;KNX;30 V DC (KNX);10 A;;;108;;;;;;3250616048812;;
 Hager TXA610D KNX Schalt-/Blind actuator 10/5-way KNX easy, 16A, C-Last, for Blind control;HAG.TXA610D;Hager;TXA610D;;;1;pcs;KNX switch/blind actuator;;;TXA610D;KNX;230 V AC;16 A;;;108;;;;;;3250616048805;;
@@ -416,7 +416,7 @@ Hager TXC518 surface-mount motion detector Highbay KNX 360°, Erfassunghöhe 8m,
 Hager TXD501 Installation KNX Presence-/ motion detector 360°, Capture Ø10m;HAG.TXD501;Hager;TXD501;;;1;pcs;KNX presence detector;;;TXD501;KNX;30 V DC (KNX);;;;;;;;;;3250612256310;;
 Hager TXD503 Installation KNX Presence-/ motion detector 360°, Capture Ø20m;HAG.TXD503;Hager;TXD503;;;1;pcs;KNX presence detector;;;TXD503;KNX;30 V DC (KNX);;;;;;;;;;3250612256327;;
 Hager TXD505 KNX  motion detector Korridor 360°, Installation, Capture 30x5m;HAG.TXD505;Hager;TXD505;;;1;pcs;KNX presence detector;;;TXD505;KNX;30 V DC (KNX);;;;;;;;;;3250612256334;;
-Hager TYA604A Schalt-/Blind actuator 4/2fach KNX, 4A;HAG.TYA604A;Hager;TYA604A;;;1;pcs;KNX switch/blind actuator;;;TYA604A;KNX;230 V AC;4 A;;;;;;;;;3250616059863;;
+Hager TYA604A Schalt-/Blind actuator 4/2fach KNX, 4A;HAG.TYA604A;Hager;TYA604A;;;1;pcs;KNX switch/blind actuator;;;TYA604A;KNX;230 V AC;4 A;;;70;90;65;;;;3250616059863;;
 Hager TYA606C Schalt-/Blind actuator 6/3fach KNX, 16A;HAG.TYA606C;Hager;TYA606C;;;1;pcs;KNX switch/blind actuator;;;TYA606C;KNX;230 V AC;16 A;;;;;;;;;3250616059801;;
 Hager TYA606E Switch actuator 6fach KNX,16A,C-L.,Stromerk.;HAG.TYA606E;Hager;TYA606E;;;1;pcs;KNX switch actuator;;;TYA606E;KNX;230 V AC;16 A;;;108;;;;;;3250616059917;;
 Hager TYA610A KNX Schalt-/Blind actuator 10/5fach,4A, for Blind control;HAG.TYA610A;Hager;TYA610A;;;1;pcs;KNX switch/blind actuator;;;TYA610A;KNX;230 V AC;4 A;;;;;;;;;3250616059788;;
@@ -424,7 +424,7 @@ Hager TYA610B KNX Schalt-/Blind actuator 10/5fach,10A, for Blind control;HAG.TYA
 Hager TYA610C KNX Schalt-/Blind actuator 10/5fach,16A, for Blind control;HAG.TYA610C;Hager;TYA610C;;;1;pcs;KNX switch/blind actuator;;;TYA610C;KNX;230 V AC;16 A;;;;;;;;;3250616059764;;
 Hager TYA610D KNX Schalt-/Blind actuator 10/5-way, 16A, C-Last, for Blind control;HAG.TYA610D;Hager;TYA610D;;;1;pcs;KNX switch/blind actuator;;;TYA610D;KNX;230 V AC;16 A;;;;;;;;;3250616059757;;
 Hager TYA624C KNX Rollladen-/Blind actuator 4-way, 230V, for Blind control;HAG.TYA624C;Hager;TYA624C;;;1;pcs;KNX blind actuator;;;TYA624C;KNX;230 V AC;;;;;;;;;;3250616059665;;
-Hager TYAS608D Schalt-/Blind actuator, 8/4-way, KNX Secure, 16 A, C-Last;HAG.TYAS608D;Hager;TYAS608D;;;1;pcs;KNX switch/blind actuator;;;TYAS608D;KNX;230 V AC;16 A;;;;;;;;;3250610050088;;
+Hager TYAS608D Schalt-/Blind actuator, 8/4-way, KNX Secure, 16 A, C-Last;HAG.TYAS608D;Hager;TYAS608D;;;1;pcs;KNX switch/blind actuator;;;TYAS608D;KNX;230 V AC;16 A;;;105;90;65;;;;3250610050088;;
 Hager TYAS624C Rolll.-/Jalousieakt. 4fach KNX Sec, 230V;HAG.TYAS624C;Hager;TYAS624C;;;1;pcs;KNX blind actuator;;;TYAS624C;KNX;230 V AC;;;;;;;;;;3250610022030;;
 Hager TYAS624D Rolll.-/Jalousieakt. 4fach KNX Sec, 24V;HAG.TYAS624D;Hager;TYAS624D;;;1;pcs;KNX blind actuator;;;TYAS624D;KNX;30 V DC (KNX);;;;;;;;;;3250610022047;;
 Hager TYAS628C Rollladen-/Blind actuator, 8-way, KNX Secure, 230 V;HAG.TYAS628C;Hager;TYAS628C;;;1;pcs;KNX blind actuator;;;TYAS628C;KNX;230 V AC;;;;;;;;;;3250610050095;;
@@ -471,8 +471,8 @@ Hager EK088 – temperature sensor AP for TE3xx u.Sensorik;HG.EK088;Hager;EK088;
 Hager TYC120 – EnOcean wireless KNX- Gateway;HG.TYC120;Hager;TYC120;;;1;pcs;KNX-device;;;TYC120;KNX;;;;;;;;;;;3250617577342;;
 Hager TYF642F – Fan Coil Ausgang 2fach KNX, 10A;HG.TYF642F;Hager;TYF642F;;;1;pcs;KNX-device;;;TYF642F;KNX;;10A;;;;;;;;;3250616059924;;
 Hager TYA624A – Rollladenaktor 4fach KNX, 230V;HG.TYA624A;Hager;TYA624A;;;1;pcs;KNX-device;;;TYA624A;KNX;230V;;;;;;;;;;3250616059672;;
-Hager TYA604C – KNX Schalt-/Blind actuator 4/2fach,16A, f;HG.TYA604C;Hager;TYA604C;;;1;pcs;KNX-device;;;TYA604C;KNX;;16A;;;;;;;;;3250616059849;;
-Hager TYA604D – KNX Schalt-/Blind actuator 4/2-way, 16A,;HG.TYA604D;Hager;TYA604D;;;1;pcs;KNX-device;;;TYA604D;KNX;;16A;;;;;;;;;3250616059832;;
+Hager TYA604C – KNX Schalt-/Blind actuator 4/2fach,16A, f;HG.TYA604C;Hager;TYA604C;;;1;pcs;KNX-device;;;TYA604C;KNX;;16A;;;70;90;65;;;;3250616059849;;
+Hager TYA604D – KNX Schalt-/Blind actuator 4/2-way, 16A,;HG.TYA604D;Hager;TYA604D;;;1;pcs;KNX-device;;;TYA604D;KNX;;16A;;;70;90;65;;;;3250616059832;;
 Hager TYA624B – Rollladenaktor 4fach KNX, 24V;HG.TYA624B;Hager;TYA624B;;;1;pcs;KNX-device;;;TYA624B;KNX;24V;;;;;;;;;;3250616059658;;
 Hager TYA624D – Rolll.-/Blind actuator 4fach KNX, 24V;HG.TYA624D;Hager;TYA624D;;;1;pcs;KNX-device;;;TYA624D;KNX;24V;;;;;;;;;;3250616059641;;
 Hager TXA116 – Spg. Versorg. 2 Ausg, 2 Drosseln,2x320mA;HG.TXA116;Hager;TXA116;;;1;pcs;KNX-device;;;TXA116;KNX;;;;;;;;;;;3250616049000;;
@@ -507,7 +507,7 @@ Hager TXE531 – KNX easy Weather station with GPS for Zeit-;HG.TXE531;Hager;TXE
 Hager TXF121 – KNX-Schnittstelle for Energy meter;HG.TXF121;Hager;TXF121;;;1;pcs;KNX-device;;;TXF121;KNX;;;;;;;;;;;3250615881212;;
 Hager HTG911H – Power supply, 24 V DC, 2,5 A, 70;HG.HTG911H;Hager;HTG911H;;;1;pcs;KNX-device;;;HTG911H;KNX;24 V DC;2,5 A;;;;;;;;;3250613114480;;
 Hager TGZ185 – KNX System management, J-H(St)Hh, 2x2x0,8mm2;HG.TGZ185;Hager;TGZ185;;;1;pcs;KNX-device;;;TGZ185;KNX;;;;;;;;;;;3250618502527;;
-Hager TYFS122 – USB-Schnittstelle KNX, REG (Bussystem-Da;HG.TYFS122;Hager;TYFS122;;;1;pcs;KNX-device;;;TYFS122;KNX;;;;;;;;;;;3250618502503;;
+Hager TYFS122 – USB-Schnittstelle KNX, REG (Bussystem-Da;HG.TYFS122;Hager;TYFS122;;;1;pcs;KNX-device;;;TYFS122;KNX;;;;;35;90;65;;;;3250618502503;;
 Hager TYFS120 – KNX/IP Schnittstelle Secure, Medien-Gate;HG.TYFS120;Hager;TYFS120;;;1;pcs;KNX-device;;;TYFS120;KNX;;;;;;;;;;;3250618502534;;
 Hager TYFS121 – KNX/IP Router Secure, Medien-Gateway REG;HG.TYFS121;Hager;TYFS121;;;1;pcs;KNX-device;;;TYFS121;KNX;;;;;;;;;;;3250618502541;;
 Hager TGM600E – End caps for TGM6xx (20 pcs);HG.TGM600E;Hager;TGM600E;;;1;pcs;KNX-device;;;TGM600E;KNX;;;;;;;;;;;3250615879769;;

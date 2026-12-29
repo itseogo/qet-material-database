@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-29T17:44:34Z",
-  "commit": "0f698e2",
+  "database_updated": "2026-12-29T17:51:11Z",
+  "commit": "b31c3be",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "4e99b8641e91a02c19573908aaf0cf7cdf4f341fe42fafaca0691392cd5f0f7c",
+  "all_sha256": "865bcdf09401c378413beb11c66f6197b62533d730387d867bd075209ea5621e",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T17:44:34Z",
-      "sha256": "d937b596bb274ee2ad950feef605e03af7c46d4d834ff0df9dc5393313996a3f"
+      "updated": "2026-12-29T17:51:11Z",
+      "sha256": "f7c1d2285f88be8c067d02cf8f0c849f28c308519d8269044ab9937fade21311"
     },
     {
       "id": "abl",
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T17:44:34Z",
+      "updated": "2026-12-29T17:51:11Z",
       "sha256": "c67448a506b6e1c700c415955f0e5ca8988aee2433ba45add5e4501839f8b96f"
     },
     {
@@ -433,8 +433,8 @@
       "name": "Hager",
       "file": "manufacturers_de/hager.csv",
       "items": 15534,
-      "updated": "2026-12-29T17:24:42Z",
-      "sha256": "a752529da7e07f1dc25ba17c91fd8c36ddd2debd7aea0a0cd8a44a9fb4b6c050"
+      "updated": "2026-12-29T17:51:11Z",
+      "sha256": "2353bf9e86e7836bfe43b1fd8619e4381ded89c3d9a4afd4aac718368018b1de"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -530,7 +530,7 @@
       "file": "manufacturers_de/intesis.csv",
       "items": 22,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "d63a04d19b8fb53df2de7e61a37ace34eeaf1278700d39c1f6af35d1b09a0ad5"
+      "sha256": "88a9a84c9359a02f972f2db8f89d9b79e3ec94ff5fdf5185ae0bb7f0658de5eb"
     },
     {
       "id": "j_schneider_elektrotechnik",
@@ -546,7 +546,7 @@
       "file": "manufacturers_de/janitza.csv",
       "items": 20,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "92fd63743a293b54aecabd5d75be3bb027156ebe0680a823cb115d16646ebfa9"
+      "sha256": "79cff4bddae054cc0ea88603d7ad71314a3b354aa3f6ed01fd730142d91084ed"
     },
     {
       "id": "jumo",
@@ -945,8 +945,8 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T17:31:13Z",
-      "sha256": "52d9a9a14b55672cba71d27ea54a0ed7db8be122424e1c4a7e53e70a9eec9dbe"
+      "updated": "2026-12-29T17:51:11Z",
+      "sha256": "4eaa905f71a98b64e823499b374961b5d4a0226eee472985d5b27a3610ce19d1"
     },
     {
       "id": "schuch",
@@ -994,7 +994,7 @@
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
       "updated": "2026-12-29T17:44:34Z",
-      "sha256": "1be413a7e4f5bc8fd5e7e12f15392dfecec4dae6e70209c2c822f8b33993c0b8"
+      "sha256": "d412055ee58b19c26b3ca2165029ef2ebef112aac7ada66bff46fd3f109fb356"
     },
     {
       "id": "sma",
