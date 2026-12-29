@@ -31,7 +31,7 @@ Eaton XST Hybrid Inverter – XST Hybrid Inverter 3 Ph 10 kW PV;EA.XSTHS3P100P20
 Eaton XST Hybrid 1P Cable – XST Hybrid 1P Cable set 4 Batt;EA.XSTHS1P050CK4BP;Eaton;XSTHS1P050CK4BP;;;1;pcs;Photovoltaik-Komponente;;;XST Hybrid 1P Cable;Photovoltaics;;;;;;;;;;;3553340101328;;
 Eaton XST Hybrid 3P Cable – XST Hybrid 3P Cable set 8 Batt;EA.XSTHS3P010CK8BP;Eaton;XSTHS3P010CK8BP;;;1;pcs;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaics;;;;;;;;;;;3553340101441;;
 Eaton XST Hybrid Inverter – XST Hybrid inverter 3 Ph 8 kW PV 2;EA.XSTHS3P080P200V;Eaton;XSTHS3P080P200V;;;1;pcs;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaics;;;;;;;;;;;3553340101397;;8 kW
-Fronius Smart Meter IP 3-phase converter-Energy meter LAN/WLAN;FRO.4204110347;Fronius;42,0411,0347;;;1;pcs;Smart meter;;;Smart Meter IP;Photovoltaics;230/400V AC;5A;;;;;;;;;9007947561848;;
+Fronius Smart Meter IP 3-phase converter-Energy meter LAN/WLAN;FRO.4204110347;Fronius;42,0411,0347;;;1;pcs;Smart meter;;;Smart Meter IP;Photovoltaics;230/400V AC;5A;;;53,8;90;58;;;;9007947561848;;
 Fronius Smart Meter TS 65A-3 3-phase Direktmess-Energy meter 65A Modbus RTU;FRO.4204110345;Fronius;42,0411,0345;;;1;pcs;Smart meter;;;Smart Meter TS 65A-3;Photovoltaics;230/400V AC;65A;;;;;;;;;9007947551788;;
 Fronius Smart Meter TS 5kA-3 3-phase converter-Energy meter to 5000A Modbus RTU;FRO.4204110346;Fronius;42,0411,0346;;;1;pcs;Smart meter;;;Smart Meter TS 5kA-3;Photovoltaics;230/400V AC;5A;;;;;;;;;9007947404213;;
 Fronius Smart Meter TS 100A-1 1-phase Direktmess-Energy meter 100A Modbus RTU;FRO.4204110344;Fronius;42,0411,0344;;;1;pcs;Smart meter;;;Smart Meter TS 100A-1;Photovoltaics;230V AC;100A;;;;;;;;;9007947551771;;
@@ -45,14 +45,14 @@ Fronius Verto 20.0 Plus 3-phase Hybrid inverter 20kW SPD Type 1+2;FRO.4210454;Fr
 Fronius Verto 25.0 Plus 3-phase Hybrid inverter 25kW SPD Type 1+2;FRO.4210456;Fronius;4,210,456;;;1;pcs;Hybrid inverter;;;Verto 25.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658463;;25 kW
 Fronius Verto 30.0 Plus 3-phase Hybrid inverter 30kW SPD Type 1+2;FRO.4210458;Fronius;4,210,458;;;1;pcs;Hybrid inverter;;;Verto 30.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658524;;30 kW
 Fronius Verto 33.3 Plus 3-phase Hybrid inverter 33,3kW SPD Type 1+2;FRO.4210460;Fronius;4,210,460;;;1;pcs;Hybrid inverter;;;Verto 33.3 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947658432;;33,3 kW
-Fronius Symo GEN24 3.0 3-phase PV inverter 3kW;FRO.4210150;Fronius;4,210,150;;;1;pcs;Inverter;;;Symo GEN24 3.0;Photovoltaics;400V AC;;;;;;;;;;9007947330406;;3 kW
-Fronius Symo GEN24 4.0 3-phase PV inverter 4kW;FRO.4210151;Fronius;4,210,151;;;1;pcs;Inverter;;;Symo GEN24 4.0;Photovoltaics;400V AC;;;;;;;;;;9007947330611;;4 kW
-Fronius Symo GEN24 5.0 3-phase PV inverter 5kW;FRO.4210152;Fronius;4,210,152;;;1;pcs;Inverter;;;Symo GEN24 5.0;Photovoltaics;400V AC;;;;;;;;;;9007947330642;;5 kW
-Fronius Symo GEN24 6.0 Plus 3-phase Hybrid inverter 6kW;FRO.4210153;Fronius;4,210,153;;;1;pcs;Hybrid inverter;;;Symo GEN24 6.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947330673;;6 kW
+Fronius Symo GEN24 3.0 3-phase PV inverter 3kW;FRO.4210150;Fronius;4,210,150;;;1;pcs;Inverter;;;Symo GEN24 3.0;Photovoltaics;400V AC;;;;474;530;165;;;;9007947330406;;3 kW
+Fronius Symo GEN24 4.0 3-phase PV inverter 4kW;FRO.4210151;Fronius;4,210,151;;;1;pcs;Inverter;;;Symo GEN24 4.0;Photovoltaics;400V AC;;;;474;530;165;;;;9007947330611;;4 kW
+Fronius Symo GEN24 5.0 3-phase PV inverter 5kW;FRO.4210152;Fronius;4,210,152;;;1;pcs;Inverter;;;Symo GEN24 5.0;Photovoltaics;400V AC;;;;474;530;165;;;;9007947330642;;5 kW
+Fronius Symo GEN24 6.0 Plus 3-phase Hybrid inverter 6kW;FRO.4210153;Fronius;4,210,153;;;1;pcs;Hybrid inverter;;;Symo GEN24 6.0 Plus;Photovoltaics;400V AC;;;;529;595;180;;;;9007947330673;;6 kW
 Fronius Symo GEN24 7.0 Plus 3-phase Hybrid inverter 7kW;FRO.4210154;Fronius;4,210,154;;;1;pcs;Hybrid inverter;;;Symo GEN24 7.0 Plus;Photovoltaics;400V AC;;;;;;;;;;;;7 kW
-Fronius Symo GEN24 8.0 Plus 3-phase Hybrid inverter 8kW;FRO.4210155;Fronius;4,210,155;;;1;pcs;Hybrid inverter;;;Symo GEN24 8.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947330734;;8 kW
+Fronius Symo GEN24 8.0 Plus 3-phase Hybrid inverter 8kW;FRO.4210155;Fronius;4,210,155;;;1;pcs;Hybrid inverter;;;Symo GEN24 8.0 Plus;Photovoltaics;400V AC;;;;529;595;180;;;;9007947330734;;8 kW
 Fronius Symo GEN24 9.0 Plus 3-phase Hybrid inverter 9kW;FRO.4210156;Fronius;4,210,156;;;1;pcs;Hybrid inverter;;;Symo GEN24 9.0 Plus;Photovoltaics;400V AC;;;;;;;;;;;;9 kW
-Fronius Symo GEN24 10.0 Plus 3-phase Hybrid inverter 10kW;FRO.4210157;Fronius;4,210,157;;;1;pcs;Hybrid inverter;;;Symo GEN24 10.0 Plus;Photovoltaics;400V AC;;;;;;;;;;9007947330796;;10 kW
+Fronius Symo GEN24 10.0 Plus 3-phase Hybrid inverter 10kW;FRO.4210157;Fronius;4,210,157;;;1;pcs;Hybrid inverter;;;Symo GEN24 10.0 Plus;Photovoltaics;400V AC;;;;529;595;180;;;;9007947330796;;10 kW
 GoodWe GW10K-ET Hybrid inverter ET Plus+ 10 kW 3-phase;GW.GW10K-ET;GoodWe;GW10K-ET;;;1;pcs;Hybrid inverter;;;GW10K-ET;Photovoltaics;400 V AC;;;;;;;;;;;;10 kW
 Hager XEMA300 – battery Extension flow Energiespeiche;HG.XEMA300;Hager;XEMA300;;;1;pcs;Photovoltaik-Komponente;;;XEMA300;Photovoltaics;;;;;;;;;;;3250615765529;;
 Hager XEMA250 – ATS Umschaltbox, Ersatzstrom for flow R3;HG.XEMA250;Hager;XEMA250;;;1;pcs;Photovoltaik-Komponente;;;XEMA250;Photovoltaics;;;;;;;;;;;3250610145234;;
@@ -72,14 +72,14 @@ Huawei Smart Power Sensor DTSU666-H 3-phase Energy meter 100A with Klappwandlern
 Huawei Smart Power Sensor DTSU666-H 250A 3-phase Energy meter 250A/50mA with Klappwandlern RS485;HUA.DTSU666-H-250A;Huawei;DTSU666-H 250A;;;1;pcs;Smart meter;;;DTSU666-H 250A;Photovoltaics;230/400V AC;250A;;;;;;;;;;;
 Huawei Smart Power Sensor DDSU666-H 1-phase Energy meter 100A with Klappwandler RS485;HUA.DDSU666-H;Huawei;20022248;;;1;pcs;Smart meter;;;DDSU666-H;Photovoltaics;230V AC;100A;;;;;;;;;4059915068427;;
 Huawei EMMA-A02 Energy Management Assistant 3-phase Energiemanager 63A WLAN/FE/RS485;HUA.EMMA-A02;Huawei;02314JES-001;;;1;pcs;Energy manager;;;EMMA-A02;Photovoltaics;230/400V AC;63A;;;;;;;;;4251842805001;;
-Huawei SUN2000-6KTL-M1 3-phase Hybrid inverter 6kW;HUA.SUN2000-6KTL-M1;Huawei;SUN2000-6KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-6KTL-M1;Photovoltaics;400V AC;;;;;;;;;;;;6 kW
-Huawei SUN2000-8KTL-M1 3-phase Hybrid inverter 8kW;HUA.SUN2000-8KTL-M1;Huawei;SUN2000-8KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-8KTL-M1;Photovoltaics;400V AC;;;;;;;;;;;;8 kW
-Huawei SUN2000-10KTL-M1 3-phase Hybrid inverter 10kW;HUA.SUN2000-10KTL-M1;Huawei;SUN2000-10KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-10KTL-M1;Photovoltaics;400V AC;;;;;;;;;;;;10 kW
+Huawei SUN2000-6KTL-M1 3-phase Hybrid inverter 6kW;HUA.SUN2000-6KTL-M1;Huawei;SUN2000-6KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-6KTL-M1;Photovoltaics;400V AC;;;;525;470;146,5;;;;;;6 kW
+Huawei SUN2000-8KTL-M1 3-phase Hybrid inverter 8kW;HUA.SUN2000-8KTL-M1;Huawei;SUN2000-8KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-8KTL-M1;Photovoltaics;400V AC;;;;525;470;146,5;;;;;;8 kW
+Huawei SUN2000-10KTL-M1 3-phase Hybrid inverter 10kW;HUA.SUN2000-10KTL-M1;Huawei;SUN2000-10KTL-M1;;;1;pcs;Hybrid inverter;;;SUN2000-10KTL-M1;Photovoltaics;400V AC;;;;525;470;146,5;;;;;;10 kW
 Huawei SUN2000-15K-MB0 3-phase Hybrid inverter 15kW;HUA.SUN2000-15K-MB0;Huawei;SUN2000-15K-MB0;;;1;pcs;Hybrid inverter;;;SUN2000-15K-MB0;Photovoltaics;400V AC;;;;;;;;;;;;15 kW
 Huawei SUN2000-20K-MB0 3-phase Hybrid inverter 20kW;HUA.SUN2000-20K-MB0;Huawei;SUN2000-20K-MB0;;;1;pcs;Hybrid inverter;;;SUN2000-20K-MB0;Photovoltaics;400V AC;;;;;;;;;;;;20 kW
 Huawei SUN2000-30KTL-M3 3-phase Gewerbe-Inverter 30kW;HUA.SUN2000-30KTL-M3;Huawei;SUN2000-30KTL-M3;;;1;pcs;Inverter;;;SUN2000-30KTL-M3;Photovoltaics;400V AC;;;;;;;;;;;;30 kW
-Huawei LUNA2000-5KW-C0 Power module (BMS) for LUNA2000-S0 Speicher;HUA.LUNA2000-5KW-C0;Huawei;LUNA2000-5KW-C0;;;1;pcs;Battery controller;;;LUNA2000-5KW-C0;Photovoltaics;;;;;;;;;;;;;5 kW
-Huawei LUNA2000-5-E0 Battery module 5kWh Hochvolt LiFePO4 (S0);HUA.LUNA2000-5-E0;Huawei;LUNA2000-5-E0;;;1;pcs;Battery storage;;;LUNA2000-5-E0;Photovoltaics;;;;;;;;;;;;;
+Huawei LUNA2000-5KW-C0 Power module (BMS) for LUNA2000-S0 Speicher;HUA.LUNA2000-5KW-C0;Huawei;LUNA2000-5KW-C0;;;1;pcs;Battery controller;;;LUNA2000-5KW-C0;Photovoltaics;;;;;670;240;150;;;;;;5 kW
+Huawei LUNA2000-5-E0 Battery module 5kWh Hochvolt LiFePO4 (S0);HUA.LUNA2000-5-E0;Huawei;LUNA2000-5-E0;;;1;pcs;Battery storage;;;LUNA2000-5-E0;Photovoltaics;;;;;670;360;150;;;;;;
 Huawei LUNA2000-10KW-C1 Power module (BMS) for LUNA2000-S1 Speicher;HUA.LUNA2000-10KW-C1;Huawei;LUNA2000-10KW-C1;;;1;pcs;Battery controller;;;LUNA2000-10KW-C1;Photovoltaics;;;;;;;;;;;;;10 kW
 Huawei LUNA2000-7-E1 Battery module 6.9kWh Hochvolt LiFePO4 (S1);HUA.LUNA2000-7-E1;Huawei;LUNA2000-7-E1;;;1;pcs;Battery storage;;;LUNA2000-7-E1;Photovoltaics;;;;;;;;;;;;;
 KOSTAL PLENTICORE G3 S 3-phase Hybrid inverter 4-7kW;KOS.PLENTICORE-G3-S;KOSTAL;PLENTICORE G3 S;;;1;pcs;Hybrid inverter;;;PLENTICORE G3 S;Photovoltaics;400V AC;;;;;;;;;;4260558950424;;7 kW

@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T04:36:03Z",
-  "commit": "e79c88a",
+  "database_updated": "2026-12-29T04:42:23Z",
+  "commit": "512395d",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "2b8d58b671bc590d50c7bb3d0018d49caa653fc1852079cbd54df27bb69b2225",
+  "all_sha256": "ab0b48d58d422b8557372eeb134a90238b2343cee8595cdfe81d276b60ed158d",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
       "updated": "2026-12-29T04:36:03Z",
-      "sha256": "d429d38ffcd4e01d0e64b50c76c339b7a52ca25b1ecc07dfd3d97712a8d351d4"
+      "sha256": "6a9fe592dece4b05488106c32f69d56f1392c5553978263139e96aa96b5b6773"
     },
     {
       "id": "abl",
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T03:48:06Z",
+      "updated": "2026-12-29T04:42:23Z",
       "sha256": "411937d63229497aae2509a343d2c606be2ccf54857da8e06a717a4801403a7f"
     },
     {
@@ -386,7 +386,7 @@
       "file": "manufacturers_de/fronius.csv",
       "items": 30,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "f25b8314d37357ef04142e6a1e52c9bb0d290f8b69a91d57a2bf29d790d0ec41"
+      "sha256": "0dd03a2f93b0c24c5b21d1d86f4057184d40e05f770cedeebb44289bab78dd84"
     },
     {
       "id": "fuhrmeister",
@@ -490,7 +490,7 @@
       "file": "manufacturers_de/huawei.csv",
       "items": 16,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "d771bd847d86022f2be357b71db1b71203e6ac539ef5580f64d0d3b17630b52c"
+      "sha256": "e10e1eb47ccc28bd1095a8620b38c0acd97de5befcf3e5923ff1b1cb16f54e03"
     },
     {
       "id": "hoermann",
@@ -929,7 +929,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T04:13:56Z",
+      "updated": "2026-12-29T04:42:23Z",
       "sha256": "47f8422d255eda1b6f5dae8463dedf759df69804c1527c600c4ed425f5043bda"
     },
     {
@@ -977,7 +977,7 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T04:36:03Z",
+      "updated": "2026-12-29T04:42:23Z",
       "sha256": "7e0f6350b28730c0b2c1474f6e50437709eebab7d1c6a8b5336d17656b01fbdd"
     },
     {
@@ -1194,7 +1194,7 @@
       "file": "manufacturers_de/weidmueller.csv",
       "items": 11799,
       "updated": "2026-12-29T03:54:40Z",
-      "sha256": "5e4965348186ed8269b9b396ee6d1aa911df9b9616dc00b7e392eeb651f2c28a"
+      "sha256": "60c32873ba210bdfd39a12339463adbbcc348332279a505ea59189140503b2e5"
     },
     {
       "id": "weinzierl",
