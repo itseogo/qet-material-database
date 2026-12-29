@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-29T19:24:05Z",
-  "commit": "e28e800",
+  "database_updated": "2026-12-29T19:31:04Z",
+  "commit": "a0c66bb",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "0d1fa91f256dc3a3cf129890350616268823f796521467dc2409a9f173f6bc73",
+  "all_sha256": "2be1c9ef2296c27e9a099d1c92f774d9be5317b527f455c55277ddcf030ad96c",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T19:14:02Z",
+      "updated": "2026-12-29T19:31:04Z",
       "sha256": "68a35f7b7c83dcc0ee4ea1cbd96e7d09030a4c570dadd0cafb7ad5b25af118f5"
     },
     {
@@ -434,7 +434,7 @@
       "file": "manufacturers_de/hager.csv",
       "items": 15534,
       "updated": "2026-12-29T18:13:54Z",
-      "sha256": "bcd75ed628d3310da1876c35f292f49f361e11bfbc620cac5aa3b6d633ad4f79"
+      "sha256": "72d62dabe289b07d8768d9bde5e1f16f749385847d39f916ff470831f3f01210"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -849,7 +849,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T19:24:05Z",
+      "updated": "2026-12-29T19:31:04Z",
       "sha256": "afe525333d26bf4290893075b1854a3dc2d9aa46bb3a75504b679aca64f3eebf"
     },
     {
@@ -945,8 +945,8 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T19:14:02Z",
-      "sha256": "eb9f0f2fc2d8d388bb4e97a8cf594cd00a21462cdce5b818efaadf3c0ea888a0"
+      "updated": "2026-12-29T19:31:04Z",
+      "sha256": "304f83fbd95c36fba54c9751e09e920e8c8ab0479200cf56d9cf591631de2d56"
     },
     {
       "id": "schuch",
@@ -993,8 +993,8 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T19:24:05Z",
-      "sha256": "6ca517620c02709a2f48d5cfab1fd04079da5e9af2e7fa5552139a12be29889f"
+      "updated": "2026-12-29T19:31:04Z",
+      "sha256": "f42c060ca352c896a7b5906f2eba07d7510567504e1d665f2ad99cd556d63fe6"
     },
     {
       "id": "sma",
@@ -1009,7 +1009,7 @@
       "name": "Socomec",
       "file": "manufacturers_de/socomec.csv",
       "items": 51,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T19:31:04Z",
       "sha256": "9bdf0981b21a18ea9b947b15f346d43eb8ce1933aa3c75a0febae2deca63707d"
     },
     {
@@ -1217,7 +1217,7 @@
       "name": "Weinzierl",
       "file": "manufacturers_de/weinzierl.csv",
       "items": 17,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T19:31:04Z",
       "sha256": "92dae32e65abea112b62b0245337e2a8d19724446c28c849f9acf8118d2907c8"
     },
     {
