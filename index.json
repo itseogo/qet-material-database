@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T19:59:12Z",
-  "commit": "e3113af",
+  "database_updated": "2026-12-29T20:06:46Z",
+  "commit": "1a743a9",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "0d032bbea172ec0a99e8ecc42dd59bab48a12b015bfe0a9f4aa001e69960252c",
+  "all_sha256": "74e60f5b5f874e71226759427f78f4e8f8cd7b8623e552d7db796d4758f24e13",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers/abb.csv",
       "items": 14982,
       "updated": "2026-12-29T19:31:04Z",
-      "sha256": "bfe58714514bfc829f8897786c6d7b4b1efa14a2b07b39e206ef7a056689e88c"
+      "sha256": "f008f9624b400f8f78d8271cf769618a340139e8568f226c420553a55ee947c6"
     },
     {
       "id": "abl",
@@ -57,7 +57,7 @@
       "name": "Allen-Bradley",
       "file": "manufacturers/allen_bradley.csv",
       "items": 43,
-      "updated": "2026-12-29T19:59:12Z",
+      "updated": "2026-12-29T20:06:46Z",
       "sha256": "d9b240b171d57955fb7df1a6528105eb4f311ef85c374891757fec4bfe0d14ca"
     },
     {
@@ -242,7 +242,7 @@
       "file": "manufacturers/e_dold_soehne_gmbh_co_kg.csv",
       "items": 39,
       "updated": "2026-12-29T17:24:42Z",
-      "sha256": "e40414d723c95dbd67ad753e4f4c767a5a965dcfdddb5c09d1111035bab9560f"
+      "sha256": "26b5b8cfbf75751b89e77254f62d6dba3dc6116d281a03c63f8ce5e1c208fda8"
     },
     {
       "id": "easylan",
@@ -441,7 +441,7 @@
       "name": "Hans Turck GmbH & Co. KG",
       "file": "manufacturers/hans_turck_gmbh_co_kg.csv",
       "items": 47,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T20:06:46Z",
       "sha256": "5f1ebed7e9af11ef816710b9b849aab1d85eca030e884121d282ed97aa6715d4"
     },
     {
@@ -801,7 +801,7 @@
       "name": "Panasonic",
       "file": "manufacturers/panasonic.csv",
       "items": 22,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T20:06:46Z",
       "sha256": "cf83056e8ec97d4d53271126cb4c060a2d79c9f318bc9e4cad9d07e7800d088a"
     },
     {
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T19:59:12Z",
-      "sha256": "bf50f2ee7b481c617f411f7299a342ae44e919f407ad2ad8bd2327ed19f35c8a"
+      "updated": "2026-12-29T20:06:46Z",
+      "sha256": "0d63cd2ba782fec1bfa0b797bb942052e4bd17fe38daaf5aaac6406d7d27eae3"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -1186,7 +1186,7 @@
       "file": "manufacturers/wago.csv",
       "items": 9024,
       "updated": "2026-12-29T19:59:12Z",
-      "sha256": "9ed9b307dce296ab7ded815112be31b21732a269f6a0c5bad47fcb54cffe171d"
+      "sha256": "913c8500601b50106889ff1cfe15eea395c703ad74c3f7dc630411d7156c5445"
     },
     {
       "id": "walther_werke",
