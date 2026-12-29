@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-29T18:47:19Z",
-  "commit": "b85debb",
+  "database_updated": "2026-12-29T18:53:28Z",
+  "commit": "ded337b",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "58dda953d54cc5bae34eca5dce1fa7834b20f4c6dd02dba023972d91c8b643e2",
+  "all_sha256": "4c5473703c4dc8c32f1545e733e7c6cce2b099a2e933a8ec4d23814bccdb7768",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T18:21:15Z",
+      "updated": "2026-12-29T18:53:28Z",
       "sha256": "37bc5e09e6e7c818bc869ac2c64f3b4d6feb0775436f19299b1a38fbcfcfac58"
     },
     {
@@ -257,8 +257,8 @@
       "name": "Eaton",
       "file": "manufacturers/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T18:27:56Z",
-      "sha256": "1d594ff7740127af31eb78d9d0ce2ea18ccccc1d1a4515913e81cde81ac5760f"
+      "updated": "2026-12-29T18:53:28Z",
+      "sha256": "3d95603507d76a00d5b9717ce9f346069f9fd2b813c9fe08b03ba91c40fca3c9"
     },
     {
       "id": "efb_elektronik",
@@ -849,7 +849,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T18:47:19Z",
+      "updated": "2026-12-29T18:53:28Z",
       "sha256": "0380cf52b4ecef32a8c8ab5346d745b87afc4468d43ed184a42ead746f0bf05a"
     },
     {
@@ -946,7 +946,7 @@
       "file": "manufacturers/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-29T18:34:44Z",
-      "sha256": "f22b6f0e66748e6f8b781df83dd2ca9b1ce9f837bfb9840b033dd8b7890ab3c6"
+      "sha256": "bcfd9f56854390dc75caadde976a7fd10c9cb2a056cb013d1e719077e1c41095"
     },
     {
       "id": "schuch",
@@ -993,7 +993,7 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T18:47:19Z",
+      "updated": "2026-12-29T18:53:28Z",
       "sha256": "823a75f7f7a22aeaf2e1fd2a6ec4eac9fa4b8cc48dfdf3e14a14f84403e35501"
     },
     {

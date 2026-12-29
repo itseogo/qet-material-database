@@ -109,9 +109,9 @@ Eaton NZM1-XAHIV24AC/DC – Arbeitsstromauslöser, 24 V AC/DC, +1 Frü;EA.259774
 Eaton ZFS61/62-NZM7 – Externes Warnschild, deutsch/englisch;EA.272525;Eaton;272525;;;1;stk;Schaltgerät / Relais / Schütz;;;ZFS61/62-NZM7;Relais, Schütze;;;;;;;;;;;4015082725259;;
 Eaton DILEEM-10-G-C(24VDC) – Leistungsschütz, 24 V DC, 3-polig, 380 V;EA.230052;Eaton;230052;;;1;stk;Schaltgerät / Relais / Schütz;;;DILEEM-10-G-C(24VDC);Relais, Schütze;24 V DC;;;;45;58;54;;;;4015082300524;;
 Eaton T0-1-8200/I1/SVB-SW – Hauptschalter, T0, 20 A, Aufbau, 1 Bauei;EA.207146;Eaton;207146;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-1-8200/I1/SVB-SW;Relais, Schütze;;20 A;;;80;137;95;;;;4015082071462;;
-Eaton P1-25/E – EIN-AUS-Schalter, P1, 25 A, Einbau, 3-po;EA.038724;Eaton;038724;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/E;Relais, Schütze;;25 A;;;;;;;;;4015080387244;;
-Eaton P1-32/E – EIN-AUS-Schalter, P1, 32 A, Einbau, 3-po;EA.079065;Eaton;079065;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/E;Relais, Schütze;;32 A;;;;;;;;;4015080790655;;
-Eaton P3-63/E – EIN-AUS-Schalter, P3, 63 A, Einbau, 3-po;EA.026861;Eaton;026861;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/E;Relais, Schütze;;63 A;;;;;;;;;4015080268611;;
+Eaton P1-25/E – EIN-AUS-Schalter, P1, 25 A, Einbau, 3-po;EA.038724;Eaton;038724;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/E;Relais, Schütze;;25 A;;;49;70;95;;;;4015080387244;;
+Eaton P1-32/E – EIN-AUS-Schalter, P1, 32 A, Einbau, 3-po;EA.079065;Eaton;079065;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/E;Relais, Schütze;;32 A;;;49;70;95;;;;4015080790655;;
+Eaton P3-63/E – EIN-AUS-Schalter, P3, 63 A, Einbau, 3-po;EA.026861;Eaton;026861;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/E;Relais, Schütze;;63 A;;;87;87;96;;;;4015080268611;;
 Eaton P1-25/EA/SVB – Hauptschalter, P1, 25 A, Einbau, 3-polig;EA.041097;Eaton;041097;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/EA/SVB;Relais, Schütze;;25 A;;;49;70;120;;;;4015080410973;;
 Eaton T3-3-8212/E – Umschalter, 32 A, Einbau, 3 Kontakteinhe;EA.068956;Eaton;068956;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-3-8212/E;Relais, Schütze;;32 A;;;;;;;;;4015080689560;;
 Eaton T3-3-8401/E – Wendeschalter, 32 A, Einbau, 3 Kontaktei;EA.030992;Eaton;030992;;;1;stk;Schaltgerät / Relais / Schütz;;;T3-3-8401/E;Relais, Schütze;;32 A;;;;;;;;;4015080309925;;
@@ -1821,7 +1821,7 @@ Eaton P1-25/EA/SVB-SW/N/HI – Hauptschalter, P1, 25 A, Einbau, 3-polig;EA.05074
 Eaton P1-25/E/N – EIN-AUS-Schalter, P1, 25 A, Einbau, 3-po;EA.076845;Eaton;076845;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/E/N;Relais, Schütze;;25 A;;;;;;;;;4015080768456;;
 Eaton P1-25/E-RT – EIN-AUS-Schalter, P1, 25 A, Einbau, 3-po;EA.002388;Eaton;002388;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/E-RT;Relais, Schütze;;25 A;;;;;;;;;4015080023883;;
 Eaton P1-25/EZ – EIN-AUS-Schalter, P1, 25 A, Zentraleinba;EA.041250;Eaton;041250;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/EZ;Relais, Schütze;;25 A;;;;;;;;;4015080412502;;
-Eaton P1-25/IVS – EIN-AUS-Schalter, P1, 25 A, Verteilerein;EA.052962;Eaton;052962;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/IVS;Relais, Schütze;;25 A;;;;;;;;;4015080529620;;
+Eaton P1-25/IVS – EIN-AUS-Schalter, P1, 25 A, Verteilerein;EA.052962;Eaton;052962;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/IVS;Relais, Schütze;;25 A;;;54;70;91;;;;4015080529620;;
 Eaton P1-25/IVS/N – EIN-AUS-Schalter, P1, 25 A, Verteilerein;EA.083964;Eaton;083964;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/IVS/N;Relais, Schütze;;25 A;;;;;;;;;4015080839644;;
 Eaton P1-25/IVS-RT – EIN-AUS-Schalter, P1, 25 A, Verteilerein;EA.013140;Eaton;013140;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/IVS-RT;Relais, Schütze;;25 A;;;;;;;;;4015080131403;;
 Eaton P1-25/V/SVB/HI11 – Hauptschalter, P1, 25 A, Zwischenbau, 3-;EA.095826;Eaton;095826;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/V/SVB/HI11;Relais, Schütze;;25 A;;;;;;;;;4015080958260;;
@@ -1840,7 +1840,7 @@ Eaton P1-32/E/N – EIN-AUS-Schalter, P1, 32 A, Einbau, 3-po;EA.093456;Eaton;093
 Eaton P1-32/E-RT – EIN-AUS-Schalter, P1, 32 A, Einbau, 3-po;EA.003197;Eaton;003197;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/E-RT;Relais, Schütze;;32 A;;;;;;;;;4015080031970;;
 Eaton P1-32/EZ – EIN-AUS-Schalter, P1, 32 A, Zentraleinba;EA.048369;Eaton;048369;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/EZ;Relais, Schütze;;32 A;;;;;;;;;4015080483694;;
 Eaton P1-32/EZ/N – EIN-AUS-Schalter, P1, 32 A, Zentraleinba;EA.095829;Eaton;095829;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/EZ/N;Relais, Schütze;;32 A;;;;;;;;;4015080958291;;
-Eaton P1-32/IVS – EIN-AUS-Schalter, P1, 32 A, Verteilerein;EA.093303;Eaton;093303;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/IVS;Relais, Schütze;;32 A;;;;;;;;;4015080933038;;
+Eaton P1-32/IVS – EIN-AUS-Schalter, P1, 32 A, Verteilerein;EA.093303;Eaton;093303;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/IVS;Relais, Schütze;;32 A;;;54;70;90;;;;4015080933038;;
 Eaton P1-32/IVS/HI11 – EIN-AUS-Schalter, P1, 32 A, Verteilerein;EA.069728;Eaton;069728;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/IVS/HI11;Relais, Schütze;;32 A;;;;;;;;;4015080697282;;
 Eaton P1-32/IVS/N – EIN-AUS-Schalter, P1, 32 A, Verteilerein;EA.010402;Eaton;010402;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/IVS/N;Relais, Schütze;;32 A;;;;;;;;;4015080104025;;
 Eaton P1-32/IVS-RT – EIN-AUS-Schalter, P1, 32 A, Verteilerein;EA.022632;Eaton;022632;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/IVS-RT;Relais, Schütze;;32 A;;;;;;;;;4015080226321;;
@@ -1850,7 +1850,7 @@ Eaton P1-32/V/SVB/N/HI11 – Hauptschalter, P1, 32 A, Zwischenbau, 3-;EA.062605;
 Eaton P1-32/V/SVB-SW – Hauptschalter, P1, 32 A, Zwischenbau, 3-;EA.055484;Eaton;055484;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/V/SVB-SW;Relais, Schütze;;32 A;;;;;;;;;4015080554844;;
 Eaton P1-32/V/SVB-SW/HI11 – Hauptschalter, P1, 32 A, Zwischenbau, 3-;EA.017518;Eaton;017518;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/V/SVB-SW/HI11;Relais, Schütze;;32 A;;;;;;;;;4015080175186;;
 Eaton P1DILEM – Parallelverbinder, Hauptstromklemmen, fü;EA.019095;Eaton;019095;;;1;stk;Schaltgerät / Relais / Schütz;;;P1DILEM;Relais, Schütze;;;;;;;;;;;4015080190950;;
-Eaton P3-100/E – EIN-AUS-Schalter, P3, 100 A, Einbau, 3-p;EA.067201;Eaton;067201;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/E;Relais, Schütze;;100 A;;;;;;;;;4015080672012;;
+Eaton P3-100/E – EIN-AUS-Schalter, P3, 100 A, Einbau, 3-p;EA.067201;Eaton;067201;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/E;Relais, Schütze;;100 A;;;90;90;100;;;;4015080672012;;
 Eaton P3-100/EA/SVB – Hauptschalter, P3, 100 A, Einbau, 3-poli;EA.074320;Eaton;074320;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/EA/SVB;Relais, Schütze;;100 A;;;87;102;128;;;;4015080743200;;
 Eaton P3-100/EA/SVB/2HI11 – Hauptschalter, P3, 100 A, Einbau, 3-poli;EA.012723;Eaton;012723;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/EA/SVB/2HI11;Relais, Schütze;;100 A;;;87;102;128;;;;4015080127239;;
 Eaton P3-100/EA/SVB/HI11 – Hauptschalter, P3, 40 A, Einbau, 3-polig;EA.029383;Eaton;029383;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/EA/SVB/HI11;Relais, Schütze;;40 A;;;87;102;128;;;;4015080293835;;
@@ -1860,7 +1860,7 @@ Eaton P3-100/EA/SVB-SW – Hauptschalter, P3, 100 A, Einbau, 3-poli;EA.062603;Ea
 Eaton P3-100/EA/SVB-SW/HI1 – Hauptschalter, P3, 100 A, Einbau, 3-poli;EA.031756;Eaton;031756;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/EA/SVB-SW/HI1;Relais, Schütze;;100 A;;;87;102;128;;;;4015080317562;;
 Eaton P3-100/EA/SVB-SW/N – Hauptschalter, P3, 100 A, Einbau, 3-poli;EA.022263;Eaton;022263;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/EA/SVB-SW/N;Relais, Schütze;;100 A;;;87;102;128;;;;4015080222637;;
 Eaton P3-100/E-RT – EIN-AUS-Schalter, P3, 100 A, Einbau, 3-p;EA.007189;Eaton;007189;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/E-RT;Relais, Schütze;;100 A;;;;;;;;;4015080071891;;
-Eaton P3-100/IVS – EIN-AUS-Schalter, P3, 100 A, Verteilerei;EA.081439;Eaton;081439;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/IVS;Relais, Schütze;;100 A;;;;;;;;;4015080814399;;
+Eaton P3-100/IVS – EIN-AUS-Schalter, P3, 100 A, Verteilerei;EA.081439;Eaton;081439;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/IVS;Relais, Schütze;;100 A;;;90;90;90;;;;4015080814399;;
 Eaton P3-100/IVS-RT – EIN-AUS-Schalter, P3, 100 A, Installatio;EA.086185;Eaton;086185;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/IVS-RT;Relais, Schütze;;100 A;;;;;;;;;4015080861850;;
 Eaton P3-100/V/SVB/HI11 – Hauptschalter, P3, 100 A, Zwischenbau, 3;EA.034129;Eaton;034129;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/V/SVB/HI11;Relais, Schütze;;100 A;;;;;;;;;4015080341291;;
 Eaton P3-100/V/SVB/N – Hauptschalter, P3, 100 A, Zwischenbau, 3;EA.024636;Eaton;024636;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/V/SVB/N;Relais, Schütze;;100 A;;;;;;;;;4015080246367;;
@@ -1874,7 +1874,7 @@ Eaton P3-63/EA/SVB-SW – Hauptschalter, P3, 63 A, Einbau, 3-polig;EA.057857;Eat
 Eaton P3-63/EA/SVB-SW/HI11 – Hauptschalter, P3, 63 A, Einbau, 3-polig;EA.022264;Eaton;022264;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/EA/SVB-SW/HI11;Relais, Schütze;;63 A;;;87;102;128;;;;4015080222644;;
 Eaton P3-63/EA/SVB-SW/N – Hauptschalter, P3, 63 A, Einbau, 3-polig;EA.012771;Eaton;012771;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/EA/SVB-SW/N;Relais, Schütze;;63 A;;;87;102;128;;;;4015080127710;;
 Eaton P3-63/E-RT – EIN-AUS-Schalter, P3, 63 A, Einbau, 3-po;EA.005743;Eaton;005743;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/E-RT;Relais, Schütze;;63 A;;;;;;;;;4015080057437;;
-Eaton P3-63/IVS – EIN-AUS-Schalter, P3, 63 A, Verteilerein;EA.041099;Eaton;041099;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/IVS;Relais, Schütze;;63 A;;;;;;;;;4015080410997;;
+Eaton P3-63/IVS – EIN-AUS-Schalter, P3, 63 A, Verteilerein;EA.041099;Eaton;041099;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/IVS;Relais, Schütze;;63 A;;;72;83;87;;;;4015080410997;;
 Eaton P3-63/IVS/HI11 – EIN-AUS-Schalter, P3, 63 A, Verteilerein;EA.081593;Eaton;081593;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/IVS/HI11;Relais, Schütze;;63 A;;;;;;;;;4015080815938;;
 Eaton P3-63/IVS/N – EIN-AUS-Schalter, P3, 63 A, Verteilerein;EA.022267;Eaton;022267;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/IVS/N;Relais, Schütze;;63 A;;;;;;;;;4015080222675;;
 Eaton P3-63/IVS-RT – EIN-AUS-Schalter, P3, 63 A, Installation;EA.045845;Eaton;045845;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/IVS-RT;Relais, Schütze;;63 A;;;;;;;;;4015080458456;;
@@ -3356,7 +3356,7 @@ Eaton NZM1-XDV-MODAN – Drehantrieb, Modan-Türkupplung, Drehgrif;EA.285763;Eat
 Eaton +PMIN(*)/PMAX(*) – Druckeinstellung, werkseitig;EA.203948;Eaton;203948;;;1;stk;Schaltgerät / Relais / Schütz;;;+PMIN(*)/PMAX(*);Relais, Schütze;;;;;;;;;;;;;
 Eaton MSC-D-2,5-M7(230V50H – Direktstarter, 380 V 400 V 415 V: 0,75 k;EA.102952;Eaton;102952;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-D-2,5-M7(230V50H;Relais, Schütze;380 V;;;;45;180;95;;;;4015081027910;;
 Eaton DILM32-01(230V50/60H – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277300;Eaton;277300;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-01(230V50/60H;Relais, Schütze;380 V;;;;45;85;97;;;;4015082773007;;
-Eaton P3-63/E/SVB – Hauptschalter, P3, 63 A, Einbau, 3-polig;EA.110199;Eaton;110199;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/E/SVB;Relais, Schütze;;63 A;;;;;;;;;4015081097562;;
+Eaton P3-63/E/SVB – Hauptschalter, P3, 63 A, Einbau, 3-polig;EA.110199;Eaton;110199;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-63/E/SVB;Relais, Schütze;;63 A;;;87;87;96;;;;4015081097562;;
 Eaton T0-4-8902/I1 – Umschalter, 20 A, Aufbau, 4 Baueinheiten;EA.218985;Eaton;218985;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-4-8902/I1;Relais, Schütze;;20 A;;;80;137;95;;;;4015082189853;;
 Eaton DILM32-10(415V50HZ,4 – Leistungsschütz, 3-polig, 380 V 400 V 15;EA.277263;Eaton;277263;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM32-10(415V50HZ,4;Relais, Schütze;380 V;;;;45;85;97;;;;4015082772635;;
 Eaton DILMC115(RAC240) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239736;Eaton;239736;;;1;stk;Schaltgerät / Relais / Schütz;;;DILMC115(RAC240);Relais, Schütze;380 V;;;;;;;;;;4015082397364;;
@@ -3364,7 +3364,7 @@ Eaton MSC-R-10-M7(230V50HZ – Wendestarter, 380 V 400 V 415 V: 3 kW, I;EA.10298
 Eaton DMM-63/1+SK – Lasttrennschalter, DMM, 63 A, 3P + N (ni;EA.1314159;Eaton;1314159;;;1;stk;Schaltgerät / Relais / Schütz;;;DMM-63/1+SK;Relais, Schütze;;63 A;;;;;;;;;8711426383845;;
 Eaton MSC-DEA-1,2-M7(24VDC – Direktstarter, 380 V 400 V 415 V: 0,37 k;EA.121753;Eaton;121753;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-DEA-1,2-M7(24VDC;Relais, Schütze;380 V;;;;;;;;;;4015081195633;;
 Eaton MSC-DEA-1,2-M17(24VD – Direktstarter, 380 V 400 V 415 V: 0,37 k;EA.168804;Eaton;168804;;;1;stk;Schaltgerät / Relais / Schütz;;;MSC-DEA-1,2-M17(24VD;Relais, Schütze;380 V;;;;;;;;;;4015081652952;;
-Eaton P1-32/E/SVB – Hauptschalter, P1, 32 A, Einbau, 3-polig;EA.110198;Eaton;110198;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/E/SVB;Relais, Schütze;;32 A;;;;;;;;;4015081097555;;
+Eaton P1-32/E/SVB – Hauptschalter, P1, 32 A, Einbau, 3-polig;EA.110198;Eaton;110198;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-32/E/SVB;Relais, Schütze;;32 A;;;49;70;95;;;;4015081097555;;
 Eaton T0-4-8343/I1 – EIN-AUS-Schalter, T0, 20 A, Aufbau, 4 Ba;EA.222718;Eaton;222718;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-4-8343/I1;Relais, Schütze;;20 A;;;80;137;95;;;;4015082227180;;
 Eaton C22-DL-W-K10-24-P5 – Leuchtdrucktaste, flach, tastend, 1 S, w;EA.181307;Eaton;181307;;;1;stk;Schaltgerät / Relais / Schütz;;;C22-DL-W-K10-24-P5;Relais, Schütze;;;;;;;;;;;4015081761753;;
 Eaton C22-L-G-24-P5 – Leuchtmelder, flach, Kabel (schwarz) mit;EA.181139;Eaton;181139;;;1;stk;Schaltgerät / Relais / Schütz;;;C22-L-G-24-P5;Relais, Schütze;;;;;;;;;;;4015081760787;;
@@ -3553,7 +3553,7 @@ Eaton DILM115(RAC440) – Leistungsschütz, 3-polig, 380 V 400 V 55;EA.239549;Ea
 Eaton P1-25/I1/SVB – Hauptschalter, P1, 25 A, Aufbau, 3-polig;EA.233987;Eaton;233987;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/I1/SVB;Relais, Schütze;;25 A;;;;;;;;;4015082339876;;
 Eaton NZM2-XR220-250DC – Fernantrieb, 220-250VAC, für Größe 2;EA.259842;Eaton;259842;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM2-XR220-250DC;Relais, Schütze;250VAC;;;;;;;;;;4015082598426;;
 Eaton ZEB65-45-GF – Motorschutzrelais, Direktmontage, Erdsch;EA.136503;Eaton;136503;;;1;stk;Schaltgerät / Relais / Schütz;;;ZEB65-45-GF;Relais, Schütze;;;;;;;;;;;4015081332830;;
-Eaton P1-25/E/SVB – Hauptschalter, P1, 25 A, Einbau, 3-polig;EA.110197;Eaton;110197;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/E/SVB;Relais, Schütze;;25 A;;;;;;;;;4015081097548;;
+Eaton P1-25/E/SVB – Hauptschalter, P1, 25 A, Einbau, 3-polig;EA.110197;Eaton;110197;;;1;stk;Schaltgerät / Relais / Schütz;;;P1-25/E/SVB;Relais, Schütze;;25 A;;;49;70;95;;;;4015081097548;;
 Eaton T0-3-20/E – Wendeschalter, 20 A, Einbau, 3 Kontaktei;EA.013234;Eaton;013234;;;1;stk;Schaltgerät / Relais / Schütz;;;T0-3-20/E;Relais, Schütze;;20 A;;;48;48;82;;;;4015080132349;;
 Eaton M30C-FDL-A – Leuchtdrucktaste, RMQ-Titan, flach, tast;EA.182924;Eaton;182924;;;1;stk;Schaltgerät / Relais / Schütz;;;M30C-FDL-A;Relais, Schütze;;;;;;;;;;;4015081778515;;
 Eaton M30C-FDL-Y – Leuchtdrucktaste, RMQ-Titan, flach, tast;EA.182928;Eaton;182928;;;1;stk;Schaltgerät / Relais / Schütz;;;M30C-FDL-Y;Relais, Schütze;;;;;;;;;;;4015081778553;;
@@ -5582,7 +5582,7 @@ Eaton N4-4-1400-S1-DC – Trennschalter 4p 1400 A 1000 V DC;EA.119887;Eaton;1198
 Eaton NZM4-4-XKV2P – Anschlussbrücke mit Abdeckung, 4p, /2p;EA.119888;Eaton;119888;;;1;stk;Schaltgerät / Relais / Schütz;;;NZM4-4-XKV2P;Relais, Schütze;;;;;;;;;;;4015081177363;;
 Eaton N4-4-1600-S15-DC – Trennschalter 4p 1600 A 1500 V DC;EA.166417;Eaton;166417;;;1;stk;Schaltgerät / Relais / Schütz;;;N4-4-1600-S15-DC;Relais, Schütze;1500 V DC;1600 A;;;;;;;;;4015081629251;;
 Eaton RASP5-2402A31-512000 – Drehzahlsteller, 2.4 A, 0.75 kW, Sensor-;EA.198543;Eaton;198543;;;1;stk;Schaltgerät / Relais / Schütz;;;RASP5-2402A31-512000;Relais, Schütze;;2.4 A;;;;;;;;;4015081964185;;0,75 kW
-Eaton P3-100/E/SVB – Hauptschalter, P3, 100 A, Einbau, 3-poli;EA.110200;Eaton;110200;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/E/SVB;Relais, Schütze;;100 A;;;;;;;;;4015081097579;;
+Eaton P3-100/E/SVB – Hauptschalter, P3, 100 A, Einbau, 3-poli;EA.110200;Eaton;110200;;;1;stk;Schaltgerät / Relais / Schütz;;;P3-100/E/SVB;Relais, Schütze;;100 A;;;90;90;100;;;;4015081097579;;
 Eaton DILM250/22(RAC500) – Leistungsschütz, 380 V 400 V 132 kW, 2 S;EA.208202;Eaton;208202;;;1;stk;Schaltgerät / Relais / Schütz;;;DILM250/22(RAC500);Relais, Schütze;380 V;;;;;;;;;;4015082082024;;132 kW
 Eaton ZFS68-P3 – Träger mit Schild, Verwendbar für T5, T5;EA.065754;Eaton;065754;;;1;stk;Schaltgerät / Relais / Schütz;;;ZFS68-P3;Relais, Schütze;;;;;;;;;;;4015080657545;;
 Eaton P5-250/V/SVB-SW/N – Hauptschalter, P5, 250 A, Zwischenbau, 3;EA.280947;Eaton;280947;;;1;stk;Schaltgerät / Relais / Schütz;;;P5-250/V/SVB-SW/N;Relais, Schütze;;250 A;;;;;;;;;4015082809478;;
