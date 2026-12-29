@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-29T18:13:54Z",
-  "commit": "d9019a9",
+  "database_updated": "2026-12-29T18:21:15Z",
+  "commit": "6a1e6e1",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "0ec26bdeb0987202e3e3f8ee5aa60913f35e16a0a5848a51b7b479e78560921c",
+  "all_sha256": "294ff9be7335f97ebcc8a1fb3878dbab6ff4fffe49ac59bdce816db3ca373c91",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T18:03:57Z",
+      "updated": "2026-12-29T18:21:15Z",
       "sha256": "af807b01bab843b1cfcc2341a4f8896b49e73f222c4335b0287e2b7fecd3512e"
     },
     {
@@ -257,8 +257,8 @@
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T18:03:57Z",
-      "sha256": "49645370050457cf9b978a624b13726e4256d212d70a0a13f955a60cc8dc3a85"
+      "updated": "2026-12-29T18:21:15Z",
+      "sha256": "4f05c8c41d7cdc86b4723a127ee344ab6c94c8cdf8a7505db5bcb6af42132b00"
     },
     {
       "id": "efb_elektronik",
@@ -945,8 +945,8 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T18:13:54Z",
-      "sha256": "7e24ccd1dc7ad71e68172a3ecdd0a7ed4a43ac0089512699c21b9285b487ce5c"
+      "updated": "2026-12-29T18:21:15Z",
+      "sha256": "848a39f712d7f1df01e795682c23b357ae2456e3943d91009cfe6f36cdd5a749"
     },
     {
       "id": "schuch",
@@ -994,7 +994,7 @@
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
       "updated": "2026-12-29T18:13:54Z",
-      "sha256": "c5411dc787ea91d8522c5998ba32a6c4c7b336b6e206ba45eda319fd09886741"
+      "sha256": "2a1aec59f998108bfecc890d28e6894dc34ddee0e78c3fbbd2928ea8d1b06933"
     },
     {
       "id": "sma",
@@ -1209,8 +1209,8 @@
       "name": "Weidmüller",
       "file": "manufacturers_de/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T18:13:54Z",
-      "sha256": "48c6e3f67e0d54b91ef2ff17a8608816e70ff518dd91a1f6ac236ea784195e28"
+      "updated": "2026-12-29T18:21:15Z",
+      "sha256": "c0f051b9fd1dec7161ab5dc6b6fb95678a51d623baca7249e0f53b1745dc27df"
     },
     {
       "id": "weinzierl",
