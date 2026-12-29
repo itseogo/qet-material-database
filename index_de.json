@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-29T22:26:47Z",
-  "commit": "095b7c8",
+  "database_updated": "2026-12-29T23:37:05Z",
+  "commit": "9643c61",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "74d45823607986053e259a2a05ed29c9e2cffc49d0c6547f1f04f65edb8cf2d6",
+  "all_sha256": "8c9b2f067bed43bf1a9fde349c358b0035f6f31bd0e551fe39e0c1b809214756",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T22:26:47Z",
+      "updated": "2026-12-29T23:37:05Z",
       "sha256": "37d081ce0f52a3e69268f46e928204240fa35174962a44a64e6aebebf06ea326"
     },
     {
@@ -946,7 +946,7 @@
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-29T19:59:12Z",
-      "sha256": "d361a9055c8e69dc339b2c32e8bc793d51336e6fa7401c3dc98c6da91c8f4314"
+      "sha256": "679f94df30d7c121cfee5261625bc1a9b54203c62d43ed395b87d6a374091728"
     },
     {
       "id": "schuch",
