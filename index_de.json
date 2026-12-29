@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T00:33:51Z",
-  "commit": "d4a3427",
+  "database_updated": "2026-12-29T00:40:15Z",
+  "commit": "6837247",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "6be3c59caeec5be50142520c53ee1f95e5fa0d0b494f03c886d6d3e5befec0ec",
+  "all_sha256": "905c1689be68b32032d48d30b9a699e3ba568260983313c7f2620dea0ec3d390",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
       "updated": "2026-12-29T00:33:51Z",
-      "sha256": "1150e1f180844343bfdf13facc91aedbda27697cac71e71bd6a26d7e6f8b5aed"
+      "sha256": "cd49f3dc57aa0557a1c474a9b3b2604549e79d8ca1da90de7e5d462be484f1a4"
     },
     {
       "id": "abl",
@@ -258,7 +258,7 @@
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
       "updated": "2026-12-29T00:33:51Z",
-      "sha256": "be6ed5c82788b287c8daff5da3e1674821713c44a60e5e75cadc19263f186626"
+      "sha256": "7a6abb1b92470c591989605289709e7d1d5045b72b4cfff1104f9cbf3d22631e"
     },
     {
       "id": "efb_elektronik",
@@ -841,7 +841,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T00:21:28Z",
+      "updated": "2026-12-29T00:40:15Z",
       "sha256": "01be46da30ba73382da68b309b51c7ec78ac72503d98c490100783dc156f91e7"
     },
     {
@@ -929,7 +929,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T00:33:51Z",
+      "updated": "2026-12-29T00:40:15Z",
       "sha256": "2ac866bf4e52ad1ad9036a904fe388935937398c56a54746ae9651c347f2ce52"
     },
     {
@@ -977,8 +977,8 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T00:33:51Z",
-      "sha256": "e47c04992c08722508bb75cbff9c5f5e35bbdeefe05928173f794a0ec1b685c7"
+      "updated": "2026-12-29T00:40:15Z",
+      "sha256": "c098171b47cc6f8ace0d67fa387ed04706f54bdc59cacca16fd5548834778e67"
     },
     {
       "id": "sma",
@@ -1193,7 +1193,7 @@
       "name": "Weidmüller",
       "file": "manufacturers_de/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T00:08:04Z",
+      "updated": "2026-12-29T00:40:15Z",
       "sha256": "fc8e6d8d4b13770a1162734b1ff35f09e461b2e1b58ed55b9e45748fd2b65a83"
     },
     {
