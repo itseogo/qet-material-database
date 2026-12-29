@@ -617,7 +617,7 @@ Rittal SV 3091.000 – Systemabdeckung BxT 200x110 mm (für 60/1;RT.3091.000;Rit
 Rittal SK 3108.024 – Schaltschrankinnenlüfter 24 V (DC) 160 m;RT.3108.024;Rittal;3108.024;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SK 3108.024;Mechanik;24 V;0,15A;;;;;;;;;4028177220508;;3,5W
 Rittal SK 3108.100 – Schaltschrankinnenlüfter 230 V, 50/60 Hz;RT.3108.100;Rittal;3108.100;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SK 3108.100;Mechanik;230 V;;;;;;;;;;4028177220485;;
 Rittal SK 3108.115 – Schaltschrankinnenlüfter 115 V, 50/60 Hz;RT.3108.115;Rittal;3108.115;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SK 3108.115;Mechanik;115 V;;;;;;;;;;4028177220492;;
-Rittal SK 3138.000 – Dachentlüftung, ohne Lüftermotor;RT.3138.000;Rittal;3138.000;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SK 3138.000;Mechanik;;;;;;;;;;;4028177709188;;
+Rittal SK 3138.000 – Dachentlüftung, ohne Lüftermotor;RT.3138.000;Rittal;3138.000;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SK 3138.000;Mechanik;;;;;400;133;400;;;;4028177709188;;
 Rittal SK 3144.000 – Drucklüfter 482,6 mm (19 Zoll) 2 HE Luft;RT.3144.000;Rittal;3144.000;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SK 3144.000;Mechanik;;;;;;;;;;;4028177037137;;
 Rittal SK 3176.000 – Frontaustrittsgitter 2 HE bei Einsatz vo;RT.3176.000;Rittal;3176.000;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SK 3176.000;Mechanik;;;;;;;;;;;4028177038196;;
 Rittal SK 3201.070 – Master/Slave Adapter für 3201.200/.300;RT.3201.070;Rittal;3201.070;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SK 3201.070;Mechanik;;;;;;;;;;;4028177598690;;
@@ -1697,7 +1697,7 @@ Rittal IW 6903.200 – Papierentnahme-Klappe;RT.6903.200;Rittal;6903.200;;;1;stk
 Rittal DK 7000.990 – Federmuttern mit Schrauben, M6, 50 Stück;RT.7000.990;Rittal;7000.990;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;DK 7000.990;Mechanik;;;;;;;;;;;4028177122581;;
 Rittal DK 7010.180 – Access Control, Anbindung über CAN-Bus S;RT.7010.180;Rittal;7010.180;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;DK 7010.180;Mechanik;;;;;;;;;;;4069196000665;;
 Rittal DK 7030.051 – Entstörglied für Lüfter, verhindert über;RT.7030.051;Rittal;7030.051;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;DK 7030.051;Mechanik;;;;;;;;;;;4028177701311;;
-Rittal DK 7030.087 – Kabelabfangbügel für 19 -Montageeinheit;RT.7030.087;Rittal;7030.087;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;DK 7030.087;Mechanik;;;;;;;;;;;4028177701229;;
+Rittal DK 7030.087 – Kabelabfangbügel für 19 -Montageeinheit;RT.7030.087;Rittal;7030.087;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;DK 7030.087;Mechanik;;;;;482.6;44;132;;;;4028177701229;;
 Rittal VX 7030.262 – Sichttür VX IT mit Notbelüftung, BxH=600;RT.7030.262;Rittal;7030.262;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;VX 7030.262;Mechanik;;;;;;600;;;;;4028177925861;;
 Rittal VX 7030.263 – Sichttür VX IT mit Notbelüftung, BxH=800;RT.7030.263;Rittal;7030.263;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;VX 7030.263;Mechanik;;;;;;800;;;;;4028177925878;;
 Rittal VX 7030.265 – Sichttür VX IT mit Notbelüftung, BxH=800;RT.7030.265;Rittal;7030.265;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;VX 7030.265;Mechanik;;;;;;800;;;;;4028177925892;;
@@ -2505,11 +2505,11 @@ Rittal SV 9346.460 – Anschlussraum-Abdeckung (lang) für NH-Le;RT.9346.460;Rit
 Rittal SV 9350.075 – Schienenverbinder für E-Cu 12x5-15x10 mm;RT.9350.075;Rittal;9350.075;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9350.075;Mechanik;;;;;;;;;;;4028177504844;;
 Rittal RX 9364210 – RX Fuseholder Class J, 61-100 A;RT.9364.210;Rittal;9364.210;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;RX 9364210;Mechanik;;100 A;;;;;;;;;;;
 Rittal SV 9393.211 – Netzanalysator REM 801;RT.9393.211;Rittal;9393.211;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.211;Mechanik;;;;;96;96;62;;;;4028177985018;;
-Rittal SV 9393.222 – Externes Display REM RD 96;RT.9393.222;Rittal;9393.222;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.222;Mechanik;;;;;;;;;;;4028177984943;;
-Rittal SV 9393.230 – Verbindungsmodul REM 800-CON;RT.9393.230;Rittal;9393.230;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.230;Mechanik;;;;;;;;;;;4028177984974;;
-Rittal SV 9393.231 – Strommessmodul REM 800-CT-8-A;RT.9393.231;Rittal;9393.231;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.231;Mechanik;;;;;;;;;;;4028177985025;;
-Rittal SV 9393.232 – Strommessmodul REM 800-CT-8-LP;RT.9393.232;Rittal;9393.232;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.232;Mechanik;;;;;;;;;;;4028177985032;;
-Rittal SV 9393.233 – Digital-Eingangsmodul REM 800-DI 14;RT.9393.233;Rittal;9393.233;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.233;Mechanik;;;;;;;;;;;4028177984981;;
+Rittal SV 9393.222 – Externes Display REM RD 96;RT.9393.222;Rittal;9393.222;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.222;Mechanik;;;;;96;96;38;;;;4028177984943;;
+Rittal SV 9393.230 – Verbindungsmodul REM 800-CON;RT.9393.230;Rittal;9393.230;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.230;Mechanik;;;;;36;90;70;;;;4028177984974;;
+Rittal SV 9393.231 – Strommessmodul REM 800-CT-8-A;RT.9393.231;Rittal;9393.231;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.231;Mechanik;;;;;36;90;70;;;;4028177985025;;
+Rittal SV 9393.232 – Strommessmodul REM 800-CT-8-LP;RT.9393.232;Rittal;9393.232;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.232;Mechanik;;;;;36;90;70;;;;4028177985032;;
+Rittal SV 9393.233 – Digital-Eingangsmodul REM 800-DI 14;RT.9393.233;Rittal;9393.233;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.233;Mechanik;;;;;36;90;70;;;;4028177984981;;
 Rittal SV 9393.550 – Stromwandler 100 A, 28 mm;RT.9393.550;Rittal;9393.550;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.550;Mechanik;;100 A;;;;;;;;;4028177048324;;
 Rittal SV 9393.552 – Stromwandler 200 A, 28 mm;RT.9393.552;Rittal;9393.552;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.552;Mechanik;;200 A;;;;;;;;;4028177048355;;
 Rittal SV 9393.553 – Stromwandler 300 A, 28 mm;RT.9393.553;Rittal;9393.553;;;1;stk;Schaltschrank / Gehäuse / Zubehör;;;SV 9393.553;Mechanik;;300 A;;;;;;;;;4028177048423;;
