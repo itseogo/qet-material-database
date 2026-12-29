@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-29T05:18:05Z",
-  "commit": "8eb9297",
+  "database_updated": "2026-12-29T17:05:12Z",
+  "commit": "c18b7ce",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "abd4a7f2eca1d6d2d22b70a0035aef4eac26453e7289c37087f927a4ddf92bc2",
+  "all_sha256": "5340d5d04a84b689764ce0c527ee8222a631be3250749d6deb1ec336571ff34b",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_fr/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T04:49:30Z",
-      "sha256": "c4975e1169b19e0df102625475d700db7ff18358790639aa25856e11a936d85b"
+      "updated": "2026-12-29T17:05:12Z",
+      "sha256": "c9fd26f443d4a21665b6f0a6e656fb0eed2a048516cd07385392126f7e42d4a5"
     },
     {
       "id": "abl",
@@ -49,7 +49,7 @@
       "name": "AEG",
       "file": "manufacturers_fr/aeg.csv",
       "items": 18,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T17:05:12Z",
       "sha256": "0c72528e97c3ee46dfb08f9771206bff940c6e25ffaf8acd7ec12e225c6f4671"
     },
     {
@@ -209,7 +209,7 @@
       "name": "Doepke Schaltgeräte GmbH",
       "file": "manufacturers_fr/doepke_schaltgeraete_gmbh.csv",
       "items": 28,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T17:05:12Z",
       "sha256": "450164401ead50c5b42ec461037eda53f05e276f183e61c4870f4332f1801677"
     },
     {
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_fr/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T04:42:23Z",
+      "updated": "2026-12-29T17:05:12Z",
       "sha256": "8d5836c706e0c4f13eae9663eee2a76fd60e40df085a3b83c9e5b58631ab8444"
     },
     {
@@ -361,7 +361,7 @@
       "name": "Finder",
       "file": "manufacturers_fr/finder.csv",
       "items": 27,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T17:05:12Z",
       "sha256": "431bb45153ffd91edd9f0765600b281a0fbec267e3c1b48d6360b7f7fdd5efbb"
     },
     {
@@ -401,7 +401,7 @@
       "name": "GEWISS",
       "file": "manufacturers_fr/gewiss.csv",
       "items": 142,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T17:05:12Z",
       "sha256": "b84c2a20c8a75798c87df5d6e3a8a2fd2aec9fdc0add92c3b9231666755da124"
     },
     {
@@ -433,8 +433,8 @@
       "name": "Hager",
       "file": "manufacturers_fr/hager.csv",
       "items": 15534,
-      "updated": "2026-12-29T03:08:54Z",
-      "sha256": "41845da8e0ca1488071a47039b3e821a1ae246a33f0a6e2fc57f60847d307f01"
+      "updated": "2026-12-29T17:05:12Z",
+      "sha256": "5e1c4749a85cff845011e6835ba801038003277547391055e299b7bc6a3d40db"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -610,7 +610,7 @@
       "file": "manufacturers_fr/kunbus.csv",
       "items": 13,
       "updated": "2026-12-29T05:18:05Z",
-      "sha256": "61ba2d1bc30546999036737baf2c673d4d75c312b12c2375f7ebb0c1942f5b7f"
+      "sha256": "7e2123422eb05755684b21ee8b740a1a14af23644cd2e63e463f52313b15d2e4"
     },
     {
       "id": "lapp",
@@ -633,7 +633,7 @@
       "name": "Legrand",
       "file": "manufacturers_fr/legrand.csv",
       "items": 3036,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T17:05:12Z",
       "sha256": "dfc5ab65398f6fa89055b0e851f6a962098f4ab505b6989f51ce39f867d81b5d"
     },
     {
@@ -657,7 +657,7 @@
       "name": "Lovato Electric",
       "file": "manufacturers_fr/lovato_electric.csv",
       "items": 30,
-      "updated": "2026-12-28T20:03:56Z",
+      "updated": "2026-12-29T17:05:12Z",
       "sha256": "bb4ee6ad9fb50410e165ca298467769cf736d804f0f508264c4da4104baa3b6c"
     },
     {
@@ -850,7 +850,7 @@
       "file": "manufacturers_fr/phoenix_contact.csv",
       "items": 17044,
       "updated": "2026-12-29T05:18:05Z",
-      "sha256": "a0bc6974b2cb093a2c4ed658c53e44b6499823a278d7dd80969e7fbe4cbfaeee"
+      "sha256": "4bb37f5f967d016cf40cb68eceb08296c546172a88fad75476b8c3677328cd43"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -906,7 +906,7 @@
       "file": "manufacturers_fr/raspberry_pi.csv",
       "items": 11,
       "updated": "2026-12-29T05:18:05Z",
-      "sha256": "c8c98fad91c73248284e21d5824fe7b74b54fab916ae13d81f00fef5ea211982"
+      "sha256": "c4311963e90781522ff341a18da419e9fd28288e2894374e03a78b563d4756a0"
     },
     {
       "id": "rittal",
@@ -945,8 +945,8 @@
       "name": "Schneider Electric",
       "file": "manufacturers_fr/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T05:04:54Z",
-      "sha256": "e01b47bf38606be6c370476cb40ea89ef4315f4737e189b24568971b4d3d9d98"
+      "updated": "2026-12-29T17:05:12Z",
+      "sha256": "b3d11733b8c1ce6b7e2bd593a6d9c435cc8d1f1599efd4c2124d3c02910a9e5d"
     },
     {
       "id": "schuch",
@@ -993,8 +993,8 @@
       "name": "Siemens",
       "file": "manufacturers_fr/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T05:04:54Z",
-      "sha256": "972a55ee9a9703a349cdc6295f765c0216f1adc22d326ed0f3667492e8041764"
+      "updated": "2026-12-29T17:05:12Z",
+      "sha256": "f58003ac761c928757578b7989410590acbf67a99c6dfa1551844d1a7e9abce4"
     },
     {
       "id": "sma",
@@ -1210,7 +1210,7 @@
       "file": "manufacturers_fr/weidmueller.csv",
       "items": 11799,
       "updated": "2026-12-29T05:04:54Z",
-      "sha256": "373dd362300d47ca06b0656fd30dda01081b9e58bf2466d79f46ed15c7ac4b05"
+      "sha256": "7c5b6e2bde89ca5d9250209ad8a61653dfef829835ad63dab2347122de71520a"
     },
     {
       "id": "weinzierl",
@@ -1257,7 +1257,7 @@
       "name": "Wöhner GmbH & Co. KG",
       "file": "manufacturers_fr/woehner_gmbh_co_kg.csv",
       "items": 356,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T17:05:12Z",
       "sha256": "8ebf5d00547d0cea340696693e677cf0614194bece77f3f1ea06f1ca0238db4e"
     },
     {
@@ -1297,7 +1297,7 @@
       "name": "ZIEHL",
       "file": "manufacturers_fr/ziehl.csv",
       "items": 14,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T17:05:12Z",
       "sha256": "d7900de85b2f8b3d9a1e4f8eb9efbaa9ea0d92e4582a4599021f236ccd56002c"
     }
   ]
