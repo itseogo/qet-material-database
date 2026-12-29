@@ -1,6 +1,6 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN;Coil voltage;Power rating
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
-Omron CJ1W-ETN21 Ethernet-module, 100Base-TX;OMRON.CJ1W-ETN21;Omron;CJ1W-ETN21;;;1;pcs;PLC module;;;CJ1W-ETN21;PLC;;;;;31;;;;;;;;
+Omron CJ1W-ETN21 Ethernet-module, 100Base-TX;OMRON.CJ1W-ETN21;Omron;CJ1W-ETN21;;;1;pcs;PLC module;;;CJ1W-ETN21;PLC;;;;;31;90;65;;;;;;
 Omron CJ1W-IC101 I/O Control Unit;OMRON.CJ1W-IC101;Omron;CJ1W-IC101;;;1;pcs;PLC expansion module;;;CJ1W-IC101;PLC;;;;;20;90;69,3;;;;;;
 Omron CJ1W-II101 I/O Interface Unit;OMRON.CJ1W-II101;Omron;CJ1W-II101;;;1;pcs;PLC expansion module;;;CJ1W-II101;PLC;;;;;31;90;69,3;;;;;;
 Omron CJ1W-PA202 Power supply, 100-240V AC, 14W;OMRON.CJ1W-PA202;Omron;CJ1W-PA202;;;1;pcs;Power supply;;;CJ1W-PA202;PLC;100-240V AC;;;;45;90;81,6;;;;;;

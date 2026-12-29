@@ -1,6 +1,6 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
-Omron CJ1W-ETN21 Ethernet-Modul, 100Base-TX;OMRON.CJ1W-ETN21;Omron;CJ1W-ETN21;;;1;stk;SPS Modul;;;CJ1W-ETN21;SPS;;;;;31;;;;;;;;
+Omron CJ1W-ETN21 Ethernet-Modul, 100Base-TX;OMRON.CJ1W-ETN21;Omron;CJ1W-ETN21;;;1;stk;SPS Modul;;;CJ1W-ETN21;SPS;;;;;31;90;65;;;;;;
 Omron CJ1W-IC101 I/O Control Unit;OMRON.CJ1W-IC101;Omron;CJ1W-IC101;;;1;stk;SPS-Erweiterung;;;CJ1W-IC101;SPS;;;;;20;90;69,3;;;;;;
 Omron CJ1W-II101 I/O Interface Unit;OMRON.CJ1W-II101;Omron;CJ1W-II101;;;1;stk;SPS-Erweiterung;;;CJ1W-II101;SPS;;;;;31;90;69,3;;;;;;
 Omron CJ1W-PA202 Netzteil, 100-240V AC, 14W;OMRON.CJ1W-PA202;Omron;CJ1W-PA202;;;1;stk;Netzteil;;;CJ1W-PA202;SPS;100-240V AC;;;;45;90;81,6;;;;;;

@@ -1,8 +1,8 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN;Coil voltage;Power rating
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
 Omron NX102-9000 Maschinensteuerung EtherCAT EtherNet/IP 4 PTP-Achsen;OMRON.NX102-9000;Omron;NX102-9000;;;1;pcs;PLC CPU;;;NX102-9000;PLC;24V DC;;;;66;100;100;;;;;;
-Omron NX1P2-1040DT1 Maschinensteuerung EtherCAT EtherNet/IP 24DI 16DO PNP;OMRON.NX1P2-1040DT1;Omron;NX1P2-1040DT1;;;1;pcs;PLC CPU;;;NX1P2-1040DT1;PLC;24V DC;;;;;100;71;;;;;;
-Omron NX1P2-9024DT1 Maschinensteuerung EtherCAT EtherNet/IP 14DI 10DO PNP;OMRON.NX1P2-9024DT1;Omron;NX1P2-9024DT1;;;1;pcs;PLC CPU;;;NX1P2-9024DT1;PLC;24V DC;;;;;100;71;;;;;;
+Omron NX1P2-1040DT1 Maschinensteuerung EtherCAT EtherNet/IP 24DI 16DO PNP;OMRON.NX1P2-1040DT1;Omron;NX1P2-1040DT1;;;1;pcs;PLC CPU;;;NX1P2-1040DT1;PLC;24V DC;;;;148;100;71;;;;;;
+Omron NX1P2-9024DT1 Maschinensteuerung EtherCAT EtherNet/IP 14DI 10DO PNP;OMRON.NX1P2-9024DT1;Omron;NX1P2-9024DT1;;;1;pcs;PLC CPU;;;NX1P2-9024DT1;PLC;24V DC;;;;124;100;71;;;;;;
 Omron NX1P2-9B24DT1 Maschinensteuerung EtherCAT EtherNet/IP 14DI 10DO PNP;OMRON.NX1P2-9B24DT1;Omron;NX1P2-9B24DT1;;;1;pcs;PLC CPU;;;NX1P2-9B24DT1;PLC;24V DC;;;;130;100;71;;;;;;
 Omron NX1P2-9B40DT1 Maschinensteuerung EtherCAT EtherNet/IP 24DI 16DO PNP;OMRON.NX1P2-9B40DT1;Omron;NX1P2-9B40DT1;;;1;pcs;PLC CPU;;;NX1P2-9B40DT1;PLC;24V DC;;;;154;100;71;;;;;;
 Omron NX-ECC203 EtherCAT coupler for NX-I/O 2 Ports;OMRON.NX-ECC203;Omron;NX-ECC203;;;1;pcs;PLC communication module;;;NX-ECC203;PLC;24V DC;;;;46;100;80;;;;;;
