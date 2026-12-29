@@ -1,6 +1,6 @@
 {
-  "database_updated": "2026-12-29T02:32:58Z",
-  "commit": "6fccc9f",
+  "database_updated": "2026-12-29T02:40:48Z",
+  "commit": "e527d76",
   "all_csv": "qet_material_list.csv",
   "all_sha256": "12ece6b30540a7e2ebeb2ab3fb5505a384e0531dd8399f9bcebf69d6f5e804a6",
   "manufacturers": [
@@ -9,7 +9,7 @@
       "name": "ABB",
       "file": "manufacturers/abb.csv",
       "items": 14982,
-      "updated": "2026-12-29T02:32:58Z",
+      "updated": "2026-12-29T02:40:48Z",
       "sha256": "f7e6a5ea06b393fcc51469ddee86bd5461e5b82c274c82f1143e52f81201a04c"
     },
     {
@@ -897,7 +897,7 @@
       "name": "Rittal",
       "file": "manufacturers/rittal.csv",
       "items": 4857,
-      "updated": "2026-12-29T02:09:29Z",
+      "updated": "2026-12-29T02:40:48Z",
       "sha256": "705d82f413717f655e038f0bcfc97948e985525ab2c6fcda718c22725fbcee46"
     },
     {
@@ -977,7 +977,7 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T02:32:58Z",
+      "updated": "2026-12-29T02:40:48Z",
       "sha256": "6b1c65fa3e11709f881eac41a779490513d8b162488f6cfcebecdc48dd5a6e91"
     },
     {
@@ -1193,7 +1193,7 @@
       "name": "Weidmüller",
       "file": "manufacturers/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T02:32:58Z",
+      "updated": "2026-12-29T02:40:48Z",
       "sha256": "494da65ac16fbe9ed253d58af31c0a08132f91f19af64d7e1faf57bc3af58ed4"
     },
     {
