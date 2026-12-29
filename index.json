@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T18:03:57Z",
-  "commit": "5d73320",
+  "database_updated": "2026-12-29T18:13:54Z",
+  "commit": "d9019a9",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "e1f4dbf294c13cf18b1e9138121f7abf4b5a6d70f6dfddb3e3e8d40fe19f85a6",
+  "all_sha256": "295f1cd9981686b305c4007f86ac3c2d530e74ac2124cd470e788b4f0bd97028",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers/abb.csv",
       "items": 14982,
       "updated": "2026-12-29T18:03:57Z",
-      "sha256": "fffbd12615d478c3cbdbb09c94bbd9aafd9fc546094426a5a9ee19787fd6b327"
+      "sha256": "9d9415784c30957302b2ae5fd9724d6eca8f3a1c5512f624aa57b541e5da9289"
     },
     {
       "id": "abl",
@@ -258,7 +258,7 @@
       "file": "manufacturers/eaton.csv",
       "items": 14040,
       "updated": "2026-12-29T18:03:57Z",
-      "sha256": "6c473e9c90fa6648bb9dcda04f98506381481360247563f769917b26923e9ace"
+      "sha256": "378da91a3a3b93b7ee69b2b6f70590c86481ef7424a028ec3716f60320379846"
     },
     {
       "id": "efb_elektronik",
@@ -385,7 +385,7 @@
       "name": "Fronius",
       "file": "manufacturers/fronius.csv",
       "items": 30,
-      "updated": "2026-12-29T04:49:30Z",
+      "updated": "2026-12-29T18:13:54Z",
       "sha256": "f133c71c80f496708976234db36c6a758cdd7e156b25e991e3188f840e58cd15"
     },
     {
@@ -433,7 +433,7 @@
       "name": "Hager",
       "file": "manufacturers/hager.csv",
       "items": 15534,
-      "updated": "2026-12-29T18:03:57Z",
+      "updated": "2026-12-29T18:13:54Z",
       "sha256": "9a1c0202193b5ea6395200018eb67400782f69ed6d3b21c9ec0040f3a2402497"
     },
     {
@@ -745,7 +745,7 @@
       "name": "Murrelektronik",
       "file": "manufacturers/murrelektronik.csv",
       "items": 68,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T18:13:54Z",
       "sha256": "a6dd61320dbb66d64aec006b6da2b4b8cb7a67e7bab56bb7b90d730801116d9d"
     },
     {
@@ -849,7 +849,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T17:37:51Z",
+      "updated": "2026-12-29T18:13:54Z",
       "sha256": "0a6b482b3e5bfc54d471ebe6cbad56435799fc708e85fbd1c2df18dd36b007d7"
     },
     {
@@ -945,8 +945,8 @@
       "name": "Schneider Electric",
       "file": "manufacturers/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T18:03:57Z",
-      "sha256": "a1c17ed2d75bd6f74d065a4158d3c9711a759142df1509bfb3e4f6a7a13c5036"
+      "updated": "2026-12-29T18:13:54Z",
+      "sha256": "855ecac9c0769ee127f8958de7bbfec1ba20c3e8f51fbe174d5bb89231098a93"
     },
     {
       "id": "schuch",
@@ -993,7 +993,7 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T17:57:34Z",
+      "updated": "2026-12-29T18:13:54Z",
       "sha256": "3e08b33ed0d923460dd981f095e147213282b7d502b5977dade00bc0c65cf5b5"
     },
     {
@@ -1001,7 +1001,7 @@
       "name": "SMA",
       "file": "manufacturers/sma.csv",
       "items": 14,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T18:13:54Z",
       "sha256": "42591332149c16ff01082337be2c77e82894dc768b15a95e00a2186f5ab6b644"
     },
     {
@@ -1025,7 +1025,7 @@
       "name": "STEGO",
       "file": "manufacturers/stego.csv",
       "items": 33,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-29T18:13:54Z",
       "sha256": "1282eba4609a7e5ce058a3be1e416317330f45219ae198694a256564044ed501"
     },
     {
@@ -1185,7 +1185,7 @@
       "name": "Wago",
       "file": "manufacturers/wago.csv",
       "items": 9024,
-      "updated": "2026-12-29T17:37:51Z",
+      "updated": "2026-12-29T18:13:54Z",
       "sha256": "77c7956b266770c35aac28d4bfe9715d5c5911dece64aea046272a0f567e2aa5"
     },
     {
@@ -1209,8 +1209,8 @@
       "name": "Weidmüller",
       "file": "manufacturers/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-29T17:37:51Z",
-      "sha256": "63a928aced16170e5e0b2435d04449738443bef2652ee92127e48bcb9780c69f"
+      "updated": "2026-12-29T18:13:54Z",
+      "sha256": "5a84d349221587b8921003d44e77e3ba39e31ab011fb283535be79bef47364f6"
     },
     {
       "id": "weinzierl",
