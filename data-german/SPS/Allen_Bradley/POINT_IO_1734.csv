@@ -1,14 +1,14 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
-Allen-Bradley 1734-IB4 POINT I/O Digitaleingangsmodul, 4-kanalig, 24V DC, stromziehend;AB.1734-IB4;Allen-Bradley;1734-IB4;;Allen-Bradley;1;stk;SPS Eingangsmodul;;;1734-IB4;SPS;24V DC;;;;;;;;;;;;
-Allen-Bradley 1734-OB4E POINT I/O Digitalausgangsmodul, 4-kanalig, 24V DC, elektronisch gesichert;AB.1734-OB4E;Allen-Bradley;1734-OB4E;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1734-OB4E;SPS;24V DC;;;;;;;;;;;;
-Allen-Bradley 1734-OE2V POINT I/O Analogausgangsmodul Spannung, 2-kanalig;AB.1734-OE2V;Allen-Bradley;1734-OE2V;;Allen-Bradley;1;stk;SPS Analogmodul;;;1734-OE2V;SPS;24V DC;;;;;;;;;;;;
-Allen-Bradley 1734-OW2 POINT I/O Relais-Ausgangsmodul, 2-kanalig;AB.1734-OW2;Allen-Bradley;1734-OW2;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1734-OW2;SPS;;;;;;;;;;;;;
-Allen-Bradley 1734-AENT Point I/O, 24V DC Ethernet /IP Adapter;AB.1734-AENT;Allen-Bradley;1734-AENT;;Allen-Bradley;1;stk;Feldbuskoppler;;;1734-AENT;SPS;24V DC;;;;;;;;;;;;
-Allen-Bradley 1734-EP24DC Point I/O 24V DC Bus-Erweiterungsmodul;AB.1734-EP24DC;Allen-Bradley;1734-EP24DC;;Allen-Bradley;1;stk;SPS-Einspeisung;;;1734-EP24DC;SPS;24V DC;;;;;;;;;;;;
-Allen-Bradley 1734-IB8S POINT I/O 24VDC 8KANAL SAFETYEINGANGS-MODUL, (SINK);AB.1734-IB8S;Allen-Bradley;1734-IB8S;;Allen-Bradley;1;stk;SPS Eingangsmodul;;;1734-IB8S;SPS;24V DC;;;;;;;;;;;;
-Allen-Bradley 1734-IR2 POINT I/O PT100 EINGANG, 2-KANALIG;AB.1734-IR2;Allen-Bradley;1734-IR2;;Allen-Bradley;1;stk;SPS Eingangsmodul;;;1734-IR2;SPS;;;;;;;;;;;;;
-Allen-Bradley 1734-OB8S POINT I/O 24V DC 8 CHANNEL SAFETYSOURCE OUTPUT MODULE;AB.1734-OB8S;Allen-Bradley;1734-OB8S;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1734-OB8S;SPS;24V DC;;;;;;;;;;;;
+Allen-Bradley 1734-IB4 POINT I/O Digitaleingangsmodul, 4-kanalig, 24V DC, stromziehend;AB.1734-IB4;Allen-Bradley;1734-IB4;;Allen-Bradley;1;stk;SPS Eingangsmodul;;;1734-IB4;SPS;24V DC;;;;12;56;75.5;;;;;;
+Allen-Bradley 1734-OB4E POINT I/O Digitalausgangsmodul, 4-kanalig, 24V DC, elektronisch gesichert;AB.1734-OB4E;Allen-Bradley;1734-OB4E;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1734-OB4E;SPS;24V DC;;;;12;56;75.5;;;;;;
+Allen-Bradley 1734-OE2V POINT I/O Analogausgangsmodul Spannung, 2-kanalig;AB.1734-OE2V;Allen-Bradley;1734-OE2V;;Allen-Bradley;1;stk;SPS Analogmodul;;;1734-OE2V;SPS;24V DC;;;;12;56;75.5;;;;;;
+Allen-Bradley 1734-OW2 POINT I/O Relais-Ausgangsmodul, 2-kanalig;AB.1734-OW2;Allen-Bradley;1734-OW2;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1734-OW2;SPS;;;;;12;56;75.5;;;;;;
+Allen-Bradley 1734-AENT Point I/O, 24V DC Ethernet /IP Adapter;AB.1734-AENT;Allen-Bradley;1734-AENT;;Allen-Bradley;1;stk;Feldbuskoppler;;;1734-AENT;SPS;24V DC;;;;54.9;76.2;133.4;;;;;;
+Allen-Bradley 1734-EP24DC Point I/O 24V DC Bus-Erweiterungsmodul;AB.1734-EP24DC;Allen-Bradley;1734-EP24DC;;Allen-Bradley;1;stk;SPS-Einspeisung;;;1734-EP24DC;SPS;24V DC;;;;25.4;76.2;133.4;;;;;;
+Allen-Bradley 1734-IB8S POINT I/O 24VDC 8KANAL SAFETYEINGANGS-MODUL, (SINK);AB.1734-IB8S;Allen-Bradley;1734-IB8S;;Allen-Bradley;1;stk;SPS Eingangsmodul;;;1734-IB8S;SPS;24V DC;;;;12;76;56;;;;;;
+Allen-Bradley 1734-IR2 POINT I/O PT100 EINGANG, 2-KANALIG;AB.1734-IR2;Allen-Bradley;1734-IR2;;Allen-Bradley;1;stk;SPS Eingangsmodul;;;1734-IR2;SPS;;;;;12;56;75.5;;;;;;
+Allen-Bradley 1734-OB8S POINT I/O 24V DC 8 CHANNEL SAFETYSOURCE OUTPUT MODULE;AB.1734-OB8S;Allen-Bradley;1734-OB8S;;Allen-Bradley;1;stk;SPS Ausgangsmodul;;;1734-OB8S;SPS;24V DC;;;;25;77;55;;;;;;
 Allen-Bradley 1734-TB Point I/O Basiseinheit (1734-MB) mit IECSchraubanschlussteil mit 8 Anschlüssen;AB.1734-TB;Allen-Bradley;1734-TB;;Allen-Bradley;1;stk;SPS-Zubehör;;;1734-TB;SPS;;;;;;;;;;;;;
 Allen-Bradley 1734-TB3S POINT I/O 12-Position IP20 Spring Ternimal Bases (Qty 10);AB.1734-TB3S;Allen-Bradley;1734-TB3S;;Allen-Bradley;1;stk;SPS-Zubehör;;;1734-TB3S;SPS;;;;;;;;;;;;;
 Allen-Bradley 1734-TOP3S POINT I/O One-piece Terminal Base with Spring Clamp, 12 Terminations;AB.1734-TOP3S;Allen-Bradley;1734-TOP3S;;Allen-Bradley;1;stk;SPS-Zubehör;;;1734-TOP3S;SPS;;;;;;;;;;;;;
