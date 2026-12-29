@@ -1,12 +1,12 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN;Coil voltage;Power rating
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
-Phoenix Contact TRIO-PS/3AC/24DC/40 – Stromversorgungen, Power supply;PHX.2866404;Phoenix Contact;2866404;;;1;pcs;Power supply;;;TRIO-PS/3AC/24DC/40;Voltage source and generator;;;;;;;;;;;4046356046688;;
-Phoenix Contact MINI-DC-UPS/24DC/2 – Unterbrechungsfreie Power supply;PHX.2866640;Phoenix Contact;2866640;;;1;pcs;Power supply;;;MINI-DC-UPS/24DC/2;Voltage source and generator;;;;;;;;;;;4046356113533;;
+Phoenix Contact TRIO-PS/3AC/24DC/40 – Stromversorgungen, Power supply;PHX.2866404;Phoenix Contact;2866404;;;1;pcs;Power supply;;;TRIO-PS/3AC/24DC/40;Voltage source and generator;;;;;139;130;190;;;;4046356046688;;
+Phoenix Contact MINI-DC-UPS/24DC/2 – Unterbrechungsfreie Power supply;PHX.2866640;Phoenix Contact;2866640;;;1;pcs;Power supply;;;MINI-DC-UPS/24DC/2;Voltage source and generator;;;;;67.5;99;107;;;;4046356113533;;
 Phoenix Contact QUINT-PS/1AC/24DC/ 5 – Stromversorgungen, Power supply;PHX.2866750;Phoenix Contact;2866750;;;1;pcs;Power supply;;;QUINT-PS/1AC/24DC/ 5;Voltage source and generator;;;;;40;130;125;;;;4046356113786;;
 Phoenix Contact QUINT-PS/1AC/24DC/10 – Stromversorgungen, Power supply;PHX.2866763;Phoenix Contact;2866763;;;1;pcs;Power supply;;;QUINT-PS/1AC/24DC/10;Voltage source and generator;;;;;60;130;125;;;;4046356113793;;
 Phoenix Contact QUINT-PS/1AC/24DC/20 – Stromversorgungen, Power supply;PHX.2866776;Phoenix Contact;2866776;;;1;pcs;Power supply;;;QUINT-PS/1AC/24DC/20;Voltage source and generator;;;;;90;130;125;;;;4046356113557;;
 Phoenix Contact MINI-PS-100-240AC/24 – Power supply-MINI-PS-100-240AC/24DC/2;PHX.2938730;Phoenix Contact;2938730;;;1;pcs;Power supply;;;MINI-PS-100-240AC/24;Voltage source and generator;;;;;45;99;107;;;;4017918899554;;
-Phoenix Contact QUINT-BUFFER/24DC/20 – Stromversorgungen, Buffer module;PHX.2866213;Phoenix Contact;2866213;;;1;pcs;Power supply;;;QUINT-BUFFER/24DC/20;Voltage source and generator;;;;;;;;;;;4017918959739;;
+Phoenix Contact QUINT-BUFFER/24DC/20 – Stromversorgungen, Buffer module;PHX.2866213;Phoenix Contact;2866213;;;1;pcs;Power supply;;;QUINT-BUFFER/24DC/20;Voltage source and generator;;;;;64;130;125;;;;4017918959739;;
 Phoenix Contact QUINT-PS/1AC/24DC/ 3 – Power supply;PHX.2866747;Phoenix Contact;2866747;;;1;pcs;Power supply;;;QUINT-PS/1AC/24DC/ 3;Voltage source and generator;;;;;32;130;125;;;;4046356113779;;
 Phoenix Contact QUINT-PS/3AC/24DC/10 – Stromversorgungen, Power supply;PHX.2866705;Phoenix Contact;2866705;;;1;pcs;Power supply;;;QUINT-PS/3AC/24DC/10;Voltage source and generator;;;;;60;130;125;;;;4046356152891;;
 Phoenix Contact QUINT-PS/3AC/24DC/ 5 – Stromversorgungen, Power supply;PHX.2866734;Phoenix Contact;2866734;;;1;pcs;Power supply;;;QUINT-PS/3AC/24DC/ 5;Voltage source and generator;;;;;40;130;125;;;;4046356155441;;
@@ -22,12 +22,12 @@ Phoenix Contact STEP-PS/ 1AC/12DC/5 – Power supply;PHX.2868583;Phoenix Contact
 Phoenix Contact STEP-PS/ 1AC/15DC/4 – Power supply;PHX.2868619;Phoenix Contact;2868619;;;1;pcs;Power supply;;;STEP-PS/ 1AC/15DC/4;Voltage source and generator;;;;;72;90;61;;;;4046356308540;;
 Phoenix Contact STEP-PS/ 1AC/48DC/2 – Power supply;PHX.2868680;Phoenix Contact;2868680;;;1;pcs;Power supply;;;STEP-PS/ 1AC/48DC/2;Voltage source and generator;;;;;90;90;61;;;;4046356309585;;
 Phoenix Contact STEP-PS/ 1AC/ 5DC/6. – Power supply;PHX.2868541;Phoenix Contact;2868541;;;1;pcs;Power supply;;;STEP-PS/ 1AC/ 5DC/6.;Voltage source and generator;;;;;72;90;61;;;;4046356309592;;
-Phoenix Contact MINI-BAT/24DC/0.8AH – Battery module;PHX.2866666;Phoenix Contact;2866666;;;1;pcs;Power supply;;;MINI-BAT/24DC/0.8AH;Voltage source and generator;;;;;;;;;;;4046356152129;;
+Phoenix Contact MINI-BAT/24DC/0.8AH – Battery module;PHX.2866666;Phoenix Contact;2866666;;;1;pcs;Power supply;;;MINI-BAT/24DC/0.8AH;Voltage source and generator;;;;;67.5;99;107;;;;4046356152129;;
 Phoenix Contact QUINT-PS/1AC/48DC/10 – Power supply;PHX.2866682;Phoenix Contact;2866682;;;1;pcs;Power supply;;;QUINT-PS/1AC/48DC/10;Voltage source and generator;;;;;90;130;125;;;;4046356307680;;
 Phoenix Contact QUINT-PS/1AC/12DC/20 – Power supply;PHX.2866721;Phoenix Contact;2866721;;;1;pcs;Power supply;;;QUINT-PS/1AC/12DC/20;Voltage source and generator;;;;;90;130;125;;;;4046356113564;;
 Phoenix Contact QUINT-PS/3AC/24DC/40 – Power supply;PHX.2866802;Phoenix Contact;2866802;;;1;pcs;Power supply;;;QUINT-PS/3AC/24DC/40;Voltage source and generator;;;;;96;130;176;;;;4046356152877;;
 Phoenix Contact STEP-PS/ 1AC/24DC/0. – Power supply;PHX.2868622;Phoenix Contact;2868622;;;1;pcs;Power supply;;;STEP-PS/ 1AC/24DC/0.;Voltage source and generator;;;;;36;90;43;;;;4046356480642;;
-Phoenix Contact TRIO-PS/3AC/24DC/ 5 – Stromversorgungen, Power supply;PHX.2866462;Phoenix Contact;2866462;;;1;pcs;Power supply;;;TRIO-PS/3AC/24DC/ 5;Voltage source and generator;;;;;;;;;;;4046356128544;;
+Phoenix Contact TRIO-PS/3AC/24DC/ 5 – Stromversorgungen, Power supply;PHX.2866462;Phoenix Contact;2866462;;;1;pcs;Power supply;;;TRIO-PS/3AC/24DC/ 5;Voltage source and generator;;;;;40;130;115;;;;4046356128544;;
 Phoenix Contact QUINT-PS/1AC/12DC/15 – Power supply;PHX.2866718;Phoenix Contact;2866718;;;1;pcs;Power supply;;;QUINT-PS/1AC/12DC/15;Voltage source and generator;;;;;60;130;125;;;;4046356307888;;
 Phoenix Contact QUINT-PS/1AC/48DC/ 5 – Power supply;PHX.2866679;Phoenix Contact;2866679;;;1;pcs;Power supply;;;QUINT-PS/1AC/48DC/ 5;Voltage source and generator;;;;;60;130;125;;;;4046356307895;;
 Phoenix Contact TRIO-UPS/1AC/24DC/ 5 – Unterbrechungsfreie Power supply;PHX.2866611;Phoenix Contact;2866611;;;1;pcs;Power supply;;;TRIO-UPS/1AC/24DC/ 5;Voltage source and generator;;;;;60;130;118;;;;4046356311809;;
@@ -40,7 +40,7 @@ Phoenix Contact STEP-PS/ 1AC/24DC/0. – Power supply;PHX.2868596;Phoenix Contac
 Phoenix Contact STEP-PS/ 1AC/12DC/1 – Power supply;PHX.2868538;Phoenix Contact;2868538;;;1;pcs;Power supply;;;STEP-PS/ 1AC/12DC/1;Voltage source and generator;;;;;18;90;61;;;;4046356519960;;
 Phoenix Contact MINI-BAT/12DC/2.6AH – Stromversorgungen, Battery module;PHX.2866569;Phoenix Contact;2866569;;;1;pcs;Power supply;;;MINI-BAT/12DC/2.6AH;Voltage source and generator;;;;;;;;;;;4046356476485;;
 Phoenix Contact MINI-DC-UPS/12DC/4 – Unterbrechungsfreie Power supply;PHX.2866598;Phoenix Contact;2866598;;;1;pcs;Power supply;;;MINI-DC-UPS/12DC/4;Voltage source and generator;;;;;;;;;;;4046356418522;;
-Phoenix Contact QUINT-ORING/24DC/2X2 – Redundancy module, protective lacquered;PHX.2320186;Phoenix Contact;2320186;;;1;pcs;Power supply;;;QUINT-ORING/24DC/2X2;Voltage source and generator;;;;;;;;;;;4046356524919;;
+Phoenix Contact QUINT-ORING/24DC/2X2 – Redundancy module, protective lacquered;PHX.2320186;Phoenix Contact;2320186;;;1;pcs;Power supply;;;QUINT-ORING/24DC/2X2;Voltage source and generator;;;;;38;130;125;;;;4046356524919;;
 Phoenix Contact QUINT-UPS/24DC/24DC/ – Unterbrechungsfreie Power supply;PHX.2320212;Phoenix Contact;2320212;;;1;pcs;Power supply;;;QUINT-UPS/24DC/24DC/;Voltage source and generator;;;;;;;;;;;4046356554138;;
 Phoenix Contact QUINT-UPS/ 24DC/ 24D – Unterbrechungsfreie Power supply;PHX.2320225;Phoenix Contact;2320225;;;1;pcs;Power supply;;;QUINT-UPS/ 24DC/ 24D;Voltage source and generator;;;;;;;;;;;4046356554206;;
 Phoenix Contact QUINT-UPS/ 24DC/ 24D – Unterbrechungsfreie Power supply;PHX.2320238;Phoenix Contact;2320238;;;1;pcs;Power supply;;;QUINT-UPS/ 24DC/ 24D;Voltage source and generator;;;;;;;;;;;4046356554190;;

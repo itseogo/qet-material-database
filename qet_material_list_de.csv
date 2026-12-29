@@ -310,13 +310,13 @@ Hager XVA410 – RFID Karten drei Stück;HG.XVA410;Hager;XVA410;;;1;stk;Ladeinfr
 Hager XVA285 – LTE Erweiterungskarte für witty plus pro;HG.XVA285;Hager;XVA285;;;1;stk;Ladeinfrastruktur;;;XVA285;Elektromobilität;;;;;;;;;;;3250610136898;;
 Hager XVS202 – Ersatzladekabel TS2 6,5 m witty plus pro;HG.XVS202;Hager;XVS202;;;1;stk;Ladeinfrastruktur;;;XVS202;Elektromobilität;;;;;;;;;;;3250610107713;;
 Hager XVS116 – Nutzer Schnittstellenkarte zu HMI;HG.XVS116;Hager;XVS116;;;1;stk;Ladeinfrastruktur;;;XVS116;Elektromobilität;;;;;;;;;;;3250610107706;;
-Hager witty one Wallbox 11kW 6,5m Typ 2 Kabel DC 6mA IP55;HAG.XVR111C;Hager;XVR111C;;;1;stk;Wallbox;;;witty one 11kW Kabel;Elektromobilität;400V AC;16A;;;;;;;;;3250610103470;;11 kW
-Hager witty one Wallbox 11kW Typ 2S Steckdose DC 6mA IP55;HAG.XVR111S;Hager;XVR111S;;;1;stk;Wallbox;;;witty one 11kW Steckdose;Elektromobilität;400V AC;16A;;;;;;;;;3250610103487;;11 kW
-Hager witty solar Wallbox 22kW Typ 2 Steckdose RFID Modbus TCP DC 6mA IP55;HAG.XEV1K22T2S;Hager;XEV1K22T2S;;;1;stk;Wallbox;;;witty solar 22kW;Elektromobilität;400V AC;32A;;;;;;;;;3250610010198;;22 kW
-Hager witty share Wallbox 22kW Typ 2 Steckdose OCPP RFID MID-Zähler IP55;HAG.XEV1R22T2ER;Hager;XEV1R22T2ER;;;1;stk;Wallbox;;;witty share 22kW;Elektromobilität;400V AC;32A;;;;;;;;;3250610010068;;22 kW
-Hager witty pro Wallbox 22kW Typ 2 Kabel OCPP Lastmanagement MID-Zähler;HAG.XVL122CLM;Hager;XVL122CLM;;;1;stk;Wallbox;;;witty pro 22kW Kabel;Elektromobilität;400V AC;32A;;;;;;;;;3250610094822;;22 kW
-Hager witty pro Wallbox 22kW Typ 2S Steckdose OCPP Lastmanagement MID-Zähler;HAG.XVL122SLM;Hager;XVL122SLM;;;1;stk;Wallbox;;;witty pro 22kW Steckdose;Elektromobilität;400V AC;32A;;;;;;;;;3250610087855;;22 kW
-Hager witty+ solar Wallbox 22kW Typ 2 Kabel MID-Zähler flow EMC;HAG.XVL122CFL;Hager;XVL122CFL;;;1;stk;Wallbox;;;witty+ solar 22kW;Elektromobilität;400V AC;32A;;;;;;;;;3250610087862;;22 kW
+Hager witty one Wallbox 11kW 6,5m Typ 2 Kabel DC 6mA IP55;HAG.XVR111C;Hager;XVR111C;;;1;stk;Wallbox;;;witty one 11kW Kabel;Elektromobilität;400V AC;16A;;;250;370;150;;;;3250610103470;;11 kW
+Hager witty one Wallbox 11kW Typ 2S Steckdose DC 6mA IP55;HAG.XVR111S;Hager;XVR111S;;;1;stk;Wallbox;;;witty one 11kW Steckdose;Elektromobilität;400V AC;16A;;;250;370;150;;;;3250610103487;;11 kW
+Hager witty solar Wallbox 22kW Typ 2 Steckdose RFID Modbus TCP DC 6mA IP55;HAG.XEV1K22T2S;Hager;XEV1K22T2S;;;1;stk;Wallbox;;;witty solar 22kW;Elektromobilität;400V AC;32A;;;250.5;549;173;;;;3250610010198;;22 kW
+Hager witty share Wallbox 22kW Typ 2 Steckdose OCPP RFID MID-Zähler IP55;HAG.XEV1R22T2ER;Hager;XEV1R22T2ER;;;1;stk;Wallbox;;;witty share 22kW;Elektromobilität;400V AC;32A;;;250.5;549;173;;;;3250610010068;;22 kW
+Hager witty pro Wallbox 22kW Typ 2 Kabel OCPP Lastmanagement MID-Zähler;HAG.XVL122CLM;Hager;XVL122CLM;;;1;stk;Wallbox;;;witty pro 22kW Kabel;Elektromobilität;400V AC;32A;;;250;370;150;;;;3250610094822;;22 kW
+Hager witty pro Wallbox 22kW Typ 2S Steckdose OCPP Lastmanagement MID-Zähler;HAG.XVL122SLM;Hager;XVL122SLM;;;1;stk;Wallbox;;;witty pro 22kW Steckdose;Elektromobilität;400V AC;32A;;;250;370;150;;;;3250610087855;;22 kW
+Hager witty+ solar Wallbox 22kW Typ 2 Kabel MID-Zähler flow EMC;HAG.XVL122CFL;Hager;XVL122CFL;;;1;stk;Wallbox;;;witty+ solar 22kW;Elektromobilität;400V AC;32A;;;250;370;150;;;;3250610087862;;22 kW
 Huawei FusionCharge SCharger-7KS-S0 Wallbox 7,4kW 1-phasig Typ 2 Buchse WLAN/LAN RFID;HUA.SCharger-7KS-S0;Huawei;02314BXJ;;;1;stk;Wallbox;;;SCharger-7KS-S0;Elektromobilität;230V AC;32A;;;;;;;;;4262431422752;;7,4 kW
 Huawei FusionCharge SCharger-22KT-S0 Wallbox 22kW 3-phasig Typ 2 Buchse WLAN/LAN RFID;HUA.SCharger-22KT-S0;Huawei;02314BXL;;;1;stk;Wallbox;;;SCharger-22KT-S0;Elektromobilität;400V AC;32A;;;;;;;;;4262431422745;;22 kW
 KEBA KeContact P30 c-series Wallbox 22kW Typ 2 Buchse RFID MID-Zähler;KEB.102637;KEBA;102637;;;1;stk;Wallbox;;;KeContact P30 c-series;Elektromobilität;400V AC;32A;;;;;;;;;9120050712041;;22 kW
@@ -503,10 +503,10 @@ Phoenix Contact EV-RCM-6DC-WAT-X10 – Differenzstromüberwachung;PHX.1309695;Ph
 Phoenix Contact EV-RFID-ELT-IP65 – RFID-Gerät;PHX.1309687;Phoenix Contact;1309687;;;1;stk;Ladeinfrastruktur;;;EV-RFID-ELT-IP65;Elektromobilität;;;;;;;;;;;4063151558277;;
 Phoenix Contact EV-T2G3C-3AC32A-5,0M – AC-Ladekabel;PHX.1126280;Phoenix Contact;1126280;;;1;stk;Ladeinfrastruktur;;;EV-T2G3C-3AC32A-5,0M;Elektromobilität;;;;;;;;;;;4063151052553;;
 Phoenix Contact EV-T2M4CC-DC250A-10M – DC-Ladekabel;PHX.1130335;Phoenix Contact;1130335;;;1;stk;Ladeinfrastruktur;;;EV-T2M4CC-DC250A-10M;Elektromobilität;;;;;;;;;;;4063151058753;;
-Schneider Electric EVlink Home Wallbox 11kW Typ 2 Steckdose 6mA DC;SCH.EVH4S11N2;Schneider Electric;EVH4S11N2;;;1;stk;Wallbox;;;EVlink Home 11kW;Elektromobilität;400V AC;16A;;;;;;;;;3606482107328;;11 kW
-Schneider Electric EVlink Home Smart Wallbox 11kW 5m Typ 2 Kabel 6mA DC;SCH.EVH4S11NC;Schneider Electric;EVH4S11NC;;;1;stk;Wallbox;;;EVlink Home Smart 11kW;Elektromobilität;400V AC;16A;;;;;;;;;3606482107359;;11 kW
-Schneider Electric EVlink Pro AC Wallbox 11kW Typ 2S Steckdose FI Typ A-SI + 6mA DC;SCH.EVB3S11N4A;Schneider Electric;EVB3S11N4A;;;1;stk;Wallbox;;;EVlink Pro AC 11kW;Elektromobilität;400V AC;16A;;;;;;;;;3606482213104;;11 kW
-Schneider Electric EVlink Pro AC Wallbox 22kW Typ 2S Steckdose 6mA DC;SCH.EVB3S22N4;Schneider Electric;EVB3S22N4;;;1;stk;Wallbox;;;EVlink Pro AC 22kW;Elektromobilität;400V AC;32A;;;;;;;;;3606482213135;;22 kW
+Schneider Electric EVlink Home Wallbox 11kW Typ 2 Steckdose 6mA DC;SCH.EVH4S11N2;Schneider Electric;EVH4S11N2;;;1;stk;Wallbox;;;EVlink Home 11kW;Elektromobilität;400V AC;16A;;;282;409;148;;;;3606482107328;;11 kW
+Schneider Electric EVlink Home Smart Wallbox 11kW 5m Typ 2 Kabel 6mA DC;SCH.EVH4S11NC;Schneider Electric;EVH4S11NC;;;1;stk;Wallbox;;;EVlink Home Smart 11kW;Elektromobilität;400V AC;16A;;;282;409;148;;;;3606482107359;;11 kW
+Schneider Electric EVlink Pro AC Wallbox 11kW Typ 2S Steckdose FI Typ A-SI + 6mA DC;SCH.EVB3S11N4A;Schneider Electric;EVB3S11N4A;;;1;stk;Wallbox;;;EVlink Pro AC 11kW;Elektromobilität;400V AC;16A;;;282;409;148;;;;3606482213104;;11 kW
+Schneider Electric EVlink Pro AC Wallbox 22kW Typ 2S Steckdose 6mA DC;SCH.EVB3S22N4;Schneider Electric;EVB3S22N4;;;1;stk;Wallbox;;;EVlink Pro AC 22kW;Elektromobilität;400V AC;32A;;;317;529;153;;;;3606482213135;;22 kW
 Schneider Electric EVP1CNS32322 – Ladekabel T2-T2 22kW-3ph (32A) 5m;SE.EVP1CNS32322;Schneider Electric;EVP1CNS32322;;;1;stk;Ladeinfrastruktur;;;EVP1CNS32322;Elektromobilität;;32A;;;;;;;;;3606480703287;;22 kW
 Schneider Electric EVP2CNS321C4 – EVlink Wallbox G3, Kabel T2 7,4kW 4m;SE.EVP2CNS321C4;Schneider Electric;EVP2CNS321C4;;;1;stk;Ladeinfrastruktur;;;EVP2CNS321C4;Elektromobilität;;;;;;;;;;;3606485435572;;7,4 kW
 Schneider Electric EVP2CNS161C4 – EVlink Wallbox G3, Kabel T2 3,7kW 4m;SE.EVP2CNS161C4;Schneider Electric;EVP2CNS161C4;;;1;stk;Ladeinfrastruktur;;;EVP2CNS161C4;Elektromobilität;;;;;;;;;;;3606485435565;;3,7 kW
@@ -630,20 +630,20 @@ Rittal SK 3105.400 Schaltschrankheizung PTC 800W mit Lüfter 230V AC;RIT.3105400
 Rittal SK 3105.410 – RTT Schaltschrank Heizung 250 W, 115 V A;RT.3105.410;Rittal;3105.410;;;1;stk;Schaltschrankheizung;;;SK 3105.410;Heizung;115 V;;;;103;200;103;;;;4028177662896;;250 W
 Rittal SK 3105.420 – RTT Schaltschrank Heizung 400 W, 115 V A;RT.3105.420;Rittal;3105.420;;;1;stk;Schaltschrankheizung;;;SK 3105.420;Heizung;115 V;;;;103;200;103;;;;4028177662902;;400 W
 Rittal SK 3105.430 – RTT Schaltschrank-Heizung 800 W, 115 V A;RT.3105.430;Rittal;3105.430;;;1;stk;Schaltschrankheizung;;;SK 3105.430;Heizung;115 V;;;;103;200;103;;;;4028177662919;;800 W
-STEGO HG 140 Halbleiterheizung PTC 15W 120-240V AC/DC;STG.14000.0-00;STEGO;14000.0-00;;;1;stk;Schrankheizung;;;HG 140 15W;Heizung;230V AC;;;;;;;;;;4251823472154;;
-STEGO HG 140 Halbleiterheizung PTC 30W 120-240V AC/DC;STG.14001.0-00;STEGO;14001.0-00;;;1;stk;Schrankheizung;;;HG 140 30W;Heizung;230V AC;;;;;;;;;;4251823472161;;
-STEGO HG 140 Halbleiterheizung PTC 45W 120-240V AC/DC;STG.14003.0-00;STEGO;14003.0-00;;;1;stk;Schrankheizung;;;HG 140 45W;Heizung;230V AC;;;;;;;;;;4251823472321;;
-STEGO HG 140 Halbleiterheizung PTC 60W 120-240V AC/DC;STG.14005.0-00;STEGO;14005.0-00;;;1;stk;Schrankheizung;;;HG 140 60W;Heizung;230V AC;;;;;;;;;;4251823472369;;
-STEGO HG 140 Halbleiterheizung PTC 75W 120-240V AC/DC;STG.14006.0-00;STEGO;14006.0-00;;;1;stk;Schrankheizung;;;HG 140 75W;Heizung;230V AC;;;;;;;;;;4251823472437;;
-STEGO HG 140 Halbleiterheizung PTC 100W 120-240V AC/DC;STG.14007.0-00;STEGO;14007.0-00;;;1;stk;Schrankheizung;;;HG 140 100W;Heizung;230V AC;;;;;;;;;;4251823472383;;
-STEGO HG 140 Halbleiterheizung PTC 150W 120-240V AC/DC;STG.14008.0-00;STEGO;14008.0-00;;;1;stk;Schrankheizung;;;HG 140 150W;Heizung;230V AC;;;;;;;;;;4251823472420;;
-STEGO CS 060 Berührsichere Schaltschrankheizung PTC 50W 120-240V AC/DC;STG.06000.0-00;STEGO;06000.0-00;;;1;stk;Schrankheizung;;;CS 060 50W;Heizung;230V AC;;;;;;;;;;4251823467280;;
-STEGO CS 060 Berührsichere Schaltschrankheizung PTC 100W 120-240V AC/DC;STG.06010.0-00;STEGO;06010.0-00;;;1;stk;Schrankheizung;;;CS 060 100W;Heizung;230V AC;;;;;;;;;;4251823467488;;
-STEGO CS 060 Berührsichere Schaltschrankheizung PTC 150W 120-240V AC/DC;STG.06020.0-00;STEGO;06020.0-00;;;1;stk;Schrankheizung;;;CS 060 150W;Heizung;230V AC;;;;;;;;;;4251823467570;;
-STEGO CSF 060 Schaltschrankheizung PTC 50W mit integriertem Fix-Thermostat (+15/+5°C);STG.06001.0-00;STEGO;06001.0-00;;;1;stk;Schrankheizung;;;CSF 060 50W;Heizung;230V AC;;;;;;;;;;4251823467457;;
-STEGO CSF 060 Schaltschrankheizung PTC 100W mit integriertem Fix-Thermostat (+15/+5°C);STG.06011.0-00;STEGO;06011.0-00;;;1;stk;Schrankheizung;;;CSF 060 100W;Heizung;230V AC;;;;;;;;;;4251823467549;;
-STEGO HGL 046 Kompakt-Heizgebläse 250W mit Lüfter 230V AC;STG.04640.0-00;STEGO;04640.0-00;;;1;stk;Schrankheizung;;;HGL 046 250W;Heizung;230V AC;;;;;;;;;;4251823465231;;
-STEGO CR 027 Schaltschrank-Heizgebläse PTC 475-550W mit Lüfter und Thermostat 230V AC;STG.02700.0-00;STEGO;02700.0-00;;;1;stk;Schrankheizung;;;CR 027 550W;Heizung;230V AC;;;;;;;;;;4251823459896;;
+STEGO HG 140 Halbleiterheizung PTC 15W 120-240V AC/DC;STG.14000.0-00;STEGO;14000.0-00;;;1;stk;Schrankheizung;;;HG 140 15W;Heizung;230V AC;;;;70;110;60;;;;4251823472154;;
+STEGO HG 140 Halbleiterheizung PTC 30W 120-240V AC/DC;STG.14001.0-00;STEGO;14001.0-00;;;1;stk;Schrankheizung;;;HG 140 30W;Heizung;230V AC;;;;70;110;60;;;;4251823472161;;
+STEGO HG 140 Halbleiterheizung PTC 45W 120-240V AC/DC;STG.14003.0-00;STEGO;14003.0-00;;;1;stk;Schrankheizung;;;HG 140 45W;Heizung;230V AC;;;;70;110;60;;;;4251823472321;;
+STEGO HG 140 Halbleiterheizung PTC 60W 120-240V AC/DC;STG.14005.0-00;STEGO;14005.0-00;;;1;stk;Schrankheizung;;;HG 140 60W;Heizung;230V AC;;;;70;185;60;;;;4251823472369;;
+STEGO HG 140 Halbleiterheizung PTC 75W 120-240V AC/DC;STG.14006.0-00;STEGO;14006.0-00;;;1;stk;Schrankheizung;;;HG 140 75W;Heizung;230V AC;;;;70;185;60;;;;4251823472437;;
+STEGO HG 140 Halbleiterheizung PTC 100W 120-240V AC/DC;STG.14007.0-00;STEGO;14007.0-00;;;1;stk;Schrankheizung;;;HG 140 100W;Heizung;230V AC;;;;70;185;60;;;;4251823472383;;
+STEGO HG 140 Halbleiterheizung PTC 150W 120-240V AC/DC;STG.14008.0-00;STEGO;14008.0-00;;;1;stk;Schrankheizung;;;HG 140 150W;Heizung;230V AC;;;;70;265;60;;;;4251823472420;;
+STEGO CS 060 Berührsichere Schaltschrankheizung PTC 50W 120-240V AC/DC;STG.06000.0-00;STEGO;06000.0-00;;;1;stk;Schrankheizung;;;CS 060 50W;Heizung;230V AC;;;;60;110;90;;;;4251823467280;;
+STEGO CS 060 Berührsichere Schaltschrankheizung PTC 100W 120-240V AC/DC;STG.06010.0-00;STEGO;06010.0-00;;;1;stk;Schrankheizung;;;CS 060 100W;Heizung;230V AC;;;;60;110;90;;;;4251823467488;;
+STEGO CS 060 Berührsichere Schaltschrankheizung PTC 150W 120-240V AC/DC;STG.06020.0-00;STEGO;06020.0-00;;;1;stk;Schrankheizung;;;CS 060 150W;Heizung;230V AC;;;;60;150;90;;;;4251823467570;;
+STEGO CSF 060 Schaltschrankheizung PTC 50W mit integriertem Fix-Thermostat (+15/+5°C);STG.06001.0-00;STEGO;06001.0-00;;;1;stk;Schrankheizung;;;CSF 060 50W;Heizung;230V AC;;;;60;133;90;;;;4251823467457;;
+STEGO CSF 060 Schaltschrankheizung PTC 100W mit integriertem Fix-Thermostat (+15/+5°C);STG.06011.0-00;STEGO;06011.0-00;;;1;stk;Schrankheizung;;;CSF 060 100W;Heizung;230V AC;;;;60;133;90;;;;4251823467549;;
+STEGO HGL 046 Kompakt-Heizgebläse 250W mit Lüfter 230V AC;STG.04640.0-00;STEGO;04640.0-00;;;1;stk;Schrankheizung;;;HGL 046 250W;Heizung;230V AC;;;;85;182;100;;;;4251823465231;;
+STEGO CR 027 Schaltschrank-Heizgebläse PTC 475-550W mit Lüfter und Thermostat 230V AC;STG.02700.0-00;STEGO;02700.0-00;;;1;stk;Schrankheizung;;;CR 027 550W;Heizung;230V AC;;;;128;165;100;;;;4251823459896;;
 Vaillant aroTHERM plus VWL 55/6 A Luft-Wasser-Wärmepumpe Monoblock R290 5 kW;VAILLANT.0010021117;Vaillant Deutschland;0010021117;;;1;stk;Wärmepumpe;Monoblock-Außeneinheit R290, 5 kW, Vorlauf bis 75 °C;;aroTHERM plus VWL 55/6 A;Heizung;230 V AC;;;;;;;;;;;;5 kW
 Vaillant aroTHERM plus VWL 75/6 A Luft-Wasser-Wärmepumpe Monoblock R290 7 kW;VAILLANT.0010021118;Vaillant Deutschland;0010021118;;;1;stk;Wärmepumpe;Monoblock-Außeneinheit R290, 7 kW, Vorlauf bis 75 °C;;aroTHERM plus VWL 75/6 A;Heizung;230 V AC;;;;;;;;;;;;7 kW
 Vaillant aroTHERM plus VWL 105/6 A Luft-Wasser-Wärmepumpe Monoblock R290 10 kW;VAILLANT.0010021120;Vaillant Deutschland;0010021120;;;1;stk;Wärmepumpe;Monoblock-Außeneinheit R290, 10 kW, Vorlauf bis 75 °C;;aroTHERM plus VWL 105/6 A;Heizung;400 V AC;;;;;;;;;;;;10 kW
@@ -51647,26 +51647,26 @@ Eaton XST Hybrid 1P Cable – XST Hybrid 1P Kabelsatz 4 Batt;EA.XSTHS1P050CK4BP;
 Eaton XST Hybrid 3P Cable – XST Hybrid 3P Kabelsatz 8 Batt;EA.XSTHS3P010CK8BP;Eaton;XSTHS3P010CK8BP;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid 3P Cable;Photovoltaik;;;;;;;;;;;3553340101441;;
 Eaton XST Hybrid Inverter – XST Hybrid-Wechselrichter 3 Ph 8 kW PV 2;EA.XSTHS3P080P200V;Eaton;XSTHS3P080P200V;;;1;stk;Photovoltaik-Komponente;;;XST Hybrid Inverter;Photovoltaik;;;;;;;;;;;3553340101397;;8 kW
 Fronius Smart Meter IP 3-phasiger Wandler-Energiezähler LAN/WLAN;FRO.4204110347;Fronius;42,0411,0347;;;1;stk;Smart Meter;;;Smart Meter IP;Photovoltaik;230/400V AC;5A;;;53,8;90;58;;;;9007947561848;;
-Fronius Smart Meter TS 65A-3 3-phasiger Direktmess-Energiezähler 65A Modbus RTU;FRO.4204110345;Fronius;42,0411,0345;;;1;stk;Smart Meter;;;Smart Meter TS 65A-3;Photovoltaik;230/400V AC;65A;;;;;;;;;9007947551788;;
-Fronius Smart Meter TS 5kA-3 3-phasiger Wandler-Energiezähler bis 5000A Modbus RTU;FRO.4204110346;Fronius;42,0411,0346;;;1;stk;Smart Meter;;;Smart Meter TS 5kA-3;Photovoltaik;230/400V AC;5A;;;;;;;;;9007947404213;;
-Fronius Smart Meter TS 100A-1 1-phasiger Direktmess-Energiezähler 100A Modbus RTU;FRO.4204110344;Fronius;42,0411,0344;;;1;stk;Smart Meter;;;Smart Meter TS 100A-1;Photovoltaik;230V AC;100A;;;;;;;;;9007947551771;;
-Fronius Verto 25.0 3-phasiger PV-Wechselrichter 25kW SPD Typ 1+2;FRO.4210400;Fronius;4,210,400;;;1;stk;Wechselrichter;;;Verto 25.0;Photovoltaik;400V AC;;;;;;;;;;9007947628312;;25 kW
-Fronius Verto 27.0 3-phasiger PV-Wechselrichter 27kW SPD Typ 1+2;FRO.4210402;Fronius;4,210,402;;;1;stk;Wechselrichter;;;Verto 27.0;Photovoltaik;400V AC;;;;;;;;;;9007947628268;;27 kW
-Fronius Verto 30.0 3-phasiger PV-Wechselrichter 30kW SPD Typ 1+2;FRO.4210404;Fronius;4,210,404;;;1;stk;Wechselrichter;;;Verto 30.0;Photovoltaik;400V AC;;;;;;;;;;9007947628343;;30 kW
-Fronius Verto 33.3 3-phasiger PV-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210406;Fronius;4,210,406;;;1;stk;Wechselrichter;;;Verto 33.3;Photovoltaik;400V AC;;;;;;;;;;9007947628299;;33,3 kW
-Fronius Verto 15.0 Plus 3-phasiger Hybrid-Wechselrichter 15kW SPD Typ 1+2;FRO.4210450;Fronius;4,210,450;;;1;stk;Hybrid-Wechselrichter;;;Verto 15.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658425;;15 kW
-Fronius Verto 17.5 Plus 3-phasiger Hybrid-Wechselrichter 17,5kW SPD Typ 1+2;FRO.4210452;Fronius;4,210,452;;;1;stk;Hybrid-Wechselrichter;;;Verto 17.5 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658562;;17,5 kW
-Fronius Verto 20.0 Plus 3-phasiger Hybrid-Wechselrichter 20kW SPD Typ 1+2;FRO.4210454;Fronius;4,210,454;;;1;stk;Hybrid-Wechselrichter;;;Verto 20.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658500;;20 kW
-Fronius Verto 25.0 Plus 3-phasiger Hybrid-Wechselrichter 25kW SPD Typ 1+2;FRO.4210456;Fronius;4,210,456;;;1;stk;Hybrid-Wechselrichter;;;Verto 25.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658463;;25 kW
-Fronius Verto 30.0 Plus 3-phasiger Hybrid-Wechselrichter 30kW SPD Typ 1+2;FRO.4210458;Fronius;4,210,458;;;1;stk;Hybrid-Wechselrichter;;;Verto 30.0 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658524;;30 kW
-Fronius Verto 33.3 Plus 3-phasiger Hybrid-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210460;Fronius;4,210,460;;;1;stk;Hybrid-Wechselrichter;;;Verto 33.3 Plus;Photovoltaik;400V AC;;;;;;;;;;9007947658432;;33,3 kW
+Fronius Smart Meter TS 65A-3 3-phasiger Direktmess-Energiezähler 65A Modbus RTU;FRO.4204110345;Fronius;42,0411,0345;;;1;stk;Smart Meter;;;Smart Meter TS 65A-3;Photovoltaik;230/400V AC;65A;;;53.8;91.5;63;;;;9007947551788;;
+Fronius Smart Meter TS 5kA-3 3-phasiger Wandler-Energiezähler bis 5000A Modbus RTU;FRO.4204110346;Fronius;42,0411,0346;;;1;stk;Smart Meter;;;Smart Meter TS 5kA-3;Photovoltaik;230/400V AC;5A;;;53.8;91.5;63;;;;9007947404213;;
+Fronius Smart Meter TS 100A-1 1-phasiger Direktmess-Energiezähler 100A Modbus RTU;FRO.4204110344;Fronius;42,0411,0344;;;1;stk;Smart Meter;;;Smart Meter TS 100A-1;Photovoltaik;230V AC;100A;;;35.8;91.5;63;;;;9007947551771;;
+Fronius Verto 25.0 3-phasiger PV-Wechselrichter 25kW SPD Typ 1+2;FRO.4210400;Fronius;4,210,400;;;1;stk;Wechselrichter;;;Verto 25.0;Photovoltaik;400V AC;;;;574;865;279;;;;9007947628312;;25 kW
+Fronius Verto 27.0 3-phasiger PV-Wechselrichter 27kW SPD Typ 1+2;FRO.4210402;Fronius;4,210,402;;;1;stk;Wechselrichter;;;Verto 27.0;Photovoltaik;400V AC;;;;574;865;279;;;;9007947628268;;27 kW
+Fronius Verto 30.0 3-phasiger PV-Wechselrichter 30kW SPD Typ 1+2;FRO.4210404;Fronius;4,210,404;;;1;stk;Wechselrichter;;;Verto 30.0;Photovoltaik;400V AC;;;;574;865;279;;;;9007947628343;;30 kW
+Fronius Verto 33.3 3-phasiger PV-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210406;Fronius;4,210,406;;;1;stk;Wechselrichter;;;Verto 33.3;Photovoltaik;400V AC;;;;574;865;279;;;;9007947628299;;33,3 kW
+Fronius Verto 15.0 Plus 3-phasiger Hybrid-Wechselrichter 15kW SPD Typ 1+2;FRO.4210450;Fronius;4,210,450;;;1;stk;Hybrid-Wechselrichter;;;Verto 15.0 Plus;Photovoltaik;400V AC;;;;574;865;279;;;;9007947658425;;15 kW
+Fronius Verto 17.5 Plus 3-phasiger Hybrid-Wechselrichter 17,5kW SPD Typ 1+2;FRO.4210452;Fronius;4,210,452;;;1;stk;Hybrid-Wechselrichter;;;Verto 17.5 Plus;Photovoltaik;400V AC;;;;574;865;279;;;;9007947658562;;17,5 kW
+Fronius Verto 20.0 Plus 3-phasiger Hybrid-Wechselrichter 20kW SPD Typ 1+2;FRO.4210454;Fronius;4,210,454;;;1;stk;Hybrid-Wechselrichter;;;Verto 20.0 Plus;Photovoltaik;400V AC;;;;574;865;279;;;;9007947658500;;20 kW
+Fronius Verto 25.0 Plus 3-phasiger Hybrid-Wechselrichter 25kW SPD Typ 1+2;FRO.4210456;Fronius;4,210,456;;;1;stk;Hybrid-Wechselrichter;;;Verto 25.0 Plus;Photovoltaik;400V AC;;;;574;865;279;;;;9007947658463;;25 kW
+Fronius Verto 30.0 Plus 3-phasiger Hybrid-Wechselrichter 30kW SPD Typ 1+2;FRO.4210458;Fronius;4,210,458;;;1;stk;Hybrid-Wechselrichter;;;Verto 30.0 Plus;Photovoltaik;400V AC;;;;574;865;279;;;;9007947658524;;30 kW
+Fronius Verto 33.3 Plus 3-phasiger Hybrid-Wechselrichter 33,3kW SPD Typ 1+2;FRO.4210460;Fronius;4,210,460;;;1;stk;Hybrid-Wechselrichter;;;Verto 33.3 Plus;Photovoltaik;400V AC;;;;574;865;279;;;;9007947658432;;33,3 kW
 Fronius Symo GEN24 3.0 3-phasiger PV-Wechselrichter 3kW;FRO.4210150;Fronius;4,210,150;;;1;stk;Wechselrichter;;;Symo GEN24 3.0;Photovoltaik;400V AC;;;;474;530;165;;;;9007947330406;;3 kW
 Fronius Symo GEN24 4.0 3-phasiger PV-Wechselrichter 4kW;FRO.4210151;Fronius;4,210,151;;;1;stk;Wechselrichter;;;Symo GEN24 4.0;Photovoltaik;400V AC;;;;474;530;165;;;;9007947330611;;4 kW
 Fronius Symo GEN24 5.0 3-phasiger PV-Wechselrichter 5kW;FRO.4210152;Fronius;4,210,152;;;1;stk;Wechselrichter;;;Symo GEN24 5.0;Photovoltaik;400V AC;;;;474;530;165;;;;9007947330642;;5 kW
 Fronius Symo GEN24 6.0 Plus 3-phasiger Hybrid-Wechselrichter 6kW;FRO.4210153;Fronius;4,210,153;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 6.0 Plus;Photovoltaik;400V AC;;;;529;595;180;;;;9007947330673;;6 kW
-Fronius Symo GEN24 7.0 Plus 3-phasiger Hybrid-Wechselrichter 7kW;FRO.4210154;Fronius;4,210,154;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 7.0 Plus;Photovoltaik;400V AC;;;;;;;;;;;;7 kW
+Fronius Symo GEN24 7.0 Plus 3-phasiger Hybrid-Wechselrichter 7kW;FRO.4210154;Fronius;4,210,154;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 7.0 Plus;Photovoltaik;400V AC;;;;474;530;165;;;;;;7 kW
 Fronius Symo GEN24 8.0 Plus 3-phasiger Hybrid-Wechselrichter 8kW;FRO.4210155;Fronius;4,210,155;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 8.0 Plus;Photovoltaik;400V AC;;;;529;595;180;;;;9007947330734;;8 kW
-Fronius Symo GEN24 9.0 Plus 3-phasiger Hybrid-Wechselrichter 9kW;FRO.4210156;Fronius;4,210,156;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 9.0 Plus;Photovoltaik;400V AC;;;;;;;;;;;;9 kW
+Fronius Symo GEN24 9.0 Plus 3-phasiger Hybrid-Wechselrichter 9kW;FRO.4210156;Fronius;4,210,156;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 9.0 Plus;Photovoltaik;400V AC;;;;474;530;165;;;;;;9 kW
 Fronius Symo GEN24 10.0 Plus 3-phasiger Hybrid-Wechselrichter 10kW;FRO.4210157;Fronius;4,210,157;;;1;stk;Hybrid-Wechselrichter;;;Symo GEN24 10.0 Plus;Photovoltaik;400V AC;;;;529;595;180;;;;9007947330796;;10 kW
 GoodWe GW10K-ET Hybrid-Wechselrichter ET Plus+ 10 kW 3-phasig;GW.GW10K-ET;GoodWe;GW10K-ET;;;1;stk;Hybrid-Wechselrichter;;;GW10K-ET;Photovoltaik;400 V AC;;;;;;;;;;;;10 kW
 Hager XEMA300 – Batterie Erweiterung flow Energiespeiche;HG.XEMA300;Hager;XEMA300;;;1;stk;Photovoltaik-Komponente;;;XEMA300;Photovoltaik;;;;;;;;;;;3250615765529;;
@@ -51719,18 +51719,18 @@ Schneider Electric PRHEMS04DE – HEMSlogic Gateway, Eigenverbrauchsoptimi;SE.PR
 Schneider Electric EVA5GH – Schneider Electric Charge Wandhalterung;SE.EVA5GH;Schneider Electric;EVA5GH;;;1;stk;Photovoltaik / Energiemanagement;;;EVA5GH;Photovoltaik;;;;;;;;;;;3606486998465;;
 Schneider Electric BATB3KEU3 – Schneider Electric Boost Batterie Modul,;SE.BATB3KEU3;Schneider Electric;BATB3KEU3;;;1;stk;Photovoltaik / Energiemanagement;;;BATB3KEU3;Photovoltaik;;;;;;;;;;;3606486982549;;
 Schneider Electric KITDE8INVIEMHEMS1 – Prosumer KIT bestehend aus: Hybrid-Inver;SE.KITDE8INVIEMHEMS1;Schneider Electric;KITDE8INVIEMHEMS1;;;1;stk;Photovoltaik / Energiemanagement;;;KITDE8INVIEMHEMS1;Photovoltaik;;;;;;;;;;;;;
-SMA Sunny Home Manager 2.0 3-phasiger Energiemanager & Energiezähler 63A Ethernet;SMA.HM-20;SMA;HM-20;;;1;stk;Energiemanager;;;HM-20;Photovoltaik;230/400V AC;63A;;;;;;;;;0712971135390;;
-SMA Energy Meter 3-phasiger bidirektionaler Energiezähler 63A Speedwire/Ethernet;SMA.EMETER-20;SMA;EMETER-20;;;1;stk;Smart Meter;;;EMETER-20;Photovoltaik;230/400V AC;63A;;;;;;;;;0712971128484;;
-SMA Sunny Tripower Smart Energy 5.0 3-phasiger Hybrid-Wechselrichter 5kW;SMA.STP5.0-3SE-40;SMA;STP5.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP5.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420451;;5 kW
-SMA Sunny Tripower Smart Energy 6.0 3-phasiger Hybrid-Wechselrichter 6kW;SMA.STP6.0-3SE-40;SMA;STP6.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP6.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420468;;6 kW
-SMA Sunny Tripower Smart Energy 8.0 3-phasiger Hybrid-Wechselrichter 8kW;SMA.STP8.0-3SE-40;SMA;STP8.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP8.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420475;;8 kW
-SMA Sunny Tripower Smart Energy 10.0 3-phasiger Hybrid-Wechselrichter 10kW;SMA.STP10.0-3SE-40;SMA;STP10.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP10.0-3SE-40;Photovoltaik;400V AC;;;;;;;;;;4262431420482;;10 kW
-SMA Sunny Tripower X 12 3-phasiger String-Wechselrichter 12kW;SMA.STP12-50;SMA;STP 12-50;;;1;stk;Wechselrichter;;;STP 12-50;Photovoltaik;400V AC;;;;;;;;;;4262431420499;;12 kW
-SMA Sunny Tripower X 15 3-phasiger String-Wechselrichter 15kW;SMA.STP15-50;SMA;STP 15-50;;;1;stk;Wechselrichter;;;STP 15-50;Photovoltaik;400V AC;;;;;;;;;;4262431420505;;15 kW
-SMA Sunny Tripower X 20 3-phasiger String-Wechselrichter 20kW;SMA.STP20-50;SMA;STP 20-50;;;1;stk;Wechselrichter;;;STP 20-50;Photovoltaik;400V AC;;;;;;;;;;4262431420512;;20 kW
-SMA Sunny Tripower X 25 3-phasiger String-Wechselrichter 25kW;SMA.STP25-50;SMA;STP 25-50;;;1;stk;Wechselrichter;;;STP 25-50;Photovoltaik;400V AC;;;;;;;;;;4262431420529;;25 kW
-SMA Home Storage Batteriemodul 3.28kWh Hochvolt LiFePO4;SMA.HS-BM-3.28-10;SMA;HS-BM-3.28-10;;;1;stk;Batteriespeicher;;;HS-BM-3.28-10;Photovoltaik;;;;;;;;;;;4262431422523;;
-SMA Home Storage Basis- und Steuereinheit;SMA.HS-BU-10;SMA;HS-BU-10;;;1;stk;Batteriesteuerung;;;HS-BU-10;Photovoltaik;;;;;;;;;;;4262431422530;;
+SMA Sunny Home Manager 2.0 3-phasiger Energiemanager & Energiezähler 63A Ethernet;SMA.HM-20;SMA;HM-20;;;1;stk;Energiemanager;;;HM-20;Photovoltaik;230/400V AC;63A;;;70;88;65;;;;0712971135390;;
+SMA Energy Meter 3-phasiger bidirektionaler Energiezähler 63A Speedwire/Ethernet;SMA.EMETER-20;SMA;EMETER-20;;;1;stk;Smart Meter;;;EMETER-20;Photovoltaik;230/400V AC;63A;;;70;88;65;;;;0712971128484;;
+SMA Sunny Tripower Smart Energy 5.0 3-phasiger Hybrid-Wechselrichter 5kW;SMA.STP5.0-3SE-40;SMA;STP5.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP5.0-3SE-40;Photovoltaik;400V AC;;;;500;598;173;;;;4262431420451;;5 kW
+SMA Sunny Tripower Smart Energy 6.0 3-phasiger Hybrid-Wechselrichter 6kW;SMA.STP6.0-3SE-40;SMA;STP6.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP6.0-3SE-40;Photovoltaik;400V AC;;;;500;598;173;;;;4262431420468;;6 kW
+SMA Sunny Tripower Smart Energy 8.0 3-phasiger Hybrid-Wechselrichter 8kW;SMA.STP8.0-3SE-40;SMA;STP8.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP8.0-3SE-40;Photovoltaik;400V AC;;;;500;598;173;;;;4262431420475;;8 kW
+SMA Sunny Tripower Smart Energy 10.0 3-phasiger Hybrid-Wechselrichter 10kW;SMA.STP10.0-3SE-40;SMA;STP10.0-3SE-40;;;1;stk;Hybrid-Wechselrichter;;;STP10.0-3SE-40;Photovoltaik;400V AC;;;;500;598;173;;;;4262431420482;;10 kW
+SMA Sunny Tripower X 12 3-phasiger String-Wechselrichter 12kW;SMA.STP12-50;SMA;STP 12-50;;;1;stk;Wechselrichter;;;STP 12-50;Photovoltaik;400V AC;;;;728;762;266;;;;4262431420499;;12 kW
+SMA Sunny Tripower X 15 3-phasiger String-Wechselrichter 15kW;SMA.STP15-50;SMA;STP 15-50;;;1;stk;Wechselrichter;;;STP 15-50;Photovoltaik;400V AC;;;;728;762;266;;;;4262431420505;;15 kW
+SMA Sunny Tripower X 20 3-phasiger String-Wechselrichter 20kW;SMA.STP20-50;SMA;STP 20-50;;;1;stk;Wechselrichter;;;STP 20-50;Photovoltaik;400V AC;;;;728;762;266;;;;4262431420512;;20 kW
+SMA Sunny Tripower X 25 3-phasiger String-Wechselrichter 25kW;SMA.STP25-50;SMA;STP 25-50;;;1;stk;Wechselrichter;;;STP 25-50;Photovoltaik;400V AC;;;;728;762;266;;;;4262431420529;;25 kW
+SMA Home Storage Batteriemodul 3.28kWh Hochvolt LiFePO4;SMA.HS-BM-3.28-10;SMA;HS-BM-3.28-10;;;1;stk;Batteriespeicher;;;HS-BM-3.28-10;Photovoltaik;;;;;610;483;214.6;;;;4262431422523;;
+SMA Home Storage Basis- und Steuereinheit;SMA.HS-BU-10;SMA;HS-BU-10;;;1;stk;Batteriesteuerung;;;HS-BU-10;Photovoltaik;;;;;533;90;192;;;;4262431422530;;
 Sungrow SBR096 Hochvolt-Batteriespeicher 9,6 kWh LFP (3 Module);SGR.SBR096;Sungrow;SBR096;;;1;stk;Batteriespeicher;;;SBR096;Photovoltaik;192 V DC;;;;;;;;;;;;
 Sungrow SBR128 Hochvolt-Batteriespeicher 12,8 kWh LFP (4 Module);SGR.SBR128;Sungrow;SBR128;;;1;stk;Batteriespeicher;;;SBR128;Photovoltaik;256 V DC;;;;;;;;;;;;
 Sungrow SBR160 Hochvolt-Batteriespeicher 16,0 kWh LFP (5 Module);SGR.SBR160;Sungrow;SBR160;;;1;stk;Batteriespeicher;;;SBR160;Photovoltaik;320 V DC;;;;;;;;;;;;
@@ -134018,13 +134018,13 @@ Phoenix Contact UPS-BAT/LI/24DC/128WH Batteriemodul Lithium-Ionen LiFePO4 24V DC
 Phoenix Contact UPS-BAT/LI/24DC/189WH Batteriemodul Lithium-Ionen LiFePO4 24V DC 189Wh;PXC.1460922;Phoenix Contact;1460922;;;1;stk;Batteriemodul;;;UPS-BAT/LI/24DC/189WH;Spannungsquelle und Generator;24V DC;;;;133;197;119;;;;4063151851743;;
 Phoenix Contact UPS-BAT/LI/24DC/284WH Batteriemodul Lithium-Ionen LiFePO4 24V DC 284Wh;PXC.1460923;Phoenix Contact;1460923;;;1;stk;Batteriemodul;;;UPS-BAT/LI/24DC/284WH;Spannungsquelle und Generator;24V DC;;;;199;197;119;;;;4063151852061;;
 Phoenix Contact UPS-BAT/LI/24DC/716WH Batteriemodul Lithium-Ionen LiFePO4 24V DC 716Wh;PXC.1584577;Phoenix Contact;1584577;;;1;stk;Batteriemodul;;;UPS-BAT/LI/24DC/716WH;Spannungsquelle und Generator;24V DC;;;;260;215;168;;;;4067923077690;;
-Phoenix Contact TRIO-PS/3AC/24DC/40 – Stromversorgungen, Stromversorgung;PHX.2866404;Phoenix Contact;2866404;;;1;stk;Stromversorgung;;;TRIO-PS/3AC/24DC/40;Spannungsquelle und Generator;;;;;;;;;;;4046356046688;;
-Phoenix Contact MINI-DC-UPS/24DC/2 – Unterbrechungsfreie Stromversorgung;PHX.2866640;Phoenix Contact;2866640;;;1;stk;Stromversorgung;;;MINI-DC-UPS/24DC/2;Spannungsquelle und Generator;;;;;;;;;;;4046356113533;;
+Phoenix Contact TRIO-PS/3AC/24DC/40 – Stromversorgungen, Stromversorgung;PHX.2866404;Phoenix Contact;2866404;;;1;stk;Stromversorgung;;;TRIO-PS/3AC/24DC/40;Spannungsquelle und Generator;;;;;139;130;190;;;;4046356046688;;
+Phoenix Contact MINI-DC-UPS/24DC/2 – Unterbrechungsfreie Stromversorgung;PHX.2866640;Phoenix Contact;2866640;;;1;stk;Stromversorgung;;;MINI-DC-UPS/24DC/2;Spannungsquelle und Generator;;;;;67.5;99;107;;;;4046356113533;;
 Phoenix Contact QUINT-PS/1AC/24DC/ 5 – Stromversorgungen, Stromversorgung;PHX.2866750;Phoenix Contact;2866750;;;1;stk;Stromversorgung;;;QUINT-PS/1AC/24DC/ 5;Spannungsquelle und Generator;;;;;40;130;125;;;;4046356113786;;
 Phoenix Contact QUINT-PS/1AC/24DC/10 – Stromversorgungen, Stromversorgung;PHX.2866763;Phoenix Contact;2866763;;;1;stk;Stromversorgung;;;QUINT-PS/1AC/24DC/10;Spannungsquelle und Generator;;;;;60;130;125;;;;4046356113793;;
 Phoenix Contact QUINT-PS/1AC/24DC/20 – Stromversorgungen, Stromversorgung;PHX.2866776;Phoenix Contact;2866776;;;1;stk;Stromversorgung;;;QUINT-PS/1AC/24DC/20;Spannungsquelle und Generator;;;;;90;130;125;;;;4046356113557;;
 Phoenix Contact MINI-PS-100-240AC/24 – Stromversorgung-MINI-PS-100-240AC/24DC/2;PHX.2938730;Phoenix Contact;2938730;;;1;stk;Stromversorgung;;;MINI-PS-100-240AC/24;Spannungsquelle und Generator;;;;;45;99;107;;;;4017918899554;;
-Phoenix Contact QUINT-BUFFER/24DC/20 – Stromversorgungen, Puffermodul;PHX.2866213;Phoenix Contact;2866213;;;1;stk;Stromversorgung;;;QUINT-BUFFER/24DC/20;Spannungsquelle und Generator;;;;;;;;;;;4017918959739;;
+Phoenix Contact QUINT-BUFFER/24DC/20 – Stromversorgungen, Puffermodul;PHX.2866213;Phoenix Contact;2866213;;;1;stk;Stromversorgung;;;QUINT-BUFFER/24DC/20;Spannungsquelle und Generator;;;;;64;130;125;;;;4017918959739;;
 Phoenix Contact QUINT-PS/1AC/24DC/ 3 – Stromversorgung;PHX.2866747;Phoenix Contact;2866747;;;1;stk;Stromversorgung;;;QUINT-PS/1AC/24DC/ 3;Spannungsquelle und Generator;;;;;32;130;125;;;;4046356113779;;
 Phoenix Contact QUINT-PS/3AC/24DC/10 – Stromversorgungen, Stromversorgung;PHX.2866705;Phoenix Contact;2866705;;;1;stk;Stromversorgung;;;QUINT-PS/3AC/24DC/10;Spannungsquelle und Generator;;;;;60;130;125;;;;4046356152891;;
 Phoenix Contact QUINT-PS/3AC/24DC/ 5 – Stromversorgungen, Stromversorgung;PHX.2866734;Phoenix Contact;2866734;;;1;stk;Stromversorgung;;;QUINT-PS/3AC/24DC/ 5;Spannungsquelle und Generator;;;;;40;130;125;;;;4046356155441;;
@@ -134040,12 +134040,12 @@ Phoenix Contact STEP-PS/ 1AC/12DC/5 – Stromversorgung;PHX.2868583;Phoenix Cont
 Phoenix Contact STEP-PS/ 1AC/15DC/4 – Stromversorgung;PHX.2868619;Phoenix Contact;2868619;;;1;stk;Stromversorgung;;;STEP-PS/ 1AC/15DC/4;Spannungsquelle und Generator;;;;;72;90;61;;;;4046356308540;;
 Phoenix Contact STEP-PS/ 1AC/48DC/2 – Stromversorgung;PHX.2868680;Phoenix Contact;2868680;;;1;stk;Stromversorgung;;;STEP-PS/ 1AC/48DC/2;Spannungsquelle und Generator;;;;;90;90;61;;;;4046356309585;;
 Phoenix Contact STEP-PS/ 1AC/ 5DC/6. – Stromversorgung;PHX.2868541;Phoenix Contact;2868541;;;1;stk;Stromversorgung;;;STEP-PS/ 1AC/ 5DC/6.;Spannungsquelle und Generator;;;;;72;90;61;;;;4046356309592;;
-Phoenix Contact MINI-BAT/24DC/0.8AH – Batteriemodul;PHX.2866666;Phoenix Contact;2866666;;;1;stk;Stromversorgung;;;MINI-BAT/24DC/0.8AH;Spannungsquelle und Generator;;;;;;;;;;;4046356152129;;
+Phoenix Contact MINI-BAT/24DC/0.8AH – Batteriemodul;PHX.2866666;Phoenix Contact;2866666;;;1;stk;Stromversorgung;;;MINI-BAT/24DC/0.8AH;Spannungsquelle und Generator;;;;;67.5;99;107;;;;4046356152129;;
 Phoenix Contact QUINT-PS/1AC/48DC/10 – Stromversorgung;PHX.2866682;Phoenix Contact;2866682;;;1;stk;Stromversorgung;;;QUINT-PS/1AC/48DC/10;Spannungsquelle und Generator;;;;;90;130;125;;;;4046356307680;;
 Phoenix Contact QUINT-PS/1AC/12DC/20 – Stromversorgung;PHX.2866721;Phoenix Contact;2866721;;;1;stk;Stromversorgung;;;QUINT-PS/1AC/12DC/20;Spannungsquelle und Generator;;;;;90;130;125;;;;4046356113564;;
 Phoenix Contact QUINT-PS/3AC/24DC/40 – Stromversorgung;PHX.2866802;Phoenix Contact;2866802;;;1;stk;Stromversorgung;;;QUINT-PS/3AC/24DC/40;Spannungsquelle und Generator;;;;;96;130;176;;;;4046356152877;;
 Phoenix Contact STEP-PS/ 1AC/24DC/0. – Stromversorgung;PHX.2868622;Phoenix Contact;2868622;;;1;stk;Stromversorgung;;;STEP-PS/ 1AC/24DC/0.;Spannungsquelle und Generator;;;;;36;90;43;;;;4046356480642;;
-Phoenix Contact TRIO-PS/3AC/24DC/ 5 – Stromversorgungen, Stromversorgung;PHX.2866462;Phoenix Contact;2866462;;;1;stk;Stromversorgung;;;TRIO-PS/3AC/24DC/ 5;Spannungsquelle und Generator;;;;;;;;;;;4046356128544;;
+Phoenix Contact TRIO-PS/3AC/24DC/ 5 – Stromversorgungen, Stromversorgung;PHX.2866462;Phoenix Contact;2866462;;;1;stk;Stromversorgung;;;TRIO-PS/3AC/24DC/ 5;Spannungsquelle und Generator;;;;;40;130;115;;;;4046356128544;;
 Phoenix Contact QUINT-PS/1AC/12DC/15 – Stromversorgung;PHX.2866718;Phoenix Contact;2866718;;;1;stk;Stromversorgung;;;QUINT-PS/1AC/12DC/15;Spannungsquelle und Generator;;;;;60;130;125;;;;4046356307888;;
 Phoenix Contact QUINT-PS/1AC/48DC/ 5 – Stromversorgung;PHX.2866679;Phoenix Contact;2866679;;;1;stk;Stromversorgung;;;QUINT-PS/1AC/48DC/ 5;Spannungsquelle und Generator;;;;;60;130;125;;;;4046356307895;;
 Phoenix Contact TRIO-UPS/1AC/24DC/ 5 – Unterbrechungsfreie Stromversorgung;PHX.2866611;Phoenix Contact;2866611;;;1;stk;Stromversorgung;;;TRIO-UPS/1AC/24DC/ 5;Spannungsquelle und Generator;;;;;60;130;118;;;;4046356311809;;
@@ -134058,7 +134058,7 @@ Phoenix Contact STEP-PS/ 1AC/24DC/0. – Stromversorgung;PHX.2868596;Phoenix Con
 Phoenix Contact STEP-PS/ 1AC/12DC/1 – Stromversorgung;PHX.2868538;Phoenix Contact;2868538;;;1;stk;Stromversorgung;;;STEP-PS/ 1AC/12DC/1;Spannungsquelle und Generator;;;;;18;90;61;;;;4046356519960;;
 Phoenix Contact MINI-BAT/12DC/2.6AH – Stromversorgungen, Batteriemodul;PHX.2866569;Phoenix Contact;2866569;;;1;stk;Stromversorgung;;;MINI-BAT/12DC/2.6AH;Spannungsquelle und Generator;;;;;;;;;;;4046356476485;;
 Phoenix Contact MINI-DC-UPS/12DC/4 – Unterbrechungsfreie Stromversorgung;PHX.2866598;Phoenix Contact;2866598;;;1;stk;Stromversorgung;;;MINI-DC-UPS/12DC/4;Spannungsquelle und Generator;;;;;;;;;;;4046356418522;;
-Phoenix Contact QUINT-ORING/24DC/2X2 – Redundanzmodul, schutzlackiert;PHX.2320186;Phoenix Contact;2320186;;;1;stk;Stromversorgung;;;QUINT-ORING/24DC/2X2;Spannungsquelle und Generator;;;;;;;;;;;4046356524919;;
+Phoenix Contact QUINT-ORING/24DC/2X2 – Redundanzmodul, schutzlackiert;PHX.2320186;Phoenix Contact;2320186;;;1;stk;Stromversorgung;;;QUINT-ORING/24DC/2X2;Spannungsquelle und Generator;;;;;38;130;125;;;;4046356524919;;
 Phoenix Contact QUINT-UPS/24DC/24DC/ – Unterbrechungsfreie Stromversorgung;PHX.2320212;Phoenix Contact;2320212;;;1;stk;Stromversorgung;;;QUINT-UPS/24DC/24DC/;Spannungsquelle und Generator;;;;;;;;;;;4046356554138;;
 Phoenix Contact QUINT-UPS/ 24DC/ 24D – Unterbrechungsfreie Stromversorgung;PHX.2320225;Phoenix Contact;2320225;;;1;stk;Stromversorgung;;;QUINT-UPS/ 24DC/ 24D;Spannungsquelle und Generator;;;;;;;;;;;4046356554206;;
 Phoenix Contact QUINT-UPS/ 24DC/ 24D – Unterbrechungsfreie Stromversorgung;PHX.2320238;Phoenix Contact;2320238;;;1;stk;Stromversorgung;;;QUINT-UPS/ 24DC/ 24D;Spannungsquelle und Generator;;;;;;;;;;;4046356554190;;
@@ -134279,14 +134279,14 @@ PULS DIMENSION QS20.241 Netzteil 1-phasig 24V DC 20A 480W;PULS.QS20.241;PULS;QS2
 PULS DIMENSION QT20.241 Netzteil 3-phasig 24V DC 20A 480W;PULS.QT20.241;PULS;QT20.241;;;1;stk;Netzteil;;;QT20.241;Spannungsquelle und Generator;24V DC;20A;;;65;124;127;;;;0875404000211;;
 PULS DIMENSION QT40.241 Netzteil 3-phasig 24V DC 40A 960W;PULS.QT40.241;PULS;QT40.241;;;1;stk;Netzteil;;;QT40.241;Spannungsquelle und Generator;24V DC;40A;;;110;124;127;;;;0875404001461;;
 Schneider Electric ABL8RPS24050 Spannungsversorgung Modicon ABL8 Universal, 1-/2-phasig, 100-500V AC, 24V DC, 5A, 120W;SCH.ABL8RPS24050;Schneider Electric;ABL8RPS24050;;Schneider Electric;1;stk;Schaltnetzteil;IP20;;ABL8RPS24050;Spannungsquelle und Generator;24V DC;5A;;;56;143;125;;;;3389119405614;;
-Schneider Electric ABL8RPM24200 – Spannungsversorgung, Modicon ABL8, Unive;SE.ABL8RPM24200;Schneider Electric;ABL8RPM24200;;;1;stk;Stromversorgung / USV;;;ABL8RPM24200;Spannungsquelle und Generator;;;;;;;;;;;3389119405638;;
-Schneider Electric ABL8RPS24030 – Spannungsversorgung, Modicon ABL8, Unive;SE.ABL8RPS24030;Schneider Electric;ABL8RPS24030;;;1;stk;Stromversorgung / USV;;;ABL8RPS24030;Spannungsquelle und Generator;;;;;;;;;;;3389119405607;;
-Schneider Electric ABL8RPS24100 – Spannungsversorgung, Modicon ABL8, Unive;SE.ABL8RPS24100;Schneider Electric;ABL8RPS24100;;;1;stk;Stromversorgung / USV;;;ABL8RPS24100;Spannungsquelle und Generator;;;;;;;;;;;3389119405621;;
-Schneider Electric ABL8WPS24400 – Spannungsversorgung, Modicon ABL8, Unive;SE.ABL8WPS24400;Schneider Electric;ABL8WPS24400;;;1;stk;Stromversorgung / USV;;;ABL8WPS24400;Spannungsquelle und Generator;;;;;;;;;;;3389119405652;;
+Schneider Electric ABL8RPM24200 – Spannungsversorgung, Modicon ABL8, Unive;SE.ABL8RPM24200;Schneider Electric;ABL8RPM24200;;;1;stk;Stromversorgung / USV;;;ABL8RPM24200;Spannungsquelle und Generator;;;;;145;143;140;;;;3389119405638;;
+Schneider Electric ABL8RPS24030 – Spannungsversorgung, Modicon ABL8, Unive;SE.ABL8RPS24030;Schneider Electric;ABL8RPS24030;;;1;stk;Stromversorgung / USV;;;ABL8RPS24030;Spannungsquelle und Generator;;;;;45;125;125;;;;3389119405607;;
+Schneider Electric ABL8RPS24100 – Spannungsversorgung, Modicon ABL8, Unive;SE.ABL8RPS24100;Schneider Electric;ABL8RPS24100;;;1;stk;Stromversorgung / USV;;;ABL8RPS24100;Spannungsquelle und Generator;;;;;86;143;145;;;;3389119405621;;
+Schneider Electric ABL8WPS24400 – Spannungsversorgung, Modicon ABL8, Unive;SE.ABL8WPS24400;Schneider Electric;ABL8WPS24400;;;1;stk;Stromversorgung / USV;;;ABL8WPS24400;Spannungsquelle und Generator;;;;;165;143;160;;;;3389119405652;;
 Schneider Electric TM3XREC1 – Busverlängerungsmodul, Modicon TM3, Empf;SE.TM3XREC1;Schneider Electric;TM3XREC1;;;1;stk;Stromversorgung / USV;;;TM3XREC1;Spannungsquelle und Generator;;;;;;;;;;;3606480611247;;
 Schneider Electric TM3XTRA1 – Busverlängerungsmodul, Modicon TM3, Send;SE.TM3XTRA1;Schneider Electric;TM3XTRA1;;;1;stk;Stromversorgung / USV;;;TM3XTRA1;Spannungsquelle und Generator;;;;;;;;;;;3606480611230;;
 Schneider Electric TM5SPS1 – Spannungsversorgung, Modicon TM5, 24 VDC;SE.TM5SPS1;Schneider Electric;TM5SPS1;;;1;stk;Stromversorgung / USV;;;TM5SPS1;Spannungsquelle und Generator;24 VDC;;;;;;;;;;3595864074900;;
-Schneider Electric ABL8BUF24400 – Puffermodul, Modicon ABL8, 24-28,8V DC,;SE.ABL8BUF24400;Schneider Electric;ABL8BUF24400;;;1;stk;Stromversorgung / USV;;;ABL8BUF24400;Spannungsquelle und Generator;28,8V DC;;;;;;;;;;3389119406819;;
+Schneider Electric ABL8BUF24400 – Puffermodul, Modicon ABL8, 24-28,8V DC,;SE.ABL8BUF24400;Schneider Electric;ABL8BUF24400;;;1;stk;Stromversorgung / USV;;;ABL8BUF24400;Spannungsquelle und Generator;28,8V DC;;;;85;146;140;;;;3389119406819;;
 Schneider Electric ABL8BPK24A12 – Batteriemodul, Modicon ABL8, 12Ah, metal;SE.ABL8BPK24A12;Schneider Electric;ABL8BPK24A12;;;1;stk;Stromversorgung / USV;;;ABL8BPK24A12;Spannungsquelle und Generator;;;;;;;;;;;3389118312227;;
 Schneider Electric ABLU3A24400 – Spannungsversorgung, Modicon ABLU, Unive;SE.ABLU3A24400;Schneider Electric;ABLU3A24400;;;1;stk;Stromversorgung / USV;;;ABLU3A24400;Spannungsquelle und Generator;;;;;;;;;;;3606482185272;;
 Schneider Electric ABLS1A48050 – Spannungsversorgung, Modicon ABLS, Optim;SE.ABLS1A48050;Schneider Electric;ABLS1A48050;;;1;stk;Stromversorgung / USV;;;ABLS1A48050;Spannungsquelle und Generator;;;;;60;123,6;117,6;;;;3606482185227;;
@@ -134344,7 +134344,7 @@ Schneider Electric LV454443 – Spannungsversorgung AD-Modul, 110VAC-130;SE.LV45
 Schneider Electric APM1A0C16N4RH – Standard-Stromversorgungsmodul, Altivar;SE.APM1A0C16N4RH;Schneider Electric;APM1A0C16N4RH;;;1;stk;Stromversorgung / USV;;;APM1A0C16N4RH;Spannungsquelle und Generator;;;;;;;;;;;3606481677709;;
 Schneider Electric ABLS1A12062 – Spannungsversorgung, Modicon ABLS, Optim;SE.ABLS1A12062;Schneider Electric;ABLS1A12062;;;1;stk;Stromversorgung / USV;;;ABLS1A12062;Spannungsquelle und Generator;;;;;;;;;;;3606481500199;;
 Schneider Electric LV454442 – Spannungsversorgung AD-Modul, 100VDC-125;SE.LV454442;Schneider Electric;LV454442;;;1;stk;Stromversorgung / USV;;;LV454442;Spannungsquelle und Generator;100VDC;;;;;;;;;;3606481190949;;
-Schneider Electric Spannungsversorgung ABL8WPS24200;SE.ABL8WPS24200;Schneider Electric;ABL8WPS24200;;;1;stk;Stromversorgung / USV;;;Spannungsversorgung ABL8WPS24200;Spannungsquelle und Generator;;;;;;;;;;;3389119405645;;
+Schneider Electric Spannungsversorgung ABL8WPS24200;SE.ABL8WPS24200;Schneider Electric;ABL8WPS24200;;;1;stk;Stromversorgung / USV;;;Spannungsversorgung ABL8WPS24200;Spannungsquelle und Generator;;;;;96;143;160;;;;3389119405645;;
 Schneider Electric Spannungsversorgung REG, AC 24 V/1 A , lichtgrau;SE.MTN663529;Schneider Electric;MTN663529;;;1;stk;Stromversorgung / USV;;;Spannungsversorgung REG, AC 24 V/1 A , lichtgrau;Spannungsquelle und Generator;24 V;1 A;;;;;;;;;3606485012100;;
 Siemens 4AC2402 Elektronisches Netzgerät REG 2TE 24V DC 0,35A 8,4W SELV;SIE.4AC2402;Siemens;4AC2402;;;1;stk;Netzteil;;;4AC2402;Spannungsquelle und Generator;24V DC;0,35A;;;36;90;70;;;;4001869370569;;
 Siemens LOGO!Power 24V/1,3A Netzteil 1-phasig 24V DC 1,3A 1TE;SIE.6EP3331-6SB00-0AY0;Siemens;6EP3331-6SB00-0AY0;;;1;stk;Netzteil;;;LOGO!Power 24V/1,3A;Spannungsquelle und Generator;24V DC;1,3A;;;18;90;53;;;;4025515154846;;
@@ -134361,17 +134361,17 @@ Siemens SITOP UPS1600 DC-USV 24V DC 10A PROFINET/Ethernet;SIE.6EP4134-3AB00-2AY0
 Siemens SITOP UPS1600 DC-USV 24V DC 20A Standard;SIE.6EP4136-3AB00-0AY0;Siemens;6EP4136-3AB00-0AY0;;;1;stk;DC-USV;;;SITOP UPS1600 20A;Spannungsquelle und Generator;24V DC;20A;;;50;125;125;;;;4025515154211;;
 Siemens SITOP UPS1600 DC-USV 24V DC 20A USB;SIE.6EP4136-3AB00-1AY0;Siemens;6EP4136-3AB00-1AY0;;;1;stk;DC-USV;;;SITOP UPS1600 20A USB;Spannungsquelle und Generator;24V DC;20A;;;50;125;125;;;;4025515154228;;
 Siemens SITOP UPS1600 DC-USV 24V DC 20A PROFINET/Ethernet;SIE.6EP4136-3AB00-2AY0;Siemens;6EP4136-3AB00-2AY0;;;1;stk;DC-USV;;;SITOP UPS1600 20A PN;Spannungsquelle und Generator;24V DC;20A;;;50;125;125;;;;4025515154235;;
-Siemens SITOP UPS1100 Batteriemodul 24V DC 1,2Ah Blei;SIE.6EP4131-0GB00-0AY0;Siemens;6EP4131-0GB00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP UPS1100 1,2Ah;Spannungsquelle und Generator;24V DC;;;;;;;;;;4025515154273;;
-Siemens SITOP UPS1100 Batteriemodul 24V DC 2,5Ah Reinblei;SIE.6EP4132-0GB00-0AY0;Siemens;6EP4132-0GB00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP UPS1100 2,5Ah;Spannungsquelle und Generator;24V DC;;;;;;;;;;4025515154280;;
-Siemens SITOP UPS1100 Batteriemodul 24V DC 7Ah Blei;SIE.6EP4134-0GB00-0AY0;Siemens;6EP4134-0GB00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP UPS1100 7Ah;Spannungsquelle und Generator;24V DC;;;;;;;;;;4025515154303;;
+Siemens SITOP UPS1100 Batteriemodul 24V DC 1,2Ah Blei;SIE.6EP4131-0GB00-0AY0;Siemens;6EP4131-0GB00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP UPS1100 1,2Ah;Spannungsquelle und Generator;24V DC;;;;89;130;107;;;;4025515154273;;
+Siemens SITOP UPS1100 Batteriemodul 24V DC 2,5Ah Reinblei;SIE.6EP4132-0GB00-0AY0;Siemens;6EP4132-0GB00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP UPS1100 2,5Ah;Spannungsquelle und Generator;24V DC;;;;265;115;76;;;;4025515154280;;
+Siemens SITOP UPS1100 Batteriemodul 24V DC 7Ah Blei;SIE.6EP4134-0GB00-0AY0;Siemens;6EP4134-0GB00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP UPS1100 7Ah;Spannungsquelle und Generator;24V DC;;;;186;186;110;;;;4025515154303;;
 Siemens SITOP UPS1100 Batteriemodul 24V DC 12Ah Blei;SIE.6EP4136-0GB00-0AY0;Siemens;6EP4136-0GB00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP UPS1100 12Ah;Spannungsquelle und Generator;24V DC;;;;;;;;;;4025515154310;;
-Siemens SITOP BAT1600 Batteriemodul 24V DC 3,2Ah Blei;SIE.6EP4133-0GD00-0AY0;Siemens;6EP4133-0GD00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP BAT1600 3,2Ah;Spannungsquelle und Generator;24V DC;;;;;;;;;;4025515155942;;
-Siemens SITOP BAT1600 Batteriemodul 24V DC 7,5Ah LiFePO4;SIE.6EP4134-0JA00-0AY0;Siemens;6EP4134-0JA00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP BAT1600 7,5Ah LiFePO4;Spannungsquelle und Generator;24V DC;;;;;;;;;;00195125307612;;
-Siemens SITOP BAT1600 Batteriemodul 24V DC 12Ah Blei;SIE.6EP4135-0GE00-0AY0;Siemens;6EP4135-0GE00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP BAT1600 12Ah;Spannungsquelle und Generator;24V DC;;;;;;;;;;4025515155874;;
-Siemens 6EP1332-1SH71, Laststromversorgung SIMATIC PM1207,  1-phasig DC 24 V/2;SIE.6EP13321SH71;Siemens;6EP13321SH71;;;1;stk;Netzteil;;;6EP13321SH71;Spannungsquelle und Generator;;;;;;;;;;;4025515152446;;
-Siemens 6EP1334-1LB00, Stromversorgung SITOP PSU100L,  1-phasig DC 24 V/10 A;SIE.6EP13341LB00;Siemens;6EP13341LB00;;;1;stk;Netzteil;;;6EP13341LB00;Spannungsquelle und Generator;;;;;;;;;;;4025515152996;;
-Siemens 6EP1334-2AA01-0AB0, SITOP smart 240 W Geregelte Stromversorgung Eingang: AC 120/230 V Ausgang: DC 24 V/10 A Variante für Wandmontage;SIE.6EP13342AA010AB0;Siemens;6EP13342AA010AB0;;;1;stk;Netzteil;;;6EP13342AA010AB0;Spannungsquelle und Generator;;;;;;;;;;;4025515151586;;
-Siemens 6EP1931-2EC21, Stromversorgung SITOP DC-USV-Modul,  DC 24 V/15 A ohne Schnittstelle;SIE.6EP19312EC21;Siemens;6EP19312EC21;;;1;stk;Netzteil;;;6EP19312EC21;Spannungsquelle und Generator;;;;;;;;;;;4025515151043;;
+Siemens SITOP BAT1600 Batteriemodul 24V DC 3,2Ah Blei;SIE.6EP4133-0GD00-0AY0;Siemens;6EP4133-0GD00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP BAT1600 3,2Ah;Spannungsquelle und Generator;24V DC;;;;89;156;169;;;;4025515155942;;
+Siemens SITOP BAT1600 Batteriemodul 24V DC 7,5Ah LiFePO4;SIE.6EP4134-0JA00-0AY0;Siemens;6EP4134-0JA00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP BAT1600 7,5Ah LiFePO4;Spannungsquelle und Generator;24V DC;;;;238;156;129;;;;00195125307612;;
+Siemens SITOP BAT1600 Batteriemodul 24V DC 12Ah Blei;SIE.6EP4135-0GE00-0AY0;Siemens;6EP4135-0GE00-0AY0;;;1;stk;USV-Batteriemodul;;;SITOP BAT1600 12Ah;Spannungsquelle und Generator;24V DC;;;;225;156;138;;;;4025515155874;;
+Siemens 6EP1332-1SH71, Laststromversorgung SIMATIC PM1207,  1-phasig DC 24 V/2;SIE.6EP13321SH71;Siemens;6EP13321SH71;;;1;stk;Netzteil;;;6EP13321SH71;Spannungsquelle und Generator;;;;;70;100;75;;;;4025515152446;;
+Siemens 6EP1334-1LB00, Stromversorgung SITOP PSU100L,  1-phasig DC 24 V/10 A;SIE.6EP13341LB00;Siemens;6EP13341LB00;;;1;stk;Netzteil;;;6EP13341LB00;Spannungsquelle und Generator;;;;;70;125;120;;;;4025515152996;;
+Siemens 6EP1334-2AA01-0AB0, SITOP smart 240 W Geregelte Stromversorgung Eingang: AC 120/230 V Ausgang: DC 24 V/10 A Variante für Wandmontage;SIE.6EP13342AA010AB0;Siemens;6EP13342AA010AB0;;;1;stk;Netzteil;;;6EP13342AA010AB0;Spannungsquelle und Generator;;;;;70;125;125;;;;4025515151586;;
+Siemens 6EP1931-2EC21, Stromversorgung SITOP DC-USV-Modul,  DC 24 V/15 A ohne Schnittstelle;SIE.6EP19312EC21;Siemens;6EP19312EC21;;;1;stk;Netzteil;;;6EP19312EC21;Spannungsquelle und Generator;;;;;50;125;125;;;;4025515151043;;
 Siemens SITOP PSU6200 Netzteil 1-phasig 24V DC 1,3A;SIE.6EP3331-7SB00-0AX0;Siemens;6EP3331-7SB00-0AX0;;;1;stk;Netzteil;;;SITOP PSU6200 24V/1,3A;Spannungsquelle und Generator;24V DC;1,3A;;;25;100;88;;;;4025515155126;;
 Siemens SITOP PSU6200 Netzteil 1-phasig 24V DC 2,5A;SIE.6EP3332-7SB00-0AX0;Siemens;6EP3332-7SB00-0AX0;;;1;stk;Netzteil;;;SITOP PSU6200 24V/2,5A;Spannungsquelle und Generator;24V DC;2,5A;;;25;100;88;;;;4025515155140;;
 Siemens SITOP PSU6200 Netzteil 1-phasig 24V DC 5A;SIE.6EP3333-7SB00-0AX0;Siemens;6EP3333-7SB00-0AX0;;;1;stk;Netzteil;;;SITOP PSU6200 24V/5A;Spannungsquelle und Generator;24V DC;5A;;;40;100;88;;;;4025515155164;;
@@ -134386,20 +134386,20 @@ Siemens 6EP3437-7SC00-3AX0 – Stromversorgung SITOP PSU6200 Ex, 3-phas;SI.6EP34
 Siemens 6EP3436-7SC00-3AX0 – Stromversorgung SITOP PSU6200 Ex, 3-phas;SI.6EP34367SC003AX0;Siemens;6EP34367SC003AX0;;;1;stk;Stromversorgung;;;6EP3436-7SC00-3AX0;Spannungsquelle und Generator;;;;;70;135;155;;;;4025515155782;;
 Siemens 6EP3433-7SC00-0AX0 – Stromversorgung SITOP PSU6200 Ex, 3-phas;SI.6EP34337SC000AX0;Siemens;6EP34337SC000AX0;;;1;stk;Stromversorgung;;;6EP3433-7SC00-0AX0;Spannungsquelle und Generator;;;;;35;135;125;;;;4025515155768;;
 Siemens 6MF2862-0AA00 – PS-8620 STROMVERSORGUNG 24-60VDC 12W;SI.6MF28620AA00;Siemens;6MF28620AA00;;;1;stk;Stromversorgung;;;6MF2862-0AA00;Spannungsquelle und Generator;60VDC;;;;;;;;;;4025515637745;;
-Siemens 6EP3337-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33377SB003AX0;Siemens;6EP33377SB003AX0;;;1;stk;Stromversorgung;;;6EP3337-7SB00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155829;;
+Siemens 6EP3337-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33377SB003AX0;Siemens;6EP33377SB003AX0;;;1;stk;Stromversorgung;;;6EP3337-7SB00-3AX0;Spannungsquelle und Generator;;;;;115;135;155;;;;4025515155829;;
 Siemens 6EP3333-7SB00-0AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33337SB000AX0;Siemens;6EP33337SB000AX0;;;1;stk;Stromversorgung;;;6EP3333-7SB00-0AX0;Spannungsquelle und Generator;;;;;35;135;125;;;;4025515155164;;
 Siemens 6EP3336-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33367SB003AX0;Siemens;6EP33367SB003AX0;;;1;stk;Stromversorgung;;;6EP3336-7SB00-3AX0;Spannungsquelle und Generator;;;;;70;135;155;;;;4025515155218;;
 Siemens 6EP3334-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33347SB003AX0;Siemens;6EP33347SB003AX0;;;1;stk;Stromversorgung;;;6EP3334-7SB00-3AX0;Spannungsquelle und Generator;;;;;45;135;125;;;;4025515155188;;
-Siemens 6EP3331-7SB00-0AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33317SB000AX0;Siemens;6EP33317SB000AX0;;;1;stk;Stromversorgung;;;6EP3331-7SB00-0AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155126;;
-Siemens 6EP3323-7SB00-0AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33237SB000AX0;Siemens;6EP33237SB000AX0;;;1;stk;Stromversorgung;;;6EP3323-7SB00-0AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155171;;
-Siemens 6EP3324-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33247SB003AX0;Siemens;6EP33247SB003AX0;;;1;stk;Stromversorgung;;;6EP3324-7SB00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155195;;
-Siemens 6EP3321-7SB00-0AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33217SB000AX0;Siemens;6EP33217SB000AX0;;;1;stk;Stromversorgung;;;6EP3321-7SB00-0AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155133;;
+Siemens 6EP3331-7SB00-0AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33317SB000AX0;Siemens;6EP33317SB000AX0;;;1;stk;Stromversorgung;;;6EP3331-7SB00-0AX0;Spannungsquelle und Generator;;;;;25;100;88;;;;4025515155126;;
+Siemens 6EP3323-7SB00-0AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33237SB000AX0;Siemens;6EP33237SB000AX0;;;1;stk;Stromversorgung;;;6EP3323-7SB00-0AX0;Spannungsquelle und Generator;;;;;35;135;125;;;;4025515155171;;
+Siemens 6EP3324-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33247SB003AX0;Siemens;6EP33247SB003AX0;;;1;stk;Stromversorgung;;;6EP3324-7SB00-3AX0;Spannungsquelle und Generator;;;;;45;135;125;;;;4025515155195;;
+Siemens 6EP3321-7SB00-0AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33217SB000AX0;Siemens;6EP33217SB000AX0;;;1;stk;Stromversorgung;;;6EP3321-7SB00-0AX0;Spannungsquelle und Generator;;;;;25;100;88;;;;4025515155133;;
 Siemens 3VA9987-0MX10 – Externes Netzteil 110-240V AC Zubehör fü;SI.3VA99870MX10;Siemens;3VA99870MX10;;;1;stk;Stromversorgung;;;3VA9987-0MX10;Spannungsquelle und Generator;240V AC;;;;;;;;;;4042949004202;;
 Siemens 4AV2200-2EB00-0B – Stromversorgung 1-Ph. PN(kW) 0,12, Upri=;SI.4AV22002EB000B;Siemens;4AV22002EB000B;;;1;stk;Stromversorgung;;;4AV2200-2EB00-0B;Spannungsquelle und Generator;;;;;;;;;;;4001869930879;;
 Siemens 4AV9807-1CB00-2N – Stromversorgung (ungesiebt), 1-Ph. PN(kW;SI.4AV98071CB002N;Siemens;4AV98071CB002N;;;1;stk;Stromversorgung;;;4AV9807-1CB00-2N;Spannungsquelle und Generator;;;;;;;;;;;4001869931326;;
 Siemens 3VW9011-0AT38 – Ersatzbatterie für elektronischen Überst;SI.3VW90110AT38;Siemens;3VW90110AT38;;;1;stk;Stromversorgung;;;3VW9011-0AT38;Spannungsquelle und Generator;;;;;;;;;;;4042949050872;;
-Siemens 6EP3332-7SB00-0AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33327SB000AX0;Siemens;6EP33327SB000AX0;;;1;stk;Stromversorgung;;;6EP3332-7SB00-0AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155140;;
-Siemens 6EP3333-7LB00-0AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33337LB000AX0;Siemens;6EP33337LB000AX0;;;1;stk;Stromversorgung;;;6EP3333-7LB00-0AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155157;;
+Siemens 6EP3332-7SB00-0AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33327SB000AX0;Siemens;6EP33327SB000AX0;;;1;stk;Stromversorgung;;;6EP3332-7SB00-0AX0;Spannungsquelle und Generator;;;;;40;100;88;;;;4025515155140;;
+Siemens 6EP3333-7LB00-0AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33337LB000AX0;Siemens;6EP33337LB000AX0;;;1;stk;Stromversorgung;;;6EP3333-7LB00-0AX0;Spannungsquelle und Generator;;;;;35;135;125;;;;4025515155157;;
 Siemens 4AV3500-2FB00-0A – Stromversorgung 3-Ph. PN(kW) 1,2, Upri=4;SI.4AV35002FB000A;Siemens;4AV35002FB000A;;;1;stk;Stromversorgung;;;4AV3500-2FB00-0A;Spannungsquelle und Generator;;;;;;;;;;;4001869931807;;
 Siemens 4AV3501-2FB00-0A – Stromversorgung 3-Ph. PN(kW) 1,2, Upri(V;SI.4AV35012FB000A;Siemens;4AV35012FB000A;;;1;stk;Stromversorgung;;;4AV3501-2FB00-0A;Spannungsquelle und Generator;;;;;;;;;;;4001869931814;;
 Siemens 4AV3102-2EB00-0A – Stromversorgung 3-Ph. PN(kW) 0,324;SI.4AV31022EB000A;Siemens;4AV31022EB000A;;;1;stk;Stromversorgung;;;4AV3102-2EB00-0A;Spannungsquelle und Generator;;;;;;;;;;;4001869930787;;
@@ -134407,10 +134407,10 @@ Siemens 4AV2201-2EB00-0B – Stromversorgung, Ph.1, PN (kW): 0,12 >Si;SI.4AV2201
 Siemens 4AV2400-2EB00-1A – Stromversorgung 1-Ph. PN(kW) 0,24, Upri=;SI.4AV24002EB001A;Siemens;4AV24002EB001A;;;1;stk;Stromversorgung;;;4AV2400-2EB00-1A;Spannungsquelle und Generator;;;;;;;;;;;4001869931098;;
 Siemens 4AV5125-2EB00-0A – Stromversorgung 3-Ph. PN(kW) 0,6, Upri=4;SI.4AV51252EB000A;Siemens;4AV51252EB000A;;;1;stk;Stromversorgung;;;4AV5125-2EB00-0A;Spannungsquelle und Generator;;;;;;;;;;;4001869931500;;
 Siemens 4AV3402-2FB00-0A – Stromversorgung 3-Ph. PN(kW) 0,864, Upri;SI.4AV34022FB000A;Siemens;4AV34022FB000A;;;1;stk;Stromversorgung;;;4AV3402-2FB00-0A;Spannungsquelle und Generator;;;;;;;;;;;4001869931791;;
-Siemens 6EP3433-7SB00-0AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34337SB000AX0;Siemens;6EP34337SB000AX0;;;1;stk;Stromversorgung;;;6EP3433-7SB00-0AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155300;;
-Siemens 6EP3436-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34367SB003AX0;Siemens;6EP34367SB003AX0;;;1;stk;Stromversorgung;;;6EP3436-7SB00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155348;;
-Siemens 6EP3434-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34347SB003AX0;Siemens;6EP34347SB003AX0;;;1;stk;Stromversorgung;;;6EP3434-7SB00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155324;;
-Siemens 6EP3344-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33447SB003AX0;Siemens;6EP33447SB003AX0;;;1;stk;Stromversorgung;;;6EP3344-7SB00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155201;;
+Siemens 6EP3433-7SB00-0AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34337SB000AX0;Siemens;6EP34337SB000AX0;;;1;stk;Stromversorgung;;;6EP3433-7SB00-0AX0;Spannungsquelle und Generator;;;;;35;135;125;;;;4025515155300;;
+Siemens 6EP3436-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34367SB003AX0;Siemens;6EP34367SB003AX0;;;1;stk;Stromversorgung;;;6EP3436-7SB00-3AX0;Spannungsquelle und Generator;;;;;70;135;155;;;;4025515155348;;
+Siemens 6EP3434-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34347SB003AX0;Siemens;6EP34347SB003AX0;;;1;stk;Stromversorgung;;;6EP3434-7SB00-3AX0;Spannungsquelle und Generator;;;;;45;135;155;;;;4025515155324;;
+Siemens 6EP3344-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33447SB003AX0;Siemens;6EP33447SB003AX0;;;1;stk;Stromversorgung;;;6EP3344-7SB00-3AX0;Spannungsquelle und Generator;;;;;45;135;125;;;;4025515155201;;
 Siemens 6EP3333-7SC00-0AX0 – Stromversorgung SITOP PSU6200 Ex, 1-phas;SI.6EP33337SC000AX0;Siemens;6EP33337SC000AX0;;;1;stk;Stromversorgung;;;6EP3333-7SC00-0AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155713;;
 Siemens 6EP3334-7SC00-3AX0 – Stromversorgung SITOP PSU6200 Ex, 1-phas;SI.6EP33347SC003AX0;Siemens;6EP33347SC003AX0;;;1;stk;Stromversorgung;;;6EP3334-7SC00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155720;;
 Siemens 6EP3336-7SC00-3AX0 – Stromversorgung SITOP PSU6200 Ex, 1-phas;SI.6EP33367SC003AX0;Siemens;6EP33367SC003AX0;;;1;stk;Stromversorgung;;;6EP3336-7SC00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155737;;
@@ -134432,12 +134432,12 @@ Siemens 4AV3400-2FB00-0A – Stromversorgung 3-Ph. PN(kW) 0,96, Upri=;SI.4AV3400
 Siemens 4AV3202-2EB00-0A – Stromversorgung 3-Ph. PN(kW) 0,432, Upri;SI.4AV32022EB000A;Siemens;4AV32022EB000A;;;1;stk;Stromversorgung;;;4AV3202-2EB00-0A;Spannungsquelle und Generator;;;;;;;;;;;4001869930794;;
 Siemens 4AV3502-2FB00-0A – Stromversorgung 3-Ph. PN(kW) 1,08, Upri=;SI.4AV35022FB000A;Siemens;4AV35022FB000A;;;1;stk;Stromversorgung;;;4AV3502-2FB00-0A;Spannungsquelle und Generator;;;;;;;;;;;4001869931821;;
 Siemens 3RX9501-1BA00 – AS-I Power 3A DC24V IP20, AS-I Netzteil,;SI.3RX95011BA00;Siemens;3RX95011BA00;;;1;stk;Stromversorgung;;;3RX9501-1BA00;Spannungsquelle und Generator;;3A;;;;;;;;;4011209646964;;
-Siemens 6EP3346-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33467SB003AX0;Siemens;6EP33467SB003AX0;;;1;stk;Stromversorgung;;;6EP3346-7SB00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155225;;
-Siemens 6EP3444-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34447SB003AX0;Siemens;6EP34447SB003AX0;;;1;stk;Stromversorgung;;;6EP3444-7SB00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155317;;
-Siemens 6EP3446-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34467SB003AX0;Siemens;6EP34467SB003AX0;;;1;stk;Stromversorgung;;;6EP3446-7SB00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155331;;
-Siemens 6EP3437-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34377SB003AX0;Siemens;6EP34377SB003AX0;;;1;stk;Stromversorgung;;;6EP3437-7SB00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155362;;
+Siemens 6EP3346-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 1-phasig;SI.6EP33467SB003AX0;Siemens;6EP33467SB003AX0;;;1;stk;Stromversorgung;;;6EP3346-7SB00-3AX0;Spannungsquelle und Generator;;;;;70;135;155;;;;4025515155225;;
+Siemens 6EP3444-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34447SB003AX0;Siemens;6EP34447SB003AX0;;;1;stk;Stromversorgung;;;6EP3444-7SB00-3AX0;Spannungsquelle und Generator;;;;;45;135;155;;;;4025515155317;;
+Siemens 6EP3446-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34467SB003AX0;Siemens;6EP34467SB003AX0;;;1;stk;Stromversorgung;;;6EP3446-7SB00-3AX0;Spannungsquelle und Generator;;;;;70;135;155;;;;4025515155331;;
+Siemens 6EP3437-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34377SB003AX0;Siemens;6EP34377SB003AX0;;;1;stk;Stromversorgung;;;6EP3437-7SB00-3AX0;Spannungsquelle und Generator;;;;;95;135;155;;;;4025515155362;;
 Siemens 6MF2864-0AA00 – PS-8640 STROMVERSORGUNG 24-60VDC 45W;SI.6MF28640AA00;Siemens;6MF28640AA00;;;1;stk;Stromversorgung;;;6MF2864-0AA00;Spannungsquelle und Generator;60VDC;;;;;;;;;;4025515639091;;
-Siemens 6EP3447-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34477SB003AX0;Siemens;6EP34477SB003AX0;;;1;stk;Stromversorgung;;;6EP3447-7SB00-3AX0;Spannungsquelle und Generator;;;;;;;;;;;4025515155355;;
+Siemens 6EP3447-7SB00-3AX0 – Stromversorgung SITOP PSU6200, 3-phasig;SI.6EP34477SB003AX0;Siemens;6EP34477SB003AX0;;;1;stk;Stromversorgung;;;6EP3447-7SB00-3AX0;Spannungsquelle und Generator;;;;;95;135;155;;;;4025515155355;;
 TDK-Lambda DRB100-24-1 Hutschienen-Netzteil 1-phasig 24 V DC 4,2 A 100 W;TDK.DRB100-24-1;TDK-Lambda;DRB100-24-1;;;1;stk;Schaltnetzteil;85-264 V AC;;DRB100-24-1;Spannungsquelle und Generator;24 V DC;4,2 A;;;45;75;100;;;;;;
 TDK-Lambda DRB120-24-1 Hutschienen-Netzteil 1-phasig 24 V DC 5 A 120 W;TDK.DRB120-24-1;TDK-Lambda;DRB120-24-1;;;1;stk;Schaltnetzteil;85-264 V AC;;DRB120-24-1;Spannungsquelle und Generator;24 V DC;5 A;;;35;124;125;;;;;;
 TDK-Lambda DRB15-24-1 Hutschienen-Netzteil 1-phasig 24 V DC 0,63 A 15 W;TDK.DRB15-24-1;TDK-Lambda;DRB15-24-1;;;1;stk;Schaltnetzteil;85-264 V AC;;DRB15-24-1;Spannungsquelle und Generator;24 V DC;0,63 A;;;18;75;90;;;;;;
@@ -134469,20 +134469,20 @@ WAGO Eco 2 Netzteil 1-phasig 24V DC 10A 240W;WAGO.2687-2146;Wago;2687-2146;;;1;s
 WAGO Eco 2 Netzteil 1-phasig 24V DC 20A 480W;WAGO.2687-2147;Wago;2687-2147;;;1;stk;Netzteil;;;2687-2147;Spannungsquelle und Generator;24V DC;20A;;;70;130;130;;;;4066966433074;;
 Wago 787-1017 – Primär getaktete Stromversorgung Compact;WG.787-1017;Wago;787-1017;;;1;stk;Stromversorgung;;;787-1017;Spannungsquelle und Generator;;;;;;;;;;;4050821595731;;
 Wago 787-915 – USV-Lade- und -Kontrolleinheit Eingangss;WG.787-915;Wago;787-915;;;1;stk;Stromversorgung;;;787-915;Spannungsquelle und Generator;;;;;;;;;;;4066966454925;;
-Wago 787-736 – Primär getaktete Stromversorgung Eco 1-p;WG.787-736;Wago;787-736;;;1;stk;Stromversorgung;;;787-736;Spannungsquelle und Generator;;;;;;;;;;;4050821748250;;
-Wago 787-738 – Primär getaktete Stromversorgung Eco 3-p;WG.787-738;Wago;787-738;;;1;stk;Stromversorgung;;;787-738;Spannungsquelle und Generator;;;;;;;;;;;4050821847861;;
-Wago 787-740 – Primär getaktete Stromversorgung Eco 3-p;WG.787-740;Wago;787-740;;;1;stk;Stromversorgung;;;787-740;Spannungsquelle und Generator;;;;;;;;;;;4050821848370;;
+Wago 787-736 – Primär getaktete Stromversorgung Eco 1-p;WG.787-736;Wago;787-736;;;1;stk;Stromversorgung;;;787-736;Spannungsquelle und Generator;;;;;170;136;150;;;;4050821748250;;
+Wago 787-738 – Primär getaktete Stromversorgung Eco 3-p;WG.787-738;Wago;787-738;;;1;stk;Stromversorgung;;;787-738;Spannungsquelle und Generator;;;;;50;130;92;;;;4050821847861;;
+Wago 787-740 – Primär getaktete Stromversorgung Eco 3-p;WG.787-740;Wago;787-740;;;1;stk;Stromversorgung;;;787-740;Spannungsquelle und Generator;;;;;65;130;130;;;;4050821848370;;
 Wago 787-1616 – Primär getaktete Stromversorgung Classic;WG.787-1616;Wago;787-1616;;;1;stk;Stromversorgung;;;787-1616;Spannungsquelle und Generator;;;;;;;;;;;4055143060455;;
 Wago 787-1635 – Primär getaktete Stromversorgung Classic;WG.787-1635;Wago;787-1635;;;1;stk;Stromversorgung;;;787-1635;Spannungsquelle und Generator;;;;;;;;;;;4055143060547;;
 Wago 787-1623 – Primär getaktete Stromversorgung Classic;WG.787-1623;Wago;787-1623;;;1;stk;Stromversorgung;;;787-1623;Spannungsquelle und Generator;;;;;;;;;;;4055143060493;;
 Wago 787-1631 – Primär getaktete Stromversorgung Classic;WG.787-1631;Wago;787-1631;;;1;stk;Stromversorgung;;;787-1631;Spannungsquelle und Generator;;;;;;;;;;;4055143060509;;
-Wago 787-1622 – Primär getaktete Stromversorgung Classic;WG.787-1622;Wago;787-1622;;;1;stk;Stromversorgung;;;787-1622;Spannungsquelle und Generator;;;;;;;;;;;4055143060486;;
+Wago 787-1622 – Primär getaktete Stromversorgung Classic;WG.787-1622;Wago;787-1622;;;1;stk;Stromversorgung;;;787-1622;Spannungsquelle und Generator;;;;;42;127;137.5;;;;4055143060486;;
 Wago 787-1621 – Primär getaktete Stromversorgung Classic;WG.787-1621;Wago;787-1621;;;1;stk;Stromversorgung;;;787-1621;Spannungsquelle und Generator;;;;;;;;;;;4055143060479;;
-Wago 787-1602 – Primär getaktete Stromversorgung Classic;WG.787-1602;Wago;787-1602;;;1;stk;Stromversorgung;;;787-1602;Spannungsquelle und Generator;;;;;;;;;;;4055143060417;;
-Wago 787-1632 – Primär getaktete Stromversorgung Classic;WG.787-1632;Wago;787-1632;;;1;stk;Stromversorgung;;;787-1632;Spannungsquelle und Generator;;;;;;;;;;;4055143060516;;
-Wago 787-1634 – Primär getaktete Stromversorgung Classic;WG.787-1634;Wago;787-1634;;;1;stk;Stromversorgung;;;787-1634;Spannungsquelle und Generator;;;;;;;;;;;4055143060530;;
+Wago 787-1602 – Primär getaktete Stromversorgung Classic;WG.787-1602;Wago;787-1602;;;1;stk;Stromversorgung;;;787-1602;Spannungsquelle und Generator;;;;;22.5;90;107.5;;;;4055143060417;;
+Wago 787-1632 – Primär getaktete Stromversorgung Classic;WG.787-1632;Wago;787-1632;;;1;stk;Stromversorgung;;;787-1632;Spannungsquelle und Generator;;;;;55;127;172;;;;4055143060516;;
+Wago 787-1634 – Primär getaktete Stromversorgung Classic;WG.787-1634;Wago;787-1634;;;1;stk;Stromversorgung;;;787-1634;Spannungsquelle und Generator;;;;;95;127;170;;;;4055143060530;;
 Wago 787-1633 – Primär getaktete Stromversorgung Classic;WG.787-1633;Wago;787-1633;;;1;stk;Stromversorgung;;;787-1633;Spannungsquelle und Generator;;;;;;;;;;;4055143060523;;
-Wago 787-742 – Primär getaktete Stromversorgung Eco 3-p;WG.787-742;Wago;787-742;;;1;stk;Stromversorgung;;;787-742;Spannungsquelle und Generator;;;;;;;;;;;4050821848387;;
+Wago 787-742 – Primär getaktete Stromversorgung Eco 3-p;WG.787-742;Wago;787-742;;;1;stk;Stromversorgung;;;787-742;Spannungsquelle und Generator;;;;;110;130;151;;;;4050821848387;;
 Wago 787-1606 – Primär getaktete Stromversorgung Classic;WG.787-1606;Wago;787-1606;;;1;stk;Stromversorgung;;;787-1606;Spannungsquelle und Generator;;;;;;;;;;;4055143060431;;
 Wago 787-1611 – Primär getaktete Stromversorgung Classic;WG.787-1611;Wago;787-1611;;;1;stk;Stromversorgung;;;787-1611;Spannungsquelle und Generator;;;;;;;;;;;4055143060448;;
 Wago 787-1601 – Primär getaktete Stromversorgung Classic;WG.787-1601;Wago;787-1601;;;1;stk;Stromversorgung;;;787-1601;Spannungsquelle und Generator;;;;;;;;;;;4055143060400;;
@@ -134491,29 +134491,29 @@ Wago 288-815 – stabilisierte Stromversorgung Eingangssp;WG.288-815;Wago;288-81
 Wago 787-907 – Primär getaktete Stromversorgung 1-phasi;WG.787-907;Wago;787-907;;;1;stk;Stromversorgung;;;787-907;Spannungsquelle und Generator;;;;;;;;;;;4050821787310;;
 Wago 787-875/000-012 – USV-Lade- und -Kontrolleinheit Eingangss;WG.787-875/000-012;Wago;787-875/000-012;;;1;stk;Stromversorgung;;;787-875/000-012;Spannungsquelle und Generator;;;;;;;;;;;4066966067910;;
 Wago 286-742 – Netzteil S0-Schnittstelle Eingangsspannu;WG.286-742;Wago;286-742;;;1;stk;Stromversorgung;;;286-742;Spannungsquelle und Generator;;;;;;;;;;;4017332564403;;
-Wago 787-1642 – Primär getaktete Stromversorgung Classic;WG.787-1642;Wago;787-1642;;;1;stk;Stromversorgung;;;787-1642;Spannungsquelle und Generator;;;;;;;;;;;4055143259170;;
-Wago 787-1644 – Primär getaktete Stromversorgung Classic;WG.787-1644;Wago;787-1644;;;1;stk;Stromversorgung;;;787-1644;Spannungsquelle und Generator;;;;;;;;;;;4055143259187;;
+Wago 787-1642 – Primär getaktete Stromversorgung Classic;WG.787-1642;Wago;787-1642;;;1;stk;Stromversorgung;;;787-1642;Spannungsquelle und Generator;;;;;80;127;180;;;;4055143259170;;
+Wago 787-1644 – Primär getaktete Stromversorgung Classic;WG.787-1644;Wago;787-1644;;;1;stk;Stromversorgung;;;787-1644;Spannungsquelle und Generator;;;;;126;127;198;;;;4055143259187;;
 Wago 787-6716 – Primär getaktete Stromversorgung 1-phasi;WG.787-6716;Wago;787-6716;;;1;stk;Stromversorgung;;;787-6716;Spannungsquelle und Generator;;;;;;;;;;;4055143644877;;
 Wago 787-1616/000-1000 – Primär getaktete Stromversorgung Classic;WG.787-1616/000-1000;Wago;787-1616/000-1000;;;1;stk;Stromversorgung;;;787-1616/000-1000;Spannungsquelle und Generator;;;;;;;;;;;4055143060462;;
 Wago 787-1616/000-070 – Primär getaktete Stromversorgung Classic;WG.787-1616/000-070;Wago;787-1616/000-070;;;1;stk;Stromversorgung;;;787-1616/000-070;Spannungsquelle und Generator;;;;;;;;;;;4055143293211;;
-Wago 787-844/000-002 – Primär getaktete Stromversorgung Pro 3-p;WG.787-844/000-002;Wago;787-844/000-002;;;1;stk;Stromversorgung;;;787-844/000-002;Spannungsquelle und Generator;;;;;;;;;;;4050821594444;;
-Wago 787-1638 – Primär getaktete Stromversorgung Classic;WG.787-1638;Wago;787-1638;;;1;stk;Stromversorgung;;;787-1638;Spannungsquelle und Generator;;;;;;;;;;;4055143521420;;
-Wago 787-1628 – Primär getaktete Stromversorgung Classic;WG.787-1628;Wago;787-1628;;;1;stk;Stromversorgung;;;787-1628;Spannungsquelle und Generator;;;;;;;;;;;4055143259156;;
+Wago 787-844/000-002 – Primär getaktete Stromversorgung Pro 3-p;WG.787-844/000-002;Wago;787-844/000-002;;;1;stk;Stromversorgung;;;787-844/000-002;Spannungsquelle und Generator;;;;;128;171;205;;;;4050821594444;;
+Wago 787-1638 – Primär getaktete Stromversorgung Classic;WG.787-1638;Wago;787-1638;;;1;stk;Stromversorgung;;;787-1638;Spannungsquelle und Generator;;;;;55;127;146.5;;;;4055143521420;;
+Wago 787-1628 – Primär getaktete Stromversorgung Classic;WG.787-1628;Wago;787-1628;;;1;stk;Stromversorgung;;;787-1628;Spannungsquelle und Generator;;;;;42;127;143.5;;;;4055143259156;;
 Wago 787-1640 – Primär getaktete Stromversorgung Classic;WG.787-1640;Wago;787-1640;;;1;stk;Stromversorgung;;;787-1640;Spannungsquelle und Generator;;;;;;;;;;;4055143259163;;
 Wago 787-1635/000-070 – Primär getaktete Stromversorgung Classic;WG.787-1635/000-070;Wago;787-1635/000-070;;;1;stk;Stromversorgung;;;787-1635/000-070;Spannungsquelle und Generator;;;;;;;;;;;4055143752732;;
-Wago 787-1634/000-070 – Primär getaktete Stromversorgung Classic;WG.787-1634/000-070;Wago;787-1634/000-070;;;1;stk;Stromversorgung;;;787-1634/000-070;Spannungsquelle und Generator;;;;;;;;;;;4055143786331;;
-Wago 787-712 – Stromversorgung Eco 1-phasig;WG.787-712;Wago;787-712;;;1;stk;Stromversorgung;;;787-712;Spannungsquelle und Generator;;;;;;;;;;;4045454908195;;
-Wago 787-722 – Stromversorgung Eco 1-phasig;WG.787-722;Wago;787-722;;;1;stk;Stromversorgung;;;787-722;Spannungsquelle und Generator;;;;;;;;;;;4045454908188;;
-Wago 787-732 – Stromversorgung Eco 1-phasig;WG.787-732;Wago;787-732;;;1;stk;Stromversorgung;;;787-732;Spannungsquelle und Generator;;;;;;;;;;;4045454908140;;
-Wago 787-840 – Primär getaktete Stromversorgung Pro 3-p;WG.787-840;Wago;787-840;;;1;stk;Stromversorgung;;;787-840;Spannungsquelle und Generator;;;;;;;;;;;4045454909949;;
-Wago 787-832 – Primär getaktete Stromversorgung Pro 1-p;WG.787-832;Wago;787-832;;;1;stk;Stromversorgung;;;787-832;Spannungsquelle und Generator;;;;;;;;;;;4045454993931;;
-Wago 787-822 – Primär getaktete Stromversorgung Pro 1-p;WG.787-822;Wago;787-822;;;1;stk;Stromversorgung;;;787-822;Spannungsquelle und Generator;;;;;;;;;;;4045454993924;;
-Wago 787-842 – Primär getaktete Stromversorgung Pro 3-p;WG.787-842;Wago;787-842;;;1;stk;Stromversorgung;;;787-842;Spannungsquelle und Generator;;;;;;;;;;;4045454909932;;
-Wago 787-844 – Primär getaktete Stromversorgung Pro 3-p;WG.787-844;Wago;787-844;;;1;stk;Stromversorgung;;;787-844;Spannungsquelle und Generator;;;;;;;;;;;4045454909925;;
-Wago 787-850 – Primär getaktete Stromversorgung Pro 3-p;WG.787-850;Wago;787-850;;;1;stk;Stromversorgung;;;787-850;Spannungsquelle und Generator;;;;;;;;;;;4045454909918;;
-Wago 787-852 – Primär getaktete Stromversorgung Pro 3-p;WG.787-852;Wago;787-852;;;1;stk;Stromversorgung;;;787-852;Spannungsquelle und Generator;;;;;;;;;;;4045454909901;;
+Wago 787-1634/000-070 – Primär getaktete Stromversorgung Classic;WG.787-1634/000-070;Wago;787-1634/000-070;;;1;stk;Stromversorgung;;;787-1634/000-070;Spannungsquelle und Generator;;;;;95;127;170;;;;4055143786331;;
+Wago 787-712 – Stromversorgung Eco 1-phasig;WG.787-712;Wago;787-712;;;1;stk;Stromversorgung;;;787-712;Spannungsquelle und Generator;;;;;50;92;136;;;;4045454908195;;
+Wago 787-722 – Stromversorgung Eco 1-phasig;WG.787-722;Wago;787-722;;;1;stk;Stromversorgung;;;787-722;Spannungsquelle und Generator;;;;;75;92;136;;;;4045454908188;;
+Wago 787-732 – Stromversorgung Eco 1-phasig;WG.787-732;Wago;787-732;;;1;stk;Stromversorgung;;;787-732;Spannungsquelle und Generator;;;;;110;136;92;;;;4045454908140;;
+Wago 787-840 – Primär getaktete Stromversorgung Pro 3-p;WG.787-840;Wago;787-840;;;1;stk;Stromversorgung;;;787-840;Spannungsquelle und Generator;;;;;57;163;179;;;;4045454909949;;
+Wago 787-832 – Primär getaktete Stromversorgung Pro 1-p;WG.787-832;Wago;787-832;;;1;stk;Stromversorgung;;;787-832;Spannungsquelle und Generator;;;;;57;163;179;;;;4045454993931;;
+Wago 787-822 – Primär getaktete Stromversorgung Pro 1-p;WG.787-822;Wago;787-822;;;1;stk;Stromversorgung;;;787-822;Spannungsquelle und Generator;;;;;57;163;163;;;;4045454993924;;
+Wago 787-842 – Primär getaktete Stromversorgung Pro 3-p;WG.787-842;Wago;787-842;;;1;stk;Stromversorgung;;;787-842;Spannungsquelle und Generator;;;;;77;171;179;;;;4045454909932;;
+Wago 787-844 – Primär getaktete Stromversorgung Pro 3-p;WG.787-844;Wago;787-844;;;1;stk;Stromversorgung;;;787-844;Spannungsquelle und Generator;;;;;128;171;205;;;;4045454909925;;
+Wago 787-850 – Primär getaktete Stromversorgung Pro 3-p;WG.787-850;Wago;787-850;;;1;stk;Stromversorgung;;;787-850;Spannungsquelle und Generator;;;;;57;163;179;;;;4045454909918;;
+Wago 787-852 – Primär getaktete Stromversorgung Pro 3-p;WG.787-852;Wago;787-852;;;1;stk;Stromversorgung;;;787-852;Spannungsquelle und Generator;;;;;77;171;179;;;;4045454909901;;
 Wago 787-854 – Primär getaktete Stromversorgung Pro 3-p;WG.787-854;Wago;787-854;;;1;stk;Stromversorgung;;;787-854;Spannungsquelle und Generator;;;;;;;;;;;4045454909895;;
-Wago 787-834 – Primär getaktete Stromversorgung Pro 1-p;WG.787-834;Wago;787-834;;;1;stk;Stromversorgung;;;787-834;Spannungsquelle und Generator;;;;;;;;;;;4050821085225;;
+Wago 787-834 – Primär getaktete Stromversorgung Pro 1-p;WG.787-834;Wago;787-834;;;1;stk;Stromversorgung;;;787-834;Spannungsquelle und Generator;;;;;97;171;187;;;;4050821085225;;
 Wago 787-870 – USV-Lade- und -Kontrolleinheit Eingangss;WG.787-870;Wago;787-870;;;1;stk;Stromversorgung;;;787-870;Spannungsquelle und Generator;;;;;;;;;;;4045454909857;;
 Wago 787-875 – USV-Lade- und -Kontrolleinheit Eingangss;WG.787-875;Wago;787-875;;;1;stk;Stromversorgung;;;787-875;Spannungsquelle und Generator;;;;;;;;;;;4045454993917;;
 Wago 787-1001 – Primär getaktete Stromversorgung Compact;WG.787-1001;Wago;787-1001;;;1;stk;Stromversorgung;;;787-1001;Spannungsquelle und Generator;;;;;;;;;;;4050821298236;;
@@ -134614,16 +134614,16 @@ Weidmüller AMG ELM-4F EX – Elektronische Lastüberwachung, 4 A, 24 V;WM.20820
 Weidmüller AMG ELM-10F SLOW – Elektronische Lastüberwachung, 10 A, 24;WM.2821700000;Weidmüller;2821700000;;;1;stk;Stromversorgung / USV;;;AMG ELM-10F SLOW;Spannungsquelle und Generator;;10 A;;;12,2;125;96,5;;;;4064675359609;;
 Weidmüller PRO MAX 480W 48V 10A – Gleichstromversorgung, 480 W, 10 A @ 60;WM.1478250000;Weidmüller;1478250000;;;1;stk;Stromversorgung / USV;;;PRO MAX 480W 48V 10A;Spannungsquelle und Generator;48V;10A;;;90;130;150;;;;4050118286069;;
 Weidmüller PRO MAX 240W 48V 5A – Gleichstromversorgung, 240 W, 5 A @ 60;WM.1478240000;Weidmüller;1478240000;;;1;stk;Stromversorgung / USV;;;PRO MAX 240W 48V 5A;Spannungsquelle und Generator;48V;5A;;;60;130;125;;;;4050118285994;;
-Weidmüller PRO MAX3 960W 24V 40 – Gleichstromversorgung, 960 W, 40 A @ 60;WM.1478200000;Weidmüller;1478200000;;;1;stk;Stromversorgung / USV;;;PRO MAX3 960W 24V 40;Spannungsquelle und Generator;24V;40 A;;;;;;;;;4050118286076;;
-Weidmüller PRO MAX3 480W 24V 20 – Gleichstromversorgung, 480 W, 20 A @ 60;WM.1478190000;Weidmüller;1478190000;;;1;stk;Stromversorgung / USV;;;PRO MAX3 480W 24V 20;Spannungsquelle und Generator;24V;20 A;;;;;;;;;4050118286144;;
-Weidmüller PRO MAX3 240W 24V 10 – Gleichstromversorgung, 240 W, 10 A @ 60;WM.1478180000;Weidmüller;1478180000;;;1;stk;Stromversorgung / USV;;;PRO MAX3 240W 24V 10;Spannungsquelle und Generator;24V;10 A;;;;;;;;;4050118286120;;
-Weidmüller PRO MAX3 120W 24V 5A – Gleichstromversorgung, 120 W, 5 A @ 60;WM.1478170000;Weidmüller;1478170000;;;1;stk;Stromversorgung / USV;;;PRO MAX3 120W 24V 5A;Spannungsquelle und Generator;24V;5A;;;;;;;;;4050118285963;;
+Weidmüller PRO MAX3 960W 24V 40 – Gleichstromversorgung, 960 W, 40 A @ 60;WM.1478200000;Weidmüller;1478200000;;;1;stk;Stromversorgung / USV;;;PRO MAX3 960W 24V 40;Spannungsquelle und Generator;24V;40 A;;;140;130;150;;;;4050118286076;;
+Weidmüller PRO MAX3 480W 24V 20 – Gleichstromversorgung, 480 W, 20 A @ 60;WM.1478190000;Weidmüller;1478190000;;;1;stk;Stromversorgung / USV;;;PRO MAX3 480W 24V 20;Spannungsquelle und Generator;24V;20 A;;;70;130;150;;;;4050118286144;;
+Weidmüller PRO MAX3 240W 24V 10 – Gleichstromversorgung, 240 W, 10 A @ 60;WM.1478180000;Weidmüller;1478180000;;;1;stk;Stromversorgung / USV;;;PRO MAX3 240W 24V 10;Spannungsquelle und Generator;24V;10 A;;;60;130;125;;;;4050118286120;;
+Weidmüller PRO MAX3 120W 24V 5A – Gleichstromversorgung, 120 W, 5 A @ 60;WM.1478170000;Weidmüller;1478170000;;;1;stk;Stromversorgung / USV;;;PRO MAX3 120W 24V 5A;Spannungsquelle und Generator;24V;5A;;;40;130;125;;;;4050118285963;;
 Weidmüller PRO MAX 72W 24V 3A – Gleichstromversorgung, 72 W, 3 A @ 60 C;WM.1478100000;Weidmüller;1478100000;;;1;stk;Stromversorgung / USV;;;PRO MAX 72W 24V 3A;Spannungsquelle und Generator;24V;3A;;;32;130;125;;;;4050118286021;;
 Weidmüller PRO MAX 960W 48V 20A – Gleichstromversorgung, 960 W, 20 A @ 60;WM.1478270000;Weidmüller;1478270000;;;1;stk;Stromversorgung / USV;;;PRO MAX 960W 48V 20A;Spannungsquelle und Generator;48V;20A;;;140;130;150;;;;4050118286083;;
 Weidmüller PRO MAX 120W 12V 10A – Gleichstromversorgung, 120 W, 10 A @ 60;WM.1478230000;Weidmüller;1478230000;;;1;stk;Stromversorgung / USV;;;PRO MAX 120W 12V 10A;Spannungsquelle und Generator;12V;10A;;;40;130;125;;;;4050118286205;;
 Weidmüller PRO MAX 72W 12V 6A – Gleichstromversorgung, 72 W, 6 A @ 60 C;WM.1478220000;Weidmüller;1478220000;;;1;stk;Stromversorgung / USV;;;PRO MAX 72W 12V 6A;Spannungsquelle und Generator;12V;6A;;;32;130;125;;;;4050118285970;;
 Weidmüller PRO MAX 70W 5V 14A – Gleichstromversorgung, 70 W, 14 A @ 60 C;WM.1478210000;Weidmüller;1478210000;;;1;stk;Stromversorgung / USV;;;PRO MAX 70W 5V 14A;Spannungsquelle und Generator;5V;14A;;;32;130;125;;;;4050118285987;;
-Weidmüller PRO DC BUFFER 24V 40 – Puffermodul (USV);WM.2786250000;Weidmüller;2786250000;;;1;stk;Stromversorgung / USV;;;PRO DC BUFFER 24V 40;Spannungsquelle und Generator;24V;;;;;;;;;;4064675063490;;
+Weidmüller PRO DC BUFFER 24V 40 – Puffermodul (USV);WM.2786250000;Weidmüller;2786250000;;;1;stk;Stromversorgung / USV;;;PRO DC BUFFER 24V 40;Spannungsquelle und Generator;24V;;;;65;125;130;;;;4064675063490;;
 Weidmüller FBCON PA CG/M12 2WAY – Feldbusverteiler, 2-fach Verteiler, Gehä;WM.8564070000;Weidmüller;8564070000;;;1;stk;Stromversorgung / USV;;;FBCON PA CG/M12 2WAY;Spannungsquelle und Generator;;;;;;;;;;;4032248236602;;
 Weidmüller FBCON PA CG 8WAY – Feldbusverteiler, 8-fach Verteiler, Gehä;WM.8564300000;Weidmüller;8564300000;;;1;stk;Stromversorgung / USV;;;FBCON PA CG 8WAY;Spannungsquelle und Generator;;;;;;;;;;;4032248287635;;
 Weidmüller FBCON DP CG 1WAY – Feldbusverteiler, 1-fach Verteiler, Gehä;WM.8564340000;Weidmüller;8564340000;;;1;stk;Stromversorgung / USV;;;FBCON DP CG 1WAY;Spannungsquelle und Generator;;;;;;;;;;;4032248404698;;
@@ -134741,7 +134741,7 @@ Weidmüller MTA 30 BK – Befestigung (Stromversorgung);WM.1168970000;Weidmülle
 Weidmüller PRO PM 250W 24V 10.5 – Gleichstromversorgung, 250 W;WM.2660200292;Weidmüller;2660200292;;;1;stk;Stromversorgung / USV;;;PRO PM 250W 24V 10.5;Spannungsquelle und Generator;24V;;;;;;;;;;4050118782097;;
 Weidmüller AMG ELM-10F EX – Elektronische Lastüberwachung, 10 A, 24;WM.2082430000;Weidmüller;2082430000;;;1;stk;Stromversorgung / USV;;;AMG ELM-10F EX;Spannungsquelle und Generator;;10 A;;;12,2;125;96,5;;;;4050118419498;;
 Weidmüller AMG ELM-12 EX – Elektronische Lastüberwachung, 12 A, 24;WM.2082010000;Weidmüller;2082010000;;;1;stk;Stromversorgung / USV;;;AMG ELM-12 EX;Spannungsquelle und Generator;;12 A;;;12,2;125;96,5;;;;4050118419344;;
-Weidmüller PRO DC BUFFER 24V 20 – Puffermodul (USV);WM.2786240000;Weidmüller;2786240000;;;1;stk;Stromversorgung / USV;;;PRO DC BUFFER 24V 20;Spannungsquelle und Generator;24V;;;;;;;;;;4064675063469;;
+Weidmüller PRO DC BUFFER 24V 20 – Puffermodul (USV);WM.2786240000;Weidmüller;2786240000;;;1;stk;Stromversorgung / USV;;;PRO DC BUFFER 24V 20;Spannungsquelle und Generator;24V;;;;55;125;130;;;;4064675063469;;
 Weidmüller DURA ECO LA-BAT 24V – Batterie (USV), 24 V DC, 3.4 Ah;WM.2789900000;Weidmüller;2789900000;;;1;stk;Stromversorgung / USV;;;DURA ECO LA-BAT 24V;Spannungsquelle und Generator;24V;;;;;;;;;;4064675068655;;
 Weidmüller DURA ECO LA-BAT 24V – Batterie (USV), 24 V DC, 12 Ah;WM.2789920000;Weidmüller;2789920000;;;1;stk;Stromversorgung / USV;;;DURA ECO LA-BAT 24V;Spannungsquelle und Generator;24V;;;;;;;;;;4064675068679;;
 Weidmüller DURA ECO LA-BAT 24V – Batterie (USV), 24 V DC, 7 Ah;WM.2789910000;Weidmüller;2789910000;;;1;stk;Stromversorgung / USV;;;DURA ECO LA-BAT 24V;Spannungsquelle und Generator;24V;;;;;;;;;;4064675068662;;
@@ -156856,35 +156856,35 @@ Hager ST303 Klingeltransformator 230 V AC auf 8/12 V AC 8 VA 2 PLE;HAG.ST303;Hag
 Hager ST305 Klingeltransformator 230 V AC auf 8/12 V AC 16 VA 3 PLE;HAG.ST305;Hager;ST305;;;1;stk;Klingeltransformator;Sekundär 8/12 V AC, 16 VA, kurzschlusssicher, 3 PLE;;ST305;Transformatoren;230/8-12 V AC;;;;54;85;58;;;;3250615703057;;
 Hager ST312 Sicherheitstransformator 230 V AC auf 12/24 V AC 25 VA 4 PLE;HAG.ST312;Hager;ST312;;;1;stk;Sicherheitstransformator;Sekundär 12/24 V AC, 25 VA, kurzschlusssicher, 4 PLE;;ST312;Transformatoren;230/12-24 V AC;;;;70;85;58;;;;3250615703125;;
 Hager ST314 Sicherheitstransformator 230 V AC auf 12/24 V AC 40 VA 4 PLE;HAG.ST314;Hager;ST314;;;1;stk;Sicherheitstransformator;Sekundär 12/24 V AC, 40 VA, kurzschlusssicher, 4 PLE;;ST314;Transformatoren;230/12-24 V AC;;;;70;85;58;;;;3250615703149;;
-Hager ST320 – Sicherheitstransformator, 230 V/12 V, 18;HG.ST320;Hager;ST320;;;1;stk;Transformator;;;ST320;Transformatoren;230 V;;;;;;;;;;3250615700001;;
-Hager ST313 – Sicherheitstrafo 230V/12+24V 16VA 4PLE;HG.ST313;Hager;ST313;;;1;stk;Transformator;;;ST313;Transformatoren;230V;;;;;;;;;;3250615703132;;
-Hager ST315 – Sicherheitstrafo 230V/12+24V 63VA 6PLE;HG.ST315;Hager;ST315;;;1;stk;Transformator;;;ST315;Transformatoren;230V;;;;;;;;;;3250615703156;;
-Hager ST309 – Sicherheitstrafo 230V/12V, 20VA, 4PLE;HG.ST309;Hager;ST309;;;1;stk;Transformator;;;ST309;Transformatoren;230V;;;;;;;;;;3250615512239;;
-Hager ST310 – Sicherheitstrafo 230V/24V, 20VA, 4PLE;HG.ST310;Hager;ST310;;;1;stk;Transformator;;;ST310;Transformatoren;230V;;;;;;;;;;3250615512246;;
-Hager ST303N – Klingeltrafo 230V/8V 8VA m.Schalter 2PLE;HG.ST303N;Hager;ST303N;;;1;stk;Transformator;;;ST303N;Transformatoren;230V;;;;;;;;;;3250615703040;;
+Hager ST320 – Sicherheitstransformator, 230 V/12 V, 18;HG.ST320;Hager;ST320;;;1;stk;Transformator;;;ST320;Transformatoren;230 V;;;;35;85;58;;;;3250615700001;;
+Hager ST313 – Sicherheitstrafo 230V/12+24V 16VA 4PLE;HG.ST313;Hager;ST313;;;1;stk;Transformator;;;ST313;Transformatoren;230V;;;;70;85;58;;;;3250615703132;;
+Hager ST315 – Sicherheitstrafo 230V/12+24V 63VA 6PLE;HG.ST315;Hager;ST315;;;1;stk;Transformator;;;ST315;Transformatoren;230V;;;;105;85;68;;;;3250615703156;;
+Hager ST309 – Sicherheitstrafo 230V/12V, 20VA, 4PLE;HG.ST309;Hager;ST309;;;1;stk;Transformator;;;ST309;Transformatoren;230V;;;;70;85;58;;;;3250615512239;;
+Hager ST310 – Sicherheitstrafo 230V/24V, 20VA, 4PLE;HG.ST310;Hager;ST310;;;1;stk;Transformator;;;ST310;Transformatoren;230V;;;;70;85;58;;;;3250615512246;;
+Hager ST303N – Klingeltrafo 230V/8V 8VA m.Schalter 2PLE;HG.ST303N;Hager;ST303N;;;1;stk;Transformator;;;ST303N;Transformatoren;230V;;;;35;111;65;;;;3250615703040;;
 Dreiphasen-Trenntransformator MDT 1500, 1,5 kVA, 3x400V AC -> 3x400V AC;MURR.866092;Murrelektronik;866092;;Murrelektronik;1;stk;;;;MDT 1500-3x400/3x400;Transformatoren;3x400 V / 3x400 V;2,2 A;;;;;;;;;4048879629539;;
-Dreiphasen-Trenntransformator MDT 2000, 2,0 kVA, 3x400V AC -> 3x400V AC;MURR.866086;Murrelektronik;866086;;Murrelektronik;1;stk;;;;MDT 2000-3x400/3x400;Transformatoren;3x400 V / 3x400 V;2,9 A;;;;;;;;;4048879073905;;
+Dreiphasen-Trenntransformator MDT 2000, 2,0 kVA, 3x400V AC -> 3x400V AC;MURR.866086;Murrelektronik;866086;;Murrelektronik;1;stk;;;;MDT 2000-3x400/3x400;Transformatoren;3x400 V / 3x400 V;2,9 A;;;240;141;265;;;;4048879073905;;
 Dreiphasen-Trenntransformator MDT 4000, 4,0 kVA, 3x400V AC -> 3x200-230V AC;MURR.866833;Murrelektronik;866833;;Murrelektronik;1;stk;;;;MDT 4000-3x400/3x230;Transformatoren;3x400 V / 3x230 V;10,0 A;;;;;;;;;4048879526401;;
 Dreiphasen-Trenntransformator MDT 10000, 10,0 kVA, 3x400V AC -> 3x400V AC;MURR.866871;Murrelektronik;866871;;Murrelektronik;1;stk;;;;MDT 10000-3x400/3x400;Transformatoren;3x400 V / 3x400 V;14,4 A;;;;;;;;;4048879554961;;
-Sicherheitstransformator MST 0063, 63 VA, 230/400V AC -> 24V AC;MURR.86321;Murrelektronik;86321;;Murrelektronik;1;stk;;;;MST 0063-230-400/24;Transformatoren;230/400 V / 24 V;2,6 A;;;;;;;;;;;
-Sicherheitstransformator MST 0100, 100 VA, 230/400V AC -> 24V AC;MURR.86322;Murrelektronik;86322;;Murrelektronik;1;stk;;;;MST 0100-230-400/24;Transformatoren;230/400 V / 24 V;4,2 A;;;;;;;;;;;
-Sicherheitstransformator MST 0160, 160 VA, 230/400V AC -> 24V AC;MURR.86323;Murrelektronik;86323;;Murrelektronik;1;stk;;;;MST 0160-230-400/24;Transformatoren;230/400 V / 24 V;6,7 A;;;;;;;;;;;
+Sicherheitstransformator MST 0063, 63 VA, 230/400V AC -> 24V AC;MURR.86321;Murrelektronik;86321;;Murrelektronik;1;stk;;;;MST 0063-230-400/24;Transformatoren;230/400 V / 24 V;2,6 A;;;78;77.5;93;;;;;;
+Sicherheitstransformator MST 0100, 100 VA, 230/400V AC -> 24V AC;MURR.86322;Murrelektronik;86322;;Murrelektronik;1;stk;;;;MST 0100-230-400/24;Transformatoren;230/400 V / 24 V;4,2 A;;;84;85.5;98;;;;;;
+Sicherheitstransformator MST 0160, 160 VA, 230/400V AC -> 24V AC;MURR.86323;Murrelektronik;86323;;Murrelektronik;1;stk;;;;MST 0160-230-400/24;Transformatoren;230/400 V / 24 V;6,7 A;;;96;102;105.5;;;;;;
 Sicherheitstransformator MST 0200, 200 VA, 230/400V AC -> 24V AC;MURR.86324;Murrelektronik;86324;;Murrelektronik;1;stk;;;;MST 0200-230-400/24;Transformatoren;230/400 V / 24 V;8,3 A;;;;;;;;;;;
-Sicherheitstransformator MST 0250, 250 VA, 230/400V AC -> 24V AC;MURR.86325;Murrelektronik;86325;;Murrelektronik;1;stk;;;;MST 0250-230-400/24;Transformatoren;230/400 V / 24 V;10,4 A;;;;;;;;;;;
-Sicherheitstransformator MST 0320, 320 VA, 230/400V AC -> 24V AC;MURR.86326;Murrelektronik;86326;;Murrelektronik;1;stk;;;;MST 0320-230-400/24;Transformatoren;230/400 V / 24 V;13,3 A;;;;;;;;;4048879078610;;
-Sicherheitstransformator MST 0400, 400 VA, 230/400V AC -> 24V AC;MURR.86327;Murrelektronik;86327;;Murrelektronik;1;stk;;;;MST 0400-230-400/24;Transformatoren;230/400 V / 24 V;16,7 A;;;;;;;;;4048879078603;;
-Sicherheitstransformator MST 0500, 500 VA, 230/400V AC -> 24V AC;MURR.86328;Murrelektronik;86328;;Murrelektronik;1;stk;;;;MST 0500-230-400/24;Transformatoren;230/400 V / 24 V;20,8 A;;;;;;;;;4048879078597;;
-Sicherheitstransformator MST 0630, 630 VA, 230/400V AC -> 24V AC;MURR.86329;Murrelektronik;86329;;Murrelektronik;1;stk;;;;MST 0630-230-400/24;Transformatoren;230/400 V / 24 V;26,3 A;;;;;;;;;4048879078580;;
-Sicherheitstransformator MST 1000, 1,0 kVA, 230/400V AC -> 24V AC;MURR.86331;Murrelektronik;86331;;Murrelektronik;1;stk;;;;MST 1000-230-400/24;Transformatoren;230/400 V / 24 V;41,7 A;;;;;;;;;4048879078566;;
-Steuer-/Trenntransformator MST 0063, 63 VA, 230/400V AC -> 230V AC;MURR.86301;Murrelektronik;86301;;Murrelektronik;1;stk;;;;MST 0063-230-400/230;Transformatoren;230/400 V / 230 V;0,27 A;;;;;;;;;;;
-Steuer-/Trenntransformator MST 0100, 100 VA, 230/400V AC -> 230V AC;MURR.86302;Murrelektronik;86302;;Murrelektronik;1;stk;;;;MST 0100-230-400/230;Transformatoren;230/400 V / 230 V;0,43 A;;;;;;;;;;;
-Steuer-/Trenntransformator MST 0160, 160 VA, 230/400V AC -> 230V AC;MURR.86303;Murrelektronik;86303;;Murrelektronik;1;stk;;;;MST 0160-230-400/230;Transformatoren;230/400 V / 230 V;0,70 A;;;;;;;;;;;
-Steuer-/Trenntransformator MST 0250, 250 VA, 230/400V AC -> 230V AC;MURR.86305;Murrelektronik;86305;;Murrelektronik;1;stk;;;;MST 0250-230-400/230;Transformatoren;230/400 V / 230 V;1,09 A;;;;;;;;;;;
-Steuer-/Trenntransformator MST 0320, 320 VA, 230/400V AC -> 230V AC;MURR.86306;Murrelektronik;86306;;Murrelektronik;1;stk;;;;MST 0320-230-400/230;Transformatoren;230/400 V / 230 V;1,39 A;;;;;;;;;4048879078672;;
-Steuer-/Trenntransformator MST 0400, 400 VA, 230/400V AC -> 230V AC;MURR.86307;Murrelektronik;86307;;Murrelektronik;1;stk;;;;MST 0400-230-400/230;Transformatoren;230/400 V / 230 V;1,74 A;;;;;;;;;4048879078665;;
-Steuer-/Trenntransformator MST 0630, 630 VA, 230/400V AC -> 230V AC;MURR.86309;Murrelektronik;86309;;Murrelektronik;1;stk;;;;MST 0630-230-400/230;Transformatoren;230/400 V / 230 V;2,74 A;;;;;;;;;4048879078641;;
-Steuer-/Trenntransformator MST 0800, 800 VA, 230/400V AC -> 230V AC;MURR.86310;Murrelektronik;86310;;Murrelektronik;1;stk;;;;MST 0800-230-400/230;Transformatoren;230/400 V / 230 V;3,48 A;;;;;;;;;4048879078634;;
-Steuer-/Trenntransformator MST 1000, 1,0 kVA, 230/400V AC -> 230V AC;MURR.86311;Murrelektronik;86311;;Murrelektronik;1;stk;;;;MST 1000-230-400/230;Transformatoren;230/400 V / 230 V;4,35 A;;;;;;;;;4048879078627;;
+Sicherheitstransformator MST 0250, 250 VA, 230/400V AC -> 24V AC;MURR.86325;Murrelektronik;86325;;Murrelektronik;1;stk;;;;MST 0250-230-400/24;Transformatoren;230/400 V / 24 V;10,4 A;;;96;102;105.5;;;;;;
+Sicherheitstransformator MST 0320, 320 VA, 230/400V AC -> 24V AC;MURR.86326;Murrelektronik;86326;;Murrelektronik;1;stk;;;;MST 0320-230-400/24;Transformatoren;230/400 V / 24 V;13,3 A;;;120;92;122.4;;;;4048879078610;;
+Sicherheitstransformator MST 0400, 400 VA, 230/400V AC -> 24V AC;MURR.86327;Murrelektronik;86327;;Murrelektronik;1;stk;;;;MST 0400-230-400/24;Transformatoren;230/400 V / 24 V;16,7 A;;;120;104.2;122.4;;;;4048879078603;;
+Sicherheitstransformator MST 0500, 500 VA, 230/400V AC -> 24V AC;MURR.86328;Murrelektronik;86328;;Murrelektronik;1;stk;;;;MST 0500-230-400/24;Transformatoren;230/400 V / 24 V;20,8 A;;;135;108;133.6;;;;4048879078597;;
+Sicherheitstransformator MST 0630, 630 VA, 230/400V AC -> 24V AC;MURR.86329;Murrelektronik;86329;;Murrelektronik;1;stk;;;;MST 0630-230-400/24;Transformatoren;230/400 V / 24 V;26,3 A;;;150;112.5;144.6;;;;4048879078580;;
+Sicherheitstransformator MST 1000, 1,0 kVA, 230/400V AC -> 24V AC;MURR.86331;Murrelektronik;86331;;Murrelektronik;1;stk;;;;MST 1000-230-400/24;Transformatoren;230/400 V / 24 V;41,7 A;;;174;133.3;165;;;;4048879078566;;
+Steuer-/Trenntransformator MST 0063, 63 VA, 230/400V AC -> 230V AC;MURR.86301;Murrelektronik;86301;;Murrelektronik;1;stk;;;;MST 0063-230-400/230;Transformatoren;230/400 V / 230 V;0,27 A;;;78;77.5;93;;;;;;
+Steuer-/Trenntransformator MST 0100, 100 VA, 230/400V AC -> 230V AC;MURR.86302;Murrelektronik;86302;;Murrelektronik;1;stk;;;;MST 0100-230-400/230;Transformatoren;230/400 V / 230 V;0,43 A;;;84;85.5;98;;;;;;
+Steuer-/Trenntransformator MST 0160, 160 VA, 230/400V AC -> 230V AC;MURR.86303;Murrelektronik;86303;;Murrelektronik;1;stk;;;;MST 0160-230-400/230;Transformatoren;230/400 V / 230 V;0,70 A;;;96;102;105.5;;;;;;
+Steuer-/Trenntransformator MST 0250, 250 VA, 230/400V AC -> 230V AC;MURR.86305;Murrelektronik;86305;;Murrelektronik;1;stk;;;;MST 0250-230-400/230;Transformatoren;230/400 V / 230 V;1,09 A;;;96;102;105.5;;;;;;
+Steuer-/Trenntransformator MST 0320, 320 VA, 230/400V AC -> 230V AC;MURR.86306;Murrelektronik;86306;;Murrelektronik;1;stk;;;;MST 0320-230-400/230;Transformatoren;230/400 V / 230 V;1,39 A;;;120;92;122.4;;;;4048879078672;;
+Steuer-/Trenntransformator MST 0400, 400 VA, 230/400V AC -> 230V AC;MURR.86307;Murrelektronik;86307;;Murrelektronik;1;stk;;;;MST 0400-230-400/230;Transformatoren;230/400 V / 230 V;1,74 A;;;120;104.2;122.4;;;;4048879078665;;
+Steuer-/Trenntransformator MST 0630, 630 VA, 230/400V AC -> 230V AC;MURR.86309;Murrelektronik;86309;;Murrelektronik;1;stk;;;;MST 0630-230-400/230;Transformatoren;230/400 V / 230 V;2,74 A;;;150;112.5;144.6;;;;4048879078641;;
+Steuer-/Trenntransformator MST 0800, 800 VA, 230/400V AC -> 230V AC;MURR.86310;Murrelektronik;86310;;Murrelektronik;1;stk;;;;MST 0800-230-400/230;Transformatoren;230/400 V / 230 V;3,48 A;;;150;129.4;144.6;;;;4048879078634;;
+Steuer-/Trenntransformator MST 1000, 1,0 kVA, 230/400V AC -> 230V AC;MURR.86311;Murrelektronik;86311;;Murrelektronik;1;stk;;;;MST 1000-230-400/230;Transformatoren;230/400 V / 230 V;4,35 A;;;174;133.3;165;;;;4048879078627;;
 Steuer-/Trenntransformator MST 2500, 2,5 kVA, 208-550V AC -> 2x115V (230V) AC;MURR.86154;Murrelektronik;86154;;Murrelektronik;1;stk;;;;MST 2500-208-550/2x115;Transformatoren;208-550 V / 230 V;10,9 A;;;;;;;;;4048879078696;;
 Steuer-/Trenntransformator MET 4000, 4,0 kVA, 230V AC -> 230V AC;MURR.86110;Murrelektronik;86110;;Murrelektronik;1;stk;;;;MET 4000-230/230;Transformatoren;230 V / 230 V;17,4 A;;;;;;;;;4048879078795;;
 Steuer-/Trenntransformator MET 4000, 4,0 kVA, 400V AC -> 230V AC;MURR.86111;Murrelektronik;86111;;Murrelektronik;1;stk;;;;MET 4000-400/230;Transformatoren;400 V / 230 V;17,4 A;;;;;;;;;4048879078788;;
