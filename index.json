@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T19:14:02Z",
-  "commit": "ed93e04",
+  "database_updated": "2026-12-29T19:24:05Z",
+  "commit": "e28e800",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "66e2e2a5b5771cdc34a2236a3470f60fc7e374d35bf20b84954818a6620e8e30",
+  "all_sha256": "4bc714c07f5915015caec9a6281ec4064bba083fc4e7b042796d0f707395eb49",
   "manufacturers": [
     {
       "id": "abb",
@@ -10,7 +10,7 @@
       "file": "manufacturers/abb.csv",
       "items": 14982,
       "updated": "2026-12-29T19:14:02Z",
-      "sha256": "17cda814d96b2f301a176e9e887ea511215162bfd57a80e8dbbaf8bac74e0501"
+      "sha256": "bfe58714514bfc829f8897786c6d7b4b1efa14a2b07b39e206ef7a056689e88c"
     },
     {
       "id": "abl",
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-29T18:53:28Z",
-      "sha256": "88d1af84a08ac6a5644c8e2edb905af336cfca7d8d943abbd509696e67c454dd"
+      "updated": "2026-12-29T19:24:05Z",
+      "sha256": "185321558c3c60c2be052b38e954a9704ce4d194959ffb375bb9995454b9f927"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -946,7 +946,7 @@
       "file": "manufacturers/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-29T19:14:02Z",
-      "sha256": "cc17d22a3a5026e5e658b59ebeee0dc0e747e84733a2365ef579627f4092cb53"
+      "sha256": "88f9aa473d5dd9261c398f0267ff2c3e1abc7c76277a6d68c64df249c2c53dad"
     },
     {
       "id": "schuch",
@@ -993,8 +993,8 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T18:53:28Z",
-      "sha256": "88bce654d9997e2c6d2d1fa9eb36722d7238b3a9708d40ba03469e7855f7b7ae"
+      "updated": "2026-12-29T19:24:05Z",
+      "sha256": "c501545cfe0a4532485f01db6d2c07642211970a8b0a441fd4b822b01c68d343"
     },
     {
       "id": "sma",
@@ -1010,7 +1010,7 @@
       "file": "manufacturers/socomec.csv",
       "items": 51,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "dc1380baf993a7adb7f652d298fe5f6158f461ecc823de54058c8b15f868f51d"
+      "sha256": "d97c55448fa638f82dcfa91cc5e86c7c303ac60a713bcbef882d8995e2d317a7"
     },
     {
       "id": "spelsberg",
@@ -1185,7 +1185,7 @@
       "name": "Wago",
       "file": "manufacturers/wago.csv",
       "items": 9024,
-      "updated": "2026-12-29T18:34:44Z",
+      "updated": "2026-12-29T19:24:05Z",
       "sha256": "8f3015403f4d9b9a3015d83cd7137236f3bbb1d36226aefe96f7f0c8107e6189"
     },
     {
@@ -1218,7 +1218,7 @@
       "file": "manufacturers/weinzierl.csv",
       "items": 17,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "78e1daa726bfff2c7602e4b03584a63d7e725c94d6a87e4388da46d080db743f"
+      "sha256": "b75cb1666ea8edc5764f57e81dffcf52ce17930d85abf5335db83a7c3a1f3ba9"
     },
     {
       "id": "werma_signaltechnik",

@@ -1,10 +1,10 @@
 Textual description;Article number;Manufacturer;Order number;Internal number;Supplier;Quantity;Unity;Function;Annotation;Notes;Model;Category;Rated voltage;Rated current;Plant (=);Location (+);Width [mm];Height [mm];Depth [mm];Auxiliary block;Number of cores;Core colors;GTIN;Coil voltage;Power rating
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
-Siemens QMX3.P02 – room operator unit with KNX, Feeler for Temp;SI.S55624H107;Siemens;S55624H107;;;1;pcs;KNX-device;;;QMX3.P02;KNX;;;;;;;;;;;7612914090447;;
-Siemens QMX3.P02-1BSC – room operator unit with KNX, Feeler for Temp;SI.S55624H128;Siemens;S55624H128;;;1;pcs;KNX-device;;;QMX3.P02-1BSC;KNX;;;;;;;;;;;4047625002695;;
-Siemens QMX3.P44 – room operator unit with KNX, Feeler for Temp;SI.S55624H143;Siemens;S55624H143;;;1;pcs;KNX-device;;;QMX3.P44;KNX;;;;;;;;;;;4047625012052;;
-Siemens QMX3.P40 – Room sensor with KNX for Temperatur and Fe;SI.S55624H116;Siemens;S55624H116;;;1;pcs;KNX-device;;;QMX3.P40;KNX;;;;;;;;;;;7612914109408;;
-Siemens QMX3.P70 – Room sensor with KNX for Temperatur, Feuch;SI.S55624H104;Siemens;S55624H104;;;1;pcs;KNX-device;;;QMX3.P70;KNX;;;;;;;;;;;7612914090416;;
+Siemens QMX3.P02 – room operator unit with KNX, Feeler for Temp;SI.S55624H107;Siemens;S55624H107;;;1;pcs;KNX-device;;;QMX3.P02;KNX;;;;;88.4;133.4;18;;;;7612914090447;;
+Siemens QMX3.P02-1BSC – room operator unit with KNX, Feeler for Temp;SI.S55624H128;Siemens;S55624H128;;;1;pcs;KNX-device;;;QMX3.P02-1BSC;KNX;;;;;88.4;133.4;18;;;;4047625002695;;
+Siemens QMX3.P44 – room operator unit with KNX, Feeler for Temp;SI.S55624H143;Siemens;S55624H143;;;1;pcs;KNX-device;;;QMX3.P44;KNX;;;;;88.4;133.4;18;;;;4047625012052;;
+Siemens QMX3.P40 – Room sensor with KNX for Temperatur and Fe;SI.S55624H116;Siemens;S55624H116;;;1;pcs;KNX-device;;;QMX3.P40;KNX;;;;;88.4;133.4;18;;;;7612914109408;;
+Siemens QMX3.P70 – Room sensor with KNX for Temperatur, Feuch;SI.S55624H104;Siemens;S55624H104;;;1;pcs;KNX-device;;;QMX3.P70;KNX;;;;;88.4;133.4;18;;;;7612914090416;;
 Siemens GLB111.9E/KN – Elektromotorischer Rotary drive KNX without;SI.S55499D207;Siemens;S55499D207;;;1;pcs;KNX-device;;;GLB111.9E/KN;KNX;;;;;;;;;;;7612914105899;;
 Siemens OCT200.KNBA – KNX IoT zu BACnet IP Gateway;SI.S55812Y102;Siemens;S55812Y102;;;1;pcs;KNX-device;;;OCT200.KNBA;KNX;;;;;;;;;;;4047625022297;;
 Siemens QFA2890/WI – wireless-Room sensor, KNX IoT/Thread, Tempera;SI.S55720S551;Siemens;S55720S551;;;1;pcs;KNX-device;;;QFA2890/WI;KNX;;;;;;;;;;;4047625020750;;
@@ -64,7 +64,7 @@ Siemens 5WG1143-1AB01 – IP Gateway KNX/BACnet;SI.5WG11431AB01;Siemens;5WG11431
 Siemens UP 520/13 – Blind actuator UP, 1 x AC 230 V, 6 A;SI.5WG15202AB13;Siemens;5WG15202AB13;;;1;pcs;KNX-device;;;UP 520/13;KNX;230 V;6 A;;;;;;;;;4001869436326;;
 Siemens 5WG1141-1AB21 – KNX/DALI Gateway Twin plus, 2 channels;SI.5WG11411AB21;Siemens;5WG11411AB21;;;1;pcs;KNX-device;;;5WG1141-1AB21;KNX;;;;;;;;;;;4001869471426;;
 Siemens OCI702 – USB - KNX Serviceinterface;SI.S55800Y101;Siemens;S55800Y101;;;1;pcs;KNX-device;;;OCI702;KNX;;;;;;;;;;;7612914100214;;
-Siemens QMX3.P37 – room operator unit with KNX, Feeler for Temp;SI.S55624H108;Siemens;S55624H108;;;1;pcs;KNX-device;;;QMX3.P37;KNX;;;;;;;;;;;7612914090454;;
+Siemens QMX3.P37 – room operator unit with KNX, Feeler for Temp;SI.S55624H108;Siemens;S55624H108;;;1;pcs;KNX-device;;;QMX3.P37;KNX;;;;;88.4;133.4;18;;;;7612914090454;;
 Siemens 5WG1258-2DB12 – presence detector with Helligkeitssensor;SI.5WG1258-2DB12;Siemens;5WG1258-2DB12;;;1;pcs;KNX-device;;;5WG1258-2DB12;KNX;;;;;;;;;;;7612914097705;;
 Siemens UP 255D21 – Helligkeitssensor with Konstantlichtregel;SI.5WG12552DB21;Siemens;5WG12552DB21;;;1;pcs;KNX-device;;;UP 255D21;KNX;;;;;;;;;;;7612914097729;;
 Siemens N 528D01 – universal dimmer, 2 x 300 VA, AC 230 V;SI.5WG15281DB01;Siemens;5WG15281DB01;;;1;pcs;KNX-device;;;N 528D01;KNX;230 V;;;;;;;;;;7612914104809;;
@@ -73,14 +73,14 @@ Siemens RL 513D23 – Binary output device (relay) 3 x 6 A, AC 2;SI.5WG15134DB23
 Siemens 5WG1530-1DB61 – Switch actuator 12 x AC 230 V, 6 AX, C-Last;SI.5WG15301DB61;Siemens;5WG15301DB61;;;1;pcs;KNX-device;;;5WG1530-1DB61;KNX;230 V;;;;;;;;;;7612914108531;;
 Siemens S 281U12 – frame 68-4x4, titanium white (similar RAL 90;SI.5WG12818UB12;Siemens;5WG12818UB12;;;1;pcs;KNX-device;;;S 281U12;KNX;;;;;;;;;;;7612914096951;;
 Siemens 5WG1543-1DB51 – Sonnenschutzaktor 8 x AC 230 V, 6 A, with;SI.5WG15431DB51;Siemens;5WG15431DB51;;;1;pcs;KNX-device;;;5WG1543-1DB51;KNX;230 V;6 A;;;;;;;;;7612914108777;;
-Siemens QMX3.P30 – Room sensor with KNX for Temperatur, weiss;SI.S55624H103;Siemens;S55624H103;;;1;pcs;KNX-device;;;QMX3.P30;KNX;;;;;;;;;;;7612914090409;;
+Siemens QMX3.P30 – Room sensor with KNX for Temperatur, weiss;SI.S55624H103;Siemens;S55624H103;;;1;pcs;KNX-device;;;QMX3.P30;KNX;;;;;88.4;133.4;18;;;;7612914090409;;
 Siemens 5WG1146-1AB03 – IP-Router Secure;SI.5WG11461AB03;Siemens;5WG11461AB03;;;1;pcs;KNX-device;;;5WG1146-1AB03;KNX;;;;;;;;;;;4001869378558;;
 Siemens UP 258D41 – KNX presence detector WIDE pro with Temperatu;SI.5WG12582DB41;Siemens;5WG12582DB41;;;1;pcs;KNX-device;;;UP 258D41;KNX;;;;;;;;;;;4047625008024;;
 Siemens UP 258D61 – KNX presence detector WIDE DualTech with Temp;SI.5WG12582DB61;Siemens;5WG12582DB61;;;1;pcs;KNX-device;;;UP 258D61;KNX;;;;;;;;;;;4047625008055;;
 Siemens UP 258D51 – KNX presence detector WIDE multi with Tempera;SI.5WG12582DB51;Siemens;5WG12582DB51;;;1;pcs;KNX-device;;;UP 258D51;KNX;;;;;;;;;;;4047625008048;;
 Siemens N 536D51 – Schalt-/Dimming actuator 8 x AC 230 V,10 AX, 1;SI.5WG15361DB51;Siemens;5WG15361DB51;;;1;pcs;KNX-device;;;N 536D51;KNX;230 V;;;;;;;;;;7612914108685;;
 Siemens N 535D51 – Switch actuator 8 x AC 230 V, 16/20 AX, C-La;SI.5WG15351DB51;Siemens;5WG15351DB51;;;1;pcs;KNX-device;;;N 535D51;KNX;230 V;;;;;;;;;;7612914108647;;
-Siemens QMX3.P37-1BSC – room operator unit with KNX, Feeler for Temp;SI.S55624H129;Siemens;S55624H129;;;1;pcs;KNX-device;;;QMX3.P37-1BSC;KNX;;;;;;;;;;;4047625002701;;
+Siemens QMX3.P37-1BSC – room operator unit with KNX, Feeler for Temp;SI.S55624H129;Siemens;S55624H129;;;1;pcs;KNX-device;;;QMX3.P37-1BSC;KNX;;;;;88.4;133.4;18;;;;4047625002701;;
 Siemens AP 258E11 – AP 258E11 Surface-mounted housing Type B (white);SI.5WG12587EB11;Siemens;5WG12587EB11;;;1;pcs;KNX-device;;;AP 258E11;KNX;;;;;;;;;;;4047625008062;;
 Siemens N 262D51 – KNX Binary input, 8 x potentialfrei;SI.5WG12621DB51;Siemens;5WG12621DB51;;;1;pcs;KNX-device;;;N 262D51;KNX;;;;;;;;;;;4047625013936;;
 Siemens N 263D51 – KNX Binary input, 8 x AC/DC 10 230 V;SI.5WG12631DB51;Siemens;5WG12631DB51;;;1;pcs;KNX-device;;;N 263D51;KNX;230 V;;;;;;;;;;4047625013950;;
