@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T03:54:40Z",
-  "commit": "d49fa4f",
+  "database_updated": "2026-12-29T04:01:19Z",
+  "commit": "40e53c7",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "e8e796e9513fb69b4d817c968dc83cfead89f81eb9d236c5faddb07c5d89d3da",
+  "all_sha256": "400c5081c92f0306fa970da972089a68b2ebec4dc1fb366b7617a5fb55a539b6",
   "manufacturers": [
     {
       "id": "abb",
@@ -842,7 +842,7 @@
       "file": "manufacturers_fr/phoenix_contact.csv",
       "items": 17044,
       "updated": "2026-12-29T03:48:06Z",
-      "sha256": "aa8834a77a09050caed6746f5d2ee881ccbecbef990f0a9d829e824a590d4d44"
+      "sha256": "89b342bf2677f34456e5b4dfd90226776fed3a7fff4e1d084ad182cc3b1e2b41"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -930,7 +930,7 @@
       "file": "manufacturers_fr/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-29T03:54:40Z",
-      "sha256": "9ae013d651067e223be291a325a066f99c4969dd973a5e3ea2797a157706b760"
+      "sha256": "0e463232cc1b82369d42955f16b7847698399cc6d2175e64c8f28fff2a5b7a2a"
     },
     {
       "id": "schuch",
@@ -977,8 +977,8 @@
       "name": "Siemens",
       "file": "manufacturers_fr/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T03:48:06Z",
-      "sha256": "0865a23be22b0aaa0712dda43a53c7886a6cecab9fe7f688b3b502c9e494bf14"
+      "updated": "2026-12-29T04:01:19Z",
+      "sha256": "ef45ba0b2acb8333d4bf9f1418f0ec7557eb6110aa5874273bc1187da375a703"
     },
     {
       "id": "sma",
