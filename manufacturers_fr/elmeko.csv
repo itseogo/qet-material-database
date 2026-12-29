@@ -1,14 +1,14 @@
 Description textuelle;Numéro d'article;Fabricant;Numéro de commande;Numéro interne;Fournisseur;Quantité;Unité;Fonction;Commentaire;Notes;Modèle;Catégorie;Tension nominale;Courant nominal;Installation (=);Localisation (+);Largeur [mm];Hauteur [mm];Profondeur [mm];Bloc auxiliaire;Nombre d'âmes;Couleurs des âmes;GTIN;Tension de bobine;Puissance
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
-ELMEKO PK 50 Peltier cooling unit 50W 24V DC IP66/67;ELM.40P05570;ELMEKO;40 P05 570;;;1;pce;Refroidisseur Peltier;;;PK 50;Climatisation;24V DC;;;;;;;;;;4251218600018;;
-ELMEKO PK 100 Peltier cooling unit 100W 24V DC IP66/67;ELM.40P10570;ELMEKO;40 P10 570;;;1;pce;Refroidisseur Peltier;;;PK 100;Climatisation;24V DC;;;;;;;;;;4251218600032;;
-ELMEKO LV 100 Filter fan 230V AC Ausschnitt 92x92mm;ELM.10115150;ELMEKO;10 115 150;;;1;pce;Ventilateur à filtre;;;LV 100;Climatisation;230V AC;;;;105;105;;;;;4251218600575;;
-ELMEKO LV 200 Filter fan 230V AC Ausschnitt 116x116mm;ELM.10253150;ELMEKO;10 253 150;;;1;pce;Ventilateur à filtre;;;LV 200;Climatisation;230V AC;;;;;;;;;;4251218600605;;
-ELMEKO LV 300 Filter fan 115 m³/h 230V AC Ausschnitt 177x177mm;ELM.10335150;ELMEKO;10 335 150;;;1;pce;Ventilateur à filtre;;;LV 300;Climatisation;230V AC;;;;;;;;;;4251218600612;;
-ELMEKO LV 410 Filter fan 230V AC Ausschnitt 223x223mm;ELM.10435150;ELMEKO;10 435 150;;;1;pce;Ventilateur à filtre;;;LV 410;Climatisation;230V AC;;;;;;;;;;;;
+ELMEKO PK 50 Peltier cooling unit 50W 24V DC IP66/67;ELM.40P05570;ELMEKO;40 P05 570;;;1;pce;Refroidisseur Peltier;;;PK 50;Climatisation;24V DC;;;;154;200;134;;;;4251218600018;;
+ELMEKO PK 100 Peltier cooling unit 100W 24V DC IP66/67;ELM.40P10570;ELMEKO;40 P10 570;;;1;pce;Refroidisseur Peltier;;;PK 100;Climatisation;24V DC;;;;306;200;135;;;;4251218600032;;
+ELMEKO LV 100 Filter fan 230V AC Ausschnitt 92x92mm;ELM.10115150;ELMEKO;10 115 150;;;1;pce;Ventilateur à filtre;;;LV 100;Climatisation;230V AC;;;;105;105;59.5;;;;4251218600575;;
+ELMEKO LV 200 Filter fan 230V AC Ausschnitt 116x116mm;ELM.10253150;ELMEKO;10 253 150;;;1;pce;Ventilateur à filtre;;;LV 200;Climatisation;230V AC;;;;130;130;77;;;;4251218600605;;
+ELMEKO LV 300 Filter fan 115 m³/h 230V AC Ausschnitt 177x177mm;ELM.10335150;ELMEKO;10 335 150;;;1;pce;Ventilateur à filtre;;;LV 300;Climatisation;230V AC;;;;204;204;90;;;;4251218600612;;
+ELMEKO LV 410 Filter fan 230V AC Ausschnitt 223x223mm;ELM.10435150;ELMEKO;10 435 150;;;1;pce;Ventilateur à filtre;;;LV 410;Climatisation;230V AC;;;;250;250;120;;;;;;
 ELMEKO GV 100 Exhaust filter for LV 100 Ausschnitt 92x92mm RAL 7035;ELM.11115050;ELMEKO;11 115 050;;;1;pce;Filtre de sortie d'air;;;GV 100;Climatisation;;;;;105;105;;;;;4251218600704;;
-ELMEKO GV 200 Exhaust filter for LV 200 Ausschnitt 116x116mm RAL 7035;ELM.11235050;ELMEKO;11 235 050;;;1;pce;Filtre de sortie d'air;;;GV 200;Climatisation;;;;;130;130;;;;;4251218600711;;
-ELMEKO GV 300 Exhaust filter for LV 300 Ausschnitt 177x177mm RAL 7035;ELM.11335050;ELMEKO;11 335 050;;;1;pce;Filtre de sortie d'air;;;GV 300;Climatisation;;;;;204;204;;;;;4251218600735;;
+ELMEKO GV 200 Exhaust filter for LV 200 Ausschnitt 116x116mm RAL 7035;ELM.11235050;ELMEKO;11 235 050;;;1;pce;Filtre de sortie d'air;;;GV 200;Climatisation;;;;;130;130;24;;;;4251218600711;;
+ELMEKO GV 300 Exhaust filter for LV 300 Ausschnitt 177x177mm RAL 7035;ELM.11335050;ELMEKO;11 335 050;;;1;pce;Filtre de sortie d'air;;;GV 300;Climatisation;;;;;204;204;26;;;;4251218600735;;
 ELMEKO GV 400/500 Exhaust filter for LV 400/410/500 Ausschnitt 223x223mm RAL 7035;ELM.11435050;ELMEKO;11 435 050;;;1;pce;Filtre de sortie d'air;;;GV 400/500;Climatisation;;;;;250;250;;;;;4251218600742;;
 ELMEKO LMX-360 LED-Enclosure light 11W 1400lm 100-240V AC with Schuko-Socket;ELM.72360100;ELMEKO;72 360 100;;;1;pce;Éclairage d'armoire;;;LMX-360;Éclairage;230V AC;;;;;;;;;;4251218606270;;
 ELMEKO LMX-360-B LED-Enclosure light 11W 1400lm 100-240V AC with Schuko-Socket and motion detector;ELM.7236010B;ELMEKO;72 360 10B;;;1;pce;Éclairage d'armoire;;;LMX-360-B;Éclairage;230V AC;;;;;;;;;;4251218606263;;

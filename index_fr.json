@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-29T18:53:28Z",
-  "commit": "ded337b",
+  "database_updated": "2026-12-29T18:59:59Z",
+  "commit": "03ea1c4",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "73582a236ffad104b1e08089a09f26b6af25993940ee88f4c92917b58f47aab5",
+  "all_sha256": "5fe1fa05a6e9c3e471ef4e060b53f2d0e0723a4bfd344e4569dce3817bf94dfc",
   "manufacturers": [
     {
       "id": "abb",
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_fr/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-29T18:53:28Z",
+      "updated": "2026-12-29T18:59:59Z",
       "sha256": "828bdf5a6df3afe8ce6d4cbc09f9dfeec5d13d2caab1d5f947b37b700954b3ce"
     },
     {
@@ -282,7 +282,7 @@
       "file": "manufacturers_fr/elmeko.csv",
       "items": 17,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "83d3450f1daef580dfc7865d5a4fd3a6b4c26eddd49feab756ea234dce9761d7"
+      "sha256": "d88dafbcfd562e52a8c93e96438ad73d3e1d099e40172c530e3bee5ac975a094"
     },
     {
       "id": "eltako",
@@ -466,7 +466,7 @@
       "file": "manufacturers_fr/helios_ventilatoren_gmbh_co_kg.csv",
       "items": 42,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "a360515af089add444eb55096801ae3f3a472585c2f92c247a69ba7077cb8f3c"
+      "sha256": "c7d9a021012c407a9144e0201f776aa64c9814c6c4ed5bfc653893fb17d05871"
     },
     {
       "id": "helukabel",
@@ -834,7 +834,7 @@
       "file": "manufacturers_fr/pfannenberg_gmbh.csv",
       "items": 24,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "8357d5a5bb8958ed9b496ff8a6787985127aeb67dfc640de6b9994af0ab8b5ba"
+      "sha256": "0b6fb83f2ebf7d4f71585a37ab0ca4f212dab06d2ad4463ace7c90850895641d"
     },
     {
       "id": "philips",
@@ -914,7 +914,7 @@
       "file": "manufacturers_fr/rittal.csv",
       "items": 4612,
       "updated": "2026-12-29T04:49:30Z",
-      "sha256": "a24eb66ebc379842937e8d870d33f7c48f51156a14e5e1ed3f489a03c84c3bdc"
+      "sha256": "f3fb01577be7db2ea3f550303fe44c5910844d7f306e305fcb50f751cd96e035"
     },
     {
       "id": "ritto",
@@ -945,7 +945,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers_fr/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-29T18:34:44Z",
+      "updated": "2026-12-29T18:59:59Z",
       "sha256": "6605b115a00d587f36b014f25d1476b1e38bc9a1982d24636c76618638ac0a55"
     },
     {
@@ -1026,7 +1026,7 @@
       "file": "manufacturers_fr/stego.csv",
       "items": 33,
       "updated": "2026-12-29T18:13:54Z",
-      "sha256": "3a5e21b8e006d493b238d12bf3c59b9959186e4d2447d4bbb627f2b132738c34"
+      "sha256": "b5acda328054689e32b8b3011bd0b8352534c4ea0ad3ee027156cc693fe74b28"
     },
     {
       "id": "steinel",
