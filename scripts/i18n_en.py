@@ -1584,7 +1584,7 @@ DESC_REPLACEMENTS: list[tuple[str, str]] = [
 ]
 
 # Pre-compile regex patterns for speed and accuracy
-_COMPILED_PATTERNS: list[tuple[re.Pattern[str], str]] = [
+_REGEX_PATTERNS: list[tuple[re.Pattern[str], str]] = [
     # Numeric suffixes first: 3-polig -> 3-pole, 1-phasig -> 1-phase, 2-reihig -> 2-row, 4-fach -> 4-way, 3-feldrig -> 3-field
     (re.compile(r"(\d+)-polige?r?\b"), r"\1-pole"),
     (re.compile(r"(\d+)-phasige?r?\b"), r"\1-phase"),
@@ -1603,10 +1603,11 @@ _COMPILED_PATTERNS: list[tuple[re.Pattern[str], str]] = [
     (re.compile(r"(?<![\d.,\-])\b([1-4])W\b"), r"\1CO"),
 ]
 
+_LITERAL_PATTERNS: list[tuple[str, re.Pattern[str], str]] = []
 for de, en in DESC_REPLACEMENTS:
     # Word-boundary-aware match (preserving identifiers like 3RT2, 5SY, etc.)
     pat = re.compile(r"(?<![A-Za-zÄÖÜäöüß0-9])" + re.escape(de) + r"(?![A-Za-zÄÖÜäöüß0-9])")
-    _COMPILED_PATTERNS.append((pat, en))
+    _LITERAL_PATTERNS.append((de, pat, en))
 
 _EXTRA_JSON = Path(__file__).resolve().parent / "i18n_en_extra.json"
 _EXTRA_MAP: dict[str, str] = {}
@@ -1614,6 +1615,7 @@ if _EXTRA_JSON.exists():
     _EXTRA_MAP = json.loads(_EXTRA_JSON.read_text(encoding="utf-8"))
 
 _TOKEN_RE = re.compile(r"(?<![A-Za-zÄÖÜäöüß0-9])[A-Za-zÄÖÜäöüß]{3,}(?![A-Za-zÄÖÜäöüß0-9])")
+_TEXT_CACHE: dict[str, str] = {}
 
 
 def _replace_extra_token(match: re.Match[str]) -> str:
@@ -1631,9 +1633,16 @@ def translate_function(func: str) -> str:
 def translate_text(text: str) -> str:
     if not text:
         return ""
+    cached = _TEXT_CACHE.get(text)
+    if cached is not None:
+        return cached
     res = text
-    for pat, repl in _COMPILED_PATTERNS:
+    for pat, repl in _REGEX_PATTERNS:
         res = pat.sub(repl, res)
+    for de, pat, repl in _LITERAL_PATTERNS:
+        if de in res:
+            res = pat.sub(repl, res)
     if _EXTRA_MAP:
         res = _TOKEN_RE.sub(_replace_extra_token, res)
+    _TEXT_CACHE[text] = res
     return res

@@ -216,9 +216,46 @@ def git_short_commit() -> str:
         return ""
 
 
-def git_latest_timestamp(paths: list[Path], fallback: str) -> str:
+def load_git_file_timestamps() -> dict[str, str]:
+    """Load latest commit UTC timestamp for every file under data-german/ in a single git call."""
+    timestamps: dict[str, str] = {}
+    try:
+        out = subprocess.check_output(
+            ["git", "log", "--format=__COMMIT__%cI", "--name-only", "--", "data-german"],
+            cwd=REPO_ROOT,
+            stderr=subprocess.DEVNULL,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+        current_ts = ""
+        for line in out.splitlines():
+            if line.startswith("__COMMIT__"):
+                raw = line[len("__COMMIT__"):].strip()
+                if raw:
+                    dt = datetime.fromisoformat(raw)
+                    current_ts = dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                else:
+                    current_ts = ""
+            elif line and current_ts and line not in timestamps:
+                timestamps[line] = current_ts
+    except Exception:
+        pass
+    return timestamps
+
+
+def git_latest_timestamp(paths: list[Path], fallback: str, file_timestamps: dict[str, str] | None = None) -> str:
     if not paths:
         return fallback
+    if file_timestamps is not None:
+        best = ""
+        for p in paths:
+            rel = str(p.relative_to(REPO_ROOT)).replace("\\", "/")
+            ts = file_timestamps.get(rel, "")
+            if ts > best:
+                best = ts
+        if best:
+            return best
     try:
         rel_paths = [str(p.relative_to(REPO_ROOT)).replace("\\", "/") for p in paths]
         out = subprocess.check_output(
@@ -339,6 +376,7 @@ def main() -> int:
         print(f"WARNING: no French translation for {value!r}, English kept", file=sys.stderr)
 
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    file_timestamps = load_git_file_timestamps()
     manufacturers_index: list[dict[str, object]] = []
     manufacturers_index_de: list[dict[str, object]] = []
     manufacturers_index_fr: list[dict[str, object]] = []
@@ -347,7 +385,7 @@ def main() -> int:
         mfr_csv = MFR_DIR / f"{mfr_id}.csv"
         write_csv(mfr_csv, rows, HEADER_LINES_EN)
         sha256 = hashlib.sha256(mfr_csv.read_bytes()).hexdigest()
-        updated = git_latest_timestamp(mfr_source_files[mfr_id], now_utc)
+        updated = git_latest_timestamp(mfr_source_files[mfr_id], now_utc, file_timestamps)
         manufacturers_index.append(
             {
                 "id": mfr_id,
