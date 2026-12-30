@@ -1,11 +1,11 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
 Socomec 21PV8154 SIRCO MC PV 40A Rückmontage 1000VDC 4+4P 3MPPT;SOCOMEC.21PV8154;Socomec;21PV8154;;Socomec;1;stk;Lasttrennschalter;;;21PV8154;Schutzeinrichtungen;1000 V DC;40 A;;;52;78;67,5;;;;3596032776930;;
 Socomec 22003004 SIRCO M1 3x40A Grundgerät Frontantrieb;SOCOMEC.22003004;Socomec;22003004;;Socomec;1;stk;Lasttrennschalter;;;22003004;Schutzeinrichtungen;400 V AC;40 A;;;45;68;64;;;;3596031825424;;
-Socomec 22003009 SIRCO M2 CD 3X100A;SOCOMEC.22003009;Socomec;22003009;;Socomec;1;stk;Lasttrennschalter;;;22003009;Schutzeinrichtungen;400 V AC;100 A;;;;;;;;;3596032796556;;
-Socomec 22304004 Lastumschalter Sirco M1 4x40A;SOCOMEC.22304004;Socomec;22304004;;Socomec;1;stk;Lastumschalter;;;22304004;Schutzeinrichtungen;400 V AC;40 A;;;;;;;;;3596031962983;;
-Socomec 22304006 Lastumschalter Sirco M2 4x63A;SOCOMEC.22304006;Socomec;22304006;;Socomec;1;stk;Lastumschalter;;;22304006;Schutzeinrichtungen;400 V AC;63 A;;;;;;;;;3596031963096;;
-Socomec 22304008 Lastumschalter Sirco M2 4x80A;SOCOMEC.22304008;Socomec;22304008;;Socomec;1;stk;Lastumschalter;;;22304008;Schutzeinrichtungen;400 V AC;80 A;;;;;;;;;3596031983377;;
+Socomec 22003009 SIRCO M2 CD 3X100A;SOCOMEC.22003009;Socomec;22003009;;Socomec;1;stk;Lasttrennschalter;;;22003009;Schutzeinrichtungen;400 V AC;100 A;;;70;76;64;;;;3596032796556;;
+Socomec 22304004 Lastumschalter Sirco M1 4x40A;SOCOMEC.22304004;Socomec;22304004;;Socomec;1;stk;Lastumschalter;;;22304004;Schutzeinrichtungen;400 V AC;40 A;;;97.5;68;89;;;;3596031962983;;
+Socomec 22304006 Lastumschalter Sirco M2 4x63A;SOCOMEC.22304006;Socomec;22304006;;Socomec;1;stk;Lastumschalter;;;22304006;Schutzeinrichtungen;400 V AC;63 A;;;105;76;89;;;;3596031963096;;
+Socomec 22304008 Lastumschalter Sirco M2 4x80A;SOCOMEC.22304008;Socomec;22304008;;Socomec;1;stk;Lastumschalter;;;22304008;Schutzeinrichtungen;400 V AC;80 A;;;105;76;89;;;;3596031983377;;
 Socomec 26003026 SIRCO 3x250A Grundgerät Frontantrieb;SOCOMEC.26003026;Socomec;26003026;;Socomec;1;stk;Lasttrennschalter;;;26003026;Schutzeinrichtungen;400 V AC;250 A;;;;;;;;;3596031118410;;
 Socomec 26004017 SIRCO 4x160A Grundgerät Frontantrieb;SOCOMEC.26004017;Socomec;26004017;;Socomec;1;stk;Lasttrennschalter;;;26004017;Schutzeinrichtungen;400 V AC;160 A;;;;;;;;;3596031118700;;
 Socomec 26016025 SIRCO 6x250A Grundgerät Frontantrieb;SOCOMEC.26016025;Socomec;26016025;;Socomec;1;stk;Lasttrennschalter;;;26016025;Schutzeinrichtungen;400 V AC;250 A;;;;;;;;;3596031119424;;

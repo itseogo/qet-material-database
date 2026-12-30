@@ -751,9 +751,9 @@ Weidmüller WDTR 2.5/WE – Separate- and Measuring separation-Serial terminal, 
 Weidmüller THM SE-M 25 BL – device marker, width: 25 mm, Aufgedr;WM.2885660000;Weidmüller;2885660000;;;1;pce;Borne sur rail / Borne de raccordement;;;THM SE-M 25 BL;Bornes;;;;;25;;;;;;4064675854265;;
 Weidmüller THM SE-W 50 GE – device marker, width: 50 mm, Aufgedr;WM.2885640000;Weidmüller;2885640000;;;1;pce;Borne sur rail / Borne de raccordement;;;THM SE-W 50 GE;Bornes;;;;;50;;;;;;4064675854241;;
 Weidmüller THM SE-W 100 GE – device marker, width: 100 mm, Aufged;WM.2885650000;Weidmüller;2885650000;;;1;pce;Borne sur rail / Borne de raccordement;;;THM SE-W 100 GE;Bornes;;;;;100;;;;;;4064675854258;;
-Weidmüller LSF-SMT 3.50/05/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1825670000;Weidmüller;1825670000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/05/180;Bornes;160 V;17.5 A;;;;;;;;;4032248328260;;
-Weidmüller LSF-SMT 3.50/03/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1825650000;Weidmüller;1825650000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/03/180;Bornes;160 V;17.5 A;;;;;;;;;4032248328246;;
-Weidmüller LSF-SMT 3.50/02/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1825640000;Weidmüller;1825640000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/02/180;Bornes;160 V;17.5 A;;;;;;;;;4032248328239;;
+Weidmüller LSF-SMT 3.50/05/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1825670000;Weidmüller;1825670000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/05/180;Bornes;160 V;17.5 A;;;18.2;17.5;7.8;;;;4032248328260;;
+Weidmüller LSF-SMT 3.50/03/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1825650000;Weidmüller;1825650000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/03/180;Bornes;160 V;17.5 A;;;11.2;17.5;7.8;;;;4032248328246;;
+Weidmüller LSF-SMT 3.50/02/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1825640000;Weidmüller;1825640000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/02/180;Bornes;160 V;17.5 A;;;7.7;17.5;7.8;;;;4032248328239;;
 Weidmüller ESO 5 DIN A4 GE – Terminal marking, yellow, Aufgedruckte Ze;WM.1631350000;Weidmüller;1631350000;;;1;pce;Borne sur rail / Borne de raccordement;;;ESO 5 DIN A4 GE;Bornes;;;;;;;;;;;4008190206208;;
 Weidmüller KLBUE CO 5 – Shield connection terminal, 35 mm2, Raster in;WM.1755081001;Weidmüller;1755081001;;;1;pce;Borne sur rail / Borne de raccordement;;;KLBUE CO 5;Bornes;;;;;;;;;;;4032248064472;;
 Weidmüller ZTR 2.5/3AN – Separate- and Measuring separation-Serial terminal, Zugfe;WM.8731720000;Weidmüller;8731720000;;;1;pce;Borne sur rail / Borne de raccordement;;;ZTR 2.5/3AN;Bornes;;;;;;;;;;;4032248404902;;
@@ -1214,7 +1214,7 @@ Weidmüller A2T 2.5 VL DL BL – Mehrstock-Serial terminal, PUSH IN, blue, 2;WM.
 Weidmüller ZQV 4N/2 WT – Querverbinder (terminals), gesteckt, white,;WM.2831800000;Weidmüller;2831800000;;;1;pce;Borne sur rail / Borne de raccordement;;;ZQV 4N/2 WT;Bornes;;;;;9.9;2.8;27.95;;;;4064675417033;;
 Weidmüller AL2C 4 PE – Schutzleiter-Serial terminal, PUSH IN, green;WM.2847740000;Weidmüller;2847740000;;;1;pce;Borne sur rail / Borne de raccordement;;;AL2C 4 PE;Bornes;;;;;6.1;60;39.5;;;;4064675457282;;
 Weidmüller ZQV 4N/8 BK – Querverbinder (terminals), gesteckt, schwa;WM.2810930000;Weidmüller;2810930000;;;1;pce;Borne sur rail / Borne de raccordement;;;ZQV 4N/8 BK;Bornes;;;;;46.5;2.8;27.95;;;;4064675283645;;
-Weidmüller AEP 4C 6 – End plate for terminals, dark beige;WM.2876180000;Weidmüller;2876180000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 4C 6;Bornes;;;;;;;;;;;4064675663072;;
+Weidmüller AEP 4C 6 – End plate for terminals, dark beige;WM.2876180000;Weidmüller;2876180000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 4C 6;Bornes;;;;;2.0;100.3;38.0;;;;4064675663072;;
 Weidmüller AEB 35 SCL/1 V0 BK – End angle, black, TS 35, V-0, Wemid, B;WM.2661300000;Weidmüller;2661300000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEB 35 SCL/1 V0 BK;Bornes;;;;;;;;;;;4050118702187;;
 Weidmüller AL4C 4 PE – Schutzleiter-Serial terminal, PUSH IN, green;WM.2847770000;Weidmüller;2847770000;;;1;pce;Borne sur rail / Borne de raccordement;;;AL4C 4 PE;Bornes;;;;;6.1;83;52.5;;;;4064675457312;;
 Weidmüller APG 6/8 – Plug (terminals), PUSH IN, 6 mm2, 41 A,;WM.2882730000;Weidmüller;2882730000;;;1;pce;Borne sur rail / Borne de raccordement;;;APG 6/8;Bornes;;41 A;;;64.8;24;51;;;;4064675758259;;
@@ -1255,7 +1255,7 @@ Weidmüller AITB 2.5 BB NDT-L-PE – Installations-Floor clamp, PUSH IN, dun;WM.
 Weidmüller AL2C 4 RD – Durchgangs-Serial terminal, PUSH IN, red, 4;WM.2871890000;Weidmüller;2871890000;;;1;pce;Borne sur rail / Borne de raccordement;;;AL2C 4 RD;Bornes;;;;;6.1;60;39.5;;;;4064675640011;;
 Weidmüller S2C 2.5 PE DL – Schutzleiter-Serial terminal, SNAP IN, green;WM.2863020000;Weidmüller;2863020000;;;1;pce;Borne sur rail / Borne de raccordement;;;S2C 2.5 PE DL;Bornes;;;;;;;;;;;4064675594079;;
 Weidmüller S4C 2.5 PE DL – Schutzleiter-Serial terminal, SNAP IN, green;WM.2863040000;Weidmüller;2863040000;;;1;pce;Borne sur rail / Borne de raccordement;;;S4C 2.5 PE DL;Bornes;;;;;;;;;;;4064675594093;;
-Weidmüller AEP 4C 6 OR – End plate for terminals, orange, Heh;WM.2876200000;Weidmüller;2876200000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 4C 6 OR;Bornes;;;;;;;;;;;4064675663096;;
+Weidmüller AEP 4C 6 OR – End plate for terminals, orange, Heh;WM.2876200000;Weidmüller;2876200000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 4C 6 OR;Bornes;;;;;2.0;100.3;38.0;;;;4064675663096;;
 Weidmüller AL2C 4 OR – Durchgangs-Serial terminal, PUSH IN, orange;WM.2871900000;Weidmüller;2871900000;;;1;pce;Borne sur rail / Borne de raccordement;;;AL2C 4 OR;Bornes;;;;;6.1;60;39.5;;;;4064675640028;;
 Weidmüller A2T 2.5 BK – Mehrstock-Serial terminal, PUSH IN, black;WM.2744270000;Weidmüller;2744270000;;;1;pce;Borne sur rail / Borne de raccordement;;;A2T 2.5 BK;Bornes;;;;;5,1;90;50,5;;;;4064675270256;;
 Weidmüller BB-CV AITB 3X10 BL – cover hood (terminals), Wemid;WM.2918930000;Weidmüller;2918930000;;;1;pce;Borne sur rail / Borne de raccordement;;;BB-CV AITB 3X10 BL;Bornes;;;;;;;;;;;4099986575516;;
@@ -1625,7 +1625,7 @@ Weidmüller A2C 2.5 GN – Durchgangs-Serial terminal, PUSH IN, green,;WM.152195
 Weidmüller A4C 4 RD – Durchgangs-Serial terminal, PUSH IN, red, 4;WM.2051530000;Weidmüller;2051530000;;;1;pce;Borne sur rail / Borne de raccordement;;;A4C 4 RD;Bornes;;;;;6,1;87,5;39,5;;;;4050118411706;;
 Weidmüller AEP DT 2.5 3C – End plate for terminals, dark beige;WM.1989970000;Weidmüller;1989970000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP DT 2.5 3C;Bornes;;;;;;;;;;;4050118374513;;
 Weidmüller ZQV 4N/50 BL – Querverbinder (terminals), gesteckt, blue,;WM.1528240000;Weidmüller;1528240000;;;1;pce;Borne sur rail / Borne de raccordement;;;ZQV 4N/50 BL;Bornes;;;;;302.7;2.8;27.95;;;;4050118333121;;
-Weidmüller AEP 3C 1.5 OR – End plate for terminals, orange, Heh;WM.2052390000;Weidmüller;2052390000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 3C 1.5 OR;Bornes;;;;;;;;;;;4050118411874;;
+Weidmüller AEP 3C 1.5 OR – End plate for terminals, orange, Heh;WM.2052390000;Weidmüller;2052390000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 3C 1.5 OR;Bornes;;;;;2.1;59.61;26.3;;;;4050118411874;;
 Weidmüller A2C 4 WT – Durchgangs-Serial terminal, PUSH IN, white,;WM.2051290000;Weidmüller;2051290000;;;1;pce;Borne sur rail / Borne de raccordement;;;A2C 4 WT;Bornes;;;;;6.1;60;39.5;;;;4050118411522;;
 Weidmüller AEP 3C 4 OR – End plate for terminals, orange, Heh;WM.2051890000;Weidmüller;2051890000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 3C 4 OR;Bornes;;;;;;;;;;;4050118411799;;
 Weidmüller ZQV 4N/6 – Querverbinder (terminals), gesteckt, orang;WM.1527990000;Weidmüller;1527990000;;;1;pce;Borne sur rail / Borne de raccordement;;;ZQV 4N/6;Bornes;;;;;34.3;2.8;27.95;;;;4050118332919;;
@@ -1685,12 +1685,12 @@ Weidmüller APG 2.5 L – Plug (terminals), PUSH IN, 2.5 mm2, 24;WM.1513830000;W
 Weidmüller AEP IO23 – End plate for terminals, dark beige;WM.1993600000;Weidmüller;1993600000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP IO23;Bornes;;;;;;;;;;;4050118378719;;
 Weidmüller ZQV 1.5N/20 BL – Querverbinder (terminals), gesteckt, blue,;WM.1985700000;Weidmüller;1985700000;;;1;pce;Borne sur rail / Borne de raccordement;;;ZQV 1.5N/20 BL;Bornes;;;;;;;;;;;4050118370331;;
 Weidmüller ADT 2.5 2C BL – Separate- and Measuring separation-Serial terminal, PUSH;WM.1989810000;Weidmüller;1989810000;;;1;pce;Borne sur rail / Borne de raccordement;;;ADT 2.5 2C BL;Bornes;;;;;5.1;77.5;38.4;;;;4050118374353;;
-Weidmüller AEP 3C 1.5 BL – End plate for terminals, blue, height:;WM.1552630000;Weidmüller;1552630000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 3C 1.5 BL;Bornes;;;;;;;;;;;4050118359800;;
+Weidmüller AEP 3C 1.5 BL – End plate for terminals, blue, height:;WM.1552630000;Weidmüller;1552630000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 3C 1.5 BL;Bornes;;;;;2.1;59.61;26.3;;;;4050118359800;;
 Weidmüller A4C 2.5 BK – Durchgangs-Serial terminal, PUSH IN, schwar;WM.1521820000;Weidmüller;1521820000;;;1;pce;Borne sur rail / Borne de raccordement;;;A4C 2.5 BK;Bornes;;;;;5,1;77,5;36,5;;;;4050118328257;;
 Weidmüller AEP 2C 1.5 OR – End plate for terminals, orange, Heh;WM.2052350000;Weidmüller;2052350000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 2C 1.5 OR;Bornes;;;;;;;;;;;4050118411980;;
 Weidmüller A2T 2.5 VL BL – Mehrstock-Serial terminal, PUSH IN, blue, 2;WM.1547660000;Weidmüller;1547660000;;;1;pce;Borne sur rail / Borne de raccordement;;;A2T 2.5 VL BL;Bornes;;;;;5.1;90;50.5;;;;4050118462883;;
 Weidmüller ZQV 1.5N/5 – Querverbinder (terminals), gesteckt, orang;WM.1985500000;Weidmüller;1985500000;;;1;pce;Borne sur rail / Borne de raccordement;;;ZQV 1.5N/5;Bornes;;;;;;;;;;;4050118369991;;
-Weidmüller AEP 3C 1.5 – End plate for terminals, dark beige;WM.1552620000;Weidmüller;1552620000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 3C 1.5;Bornes;;;;;;;;;;;4050118359824;;
+Weidmüller AEP 3C 1.5 – End plate for terminals, dark beige;WM.1552620000;Weidmüller;1552620000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 3C 1.5;Bornes;;;;;2.1;59.61;26.3;;;;4050118359824;;
 Weidmüller A4C 4 LTGY – Durchgangs-Serial terminal, PUSH IN, lichtg;WM.2051670000;Weidmüller;2051670000;;;1;pce;Borne sur rail / Borne de raccordement;;;A4C 4 LTGY;Bornes;;;;;6.1;87.5;39.5;;;;4050118411676;;
 Weidmüller ZQV 2.5N/50 – Querverbinder (terminals), gesteckt, orang;WM.1527730000;Weidmüller;1527730000;;;1;pce;Borne sur rail / Borne de raccordement;;;ZQV 2.5N/50;Bornes;;;;;252.7;2.8;24.7;;;;4050118411362;;
 Weidmüller A3C 6 OR – Durchgangs-Serial terminal, PUSH IN, orange;WM.1991840000;Weidmüller;1991840000;;;1;pce;Borne sur rail / Borne de raccordement;;;A3C 6 OR;Bornes;;;;;8,1;84,5;45,5;;;;4050118376463;;
@@ -3881,7 +3881,7 @@ Weidmüller ALDT 2.5 3C – Separate- and Measuring separation-Serial terminal, 
 Weidmüller ALEP DT 2.5 3C BL – End plate for terminals, blue, height:;WM.2898860000;Weidmüller;2898860000;;;1;pce;Borne sur rail / Borne de raccordement;;;ALEP DT 2.5 3C BL;Bornes;;;;;;;;;;;4064675904465;;
 Weidmüller ALDT 4 2C – Separate- and Measuring separation-Serial terminal, PUSH;WM.2898740000;Weidmüller;2898740000;;;1;pce;Borne sur rail / Borne de raccordement;;;ALDT 4 2C;Bornes;;;;;;;;;;;4064675904342;;
 Weidmüller ALDT 4 2C W/O DTLV – Separate- and Measuring separation-Serial terminal, PUSH;WM.2898760000;Weidmüller;2898760000;;;1;pce;Borne sur rail / Borne de raccordement;;;ALDT 4 2C W/O DTLV;Bornes;;;;;;;;;;;4064675904366;;
-Weidmüller AEP 4C 6 BL – End plate for terminals, blue, height:;WM.2876190000;Weidmüller;2876190000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 4C 6 BL;Bornes;;;;;;;;;;;4064675663089;;
+Weidmüller AEP 4C 6 BL – End plate for terminals, blue, height:;WM.2876190000;Weidmüller;2876190000;;;1;pce;Borne sur rail / Borne de raccordement;;;AEP 4C 6 BL;Bornes;;;;;2.0;100.3;38.0;;;;4064675663089;;
 Weidmüller ALEP DT 2.5 2C – End plate for terminals, dark beige;WM.2898830000;Weidmüller;2898830000;;;1;pce;Borne sur rail / Borne de raccordement;;;ALEP DT 2.5 2C;Bornes;;;;;;;;;;;4064675904434;;
 Weidmüller ALFS 4 2C 60-150V BK – Sicherungs-Serial terminal, PUSH IN, schwar;WM.2898810000;Weidmüller;2898810000;;;1;pce;Borne sur rail / Borne de raccordement;;;ALFS 4 2C 60-150V BK;Bornes;150V;;;;;;;;;;4064675904410;;
 Weidmüller ALDT 2.5 4C – Separate- and Measuring separation-Serial terminal, PUSH;WM.2898720000;Weidmüller;2898720000;;;1;pce;Borne sur rail / Borne de raccordement;;;ALDT 2.5 4C;Bornes;;;;;;;;;;;4064675904328;;
@@ -5210,7 +5210,7 @@ Weidmüller DEK 5/8 PLUS MC NE W – Terminal marking, white, Raster in mm: 8;WM
 Weidmüller KLBUE 4-13.5 FM4 – Shield connection terminal, 10 mm2, Kabeldurc;WM.1252520000;Weidmüller;1252520000;;;1;pce;Borne sur rail / Borne de raccordement;;;KLBUE 4-13.5 FM4;Bornes;;;;;;;;;;;4032248112548;;
 Weidmüller KLBUE 3-8 FM4 – Shield connection terminal, 8 mm2, Kabeldurch;WM.1252530000;Weidmüller;1252530000;;;1;pce;Borne sur rail / Borne de raccordement;;;KLBUE 3-8 FM4;Bornes;;;;;;;;;;;4032248112531;;
 Weidmüller PM 5.08/02/90 3.5SN – PCB terminal, 250 V, 24 A, Raster;WM.1760490000;Weidmüller;1760490000;;;1;pce;Borne sur rail / Borne de raccordement;;;PM 5.08/02/90 3.5SN;Bornes;250 V;24 A;;;;;;;;;4032248032464;;
-Weidmüller LSF-SMT 3.50/15/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1870370000;Weidmüller;1870370000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/15/180;Bornes;160 V;17.5 A;;;;;;;;;4032248447534;;
+Weidmüller LSF-SMT 3.50/15/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1870370000;Weidmüller;1870370000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/15/180;Bornes;160 V;17.5 A;;;53.2;17.5;7.8;;;;4032248447534;;
 Weidmüller CLI C 1-3 BL/WS 6 MP – Kabelmarkierungssystem, blue, Ladder outside;WM.0252611521;Weidmüller;0252611521;;;1;pce;Borne sur rail / Borne de raccordement;;;CLI C 1-3 BL/WS 6 MP;Bornes;;;;;;;;;;;4032248005369;;
 Weidmüller WDK 10 – Mehrstock-Serial terminal, screw terminal;WM.1186740000;Weidmüller;1186740000;;;1;pce;Borne sur rail / Borne de raccordement;;;WDK 10;Bornes;;;;;9,9;85;69;;;;4050118024616;;
 Weidmüller WDK 10 BL – Mehrstock-Serial terminal, screw terminal;WM.1186750000;Weidmüller;1186750000;;;1;pce;Borne sur rail / Borne de raccordement;;;WDK 10 BL;Bornes;;;;;9,9;85;69;;;;4050118024623;;
@@ -5317,7 +5317,7 @@ Weidmüller WDU 50N GE/SW – Durchgangs-Serial terminal, Schraubanschlus;WM.200
 Weidmüller WDU 50N IR – Durchgangs-Serial terminal, Schraubanschlus;WM.1186630000;Weidmüller;1186630000;;;1;pce;Borne sur rail / Borne de raccordement;;;WDU 50N IR;Bornes;;;;;18.5;70;69.6;;;;4050118031492;;
 Weidmüller KRN-M6/-25 – Rohrkabelschuh for CU-Leiter, Euro-Series;WM.1496490000;Weidmüller;1496490000;;;1;pce;Borne sur rail / Borne de raccordement;;;KRN-M6/-25;Bornes;;;;;;;;;;;4050118305784;;
 Weidmüller KRN-M8/-50 – Rohrkabelschuh for CU-Leiter, Euro-Series;WM.1496600000;Weidmüller;1496600000;;;1;pce;Borne sur rail / Borne de raccordement;;;KRN-M8/-50;Bornes;;;;;;;;;;;4050118306149;;
-Weidmüller LSF-SMT 3.50/04/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1870660000;Weidmüller;1870660000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/04/180;Bornes;160 V;17.5 A;;;;;;;;;4032248448043;;
+Weidmüller LSF-SMT 3.50/04/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1870660000;Weidmüller;1870660000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/04/180;Bornes;160 V;17.5 A;;;14.7;17.5;7.8;;;;4032248448043;;
 Weidmüller A2C 50/70 PE – Schutzleiter-Serial terminal, PUSH IN, green;WM.2663280000;Weidmüller;2663280000;;;1;pce;Borne sur rail / Borne de raccordement;;;A2C 50/70 PE;Bornes;;;;;20;101.5;80.5;;;;4050118831283;;
 Weidmüller AAC 50-185 2X10 – Additional connection (terminals), 10 mm2, Anzah;WM.2663420000;Weidmüller;2663420000;;;1;pce;Borne sur rail / Borne de raccordement;;;AAC 50-185 2X10;Bornes;;;;;;;;;;;4064675027966;;
 Weidmüller A2C 50/70 – Durchgangs-Serial terminal, PUSH IN, dunkel;WM.2663250000;Weidmüller;2663250000;;;1;pce;Borne sur rail / Borne de raccordement;;;A2C 50/70;Bornes;;;;;20;101.5;80.5;;;;4050118814972;;
@@ -5709,7 +5709,7 @@ Weidmüller ATTB 6 LTGY – Transducer disconnect terminal, PUSH IN, 30, 2;WM.27
 Weidmüller A2C 50/70 FE DL – Durchgangs-Serial terminal, PUSH IN, schwar;WM.2742100000;Weidmüller;2742100000;;;1;pce;Borne sur rail / Borne de raccordement;;;A2C 50/70 FE DL;Bornes;;;;;20;101.5;80.5;;;;4064675002390;;
 Weidmüller A2C 35 DL BL – Durchgangs-Serial terminal, PUSH IN, blue,;WM.2755890000;Weidmüller;2755890000;;;1;pce;Borne sur rail / Borne de raccordement;;;A2C 35 DL BL;Bornes;;;;;16;101;71.5;;;;4064675005032;;
 Weidmüller CC 85/27 K MC NE WS – device marker, width: 85 mm, Aufgedr;WM.1526100000;Weidmüller;1526100000;;;1;pce;Borne sur rail / Borne de raccordement;;;CC 85/27 K MC NE WS;Bornes;;;;;85;;;;;;4050118332148;;
-Weidmüller LSF-SMT 3.50/16/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1870510000;Weidmüller;1870510000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/16/180;Bornes;160 V;17.5 A;;;;;;;;;4032248447879;;
+Weidmüller LSF-SMT 3.50/16/180 – PCB terminal, 160 V, 17.5 A, Rast;WM.1870510000;Weidmüller;1870510000;;;1;pce;Borne sur rail / Borne de raccordement;;;LSF-SMT 3.50/16/180;Bornes;160 V;17.5 A;;;56.7;17.5;7.8;;;;4032248447879;;
 Weidmüller CC 15/49 K MC NE GE – device marker, width: 49 mm, Aufgedr;WM.1131970000;Weidmüller;1131970000;;;1;pce;Borne sur rail / Borne de raccordement;;;CC 15/49 K MC NE GE;Bornes;;;;;49;;;;;;4032248912124;;
 Weidmüller HSS 3.2-9.5 EL Y30M – Kabelmarkierungssystem, yellow, Ladder outside;WM.1505800000;Weidmüller;1505800000;;;1;pce;Borne sur rail / Borne de raccordement;;;HSS 3.2-9.5 EL Y30M;Bornes;;;;;;;;;;;4050118314304;;
 Weidmüller WDU 35N GE/SW – Durchgangs-Serial terminal, Schraubanschlus;WM.2000090000;Weidmüller;2000090000;;;1;pce;Borne sur rail / Borne de raccordement;;;WDU 35N GE/SW;Bornes;;;;;16;66;50.5;;;;4050118455311;;
@@ -9509,8 +9509,8 @@ Weidmüller HDC 16B TOBU 1M25G – enclosure Industriesteckverbinder, Kabelei;WM
 Weidmüller HDC 16B SBU 2M25G – enclosure Industriesteckverbinder, Sockelg;WM.1788240000;Weidmüller;1788240000;;;1;pce;Connecteur;;;HDC 16B SBU 2M25G;Connecteurs;;;;;56.5;64;93.3;;;;4032248205776;;
 Weidmüller HDC 07A TWLU 1M20G – enclosure Industriesteckverbinder, Kabelei;WM.1788510000;Weidmüller;1788510000;;;1;pce;Connecteur;;;HDC 07A TWLU 1M20G;Connecteurs;;07A;;;;;;;;;4032248206049;;
 Weidmüller HDC 07A TOLU 1M20G – enclosure Industriesteckverbinder, Kabelei;WM.1788520000;Weidmüller;1788520000;;;1;pce;Connecteur;;;HDC 07A TOLU 1M20G;Connecteurs;;07A;;;;;;;;;4032248206056;;
-Weidmüller HDC 10A TOLU 1M25G – enclosure Industriesteckverbinder, Kabelei;WM.1788610000;Weidmüller;1788610000;;;1;pce;Connecteur;;;HDC 10A TOLU 1M25G;Connecteurs;;10A;;;;;;;;;4032248206155;;
-Weidmüller HDC 10A TOLU 1M20G – enclosure Industriesteckverbinder, Kabelei;WM.1788620000;Weidmüller;1788620000;;;1;pce;Connecteur;;;HDC 10A TOLU 1M20G;Connecteurs;;10A;;;;;;;;;4032248206162;;
+Weidmüller HDC 10A TOLU 1M25G – enclosure Industriesteckverbinder, Kabelei;WM.1788610000;Weidmüller;1788610000;;;1;pce;Connecteur;;;HDC 10A TOLU 1M25G;Connecteurs;;10A;;;29.5;54.0;63.0;;;;4032248206155;;
+Weidmüller HDC 10A TOLU 1M20G – enclosure Industriesteckverbinder, Kabelei;WM.1788620000;Weidmüller;1788620000;;;1;pce;Connecteur;;;HDC 10A TOLU 1M20G;Connecteurs;;10A;;;29.5;54.0;63.0;;;;4032248206162;;
 Weidmüller HDC 10A SLU 2M25G – enclosure Industriesteckverbinder, Sockelg;WM.1788630000;Weidmüller;1788630000;;;1;pce;Connecteur;;;HDC 10A SLU 2M25G;Connecteurs;;10A;;;;;;;;;4032248206179;;
 Weidmüller HDC 10A SLU 2M20G – enclosure Industriesteckverbinder, Sockelg;WM.1788640000;Weidmüller;1788640000;;;1;pce;Connecteur;;;HDC 10A SLU 2M20G;Connecteurs;;10A;;;;;;;;;4032248206186;;
 Weidmüller HDC 10A SDLU 2M20G – enclosure Industriesteckverbinder, Sockelg;WM.1788660000;Weidmüller;1788660000;;;1;pce;Connecteur;;;HDC 10A SDLU 2M20G;Connecteurs;;10A;;;;;;;;;4032248206209;;
@@ -11608,7 +11608,7 @@ Weidmüller Crimpkontakte-Set CRIMP-SET KONTAKTE;WM.9202640000;Weidmüller;92026
 Weidmüller Industriesteckverbinder HDC-KIT-HA 04.401 M;WM.1802430000;Weidmüller;1802430000;;;1;pce;Connecteur;;;Industriesteckverbinder HDC-KIT-HA 04.401 M;Connecteurs;;;;;;;;;;;4032248256884;;
 Weidmüller Rundsteckverbinder SAISWP-M-4D-4/8-M12;WM.2681690000;Weidmüller;2681690000;;;1;pce;Connecteur;;;Rundsteckverbinder SAISWP-M-4D-4/8-M12;Connecteurs;;;;;;;;;;;4050118759860;;
 Weidmüller Valve line SAIB-VSA-3P/250/11-OB;WM.1873090000;Weidmüller;1873090000;;;1;pce;Connecteur;;;Ventilleitung SAIB-VSA-3P/250/11-OB;Connecteurs;;;;;;;;;;;4032248495368;;
-Weidmüller Connector housing HDC 10A TOLU 1PG16G;WM.1663930000;Weidmüller;1663930000;;;1;pce;Connecteur;;;Steckergehäuse HDC 10A TOLU 1PG16G;Connecteurs;;10A;;;;;;;;;4008190420628;;
+Weidmüller Connector housing HDC 10A TOLU 1PG16G;WM.1663930000;Weidmüller;1663930000;;;1;pce;Connecteur;;;Steckergehäuse HDC 10A TOLU 1PG16G;Connecteurs;;10A;;;29.5;54.0;63.0;;;;4008190420628;;
 Weidmüller Rundsteckverbinder SAIS-5/9-ZF;WM.1044700000;Weidmüller;1044700000;;;1;pce;Connecteur;;;Rundsteckverbinder SAIS-5/9-ZF;Connecteurs;;;;;;;;;;;4032248777150;;
 Weidmüller Leiterplattensteckverbinder SCZ 3.81/06/180F SN OR BX Pin connector;WM.1970960000;Weidmüller;1970960000;;;1;pce;Connecteur;;;Leiterplattensteckverbinder SCZ 3.81/06/180F SN OR BX Stiftstecker;Connecteurs;;;;;;;;;;;4032248680672;;
 Weidmüller Crimp contact CB1,6E22-20 SN I2,5;WM.1425900000;Weidmüller;1425900000;;;1;pce;Connecteur;;;Crimpkontakt CB1,6E22-20 SN I2,5;Connecteurs;;;;;;;;;;;4008190054731;;

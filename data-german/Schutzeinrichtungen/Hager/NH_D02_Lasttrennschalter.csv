@@ -1,4 +1,4 @@
-Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
+﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
 Hager LT0050 NH-Sicherungslasttrennschalter NH000 3-polig 100A Hutschiene;HAG.LT0050;Hager;LT0050;;;1;stk;NH-Lasttrennschalter;;;LT0050;Schutzeinrichtungen;690V AC;100A;;;89;150;85;;;;3250614200595;;
 Hager LT050 NH-Sicherungslasttrennschalter NH00 3-polig 160A Hutschiene/Montageplatte;HAG.LT050;Hager;LT050;;;1;stk;NH-Lasttrennschalter;;;LT050;Schutzeinrichtungen;690V AC;160A;;;106;194;92;;;;3250614200502;;
@@ -12,4 +12,4 @@ Hager L71M D02 Sicherungslasttrennschalter REG 1-polig 63A Hutschiene;HAG.L71M;H
 Hager L73M D02 Sicherungslasttrennschalter REG 3-polig 63A Hutschiene;HAG.L73M;Hager;L73M;;;1;stk;D02-Lasttrennschalter;;;L73M;Schutzeinrichtungen;400V AC;63A;;;81;88;70;;;;3250610740583;;
 Hager LD043 D02 Neozed Sicherungssockel REG 1-polig 63A Hutschiene;HAG.LD043;Hager;LD043;;;1;stk;D02-Sicherungssockel;;;LD043;Schutzeinrichtungen;230V AC;63A;;;27;80;65;;;;3250614040030;;
 Hager LD046 D02 Neozed Sicherungssockel REG 3-polig 63A Hutschiene;HAG.LD046;Hager;LD046;;;1;stk;D02-Sicherungssockel;;;LD046;Schutzeinrichtungen;400V AC;63A;;;81;80;65;;;;3250614040047;;
-Hager LE1863 Neozed D02 Sicherungseinsatz gG 63A 400V AC;HAG.LE1863;Hager;LE1863;;;1;stk;D02-Sicherungseinsatz;;;LE1863;Schutzeinrichtungen;400V AC;63A;;;;;;;;;3250614124099;;
+Hager LE1863 Neozed D02 Sicherungseinsatz gG 63A 400V AC;HAG.LE1863;Hager;LE1863;;;1;stk;D02-Sicherungseinsatz;;;LE1863;Schutzeinrichtungen;400V AC;63A;;;15;36;15;;;;3250614124099;;
