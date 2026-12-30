@@ -88,8 +88,8 @@ ABB KC6-40E-2.4-51 – miniature auxiliary contactor, 17-32 V DC, 2,4 W;ABB.GJH1
 ABB B7-30-01-85 – miniature contactor, 5,5 kW, 380-415 V 40-450 Hz;ABB.GJL1311001R8015;ABB;GJL1311001R8015;;;1;pcs;Switching device / relay / contactor;;;B7-30-01-85;Relays, contactors;415 V;;;;52,5;57,5;46,7;;;;4013614155031;;5,5 kW
 ABB OZXB4K – Terminal cover transparenter Kunststof;ABB.1SCA022199R2850;ABB;1SCA022199R2850;;;1;pcs;Switching device / relay / contactor;;;OZXB4K;Relays, contactors;;;;;;;;;;;6417019140773;;
 ABB VB6SA-30-10-1.7-71 – reversing contactor, 24 V DC, 1,7 W;ABB.GJL1213911R7101;ABB;GJL1213911R7101;;;1;pcs;Switching device / relay / contactor;;;VB6SA-30-10-1.7-71;Relays, contactors;24 V DC;;;;;;;;;;4013614202421;;
-ABB RV5/440 – Varistor canceling element, 250-440 V 50/60 Hz /;ABB.1SBN050010R1003;ABB;1SBN050010R1003;;;1;pcs;Switching device / relay / contactor;;;RV5/440;Relays, contactors;440 V;;;;;;;;;;3471522121356;;
-ABB RC5-1/440 – Deletion element, 250-440 V 50/60 Hz, RC-Type,;ABB.1SBN050100R1003;ABB;1SBN050100R1003;;;1;pcs;Switching device / relay / contactor;;;RC5-1/440;Relays, contactors;440 V;;;;;;;;;;3471522121271;;
+ABB RV5/440 – Varistor canceling element, 250-440 V 50/60 Hz /;ABB.1SBN050010R1003;ABB;1SBN050010R1003;;;1;pcs;Switching device / relay / contactor;;;RV5/440;Relays, contactors;440 V;;;;30.25;10.5;32.4;;;;3471522121356;;
+ABB RC5-1/440 – Deletion element, 250-440 V 50/60 Hz, RC-Type,;ABB.1SBN050100R1003;ABB;1SBN050100R1003;;;1;pcs;Switching device / relay / contactor;;;RC5-1/440;Relays, contactors;440 V;;;;30.25;10.5;32.4;;;;3471522121271;;
 ABB RC5-2/50 – Deletion element, 24-50 V 50/60 Hz, RC-Type, fü;ABB.1SBN050200R1000;ABB;1SBN050200R1000;;;1;pcs;Switching device / relay / contactor;;;RC5-2/50;Relays, contactors;50 V;;;;;;;;;;3471522121288;;
 ABB RC5-2/133 – Deletion element, 50-133 V 50/60 Hz, RC-Type, f;ABB.1SBN050200R1001;ABB;1SBN050200R1001;;;1;pcs;Switching device / relay / contactor;;;RC5-2/133;Relays, contactors;133 V;;;;;;;;;;3471522121295;;
 ABB RC5-2/440 – Deletion element, 250-440 V 50/60 Hz, RC-Type,;ABB.1SBN050200R1003;ABB;1SBN050200R1003;;;1;pcs;Switching device / relay / contactor;;;RC5-2/440;Relays, contactors;440 V;;;;;;;;;;3471522121318;;
@@ -264,7 +264,7 @@ ABB KIT FC Cu XT4 10-250 – terminals for Copper cable 3 pcs Zubeh;ABB.1SDA0758
 ABB E203/80G – Circuit breaker 3P, 80 A, Schaltgriff grey;ABB.2CDE283001R1080;ABB;2CDE283001R1080;;;1;pcs;Switching device / relay / contactor;;;E203/80G;Relays, contactors;;80 A;;;;;;;;;4016779646093;;
 ABB CR-M024AC4LG – Steckbares Interface-relay 4We, A1-A2=2;ABB.1SVR405618R0100;ABB;1SVR405618R0100;;;1;pcs;Switching device / relay / contactor;;;CR-M024AC4LG;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614497957;;
 ABB TKC6-22Z-51 – miniature auxiliary contactor, 17-32 V DC;ABB.GJH1213061R5221;ABB;GJH1213061R5221;;;1;pcs;Switching device / relay / contactor;;;TKC6-22Z-51;Relays, contactors;32 V DC;;;;;;;;;;4013614224676;;
-ABB RV5/133 – Varistor canceling element, 50-133 V 50/60 Hz /;ABB.1SBN050010R1001;ABB;1SBN050010R1001;;;1;pcs;Switching device / relay / contactor;;;RV5/133;Relays, contactors;133 V;;;;;;;;;;3471522121332;;
+ABB RV5/133 – Varistor canceling element, 50-133 V 50/60 Hz /;ABB.1SBN050010R1001;ABB;1SBN050010R1001;;;1;pcs;Switching device / relay / contactor;;;RV5/133;Relays, contactors;133 V;;;;30.25;10.5;32.4;;;;3471522121332;;
 ABB CR-M4SS – Standard Relay socket for 2We or 4We C;ABB.1SVR405651R3000;ABB;1SVR405651R3000;;;1;pcs;Switching device / relay / contactor;;;CR-M4SS;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614528675;;
 ABB CR-M024DC4 – Steckbares Interface-relay 4We, A1-A2=2;ABB.1SVR405613R1000;ABB;1SVR405613R1000;;;1;pcs;Switching device / relay / contactor;;;CR-M024DC4;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614497711;;
 ABB CR-M230AC4LG – Steckbares Interface-relay 4We, A1-A2=2;ABB.1SVR405618R3100;ABB;1SVR405618R3100;;;1;pcs;Switching device / relay / contactor;;;CR-M230AC4LG;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614498015;;
@@ -703,7 +703,7 @@ ABB RT5/65 – Deletion element, 25-65 V DC, Transildiode, AS;ABB.1SBN050020R100
 ABB RT5/90 – Deletion element, 50-90 V DC, Transildiode, AS;ABB.1SBN050020R1002;ABB;1SBN050020R1002;;;1;pcs;Switching device / relay / contactor;;;RT5/90;Relays, contactors;90 V DC;;;;;;;;;;3471522121622;;
 ABB RT5/150 – Deletion element, 77-150 V DC, Transildiode, A;ABB.1SBN050020R1003;ABB;1SBN050020R1003;;;1;pcs;Switching device / relay / contactor;;;RT5/150;Relays, contactors;150 V DC;;;;;;;;;;3471522121639;;
 ABB RT5/264 – Deletion element, 150-264 V DC, Transildiode,;ABB.1SBN050020R1004;ABB;1SBN050020R1004;;;1;pcs;Switching device / relay / contactor;;;RT5/264;Relays, contactors;264 V DC;;;;;;;;;;3471522121646;;
-ABB RC5-1/133 – Deletion element, 50-133 V 50/60 Hz, RC-Type, f;ABB.1SBN050100R1001;ABB;1SBN050100R1001;;;1;pcs;Switching device / relay / contactor;;;RC5-1/133;Relays, contactors;133 V;;;;;;;;;;3471522121257;;
+ABB RC5-1/133 – Deletion element, 50-133 V 50/60 Hz, RC-Type, f;ABB.1SBN050100R1001;ABB;1SBN050100R1001;;;1;pcs;Switching device / relay / contactor;;;RC5-1/133;Relays, contactors;133 V;;;;30.25;10.5;32.4;;;;3471522121257;;
 ABB OZXB2L – Connection terminal for Al- and Cu-cable VPE;ABB.1SCA022158R7750;ABB;1SCA022158R7750;;;1;pcs;Switching device / relay / contactor;;;OZXB2L;Relays, contactors;;;;;;;;;;;6417019128979;;
 ABB OHG125J12 – Pistolengriff grey 125 mm Wellen- 12 mm;ABB.1SCA022381R1640;ABB;1SCA022381R1640;;;1;pcs;Switching device / relay / contactor;;;OHG125J12;Relays, contactors;;;;;;;;;;;6417019124308;;
 ABB OHB145J12E011 – Pistolengriff black 145 mm Wellen- 12;ABB.1SCA022399R8530;ABB;1SCA022399R8530;;;1;pcs;Switching device / relay / contactor;;;OHB145J12E011;Relays, contactors;;;;;;;;;;;6417019135779;;
@@ -1450,7 +1450,7 @@ ABB AF1650T-30-11 230-24 – contactor FRT 560 kW, 230-240 V 50/60 Hz, o;ABB.1SF
 ABB AF09ZB-30-10K-22 – contactor, 4 kW, 48-130 V 50/60 Hz / DC, Pu;ABB.1SBL136063R2210;ABB;1SBL136063R2210;;;1;pcs;Switching device / relay / contactor;;;AF09ZB-30-10K-22;Relays, contactors;130 V;;;;45;86;77;;;;3471523008656;;4 kW
 ABB AF146-30-22-14 – contactor, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL467001R1422;ABB;1SFL467001R1422;;;1;pcs;Switching device / relay / contactor;;;AF146-30-22-14;Relays, contactors;500 V;;;;90;150;126;;;;7320500478356;;75 kW
 ABB M4M 2X MODBUS PQ2+RT – Network analyzer for DIN rail PQ2+RTS;ABB.2CSG239115R4051;ABB;2CSG239115R4051;;;1;pcs;Switching device / relay / contactor;;;M4M 2X MODBUS PQ2+RT;Relays, contactors;;;;;;;;;;;8012542391159;;
-ABB RC5-1/50 – Deletion element, 24-50 V 50/60 Hz, RC-Type, fü;ABB.1SBN050100R1000;ABB;1SBN050100R1000;;;1;pcs;Switching device / relay / contactor;;;RC5-1/50;Relays, contactors;50 V;;;;;;;;;;3471522121240;;
+ABB RC5-1/50 – Deletion element, 24-50 V 50/60 Hz, RC-Type, fü;ABB.1SBN050100R1000;ABB;1SBN050100R1000;;;1;pcs;Switching device / relay / contactor;;;RC5-1/50;Relays, contactors;50 V;;;;30.25;10.5;32.4;;;;3471522121240;;
 ABB ASKI AZS-mini Loadop – ASKI AZS-mini Lastopt emob 30kW 3LS 1WR;ABB.1SDA127110R1;ABB;1SDA127110R1;;;1;pcs;Switching device / relay / contactor;;;ASKI AZS-mini Loadop;Relays, contactors;;;;;;;;;;;8056221286275;;30 kW
 ABB ASKI expansion mod. – expansion module for Lastkontrollsystem;ABB.1SDA127112R1;ABB;1SDA127112R1;;;1;pcs;Switching device / relay / contactor;;;ASKI expansion mod.;Relays, contactors;;;;;;;;;;;8056221286299;;
 ABB ASKI ALS-mini peak l – Intelligenter Load management-Controller;ABB.1SDA127032R1;ABB;1SDA127032R1;;;1;pcs;Switching device / relay / contactor;;;ASKI ALS-mini peak l;Relays, contactors;;;;;;;;;;;8056221285490;;
@@ -5167,7 +5167,7 @@ ABB CA5-04E – Auxiliary contact block, 4-pole, 4NC, frontsei;ABB.1SBN010040R10
 ABB AF65-30-22-14 – contactor, 30 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL387001R1422;ABB;1SBL387001R1422;;;1;pcs;Switching device / relay / contactor;;;AF65-30-22-14;Relays, contactors;500 V;;;;55;119,5;111;;;;3471523132849;;30 kW
 ABB CR-S230VADC1CRS – Interface-relay complete, 1We, A1-A2=23;ABB.1SVR405541R7110;ABB;1SVR405541R7110;;;1;pcs;Switching device / relay / contactor;;;CR-S230VADC1CRS;Relays, contactors;;;;;;;;;;;4013614499364;;
 ABB CR-M230AC3 – Steckbares Interface-relay 3We, A1-A2=2;ABB.1SVR405612R3000;ABB;1SVR405612R3000;;;1;pcs;Switching device / relay / contactor;;;CR-M230AC3;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614497506;;
-ABB RV5/250 – Varistor canceling element, 110-250 V 50/60 Hz /;ABB.1SBN050010R1002;ABB;1SBN050010R1002;;;1;pcs;Switching device / relay / contactor;;;RV5/250;Relays, contactors;250 V;;;;;;;;;;3471522121349;;
+ABB RV5/250 – Varistor canceling element, 110-250 V 50/60 Hz /;ABB.1SBN050010R1002;ABB;1SBN050010R1002;;;1;pcs;Switching device / relay / contactor;;;RV5/250;Relays, contactors;250 V;;;;30.25;10.5;32.4;;;;3471522121349;;
 ABB B6-40-00-F-80 – miniature contactor, 4-pole, 220-240 V 40-450 H;ABB.GJL1211203R8000;ABB;GJL1211203R8000;;;1;pcs;Switching device / relay / contactor;;;B6-40-00-F-80;Relays, contactors;240 V;;;;52,5;57,5;46,7;;;;4013614153136;;
 ABB CA6-11M-F – Auxiliary contact block 1NO/1NC, for 3-pole B(;ABB.GJL1201318R0003;ABB;GJL1201318R0003;;;1;pcs;Switching device / relay / contactor;;;CA6-11M-F;Relays, contactors;;;;;;;;;;;4013614051005;;
 ABB RB121P-5VDC – Interface-relay R600 1We,A1-A2=5VDC,250;ABB.1SNA645034R2300;ABB;1SNA645034R2300;;;1;pcs;Switching device / relay / contactor;;;RB121P-5VDC;Relays, contactors;5VDC;;;;;;;;;;4013614507977;;
@@ -5216,7 +5216,7 @@ ABB CA5-40N – Auxiliary contact block, 4-pole, 4NO, frontsei;ABB.1SBN010040R12
 ABB VM5-1 – Mechanische Locking, passend for A/;ABB.1SBN030100R1000;ABB;1SBN030100R1000;;;1;pcs;Switching device / relay / contactor;;;VM5-1;Relays, contactors;;;;;;;;;;;3471522121363;;
 ABB VE5-1 – Mechanisch - Elektrische Locking, p;ABB.1SBN030110R1000;ABB;1SBN030110R1000;;;1;pcs;Switching device / relay / contactor;;;VE5-1;Relays, contactors;;;;;;;;;;;3471522121370;;
 ABB VE5-2 – Mechanisch - Elektrische Locking, p;ABB.1SBN030210R1000;ABB;1SBN030210R1000;;;1;pcs;Switching device / relay / contactor;;;VE5-2;Relays, contactors;;;;;;;;;;;3471522121387;;
-ABB RV5/50 – Varistor canceling element, 12-32 V DC, for UA16;ABB.1SBN050010R1000;ABB;1SBN050010R1000;;;1;pcs;Switching device / relay / contactor;;;RV5/50;Relays, contactors;32 V DC;;;;;;;;;;3471522121325;;
+ABB RV5/50 – Varistor canceling element, 12-32 V DC, for UA16;ABB.1SBN050010R1000;ABB;1SBN050010R1000;;;1;pcs;Switching device / relay / contactor;;;RV5/50;Relays, contactors;32 V DC;;;;30.25;10.5;32.4;;;;3471522121325;;
 ABB BA5-50 – Funktionsmarker, (1Box=50 St);ABB.1SBN110000R1000;ABB;1SBN110000R1000;;;1;pcs;Switching device / relay / contactor;;;BA5-50;Relays, contactors;;;;;;;;;;;3471522121424;;
 ABB VBC6-30-01-05 – reversing contactor, 220-240 V DC;ABB.GJL1213901R0015;ABB;GJL1213901R0015;;;1;pcs;Switching device / relay / contactor;;;VBC6-30-01-05;Relays, contactors;240 V DC;;;;96.2;57.5;46.7;;;;4013614221569;;
 ABB OT250KFCC3A – safety switch in Plastic housing;ABB.1SCA022278R1930;ABB;1SCA022278R1930;;;1;pcs;Switching device / relay / contactor;;;OT250KFCC3A;Relays, contactors;;;;;;;;;;;6417019064406;;
@@ -5257,7 +5257,7 @@ ABB OTPS125MP – 4. Pol for OT125M3 montierbar on der Se;ABB.1SCA022436R9110;AB
 ABB AF40-30-00-11 – contactor, 18,5 kW, 24-60 V 50/60 Hz / 20-6;ABB.1SBL347001R1100;ABB;1SBL347001R1100;;;1;pcs;Switching device / relay / contactor;;;AF40-30-00-11;Relays, contactors;60 V;;;;55;119,5;111;;;;3471523132016;;18,5 kW
 ABB CR-M024AC4L – Steckbares Interface-relay 4We, A1-A2=2;ABB.1SVR405613R0100;ABB;1SVR405613R0100;;;1;pcs;Switching device / relay / contactor;;;CR-M024AC4L;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614497704;;
 ABB OBOA2000-24VDC – Optokoppler R600 2A,A1-A2=24VDC,Triac;ABB.1SNA645029R0600;ABB;1SNA645029R0600;;;1;pcs;Switching device / relay / contactor;;;OBOA2000-24VDC;Relays, contactors;24VDC;2A;;;;;;;;;4013614507960;;
-ABB RC5-1/250 – Deletion element, 110-250 V 50/60 Hz, RC-Type,;ABB.1SBN050100R1002;ABB;1SBN050100R1002;;;1;pcs;Switching device / relay / contactor;;;RC5-1/250;Relays, contactors;250 V;;;;;;;;;;3471522121264;;
+ABB RC5-1/250 – Deletion element, 110-250 V 50/60 Hz, RC-Type,;ABB.1SBN050100R1002;ABB;1SBN050100R1002;;;1;pcs;Switching device / relay / contactor;;;RC5-1/250;Relays, contactors;250 V;;;;30.25;10.5;32.4;;;;3471522121264;;
 ABB OBOC2000-24VDC – Optokoppler R600 2A,A1-A2=24VDC,MOS-FET;ABB.1SNA645051R0400;ABB;1SNA645051R0400;;;1;pcs;Switching device / relay / contactor;;;OBOC2000-24VDC;Relays, contactors;24VDC;2A;;;;;;;;;4013614508066;;
 ABB AF140-30-00-13 – contactor, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL447001R1300;ABB;1SFL447001R1300;;;1;pcs;Switching device / relay / contactor;;;AF140-30-00-13;Relays, contactors;250 V;;;;90;150;126;;;;7320500477045;;75 kW
 ABB AF30-30-22-11 – contactor, 15 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL277001R1122;ABB;1SBL277001R1122;;;1;pcs;Switching device / relay / contactor;;;AF30-30-22-11;Relays, contactors;60 V;;;;45;86;86;;;;3471523111417;;15 kW
@@ -5525,12 +5525,12 @@ ABB BEY16-4 – Stern-Dreieck-Connector set, for AF09;ABB.1SBN081313R2000;ABB;1S
 ABB BEY38-4 – Stern-Dreieck-Connector set, passend for;ABB.1SBN082713R2000;ABB;1SBN082713R2000;;;1;pcs;Switching device / relay / contactor;;;BEY38-4;Relays, contactors;;;;;;;;;;;3471523130814;;
 ABB BX4 – Protective cover, for AF09 ... AF96 and N;ABB.1SBN110108T1000;ABB;1SBN110108T1000;;;1;pcs;Switching device / relay / contactor;;;BX4;Relays, contactors;;;;;;;;;;;3471523130708;;
 ABB BX4-CA – Protective cover, for Auxiliary contacts CA4 u;ABB.1SBN110109W1000;ABB;1SBN110109W1000;;;1;pcs;Switching device / relay / contactor;;;BX4-CA;Relays, contactors;;;;;;;;;;;3471523130715;;
-ABB CA4-01 – Auxiliary contact block, 1-pole, 1NC, frontsei;ABB.1SBN010110R1001;ABB;1SBN010110R1001;;;1;pcs;Switching device / relay / contactor;;;CA4-01;Relays, contactors;;;;;;;;;;;3471523130029;;
-ABB CA4-01-T – Auxiliary contact block, 1-pole, 1NC, frontsei;ABB.1SBN010110T1001;ABB;1SBN010110T1001;;;1;pcs;Switching device / relay / contactor;;;CA4-01-T;Relays, contactors;;;;;;;;;;;3471523130395;;
+ABB CA4-01 – Auxiliary contact block, 1-pole, 1NC, frontsei;ABB.1SBN010110R1001;ABB;1SBN010110R1001;;;1;pcs;Switching device / relay / contactor;;;CA4-01;Relays, contactors;;;;;9.9;43;39.5;;;;3471523130029;;
+ABB CA4-01-T – Auxiliary contact block, 1-pole, 1NC, frontsei;ABB.1SBN010110T1001;ABB;1SBN010110T1001;;;1;pcs;Switching device / relay / contactor;;;CA4-01-T;Relays, contactors;;;;;9.9;43;39.5;;;;3471523130395;;
 ABB CA4-04E – Auxiliary contact block, 4-pole, 4NC, frontsei;ABB.1SBN010140R1004;ABB;1SBN010140R1004;;;1;pcs;Switching device / relay / contactor;;;CA4-04E;Relays, contactors;;;;;;;;;;;3471523130159;;
 ABB CA4-04M – Auxiliary contact block, 4-pole, 4NC, frontsei;ABB.1SBN010140R1104;ABB;1SBN010140R1104;;;1;pcs;Switching device / relay / contactor;;;CA4-04M;Relays, contactors;;;;;;;;;;;3471523130197;;
-ABB CA4-10 – Auxiliary contact block, 1-pole, 1NO, frontsei;ABB.1SBN010110R1010;ABB;1SBN010110R1010;;;1;pcs;Switching device / relay / contactor;;;CA4-10;Relays, contactors;;;;;;;;;;;3471523130005;;
-ABB CA4-10-T – Auxiliary contact block, 1-pole, 1NO, frontsei;ABB.1SBN010110T1010;ABB;1SBN010110T1010;;;1;pcs;Switching device / relay / contactor;;;CA4-10-T;Relays, contactors;;;;;;;;;;;3471523130371;;
+ABB CA4-10 – Auxiliary contact block, 1-pole, 1NO, frontsei;ABB.1SBN010110R1010;ABB;1SBN010110R1010;;;1;pcs;Switching device / relay / contactor;;;CA4-10;Relays, contactors;;;;;9.9;43;39.5;;;;3471523130005;;
+ABB CA4-10-T – Auxiliary contact block, 1-pole, 1NO, frontsei;ABB.1SBN010110T1010;ABB;1SBN010110T1010;;;1;pcs;Switching device / relay / contactor;;;CA4-10-T;Relays, contactors;;;;;9.9;43;39.5;;;;3471523130371;;
 ABB CA4-13M – Auxiliary contact block, 4-pole, 1NO+3NC, front;ABB.1SBN010140R1113;ABB;1SBN010140R1113;;;1;pcs;Switching device / relay / contactor;;;CA4-13M;Relays, contactors;;;;;;;;;;;3471523130180;;
 ABB CA4-22E – Auxiliary contact block, 4-pole, 2NO+2NC, front;ABB.1SBN010140R1022;ABB;1SBN010140R1022;;;1;pcs;Switching device / relay / contactor;;;CA4-22E;Relays, contactors;;;;;;;;;;;3471523130128;;
 ABB CA4-22M – Auxiliary contact block, 4-pole, 2NO+2NC, front;ABB.1SBN010140R1122;ABB;1SBN010140R1122;;;1;pcs;Switching device / relay / contactor;;;CA4-22M;Relays, contactors;;;;;;;;;;;3471523130166;;
@@ -5540,8 +5540,8 @@ ABB CA4-31M – Auxiliary contact block, 4-pole, 3NO+1NC, front;ABB.1SBN010140R1
 ABB CA4-31U – Auxiliary contact block, 4-pole, 3NO+1NC, front;ABB.1SBN010140R1331;ABB;1SBN010140R1331;;;1;pcs;Switching device / relay / contactor;;;CA4-31U;Relays, contactors;;;;;;;;;;;3471523130210;;
 ABB CA4-40E – Auxiliary contact block, 4-pole, 4NO, frontsei;ABB.1SBN010140R1040;ABB;1SBN010140R1040;;;1;pcs;Switching device / relay / contactor;;;CA4-40E;Relays, contactors;;;;;;;;;;;3471523130142;;
 ABB CA4-40U – Auxiliary contact block, 4-pole, 4NO, frontsei;ABB.1SBN010140R1340;ABB;1SBN010140R1340;;;1;pcs;Switching device / relay / contactor;;;CA4-40U;Relays, contactors;;;;;;;;;;;3471523130227;;
-ABB CAL4-11 – Auxiliary contact block, 2-pole, 1NO+1NC, seitl;ABB.1SBN010120R1011;ABB;1SBN010120R1011;;;1;pcs;Switching device / relay / contactor;;;CAL4-11;Relays, contactors;;;;;;;;;;;3471523130043;;
-ABB CAL4-11-T – Auxiliary contact block, 2-pole, 1NO+1NC, seitl;ABB.1SBN010120T1011;ABB;1SBN010120T1011;;;1;pcs;Switching device / relay / contactor;;;CAL4-11-T;Relays, contactors;;;;;;;;;;;3471523130418;;
+ABB CAL4-11 – Auxiliary contact block, 2-pole, 1NO+1NC, seitl;ABB.1SBN010120R1011;ABB;1SBN010120R1011;;;1;pcs;Switching device / relay / contactor;;;CAL4-11;Relays, contactors;;;;;12;69.4;60;;;;3471523130043;;
+ABB CAL4-11-T – Auxiliary contact block, 2-pole, 1NO+1NC, seitl;ABB.1SBN010120T1011;ABB;1SBN010120T1011;;;1;pcs;Switching device / relay / contactor;;;CAL4-11-T;Relays, contactors;;;;;12;69.4;60;;;;3471523130418;;
 ABB CAT4-11E – auxiliary contact/Coil connection, 2-pole, 1;ABB.1SBN010151R1011;ABB;1SBN010151R1011;;;1;pcs;Switching device / relay / contactor;;;CAT4-11E;Relays, contactors;;;;;;;;;;;3471523130067;;
 ABB CAT4-11M – auxiliary contact/Coil connection, 2-pole, 1;ABB.1SBN010151R1111;ABB;1SBN010151R1111;;;1;pcs;Switching device / relay / contactor;;;CAT4-11M;Relays, contactors;;;;;;;;;;;3471523130074;;
 ABB CAT4-11U – auxiliary contact/Coil connection, 2-pole, 1;ABB.1SBN010151R1311;ABB;1SBN010151R1311;;;1;pcs;Switching device / relay / contactor;;;CAT4-11U;Relays, contactors;;;;;;;;;;;3471523130081;;
@@ -6407,7 +6407,7 @@ Power contactor DILM50, 22 kW / 50A (AC-3), 24V DC (RDC24), screw;ETN.277844;Eat
 Power contactor DILM65, 30 kW / 65A (AC-3), 230V AC, screw;ETN.277894;Eaton;277894;;Eaton;1;pcs;;;;DILM65(230V50HZ,240V60HZ);Relays, contactors;400 V;65 A;;;55;115;132;;;;4015082778941;;30 kW
 Power contactor DILM65, 30 kW / 65A (AC-3), 24V DC (RDC24), screw;ETN.277908;Eaton;277908;;Eaton;1;pcs;;;;DILM65(RDC24);Relays, contactors;400 V;65 A;;;55;115;132;;;;4015082779085;;30 kW
 Eaton P3-63/I4/SVB-SW/N/HI – Main switch, P3, 63 A, surface-mount, 3-pole;EA.207347;Eaton;207347;;;1;pcs;Switching device / relay / contactor;;;P3-63/I4/SVB-SW/N/HI;Relays, contactors;;63 A;;;160;180;139;;;;4015082073473;;
-Eaton LS-S02-24DMT-ZBZ/X – position switch, 2 Ö, Basis, Magnetkra;EA.106824;Eaton;106824;;;1;pcs;Switching device / relay / contactor;;;LS-S02-24DMT-ZBZ/X;Relays, contactors;;;;;;;;;;;4015081065844;;
+Eaton LS-S02-24DMT-ZBZ/X – position switch, 2 Ö, Basis, Magnetkra;EA.106824;Eaton;106824;;;1;pcs;Switching device / relay / contactor;;;LS-S02-24DMT-ZBZ/X;Relays, contactors;;;;;37;170;55;;;;4015081065844;;
 Eaton LS-XF-ZBZ – Actuator, abgewinkelt, feindrä;EA.106832;Eaton;106832;;;1;pcs;Switching device / relay / contactor;;;LS-XF-ZBZ;Relays, contactors;;;;;;;;;;;4015081065929;;
 Eaton T0-2-96/I1 – Step switch for Heating, 20 A, surface-mount;EA.222628;Eaton;222628;;;1;pcs;Switching device / relay / contactor;;;T0-2-96/I1;Relays, contactors;;20 A;;;80;137;95;;;;4015082226282;;
 Eaton DILM500-XOCT – switching pieces, for DILM500/570;EA.168809;Eaton;168809;;;1;pcs;Switching device / relay / contactor;;;DILM500-XOCT;Relays, contactors;;;;;;;;;;;4015081653003;;
@@ -6450,7 +6450,7 @@ Eaton T0-5-8361/IVS – Toggle switch, 20 A, mounting in Installatio;EA.015038;E
 Eaton RAMO5-W202A31-5120S1 – Wendestarter, 6,6 A, Sensor-input 2, 2;EA.198531;Eaton;198531;;;1;pcs;Switching device / relay / contactor;;;RAMO5-W202A31-5120S1;Relays, contactors;;6,6 A;;;;;;;;;4015081964062;;
 Eaton MSC-R-0,63-M7(24VDC) – Wendestarter, 380 V 400 V 415 V: 0,12, 0;EA.102999;Eaton;102999;;;1;pcs;Switching device / relay / contactor;;;MSC-R-0,63-M7(24VDC);Relays, contactors;380 V;;;;90;180;95;;;;4015081028382;;
 Eaton NZM2-XKR – connection, on der Back, 3p, 1 Scha;EA.266765;Eaton;266765;;;1;pcs;Switching device / relay / contactor;;;NZM2-XKR;Relays, contactors;;;;;;;;;;;4015082667658;;
-Eaton DILMS50-22(230V50HZ, – Safety contactor, 380 V 400 V: 22 kW, 2;EA.191747;Eaton;191747;;;1;pcs;Switching device / relay / contactor;;;DILMS50-22(230V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922604;;22 kW
+Eaton DILMS50-22(230V50HZ, – Safety contactor, 380 V 400 V: 22 kW, 2;EA.191747;Eaton;191747;;;1;pcs;Switching device / relay / contactor;;;DILMS50-22(230V50HZ,;Relays, contactors;380 V;;;;55;115;147;;;;4015081922604;;22 kW
 Eaton T8-3-8342/V/SVB-SW/H – Main switch, T8, 315 A, Zwischenbau, 3;EA.200128;Eaton;200128;;;1;pcs;Switching device / relay / contactor;;;T8-3-8342/V/SVB-SW/H;Relays, contactors;;315 A;;;;;;;;;4015082001285;;
 Eaton T0-4-8251/I1 – Step switch, 20 A, surface-mount, 4 Baueinhe;EA.218984;Eaton;218984;;;1;pcs;Switching device / relay / contactor;;;T0-4-8251/I1;Relays, contactors;;20 A;;;80;137;95;;;;4015082189846;;
 Eaton +I1H – Option, Hartspiegelausführung, for casing;EA.105870;Eaton;105870;;;1;pcs;Switching device / relay / contactor;;;+I1H;Relays, contactors;;;;;;;;;;;4015081056477;;
@@ -6492,10 +6492,10 @@ Eaton NZM2-XHBR – Main switch kit, handle red, size 2;EA.266633;Eaton;266633;;
 Eaton ZB150-100/KK – Motor protection relay, ZB150, Ir= 70 - 100 A;EA.278470;Eaton;278470;;;1;pcs;Switching device / relay / contactor;;;ZB150-100/KK;Relays, contactors;;100 A;;;;;;;;;4015082784706;;
 Eaton NZM1-XTVDVR-0 – door-coupling rotary handle, red-yellow, size 1;EA.279400;Eaton;279400;;;1;pcs;Switching device / relay / contactor;;;NZM1-XTVDVR-0;Relays, contactors;;;;;;;;;;;4015082794002;;
 Eaton NZM1-XTVDVR-NA – door-coupling rotary handle red-yellow, size 1,;EA.271449;Eaton;271449;;;1;pcs;Switching device / relay / contactor;;;NZM1-XTVDVR-NA;Relays, contactors;;;;;;;;;;;4015082714499;;
-Eaton LS-S02-120AFT-ZBZ/X – position switch, 2 Ö, Basis, Federkraf;EA.106778;Eaton;106778;;;1;pcs;Switching device / relay / contactor;;;LS-S02-120AFT-ZBZ/X;Relays, contactors;;;;;;;;;;;4015081065486;;
-Eaton LS-S02-120AMT-ZBZ/X – position switch, 2 Ö, Basis, Magnetkra;EA.106820;Eaton;106820;;;1;pcs;Switching device / relay / contactor;;;LS-S02-120AMT-ZBZ/X;Relays, contactors;;;;;;;;;;;4015081065806;;
-Eaton LS-S02-230AFT-ZBZ/X – position switch, 2 Ö, Basis, Federkraf;EA.106821;Eaton;106821;;;1;pcs;Switching device / relay / contactor;;;LS-S02-230AFT-ZBZ/X;Relays, contactors;;;;;;;;;;;4015081065813;;
-Eaton LS-S02-230AMT-ZBZ/X – position switch, 2 Ö, Basis, Magnetkra;EA.106822;Eaton;106822;;;1;pcs;Switching device / relay / contactor;;;LS-S02-230AMT-ZBZ/X;Relays, contactors;;;;;;;;;;;4015081065820;;
+Eaton LS-S02-120AFT-ZBZ/X – position switch, 2 Ö, Basis, Federkraf;EA.106778;Eaton;106778;;;1;pcs;Switching device / relay / contactor;;;LS-S02-120AFT-ZBZ/X;Relays, contactors;;;;;37;170;55;;;;4015081065486;;
+Eaton LS-S02-120AMT-ZBZ/X – position switch, 2 Ö, Basis, Magnetkra;EA.106820;Eaton;106820;;;1;pcs;Switching device / relay / contactor;;;LS-S02-120AMT-ZBZ/X;Relays, contactors;;;;;37;170;55;;;;4015081065806;;
+Eaton LS-S02-230AFT-ZBZ/X – position switch, 2 Ö, Basis, Federkraf;EA.106821;Eaton;106821;;;1;pcs;Switching device / relay / contactor;;;LS-S02-230AFT-ZBZ/X;Relays, contactors;;;;;37;170;55;;;;4015081065813;;
+Eaton LS-S02-230AMT-ZBZ/X – position switch, 2 Ö, Basis, Magnetkra;EA.106822;Eaton;106822;;;1;pcs;Switching device / relay / contactor;;;LS-S02-230AMT-ZBZ/X;Relays, contactors;;;;;37;170;55;;;;4015081065820;;
 Eaton LS-XG-ZBZ – Actuator, flat;EA.106833;Eaton;106833;;;1;pcs;Switching device / relay / contactor;;;LS-XG-ZBZ;Relays, contactors;;;;;;;;;;;4015081065936;;
 Eaton MSC-D-25-M25(24VDC) – Direktstarter, 380 V 400 V 415 V: 11 kW,;EA.283169;Eaton;283169;;;1;pcs;Switching device / relay / contactor;;;MSC-D-25-M25(24VDC);Relays, contactors;380 V;;;;;;;;;;4015082831691;;11 kW
 Eaton MSC-R-1,6-M7(24VDC) – Wendestarter, 380 V 400 V 415 V: 0,37, 0;EA.283195;Eaton;283195;;;1;pcs;Switching device / relay / contactor;;;MSC-R-1,6-M7(24VDC);Relays, contactors;380 V;;;;90;180;95;;;;4015082831950;;
@@ -6587,7 +6587,7 @@ Eaton DILMS25-R23(230V50HZ – Safety contactor, 380 V 400 V: 11 kW, 2;EA.191758
 Eaton NZM1-4-XFI30R – Erdschlussfreigabe, 30mA, 4p, right;EA.104606;Eaton;104606;;;1;pcs;Switching device / relay / contactor;;;NZM1-4-XFI30R;Relays, contactors;;30mA;;;;;;;;;4015081044160;;
 Eaton NZM1-XHB-DAR-V6-NA – Main switch kit, handle red, +additional;EA.144908;Eaton;144908;;;1;pcs;Switching device / relay / contactor;;;NZM1-XHB-DAR-V6-NA;Relays, contactors;;;;;;;;;;;4015081414185;;
 Eaton K5DB/P – Knebel, 14mm, Door installation, blue, curtain;EA.1818056;Eaton;1818056;;;1;pcs;Switching device / relay / contactor;;;K5DB/P;Relays, contactors;;;;;;;;;;;8711426319578;;
-Eaton LS-11NO-CC – position switch, Top tappet, Grundge;EA.176881;Eaton;176881;;;1;pcs;Switching device / relay / contactor;;;LS-11S-CC;Relays, contactors;;;;;;;;;;;4015081713233;;
+Eaton LS-11NO-CC – position switch, Top tappet, Grundge;EA.176881;Eaton;176881;;;1;pcs;Switching device / relay / contactor;;;LS-11S-CC;Relays, contactors;;;;;31;61;33.5;;;;4015081713233;;
 Eaton DILER-31-G(110VDC) – auxiliary contactor, 110 V DC, S = NO: 3;EA.010253;Eaton;010253;;;1;pcs;Switching device / relay / contactor;;;DILER-31-G(110VDC);Relays, contactors;110 V DC;;;;45;58;54;;;;4015080102533;;
 Eaton P1-25/IVS/HI11 – EIN-AUS-switch, P1, 25 A, Verteilerein;EA.053117;Eaton;053117;;;1;pcs;Switching device / relay / contactor;;;P1-25/IVS/HI11;Relays, contactors;;25 A;;;;;;;;;4015080531173;;
 Eaton C22-L-W-230 – Indicator light, flat, screw terminal, v;EA.121644;Eaton;121644;;;1;pcs;Switching device / relay / contactor;;;C22-L-W-230;Relays, contactors;;;;;30;30;56;;;;4015081194582;;
@@ -6811,7 +6811,7 @@ Eaton NZM4-XAVS – Socket housing, 3p, 1600A;EA.266713;Eaton;266713;;;1;pcs;Swi
 Eaton T5B-4-8903/I4-SI-SW – safety switch, T5B, 63 A, 6-pole,;EA.207259;Eaton;207259;;;1;pcs;Switching device / relay / contactor;;;T5B-4-8903/I4-SI-SW;Relays, contactors;;63 A;;;;;;;;;4015082072599;;
 Eaton T5-4-8903/I5-SI-SW – safety switch, T5, 100 A, 6-pole,;EA.207290;Eaton;207290;;;1;pcs;Switching device / relay / contactor;;;T5-4-8903/I5-SI-SW;Relays, contactors;;100 A;;;;;;;;;4015082072902;;
 Eaton NZM3-XTVDV-0-NA – door-coupling rotary handle, black, abschlie;EA.100677;Eaton;100677;;;1;pcs;Switching device / relay / contactor;;;NZM3-XTVDV-0-NA;Relays, contactors;;;;;;;;;;;4015081005772;;
-Eaton DILMF65(RAC24) – Power contactor for Halbleiterindustrie;EA.104466;Eaton;104466;;;1;pcs;Switching device / relay / contactor;;;DILMF65(RAC24);Relays, contactors;;;;;;;;;;;4015081042838;;
+Eaton DILMF65(RAC24) – Power contactor for Halbleiterindustrie;EA.104466;Eaton;104466;;;1;pcs;Switching device / relay / contactor;;;DILMF65(RAC24);Relays, contactors;;;;;55;115;132.1;;;;4015081042838;;
 Eaton NZM1-XUL380-440AC – Undervoltage release, 380 440 V AC;EA.259473;Eaton;259473;;;1;pcs;Switching device / relay / contactor;;;NZM1-XUL380-440AC;Relays, contactors;440 V AC;;;;;;;;;;4015082594732;;
 Eaton DDC-630/2/M4/P-G – DC-Switch-disconnector, 630 A, 2-pole, 2;EA.6098948;Eaton;6098948;;;1;pcs;Switching device / relay / contactor;;;DDC-630/2/M4/P-G;Relays, contactors;;630 A;;;;;;;;;8711426208766;;
 Eaton C22-PVT-K02-P10 – NOT-HALT-/NOT-AUS-Taste, M12A, Pilzform,;EA.191005;Eaton;191005;;;1;pcs;Switching device / relay / contactor;;;C22-PVT-K02-P10;Relays, contactors;;;;;;;;;;;4015081912261;;
@@ -7678,9 +7678,9 @@ Eaton PKM0-0,16 – Short circuit protection switch, Iu 0,16 A, Ir;EA.072720;Eat
 Eaton ZEB150-175/KK – Motor protection relay, Individual lineup, Er;EA.164305;Eaton;164305;;;1;pcs;Switching device / relay / contactor;;;ZEB150-175/KK;Relays, contactors;;;;;;;;;;;4015081608362;;
 Eaton ZEB32-20-GF/KK – Motor protection relay, Individual lineup, Er;EA.136500;Eaton;136500;;;1;pcs;Switching device / relay / contactor;;;ZEB32-20-GF/KK;Relays, contactors;;;;;;;;;;;4015081332809;;
 Eaton DILMS80-22(110V50HZ, – Safety contactor, 380 V 400 V: 37 kW, 2;EA.191728;Eaton;191728;;;1;pcs;Switching device / relay / contactor;;;DILMS80-22(110V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922413;;37 kW
-Eaton DILMF65(RAC120) – Power contactor for Halbleiterindustrie;EA.104468;Eaton;104468;;;1;pcs;Switching device / relay / contactor;;;DILMF65(RAC120);Relays, contactors;;;;;;;;;;;4015081042852;;
+Eaton DILMF65(RAC120) – Power contactor for Halbleiterindustrie;EA.104468;Eaton;104468;;;1;pcs;Switching device / relay / contactor;;;DILMF65(RAC120);Relays, contactors;;;;;55;115;132.1;;;;4015081042852;;
 Eaton DILMS12-23(110V50HZ, – Safety contactor, 380 V 400 V: 5,5 kW,;EA.191703;Eaton;191703;;;1;pcs;Switching device / relay / contactor;;;DILMS12-23(110V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922161;;5,5 kW
-Eaton DILMF50(RAC240) – Power contactor for Halbleiterindustrie;EA.104465;Eaton;104465;;;1;pcs;Switching device / relay / contactor;;;DILMF50(RAC240);Relays, contactors;;;;;;;;;;;4015081042821;;
+Eaton DILMF50(RAC240) – Power contactor for Halbleiterindustrie;EA.104465;Eaton;104465;;;1;pcs;Switching device / relay / contactor;;;DILMF50(RAC240);Relays, contactors;;;;;55;115;132.1;;;;4015081042821;;
 Eaton EMS2-DO-T-9-SWD – Direktstarter, 24 V DC, 1,5 - 7 (AC-53a);EA.192387;Eaton;192387;;;1;pcs;Switching device / relay / contactor;;;EMS2-DO-T-9-SWD;Relays, contactors;24 V DC;;;;;;;;;;4015081930845;;
 Eaton DILMS32-R23(110V50HZ – Safety contactor, 380 V 400 V: 15 kW, 2;EA.191738;Eaton;191738;;;1;pcs;Switching device / relay / contactor;;;DILMS32-R23(110V50HZ;Relays, contactors;380 V;;;;;;;;;;4015081922512;;15 kW
 Eaton DILMF17-01(RAC120) – Power contactor for Halbleiterindustrie;EA.104440;Eaton;104440;;;1;pcs;Switching device / relay / contactor;;;DILMF17-01(RAC120);Relays, contactors;;;;;;;;;;;4015081042579;;
@@ -7689,13 +7689,13 @@ Eaton DILM9-01(190V50HZ,22 – Power contactor, 3-pole, 380 V 400 V 4;EA.276723;
 Eaton DILM95(RDC240) – Power contactor, 3-pole, 380 V 400 V 45;EA.239513;Eaton;239513;;;1;pcs;Switching device / relay / contactor;;;DILM95(RDC240);Relays, contactors;380 V;;;;90;170;160;;;;4015082395131;;
 Eaton ZEB12-1,65-GF – Motor protection relay, Direct assembly, Erdsch;EA.136483;Eaton;136483;;;1;pcs;Switching device / relay / contactor;;;ZEB12-1,65-GF;Relays, contactors;;;;;;;;;;;4015081332632;;
 Eaton ZEB225-175 – Motor protection relay, Direct assembly, Erdsch;EA.164307;Eaton;164307;;;1;pcs;Switching device / relay / contactor;;;ZEB225-175;Relays, contactors;;;;;;;;;;;4015081608386;;
-Eaton DILMS50-22(110V50HZ, – Safety contactor, 380 V 400 V: 22 kW, 2;EA.191708;Eaton;191708;;;1;pcs;Switching device / relay / contactor;;;DILMS50-22(110V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922215;;22 kW
+Eaton DILMS50-22(110V50HZ, – Safety contactor, 380 V 400 V: 22 kW, 2;EA.191708;Eaton;191708;;;1;pcs;Switching device / relay / contactor;;;DILMS50-22(110V50HZ,;Relays, contactors;380 V;;;;55;115;147;;;;4015081922215;;22 kW
 Eaton DILMF25-10(RAC24) – Power contactor for Halbleiterindustrie;EA.104442;Eaton;104442;;;1;pcs;Switching device / relay / contactor;;;DILMF25-10(RAC24);Relays, contactors;;;;;;;;;;;4015081042593;;
 Eaton DILMS17-23(110V50HZ, – Safety contactor, 380 V 400 V: 7,5 kW,;EA.191704;Eaton;191704;;;1;pcs;Switching device / relay / contactor;;;DILMS17-23(110V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922178;;7,5 kW
 Eaton DILMF14-01(RAC120) – Power contactor for Halbleiterindustrie;EA.104432;Eaton;104432;;;1;pcs;Switching device / relay / contactor;;;DILMF14-01(RAC120);Relays, contactors;;;;;;;;;;;4015081042494;;
 Eaton DILMF8-10(RAC48) – Power contactor for Halbleiterindustrie;EA.104411;Eaton;104411;;;1;pcs;Switching device / relay / contactor;;;DILMF8-10(RAC48);Relays, contactors;;;;;;;;;;;4015081042289;;
 Eaton DILMF17-10(RAC48) – Power contactor for Halbleiterindustrie;EA.104435;Eaton;104435;;;1;pcs;Switching device / relay / contactor;;;DILMF17-10(RAC48);Relays, contactors;;;;;;;;;;;4015081042524;;
-Eaton DILMF65(RAC48) – Power contactor for Halbleiterindustrie;EA.104467;Eaton;104467;;;1;pcs;Switching device / relay / contactor;;;DILMF65(RAC48);Relays, contactors;;;;;;;;;;;4015081042845;;
+Eaton DILMF65(RAC48) – Power contactor for Halbleiterindustrie;EA.104467;Eaton;104467;;;1;pcs;Switching device / relay / contactor;;;DILMF65(RAC48);Relays, contactors;;;;;55;115;132.1;;;;4015081042845;;
 Eaton DILM72(230V50/60HZ) – Power contactor, 3-pole, 380 V 400 V 37;EA.109201;Eaton;109201;;;1;pcs;Switching device / relay / contactor;;;DILM72(230V50/60HZ);Relays, contactors;380 V;;;;55;115;132;;;;4015081088218;;
 Eaton DILM9-10(208V60HZ) – Power contactor, 3-pole, 380 V 400 V 4;EA.276684;Eaton;276684;;;1;pcs;Switching device / relay / contactor;;;DILM9-10(208V60HZ);Relays, contactors;380 V;;;;45;68;75;;;;4015082766849;;
 Eaton DILMF8-01(RAC24) – Power contactor for Halbleiterindustrie;EA.104414;Eaton;104414;;;1;pcs;Switching device / relay / contactor;;;DILMF8-01(RAC24);Relays, contactors;;;;;;;;;;;4015081042319;;
@@ -7718,18 +7718,18 @@ Eaton DILM80(208V60HZ) – Power contactor, 3-pole, 380 V 400 V 37;EA.239384;Eat
 Eaton DILMF115(RAC120) – Power contactor for Halbleiterindustrie;EA.104480;Eaton;104480;;;1;pcs;Switching device / relay / contactor;;;DILMF115(RAC120);Relays, contactors;;;;;;;;;;;4015081042975;;
 Eaton EMS2-DOS-Z-9-24VDC – Direktstarter, 24 V DC, 1,5 - 7 (AC-53a);EA.197166;Eaton;197166;;;1;pcs;Switching device / relay / contactor;;;EMS2-DOS-Z-9-24VDC;Relays, contactors;24 V DC;;;;;;;;;;4015080896074;;
 Eaton DILMF32-10(RAC24) – Power contactor for Halbleiterindustrie;EA.104450;Eaton;104450;;;1;pcs;Switching device / relay / contactor;;;DILMF32-10(RAC24);Relays, contactors;;;;;;;;;;;4015081042678;;
-Eaton DILMF40(RAC120) – Power contactor for Halbleiterindustrie;EA.104460;Eaton;104460;;;1;pcs;Switching device / relay / contactor;;;DILMF40(RAC120);Relays, contactors;;;;;;;;;;;4015081042777;;
+Eaton DILMF40(RAC120) – Power contactor for Halbleiterindustrie;EA.104460;Eaton;104460;;;1;pcs;Switching device / relay / contactor;;;DILMF40(RAC120);Relays, contactors;;;;;55;115;132.1;;;;4015081042777;;
 Eaton DILMS7-R23(110V50HZ, – Safety contactor, 380 V 400 V: 3 kW, 2;EA.191733;Eaton;191733;;;1;pcs;Switching device / relay / contactor;;;DILMS7-R23(110V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922468;;3 kW
 Eaton ZW7-540 – converter relay, 360-540A, 1NO+1NC;EA.047702;Eaton;047702;;;1;pcs;Switching device / relay / contactor;;;ZW7-540;Relays, contactors;;540A;;;;;;;;;4015080477020;;
 Eaton DILMF11-10(RAC24) – Power contactor for Halbleiterindustrie;EA.104418;Eaton;104418;;;1;pcs;Switching device / relay / contactor;;;DILMF11-10(RAC24);Relays, contactors;;;;;;;;;;;4015081042357;;
 Eaton DILMF32-01(RAC24) – Power contactor for Halbleiterindustrie;EA.104454;Eaton;104454;;;1;pcs;Switching device / relay / contactor;;;DILMF32-01(RAC24);Relays, contactors;;;;;;;;;;;4015081042715;;
-Eaton DILMF65(RAC240) – Power contactor for Halbleiterindustrie;EA.104469;Eaton;104469;;;1;pcs;Switching device / relay / contactor;;;DILMF65(RAC240);Relays, contactors;;;;;;;;;;;4015081042869;;
+Eaton DILMF65(RAC240) – Power contactor for Halbleiterindustrie;EA.104469;Eaton;104469;;;1;pcs;Switching device / relay / contactor;;;DILMF65(RAC240);Relays, contactors;;;;;55;115;132.1;;;;4015081042869;;
 Eaton DILMF95(RAC120) – Power contactor for Halbleiterindustrie;EA.104476;Eaton;104476;;;1;pcs;Switching device / relay / contactor;;;DILMF95(RAC120);Relays, contactors;;;;;;;;;;;4015081042937;;
 Eaton DILMF14-01(RAC240) – Power contactor for Halbleiterindustrie;EA.104433;Eaton;104433;;;1;pcs;Switching device / relay / contactor;;;DILMF14-01(RAC240);Relays, contactors;;;;;;;;;;;4015081042500;;
 Eaton DILM80(24V50/60HZ) – Power contactor, 3-pole, 380 V 400 V 37;EA.239406;Eaton;239406;;;1;pcs;Switching device / relay / contactor;;;DILM80(24V50/60HZ);Relays, contactors;380 V;;;;90;170;160;;;;4015082394066;;
 Eaton EMS2-ROSF-Z-9-24VDC – Wendestarter, 24 V DC, 1,5 - 7 (AC-53a),;EA.192400;Eaton;192400;;;1;pcs;Switching device / relay / contactor;;;EMS2-ROSF-Z-9-24VDC;Relays, contactors;24 V DC;;;;;;;;;;4015081930975;;
 Eaton DILMF25-10(RAC240) – Power contactor for Halbleiterindustrie;EA.104445;Eaton;104445;;;1;pcs;Switching device / relay / contactor;;;DILMF25-10(RAC240);Relays, contactors;;;;;;;;;;;4015081042623;;
-Eaton DILMS65-22(110V50HZ, – Safety contactor, 380 V 400 V: 30 kW, 2;EA.191727;Eaton;191727;;;1;pcs;Switching device / relay / contactor;;;DILMS65-22(110V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922406;;30 kW
+Eaton DILMS65-22(110V50HZ, – Safety contactor, 380 V 400 V: 30 kW, 2;EA.191727;Eaton;191727;;;1;pcs;Switching device / relay / contactor;;;DILMS65-22(110V50HZ,;Relays, contactors;380 V;;;;55;115;147;;;;4015081922406;;30 kW
 Eaton DILM95(110V50/60HZ) – Power contactor, 3-pole, 380 V 400 V 45;EA.239486;Eaton;239486;;;1;pcs;Switching device / relay / contactor;;;DILM95(110V50/60HZ);Relays, contactors;380 V;;;;90;170;160;;;;4015082394868;;
 Eaton DILMF11-01(RAC240) – Power contactor for Halbleiterindustrie;EA.104425;Eaton;104425;;;1;pcs;Switching device / relay / contactor;;;DILMF11-01(RAC240);Relays, contactors;;;;;;;;;;;4015081042425;;
 Eaton DILM9-01(220V50/60HZ – Power contactor, 3-pole, 380 V 400 V 4;EA.276732;Eaton;276732;;;1;pcs;Switching device / relay / contactor;;;DILM9-01(220V50/60HZ;Relays, contactors;380 V;;;;45;68;75;;;;4015082767327;;
@@ -7748,17 +7748,17 @@ Eaton DILMF17-10(RAC24) – Power contactor for Halbleiterindustrie;EA.104434;Ea
 Eaton DILMF8-10(RAC240) – Power contactor for Halbleiterindustrie;EA.104413;Eaton;104413;;;1;pcs;Switching device / relay / contactor;;;DILMF8-10(RAC240);Relays, contactors;;;;;;;;;;;4015081042302;;
 Eaton DILMS17-R23(110V50HZ – Safety contactor, 380 V 400 V: 7,5 kW,;EA.191736;Eaton;191736;;;1;pcs;Switching device / relay / contactor;;;DILMS17-R23(110V50HZ;Relays, contactors;380 V;;;;;;;;;;4015081922499;;7,5 kW
 Eaton ZEB150-100-GF – Motor protection relay, Direct assembly, Erdsch;EA.136507;Eaton;136507;;;1;pcs;Switching device / relay / contactor;;;ZEB150-100-GF;Relays, contactors;;;;;;;;;;;4015081332878;;
-Eaton DILMF40(RAC48) – Power contactor for Halbleiterindustrie;EA.104459;Eaton;104459;;;1;pcs;Switching device / relay / contactor;;;DILMF40(RAC48);Relays, contactors;;;;;;;;;;;4015081042760;;
-Eaton DILMF40(RAC24) – Power contactor for Halbleiterindustrie;EA.104458;Eaton;104458;;;1;pcs;Switching device / relay / contactor;;;DILMF40(RAC24);Relays, contactors;;;;;;;;;;;4015081042753;;
-Eaton DILMS40-22(110V50HZ, – Safety contactor, 380 V 400 V: 18,5 kW,;EA.191707;Eaton;191707;;;1;pcs;Switching device / relay / contactor;;;DILMS40-22(110V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922208;;18,5 kW
+Eaton DILMF40(RAC48) – Power contactor for Halbleiterindustrie;EA.104459;Eaton;104459;;;1;pcs;Switching device / relay / contactor;;;DILMF40(RAC48);Relays, contactors;;;;;55;115;132.1;;;;4015081042760;;
+Eaton DILMF40(RAC24) – Power contactor for Halbleiterindustrie;EA.104458;Eaton;104458;;;1;pcs;Switching device / relay / contactor;;;DILMF40(RAC24);Relays, contactors;;;;;55;115;132.1;;;;4015081042753;;
+Eaton DILMS40-22(110V50HZ, – Safety contactor, 380 V 400 V: 18,5 kW,;EA.191707;Eaton;191707;;;1;pcs;Switching device / relay / contactor;;;DILMS40-22(110V50HZ,;Relays, contactors;380 V;;;;55;115;147;;;;4015081922208;;18,5 kW
 Eaton DILMS25-R23(110V50HZ – Safety contactor, 380 V 400 V: 11 kW, 2;EA.191737;Eaton;191737;;;1;pcs;Switching device / relay / contactor;;;DILMS25-R23(110V50HZ;Relays, contactors;380 V;;;;;;;;;;4015081922505;;11 kW
 Eaton DILM9-01(48VDC) – Power contactor, 3-pole, 380 V 400 V 4;EA.276741;Eaton;276741;;;1;pcs;Switching device / relay / contactor;;;DILM9-01(48VDC);Relays, contactors;380 V;;;;45;68;75;;;;4015082767419;;
-Eaton DILMF50(RAC48) – Power contactor for Halbleiterindustrie;EA.104463;Eaton;104463;;;1;pcs;Switching device / relay / contactor;;;DILMF50(RAC48);Relays, contactors;;;;;;;;;;;4015081042807;;
+Eaton DILMF50(RAC48) – Power contactor for Halbleiterindustrie;EA.104463;Eaton;104463;;;1;pcs;Switching device / relay / contactor;;;DILMF50(RAC48);Relays, contactors;;;;;55;115;132.1;;;;4015081042807;;
 Eaton DILM9-01(110V50/60HZ – Power contactor, 3-pole, 380 V 400 V 4;EA.276731;Eaton;276731;;;1;pcs;Switching device / relay / contactor;;;DILM9-01(110V50/60HZ;Relays, contactors;380 V;;;;45;68;75;;;;4015082767310;;
 Eaton DILMF8-10(RAC24) – Power contactor for Halbleiterindustrie;EA.104410;Eaton;104410;;;1;pcs;Switching device / relay / contactor;;;DILMF8-10(RAC24);Relays, contactors;;;;;;;;;;;4015081042272;;
 Eaton DILM95(415V50HZ,480V – Power contactor, 3-pole, 380 V 400 V 45;EA.239483;Eaton;239483;;;1;pcs;Switching device / relay / contactor;;;DILM95(415V50HZ,480V;Relays, contactors;380 V;;;;90;170;160;;;;4015082394837;;
 Eaton DILM80(42V50/60HZ) – Power contactor, 3-pole, 380 V 400 V 37;EA.239407;Eaton;239407;;;1;pcs;Switching device / relay / contactor;;;DILM80(42V50/60HZ);Relays, contactors;380 V;;;;90;170;160;;;;4015082394073;;
-Eaton DILMF40(RAC240) – Power contactor for Halbleiterindustrie;EA.104461;Eaton;104461;;;1;pcs;Switching device / relay / contactor;;;DILMF40(RAC240);Relays, contactors;;;;;;;;;;;4015081042784;;
+Eaton DILMF40(RAC240) – Power contactor for Halbleiterindustrie;EA.104461;Eaton;104461;;;1;pcs;Switching device / relay / contactor;;;DILMF40(RAC240);Relays, contactors;;;;;55;115;132.1;;;;4015081042784;;
 Eaton ZEB150-100-GF/KK – Motor protection relay, Individual lineup, Er;EA.136509;Eaton;136509;;;1;pcs;Switching device / relay / contactor;;;ZEB150-100-GF/KK;Relays, contactors;;;;;;;;;;;4015081332892;;
 Eaton DILM72(24V50/60HZ) – Power contactor, 3-pole, 380 V 400 V 37;EA.109197;Eaton;109197;;;1;pcs;Switching device / relay / contactor;;;DILM72(24V50/60HZ);Relays, contactors;380 V;;;;55;115;132;;;;4015081088171;;
 Eaton PKZM0-XRM32 – Wiring kit, For Wendestarter, DILM;EA.283189;Eaton;283189;;;1;pcs;Switching device / relay / contactor;;;PKZM0-XRM32;Relays, contactors;;;;;;;;;;;4015082831899;;
@@ -7766,11 +7766,11 @@ Eaton ZEB150-175-GF/KK – Motor protection relay, Individual lineup, Er;EA.1643
 Eaton DILMS7-R23(230V50HZ, – Safety contactor, 380 V 400 V: 3 kW, 2;EA.191754;Eaton;191754;;;1;pcs;Switching device / relay / contactor;;;DILMS7-R23(230V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922673;;3 kW
 Eaton DILM80(RDC60) – Power contactor, 3-pole, 380 V 400 V 37;EA.239417;Eaton;239417;;;1;pcs;Switching device / relay / contactor;;;DILM80(RDC60);Relays, contactors;380 V;;;;90;170;160;;;;4015082394172;;
 Eaton DILM72(220V50HZ,240V – Power contactor, 3-pole, 380 V 400 V 37;EA.109193;Eaton;109193;;;1;pcs;Switching device / relay / contactor;;;DILM72(220V50HZ,240V;Relays, contactors;380 V;;;;55;115;132;;;;4015081088133;;
-Eaton DILMF50(RAC24) – Power contactor for Halbleiterindustrie;EA.104462;Eaton;104462;;;1;pcs;Switching device / relay / contactor;;;DILMF50(RAC24);Relays, contactors;;;;;;;;;;;4015081042791;;
+Eaton DILMF50(RAC24) – Power contactor for Halbleiterindustrie;EA.104462;Eaton;104462;;;1;pcs;Switching device / relay / contactor;;;DILMF50(RAC24);Relays, contactors;;;;;55;115;132.1;;;;4015081042791;;
 Eaton DILMS9-R23(24VDC) – Safety contactor, 380 V 400 V: 4 kW, 2;EA.191722;Eaton;191722;;;1;pcs;Switching device / relay / contactor;;;DILMS9-R23(24VDC);Relays, contactors;380 V;;;;;;;;;;4015081922352;;4 kW
 Eaton DILM72(240V50HZ) – Power contactor, 3-pole, 380 V 400 V 37;EA.109183;Eaton;109183;;;1;pcs;Switching device / relay / contactor;;;DILM72(240V50HZ);Relays, contactors;380 V;;;;55;115;132;;;;4015081088034;;
 Eaton DILMF32-01(RAC240) – Power contactor for Halbleiterindustrie;EA.104457;Eaton;104457;;;1;pcs;Switching device / relay / contactor;;;DILMF32-01(RAC240);Relays, contactors;;;;;;;;;;;4015081042746;;
-Eaton DILMS50-22(RDC24) – Safety contactor, 380 V 400 V: 22 kW, 2;EA.191714;Eaton;191714;;;1;pcs;Switching device / relay / contactor;;;DILMS50-22(RDC24);Relays, contactors;380 V;;;;;;;;;;4015081922277;;22 kW
+Eaton DILMS50-22(RDC24) – Safety contactor, 380 V 400 V: 22 kW, 2;EA.191714;Eaton;191714;;;1;pcs;Switching device / relay / contactor;;;DILMS50-22(RDC24);Relays, contactors;380 V;;;;55;115;147;;;;4015081922277;;22 kW
 Eaton DILMF11-01(RAC24) – Power contactor for Halbleiterindustrie;EA.104422;Eaton;104422;;;1;pcs;Switching device / relay / contactor;;;DILMF11-01(RAC24);Relays, contactors;;;;;;;;;;;4015081042395;;
 Eaton DILM72(110V50HZ,120V – Power contactor, 3-pole, 380 V 400 V 37;EA.109191;Eaton;109191;;;1;pcs;Switching device / relay / contactor;;;DILM72(110V50HZ,120V;Relays, contactors;380 V;;;;55;115;132;;;;4015081088119;;
 Eaton ZEB32-1,65-GF/KK – Motor protection relay, Individual lineup, Er;EA.136498;Eaton;136498;;;1;pcs;Switching device / relay / contactor;;;ZEB32-1,65-GF/KK;Relays, contactors;;;;;;;;;;;4015081332786;;
@@ -7820,7 +7820,7 @@ Eaton DILM7-32(24V50HZ) – Power contactor, 380 V 400 V 3 kW, 3 S,;EA.276642;Ea
 Eaton DILM9-01(208V60HZ) – Power contactor, 3-pole, 380 V 400 V 4;EA.276719;Eaton;276719;;;1;pcs;Switching device / relay / contactor;;;DILM9-01(208V60HZ);Relays, contactors;380 V;;;;45;68;75;;;;4015082767198;;
 Eaton DILMS12-R23(110V50HZ – Safety contactor, 380 V 400 V: 5,5 kW,;EA.191735;Eaton;191735;;;1;pcs;Switching device / relay / contactor;;;DILMS12-R23(110V50HZ;Relays, contactors;380 V;;;;;;;;;;4015081922482;;5,5 kW
 Eaton DILMF11-01(RAC48) – Power contactor for Halbleiterindustrie;EA.104423;Eaton;104423;;;1;pcs;Switching device / relay / contactor;;;DILMF11-01(RAC48);Relays, contactors;;;;;;;;;;;4015081042401;;
-Eaton DILMF50(RAC120) – Power contactor for Halbleiterindustrie;EA.104464;Eaton;104464;;;1;pcs;Switching device / relay / contactor;;;DILMF50(RAC120);Relays, contactors;;;;;;;;;;;4015081042814;;
+Eaton DILMF50(RAC120) – Power contactor for Halbleiterindustrie;EA.104464;Eaton;104464;;;1;pcs;Switching device / relay / contactor;;;DILMF50(RAC120);Relays, contactors;;;;;55;115;132.1;;;;4015081042814;;
 Eaton EMS2-RO-Z-2,4-24VDC – Wendestarter, 24 V DC, 0,18 - 2,4 A, Sch;EA.197161;Eaton;197161;;;1;pcs;Switching device / relay / contactor;;;EMS2-RO-Z-2,4-24VDC;Relays, contactors;24 V DC;2,4 A;;;;;;;;;4015080896029;;
 Eaton ZEB150-175 – Motor protection relay, Direct assembly, Erdsch;EA.164303;Eaton;164303;;;1;pcs;Switching device / relay / contactor;;;ZEB150-175;Relays, contactors;;;;;;;;;;;4015081608348;;
 Eaton T5-3-8901/EA/SVB-SW – Main switch, T5, 100 A, Installation, 3 Baue;EA.207409;Eaton;207409;;;1;pcs;Switching device / relay / contactor;;;T5-3-8901/EA/SVB-SW;Relays, contactors;;100 A;;;;;;;;;4015082074098;;
@@ -8038,7 +8038,7 @@ Eaton BS45X14-T0 – Insert label, Leerer Cam switch T0;EA.029416;Eaton;029416;;
 Eaton BS84X24-P3 – Insert label, blank;EA.031789;Eaton;031789;;;1;pcs;Switching device / relay / contactor;;;BS84X24-P3;Relays, contactors;;;;;;;;;;;4015080317890;;
 Eaton DE-P3 – Kupplungsantrieb;EA.093972;Eaton;093972;;;1;pcs;Switching device / relay / contactor;;;DE-P3;Relays, contactors;;;;;;;;;;;4015080939726;;
 Eaton DE-T0 – Kupplungsantrieb;EA.093487;Eaton;093487;;;1;pcs;Switching device / relay / contactor;;;DE-T0;Relays, contactors;;;;;;;;;;;4015080934875;;
-Eaton LS-11/ZRS – position switch, roller plunger, 1 S, 1;EA.115413;Eaton;115413;;;1;pcs;Switching device / relay / contactor;;;LS-11/ZRS;Relays, contactors;;;;;;;;;;;4015081151554;;
+Eaton LS-11/ZRS – position switch, roller plunger, 1 S, 1;EA.115413;Eaton;115413;;;1;pcs;Switching device / relay / contactor;;;LS-11/ZRS;Relays, contactors;;;;;31;61;33.5;;;;4015081151554;;
 Eaton DILEM-10(110V50/60HZ – Power contactor, 110 V 50/60 Hz, 3-pole;EA.021455;Eaton;021455;;;1;pcs;Switching device / relay / contactor;;;DILEM-10(110V50/60HZ;Relays, contactors;110 V;;;;45;58;52;;;;4015080214557;;
 Eaton DILEM-10(240V50HZ) – Power contactor, 240 V 50 Hz, 3-pole, 3;EA.010032;Eaton;010032;;;1;pcs;Switching device / relay / contactor;;;DILEM-10(240V50HZ);Relays, contactors;240 V;;;;45;58;52;;;;4015080100324;;
 Eaton DILEM-10(24V50/60HZ) – Power contactor, 24 V 50/60 Hz, 3-pole,;EA.021417;Eaton;021417;;;1;pcs;Switching device / relay / contactor;;;DILEM-10(24V50/60HZ);Relays, contactors;24 V;;;;45;58;52;;;;4015080214175;;
@@ -8344,7 +8344,7 @@ Eaton N3-4-400-S1-DC – Circuit breaker 4p 400 A 1000 V DC;EA.142267;Eaton;1422
 Eaton CI-BOM – Insulated enclosure, HxBxT=149x87x128mm,;EA.029061;Eaton;029061;;;1;pcs;Switching device / relay / contactor;;;CI-BOM;Relays, contactors;;;;;149;87;128;;;;4015080290612;;
 Eaton T5-7-8350/V/SVB-SW – Main switch, T5, 100 A, Zwischenbau, 7;EA.094661;Eaton;094661;;;1;pcs;Switching device / relay / contactor;;;T5-7-8350/V/SVB-SW;Relays, contactors;;100 A;;;;;;;;;4015080946618;;
 Eaton NZM2-XRDPL – Plombiervorrichtung, for NZM2-XRD;EA.137305;Eaton;137305;;;1;pcs;Switching device / relay / contactor;;;NZM2-XRDPL;Relays, contactors;;;;;;;;;;;4015081340675;;
-Eaton LS-S11D/F – position switch, Top tappet, Grundge;EA.106792;Eaton;106792;;;1;pcs;Switching device / relay / contactor;;;LS-S11D/F;Relays, contactors;;;;;;;;;;;4015081065592;;
+Eaton LS-S11D/F – position switch, Top tappet, Grundge;EA.106792;Eaton;106792;;;1;pcs;Switching device / relay / contactor;;;LS-S11D/F;Relays, contactors;;;;;31;61;33.5;;;;4015081065592;;
 Eaton T0-1-15511/IVS – Ein/Aus-Taste, 20 A, Installations-Verte;EA.026994;Eaton;026994;;;1;pcs;Switching device / relay / contactor;;;T0-1-15511/IVS;Relays, contactors;;20 A;;;45;80;63;;;;4015080269946;;
 Eaton T0-5-33/E – Pole changer, 20 A, Installation, 5 Baueinhei;EA.014635;Eaton;014635;;;1;pcs;Switching device / relay / contactor;;;T0-5-33/E;Relays, contactors;;20 A;;;48;48;101;;;;4015080146353;;
 Eaton T5B-6-15898/Z – Wende-Stern-Dreieck-switch, 63 A, Zwis;EA.091786;Eaton;091786;;;1;pcs;Switching device / relay / contactor;;;T5B-6-15898/Z;Relays, contactors;;63 A;;;;;;;;;4015080917861;;
@@ -9289,7 +9289,7 @@ Eaton T0-2-95/IVS – Step switch, 20 A, Installations-Vert;EA.012237;Eaton;0122
 Eaton DILMS12-23(230V50HZ, – Safety contactor, 380 V 400 V: 5,5 kW,;EA.191742;Eaton;191742;;;1;pcs;Switching device / relay / contactor;;;DILMS12-23(230V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922550;;5,5 kW
 Eaton T0-2-8324/I1/SVB-SW – Main switch, T0, 20 A, surface-mount, 2 Bauei;EA.218979;Eaton;218979;;;1;pcs;Switching device / relay / contactor;;;T0-2-8324/I1/SVB-SW;Relays, contactors;;20 A;;;80;137;95;;;;4015082189792;;
 Eaton NZM1-XAHIV208-250AC/ – Shunt release, 208-240VAC/DC, +1;EA.259782;Eaton;259782;;;1;pcs;Switching device / relay / contactor;;;NZM1-XAHIV208-250AC/;Relays, contactors;240VAC;;;;;;;;;;4015082597825;;
-Eaton DILMS40-22(230V50HZ, – Safety contactor, 380 V 400 V: 18,5 kW,;EA.191746;Eaton;191746;;;1;pcs;Switching device / relay / contactor;;;DILMS40-22(230V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922598;;18,5 kW
+Eaton DILMS40-22(230V50HZ, – Safety contactor, 380 V 400 V: 18,5 kW,;EA.191746;Eaton;191746;;;1;pcs;Switching device / relay / contactor;;;DILMS40-22(230V50HZ,;Relays, contactors;380 V;;;;55;115;147;;;;4015081922598;;18,5 kW
 Eaton CI-K4X-160-M-NA – Insulated enclosure, H x B x T = 240 x 1;EA.231233;Eaton;231233;;;1;pcs;Switching device / relay / contactor;;;CI-K4X-160-M-NA;Relays, contactors;;;;;;;240;;;;4015082312336;;
 Eaton P1-32/I2/SVB-NA – Main switch, P1, 32 A, surface-mount, 3-pole;EA.255891;Eaton;255891;;;1;pcs;Switching device / relay / contactor;;;P1-32/I2/SVB-NA;Relays, contactors;;32 A;;;100;180;115;;;;4015082558918;;
 Eaton LSM-XS – Federstab, metal;EA.266163;Eaton;266163;;;1;pcs;Switching device / relay / contactor;;;LSM-XS;Relays, contactors;;;;;;;;;;;4015082661632;;
@@ -9330,21 +9330,21 @@ Eaton LS-XL – Roller lever, long;EA.266123;Eaton;266123;;;1;pcs;Switching devi
 Eaton LSE-02 – Safety position switch, LSE, Posit;EA.266122;Eaton;266122;;;1;pcs;Switching device / relay / contactor;;;LSE-02;Relays, contactors;;;;;;;;;;;4015082661229;;
 Eaton LSE-11 – Safety position switch, LSE, Posit;EA.266121;Eaton;266121;;;1;pcs;Switching device / relay / contactor;;;LSE-11;Relays, contactors;;;;;;;;;;;4015082661212;;
 Eaton LS-20 – position switch, Top tappet, Grundge;EA.266120;Eaton;266120;;;1;pcs;Switching device / relay / contactor;;;LS-20;Relays, contactors;;;;;;;;;;;4015082661205;;
-Eaton LS-11NO/RLA – position switch, Roller lever verstellb;EA.266119;Eaton;266119;;;1;pcs;Switching device / relay / contactor;;;LS-11S/RLA;Relays, contactors;;;;;;;;;;;4015082661199;;
-Eaton LS-11NO/P – position switch, roller plunger, Komple;EA.266118;Eaton;266118;;;1;pcs;Switching device / relay / contactor;;;LS-11S/P;Relays, contactors;;;;;;;;;;;4015082661182;;
-Eaton LS-11NO/RL – position switch, Swing lever, Komplet;EA.266117;Eaton;266117;;;1;pcs;Switching device / relay / contactor;;;LS-11S/RL;Relays, contactors;;;;;;;;;;;4015082661175;;
-Eaton LS-11NO/L – position switch, Roller lever, Komplett;EA.266116;Eaton;266116;;;1;pcs;Switching device / relay / contactor;;;LS-11S/L;Relays, contactors;;;;;;;;;;;4015082661168;;
-Eaton LS-11D/L – position switch, Roller lever, Komplett;EA.266115;Eaton;266115;;;1;pcs;Switching device / relay / contactor;;;LS-11D/L;Relays, contactors;;;;;;;;;;;4015082661151;;
+Eaton LS-11NO/RLA – position switch, Roller lever verstellb;EA.266119;Eaton;266119;;;1;pcs;Switching device / relay / contactor;;;LS-11S/RLA;Relays, contactors;;;;;31;61;33.5;;;;4015082661199;;
+Eaton LS-11NO/P – position switch, roller plunger, Komple;EA.266118;Eaton;266118;;;1;pcs;Switching device / relay / contactor;;;LS-11S/P;Relays, contactors;;;;;31;61;33.5;;;;4015082661182;;
+Eaton LS-11NO/RL – position switch, Swing lever, Komplet;EA.266117;Eaton;266117;;;1;pcs;Switching device / relay / contactor;;;LS-11S/RL;Relays, contactors;;;;;31;61;33.5;;;;4015082661175;;
+Eaton LS-11NO/L – position switch, Roller lever, Komplett;EA.266116;Eaton;266116;;;1;pcs;Switching device / relay / contactor;;;LS-11S/L;Relays, contactors;;;;;31;61;33.5;;;;4015082661168;;
+Eaton LS-11D/L – position switch, Roller lever, Komplett;EA.266115;Eaton;266115;;;1;pcs;Switching device / relay / contactor;;;LS-11D/L;Relays, contactors;;;;;31;61;33.5;;;;4015082661151;;
 Eaton LS-11D – position switch, Top tappet, Grundge;EA.266114;Eaton;266114;;;1;pcs;Switching device / relay / contactor;;;LS-11D;Relays, contactors;;;;;;;;;;;4015082661144;;
-Eaton LS-11/RLA – position switch, Roller lever verstellb;EA.266113;Eaton;266113;;;1;pcs;Switching device / relay / contactor;;;LS-11/RLA;Relays, contactors;;;;;;;;;;;4015082661137;;
-Eaton LS-11/P – position switch, roller plunger, Komple;EA.266112;Eaton;266112;;;1;pcs;Switching device / relay / contactor;;;LS-11/P;Relays, contactors;;;;;;;;;;;4015082661120;;
-Eaton LS-11/RL – position switch, Swing lever, Komplet;EA.266111;Eaton;266111;;;1;pcs;Switching device / relay / contactor;;;LS-11/RL;Relays, contactors;;;;;;;;;;;4015082661113;;
-Eaton LS-11/L – position switch, Roller lever, Komplett;EA.266110;Eaton;266110;;;1;pcs;Switching device / relay / contactor;;;LS-11/L;Relays, contactors;;;;;;;;;;;4015082661106;;
+Eaton LS-11/RLA – position switch, Roller lever verstellb;EA.266113;Eaton;266113;;;1;pcs;Switching device / relay / contactor;;;LS-11/RLA;Relays, contactors;;;;;31;61;33.5;;;;4015082661137;;
+Eaton LS-11/P – position switch, roller plunger, Komple;EA.266112;Eaton;266112;;;1;pcs;Switching device / relay / contactor;;;LS-11/P;Relays, contactors;;;;;31;61;33.5;;;;4015082661120;;
+Eaton LS-11/RL – position switch, Swing lever, Komplet;EA.266111;Eaton;266111;;;1;pcs;Switching device / relay / contactor;;;LS-11/RL;Relays, contactors;;;;;31;61;33.5;;;;4015082661113;;
+Eaton LS-11/L – position switch, Roller lever, Komplett;EA.266110;Eaton;266110;;;1;pcs;Switching device / relay / contactor;;;LS-11/L;Relays, contactors;;;;;31;61;33.5;;;;4015082661106;;
 Eaton LS-11 – position switch, Top tappet, Grundge;EA.266109;Eaton;266109;;;1;pcs;Switching device / relay / contactor;;;LS-11;Relays, contactors;;;;;;;;;;;4015082661090;;
 Eaton LS-02 – position switch, Top tappet, Grundge;EA.266107;Eaton;266107;;;1;pcs;Switching device / relay / contactor;;;LS-02;Relays, contactors;;;;;;;;;;;4015082661076;;
-Eaton LS-11NO/RR – position switch, Rod lever, Komplet;EA.266106;Eaton;266106;;;1;pcs;Switching device / relay / contactor;;;LS-11S/RR;Relays, contactors;;;;;;;;;;;4015082661069;;
+Eaton LS-11NO/RR – position switch, Rod lever, Komplet;EA.266106;Eaton;266106;;;1;pcs;Switching device / relay / contactor;;;LS-11S/RR;Relays, contactors;;;;;31;61;33.5;;;;4015082661069;;
 Eaton LS-11NO – position switch, Top tappet, Grundge;EA.266105;Eaton;266105;;;1;pcs;Switching device / relay / contactor;;;LS-11S;Relays, contactors;;;;;;;;;;;4015082661052;;
-Eaton LS-11NO/S – position switch, Federstab, Komplettge;EA.266104;Eaton;266104;;;1;pcs;Switching device / relay / contactor;;;LS-11S/S;Relays, contactors;;;;;;;;;;;4015082661045;;
+Eaton LS-11NO/S – position switch, Federstab, Komplettge;EA.266104;Eaton;266104;;;1;pcs;Switching device / relay / contactor;;;LS-11S/S;Relays, contactors;;;;;31;61;33.5;;;;4015082661045;;
 Eaton T0-2-15169/EA/SVB – Main switch, T0, 20 A, Installation, 2 Bauei;EA.007975;Eaton;007975;;;1;pcs;Switching device / relay / contactor;;;T0-2-15169/EA/SVB;Relays, contactors;;20 A;;;48;48;73;;;;4015080079750;;
 Eaton P3-100/M4/SVB/HI11 – Main switch, P3, 100 A, Zwischenbau, 3;EA.172822;Eaton;172822;;;1;pcs;Switching device / relay / contactor;;;P3-100/M4/SVB/HI11;Relays, contactors;;100 A;;;;;;;;;4015081694068;;
 Eaton P3-80/EA/SVB/N – P3 Main switch, 80 A, Installation, 4-pole,;EA.EP-400927;Eaton;EP-400927;;;1;pcs;Switching device / relay / contactor;;;P3-80/EA/SVB/N;Relays, contactors;;80 A;;;;;;;;;4015082962869;;
@@ -9534,7 +9534,7 @@ Eaton T0-6-SOND*/E – Special switch, T0, 20 A, Installation, 6 Baue;EA.907770;
 Eaton NZM2/3-XUHIV2024AC – Undervoltage release, 24 VAC, + 2 vore;EA.259640;Eaton;259640;;;1;pcs;Switching device / relay / contactor;;;NZM2/3-XUHIV2024AC;Relays, contactors;24 VAC;;;;;;;;;;4015082596408;;
 Eaton NZM2-XTVDVR-0 – door-coupling rotary handle, red-yellow, size 2;EA.279401;Eaton;279401;;;1;pcs;Switching device / relay / contactor;;;NZM2-XTVDVR-0;Relays, contactors;;;;;;;;;;;4015082794019;;
 Eaton NZM3-XTVDVR-0 – door-coupling rotary handle, red-yellow, size 3;EA.279402;Eaton;279402;;;1;pcs;Switching device / relay / contactor;;;NZM3-XTVDVR-0;Relays, contactors;;;;;;;;;;;4015082794026;;
-Eaton LS-S11/RLA – position switch, Roller lever verstellb;EA.106790;Eaton;106790;;;1;pcs;Switching device / relay / contactor;;;LS-S11/RLA;Relays, contactors;;;;;;;;;;;4015081065578;;
+Eaton LS-S11/RLA – position switch, Roller lever verstellb;EA.106790;Eaton;106790;;;1;pcs;Switching device / relay / contactor;;;LS-S11/RLA;Relays, contactors;;;;;31;61;33.5;;;;4015081065578;;
 Eaton NZM3-XTVD – door-coupling rotary handle, lockable, Size;EA.260170;Eaton;260170;;;1;pcs;Switching device / relay / contactor;;;NZM3-XTVD;Relays, contactors;;;;;;;;;;;4015082601706;;
 Eaton ETR2-12 – Time relay, 0,05s-100h, 24-240VAC 50/60H;EA.262686;Eaton;262686;;;1;pcs;Switching device / relay / contactor;;;ETR2-12;Relays, contactors;240VAC;;;;;;;;;;4015082626860;;
 Eaton NZM1-XSTS – Control line connection, Schraubverbindu;EA.260150;Eaton;260150;;;1;pcs;Switching device / relay / contactor;;;NZM1-XSTS;Relays, contactors;;;;;;;;;;;4015082601508;;
@@ -9577,13 +9577,13 @@ Eaton PKZ0-XRH62 – Tuerkupplungsgriff, EN60204, NA Type;EA.106138;Eaton;106138
 Eaton ETR4-11-A – Time relay, 1CO, 0,05s-100h, 24-240V50/60;EA.031882;Eaton;031882;;;1;pcs;Switching device / relay / contactor;;;ETR4-11-A;Relays, contactors;;;;;;;;;;;4015080318828;;
 Eaton ETR4-51-A – Time relay, Stern-Dreieck, 50 ms, 1CO, 3-;EA.031884;Eaton;031884;;;1;pcs;Switching device / relay / contactor;;;ETR4-51-A;Relays, contactors;;;;;;;;;;;4015080318842;;
 Eaton T0-3-8426/E – Auxiliary phase switch, 20 A, Installation, 3 Kon;EA.000982;Eaton;000982;;;1;pcs;Switching device / relay / contactor;;;T0-3-8426/E;Relays, contactors;;20 A;;;48;48;82;;;;4015080009825;;
-Eaton LS-11NO-CC/RLA40R – position switch, Roller lever verstellb;EA.179676;Eaton;179676;;;1;pcs;Switching device / relay / contactor;;;LS-11S-CC/RLA40R;Relays, contactors;;;;;;;;;;;4015081747368;;
+Eaton LS-11NO-CC/RLA40R – position switch, Roller lever verstellb;EA.179676;Eaton;179676;;;1;pcs;Switching device / relay / contactor;;;LS-11S-CC/RLA40R;Relays, contactors;;;;;31;61;33.5;;;;4015081747368;;
 Eaton DDC-160/2 – DC-Switch-disconnector, 160 A, 2-pole, 2;EA.6098933;Eaton;6098933;;;1;pcs;Switching device / relay / contactor;;;DDC-160/2;Relays, contactors;;160 A;;;;;;;;;8711426213043;;
 Eaton T0-7-8371/E – Toggle switch, T0, 20 A, Installation, 7 Baueinhe;EA.016003;Eaton;016003;;;1;pcs;Switching device / relay / contactor;;;T0-7-8371/E;Relays, contactors;;20 A;;;48;48;120;;;;4015080160038;;
 Eaton K2DG/P – Drehgriff, 8 mm, Door installation, grey, Curtain;EA.1818037;Eaton;1818037;;;1;pcs;Switching device / relay / contactor;;;K2DG/P;Relays, contactors;;;;;;;;;;;8711426853638;;
 Eaton M22-PVT30/FK02/FIY1 – NOT-HALT-/NOT-AUS-Taste, RMQ-Titan, Pilz;EA.199353;Eaton;199353;;;1;pcs;Switching device / relay / contactor;;;M22-PVT30/FK02/FIY1;Relays, contactors;;;;;;;;;;;4015081975990;;
 Eaton P3-80/V/SVB – P3 Main switch, 80 A, Zwischenbau, 3-p;EA.EP-400963;Eaton;EP-400963;;;1;pcs;Switching device / relay / contactor;;;P3-80/V/SVB;Relays, contactors;;80 A;;;;;;;;;4015082963187;;
-Eaton LS-11NO/RL-M12A – position switch, Swing lever, Komplet;EA.178142;Eaton;178142;;;1;pcs;Switching device / relay / contactor;;;LS-11S/RL-M12A;Relays, contactors;;;;;;;;;;;4015081734658;;
+Eaton LS-11NO/RL-M12A – position switch, Swing lever, Komplet;EA.178142;Eaton;178142;;;1;pcs;Switching device / relay / contactor;;;LS-11S/RL-M12A;Relays, contactors;;;;;31;61;33.5;;;;4015081734658;;
 Eaton DMM-160/4/SE4/P-G – Switch-disconnector, DMM, 160 A, 4-pole,;EA.197330;Eaton;197330;;;1;pcs;Switching device / relay / contactor;;;DMM-160/4/SE4/P-G;Relays, contactors;;160 A;;;;;;;;;4015080897002;;
 Eaton ZFS*-NZM7 – Externes Warning sign, Eintragung according to de;EA.999978;Eaton;999978;;;1;pcs;Switching device / relay / contactor;;;ZFS*-NZM7;Relays, contactors;;;;;;;;;;;;;
 Eaton PV-25A-4P-AC-I2/SVB- – Main switch, P1, 25 A, surface-mount, 3-pole;EA.199536;Eaton;199536;;;1;pcs;Switching device / relay / contactor;;;PV-25A-4P-AC-I2/SVB-;Relays, contactors;;25 A;;;;;;;;;5027590552165;;
@@ -9637,7 +9637,7 @@ Eaton C22-D-X-K11-P62 – Push button, flat, momentary, 1 S, 1 Ö, K;EA.185605;E
 Eaton DILMS17-23(230V50HZ, – Safety contactor, 380 V 400 V: 7,5 kW,;EA.191743;Eaton;191743;;;1;pcs;Switching device / relay / contactor;;;DILMS17-23(230V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922567;;7,5 kW
 Eaton T3-3-15681/I2/SVB – Main switch, 3 pole + N + 1 S + 1 Ö, 3;EA.207204;Eaton;207204;;;1;pcs;Switching device / relay / contactor;;;T3-3-15681/I2/SVB;Relays, contactors;;;;;;;;;;;4015082072049;;
 Eaton DILMS115-22(RDC24) – Safety contactor, 380 V 400 V: 55 kW, 2;EA.191718;Eaton;191718;;;1;pcs;Switching device / relay / contactor;;;DILMS115-22(RDC24);Relays, contactors;380 V;;;;;;;;;;4015081922314;;55 kW
-Eaton DILMS65-22(RDC24) – Safety contactor, 380 V 400 V: 30 kW, 2;EA.191715;Eaton;191715;;;1;pcs;Switching device / relay / contactor;;;DILMS65-22(RDC24);Relays, contactors;380 V;;;;;;;;;;4015081922284;;30 kW
+Eaton DILMS65-22(RDC24) – Safety contactor, 380 V 400 V: 30 kW, 2;EA.191715;Eaton;191715;;;1;pcs;Switching device / relay / contactor;;;DILMS65-22(RDC24);Relays, contactors;380 V;;;;55;115;147;;;;4015081922284;;30 kW
 Eaton DILMS32-23(RDC24) – Safety contactor, 380 V 400 V: 15 kW, 2;EA.191712;Eaton;191712;;;1;pcs;Switching device / relay / contactor;;;DILMS32-23(RDC24);Relays, contactors;380 V;;;;;;;;;;4015081922253;;15 kW
 Eaton DILMS80-22(RDC24) – Safety contactor, 380 V 400 V: 37 kW, 2;EA.191716;Eaton;191716;;;1;pcs;Switching device / relay / contactor;;;DILMS80-22(RDC24);Relays, contactors;380 V;;;;;;;;;;4015081922291;;37 kW
 Eaton MSC-R-10-M9(24VDC)/B – Wendestarter, 380 V 400 V 415 V: 4 kW, I;EA.103006;Eaton;103006;;;1;pcs;Switching device / relay / contactor;;;MSC-R-10-M9(24VDC)/B;Relays, contactors;380 V;;;;90;180;95;;;;4015081028450;;4 kW
@@ -9658,7 +9658,7 @@ Eaton MSC-DE-1,2-M7(230V50 – Direktstarter, 380 V 400 V 415 V: 0,37 k;EA.12173
 Eaton MSC-DE-12-M7(230V50H – Direktstarter, 380 V 400 V 415 V: 3 kW,;EA.121739;Eaton;121739;;;1;pcs;Switching device / relay / contactor;;;MSC-DE-12-M7(230V50H;Relays, contactors;380 V;;;;;;;;;;4015081195497;;3 kW
 Eaton MSC-DME-12-M17(230V5 – Direktstarter, 3-pole, 1,5 - 5,5 kW/400;EA.192755;Eaton;192755;;;1;pcs;Switching device / relay / contactor;;;MSC-DME-12-M17(230V5;Relays, contactors;;;;;;;;;;;4015081934997;;5,5 kW
 Eaton MSC-DME-32-M17(230V5 – Direktstarter, 3-pole, 4 - 7,5 kW/400 V;EA.192756;Eaton;192756;;;1;pcs;Switching device / relay / contactor;;;MSC-DME-32-M17(230V5;Relays, contactors;400 V;;;;;;;;;;4015081935000;;7,5 kW
-Eaton LS-S11S/F – position switch, Top tappet, Grundge;EA.106799;Eaton;106799;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/F;Relays, contactors;;;;;;;;;;;4015081065660;;
+Eaton LS-S11S/F – position switch, Top tappet, Grundge;EA.106799;Eaton;106799;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/F;Relays, contactors;;;;;31;61;33.5;;;;4015081065660;;
 Eaton SHB0N4X – Griffsperre for Padlock, black;EA.191849;Eaton;191849;;;1;pcs;Switching device / relay / contactor;;;SHB0N4X;Relays, contactors;;;;;;;;;;;4015081923700;;
 Eaton R9C3030U – Switch-disconnector, R9, UL98, 30 A, Zwisc;EA.191853;Eaton;191853;;;1;pcs;Switching device / relay / contactor;;;R9C3030U;Relays, contactors;;30 A;;;;;;;;;4015081923748;;
 Eaton SF320SH5X5 – Antriebswelle 320 mm;EA.191862;Eaton;191862;;;1;pcs;Switching device / relay / contactor;;;SF320SH5X5;Relays, contactors;;;;;;;;;;;4015081923830;;
@@ -9689,7 +9689,7 @@ Eaton C22-DR-X-K11-P65 – Push button, flat, rastend, 1 S, 1 Ö, K;EA.185632;Ea
 Eaton NZM4-XKV95-2KB – Connection widening, 3p, 2 Bolzen, Gr;EA.119861;Eaton;119861;;;1;pcs;Switching device / relay / contactor;;;NZM4-XKV95-2KB;Relays, contactors;;;;;;;;;;;4015081177127;;
 Eaton M30C-FDR-W-X1 – Drucktaste, RMQ-Titan, flat, rastend, w;EA.182938;Eaton;182938;;;1;pcs;Switching device / relay / contactor;;;M30C-FDR-W-X1;Relays, contactors;;;;;46;30;36;;;;4015081778652;;
 Eaton DILM12-XEK – Feed block, for DILM7-12;EA.240083;Eaton;240083;;;1;pcs;Switching device / relay / contactor;;;DILM12-XEK;Relays, contactors;;;;;45;68;75;;;;4015082400835;;
-Eaton DILMS40-22(RDC24) – Safety contactor, 380 V 400 V: 18,5 kW,;EA.191713;Eaton;191713;;;1;pcs;Switching device / relay / contactor;;;DILMS40-22(RDC24);Relays, contactors;380 V;;;;;;;;;;4015081922260;;18,5 kW
+Eaton DILMS40-22(RDC24) – Safety contactor, 380 V 400 V: 18,5 kW,;EA.191713;Eaton;191713;;;1;pcs;Switching device / relay / contactor;;;DILMS40-22(RDC24);Relays, contactors;380 V;;;;55;115;147;;;;4015081922260;;18,5 kW
 Eaton IZMX-OTS40-1 – signalling switch triggered, 2CO;EA.184118;Eaton;184118;;;1;pcs;Switching device / relay / contactor;;;IZMX-OTS40-1;Relays, contactors;;;;;;;;;;;4015081783205;;
 Eaton IZMX-TF163-1600-1 – terminals, Front, 1600A, IZMX16, 3p;EA.183980;Eaton;183980;;;1;pcs;Switching device / relay / contactor;;;IZMX-TF163-1600-1;Relays, contactors;;1600A;;;;;;;;;4015081782994;;
 Eaton NZM1-4-XFI300U – Erdschlussfreigabe, 300mA, 4p, Unterseit;EA.104613;Eaton;104613;;;1;pcs;Switching device / relay / contactor;;;NZM1-4-XFI300U;Relays, contactors;;300mA;;;;;;;;;4015081044238;;
@@ -9776,7 +9776,7 @@ Eaton C22-DL-W-K10-24-P5 – Leuchtdrucktaste, flat, momentary, 1 S, w;EA.181307
 Eaton C22-L-G-24-P5 – Indicator light, flat, cable (black) with;EA.181139;Eaton;181139;;;1;pcs;Switching device / relay / contactor;;;C22-L-G-24-P5;Relays, contactors;;;;;29.7;29.7;55;;;;4015081760787;;
 Eaton C22-L-W-24-P5 – Indicator light, flat, cable (black) with;EA.181059;Eaton;181059;;;1;pcs;Switching device / relay / contactor;;;C22-L-W-24-P5;Relays, contactors;;;;;29.7;29.7;55;;;;4015081759989;;
 Eaton C22-L-R-24-P5 – Indicator light, flat, cable (black) with;EA.181141;Eaton;181141;;;1;pcs;Switching device / relay / contactor;;;C22-L-R-24-P5;Relays, contactors;;;;;29.7;29.7;55;;;;4015081760800;;
-Eaton LS-S11-CC – position switch, Top tappet, Grundge;EA.176889;Eaton;176889;;;1;pcs;Switching device / relay / contactor;;;LS-S11-CC;Relays, contactors;;;;;;;;;;;4015081713318;;
+Eaton LS-S11-CC – position switch, Top tappet, Grundge;EA.176889;Eaton;176889;;;1;pcs;Switching device / relay / contactor;;;LS-S11-CC;Relays, contactors;;;;;31;61;33.5;;;;4015081713318;;
 Eaton T3-2-2092CH/I2/SVB-S – safety switch SUVA, T3, 32 A, Aufb;EA.172960;Eaton;172960;;;1;pcs;Switching device / relay / contactor;;;T3-2-2092CH/I2/SVB-S;Relays, contactors;;32 A;;;;;;;;;4015081695485;;
 Eaton NZM2-XAP7 – mounting-Adapter plate, NZM2/NZM7;EA.119381;Eaton;119381;;;1;pcs;Switching device / relay / contactor;;;NZM2-XAP7;Relays, contactors;;;;;;;;;;;4015081175079;;
 Eaton DILM12-10(208V60HZ) – Power contactor, 3-pole, 380 V 400 V 5,;EA.276824;Eaton;276824;;;1;pcs;Switching device / relay / contactor;;;DILM12-10(208V60HZ);Relays, contactors;380 V;;;;45;68;75;;;;4015082768249;;
@@ -9870,8 +9870,8 @@ Eaton ZFS66-P3 – Carrier with backing plate, Verwendbar for T5, T5;EA.205554;E
 Eaton T0-4-15700/V/SVB – Main switch, T0, 20 A, Zwischenbau, 4;EA.008241;Eaton;008241;;;1;pcs;Switching device / relay / contactor;;;T0-4-15700/V/SVB;Relays, contactors;;20 A;;;;;;;;;4015080082415;;
 Eaton P3-63/I4/SVB-SW-NA – Main switch, P3, 63 A, surface-mount, 3-pole;EA.255898;Eaton;255898;;;1;pcs;Switching device / relay / contactor;;;P3-63/I4/SVB-SW-NA;Relays, contactors;;63 A;;;160;180;139;;;;4015082558987;;
 Eaton IZMX-PLPC16-M-OFF-1 – Mit Padlock verriegelbare Druckt;EA.184229;Eaton;184229;;;1;pcs;Switching device / relay / contactor;;;IZMX-PLPC16-M-OFF-1;Relays, contactors;;;;;;;;;;;4015081783922;;
-Eaton LS-11NO/S-M12A – position switch, Federstab, Komplettge;EA.178145;Eaton;178145;;;1;pcs;Switching device / relay / contactor;;;LS-11S/S-M12A;Relays, contactors;;;;;;;;;;;4015081734689;;
-Eaton LS-11-CC-ZB – position switch, 1NO+1NC, Kuppenstössel,;EA.177188;Eaton;177188;;;1;pcs;Switching device / relay / contactor;;;LS-11-CC-ZB;Relays, contactors;;;;;;;;;;;4015081716326;;
+Eaton LS-11NO/S-M12A – position switch, Federstab, Komplettge;EA.178145;Eaton;178145;;;1;pcs;Switching device / relay / contactor;;;LS-11S/S-M12A;Relays, contactors;;;;;31;61;33.5;;;;4015081734689;;
+Eaton LS-11-CC-ZB – position switch, 1NO+1NC, Kuppenstössel,;EA.177188;Eaton;177188;;;1;pcs;Switching device / relay / contactor;;;LS-11-CC-ZB;Relays, contactors;;;;;31;61;33.5;;;;4015081716326;;
 Eaton LS-S02A – position switch, Top tappet, Grundge;EA.116703;Eaton;116703;;;1;pcs;Switching device / relay / contactor;;;LS-S02A;Relays, contactors;;;;;;;;;;;4015081164486;;
 Eaton T3-3-15453/E – Toggle switch, 32 A, Installation, 3 Kontakteinhe;EA.090343;Eaton;090343;;;1;pcs;Switching device / relay / contactor;;;T3-3-15453/E;Relays, contactors;;32 A;;;61;54;109;;;;4015080903437;;
 Eaton S711-34012DC – Softstarter, 12 A, 200 - 575 V AC, Us =;EA.EP-401532;Eaton;EP-401532;;;1;pcs;Switching device / relay / contactor;;;S711-34012DC;Relays, contactors;575 V AC;12 A;;;;;;;;;4015082971045;;
@@ -10567,7 +10567,7 @@ Eaton T0-2-1/I1/SVA(A) – EIN-AUS-switch, T0, 20 A, surface-mount, 3-po;EA.2070
 Eaton NZM3-XDGV – Drehgriff, abschliessbar, Size 3;EA.100763;Eaton;100763;;;1;pcs;Switching device / relay / contactor;;;NZM3-XDGV;Relays, contactors;;;;;;;;;;;4015081006632;;
 Eaton CI-PKZ0-GM – Insulated enclosure, IP55_x, Drehgriff s;EA.260089;Eaton;260089;;;1;pcs;Switching device / relay / contactor;;;CI-PKZ0-GM;Relays, contactors;;;;;;;;;;;4015082600891;;
 Eaton P1-25/I2/SVB/N – Main switch, P1, 25 A, surface-mount, 3-pole;EA.207298;Eaton;207298;;;1;pcs;Switching device / relay / contactor;;;P1-25/I2/SVB/N;Relays, contactors;;25 A;;;100;180;115;;;;4015082072988;;
-Eaton LS-11/RL-M12A – position switch, Swing lever, Komplet;EA.178138;Eaton;178138;;;1;pcs;Switching device / relay / contactor;;;LS-11/RL-M12A;Relays, contactors;;;;;;;;;;;4015081734610;;
+Eaton LS-11/RL-M12A – position switch, Swing lever, Komplet;EA.178138;Eaton;178138;;;1;pcs;Switching device / relay / contactor;;;LS-11/RL-M12A;Relays, contactors;;;;;31;61;33.5;;;;4015081734610;;
 Eaton PKM0-0,4 – Short circuit protection switch, Iu 0,4 A, Irm;EA.072722;Eaton;072722;;;1;pcs;Switching device / relay / contactor;;;PKM0-0,4;Relays, contactors;;0,4 A;;;;;;;;;4015080727224;;
 Eaton CI-PKZ0-GRM – Insulated enclosure, IP55_x, Drehgriff r;EA.260104;Eaton;260104;;;1;pcs;Switching device / relay / contactor;;;CI-PKZ0-GRM;Relays, contactors;;;;;;;;;;;4015082601041;;
 Eaton DILM150(RAC440) – Power contactor, 3-pole, 380 V 400 V 75;EA.239589;Eaton;239589;;;1;pcs;Switching device / relay / contactor;;;DILM150(RAC440);Relays, contactors;380 V;;;;90;170;160;;;;4015082395896;;
@@ -10737,17 +10737,17 @@ Eaton N3-400 – Circuit breaker 3p 400 A BG3;EA.266019;Eaton;266019;;;1;pcs;Swi
 Eaton N2-160-BT – Circuit breaker 3p 160 A Connection terminals;EA.110311;Eaton;110311;;;1;pcs;Switching device / relay / contactor;;;N2-160-BT;Relays, contactors;;160 A;;;;;;;;;4015081098590;;
 Eaton N2-200-BT – Circuit breaker 3p 200 A Connection terminals;EA.110312;Eaton;110312;;;1;pcs;Switching device / relay / contactor;;;N2-200-BT;Relays, contactors;;200 A;;;;;;;;;4015081098606;;
 Eaton N2-250-BT – Circuit breaker 3p 250 A Connection terminals;EA.110313;Eaton;110313;;;1;pcs;Switching device / relay / contactor;;;N2-250-BT;Relays, contactors;;250 A;;;;;;;;;4015081098613;;
-Eaton LS-02/L – position switch, Roller lever, Komplett;EA.266108;Eaton;266108;;;1;pcs;Switching device / relay / contactor;;;LS-02/L;Relays, contactors;;;;;;;;;;;4015082661083;;
-Eaton LS-S11-24DFT-ZBZ/X – position switch, 1NO+1NC, Basis, Federkr;EA.106829;Eaton;106829;;;1;pcs;Switching device / relay / contactor;;;LS-S11-24DFT-ZBZ/X;Relays, contactors;;;;;;;;;;;4015081065899;;
-Eaton LS-S02-24DFT-ZBZ/X – position switch, 2 Ö, Basis, Federkraf;EA.106823;Eaton;106823;;;1;pcs;Switching device / relay / contactor;;;LS-S02-24DFT-ZBZ/X;Relays, contactors;;;;;;;;;;;4015081065837;;
-Eaton LS-S11-120AFT-ZBZ/X – position switch, 1NO+1NC, Basis, Federkr;EA.106825;Eaton;106825;;;1;pcs;Switching device / relay / contactor;;;LS-S11-120AFT-ZBZ/X;Relays, contactors;;;;;;;;;;;4015081065851;;
-Eaton LS-S11-230AFT-ZBZ/X – position switch, 1NO+1NC, Basis, Federkr;EA.106827;Eaton;106827;;;1;pcs;Switching device / relay / contactor;;;LS-S11-230AFT-ZBZ/X;Relays, contactors;;;;;;;;;;;4015081065875;;
-Eaton LS-S11-230AMT-ZBZ/X – position switch, 1NO+1NC, Basis, Magnetk;EA.106828;Eaton;106828;;;1;pcs;Switching device / relay / contactor;;;LS-S11-230AMT-ZBZ/X;Relays, contactors;;;;;;;;;;;4015081065882;;
-Eaton LS-S11-24DMT-ZBZ/X – position switch, 1NO+1NC, Basis, Magnetk;EA.106830;Eaton;106830;;;1;pcs;Switching device / relay / contactor;;;LS-S11-24DMT-ZBZ/X;Relays, contactors;;;;;;;;;;;4015081065905;;
+Eaton LS-02/L – position switch, Roller lever, Komplett;EA.266108;Eaton;266108;;;1;pcs;Switching device / relay / contactor;;;LS-02/L;Relays, contactors;;;;;31;61;33.5;;;;4015082661083;;
+Eaton LS-S11-24DFT-ZBZ/X – position switch, 1NO+1NC, Basis, Federkr;EA.106829;Eaton;106829;;;1;pcs;Switching device / relay / contactor;;;LS-S11-24DFT-ZBZ/X;Relays, contactors;;;;;37;170;55;;;;4015081065899;;
+Eaton LS-S02-24DFT-ZBZ/X – position switch, 2 Ö, Basis, Federkraf;EA.106823;Eaton;106823;;;1;pcs;Switching device / relay / contactor;;;LS-S02-24DFT-ZBZ/X;Relays, contactors;;;;;37;170;55;;;;4015081065837;;
+Eaton LS-S11-120AFT-ZBZ/X – position switch, 1NO+1NC, Basis, Federkr;EA.106825;Eaton;106825;;;1;pcs;Switching device / relay / contactor;;;LS-S11-120AFT-ZBZ/X;Relays, contactors;;;;;37;170;55;;;;4015081065851;;
+Eaton LS-S11-230AFT-ZBZ/X – position switch, 1NO+1NC, Basis, Federkr;EA.106827;Eaton;106827;;;1;pcs;Switching device / relay / contactor;;;LS-S11-230AFT-ZBZ/X;Relays, contactors;;;;;37;170;55;;;;4015081065875;;
+Eaton LS-S11-230AMT-ZBZ/X – position switch, 1NO+1NC, Basis, Magnetk;EA.106828;Eaton;106828;;;1;pcs;Switching device / relay / contactor;;;LS-S11-230AMT-ZBZ/X;Relays, contactors;;;;;37;170;55;;;;4015081065882;;
+Eaton LS-S11-24DMT-ZBZ/X – position switch, 1NO+1NC, Basis, Magnetk;EA.106830;Eaton;106830;;;1;pcs;Switching device / relay / contactor;;;LS-S11-24DMT-ZBZ/X;Relays, contactors;;;;;37;170;55;;;;4015081065905;;
 Eaton DILM15-10(220V50HZ,2 – Power contactor, 3-pole, 380 V 400 V 7,;EA.290057;Eaton;290057;;;1;pcs;Switching device / relay / contactor;;;DILM15-10(220V50HZ,2;Relays, contactors;380 V;;;;45;68;75;;;;4015082900571;;
 Eaton DILM15-01(230V50HZ,2 – Power contactor, 3-pole, 380 V 400 V 7,;EA.290093;Eaton;290093;;;1;pcs;Switching device / relay / contactor;;;DILM15-01(230V50HZ,2;Relays, contactors;380 V;;;;45;68;75;;;;4015082900939;;
-Eaton LS-S11S/S – position switch, Federstab, Komplettge;EA.106805;Eaton;106805;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/S;Relays, contactors;;;;;;;;;;;4015081065721;;
-Eaton LS-S11S/RR – position switch, Rod lever, Komplet;EA.106804;Eaton;106804;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/RR;Relays, contactors;;;;;;;;;;;4015081065714;;
+Eaton LS-S11S/S – position switch, Federstab, Komplettge;EA.106805;Eaton;106805;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/S;Relays, contactors;;;;;31;61;33.5;;;;4015081065721;;
+Eaton LS-S11S/RR – position switch, Rod lever, Komplet;EA.106804;Eaton;106804;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/RR;Relays, contactors;;;;;31;61;33.5;;;;4015081065714;;
 Eaton CI-K1H-95-TS – Insulated enclosure CI-K1H, H x B x T =;EA.105853;Eaton;105853;;;1;pcs;Switching device / relay / contactor;;;CI-K1H-95-TS;Relays, contactors;;;;;;;;;;;4015081056309;;
 Eaton T5B-4-8902/E – Toggle switch, 63 A, Installation, 4 Baueinheiten;EA.207430;Eaton;207430;;;1;pcs;Switching device / relay / contactor;;;T5B-4-8902/E;Relays, contactors;;63 A;;;;;;;;;4015082074302;;
 Eaton DILM65-XRL – Reversible wiring kit DILM40 to DILM72;EA.101057;Eaton;101057;;;1;pcs;Switching device / relay / contactor;;;DILM65-XRL;Relays, contactors;;;;;55;115;132;;;;4015081009527;;
@@ -10772,7 +10772,7 @@ Eaton BBA-XSM – Busbars-Adapter, 9 mm;EA.101484;Eaton;101484;;;1;pcs;Switching
 Eaton T0-3-15680/EA/SVB-SW – Main switch, T0, 20 A, Installation, 3 Bauei;EA.041248;Eaton;041248;;;1;pcs;Switching device / relay / contactor;;;T0-3-15680/EA/SVB-SW;Relays, contactors;;20 A;;;48;48;82;;;;4015080412489;;
 Eaton T0-3-8451/I1 – Toggle switch, 20 A, surface-mount, 3 Kontakteinhe;EA.207133;Eaton;207133;;;1;pcs;Switching device / relay / contactor;;;T0-3-8451/I1;Relays, contactors;;20 A;;;80;137;95;;;;4015082071332;;
 Eaton MSC-D-32-M32(24VDC) – Direktstarter, 380 V 400 V 415 V: 15 kW,;EA.283170;Eaton;283170;;;1;pcs;Switching device / relay / contactor;;;MSC-D-32-M32(24VDC);Relays, contactors;380 V;;;;;;;;;;4015082831707;;15 kW
-Eaton LS-S11/P – position switch, roller plunger, Komple;EA.106788;Eaton;106788;;;1;pcs;Switching device / relay / contactor;;;LS-S11/P;Relays, contactors;;;;;;;;;;;4015081065554;;
+Eaton LS-S11/P – position switch, roller plunger, Komple;EA.106788;Eaton;106788;;;1;pcs;Switching device / relay / contactor;;;LS-S11/P;Relays, contactors;;;;;31;61;33.5;;;;4015081065554;;
 Eaton DILM40(42V50/60HZ) – Power contactor, 3-pole, 380 V 400 V 18;EA.277771;Eaton;277771;;;1;pcs;Switching device / relay / contactor;;;DILM40(42V50/60HZ);Relays, contactors;380 V;;;;55;115;132;;;;4015082777715;;
 Eaton NZM1-XUL24DC – Undervoltage release 24 V DC;EA.259481;Eaton;259481;;;1;pcs;Switching device / relay / contactor;;;NZM1-XUL24DC;Relays, contactors;24 V DC;;;;;;;;;;4015082594817;;
 Eaton LS-XFG-ZBZ – Actuator, flat, feindrähtig;EA.106831;Eaton;106831;;;1;pcs;Switching device / relay / contactor;;;LS-XFG-ZBZ;Relays, contactors;;;;;;;;;;;4015081065912;;
@@ -10821,7 +10821,7 @@ Eaton BBA2-63 – Busbars-Adapter, 72 mm, 63 A, Tra;EA.101458;Eaton;101458;;;1;p
 Eaton BBA0-25/2TS – busbar adapter, 45 mm, 25 A, Trag;EA.101481;Eaton;101481;;;1;pcs;Switching device / relay / contactor;;;BBA0-25/2TS;Relays, contactors;;25 A;;;;;;;;;4015081014019;;
 Eaton DILER-31-G-C(24VDC) – auxiliary contactor, 24 V DC, S = NO: 3 S;EA.230179;Eaton;230179;;;1;pcs;Switching device / relay / contactor;;;DILER-31-G-C(24VDC);Relays, contactors;24 V DC;;;;45;58;54;;;;4015082301798;;
 Eaton ES-KMS(*)-T0 – Key, KMS2-10, KMS201-400, Closure lau;EA.231973;Eaton;231973;;;1;pcs;Switching device / relay / contactor;;;ES-KMS(*)-T0;Relays, contactors;;;;;;;;;;;;;
-Eaton LS-S11D/LS – position switch, Roller lever, Komplett;EA.106794;Eaton;106794;;;1;pcs;Switching device / relay / contactor;;;LS-S11D/LS;Relays, contactors;;;;;;;;;;;4015081065615;;
+Eaton LS-S11D/LS – position switch, Roller lever, Komplett;EA.106794;Eaton;106794;;;1;pcs;Switching device / relay / contactor;;;LS-S11D/LS;Relays, contactors;;;;;31;61;33.5;;;;4015081065615;;
 Eaton DILEM-01-G(48VDC) – Power contactor, 48 V DC, 3-pole, 380 V;EA.010496;Eaton;010496;;;1;pcs;Switching device / relay / contactor;;;DILEM-01-G(48VDC);Relays, contactors;48 V DC;;;;45;58;54;;;;4015080104964;;
 Eaton DILMP125(RAC240) – Power contactor, 4-pole, 125 A, RAC 240;EA.109905;Eaton;109905;;;1;pcs;Switching device / relay / contactor;;;DILMP125(RAC240);Relays, contactors;;125 A;;;;;;;;;4015081094714;;
 Eaton NZM2-XRAV – operator, on der Back, 3p, abschlie;EA.107247;Eaton;107247;;;1;pcs;Switching device / relay / contactor;;;NZM2-XRAV;Relays, contactors;;;;;;;;;;;4015081070206;;
@@ -10992,31 +10992,31 @@ Eaton LS-02-SW – position switch, Top tappet, Grundge;EA.272009;Eaton;272009;;
 Eaton LS-02-ZB – Safety position switch, LS(4) ZB,;EA.106817;Eaton;106817;;;1;pcs;Switching device / relay / contactor;;;LS-02-ZB;Relays, contactors;;;;;;;;;;;4015081066308;;
 Eaton LS-11-SW – position switch, Top tappet, Grundge;EA.272006;Eaton;272006;;;1;pcs;Switching device / relay / contactor;;;LS-11-SW;Relays, contactors;;;;;;;;;;;4015082720063;;
 Eaton LS-11-ZB – Safety position switch, 1NO+1NC, Kun;EA.106819;Eaton;106819;;;1;pcs;Switching device / relay / contactor;;;LS-11-ZB;Relays, contactors;;;;;;;;;;;4015081066322;;
-Eaton LS-11/LB – position switch, Roller lever, Komplett;EA.290175;Eaton;290175;;;1;pcs;Switching device / relay / contactor;;;LS-11/LB;Relays, contactors;;;;;;;;;;;4015082901752;;
-Eaton LS-11/LS – position switch, Roller lever, Komplett;EA.290173;Eaton;290173;;;1;pcs;Switching device / relay / contactor;;;LS-11/LS;Relays, contactors;;;;;;;;;;;4015082901738;;
-Eaton LS-11NO/F – position switch, Top tappet, Grundge;EA.292367;Eaton;292367;;;1;pcs;Switching device / relay / contactor;;;LS-11S/F;Relays, contactors;;;;;;;;;;;4015082923679;;
+Eaton LS-11/LB – position switch, Roller lever, Komplett;EA.290175;Eaton;290175;;;1;pcs;Switching device / relay / contactor;;;LS-11/LB;Relays, contactors;;;;;31;61;33.5;;;;4015082901752;;
+Eaton LS-11/LS – position switch, Roller lever, Komplett;EA.290173;Eaton;290173;;;1;pcs;Switching device / relay / contactor;;;LS-11/LS;Relays, contactors;;;;;31;61;33.5;;;;4015082901738;;
+Eaton LS-11NO/F – position switch, Top tappet, Grundge;EA.292367;Eaton;292367;;;1;pcs;Switching device / relay / contactor;;;LS-11S/F;Relays, contactors;;;;;31;61;33.5;;;;4015082923679;;
 Eaton LS-20A – position switch, Top tappet, Grundge;EA.292362;Eaton;292362;;;1;pcs;Switching device / relay / contactor;;;LS-20A;Relays, contactors;;;;;;;;;;;4015082923624;;
 Eaton LS-S02 – position switch, Top tappet, Grundge;EA.106729;Eaton;106729;;;1;pcs;Switching device / relay / contactor;;;LS-S02;Relays, contactors;;;;;;;;;;;4015081064960;;
 Eaton LS-S02-ZB – Safety position switch, LS(4) ZB,;EA.106874;Eaton;106874;;;1;pcs;Switching device / relay / contactor;;;LS-S02-ZB;Relays, contactors;;;;;;;;;;;4015081066377;;
-Eaton LS-S02/F – position switch, Top tappet, Grundge;EA.106780;Eaton;106780;;;1;pcs;Switching device / relay / contactor;;;LS-S02/F;Relays, contactors;;;;;;;;;;;4015081064977;;
-Eaton LS-S02/L – position switch, Roller lever, Komplett;EA.106781;Eaton;106781;;;1;pcs;Switching device / relay / contactor;;;LS-S02/L;Relays, contactors;;;;;;;;;;;4015081064984;;
+Eaton LS-S02/F – position switch, Top tappet, Grundge;EA.106780;Eaton;106780;;;1;pcs;Switching device / relay / contactor;;;LS-S02/F;Relays, contactors;;;;;31;61;33.5;;;;4015081064977;;
+Eaton LS-S02/L – position switch, Roller lever, Komplett;EA.106781;Eaton;106781;;;1;pcs;Switching device / relay / contactor;;;LS-S02/L;Relays, contactors;;;;;31;61;33.5;;;;4015081064984;;
 Eaton LS-S11-SW – position switch, Top tappet, Grundge;EA.106807;Eaton;106807;;;1;pcs;Switching device / relay / contactor;;;LS-S11-SW;Relays, contactors;;;;;;;;;;;4015081065745;;
 Eaton LS-S11-ZB – Safety position switch, 1NO+1NC, Kun;EA.106876;Eaton;106876;;;1;pcs;Switching device / relay / contactor;;;LS-S11-ZB;Relays, contactors;;;;;;;;;;;4015081066391;;
-Eaton LS-S11/F – position switch, Top tappet, Grundge;EA.106784;Eaton;106784;;;1;pcs;Switching device / relay / contactor;;;LS-S11/F;Relays, contactors;;;;;;;;;;;4015081065516;;
-Eaton LS-S11/L – position switch, Roller lever, Komplett;EA.106785;Eaton;106785;;;1;pcs;Switching device / relay / contactor;;;LS-S11/L;Relays, contactors;;;;;;;;;;;4015081065523;;
-Eaton LS-S11/LB – position switch, Roller lever, Komplett;EA.106786;Eaton;106786;;;1;pcs;Switching device / relay / contactor;;;LS-S11/LB;Relays, contactors;;;;;;;;;;;4015081065530;;
-Eaton LS-S11/LS – position switch, Roller lever, Komplett;EA.106787;Eaton;106787;;;1;pcs;Switching device / relay / contactor;;;LS-S11/LS;Relays, contactors;;;;;;;;;;;4015081065547;;
-Eaton LS-S11/RL – position switch, Swing lever, Komplet;EA.106789;Eaton;106789;;;1;pcs;Switching device / relay / contactor;;;LS-S11/RL;Relays, contactors;;;;;;;;;;;4015081065561;;
+Eaton LS-S11/F – position switch, Top tappet, Grundge;EA.106784;Eaton;106784;;;1;pcs;Switching device / relay / contactor;;;LS-S11/F;Relays, contactors;;;;;31;61;33.5;;;;4015081065516;;
+Eaton LS-S11/L – position switch, Roller lever, Komplett;EA.106785;Eaton;106785;;;1;pcs;Switching device / relay / contactor;;;LS-S11/L;Relays, contactors;;;;;31;61;33.5;;;;4015081065523;;
+Eaton LS-S11/LB – position switch, Roller lever, Komplett;EA.106786;Eaton;106786;;;1;pcs;Switching device / relay / contactor;;;LS-S11/LB;Relays, contactors;;;;;31;61;33.5;;;;4015081065530;;
+Eaton LS-S11/LS – position switch, Roller lever, Komplett;EA.106787;Eaton;106787;;;1;pcs;Switching device / relay / contactor;;;LS-S11/LS;Relays, contactors;;;;;31;61;33.5;;;;4015081065547;;
+Eaton LS-S11/RL – position switch, Swing lever, Komplet;EA.106789;Eaton;106789;;;1;pcs;Switching device / relay / contactor;;;LS-S11/RL;Relays, contactors;;;;;31;61;33.5;;;;4015081065561;;
 Eaton LS-S11D-SW – position switch, Top tappet, Grundge;EA.106797;Eaton;106797;;;1;pcs;Switching device / relay / contactor;;;LS-S11D-SW;Relays, contactors;;;;;;;;;;;4015081065646;;
-Eaton LS-S11D/L – position switch, Roller lever, Komplett;EA.106793;Eaton;106793;;;1;pcs;Switching device / relay / contactor;;;LS-S11D/L;Relays, contactors;;;;;;;;;;;4015081065608;;
+Eaton LS-S11D/L – position switch, Roller lever, Komplett;EA.106793;Eaton;106793;;;1;pcs;Switching device / relay / contactor;;;LS-S11D/L;Relays, contactors;;;;;31;61;33.5;;;;4015081065608;;
 Eaton LS-S11DA – position switch, Top tappet, Grundge;EA.106795;Eaton;106795;;;1;pcs;Switching device / relay / contactor;;;LS-S11DA;Relays, contactors;;;;;;;;;;;4015081065622;;
 Eaton LS-S11DA/F – position switch, Top tappet, Grundge;EA.106796;Eaton;106796;;;1;pcs;Switching device / relay / contactor;;;LS-S11DA/F;Relays, contactors;;;;;;;;;;;4015081065639;;
 Eaton LS-S11S-SW – position switch, Top tappet, Grundge;EA.106806;Eaton;106806;;;1;pcs;Switching device / relay / contactor;;;LS-S11S-SW;Relays, contactors;;;;;;;;;;;4015081065738;;
 Eaton LS-S11S-ZB – Safety position switch, 1NO+1NC, Kun;EA.106877;Eaton;106877;;;1;pcs;Switching device / relay / contactor;;;LS-S11S-ZB;Relays, contactors;;;;;;;;;;;4015081066407;;
-Eaton LS-S11S/L – position switch, Roller lever, Komplett;EA.106800;Eaton;106800;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/L;Relays, contactors;;;;;;;;;;;4015081065677;;
-Eaton LS-S11S/P – position switch, roller plunger, Komple;EA.106801;Eaton;106801;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/P;Relays, contactors;;;;;;;;;;;4015081065684;;
-Eaton LS-S11S/RL – position switch, Swing lever, Komplet;EA.106802;Eaton;106802;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/RL;Relays, contactors;;;;;;;;;;;4015081065691;;
-Eaton LS-S11S/RLA – position switch, Roller lever verstellb;EA.106803;Eaton;106803;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/RLA;Relays, contactors;;;;;;;;;;;4015081065707;;
+Eaton LS-S11S/L – position switch, Roller lever, Komplett;EA.106800;Eaton;106800;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/L;Relays, contactors;;;;;31;61;33.5;;;;4015081065677;;
+Eaton LS-S11S/P – position switch, roller plunger, Komple;EA.106801;Eaton;106801;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/P;Relays, contactors;;;;;31;61;33.5;;;;4015081065684;;
+Eaton LS-S11S/RL – position switch, Swing lever, Komplet;EA.106802;Eaton;106802;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/RL;Relays, contactors;;;;;31;61;33.5;;;;4015081065691;;
+Eaton LS-S11S/RLA – position switch, Roller lever verstellb;EA.106803;Eaton;106803;;;1;pcs;Switching device / relay / contactor;;;LS-S11S/RLA;Relays, contactors;;;;;31;61;33.5;;;;4015081065707;;
 Eaton LS-S20A – position switch, Top tappet, Grundge;EA.106810;Eaton;106810;;;1;pcs;Switching device / relay / contactor;;;LS-S20A;Relays, contactors;;;;;;;;;;;4015081065776;;
 Eaton LS-XB-ZB – Actuator, Form XB;EA.106872;Eaton;106872;;;1;pcs;Switching device / relay / contactor;;;LS-XB-ZB;Relays, contactors;;;;;;;;;;;4015081066353;;
 Eaton LS-XLS – Roller lever, short;EA.290177;Eaton;290177;;;1;pcs;Switching device / relay / contactor;;;LS-XLS;Relays, contactors;;;;;;;;;;;4015082901776;;
@@ -11547,7 +11547,7 @@ Eaton C22-D-W-K10-P3 – Push button, flat, momentary, 1 S, white,;EA.181635;Eat
 Eaton NZM1-XDA – Rotary drive, Standard;EA.100721;Eaton;100721;;;1;pcs;Switching device / relay / contactor;;;NZM1-XDA;Relays, contactors;;;;;;;;;;;4015081006212;;
 Eaton CI-K2X-100-M-NA – Insulated enclosure, H x B x T = 160 x 1;EA.231228;Eaton;231228;;;1;pcs;Switching device / relay / contactor;;;CI-K2X-100-M-NA;Relays, contactors;;;;;;;160;;;;4015082312282;;
 Eaton M30C-FD-R – Drucktaste, RMQ-Titan, flat, momentary, r;EA.182918;Eaton;182918;;;1;pcs;Switching device / relay / contactor;;;M30C-FD-R;Relays, contactors;;;;;46;30;36;;;;4015081778454;;
-Eaton DILMS65-22(230V50HZ, – Safety contactor, 380 V 400 V: 30 kW, 2;EA.191748;Eaton;191748;;;1;pcs;Switching device / relay / contactor;;;DILMS65-22(230V50HZ,;Relays, contactors;380 V;;;;;;;;;;4015081922611;;30 kW
+Eaton DILMS65-22(230V50HZ, – Safety contactor, 380 V 400 V: 30 kW, 2;EA.191748;Eaton;191748;;;1;pcs;Switching device / relay / contactor;;;DILMS65-22(230V50HZ,;Relays, contactors;380 V;;;;55;115;147;;;;4015081922611;;30 kW
 Eaton EMR6-W380-L-1 – Phase monitor, ansprech- and relapse protection;EA.184777;Eaton;184777;;;1;pcs;Switching device / relay / contactor;;;EMR6-W380-L-1;Relays, contactors;;;;;45;78;100;;;;4015081788132;;
 Eaton T3-4-24/Z – Stern-Dreieck-switch, 32 A, Zwischenba;EA.020458;Eaton;020458;;;1;pcs;Switching device / relay / contactor;;;T3-4-24/Z;Relays, contactors;;32 A;;;;;;;;;4015080204589;;
 Eaton NZM2-XSH-4X-84-NA – Seitlich angebrachter handle, Set, Type 4X;EA.155486;Eaton;155486;;;1;pcs;Switching device / relay / contactor;;;NZM2-XSH-4X-84-NA;Relays, contactors;;;;;;;;;;;4015081521869;;
@@ -11584,7 +11584,7 @@ Eaton NZM1-XSVS – socket 3p, 108A;EA.109777;Eaton;109777;;;1;pcs;Switching dev
 Eaton P3-63/I4/SVB-SW/HI11 – Main switch, P3, 63 A, surface-mount, 3-pole;EA.255900;Eaton;255900;;;1;pcs;Switching device / relay / contactor;;;P3-63/I4/SVB-SW/HI11;Relays, contactors;;63 A;;;160;180;139;;;;4015082559007;;
 Eaton T5-4-8344/I5/SVB – Main switch, T5, 95 A, surface-mount, 4 Bauei;EA.207283;Eaton;207283;;;1;pcs;Switching device / relay / contactor;;;T5-4-8344/I5/SVB;Relays, contactors;;95 A;;;;;;;;;4015082072834;;
 Eaton K2DR/P – Drehgriff, 8 mm, Door installation, red/yellow, Vo;EA.1818036;Eaton;1818036;;;1;pcs;Switching device / relay / contactor;;;K2DR/P;Relays, contactors;;;;;;;;;;;8711426850637;;
-Eaton LS-11NO/RLA-M12A – position switch, Roller lever verstellb;EA.178143;Eaton;178143;;;1;pcs;Switching device / relay / contactor;;;LS-11S/RLA-M12A;Relays, contactors;;;;;;;;;;;4015081734665;;
+Eaton LS-11NO/RLA-M12A – position switch, Roller lever verstellb;EA.178143;Eaton;178143;;;1;pcs;Switching device / relay / contactor;;;LS-11S/RLA-M12A;Relays, contactors;;;;;31;61;33.5;;;;4015081734665;;
 Eaton DILEM-10-G-C(110VDC) – Power contactor, 110 V DC, 3-pole, 380;EA.231671;Eaton;231671;;;1;pcs;Switching device / relay / contactor;;;DILEM-10-G-C(110VDC);Relays, contactors;110 V DC;;;;45;58;54;;;;4015082316716;;
 Eaton DMM-160/3 – Switch-disconnector, DMM, 160 A, 3-pole,;EA.6093347;Eaton;6093347;;;1;pcs;Switching device / relay / contactor;;;DMM-160/3;Relays, contactors;;160 A;;;;;;;;;8711426208896;;
 Eaton M30C-FD-G – Drucktaste, RMQ-Titan, flat, momentary, g;EA.182919;Eaton;182919;;;1;pcs;Switching device / relay / contactor;;;M30C-FD-G;Relays, contactors;;;;;46;30;36;;;;4015081778461;;
@@ -12174,7 +12174,7 @@ Eaton +NZM4-4-XAVE – Einschub, 4p, 1600A;EA.266718;Eaton;266718;;;1;pcs;Switch
 Eaton NZM4-4-XAVS – Socket housing, 4p, 1600A;EA.266714;Eaton;266714;;;1;pcs;Switching device / relay / contactor;;;NZM4-4-XAVS;Relays, contactors;;1600A;;;;;;;;;4015082667146;;
 Eaton C22-WRS-MS1-K11-P62 – key-operated push button, RMQ compact solution, ra;EA.186260;Eaton;186260;;;1;pcs;Switching device / relay / contactor;;;C22-WRS-MS1-K11-P62;Relays, contactors;;;;;;;;;;;4015081817610;;
 Eaton DCM-40/4 – Switch-disconnector, DCM, 40 A, 4-pole, m;EA.1314110;Eaton;1314110;;;1;pcs;Switching device / relay / contactor;;;DCM-40/4;Relays, contactors;;40 A;;;;;;;;;8711426813595;;
-Eaton LS-11/F – position switch, Top tappet, Grundge;EA.290176;Eaton;290176;;;1;pcs;Switching device / relay / contactor;;;LS-11/F;Relays, contactors;;;;;;;;;;;4015082901769;;
+Eaton LS-11/F – position switch, Top tappet, Grundge;EA.290176;Eaton;290176;;;1;pcs;Switching device / relay / contactor;;;LS-11/F;Relays, contactors;;;;;31;61;33.5;;;;4015082901769;;
 Eaton P3-63/SE3/SVB-SW/HI1 – Main switch, P3, 63 A, surface-mount, 3-pole;EA.197366;Eaton;197366;;;1;pcs;Switching device / relay / contactor;;;P3-63/SE3/SVB-SW/HI1;Relays, contactors;;63 A;;;;;;;;;4015080896784;;
 Eaton QM40/3N – Toggle switch, QM, 40 A, 2 x 3-pole + N (s;EA.1319970;Eaton;1319970;;;1;pcs;Switching device / relay / contactor;;;QM40/3N;Relays, contactors;;40 A;;;;;;;;;8711426315396;;
 Eaton T5B-4-15682/I4 – EIN-AUS-switch, 6-pole + 1 NO;EA.207229;Eaton;207229;;;1;pcs;Switching device / relay / contactor;;;T5B-4-15682/I4;Relays, contactors;;;;;;;;;;;4015082072292;;
@@ -12197,7 +12197,7 @@ Eaton DS7-342SX100N0-N – Softstarter, 100 A, 200 - 480 V AC, Us=;EA.134938;Eat
 Eaton T0-8-8477/EZ – Step switch, 20 A, Central installation, 8 B;EA.016173;Eaton;016173;;;1;pcs;Switching device / relay / contactor;;;T0-8-8477/EZ;Relays, contactors;;20 A;;;48;48;130;;;;4015080161738;;
 Eaton DILMS32-R23(230V50HZ – Safety contactor, 380 V 400 V: 15 kW, 2;EA.191759;Eaton;191759;;;1;pcs;Switching device / relay / contactor;;;DILMS32-R23(230V50HZ;Relays, contactors;380 V;;;;;;;;;;4015081922727;;15 kW
 Eaton DILMS12-R23(24VDC) – Safety contactor, 380 V 400 V: 5,5 kW,;EA.191723;Eaton;191723;;;1;pcs;Switching device / relay / contactor;;;DILMS12-R23(24VDC);Relays, contactors;380 V;;;;;;;;;;4015081922369;;5,5 kW
-Eaton LS-11NO/L-M12A – position switch, Roller lever, Komplett;EA.178140;Eaton;178140;;;1;pcs;Switching device / relay / contactor;;;LS-11S/L-M12A;Relays, contactors;;;;;;;;;;;4015081734634;;
+Eaton LS-11NO/L-M12A – position switch, Roller lever, Komplett;EA.178140;Eaton;178140;;;1;pcs;Switching device / relay / contactor;;;LS-11S/L-M12A;Relays, contactors;;;;;31;61;33.5;;;;4015081734634;;
 Eaton C22-DL-W-K10-24-P62 – Leuchtdrucktaste, flat, momentary, 1 S, w;EA.185588;Eaton;185588;;;1;pcs;Switching device / relay / contactor;;;C22-DL-W-K10-24-P62;Relays, contactors;;;;;29.7;29.7;55;;;;4015081810826;;
 Eaton T0-8-8364/E – Toggle switch, 20 A, Installation, 8 Kontakteinhe;EA.016141;Eaton;016141;;;1;pcs;Switching device / relay / contactor;;;T0-8-8364/E;Relays, contactors;;20 A;;;48;48;130;;;;4015080161417;;
 Eaton T5B-1-102/I4/SVB – Main switch, T5B, 63 A, surface-mount, 1 Baue;EA.207238;Eaton;207238;;;1;pcs;Switching device / relay / contactor;;;T5B-1-102/I4/SVB;Relays, contactors;;63 A;;;;;;;;;4015082072384;;
@@ -14628,7 +14628,7 @@ Schneider Electric LADN22P – Auxiliary switch block, 2NO 2NC, Schraubanschl;SE
 Schneider Electric LADN31G – Auxiliary switch block, 3NO+1NC, Schraubanschl;SE.LADN31G;Schneider Electric;LADN31G;;;1;pcs;Switching device / contactor / relay;;;LADN31G;Relays, contactors;;;;;;;;;;;3389110384208;;
 Schneider Electric LAD9P3 – Verbindungsbrücken zur Parallel connection;SE.LAD9P3;Schneider Electric;LAD9P3;;;1;pcs;Switching device / contactor / relay;;;LAD9P3;Relays, contactors;;;;;;;;;;;3389110392753;;
 Schneider Electric LUA1C20 – Additional Contact block LUA, 1NO+1NO;SE.LUA1C20;Schneider Electric;LUA1C20;;;1;pcs;Switching device / contactor / relay;;;LUA1C20;Relays, contactors;;;;;;;;;;;3389110367300;;
-Schneider Electric LV429384 – MX 24V 50/60Hz Shunt release ComP;SE.LV429384;Schneider Electric;LV429384;;;1;pcs;Switching device / contactor / relay;;;LV429384;Relays, contactors;24V;;;;;;;;;;3606480019067;;
+Schneider Electric LV429384 – MX 24V 50/60Hz Shunt release ComP;SE.LV429384;Schneider Electric;LV429384;;;1;pcs;Switching device / contactor / relay;;;LV429384;Relays, contactors;24V;;;;45;45;62;;;;3606480019067;;
 Schneider Electric XAPE302 – Installation plate, XAP-E, metal, 2 horizonta;SE.XAPE302;Schneider Electric;XAPE302;;;1;pcs;Switching device / contactor / relay;;;XAPE302;Relays, contactors;;;;;;;;;;;3389110628029;;
 Schneider Electric LRD313 – Motor protection relay, 9-13A, 1NO+1NC, Klasse;SE.LRD313;Schneider Electric;LRD313;;;1;pcs;Switching device / contactor / relay;;;LRD313;Relays, contactors;;13A;;;55;70;123;;;;3389119215459;;
 Schneider Electric LRD325 – Motor protection relay, 17-25A, 1NO+1NC, Klasse;SE.LRD325;Schneider Electric;LRD325;;;1;pcs;Switching device / contactor / relay;;;LRD325;Relays, contactors;;25A;;;55;70;123;;;;3389119215473;;
@@ -14661,7 +14661,7 @@ Schneider Electric VBDN12 – Switch-disconnector VBDN, 3p, 690 V 12A, a;SE.VBDN
 Schneider Electric KAC1H41 – Actuator 45x45mm, black, Kne;SE.KAC1H41;Schneider Electric;KAC1H41;;;1;pcs;Switching device / contactor / relay;;;KAC1H41;Relays, contactors;;;;;;;;;;;3389110980509;;
 Schneider Electric KAC1H48 – Actuator 45x45mm, black, Kne;SE.KAC1H48;Schneider Electric;KAC1H48;;;1;pcs;Switching device / contactor / relay;;;KAC1H48;Relays, contactors;;;;;;;;;;;3389110980523;;
 Schneider Electric CA3SK11BD – auxiliary contactor, 1NO+1NC, 24V DC;SE.CA3SK11BD;Schneider Electric;CA3SK11BD;;;1;pcs;Switching device / contactor / relay;;;CA3SK11BD;Relays, contactors;24V DC;;;;;;;;;;3389110564235;;
-Schneider Electric LV429404 – Undervoltage release 24V 50/60HZ for L;SE.LV429404;Schneider Electric;LV429404;;;1;pcs;Switching device / contactor / relay;;;LV429404;Relays, contactors;24V;;;;;;;;;;3606480018930;;
+Schneider Electric LV429404 – Undervoltage release 24V 50/60HZ for L;SE.LV429404;Schneider Electric;LV429404;;;1;pcs;Switching device / contactor / relay;;;LV429404;Relays, contactors;24V;;;;45;45;62;;;;3606480018930;;
 Schneider Electric RE22R1AMR – Response delay, 0,05 s-300 h, 24-24;SE.RE22R1AMR;Schneider Electric;RE22R1AMR;;;1;pcs;Switching device / contactor / relay;;;RE22R1AMR;Relays, contactors;;;;;22.5;90;73;;;;3606480792366;;
 Schneider Electric RM22LG11MR – Level relay, 5 k-100 kOhm, 24-240VAC/DC;SE.RM22LG11MR;Schneider Electric;RM22LG11MR;;;1;pcs;Switching device / contactor / relay;;;RM22LG11MR;Relays, contactors;240VAC;;;;22.5;90;79.5;;;;3606480792328;;
 Schneider Electric RE22R1HMR – Einschaltwischer, 0,05 s-300 h, 24-240VA;SE.RE22R1HMR;Schneider Electric;RE22R1HMR;;;1;pcs;Switching device / contactor / relay;;;RE22R1HMR;Relays, contactors;;;;;22.5;90;73;;;;3606480792373;;
@@ -16422,7 +16422,7 @@ Schneider Electric LV429290 – 4P ComPact Insert plate set, ComPact;SE.LV429290
 Schneider Electric 33385 – Compact NS800H, 4 P, 800A, max. Ausschal;SE.33385;Schneider Electric;33385;;;1;pcs;Switching device / contactor / relay;;;33385;Relays, contactors;;800A;;;;;;;;;3303430333852;;
 Schneider Electric 33573 – Externer Sensor for den Erdschluss-Schut;SE.33573;Schneider Electric;33573;;;1;pcs;Switching device / contactor / relay;;;33573;Relays, contactors;;;;;;;;;;;3303430335733;;
 Schneider Electric 33545 – IEC-Plug Long-term setting AUS for;SE.33545;Schneider Electric;33545;;;1;pcs;Switching device / contactor / relay;;;33545;Relays, contactors;;;;;;;;;;;3303430335450;;
-Schneider Electric LV429409 – Undervoltage release MN 525V 50Hz fü;SE.LV429409;Schneider Electric;LV429409;;;1;pcs;Switching device / contactor / relay;;;LV429409;Relays, contactors;525V;;;;;;;;;;3606480018985;;
+Schneider Electric LV429409 – Undervoltage release MN 525V 50Hz fü;SE.LV429409;Schneider Electric;LV429409;;;1;pcs;Switching device / contactor / relay;;;LV429409;Relays, contactors;525V;;;;45;45;62;;;;3606480018985;;
 Schneider Electric LV429309 – 4 Anschlussverbreiterungen hochkant with;SE.LV429309;Schneider Electric;LV429309;;;1;pcs;Switching device / contactor / relay;;;LV429309;Relays, contactors;;;;;;;;;;;3606480019814;;
 Schneider Electric LV429308 – 3 Anschlussverbreiterungen hochkant with;SE.LV429308;Schneider Electric;LV429308;;;1;pcs;Switching device / contactor / relay;;;LV429308;Relays, contactors;;;;;;;;;;;3606480019807;;
 Schneider Electric LV432492 – Anschlussverbreiterungen 70mm Flachansch;SE.LV432492;Schneider Electric;LV432492;;;1;pcs;Switching device / contactor / relay;;;LV432492;Relays, contactors;;;;;;;;;;;3606480019678;;
@@ -16445,9 +16445,9 @@ Schneider Electric 33802 – SDE Auxiliary switch with 1 Contact, Ith 5A;SE.3380
 Schneider Electric 33384 – Compact NS800N, 4 P, 800A, max. Ausschal;SE.33384;Schneider Electric;33384;;;1;pcs;Switching device / contactor / relay;;;33384;Relays, contactors;;800A;;;;;;;;;3303430333845;;
 Schneider Electric 33382 – Compact NS800L, 3 P, 800A, max. Ausschal;SE.33382;Schneider Electric;33382;;;1;pcs;Switching device / contactor / relay;;;33382;Relays, contactors;;800A;;;;;;;;;3303430333821;;
 Schneider Electric LV429285 – Door seal frame for Vigi-module, Einsc;SE.LV429285;Schneider Electric;LV429285;;;1;pcs;Switching device / contactor / relay;;;LV429285;Relays, contactors;;;;;;;;;;;3606480021466;;
-Schneider Electric LV429413 – MN 125V DC Undervoltage release ComP;SE.LV429413;Schneider Electric;LV429413;;;1;pcs;Switching device / contactor / relay;;;LV429413;Relays, contactors;125V DC;;;;;;;;;;3606480019029;;
-Schneider Electric LV429386 – Shunt release MX 110-130V 50/60Hz;SE.LV429386;Schneider Electric;LV429386;;;1;pcs;Switching device / contactor / relay;;;LV429386;Relays, contactors;130V;;;;;;;;;;3606480019081;;
-Schneider Electric LV429412 – Undervoltage release 48V DC for Leistu;SE.LV429412;Schneider Electric;LV429412;;;1;pcs;Switching device / contactor / relay;;;LV429412;Relays, contactors;48V DC;;;;;;;;;;3606480019012;;
+Schneider Electric LV429413 – MN 125V DC Undervoltage release ComP;SE.LV429413;Schneider Electric;LV429413;;;1;pcs;Switching device / contactor / relay;;;LV429413;Relays, contactors;125V DC;;;;45;45;62;;;;3606480019029;;
+Schneider Electric LV429386 – Shunt release MX 110-130V 50/60Hz;SE.LV429386;Schneider Electric;LV429386;;;1;pcs;Switching device / contactor / relay;;;LV429386;Relays, contactors;130V;;;;45;45;62;;;;3606480019081;;
+Schneider Electric LV429412 – Undervoltage release 48V DC for Leistu;SE.LV429412;Schneider Electric;LV429412;;;1;pcs;Switching device / contactor / relay;;;LV429412;Relays, contactors;48V DC;;;;45;45;62;;;;3606480019012;;
 Schneider Electric LV429439 – Motor operator MT100/160, 250 V DC;SE.LV429439;Schneider Electric;LV429439;;;1;pcs;Switching device / contactor / relay;;;LV429439;Relays, contactors;250 V DC;;;;;;;;;;3606480020056;;
 Schneider Electric LV432475 – 2 Back terminals short for ComPac;SE.LV432475;Schneider Electric;LV432475;;;1;pcs;Switching device / contactor / relay;;;LV432475;Relays, contactors;;;;;;;;;;;3606480019715;;
 Schneider Electric LV432502 – Gecrimpte Kabelschuhe for Copper-cable (;SE.LV432502;Schneider Electric;LV432502;;;1;pcs;Switching device / contactor / relay;;;LV432502;Relays, contactors;;;;;;;;;;;3606480019494;;
@@ -16466,9 +16466,9 @@ Schneider Electric 33281 – Compact NS800H, 3 P, 800A, max. Ausschal;SE.33281;S
 Schneider Electric 33310 – Compact NS1600N, 3 P, 1600A, max. Aussch;SE.33310;Schneider Electric;33310;;;1;pcs;Switching device / contactor / relay;;;33310;Relays, contactors;;1600A;;;;;;;;;3303430333104;;
 Schneider Electric 33291 – Compact NS1000H, 3 P, 1000A, max. Aussch;SE.33291;Schneider Electric;33291;;;1;pcs;Switching device / contactor / relay;;;33291;Relays, contactors;;1000A;;;;;;;;;3303430332916;;
 Schneider Electric 33296 – Compact NS1000L, 4 P, 1000A, max. Aussch;SE.33296;Schneider Electric;33296;;;1;pcs;Switching device / contactor / relay;;;33296;Relays, contactors;;1000A;;;;;;;;;3303430332961;;
-Schneider Electric LV429388 – Shunt release MX 380-415V 50Hz fü;SE.LV429388;Schneider Electric;LV429388;;;1;pcs;Switching device / contactor / relay;;;LV429388;Relays, contactors;415V;;;;;;;;;;3606480019104;;
-Schneider Electric LV429391 – Shunt release MX 30 V DC for ComP;SE.LV429391;Schneider Electric;LV429391;;;1;pcs;Switching device / contactor / relay;;;LV429391;Relays, contactors;30 V DC;;;;;;;;;;3606480019135;;
-Schneider Electric LV429414 – Undervoltage release 250V DC for Leist;SE.LV429414;Schneider Electric;LV429414;;;1;pcs;Switching device / contactor / relay;;;LV429414;Relays, contactors;250V DC;;;;;;;;;;3606480019036;;
+Schneider Electric LV429388 – Shunt release MX 380-415V 50Hz fü;SE.LV429388;Schneider Electric;LV429388;;;1;pcs;Switching device / contactor / relay;;;LV429388;Relays, contactors;415V;;;;45;45;62;;;;3606480019104;;
+Schneider Electric LV429391 – Shunt release MX 30 V DC for ComP;SE.LV429391;Schneider Electric;LV429391;;;1;pcs;Switching device / contactor / relay;;;LV429391;Relays, contactors;30 V DC;;;;45;45;62;;;;3606480019135;;
+Schneider Electric LV429414 – Undervoltage release 250V DC for Leist;SE.LV429414;Schneider Electric;LV429414;;;1;pcs;Switching device / contactor / relay;;;LV429414;Relays, contactors;250V DC;;;;45;45;62;;;;3606480019036;;
 Schneider Electric LV432571 – ComPact NS Door seal frame Retrofit f;SE.LV432571;Schneider Electric;LV432571;;;1;pcs;Switching device / contactor / relay;;;LV432571;Relays, contactors;;;;;;;;;;;3606480021800;;
 Schneider Electric LV432587 – 4 x 45 Grad Anschlussverbreiterungen with;SE.LV432587;Schneider Electric;LV432587;;;1;pcs;Switching device / contactor / relay;;;LV432587;Relays, contactors;;;;;;;;;;;3606480019883;;
 Schneider Electric 33011 – SDE1 NO/NC Standard for NS630b-3200;SE.33011;Schneider Electric;33011;;;1;pcs;Switching device / contactor / relay;;;33011;Relays, contactors;;;;;;;;;;;3303430330110;;
@@ -16479,9 +16479,9 @@ Schneider Electric 33280 – Compact NS800N, 3 P, 800A, max. Ausschal;SE.33280;S
 Schneider Electric 65290 – Micrologic 5,0 P, for Compact NS, Festei;SE.65290;Schneider Electric;65290;;;1;pcs;Switching device / contactor / relay;;;65290;Relays, contactors;;;;;;;;;;;3303430652908;;
 Schneider Electric 33404 – Compact NS1250N, 4 P, 1250A, max. Aussch;SE.33404;Schneider Electric;33404;;;1;pcs;Switching device / contactor / relay;;;33404;Relays, contactors;;1250A;;;;;;;;;3303430334040;;
 Schneider Electric LV429440 – Motor operator MT100/160, 48-60 V AC 50/60;SE.LV429440;Schneider Electric;LV429440;;;1;pcs;Switching device / contactor / relay;;;LV429440;Relays, contactors;60 V AC;;;;;;;;;;3606480020063;;
-Schneider Electric LV429382 – Shunt release MX 12 Vdc for ComPa;SE.LV429382;Schneider Electric;LV429382;;;1;pcs;Switching device / contactor / relay;;;LV429382;Relays, contactors;12 Vdc;;;;;;;;;;3606480019043;;
-Schneider Electric LV429392 – Shunt release MX 48 V DC for ComP;SE.LV429392;Schneider Electric;LV429392;;;1;pcs;Switching device / contactor / relay;;;LV429392;Relays, contactors;48 V DC;;;;;;;;;;3606480019142;;
-Schneider Electric LV429383 – Shunt release MX 60 Vdc for ComPa;SE.LV429383;Schneider Electric;LV429383;;;1;pcs;Switching device / contactor / relay;;;LV429383;Relays, contactors;60 Vdc;;;;;;;;;;3606480019050;;
+Schneider Electric LV429382 – Shunt release MX 12 Vdc for ComPa;SE.LV429382;Schneider Electric;LV429382;;;1;pcs;Switching device / contactor / relay;;;LV429382;Relays, contactors;12 Vdc;;;;45;45;62;;;;3606480019043;;
+Schneider Electric LV429392 – Shunt release MX 48 V DC for ComP;SE.LV429392;Schneider Electric;LV429392;;;1;pcs;Switching device / contactor / relay;;;LV429392;Relays, contactors;48 V DC;;;;45;45;62;;;;3606480019142;;
+Schneider Electric LV429383 – Shunt release MX 60 Vdc for ComPa;SE.LV429383;Schneider Electric;LV429383;;;1;pcs;Switching device / contactor / relay;;;LV429383;Relays, contactors;60 Vdc;;;;45;45;62;;;;3606480019050;;
 Schneider Electric LV429306 – Adapter for 3P Insert plate, ComPact N;SE.LV429306;Schneider Electric;LV429306;;;1;pcs;Switching device / contactor / relay;;;LV429306;Relays, contactors;;;;;;;;;;;3606480021480;;
 Schneider Electric LV429286 – Locking kit without key for die;SE.LV429286;Schneider Electric;LV429286;;;1;pcs;Switching device / contactor / relay;;;LV429286;Relays, contactors;;;;;;;;;;;3606480021343;;
 Schneider Electric 65291 – Micrologic 6,0 P, for Compact NS, Monobl;SE.65291;Schneider Electric;65291;;;1;pcs;Switching device / contactor / relay;;;65291;Relays, contactors;;;;;;;;;;;3303430652915;;
@@ -16496,8 +16496,8 @@ Schneider Electric 33294 – Compact NS1000N, 4 P, 1000A, max. Aussch;SE.33294;S
 Schneider Electric 33370 – Compact NS630bN, 3 P, 630A, max. Ausscha;SE.33370;Schneider Electric;33370;;;1;pcs;Switching device / contactor / relay;;;33370;Relays, contactors;;630A;;;;;;;;;3303430333708;;
 Schneider Electric 33372 – Compact NS630bL, 3 P, 630A, max. Ausscha;SE.33372;Schneider Electric;33372;;;1;pcs;Switching device / contactor / relay;;;33372;Relays, contactors;;630A;;;;;;;;;3303430333722;;
 Schneider Electric 33536 – Micrologic 2,0 E for Compact NS630b to;SE.33536;Schneider Electric;33536;;;1;pcs;Switching device / contactor / relay;;;33536;Relays, contactors;;;;;;;;;;;3606480344688;;
-Schneider Electric LV429393 – Shunt release MX 125 V DC for Com;SE.LV429393;Schneider Electric;LV429393;;;1;pcs;Switching device / contactor / relay;;;LV429393;Relays, contactors;125 V DC;;;;;;;;;;3606480019159;;
-Schneider Electric LV429402 – Undervoltage release 12V DC for Leistu;SE.LV429402;Schneider Electric;LV429402;;;1;pcs;Switching device / contactor / relay;;;LV429402;Relays, contactors;12V DC;;;;;;;;;;3606480018916;;
+Schneider Electric LV429393 – Shunt release MX 125 V DC for Com;SE.LV429393;Schneider Electric;LV429393;;;1;pcs;Switching device / contactor / relay;;;LV429393;Relays, contactors;125 V DC;;;;45;45;62;;;;3606480019159;;
+Schneider Electric LV429402 – Undervoltage release 12V DC for Leistu;SE.LV429402;Schneider Electric;LV429402;;;1;pcs;Switching device / contactor / relay;;;LV429402;Relays, contactors;12V DC;;;;45;45;62;;;;3606480018916;;
 Schneider Electric LV432503 – Gecrimpte Kabelschuhe for Copper-cable (;SE.LV432503;Schneider Electric;LV432503;;;1;pcs;Switching device / contactor / relay;;;LV432503;Relays, contactors;;;;;;;;;;;3606480019500;;
 Schneider Electric LV432639 – Motor operator MT400/630, 48-60 V AC 50/60;SE.LV432639;Schneider Electric;LV432639;;;1;pcs;Switching device / contactor / relay;;;LV432639;Relays, contactors;60 V AC;;;;;;;;;;3606480020155;;
 Schneider Electric LV432526 – 2 Lange isolierte rechtwinklige Anschlus;SE.LV432526;Schneider Electric;LV432526;;;1;pcs;Switching device / contactor / relay;;;LV432526;Relays, contactors;;;;;;;;;;;3606480019869;;
@@ -16516,7 +16516,7 @@ Schneider Electric LV429287 – 2 CO with indication von Betriebs-/Tre;SE.LV4292
 Schneider Electric LV429317 – Door seal frame IP40 for alle operator;SE.LV429317;Schneider Electric;LV429317;;;1;pcs;Switching device / contactor / relay;;;LV429317;Relays, contactors;;;;;;;;;;;3606480021152;;
 Schneider Electric 65292 – Micrologic 7,0 P, for Compact NS, Monobl;SE.65292;Schneider Electric;65292;;;1;pcs;Switching device / contactor / relay;;;65292;Relays, contactors;;;;;;;;;;;3303430652922;;
 Schneider Electric LV429344 – Key lock adapter (without Schl;SE.LV429344;Schneider Electric;LV429344;;;1;pcs;Switching device / contactor / relay;;;LV429344;Relays, contactors;;;;;;;;;;;3606480021329;;
-Schneider Electric LV429389 – Shunt release MX 525V 50Hz for Co;SE.LV429389;Schneider Electric;LV429389;;;1;pcs;Switching device / contactor / relay;;;LV429389;Relays, contactors;525V;;;;;;;;;;3606480019111;;
+Schneider Electric LV429389 – Shunt release MX 525V 50Hz for Co;SE.LV429389;Schneider Electric;LV429389;;;1;pcs;Switching device / contactor / relay;;;LV429389;Relays, contactors;525V;;;;45;45;62;;;;3606480019111;;
 Schneider Electric LV429438 – Motor operator MT100/160, 110-130 V DC;SE.LV429438;Schneider Electric;LV429438;;;1;pcs;Switching device / contactor / relay;;;LV429438;Relays, contactors;130 V DC;;;;;;;;;;3606480020049;;
 Schneider Electric LV429441 – Motor operator with Kommunikation, MT100/16;SE.LV429441;Schneider Electric;LV429441;;;1;pcs;Switching device / contactor / relay;;;LV429441;Relays, contactors;;;;;;;;;;;3606480020247;;
 Schneider Electric LV432578 – Connection insulator. for 70mm Verbrei.(3 St;SE.LV432578;Schneider Electric;LV432578;;;1;pcs;Switching device / contactor / relay;;;LV432578;Relays, contactors;;;;;;;;;;;3606480025228;;
@@ -16536,7 +16536,7 @@ Schneider Electric 33544 – IEC-Plug high Long-term setting for;SE.33544;Schnei
 Schneider Electric 65293 – Micrologic 5,0 P, for Compact NS, Einsch;SE.65293;Schneider Electric;65293;;;1;pcs;Switching device / contactor / relay;;;65293;Relays, contactors;;;;;;;;;;;3303430652939;;
 Schneider Electric LV429284 – Door seal frame for rocker arm, Einsch;SE.LV429284;Schneider Electric;LV429284;;;1;pcs;Switching device / contactor / relay;;;LV429284;Relays, contactors;;;;;;;;;;;3606480021459;;
 Schneider Electric LV429307 – Adapter for 4P Insert plate, ComPact N;SE.LV429307;Schneider Electric;LV429307;;;1;pcs;Switching device / contactor / relay;;;LV429307;Relays, contactors;;;;;;;;;;;3606480021497;;
-Schneider Electric LV429403 – Undervoltage release MN 60 V DC for;SE.LV429403;Schneider Electric;LV429403;;;1;pcs;Switching device / contactor / relay;;;LV429403;Relays, contactors;60 V DC;;;;;;;;;;3606480018923;;
+Schneider Electric LV429403 – Undervoltage release MN 60 V DC for;SE.LV429403;Schneider Electric;LV429403;;;1;pcs;Switching device / contactor / relay;;;LV429403;Relays, contactors;60 V DC;;;;45;45;62;;;;3606480018923;;
 Schneider Electric LV429433 – Motor operator MT100/160, 110-130 V AC 50/;SE.LV429433;Schneider Electric;LV429433;;;1;pcs;Switching device / contactor / relay;;;LV429433;Relays, contactors;130 V AC;;;;;;;;;;3606480019999;;
 Schneider Electric LV432518 – Plug contacts, for NS 400-630, Verpackun;SE.LV432518;Schneider Electric;LV432518;;;1;pcs;Switching device / contactor / relay;;;LV432518;Relays, contactors;;;;;;;;;;;3606480021398;;
 Schneider Electric LV432457 – connection for ein 4P-Isolation monitoring;SE.LV432457;Schneider Electric;LV432457;;;1;pcs;Switching device / contactor / relay;;;LV432457;Relays, contactors;;;;;;;;;;;3606480018879;;
@@ -19730,11 +19730,11 @@ Schneider Electric RSZE1S35M – Socket base for Interfacerelais RSB1A120;SE.RSZ
 Schneider Electric RZM031BN – Protection module, for relay-Base, Diode +;SE.RZM031BN;Schneider Electric;RZM031BN;;;1;pcs;Switching device / contactor / relay;;;RZM031BN;Relays, contactors;;;;;;;;;;;3389110261189;;
 Schneider Electric ZBY8330 – backing plate, rund, yellow, 90mm -label;SE.ZBY8330;Schneider Electric;ZBY8330;;;1;pcs;Switching device / contactor / relay;;;ZBY8330;Relays, contactors;;;;;;;;;;;3389110099379;;
 Schneider Electric KZ74 – Door lock plate, Verpackungseinhe;SE.KZ74;Schneider Electric;KZ74;;;1;pcs;Switching device / contactor / relay;;;KZ74;Relays, contactors;;;;;;;;;;;3389110552232;;
-Schneider Electric LV429387 – Shunt release MX 220-240V 50/60Hz;SE.LV429387;Schneider Electric;LV429387;;;1;pcs;Switching device / contactor / relay;;;LV429387;Relays, contactors;240V;;;;;;;;;;3606480019098;;
-Schneider Electric LV429390 – Shunt release MX 24 V DC for ComP;SE.LV429390;Schneider Electric;LV429390;;;1;pcs;Switching device / contactor / relay;;;LV429390;Relays, contactors;24 V DC;;;;;;;;;;3606480019128;;
-Schneider Electric LV429407 – Undervoltage release MN 220-240V 50/;SE.LV429407;Schneider Electric;LV429407;;;1;pcs;Switching device / contactor / relay;;;LV429407;Relays, contactors;240V;;;;;;;;;;3606480018961;;
-Schneider Electric LV429408 – Undervoltage release MN 380-415V 50H;SE.LV429408;Schneider Electric;LV429408;;;1;pcs;Switching device / contactor / relay;;;LV429408;Relays, contactors;415V;;;;;;;;;;3606480018978;;
-Schneider Electric LV429410 – Undervoltage release MN 24 V DC for;SE.LV429410;Schneider Electric;LV429410;;;1;pcs;Switching device / contactor / relay;;;LV429410;Relays, contactors;24 V DC;;;;;;;;;;3606480018992;;
+Schneider Electric LV429387 – Shunt release MX 220-240V 50/60Hz;SE.LV429387;Schneider Electric;LV429387;;;1;pcs;Switching device / contactor / relay;;;LV429387;Relays, contactors;240V;;;;45;45;62;;;;3606480019098;;
+Schneider Electric LV429390 – Shunt release MX 24 V DC for ComP;SE.LV429390;Schneider Electric;LV429390;;;1;pcs;Switching device / contactor / relay;;;LV429390;Relays, contactors;24 V DC;;;;45;45;62;;;;3606480019128;;
+Schneider Electric LV429407 – Undervoltage release MN 220-240V 50/;SE.LV429407;Schneider Electric;LV429407;;;1;pcs;Switching device / contactor / relay;;;LV429407;Relays, contactors;240V;;;;45;45;62;;;;3606480018961;;
+Schneider Electric LV429408 – Undervoltage release MN 380-415V 50H;SE.LV429408;Schneider Electric;LV429408;;;1;pcs;Switching device / contactor / relay;;;LV429408;Relays, contactors;415V;;;;45;45;62;;;;3606480018978;;
+Schneider Electric LV429410 – Undervoltage release MN 24 V DC for;SE.LV429410;Schneider Electric;LV429410;;;1;pcs;Switching device / contactor / relay;;;LV429410;Relays, contactors;24 V DC;;;;45;45;62;;;;3606480018992;;
 Schneider Electric LV429451 – Trigger accessories, SDE-Adapter for ComPact;SE.LV429451;Schneider Electric;LV429451;;;1;pcs;Switching device / contactor / relay;;;LV429451;Relays, contactors;;;;;;;;;;;3606480021824;;
 Schneider Electric LV429532 – Trigger accessories- SDX-Output module for C;SE.LV429532;Schneider Electric;LV429532;;;1;pcs;Switching device / contactor / relay;;;LV429532;Relays, contactors;;;;;;;;;;;3606480020476;;
 Schneider Electric TRV00121 – Frontdisplaymodul FDM 121 (96x96mm), ULP;SE.TRV00121;Schneider Electric;TRV00121;;;1;pcs;Switching device / contactor / relay;;;TRV00121;Relays, contactors;;;;;;;;;;;3606480025389;;
@@ -20585,10 +20585,10 @@ Schneider Electric LV429273 – Connection plug in Fixed installation with 9 Lei
 Schneider Electric LV429289 – 3P ComPact Insert plate set, ComPact;SE.LV429289;Schneider Electric;LV429289;;;1;pcs;Switching device / contactor / relay;;;LV429289;Relays, contactors;;;;;;;;;;;3606480020940;;
 Schneider Electric LV429329 – 6 Phase separator for ComPact INV/INS and;SE.LV429329;Schneider Electric;LV429329;;;1;pcs;Switching device / contactor / relay;;;LV429329;Relays, contactors;;;;;;;;;;;3606480021305;;
 Schneider Electric LV429330 – 2 Isolationsblenden for 3P Leistungsscha;SE.LV429330;Schneider Electric;LV429330;;;1;pcs;Switching device / contactor / relay;;;LV429330;Relays, contactors;;;;;;;;;;;3606480025204;;
-Schneider Electric LV429385 – Shunt release MX 48V 50/60Hz for;SE.LV429385;Schneider Electric;LV429385;;;1;pcs;Switching device / contactor / relay;;;LV429385;Relays, contactors;48V;;;;;;;;;;3606480019074;;
-Schneider Electric LV429405 – Undervoltage release MN 48V 50/60Hz;SE.LV429405;Schneider Electric;LV429405;;;1;pcs;Switching device / contactor / relay;;;LV429405;Relays, contactors;48V;;;;;;;;;;3606480018947;;
-Schneider Electric LV429406 – Undervoltage release. MN 110-130V50/60;SE.LV429406;Schneider Electric;LV429406;;;1;pcs;Switching device / contactor / relay;;;LV429406;Relays, contactors;;;;;;;;;;;3606480018954;;
-Schneider Electric LV429411 – MN 30V DC Undervoltage release ComPa;SE.LV429411;Schneider Electric;LV429411;;;1;pcs;Switching device / contactor / relay;;;LV429411;Relays, contactors;30V DC;;;;;;;;;;3606480019005;;
+Schneider Electric LV429385 – Shunt release MX 48V 50/60Hz for;SE.LV429385;Schneider Electric;LV429385;;;1;pcs;Switching device / contactor / relay;;;LV429385;Relays, contactors;48V;;;;45;45;62;;;;3606480019074;;
+Schneider Electric LV429405 – Undervoltage release MN 48V 50/60Hz;SE.LV429405;Schneider Electric;LV429405;;;1;pcs;Switching device / contactor / relay;;;LV429405;Relays, contactors;48V;;;;45;45;62;;;;3606480018947;;
+Schneider Electric LV429406 – Undervoltage release. MN 110-130V50/60;SE.LV429406;Schneider Electric;LV429406;;;1;pcs;Switching device / contactor / relay;;;LV429406;Relays, contactors;;;;;45;45;62;;;;3606480018954;;
+Schneider Electric LV429411 – MN 30V DC Undervoltage release ComPa;SE.LV429411;Schneider Electric;LV429411;;;1;pcs;Switching device / contactor / relay;;;LV429411;Relays, contactors;30V DC;;;;45;45;62;;;;3606480019005;;
 Schneider Electric LV429434 – Motor operator MT100/160, 208-277 V 60Hz /;SE.LV429434;Schneider Electric;LV429434;;;1;pcs;Switching device / contactor / relay;;;LV429434;Relays, contactors;277 V;;;;;;;;;;3606480020001;;
 Schneider Electric LV429436 – Motor operator MT100/160, 24-30 V DC;SE.LV429436;Schneider Electric;LV429436;;;1;pcs;Switching device / contactor / relay;;;LV429436;Relays, contactors;30 V DC;;;;;;;;;;3606480020025;;
 Schneider Electric LV432523 – Beweglicher Connection plug with 9 Leite;SE.LV432523;Schneider Electric;LV432523;;;1;pcs;Switching device / contactor / relay;;;LV432523;Relays, contactors;;;;;;;;;;;3606480021725;;
@@ -20728,7 +20728,7 @@ Schneider Electric ZB4BG4K1242A – Front element for Key-operated switch ZB4,;S
 Schneider Electric 31343 – Switch-disconnector ComPact INS630b 4P 630;SE.31343;Schneider Electric;31343;;;1;pcs;Switching device / contactor / relay;;;31343;Relays, contactors;;;;;;;;;;;3303430313434;;
 Schneider Electric ZB6AGC – Front element for Key-operated switch ZB6,;SE.ZB6AGC;Schneider Electric;ZB6AGC;;;1;pcs;Switching device / contactor / relay;;;ZB6AGC;Relays, contactors;;;;;;;;;;;3389110784978;;
 Schneider Electric LC1D186B7 – Power contactor LC1D 3p, +1NO+1NC, 7.5 kW,;SE.LC1D186B7;Schneider Electric;LC1D186B7;;;1;pcs;Switching device / contactor / relay;;;LC1D186B7;Relays, contactors;;;;;45;77;86;;;;3389110803860;;7,5 kW
-Schneider Electric LV429394 – Shunt release MX 250 V DC for Com;SE.LV429394;Schneider Electric;LV429394;;;1;pcs;Switching device / contactor / relay;;;LV429394;Relays, contactors;250 V DC;;;;;;;;;;3606480019166;;
+Schneider Electric LV429394 – Shunt release MX 250 V DC for Com;SE.LV429394;Schneider Electric;LV429394;;;1;pcs;Switching device / contactor / relay;;;LV429394;Relays, contactors;250 V DC;;;;45;45;62;;;;3606480019166;;
 Schneider Electric LU9MRC – Verdrahtungskit Spule for Kommunikationsm;SE.LU9MRC;Schneider Electric;LU9MRC;;;1;pcs;Switching device / contactor / relay;;;LU9MRC;Relays, contactors;;;;;;;;;;;3389110367577;;
 Schneider Electric XAPA1104 – Empty enclosure, XAP-A, plastic, 4 Bohrun;SE.XAPA1104;Schneider Electric;XAPA1104;;;1;pcs;Switching device / contactor / relay;;;XAPA1104;Relays, contactors;;;;;;;;;;;3389110313192;;
 Schneider Electric RE17RCMU – Time relay delayed relapse, 0,1 s-100;SE.RE17RCMU;Schneider Electric;RE17RCMU;;;1;pcs;Switching device / contactor / relay;;;RE17RCMU;Relays, contactors;;;;;17.5;90;72;;;;3606480552694;;
@@ -24468,7 +24468,7 @@ Siemens 3RT2026-2AB00 – contactor, AC-3e, 25 A/11 kW/400V, 3-pole,;SI.3RT20262
 Siemens 3RA2120-4AD26-0BB4 – Consumer branch, Direktstarter, S0, 1;SI.3RA21204AD260BB4;Siemens;3RA21204AD260BB4;;;1;pcs;Switching device / relay / contactor;;;3RA2120-4AD26-0BB4;Relays, contactors;;;;;45;260;165;;;;4011209797123;;
 Siemens 3RA2324-8XB30-1AL2 – Wendekombination AC-3, 5,5kW/400V AC230V;SI.3RA23248XB301AL2;Siemens;3RA23248XB301AL2;;;1;pcs;Switching device / relay / contactor;;;3RA2324-8XB30-1AL2;Relays, contactors;400V;;;;90;101;97;;;;4011209836082;;5,5 kW
 Siemens 3RS7005-1KW00 – Isolation converter UC 24-240V, 3-Wege Ein: 0-1;SI.3RS70051KW00;Siemens;3RS70051KW00;;;1;pcs;Switching device / relay / contactor;;;3RS7005-1KW00;Relays, contactors;240V;;;;17,5;93;72,5;;;;4047621001111;;
-Siemens 3RT2916-1PA1 – EMV-Damping module, RC-Glied, 400V, 7,;SI.3RT29161PA1;Siemens;3RT29161PA1;;;1;pcs;Switching device / relay / contactor;;;3RT2916-1PA1;Relays, contactors;400V;;;;;;;;;;4011209739628;;
+Siemens 3RT2916-1PA1 – EMV-Damping module, RC-Glied, 400V, 7,;SI.3RT29161PA1;Siemens;3RT29161PA1;;;1;pcs;Switching device / relay / contactor;;;3RT2916-1PA1;Relays, contactors;400V;;;;28;46;9;;;;4011209739628;;
 Siemens 3RT2026-1AD04 – contactor, AC-3e, 25 A/11 kW/400V, 3-pole,;SI.3RT20261AD04;Siemens;3RT20261AD04;;;1;pcs;Switching device / relay / contactor;;;3RT2026-1AD04;Relays, contactors;400V;25 A;;;45;85;141;;;;4011209898202;42 V AC;11 kW
 Siemens 3RA2315-8XB30-1AB0 – Wendekombination AC-3, 3kW/400V AC24V, 5;SI.3RA23158XB301AB0;Siemens;3RA23158XB301AB0;;;1;pcs;Switching device / relay / contactor;;;3RA2315-8XB30-1AB0;Relays, contactors;400V;;;;90;68;73;;;;4011209835504;;3 kW
 Siemens 3RT2024-1AL24-3MA0 – contactor, AC-3e, 12 A/5,5 kW/400V, 3-pole;SI.3RT20241AL243MA0;Siemens;3RT20241AL243MA0;;;1;pcs;Switching device / relay / contactor;;;3RT2024-1AL24-3MA0;Relays, contactors;400V;12 A;;;45;85;141;;;;4011209837027;;5,5 kW
@@ -26097,7 +26097,7 @@ Siemens 3RT2926-5AB01 – Magnetspule for contactors 18,5kW AC24V, 50;SI.3RT2926
 Siemens 3RT2326-2AB00 – contactor, AC-1, 40 A/400 V/40 C, S0, 4-po;SI.3RT23262AB00;Siemens;3RT23262AB00;;;1;pcs;Switching device / relay / contactor;;;3RT2326-2AB00;Relays, contactors;400 V;40 A;;;60;102;97;;;;4011209834729;24 V AC;
 Siemens 3RT2926-3AB31 – Latching block, mechanisch, AC/DC24V for;SI.3RT29263AB31;Siemens;3RT29263AB31;;;1;pcs;Switching device / relay / contactor;;;3RT2926-3AB31;Relays, contactors;;;;;;;;;;;4011209736788;;
 Siemens 3RT2916-4BA32 – Parallel connection without Anschlussk;SI.3RT29164BA32;Siemens;3RT29164BA32;;;1;pcs;Switching device / relay / contactor;;;3RT2916-4BA32;Relays, contactors;;;;;;;;;;;4011209824409;;
-Siemens 3RT2916-1PA3 – EMV-Damping module, RC-Glied, 690V, 7,;SI.3RT29161PA3;Siemens;3RT29161PA3;;;1;pcs;Switching device / relay / contactor;;;3RT2916-1PA3;Relays, contactors;690V;;;;;;;;;;4011209739642;;
+Siemens 3RT2916-1PA3 – EMV-Damping module, RC-Glied, 690V, 7,;SI.3RT29161PA3;Siemens;3RT29161PA3;;;1;pcs;Switching device / relay / contactor;;;3RT2916-1PA3;Relays, contactors;690V;;;;28;46;9;;;;4011209739642;;
 Siemens 3RT2924-5AC21 – Magnetspule for contactors 7,5kW AC24V for;SI.3RT29245AC21;Siemens;3RT29245AC21;;;1;pcs;Switching device / relay / contactor;;;3RT2924-5AC21;Relays, contactors;;;;;;;;;;;4011209861374;;7,5 kW
 Siemens 3RT2516-2BF40 – contactor 2NO+2NC, AC-3, 4kW DC110V 4pol. 2NO+;SI.3RT25162BF40;Siemens;3RT25162BF40;;;1;pcs;Switching device / relay / contactor;;;3RT2516-2BF40;Relays, contactors;;;;;45;70;73;;;;4011209844544;110 V DC;4 kW
 Siemens 3RT2018-2XF42-2LA2 – contactor, AC-3e, 7,5kW/400V, DC 110V, 0,7-;SI.3RT20182XF422LA2;Siemens;3RT20182XF422LA2;;;1;pcs;Switching device / relay / contactor;;;3RT2018-2XF42-2LA2;Relays, contactors;400V;;;;45;70;73;;;;4047621048000;;7,5 kW
@@ -26839,7 +26839,7 @@ Siemens 3RT2023-1BW40 – contactor, AC-3e, 9 A/4 kW/400V, 3-pole, D;SI.3RT20231
 Siemens 3RT2018-1AV02 – contactor, AC-3e, 16 A/7,5 kW/400V, 3-pole;SI.3RT20181AV02;Siemens;3RT20181AV02;;;1;pcs;Switching device / relay / contactor;;;3RT2018-1AV02;Relays, contactors;400V;16 A;;;45;58;73;;;;4011209896727;400 V AC;7,5 kW
 Siemens 3RT2327-2BF40 – contactor, AC-1, 50 A/400 V/40 C, S0, 4-po;SI.3RT23272BF40;Siemens;3RT23272BF40;;;1;pcs;Switching device / relay / contactor;;;3RT2327-2BF40;Relays, contactors;400 V;50 A;;;60;102;107;;;;4011209845954;110 V DC;
 Siemens 3RT2327-2BM40 – contactor, AC-1, 50 A/400 V/40 C, S0, 4-po;SI.3RT23272BM40;Siemens;3RT23272BM40;;;1;pcs;Switching device / relay / contactor;;;3RT2327-2BM40;Relays, contactors;400 V;50 A;;;60;102;107;;;;4011209834811;220 V DC;
-Siemens 3RT2916-1PA2 – EMV-Damping module, RC-Glied, 575V, 7,;SI.3RT29161PA2;Siemens;3RT29161PA2;;;1;pcs;Switching device / relay / contactor;;;3RT2916-1PA2;Relays, contactors;575V;;;;;;;;;;4011209739635;;
+Siemens 3RT2916-1PA2 – EMV-Damping module, RC-Glied, 575V, 7,;SI.3RT29161PA2;Siemens;3RT29161PA2;;;1;pcs;Switching device / relay / contactor;;;3RT2916-1PA2;Relays, contactors;575V;;;;28;46;9;;;;4011209739635;;
 Siemens 3RT2017-2UB42 – coupling contactor, AC-3e, 12 A/5,5 kW/400V, 3;SI.3RT20172UB42;Siemens;3RT20172UB42;;;1;pcs;Switching device / relay / contactor;;;3RT2017-2UB42;Relays, contactors;400V;12 A;;;45;70;73;;;;4047621053929;24 V DC;5,5 kW
 Siemens 3RT2316-2AK60 – contactor, AC-1, 18 A/400 V/40 C, S00, 4-p;SI.3RT23162AK60;Siemens;3RT23162AK60;;;1;pcs;Switching device / relay / contactor;;;3RT2316-2AK60;Relays, contactors;400 V;18 A;;;45;70;73;;;;4011209845633;110 V AC;
 Siemens 3RT2924-5AL21 – Magnetspule for contactors 7,5kW AC230V for;SI.3RT29245AL21;Siemens;3RT29245AL21;;;1;pcs;Switching device / relay / contactor;;;3RT2924-5AL21;Relays, contactors;;;;;;;;;;;4011209861527;;7,5 kW
@@ -31722,7 +31722,7 @@ Siemens 3RT2926-5AV61 – Magnetspule for contactors 18,5kW AC480V, 6;SI.3RT2926
 Siemens 3RT2934-5AN61 – Magnetspule for contactors S2, AC 200V50Hz/;SI.3RT29345AN61;Siemens;3RT29345AN61;;;1;pcs;Switching device / relay / contactor;;;3RT2934-5AN61;Relays, contactors;;;;;;;;;;;4047621002484;;
 Siemens 3RU2136-4JD1 – overload relay 54-65A for Engine protection, C;SI.3RU21364JD1;Siemens;3RU21364JD1;;;1;pcs;Switching device / relay / contactor;;;3RU2136-4JD1;Relays, contactors;;65A;;;55;90;105;;;;4011209937062;;
 Siemens 3RT2934-5AR61 – Magnetspule for contactors S2, AC 400V50Hz/;SI.3RT29345AR61;Siemens;3RT29345AR61;;;1;pcs;Switching device / relay / contactor;;;3RT2934-5AR61;Relays, contactors;;;;;;;;;;;4047621002514;;
-Siemens 3RT2946-1CB00 – RC-Glied, AC 24-48V, DC 24-70V, overspan;SI.3RT29461CB00;Siemens;3RT29461CB00;;;1;pcs;Switching device / relay / contactor;;;3RT2946-1CB00;Relays, contactors;48V;;;;;;;;;;4047621017990;;
+Siemens 3RT2946-1CB00 – RC-Glied, AC 24-48V, DC 24-70V, overspan;SI.3RT29461CB00;Siemens;3RT29461CB00;;;1;pcs;Switching device / relay / contactor;;;3RT2946-1CB00;Relays, contactors;48V;;;;30;30;15;;;;4047621017990;;
 Siemens 3RU2136-4QD1 – overload relay 47-57A for Engine protection, C;SI.3RU21364QD1;Siemens;3RU21364QD1;;;1;pcs;Switching device / relay / contactor;;;3RU2136-4QD1;Relays, contactors;;57A;;;55;90;105;;;;4011209937055;;
 Siemens 3RT2934-5AV01 – Magnetspule for contactors S2, AC 400V 50Hz;SI.3RT29345AV01;Siemens;3RT29345AV01;;;1;pcs;Switching device / relay / contactor;;;3RT2934-5AV01;Relays, contactors;400V;;;;;;;;;;4047621002545;;
 Siemens 3RT2944-5AL21 – Magnetspule for contactors S3, AC 230 V, 50;SI.3RT29445AL21;Siemens;3RT29445AL21;;;1;pcs;Switching device / relay / contactor;;;3RT2944-5AL21;Relays, contactors;230 V;;;;;;;;;;4047621046105;;

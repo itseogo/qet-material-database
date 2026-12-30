@@ -88,8 +88,8 @@ ABB KC6-40E-2.4-51 – miniature auxiliary contactor, 17-32 V DC, 2,4 W;ABB.GJH1
 ABB B7-30-01-85 – miniature contactor, 5,5 kW, 380-415 V 40-450 Hz;ABB.GJL1311001R8015;ABB;GJL1311001R8015;;;1;pcs;Switching device / relay / contactor;;;B7-30-01-85;Relays, contactors;415 V;;;;52,5;57,5;46,7;;;;4013614155031;;5,5 kW
 ABB OZXB4K – Terminal cover transparenter Kunststof;ABB.1SCA022199R2850;ABB;1SCA022199R2850;;;1;pcs;Switching device / relay / contactor;;;OZXB4K;Relays, contactors;;;;;;;;;;;6417019140773;;
 ABB VB6SA-30-10-1.7-71 – reversing contactor, 24 V DC, 1,7 W;ABB.GJL1213911R7101;ABB;GJL1213911R7101;;;1;pcs;Switching device / relay / contactor;;;VB6SA-30-10-1.7-71;Relays, contactors;24 V DC;;;;;;;;;;4013614202421;;
-ABB RV5/440 – Varistor canceling element, 250-440 V 50/60 Hz /;ABB.1SBN050010R1003;ABB;1SBN050010R1003;;;1;pcs;Switching device / relay / contactor;;;RV5/440;Relays, contactors;440 V;;;;;;;;;;3471522121356;;
-ABB RC5-1/440 – Deletion element, 250-440 V 50/60 Hz, RC-Type,;ABB.1SBN050100R1003;ABB;1SBN050100R1003;;;1;pcs;Switching device / relay / contactor;;;RC5-1/440;Relays, contactors;440 V;;;;;;;;;;3471522121271;;
+ABB RV5/440 – Varistor canceling element, 250-440 V 50/60 Hz /;ABB.1SBN050010R1003;ABB;1SBN050010R1003;;;1;pcs;Switching device / relay / contactor;;;RV5/440;Relays, contactors;440 V;;;;30.25;10.5;32.4;;;;3471522121356;;
+ABB RC5-1/440 – Deletion element, 250-440 V 50/60 Hz, RC-Type,;ABB.1SBN050100R1003;ABB;1SBN050100R1003;;;1;pcs;Switching device / relay / contactor;;;RC5-1/440;Relays, contactors;440 V;;;;30.25;10.5;32.4;;;;3471522121271;;
 ABB RC5-2/50 – Deletion element, 24-50 V 50/60 Hz, RC-Type, fü;ABB.1SBN050200R1000;ABB;1SBN050200R1000;;;1;pcs;Switching device / relay / contactor;;;RC5-2/50;Relays, contactors;50 V;;;;;;;;;;3471522121288;;
 ABB RC5-2/133 – Deletion element, 50-133 V 50/60 Hz, RC-Type, f;ABB.1SBN050200R1001;ABB;1SBN050200R1001;;;1;pcs;Switching device / relay / contactor;;;RC5-2/133;Relays, contactors;133 V;;;;;;;;;;3471522121295;;
 ABB RC5-2/440 – Deletion element, 250-440 V 50/60 Hz, RC-Type,;ABB.1SBN050200R1003;ABB;1SBN050200R1003;;;1;pcs;Switching device / relay / contactor;;;RC5-2/440;Relays, contactors;440 V;;;;;;;;;;3471522121318;;
@@ -264,7 +264,7 @@ ABB KIT FC Cu XT4 10-250 – terminals for Copper cable 3 pcs Zubeh;ABB.1SDA0758
 ABB E203/80G – Circuit breaker 3P, 80 A, Schaltgriff grey;ABB.2CDE283001R1080;ABB;2CDE283001R1080;;;1;pcs;Switching device / relay / contactor;;;E203/80G;Relays, contactors;;80 A;;;;;;;;;4016779646093;;
 ABB CR-M024AC4LG – Steckbares Interface-relay 4We, A1-A2=2;ABB.1SVR405618R0100;ABB;1SVR405618R0100;;;1;pcs;Switching device / relay / contactor;;;CR-M024AC4LG;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614497957;;
 ABB TKC6-22Z-51 – miniature auxiliary contactor, 17-32 V DC;ABB.GJH1213061R5221;ABB;GJH1213061R5221;;;1;pcs;Switching device / relay / contactor;;;TKC6-22Z-51;Relays, contactors;32 V DC;;;;;;;;;;4013614224676;;
-ABB RV5/133 – Varistor canceling element, 50-133 V 50/60 Hz /;ABB.1SBN050010R1001;ABB;1SBN050010R1001;;;1;pcs;Switching device / relay / contactor;;;RV5/133;Relays, contactors;133 V;;;;;;;;;;3471522121332;;
+ABB RV5/133 – Varistor canceling element, 50-133 V 50/60 Hz /;ABB.1SBN050010R1001;ABB;1SBN050010R1001;;;1;pcs;Switching device / relay / contactor;;;RV5/133;Relays, contactors;133 V;;;;30.25;10.5;32.4;;;;3471522121332;;
 ABB CR-M4SS – Standard Relay socket for 2We or 4We C;ABB.1SVR405651R3000;ABB;1SVR405651R3000;;;1;pcs;Switching device / relay / contactor;;;CR-M4SS;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614528675;;
 ABB CR-M024DC4 – Steckbares Interface-relay 4We, A1-A2=2;ABB.1SVR405613R1000;ABB;1SVR405613R1000;;;1;pcs;Switching device / relay / contactor;;;CR-M024DC4;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614497711;;
 ABB CR-M230AC4LG – Steckbares Interface-relay 4We, A1-A2=2;ABB.1SVR405618R3100;ABB;1SVR405618R3100;;;1;pcs;Switching device / relay / contactor;;;CR-M230AC4LG;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614498015;;
@@ -703,7 +703,7 @@ ABB RT5/65 – Deletion element, 25-65 V DC, Transildiode, AS;ABB.1SBN050020R100
 ABB RT5/90 – Deletion element, 50-90 V DC, Transildiode, AS;ABB.1SBN050020R1002;ABB;1SBN050020R1002;;;1;pcs;Switching device / relay / contactor;;;RT5/90;Relays, contactors;90 V DC;;;;;;;;;;3471522121622;;
 ABB RT5/150 – Deletion element, 77-150 V DC, Transildiode, A;ABB.1SBN050020R1003;ABB;1SBN050020R1003;;;1;pcs;Switching device / relay / contactor;;;RT5/150;Relays, contactors;150 V DC;;;;;;;;;;3471522121639;;
 ABB RT5/264 – Deletion element, 150-264 V DC, Transildiode,;ABB.1SBN050020R1004;ABB;1SBN050020R1004;;;1;pcs;Switching device / relay / contactor;;;RT5/264;Relays, contactors;264 V DC;;;;;;;;;;3471522121646;;
-ABB RC5-1/133 – Deletion element, 50-133 V 50/60 Hz, RC-Type, f;ABB.1SBN050100R1001;ABB;1SBN050100R1001;;;1;pcs;Switching device / relay / contactor;;;RC5-1/133;Relays, contactors;133 V;;;;;;;;;;3471522121257;;
+ABB RC5-1/133 – Deletion element, 50-133 V 50/60 Hz, RC-Type, f;ABB.1SBN050100R1001;ABB;1SBN050100R1001;;;1;pcs;Switching device / relay / contactor;;;RC5-1/133;Relays, contactors;133 V;;;;30.25;10.5;32.4;;;;3471522121257;;
 ABB OZXB2L – Connection terminal for Al- and Cu-cable VPE;ABB.1SCA022158R7750;ABB;1SCA022158R7750;;;1;pcs;Switching device / relay / contactor;;;OZXB2L;Relays, contactors;;;;;;;;;;;6417019128979;;
 ABB OHG125J12 – Pistolengriff grey 125 mm Wellen- 12 mm;ABB.1SCA022381R1640;ABB;1SCA022381R1640;;;1;pcs;Switching device / relay / contactor;;;OHG125J12;Relays, contactors;;;;;;;;;;;6417019124308;;
 ABB OHB145J12E011 – Pistolengriff black 145 mm Wellen- 12;ABB.1SCA022399R8530;ABB;1SCA022399R8530;;;1;pcs;Switching device / relay / contactor;;;OHB145J12E011;Relays, contactors;;;;;;;;;;;6417019135779;;
@@ -1450,7 +1450,7 @@ ABB AF1650T-30-11 230-24 – contactor FRT 560 kW, 230-240 V 50/60 Hz, o;ABB.1SF
 ABB AF09ZB-30-10K-22 – contactor, 4 kW, 48-130 V 50/60 Hz / DC, Pu;ABB.1SBL136063R2210;ABB;1SBL136063R2210;;;1;pcs;Switching device / relay / contactor;;;AF09ZB-30-10K-22;Relays, contactors;130 V;;;;45;86;77;;;;3471523008656;;4 kW
 ABB AF146-30-22-14 – contactor, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL467001R1422;ABB;1SFL467001R1422;;;1;pcs;Switching device / relay / contactor;;;AF146-30-22-14;Relays, contactors;500 V;;;;90;150;126;;;;7320500478356;;75 kW
 ABB M4M 2X MODBUS PQ2+RT – Network analyzer for DIN rail PQ2+RTS;ABB.2CSG239115R4051;ABB;2CSG239115R4051;;;1;pcs;Switching device / relay / contactor;;;M4M 2X MODBUS PQ2+RT;Relays, contactors;;;;;;;;;;;8012542391159;;
-ABB RC5-1/50 – Deletion element, 24-50 V 50/60 Hz, RC-Type, fü;ABB.1SBN050100R1000;ABB;1SBN050100R1000;;;1;pcs;Switching device / relay / contactor;;;RC5-1/50;Relays, contactors;50 V;;;;;;;;;;3471522121240;;
+ABB RC5-1/50 – Deletion element, 24-50 V 50/60 Hz, RC-Type, fü;ABB.1SBN050100R1000;ABB;1SBN050100R1000;;;1;pcs;Switching device / relay / contactor;;;RC5-1/50;Relays, contactors;50 V;;;;30.25;10.5;32.4;;;;3471522121240;;
 ABB ASKI AZS-mini Loadop – ASKI AZS-mini Lastopt emob 30kW 3LS 1WR;ABB.1SDA127110R1;ABB;1SDA127110R1;;;1;pcs;Switching device / relay / contactor;;;ASKI AZS-mini Loadop;Relays, contactors;;;;;;;;;;;8056221286275;;30 kW
 ABB ASKI expansion mod. – expansion module for Lastkontrollsystem;ABB.1SDA127112R1;ABB;1SDA127112R1;;;1;pcs;Switching device / relay / contactor;;;ASKI expansion mod.;Relays, contactors;;;;;;;;;;;8056221286299;;
 ABB ASKI ALS-mini peak l – Intelligenter Load management-Controller;ABB.1SDA127032R1;ABB;1SDA127032R1;;;1;pcs;Switching device / relay / contactor;;;ASKI ALS-mini peak l;Relays, contactors;;;;;;;;;;;8056221285490;;
@@ -5167,7 +5167,7 @@ ABB CA5-04E – Auxiliary contact block, 4-pole, 4NC, frontsei;ABB.1SBN010040R10
 ABB AF65-30-22-14 – contactor, 30 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL387001R1422;ABB;1SBL387001R1422;;;1;pcs;Switching device / relay / contactor;;;AF65-30-22-14;Relays, contactors;500 V;;;;55;119,5;111;;;;3471523132849;;30 kW
 ABB CR-S230VADC1CRS – Interface-relay complete, 1We, A1-A2=23;ABB.1SVR405541R7110;ABB;1SVR405541R7110;;;1;pcs;Switching device / relay / contactor;;;CR-S230VADC1CRS;Relays, contactors;;;;;;;;;;;4013614499364;;
 ABB CR-M230AC3 – Steckbares Interface-relay 3We, A1-A2=2;ABB.1SVR405612R3000;ABB;1SVR405612R3000;;;1;pcs;Switching device / relay / contactor;;;CR-M230AC3;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614497506;;
-ABB RV5/250 – Varistor canceling element, 110-250 V 50/60 Hz /;ABB.1SBN050010R1002;ABB;1SBN050010R1002;;;1;pcs;Switching device / relay / contactor;;;RV5/250;Relays, contactors;250 V;;;;;;;;;;3471522121349;;
+ABB RV5/250 – Varistor canceling element, 110-250 V 50/60 Hz /;ABB.1SBN050010R1002;ABB;1SBN050010R1002;;;1;pcs;Switching device / relay / contactor;;;RV5/250;Relays, contactors;250 V;;;;30.25;10.5;32.4;;;;3471522121349;;
 ABB B6-40-00-F-80 – miniature contactor, 4-pole, 220-240 V 40-450 H;ABB.GJL1211203R8000;ABB;GJL1211203R8000;;;1;pcs;Switching device / relay / contactor;;;B6-40-00-F-80;Relays, contactors;240 V;;;;52,5;57,5;46,7;;;;4013614153136;;
 ABB CA6-11M-F – Auxiliary contact block 1NO/1NC, for 3-pole B(;ABB.GJL1201318R0003;ABB;GJL1201318R0003;;;1;pcs;Switching device / relay / contactor;;;CA6-11M-F;Relays, contactors;;;;;;;;;;;4013614051005;;
 ABB RB121P-5VDC – Interface-relay R600 1We,A1-A2=5VDC,250;ABB.1SNA645034R2300;ABB;1SNA645034R2300;;;1;pcs;Switching device / relay / contactor;;;RB121P-5VDC;Relays, contactors;5VDC;;;;;;;;;;4013614507977;;
@@ -5216,7 +5216,7 @@ ABB CA5-40N – Auxiliary contact block, 4-pole, 4NO, frontsei;ABB.1SBN010040R12
 ABB VM5-1 – Mechanische Locking, passend for A/;ABB.1SBN030100R1000;ABB;1SBN030100R1000;;;1;pcs;Switching device / relay / contactor;;;VM5-1;Relays, contactors;;;;;;;;;;;3471522121363;;
 ABB VE5-1 – Mechanisch - Elektrische Locking, p;ABB.1SBN030110R1000;ABB;1SBN030110R1000;;;1;pcs;Switching device / relay / contactor;;;VE5-1;Relays, contactors;;;;;;;;;;;3471522121370;;
 ABB VE5-2 – Mechanisch - Elektrische Locking, p;ABB.1SBN030210R1000;ABB;1SBN030210R1000;;;1;pcs;Switching device / relay / contactor;;;VE5-2;Relays, contactors;;;;;;;;;;;3471522121387;;
-ABB RV5/50 – Varistor canceling element, 12-32 V DC, for UA16;ABB.1SBN050010R1000;ABB;1SBN050010R1000;;;1;pcs;Switching device / relay / contactor;;;RV5/50;Relays, contactors;32 V DC;;;;;;;;;;3471522121325;;
+ABB RV5/50 – Varistor canceling element, 12-32 V DC, for UA16;ABB.1SBN050010R1000;ABB;1SBN050010R1000;;;1;pcs;Switching device / relay / contactor;;;RV5/50;Relays, contactors;32 V DC;;;;30.25;10.5;32.4;;;;3471522121325;;
 ABB BA5-50 – Funktionsmarker, (1Box=50 St);ABB.1SBN110000R1000;ABB;1SBN110000R1000;;;1;pcs;Switching device / relay / contactor;;;BA5-50;Relays, contactors;;;;;;;;;;;3471522121424;;
 ABB VBC6-30-01-05 – reversing contactor, 220-240 V DC;ABB.GJL1213901R0015;ABB;GJL1213901R0015;;;1;pcs;Switching device / relay / contactor;;;VBC6-30-01-05;Relays, contactors;240 V DC;;;;96.2;57.5;46.7;;;;4013614221569;;
 ABB OT250KFCC3A – safety switch in Plastic housing;ABB.1SCA022278R1930;ABB;1SCA022278R1930;;;1;pcs;Switching device / relay / contactor;;;OT250KFCC3A;Relays, contactors;;;;;;;;;;;6417019064406;;
@@ -5257,7 +5257,7 @@ ABB OTPS125MP – 4. Pol for OT125M3 montierbar on der Se;ABB.1SCA022436R9110;AB
 ABB AF40-30-00-11 – contactor, 18,5 kW, 24-60 V 50/60 Hz / 20-6;ABB.1SBL347001R1100;ABB;1SBL347001R1100;;;1;pcs;Switching device / relay / contactor;;;AF40-30-00-11;Relays, contactors;60 V;;;;55;119,5;111;;;;3471523132016;;18,5 kW
 ABB CR-M024AC4L – Steckbares Interface-relay 4We, A1-A2=2;ABB.1SVR405613R0100;ABB;1SVR405613R0100;;;1;pcs;Switching device / relay / contactor;;;CR-M024AC4L;Relays, contactors;;;;;21.2;35.6;27.5;;;;4013614497704;;
 ABB OBOA2000-24VDC – Optokoppler R600 2A,A1-A2=24VDC,Triac;ABB.1SNA645029R0600;ABB;1SNA645029R0600;;;1;pcs;Switching device / relay / contactor;;;OBOA2000-24VDC;Relays, contactors;24VDC;2A;;;;;;;;;4013614507960;;
-ABB RC5-1/250 – Deletion element, 110-250 V 50/60 Hz, RC-Type,;ABB.1SBN050100R1002;ABB;1SBN050100R1002;;;1;pcs;Switching device / relay / contactor;;;RC5-1/250;Relays, contactors;250 V;;;;;;;;;;3471522121264;;
+ABB RC5-1/250 – Deletion element, 110-250 V 50/60 Hz, RC-Type,;ABB.1SBN050100R1002;ABB;1SBN050100R1002;;;1;pcs;Switching device / relay / contactor;;;RC5-1/250;Relays, contactors;250 V;;;;30.25;10.5;32.4;;;;3471522121264;;
 ABB OBOC2000-24VDC – Optokoppler R600 2A,A1-A2=24VDC,MOS-FET;ABB.1SNA645051R0400;ABB;1SNA645051R0400;;;1;pcs;Switching device / relay / contactor;;;OBOC2000-24VDC;Relays, contactors;24VDC;2A;;;;;;;;;4013614508066;;
 ABB AF140-30-00-13 – contactor, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL447001R1300;ABB;1SFL447001R1300;;;1;pcs;Switching device / relay / contactor;;;AF140-30-00-13;Relays, contactors;250 V;;;;90;150;126;;;;7320500477045;;75 kW
 ABB AF30-30-22-11 – contactor, 15 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL277001R1122;ABB;1SBL277001R1122;;;1;pcs;Switching device / relay / contactor;;;AF30-30-22-11;Relays, contactors;60 V;;;;45;86;86;;;;3471523111417;;15 kW
@@ -5525,12 +5525,12 @@ ABB BEY16-4 – Stern-Dreieck-Connector set, for AF09;ABB.1SBN081313R2000;ABB;1S
 ABB BEY38-4 – Stern-Dreieck-Connector set, passend for;ABB.1SBN082713R2000;ABB;1SBN082713R2000;;;1;pcs;Switching device / relay / contactor;;;BEY38-4;Relays, contactors;;;;;;;;;;;3471523130814;;
 ABB BX4 – Protective cover, for AF09 ... AF96 and N;ABB.1SBN110108T1000;ABB;1SBN110108T1000;;;1;pcs;Switching device / relay / contactor;;;BX4;Relays, contactors;;;;;;;;;;;3471523130708;;
 ABB BX4-CA – Protective cover, for Auxiliary contacts CA4 u;ABB.1SBN110109W1000;ABB;1SBN110109W1000;;;1;pcs;Switching device / relay / contactor;;;BX4-CA;Relays, contactors;;;;;;;;;;;3471523130715;;
-ABB CA4-01 – Auxiliary contact block, 1-pole, 1NC, frontsei;ABB.1SBN010110R1001;ABB;1SBN010110R1001;;;1;pcs;Switching device / relay / contactor;;;CA4-01;Relays, contactors;;;;;;;;;;;3471523130029;;
-ABB CA4-01-T – Auxiliary contact block, 1-pole, 1NC, frontsei;ABB.1SBN010110T1001;ABB;1SBN010110T1001;;;1;pcs;Switching device / relay / contactor;;;CA4-01-T;Relays, contactors;;;;;;;;;;;3471523130395;;
+ABB CA4-01 – Auxiliary contact block, 1-pole, 1NC, frontsei;ABB.1SBN010110R1001;ABB;1SBN010110R1001;;;1;pcs;Switching device / relay / contactor;;;CA4-01;Relays, contactors;;;;;9.9;43;39.5;;;;3471523130029;;
+ABB CA4-01-T – Auxiliary contact block, 1-pole, 1NC, frontsei;ABB.1SBN010110T1001;ABB;1SBN010110T1001;;;1;pcs;Switching device / relay / contactor;;;CA4-01-T;Relays, contactors;;;;;9.9;43;39.5;;;;3471523130395;;
 ABB CA4-04E – Auxiliary contact block, 4-pole, 4NC, frontsei;ABB.1SBN010140R1004;ABB;1SBN010140R1004;;;1;pcs;Switching device / relay / contactor;;;CA4-04E;Relays, contactors;;;;;;;;;;;3471523130159;;
 ABB CA4-04M – Auxiliary contact block, 4-pole, 4NC, frontsei;ABB.1SBN010140R1104;ABB;1SBN010140R1104;;;1;pcs;Switching device / relay / contactor;;;CA4-04M;Relays, contactors;;;;;;;;;;;3471523130197;;
-ABB CA4-10 – Auxiliary contact block, 1-pole, 1NO, frontsei;ABB.1SBN010110R1010;ABB;1SBN010110R1010;;;1;pcs;Switching device / relay / contactor;;;CA4-10;Relays, contactors;;;;;;;;;;;3471523130005;;
-ABB CA4-10-T – Auxiliary contact block, 1-pole, 1NO, frontsei;ABB.1SBN010110T1010;ABB;1SBN010110T1010;;;1;pcs;Switching device / relay / contactor;;;CA4-10-T;Relays, contactors;;;;;;;;;;;3471523130371;;
+ABB CA4-10 – Auxiliary contact block, 1-pole, 1NO, frontsei;ABB.1SBN010110R1010;ABB;1SBN010110R1010;;;1;pcs;Switching device / relay / contactor;;;CA4-10;Relays, contactors;;;;;9.9;43;39.5;;;;3471523130005;;
+ABB CA4-10-T – Auxiliary contact block, 1-pole, 1NO, frontsei;ABB.1SBN010110T1010;ABB;1SBN010110T1010;;;1;pcs;Switching device / relay / contactor;;;CA4-10-T;Relays, contactors;;;;;9.9;43;39.5;;;;3471523130371;;
 ABB CA4-13M – Auxiliary contact block, 4-pole, 1NO+3NC, front;ABB.1SBN010140R1113;ABB;1SBN010140R1113;;;1;pcs;Switching device / relay / contactor;;;CA4-13M;Relays, contactors;;;;;;;;;;;3471523130180;;
 ABB CA4-22E – Auxiliary contact block, 4-pole, 2NO+2NC, front;ABB.1SBN010140R1022;ABB;1SBN010140R1022;;;1;pcs;Switching device / relay / contactor;;;CA4-22E;Relays, contactors;;;;;;;;;;;3471523130128;;
 ABB CA4-22M – Auxiliary contact block, 4-pole, 2NO+2NC, front;ABB.1SBN010140R1122;ABB;1SBN010140R1122;;;1;pcs;Switching device / relay / contactor;;;CA4-22M;Relays, contactors;;;;;;;;;;;3471523130166;;
@@ -5540,8 +5540,8 @@ ABB CA4-31M – Auxiliary contact block, 4-pole, 3NO+1NC, front;ABB.1SBN010140R1
 ABB CA4-31U – Auxiliary contact block, 4-pole, 3NO+1NC, front;ABB.1SBN010140R1331;ABB;1SBN010140R1331;;;1;pcs;Switching device / relay / contactor;;;CA4-31U;Relays, contactors;;;;;;;;;;;3471523130210;;
 ABB CA4-40E – Auxiliary contact block, 4-pole, 4NO, frontsei;ABB.1SBN010140R1040;ABB;1SBN010140R1040;;;1;pcs;Switching device / relay / contactor;;;CA4-40E;Relays, contactors;;;;;;;;;;;3471523130142;;
 ABB CA4-40U – Auxiliary contact block, 4-pole, 4NO, frontsei;ABB.1SBN010140R1340;ABB;1SBN010140R1340;;;1;pcs;Switching device / relay / contactor;;;CA4-40U;Relays, contactors;;;;;;;;;;;3471523130227;;
-ABB CAL4-11 – Auxiliary contact block, 2-pole, 1NO+1NC, seitl;ABB.1SBN010120R1011;ABB;1SBN010120R1011;;;1;pcs;Switching device / relay / contactor;;;CAL4-11;Relays, contactors;;;;;;;;;;;3471523130043;;
-ABB CAL4-11-T – Auxiliary contact block, 2-pole, 1NO+1NC, seitl;ABB.1SBN010120T1011;ABB;1SBN010120T1011;;;1;pcs;Switching device / relay / contactor;;;CAL4-11-T;Relays, contactors;;;;;;;;;;;3471523130418;;
+ABB CAL4-11 – Auxiliary contact block, 2-pole, 1NO+1NC, seitl;ABB.1SBN010120R1011;ABB;1SBN010120R1011;;;1;pcs;Switching device / relay / contactor;;;CAL4-11;Relays, contactors;;;;;12;69.4;60;;;;3471523130043;;
+ABB CAL4-11-T – Auxiliary contact block, 2-pole, 1NO+1NC, seitl;ABB.1SBN010120T1011;ABB;1SBN010120T1011;;;1;pcs;Switching device / relay / contactor;;;CAL4-11-T;Relays, contactors;;;;;12;69.4;60;;;;3471523130418;;
 ABB CAT4-11E – auxiliary contact/Coil connection, 2-pole, 1;ABB.1SBN010151R1011;ABB;1SBN010151R1011;;;1;pcs;Switching device / relay / contactor;;;CAT4-11E;Relays, contactors;;;;;;;;;;;3471523130067;;
 ABB CAT4-11M – auxiliary contact/Coil connection, 2-pole, 1;ABB.1SBN010151R1111;ABB;1SBN010151R1111;;;1;pcs;Switching device / relay / contactor;;;CAT4-11M;Relays, contactors;;;;;;;;;;;3471523130074;;
 ABB CAT4-11U – auxiliary contact/Coil connection, 2-pole, 1;ABB.1SBN010151R1311;ABB;1SBN010151R1311;;;1;pcs;Switching device / relay / contactor;;;CAT4-11U;Relays, contactors;;;;;;;;;;;3471523130081;;
