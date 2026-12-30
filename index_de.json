@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-30T03:28:39Z",
-  "commit": "a6fbf49",
+  "database_updated": "2026-12-30T03:42:36Z",
+  "commit": "e88bdad",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "e8cd18956a50d9d8565ffe1ad6ab13b3be260c9d5f8ff914b2e1d5cbe350ef55",
+  "all_sha256": "9256f1a202c4c0da56f6c943ba75e683aac3c77f7f0531a7ee5571ba48999752",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
-      "updated": "2026-12-30T03:28:39Z",
-      "sha256": "87d435599a2398ec5cac9208df3d8bf011aae0a075f12c3aff8d1aaa1457c973"
+      "updated": "2026-12-30T03:42:36Z",
+      "sha256": "f3715548d58a2a786377d06b08500ed203ff0d110c2335465adcf6cf3c5b96f7"
     },
     {
       "id": "abl",
@@ -257,8 +257,8 @@
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-30T03:28:39Z",
-      "sha256": "2f16b37ca60135a3f1c5cb6a064a20311729e6f94ac23ffb9f32fbf7892ba36a"
+      "updated": "2026-12-30T03:42:36Z",
+      "sha256": "dc8a2fac8558f72af6fed79e08d7cc33470c181ef4b91e0f0ad9c2218337744f"
     },
     {
       "id": "efb_elektronik",
@@ -314,7 +314,7 @@
       "file": "manufacturers_de/eska_erich_schweizer_gmbh.csv",
       "items": 36,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "69f80115c00676b5e21b0073f665eaef84d52e0a1e7ccc2a2917cfa91d2cfa55"
+      "sha256": "c59bcfad244a9e58c709ee0996067d10ee295e1ec454d5974890685a0143a599"
     },
     {
       "id": "esylux",
@@ -338,7 +338,7 @@
       "file": "manufacturers_de/euchner_gmbh_co_kg.csv",
       "items": 188,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "ba3c3e699d90a2f88d8ea61c22c5480777456b24ab048462c4058252ffc03b6d"
+      "sha256": "9113562c464c523547ef60abf4b901077c95fc504f5819eed0dd6310043e37c6"
     },
     {
       "id": "f_tronic_gmbh",
@@ -402,7 +402,7 @@
       "file": "manufacturers_de/gewiss.csv",
       "items": 142,
       "updated": "2026-12-29T17:05:12Z",
-      "sha256": "a8c2cf41157c9a6fd831335e6868404fee00ad32aa5816d33083134c1103710c"
+      "sha256": "d01cbc5e6565d46f6114075983a676be947b1f4129e7a37a998958a0f2724a06"
     },
     {
       "id": "gira",
@@ -433,8 +433,8 @@
       "name": "Hager",
       "file": "manufacturers_de/hager.csv",
       "items": 15534,
-      "updated": "2026-12-30T03:28:39Z",
-      "sha256": "bba95299efe9bd4a9132fbf434c718e1ae10d533eab7f8a8a0b4f9aacf4378bb"
+      "updated": "2026-12-30T03:42:36Z",
+      "sha256": "2e6a6a1ae828449d1a3947a46bb3d24cbc5581dc105adf62fd3e11c080b3f095"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -450,7 +450,7 @@
       "file": "manufacturers_de/harting.csv",
       "items": 41,
       "updated": "2026-12-28T19:00:53Z",
-      "sha256": "fcd75382e9e60a621dc211aabcab3c9a86e742a6d2b527cafaa3456ad728ddc3"
+      "sha256": "4a0e830a0ab5092fbcbbb490a50aa88524ba9d0d6d11ca55cbc1b0082c0f3dc9"
     },
     {
       "id": "heinrich_kopp_gmbh",
@@ -562,7 +562,7 @@
       "file": "manufacturers_de/jung.csv",
       "items": 60,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "ed78fbced22e10ab87e162445db5d0215278c47bd1430ef6095a6a517b1beab1"
+      "sha256": "fdc21035dea5b9ed7dc1beb98f34643fbe504f09bcd0cfe49904aed99e6c7fed"
     },
     {
       "id": "k_a_schmersal_gmbh_co_kg",
@@ -626,15 +626,15 @@
       "file": "manufacturers_de/ledvance.csv",
       "items": 44,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "051cae6a226fb075b92cd92466c3ada6e98403db9d7cb683dac8408a7f5c4ff9"
+      "sha256": "87f8dfde2712f9cf4f682cb3025d5fc3935c4502cc7a63b7cb2ed69e3f36b2e1"
     },
     {
       "id": "legrand",
       "name": "Legrand",
       "file": "manufacturers_de/legrand.csv",
       "items": 3036,
-      "updated": "2026-12-30T03:28:39Z",
-      "sha256": "47723cac967d6d4e2edf8d7cc0068a2f59fd9b432be4f59ed3840d56d454b26e"
+      "updated": "2026-12-30T03:42:36Z",
+      "sha256": "276494f9d75714450464435662878e904477823ecbef9b00da9daca21d542727"
     },
     {
       "id": "leuze_electronic_gmbh_co_kg",
@@ -674,7 +674,7 @@
       "file": "manufacturers_de/maico_elektroapparate_fabrik_gmbh.csv",
       "items": 76,
       "updated": "2026-12-28T17:51:00Z",
-      "sha256": "e07b922c9dbf8d6f4ed741d7c7fb49d5914fc63a4873f2ef65eb24204512bbab"
+      "sha256": "127d3b0dc88f592084cd807921e78dd9f3c73e349ec30c55074055018f60cbe8"
     },
     {
       "id": "mdt",
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-30T03:28:39Z",
-      "sha256": "df89b8524b046003c0438b54964f7c456922f4e09aff8beab218c09c81504679"
+      "updated": "2026-12-30T03:42:36Z",
+      "sha256": "f2666420039302cfe00c6d974cfdb8761927ce7325c7d5533085730c64d6ed2b"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -914,7 +914,7 @@
       "file": "manufacturers_de/rittal.csv",
       "items": 4612,
       "updated": "2026-12-29T19:07:35Z",
-      "sha256": "55cac1f318168b77925e00464084a79bd04c3fb88bb68f894bcf68ca49507afb"
+      "sha256": "928926b285f004f7f0116f45ac7793cac2b978c9c1f56023c5c561699c109924"
     },
     {
       "id": "ritto",
@@ -945,8 +945,8 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-30T03:28:39Z",
-      "sha256": "ce9644fab735b5e0b161db6686c0b6b479beed527ff5d02cbe5a446dcf22a2a2"
+      "updated": "2026-12-30T03:42:36Z",
+      "sha256": "408a181bfe9d8be794bcc2a12d0a186a7ba39c285511467e21c371062f74fdc8"
     },
     {
       "id": "schuch",
@@ -993,8 +993,8 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-30T03:28:39Z",
-      "sha256": "4b8ee81c155c650069600c751ddbe668e5e4cba592f9633135c840846a8cdf8b"
+      "updated": "2026-12-30T03:42:36Z",
+      "sha256": "d29facc4560f52a6fcbc1eca8d275dc505a9e11aab902cf0f448c6ccda59b1b9"
     },
     {
       "id": "sma",
@@ -1185,8 +1185,8 @@
       "name": "Wago",
       "file": "manufacturers_de/wago.csv",
       "items": 9024,
-      "updated": "2026-12-30T03:28:39Z",
-      "sha256": "3b2f56b3170f4a938f4df0fc6872ea2d1a94b71a662b778cccfe75c6dfb77f37"
+      "updated": "2026-12-30T03:42:36Z",
+      "sha256": "d25e9112662576a24f19c53909bb6efa0616c7eab3649c50a43b0a5d2f2d3835"
     },
     {
       "id": "walther_werke",
@@ -1209,8 +1209,8 @@
       "name": "Weidmüller",
       "file": "manufacturers_de/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-30T03:28:39Z",
-      "sha256": "2fefbb522105ffc535b7d8ea4890c554631c24a01ec3aa6426db5c93a9bb5f2d"
+      "updated": "2026-12-30T03:42:36Z",
+      "sha256": "bc44e5493f64b5b216121932bc255065036de0ede34ad8ed8e22f38a80fd6aa8"
     },
     {
       "id": "weinzierl",
