@@ -126,7 +126,7 @@ Siemens BVP:662582 – BD2A-400-EE-KR-DC BD2A ENDEINSPEISUNG 40;SI.BVP:662582;Si
 Siemens 8GK9920-1KK24 – Tuerscharnier neue Version 2 pcs;SI.8GK99201KK24;Siemens;8GK99201KK24;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GK9920-1KK24;Mechanics;;;;;;;;;;;4001869566320;;
 Siemens 8GB5024-8KM – SIMBOX XL surface-mount, without door 2-row-2x;SI.8GB50248KM;Siemens;8GB50248KM;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GB5024-8KM;Mechanics;;;;;;;;;;;4001869600956;;
 Siemens 7MF1565-3BA10-1AA1 – Messumformer SITRANS P200 fuer pressure fue;SI.7MF15653BA101AA1;Siemens;7MF15653BA101AA1;;;1;pcs;enclosure / Enclosure-Mechanik;;;7MF1565-3BA10-1AA1;Mechanics;;;;;;;;;;;4047623604785;;
-Siemens 8MR2170-2KA – Kleinthermostate NO (cool) 0 to +60;SI.8MR21702KA;Siemens;8MR21702KA;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-2KA;Mechanics;;;;;;;;;;;4047624353408;;
+Siemens 8MR2170-2KA – Kleinthermostate NO (cool) 0 to +60;SI.8MR21702KA;Siemens;8MR21702KA;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-2KA;Mechanics;;;;;33;60;43;;;;4047624353408;;
 Siemens BVP:261762 – BD2C-3-400-WB-2W* WAHLLAENGE 1,26M-2,24M;SI.BVP:261762;Siemens;BVP:261762;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261762;Mechanics;;;;;;;;;;;4025515724445;;
 Siemens BVP:261761 – BD2C-3-400-WB-3W* WAHLLAENGE 2,26M-3,24M;SI.BVP:261761;Siemens;BVP:261761;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261761;Mechanics;;;;;;;;;;;4025515724919;;
 Siemens BVP:261905 – BD2C-400-ZV-Z* Z-KASTEN VORNE X/Y 0,36M,;SI.BVP:261905;Siemens;BVP:261905;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261905;Mechanics;;;;;;;;;;;4025515725862;;
@@ -916,11 +916,11 @@ Siemens BVP:261942 – BD2C-400-LV-Y* KNIE VORNE X 0,36M / Y 0,;SI.BVP:261942;Si
 Siemens 8MF1290-2UT25-0BE2 – SIVACON door half, left, Fenster, IP55,;SI.8MF12902UT250BE2;Siemens;8MF12902UT250BE2;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1290-2UT25-0BE2;Mechanics;;;;;;;;;;;4001869489568;;
 Siemens 8MF1240-2UT15-1BA2 – SIVACON door, left, ventilated, IP20, H: 2;SI.8MF12402UT151BA2;Siemens;8MF12402UT151BA2;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1240-2UT15-1BA2;Mechanics;;;;;;2;;;;;4001869488615;;
 Siemens 8MR2170-1KD – Kleinthermostate NC (heizen) +32 to +14;SI.8MR21701KD;Siemens;8MR21701KD;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1KD;Mechanics;;;;;;;;;;;4047624353385;;
-Siemens 8MR2170-2KD – Kleinthermostate NO (cool) +32 to +14;SI.8MR21702KD;Siemens;8MR21702KD;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-2KD;Mechanics;;;;;;;;;;;4047624353439;;
+Siemens 8MR2170-2KD – Kleinthermostate NO (cool) +32 to +14;SI.8MR21702KD;Siemens;8MR21702KD;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-2KD;Mechanics;;;;;33;60;43;;;;4047624353439;;
 Siemens BVP:261932 – BD2C-1250-LR-Y*-G* Angle right X=0,36(;SI.BVP:261932;Siemens;BVP:261932;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261932;Mechanics;;;;;;;;;;;4025515726135;;
 Siemens BVP:261918 – BD2C-1250-ZH-X*/Y*/Z* Z-KASTEN HINTEN X/;SI.BVP:261918;Siemens;BVP:261918;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261918;Mechanics;;;;;;;;;;;4025515725992;;
 Siemens 8GK1383-2KK15 – Cable marshalling distributor SK1, IP55 H=650, B;SI.8GK13832KK15;Siemens;8GK13832KK15;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GK1383-2KK15;Mechanics;;;;;;650;;;;;4001869566016;;
-Siemens 8MR2170-2KB – Kleinthermostate NO (cool) -10 to +50;SI.8MR21702KB;Siemens;8MR21702KB;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-2KB;Mechanics;;;;;;;;;;;4047624353415;;
+Siemens 8MR2170-2KB – Kleinthermostate NO (cool) -10 to +50;SI.8MR21702KB;Siemens;8MR21702KB;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-2KB;Mechanics;;;;;33;60;43;;;;4047624353415;;
 Siemens 8MF1890-2UT14-1BA2 – SIVACON door, right, ventilated, IP20, H:;SI.8MF18902UT141BA2;Siemens;8MF18902UT141BA2;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1890-2UT14-1BA2;Mechanics;;;;;;;;;;;4001869488318;;
 Siemens 8MF1280-2UT25-0BE2 – SIVACON door half, left, Fenster, IP55,;SI.8MF12802UT250BE2;Siemens;8MF12802UT250BE2;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1280-2UT25-0BE2;Mechanics;;;;;;;;;;;4001869489551;;
 Siemens BVP:261862 – BD2A-400-LV-G* KNIE VORNE X 0,36M / Y 0,;SI.BVP:261862;Siemens;BVP:261862;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261862;Mechanics;;;;;;;;;;;4025515725633;;
@@ -936,7 +936,7 @@ Siemens BVP:261972 – BD2C-1250-LR-X* WINKEL RECHTS X 0,36M-1,;SI.BVP:261972;Si
 Siemens BVP:261965 – BD2C-400-LL-X*/Y*-G* Angle left X/Y=0,;SI.BVP:261965;Siemens;BVP:261965;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261965;Mechanics;;;;;;;;;;;4025515726463;;
 Siemens 8MF1850-2UT15-1BA2 – SIVACON door, left, ventilated, IP20, H: 1;SI.8MF18502UT151BA2;Siemens;8MF18502UT151BA2;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1850-2UT15-1BA2;Mechanics;;;;;;1;;;;;4001869488493;;
 Siemens BVP:261974 – BD2C-1250-LR-X*/Y* WINKEL RECHTS X/Y 0,3;SI.BVP:261974;Siemens;BVP:261974;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261974;Mechanics;;;;;;;;;;;4025515726555;;
-Siemens 8MR2170-2KC – Kleinthermostate NO (cool) +20 to +80;SI.8MR21702KC;Siemens;8MR21702KC;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-2KC;Mechanics;;;;;;;;;;;4047624353422;;
+Siemens 8MR2170-2KC – Kleinthermostate NO (cool) +20 to +80;SI.8MR21702KC;Siemens;8MR21702KC;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-2KC;Mechanics;;;;;33;60;43;;;;4047624353422;;
 Siemens BVP:261838 – BD2A-1000-LR-G* Angle right X=0,36(0,3;SI.BVP:261838;Siemens;BVP:261838;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261838;Mechanics;;;;;;;;;;;4025515725398;;
 Siemens 8MR2170-1KE – Kleinthermostate NC (heizen) +14 to +12;SI.8MR21701KE;Siemens;8MR21701KE;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1KE;Mechanics;;;;;;;;;;;4047624353392;;
 Siemens BVP:261950 – BD2C-400-LH-G* KNIE HINTEN X 0,36M / Y 0;SI.BVP:261950;Siemens;BVP:261950;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261950;Mechanics;;;;;;;;;;;4025515726319;;
@@ -950,7 +950,7 @@ Siemens BVP:261908 – BD2C-1250-ZL-Z* Z-KASTEN LINKS X/Y 0,36M;SI.BVP:261908;Si
 Siemens 8GK1383-1KK14 – Cable marshalling distributor SK1, IP55 H=500, B;SI.8GK13831KK14;Siemens;8GK13831KK14;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GK1383-1KK14;Mechanics;;;;;;500;;;;;4001869566115;;
 Siemens 8MR2170-1KB – Kleinthermostate NC (heizen) -10 to +50;SI.8MR21701KB;Siemens;8MR21701KB;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1KB;Mechanics;;;;;;;;;;;4047624353361;;
 Siemens BVP:261924 – BD2C-1250-LH-Y*-G* KNIE HINTEN X 0,36M /;SI.BVP:261924;Siemens;BVP:261924;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261924;Mechanics;;;;;;;;;;;4025515726050;;
-Siemens 8MR2170-2KE – Kleinthermostate NO (cool) +14 to +12;SI.8MR21702KE;Siemens;8MR21702KE;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-2KE;Mechanics;;;;;;;;;;;4047624353446;;
+Siemens 8MR2170-2KE – Kleinthermostate NO (cool) +14 to +12;SI.8MR21702KE;Siemens;8MR21702KE;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-2KE;Mechanics;;;;;33;60;43;;;;4047624353446;;
 Siemens BVP:261846 – BD2A-400-LH-X* KNIE HINTEN X 0,36M-1,25M;SI.BVP:261846;Siemens;BVP:261846;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261846;Mechanics;;;;;;;;;;;4025515725473;;
 Siemens BVP:261916 – BD2C-1250-ZL-X*/Y*/Z* Z-KASTEN LINKS X/Y;SI.BVP:261916;Siemens;BVP:261916;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261916;Mechanics;;;;;;;;;;;4025515725978;;
 Siemens 8MR2170-1KC – Kleinthermostate NC (heizen) +20 to +80;SI.8MR21701KC;Siemens;8MR21701KC;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1KC;Mechanics;;;;;;;;;;;4047624353378;;
@@ -1405,7 +1405,7 @@ Siemens 8MR2210-2C – accessory lamp LED 025 AC-sheathed cable;SI.8MR22102C;Sie
 Siemens 8MR6440-5DE30 – roof-mounted cooling unit Cooling performance 2900W;SI.8MR64405DE30;Siemens;8MR64405DE30;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR6440-5DE30;Mechanics;;;;;;;;;;;4042948186268;;
 Siemens 8MR2132-0A – 120-240V, 100W, 15 CSF060, 06011.0-00;SI.8MR21320A;Siemens;8MR21320A;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2132-0A;Mechanics;240V;;;;;;;;;;4019169675079;;
 Siemens 8MR2112-2A – Halbleiter-Heater, klein, CSK 060 AC/;SI.8MR21122A;Siemens;8MR21122A;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2112-2A;Mechanics;;;;;;;;;;;4019169686457;;
-Siemens 8MR2170-1BF – elektronischer Hygrostat EFR012 AC 230V,;SI.8MR21701BF;Siemens;8MR21701BF;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1BF;Mechanics;230V;;;;;;;;;;4019169687034;;
+Siemens 8MR2170-1BF – elektronischer Hygrostat EFR012 AC 230V,;SI.8MR21701BF;Siemens;8MR21701BF;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1BF;Mechanics;230V;;;;33;60;43;;;;4019169687034;;
 Siemens 8MR2201-1B – LED luminaire with switch Schraubbefestig;SI.8MR22011B;Siemens;8MR22011B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2201-1B;Mechanics;;;;;;;;;;;4001869475547;;
 Siemens 8MR2150-5A – Halbleiter-Heater CSL 028 250W, AC 23;SI.8MR21505A;Siemens;8MR21505A;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2150-5A;Mechanics;;;;;;;;;;;4001869475318;;
 Siemens 7ML1830-1AP – TYP EASY AIMER II, MIT 3/4 ZOLL NPT ROHR;SI.7ML18301AP;Siemens;7ML18301AP;;;1;pcs;enclosure / Enclosure-Mechanik;;;7ML1830-1AP;Mechanics;;;;;;;;;;;4019169849708;;
@@ -2059,7 +2059,7 @@ Siemens 8MF1885-3VR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18853VR4
 Siemens 8MF1846-2GS40 – SIVACON, frame, for Standard- Empty housing;SI.8MF18462GS40;Siemens;8MF18462GS40;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1846-2GS40;Mechanics;;;;;400;1800;600;;;;4001869543468;;
 Siemens 8MF1884-3VR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18843VR4;Siemens;8MF18843VR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1884-3VR4;Mechanics;;;;;800;1800;400;;;;4001869540511;;
 Siemens 8MF1880-3VS4 – SIVACON, Enclosure- Empty enclosure, nac;SI.8MF18803VS4;Siemens;8MF18803VS4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1880-3VS4;Mechanics;;;;;800;1800;1000;;;;4001869540221;;
-Siemens 8MR2140-6C – Fan heater 230V, 600W, HV030;SI.8MR21406C;Siemens;8MR21406C;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2140-6C;Mechanics;230V;;;;;;;;;;4019169672863;;
+Siemens 8MR2140-6C – Fan heater 230V, 600W, HV030;SI.8MR21406C;Siemens;8MR21406C;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2140-6C;Mechanics;230V;;;;120;160;25;;;;4019169672863;;
 Siemens 8MR6400-5VE67 – Dachaustrittsfilter, Ausschnitt: B: 292;SI.8MR64005VE67;Siemens;8MR64005VE67;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR6400-5VE67;Mechanics;;;;;292;;;;;;4001869503257;;
 Siemens 8MR2140-1A – Fan heater, without fan 230V, 150W, HV0;SI.8MR21401A;Siemens;8MR21401A;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2140-1A;Mechanics;230V;;;;;;;;;;4019169672740;;
 Siemens 8MF1884-3BR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18843BR4;Siemens;8MF18843BR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1884-3BR4;Mechanics;;;;;800;1800;400;;;;4001869539232;;
@@ -2098,7 +2098,7 @@ Siemens 6GK5216-0BA00-2FC2 – SCALANCE XC216EEC, managed Layer 2 switc;SI.6GK52
 Siemens 6GK5206-2GS00-2TC2 – SCALANCE XC206-2SFP G (E/IP), managed La;SI.6GK52062GS002TC2;Siemens;6GK52062GS002TC2;;;1;pcs;enclosure / Enclosure-Mechanik;;;6GK5206-2GS00-2TC2;Mechanics;;;;;;;;;;;4047622614303;;
 Siemens 6GK5208-0GA00-2FC2 – SCALANCE XC208G EEC, managed Layer 2 swi;SI.6GK52080GA002FC2;Siemens;6GK52080GA002FC2;;;1;pcs;enclosure / Enclosure-Mechanik;;;6GK5208-0GA00-2FC2;Mechanics;;;;;;;;;;;4047622614426;;
 Siemens 8MF1885-3BR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18853BR4;Siemens;8MF18853BR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1885-3BR4;Mechanics;;;;;800;1800;500;;;;4001869540993;;
-Siemens 8MR2140-2B – Fan heater, with fan 230V, 200W, HVL0;SI.8MR21402B;Siemens;8MR21402B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2140-2B;Mechanics;230V;;;;;;;;;;4019169672771;;
+Siemens 8MR2140-2B – Fan heater, with fan 230V, 200W, HVL0;SI.8MR21402B;Siemens;8MR21402B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2140-2B;Mechanics;230V;;;;119;151;47;;;;4019169672771;;
 Siemens 8GF5774 – ALPHA 630 Universal Cu-bar L=1300mm;SI.8GF5774;Siemens;8GF5774;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GF5774;Mechanics;;;;;;;;;;;4001869392639;;
 Siemens 8GB5020-5KM – N-terminal strip Stecktechnik N=6x 25mm2 un;SI.8GB50205KM;Siemens;8GB50205KM;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GB5020-5KM;Mechanics;;;;;;;;;;;4001869468594;;
 Siemens 8GB5021-5KM – PE-terminal strip Stecktechnik PE=6x 25mm2;SI.8GB50215KM;Siemens;8GB50215KM;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GB5021-5KM;Mechanics;;;;;;;;;;;4001869468600;;
@@ -2301,10 +2301,10 @@ Siemens 8MF1888-3BR5 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18883BR5
 Siemens 8MF1848-2GS30 – SIVACON, frame, for Standard- Empty housing;SI.8MF18482GS30;Siemens;8MF18482GS30;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1848-2GS30;Mechanics;;;;;400;1800;800;;;;4001869543239;;
 Siemens 8MF1884-2GS40 – SIVACON, frame, for Standard- Empty housing;SI.8MF18842GS40;Siemens;8MF18842GS40;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1884-2GS40;Mechanics;;;;;800;1800;400;;;;4001869543536;;
 Siemens 8MF1890-2UT14-2BA2 – SIVACON , door, right, ventilated, IP40, H;SI.8MF18902UT142BA2;Siemens;8MF18902UT142BA2;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1890-2UT14-2BA2;Mechanics;;;;;;;;;;;4001869542478;;
-Siemens 8MR2110-3B – Halbleiter-Heater, klein, HGK 047 110;SI.8MR21103B;Siemens;8MR21103B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-3B;Mechanics;;;;;;;;;;;4019169672511;;
+Siemens 8MR2110-3B – Halbleiter-Heater, klein, HGK 047 110;SI.8MR21103B;Siemens;8MR21103B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-3B;Mechanics;;;;;50;70;25;;;;4019169672511;;
 Siemens 8MF1890-2UT15-2BA2 – SIVACON , door, left, ventilated, IP40, H:;SI.8MF18902UT152BA2;Siemens;8MF18902UT152BA2;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1890-2UT15-2BA2;Mechanics;;;;;;;;;;;4001869542683;;
 Siemens 8MF1866-3VR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18663VR4;Siemens;8MF18663VR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1866-3VR4;Mechanics;;;;;600;1800;600;;;;4001869540481;;
-Siemens 8MR2110-0C – Heater 110-120V, 10W, UL-APP. HGK 047;SI.8MR21100C;Siemens;8MR21100C;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-0C;Mechanics;120V;;;;;;;;;;4019169672450;;
+Siemens 8MR2110-0C – Heater 110-120V, 10W, UL-APP. HGK 047;SI.8MR21100C;Siemens;8MR21100C;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-0C;Mechanics;120V;;;;50;70;25;;;;4019169672450;;
 Siemens BVP:261724 – BD2C-3-400-SO-3 STANDARDLAENGE 3,25M 400;SI.BVP:261724;Siemens;BVP:261724;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261724;Mechanics;;;;;;;;;;;4019169786805;;
 Siemens 8MR2170-1A – mech.. Thermostat CO 10 to 60 C;SI.8MR21701A;Siemens;8MR21701A;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1A;Mechanics;;;;;;;;;;;4019169672900;;
 Siemens BVP:087483 – BD01-AK01X/ZS ABGANGSKASTEN FUER 1 ZYLIN;SI.BVP:087483;Siemens;BVP:087483;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:087483;Mechanics;;;;;;;;;;;4019169735858;;
@@ -2464,7 +2464,7 @@ Siemens 8MR6423-5LV10 – Filter fan, Ausschnitt: B: 92 mm, H: 9;SI.8MR64235LV10
 Siemens 8MR6511-5LV41 – Filter fan, Ausschnitt: B: 223 mm, H:;SI.8MR65115LV41;Siemens;8MR65115LV41;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR6511-5LV41;Mechanics;;;;;223;;;;;;4042948185827;;
 Siemens 8MR6511-5LV80 – Filter fan, Ausschnitt: B: 292 mm, H:;SI.8MR65115LV80;Siemens;8MR65115LV80;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR6511-5LV80;Mechanics;;;;;292;;;;;;4042948185865;;
 Siemens 8MR2170-3C – mech.anischer Hygrostat fest eingestellt;SI.8MR21703C;Siemens;8MR21703C;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-3C;Mechanics;;;;;;;;;;;4019169686617;;
-Siemens 8MR2170-1EA – Zwillings- Thermostat ZR01 SCHL. and SCH;SI.8MR21701EA;Siemens;8MR21701EA;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1EA;Mechanics;;;;;;;;;;;4001869475424;;
+Siemens 8MR2170-1EA – Zwillings- Thermostat ZR01 SCHL. and SCH;SI.8MR21701EA;Siemens;8MR21701EA;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1EA;Mechanics;;;;;50;67;46;;;;4001869475424;;
 Siemens 8MR6411-6LV41 – Filter fan, Ausschnitt: B: 223 mm, H:;SI.8MR64116LV41;Siemens;8MR64116LV41;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR6411-6LV41;Mechanics;;;;;223;;;;;;4042948185964;;
 Siemens 8MR6523-6LV41 – Filter fan, Ausschnitt: B: 223 mm, H:;SI.8MR65236LV41;Siemens;8MR65236LV41;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR6523-6LV41;Mechanics;;;;;223;;;;;;4042948186053;;
 Siemens 8MR6400-2GV10 – Exhaust filter, Ausschnitt: B: 92 mm, H;SI.8MR64002GV10;Siemens;8MR64002GV10;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR6400-2GV10;Mechanics;;;;;92;;;;;;4042948185674;;
@@ -2582,9 +2582,9 @@ Siemens 8MF1870-2UT14-3BA2 – SIVACON , door, right, with Ausschnitt fü;SI.8MF
 Siemens 8MR2140-4A – Fan heater, without fan 230V, 400W, HV0;SI.8MR21404A;Siemens;8MR21404A;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2140-4A;Mechanics;230V;;;;;;;;;;4019169672825;;
 Siemens 8MF1866-3BR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18663BR4;Siemens;8MF18663BR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1866-3BR4;Mechanics;;;;;600;1800;600;;;;4001869539201;;
 Siemens 8MF1894-2GS40 – SIVACON, frame, for Standard- Empty housing;SI.8MF18942GS40;Siemens;8MF18942GS40;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1894-2GS40;Mechanics;;;;;;;;;;;4001869543574;;
-Siemens 8MR2110-0B – Halbleiter-Heater, klein, HGK 047 110;SI.8MR21100B;Siemens;8MR21100B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-0B;Mechanics;;;;;;;;;;;4019169672436;;
+Siemens 8MR2110-0B – Halbleiter-Heater, klein, HGK 047 110;SI.8MR21100B;Siemens;8MR21100B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-0B;Mechanics;;;;;50;70;25;;;;4019169672436;;
 Siemens 8MF1860-2UT14-3BA2 – SIVACON , door, right, with Ausschnitt fü;SI.8MF18602UT143BA2;Siemens;8MF18602UT143BA2;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1860-2UT14-3BA2;Mechanics;;;;;;;;;;;4001869541907;;
-Siemens 8MR2170-1B – mech.anischer Thermostat CO-20 to;SI.8MR21701B;Siemens;8MR21701B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1B;Mechanics;;;;;;;;;;;4019169672917;;
+Siemens 8MR2170-1B – mech.anischer Thermostat CO-20 to;SI.8MR21701B;Siemens;8MR21701B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1B;Mechanics;;;;;33;60;43;;;;4019169672917;;
 Siemens 8MF1864-3VS4 – SIVACON, Enclosure- Empty enclosure, nac;SI.8MF18643VS4;Siemens;8MF18643VS4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1864-3VS4;Mechanics;;;;;600;1800;400;;;;4001869540153;;
 Siemens 8MF1860-2UT15-3BA2 – SIVACON , door, left, with Ausschnitt for;SI.8MF18602UT153BA2;Siemens;8MF18602UT153BA2;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1860-2UT15-3BA2;Mechanics;;;;;;;;;;;4001869542089;;
 Siemens BVP:261740 – BD2C-3-800-SO-1 STANDARDLAENGE 1,25M 800;SI.BVP:261740;Siemens;BVP:261740;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261740;Mechanics;;;;;;;;;;;4019169786966;;
@@ -2683,8 +2683,8 @@ Siemens 8MF1865-3BR5 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18653BR5
 Siemens 8MF1890-3BR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18903BR4;Siemens;8MF18903BR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1890-3BR4;Mechanics;;;;;;;;;;;4001869539300;;
 Siemens 8MF1848-3BR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18483BR4;Siemens;8MF18483BR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1848-3BR4;Mechanics;;;;;400;1800;800;;;;4001869539454;;
 Siemens 8MF1890-3VR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18903VR4;Siemens;8MF18903VR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1890-3VR4;Mechanics;;;;;;;;;;;4001869540580;;
-Siemens 8MR2110-2B – Halbleiter-Heater, klein, HGK 047 110;SI.8MR21102B;Siemens;8MR21102B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-2B;Mechanics;;;;;;;;;;;4019169672481;;
-Siemens 8MR2110-2C – Heater 110-120V, 20W, UL-APP. HGK 047;SI.8MR21102C;Siemens;8MR21102C;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-2C;Mechanics;120V;;;;;;;;;;4019169672504;;
+Siemens 8MR2110-2B – Halbleiter-Heater, klein, HGK 047 110;SI.8MR21102B;Siemens;8MR21102B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-2B;Mechanics;;;;;50;70;25;;;;4019169672481;;
+Siemens 8MR2110-2C – Heater 110-120V, 20W, UL-APP. HGK 047;SI.8MR21102C;Siemens;8MR21102C;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-2C;Mechanics;120V;;;;50;70;25;;;;4019169672504;;
 Siemens BVP:203098 – BD01-AK1M1/A101 ABGANGSKASTEN;SI.BVP:203098;Siemens;BVP:203098;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:203098;Mechanics;;;;;;;;;;;4019169742795;;
 Siemens BVP:261711 – BD2C-3-160-SB-2 STANDARDLAENGE 2,25M 160;SI.BVP:261711;Siemens;BVP:261711;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261711;Mechanics;;;;;;;;;;;4019169786676;;
 Siemens BVP:261809 – BD2A-1000-TR RICHTUNGSAENDERUNG T-KASTEN;SI.BVP:261809;Siemens;BVP:261809;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:261809;Mechanics;;;;;;;;;;;4019169787291;;
@@ -2935,14 +2935,14 @@ Siemens 8MF1895-3VS4 – SIVACON, Enclosure- Empty enclosure, nac;SI.8MF18953VS4
 Siemens 8MF1864-3VR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18643VR4;Siemens;8MF18643VR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1864-3VR4;Mechanics;;;;;600;1800;400;;;;4001869540474;;
 Siemens 8MF1884-3VS4 – SIVACON, Enclosure- Empty enclosure, nac;SI.8MF18843VS4;Siemens;8MF18843VS4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1884-3VS4;Mechanics;;;;;800;1800;400;;;;4001869540191;;
 Siemens 8MF1895-3BS4 – SIVACON, Enclosure- Empty enclosure, nac;SI.8MF18953BS4;Siemens;8MF18953BS4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1895-3BS4;Mechanics;;;;;;;;;;;4001869540825;;
-Siemens 8MR2140-4B – Fan heater, with fan 230V, 400W, HVL0;SI.8MR21404B;Siemens;8MR21404B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2140-4B;Mechanics;230V;;;;;;;;;;4019169672832;;
+Siemens 8MR2140-4B – Fan heater, with fan 230V, 400W, HVL0;SI.8MR21404B;Siemens;8MR21404B;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2140-4B;Mechanics;230V;;;;119;151;47;;;;4019169672832;;
 Siemens 8MF1848-3BR5 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18483BR5;Siemens;8MF18483BR5;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1848-3BR5;Mechanics;;;;;400;1800;800;;;;4001869540092;;
 Siemens 8MR2140-0A – Fan heater, without fan 230V, 100W, HV0;SI.8MR21400A;Siemens;8MR21400A;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2140-0A;Mechanics;230V;;;;;;;;;;4019169672726;;
 Siemens 8MF1890-3BR5 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18903BR5;Siemens;8MF18903BR5;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1890-3BR5;Mechanics;;;;;;;;;;;4001869539942;;
 Siemens 8MF1886-3BS5 – SIVACON, Enclosure- Empty enclosure, nac;SI.8MF18863BS5;Siemens;8MF18863BS5;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1886-3BS5;Mechanics;;;;;800;1800;600;;;;4001869539560;;
 Siemens 8MF1848-3VR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18483VR4;Siemens;8MF18483VR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1848-3VR4;Mechanics;;;;;400;1800;800;;;;4001869540733;;
 Siemens 8MF1850-2UT25-2BA2 – SIVACON , door half, left, with ventilation;SI.8MF18502UT252BA2;Siemens;8MF18502UT252BA2;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1850-2UT25-2BA2;Mechanics;;;;;;;;;;;4001869542867;;
-Siemens 8MR2170-1C – mech.anischer Hygrostat 35 to 95% RF, 5;SI.8MR21701C;Siemens;8MR21701C;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1C;Mechanics;;;;;;;;;;;4019169672948;;
+Siemens 8MR2170-1C – mech.anischer Hygrostat 35 to 95% RF, 5;SI.8MR21701C;Siemens;8MR21701C;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1C;Mechanics;;;;;33;60;43;;;;4019169672948;;
 Siemens 8MF1868-3BR5 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18683BR5;Siemens;8MF18683BR5;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1868-3BR5;Mechanics;;;;;600;1800;800;;;;4001869539850;;
 Siemens 8MF1894-3BR5 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18943BR5;Siemens;8MF18943BR5;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1894-3BR5;Mechanics;;;;;;;;;;;4001869539911;;
 Siemens BVP:233552 – BD01-40-2-1 SCHIENENKASTEN BD01 40A;SI.BVP:233552;Siemens;BVP:233552;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:233552;Mechanics;;40A;;;;;;;;;4019169759212;;
@@ -3010,7 +3010,7 @@ Siemens 8MF1860-3VS4 – SIVACON, Enclosure- Empty enclosure, nac;SI.8MF18603VS4
 Siemens 8MF1888-3VS4 – SIVACON, Enclosure- Empty enclosure, nac;SI.8MF18883VS4;Siemens;8MF18883VS4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1888-3VS4;Mechanics;;;;;800;1800;800;;;;4001869540214;;
 Siemens 8MF1880-2UT25-2BA2 – SIVACON , door half, left, with ventilation;SI.8MF18802UT252BA2;Siemens;8MF18802UT252BA2;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1880-2UT25-2BA2;Mechanics;;;;;;;;;;;4001869542881;;
 Siemens 8MF1864-3BR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18643BR4;Siemens;8MF18643BR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1864-3BR4;Mechanics;;;;;600;1800;400;;;;4001869539195;;
-Siemens 8MR2110-3C – Heater 110-120V, 30W, UL-APP. HGK 047;SI.8MR21103C;Siemens;8MR21103C;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-3C;Mechanics;120V;;;;;;;;;;4019169672528;;
+Siemens 8MR2110-3C – Heater 110-120V, 30W, UL-APP. HGK 047;SI.8MR21103C;Siemens;8MR21103C;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-3C;Mechanics;120V;;;;50;70;25;;;;4019169672528;;
 Siemens 8MF1846-3BS4 – SIVACON, Enclosure- Empty enclosure, nac;SI.8MF18463BS4;Siemens;8MF18463BS4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1846-3BS4;Mechanics;;;;;400;1800;600;;;;4001869539102;;
 Siemens 8MF1860-2GS40 – SIVACON, frame, for Standard- Empty housing;SI.8MF18602GS40;Siemens;8MF18602GS40;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1860-2GS40;Mechanics;;;;;600;1800;1000;;;;4001869543529;;
 Siemens 8MF1866-3BS4 – SIVACON, Enclosure- Empty enclosure, nac;SI.8MF18663BS4;Siemens;8MF18663BS4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1866-3BS4;Mechanics;;;;;600;1800;600;;;;4001869538884;;
@@ -3018,7 +3018,7 @@ Siemens 8MF1894-3BR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18943BR4
 Siemens 8MF1846-3BR4 – SIVACON, Enclosure- Empty enclosure, ohn;SI.8MF18463BR4;Siemens;8MF18463BR4;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1846-3BR4;Mechanics;;;;;400;1800;600;;;;4001869539423;;
 Siemens 8MF1884-3BS5 – SIVACON, Enclosure- Empty enclosure, nac;SI.8MF18843BS5;Siemens;8MF18843BS5;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MF1884-3BS5;Mechanics;;;;;800;1800;400;;;;4001869539553;;
 Siemens 8MR6423-5LV41 – Filter fan, Ausschnitt: B: 223 mm, H:;SI.8MR64235LV41;Siemens;8MR64235LV41;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR6423-5LV41;Mechanics;;;;;223;;;;;;4042948185612;;
-Siemens 8MR2110-1BB – accessory Halbleiter-Heater, klein, HGK;SI.8MR21101BB;Siemens;8MR21101BB;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-1BB;Mechanics;;;;;;;;;;;4001869475240;;
+Siemens 8MR2110-1BB – accessory Halbleiter-Heater, klein, HGK;SI.8MR21101BB;Siemens;8MR21101BB;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2110-1BB;Mechanics;;;;;50;70;25;;;;4001869475240;;
 Siemens 8MR6500-6GV30 – Exhaust filter, Ausschnitt: B: 177 mm,;SI.8MR65006GV30;Siemens;8MR65006GV30;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR6500-6GV30;Mechanics;;;;;177;;;;;;4042948186060;;
 Siemens BVP:045504 – BD2-BDV DECKENBEFESTIGUNG;SI.BVP:045504;Siemens;BVP:045504;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:045504;Mechanics;;;;;;;;;;;4019169701846;;
 Siemens BVP:203254 – BD2-CEE163 EINBAUSATZ CEE-STECKDOSE 3 PO;SI.BVP:203254;Siemens;BVP:203254;;;1;pcs;enclosure / Enclosure-Mechanik;;;BVP:203254;Mechanics;;;;;;;;;;;4019169743273;;
@@ -3612,7 +3612,7 @@ Siemens 8GK4664-3KK12 – ALPHA 400/630 Installation kit H=450 B=250 2x;SI.8GK46
 Siemens 8GS6000-1 – ALPHA-ZS, Quick assembly kit for EHZ;SI.8GS60001;Siemens;8GS60001;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GS6000-1;Mechanics;;;;;;;;;;;4001869375939;;
 Siemens 8GS6001-8 – ALPHA-ZS, Quick assembly kit H=900mm;SI.8GS60018;Siemens;8GS60018;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GS6001-8;Mechanics;;;;;;900;;;;;4001869384696;;
 Siemens 8GS6002-2 – Quick assembly kit H=900, B1, for Pho;SI.8GS60022;Siemens;8GS60022;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GS6002-2;Mechanics;;;;;;900;;;;;4001869382661;;
-Siemens 8MR2170-1E – Zwillings Thermostat 0 to 60 C;SI.8MR21701E;Siemens;8MR21701E;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1E;Mechanics;;;;;;;;;;;4019169672993;;
+Siemens 8MR2170-1E – Zwillings Thermostat 0 to 60 C;SI.8MR21701E;Siemens;8MR21701E;;;1;pcs;enclosure / Enclosure-Mechanik;;;8MR2170-1E;Mechanics;;;;;50;67;46;;;;4019169672993;;
 Siemens 8GK4722-3KK10 – ALPHA 400/630 Installation kit 1x 3VL160X/160/;SI.8GK47223KK10;Siemens;8GK47223KK10;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GK4722-3KK10;Mechanics;;;;;;;;;;;4001869396217;;
 Siemens 8GK4703-4KK13 – ALPHA 630 DIN, Installation kit for 3 and 4-po;SI.8GK47034KK13;Siemens;8GK47034KK13;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GK4703-4KK13;Mechanics;;;;;;;;;;;4001869260587;;
 Siemens 8GK4853-0KK30 – ALPHA 400/630 Quertraverse B=750mm;SI.8GK48530KK30;Siemens;8GK48530KK30;;;1;pcs;enclosure / Enclosure-Mechanik;;;8GK4853-0KK30;Mechanics;;;;;750;;;;;;4001869394312;;

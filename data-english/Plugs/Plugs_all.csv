@@ -683,7 +683,7 @@ Phoenix Contact RF-12P1N8AWA00 – device connector front wall;PHX.1607236;Phoen
 Phoenix Contact CA-12S1N8A8008 – Kabelsteckverbinder;PHX.1619645;Phoenix Contact;1619645;;;1;pcs;Connector;;;CA-12S1N8A8008;Plugs;;;;;;;;;;;4046356822336;;
 Phoenix Contact CA-12P1N8AHZ00 – device connector rear wall;PHX.1619787;Phoenix Contact;1619787;;;1;pcs;Connector;;;CA-12P1N8AHZ00;Plugs;;;;;;;;;;;4046356821308;;
 Phoenix Contact NBC-M 8MS/ 1,0-93B/R – Network cable;PHX.1407352;Phoenix Contact;1407352;;;1;pcs;Connector;;;NBC-M 8MS/ 1,0-93B/R;Plugs;;;;;;;;;;;4046356774802;;
-Phoenix Contact MSTB 2,5/10-STZ – PCB connector;PHX.1759004;Phoenix Contact;1759004;;;1;pcs;Connector;;;MSTB 2,5/10-STZ;Plugs;;;;;;;;;;;4017918030476;;
+Phoenix Contact MSTB 2,5/10-STZ – PCB connector;PHX.1759004;Phoenix Contact;1759004;;;1;pcs;Connector;;;MSTB 2,5/10-STZ;Plugs;;;;;50;15.5;18.3;;;;4017918030476;;
 Phoenix Contact FKIC 2,5/10-ST – PCB connector;PHX.1910759;Phoenix Contact;1910759;;;1;pcs;Connector;;;FKIC 2,5/10-ST;Plugs;;;;;;;;;;;4017918175535;;
 Phoenix Contact SAC-8P-10,0-542/ FR – Sensor-/Aktor-cable;PHX.1406106;Phoenix Contact;1406106;;;1;pcs;Connector;;;SAC-8P-10,0-542/ FR;Plugs;;;;;;;;;;;4046356799430;;
 Phoenix Contact SAC-3P-M 8MS/1,0-PUR – Sensor-Aktor-cable, Sensor-/Aktor-cable;PHX.1696581;Phoenix Contact;1696581;;;1;pcs;Connector;;;SAC-3P-M 8MS/1,0-PUR;Plugs;;;;;;;;;;;4017918236939;;
@@ -824,7 +824,7 @@ Phoenix Contact FMC 0,5/ 6-ST-2,54 – PCB connector;PHX.1821135;Phoenix Contact
 Phoenix Contact SAC-2P-MS/5,0-PUR/ZC – Sensor-/Aktor-cable;PHX.1453300;Phoenix Contact;1453300;;;1;pcs;Connector;;;SAC-2P-MS/5,0-PUR/ZC;Plugs;;;;;;;;;;;4046356551014;;
 Phoenix Contact SAC-4P-10,0-28X/M12F – Sensor-/Aktor-cable;PHX.1407970;Phoenix Contact;1407970;;;1;pcs;Connector;;;SAC-4P-10,0-28X/M12F;Plugs;;;;;;;;;;;4046356783507;;
 Phoenix Contact VS-PPC-C1-MNNA-8Q5-E – RJ45-connector;PHX.1403367;Phoenix Contact;1403367;;;1;pcs;Connector;;;VS-PPC-C1-MNNA-8Q5-E;Plugs;;;;;;;;;;;4046356708326;;
-Phoenix Contact FKC 2,5/ 2-ST – PCB connector;PHX.1910351;Phoenix Contact;1910351;;;1;pcs;Connector;;;FKC 2,5/ 2-ST;Plugs;;;;;;;;;;;4017918175139;;
+Phoenix Contact FKC 2,5/ 2-ST – PCB connector;PHX.1910351;Phoenix Contact;1910351;;;1;pcs;Connector;;;FKC 2,5/ 2-ST;Plugs;;;;;10.1;15;25.73;;;;4017918175139;;
 Phoenix Contact TFMC 1,5/ 3-ST-3,5 – PCB connector;PHX.1772621;Phoenix Contact;1772621;;;1;pcs;Connector;;;TFMC 1,5/ 3-ST-3,5;Plugs;;;;;;;;;;;4046356462563;;
 Phoenix Contact FK-MCP 1,5/16-ST-3,8 – PCB connector;PHX.1851180;Phoenix Contact;1851180;;;1;pcs;Connector;;;FK-MCP 1,5/16-ST-3,8;Plugs;;;;;61.75;12.4;21;;;;4017918109691;;
 Phoenix Contact FK-MCP 1,5/ 2-STF-3, – PCB connector;PHX.1851232;Phoenix Contact;1851232;;;1;pcs;Connector;;;FK-MCP 1,5/ 2-STF-3,;Plugs;;;;;;;;;;;4017918110307;;
@@ -985,7 +985,7 @@ Phoenix Contact DFMC 1,5/ 3-ST-3,5-L – PCB connector;PHX.1790496;Phoenix Conta
 Phoenix Contact SACC-SQ-M12MS-5CON-2 – device connector front wall;PHX.1440973;Phoenix Contact;1440973;;;1;pcs;Connector;;;SACC-SQ-M12MS-5CON-2;Plugs;;;;;;;;;;;4046356533836;;
 Phoenix Contact MSTBVA 2,5/12-G – Circuit boards-Base bar;PHX.1755600;Phoenix Contact;1755600;;;1;pcs;Connector;;;MSTBVA 2,5/12-G;Plugs;;;;;;;;;;;4017918029180;;
 Phoenix Contact ST-20KP010 – Crimp contact;PHX.1607655;Phoenix Contact;1607655;;;1;pcs;Connector;;;ST-20KP010;Plugs;;;;;;;;;;;4046356273633;;
-Phoenix Contact FKC 2,5/ 4-ST – PCB connector;PHX.1910377;Phoenix Contact;1910377;;;1;pcs;Connector;;;FKC 2,5/ 4-ST;Plugs;;;;;;;;;;;4017918175153;;
+Phoenix Contact FKC 2,5/ 4-ST – PCB connector;PHX.1910377;Phoenix Contact;1910377;;;1;pcs;Connector;;;FKC 2,5/ 4-ST;Plugs;;;;;20.1;15;25.73;;;;4017918175153;;
 Phoenix Contact NBC-M12MSD/ 1,0-93E – Network cable;PHX.1407356;Phoenix Contact;1407356;;;1;pcs;Connector;;;NBC-M12MSD/ 1,0-93E;Plugs;;;;;;;;;;;4046356774840;;
 Phoenix Contact RC-12P2000 – Crimp contact;PHX.1597862;Phoenix Contact;1597862;;;1;pcs;Connector;;;RC-12P2000;Plugs;;;;;;;;;;;4046356218184;;
 Phoenix Contact SACC-E-M12MS-5CON-M2 – device connector front wall;PHX.1408446;Phoenix Contact;1408446;;;1;pcs;Connector;;;SACC-E-M12MS-5CON-M2;Plugs;;;;;;;;;;;4046356828529;;
@@ -1022,7 +1022,7 @@ Phoenix Contact DFK-MSTBA 2,5/ 2-G-5 – Implementation base bar;PHX.1898839;Pho
 Phoenix Contact MC 1,5/ 9-ST-3,5 – PCB connector;PHX.1840434;Phoenix Contact;1840434;;;1;pcs;Connector;;;MC 1,5/ 9-ST-3,5;Plugs;;;;;31.5;11.1;16.1;;;;4017918111618;;
 Phoenix Contact MSTBP 2,5/10-ST-5,08 – PCB connector;PHX.1769094;Phoenix Contact;1769094;;;1;pcs;Connector;;;MSTBP 2,5/10-ST-5,08;Plugs;;;;;;;;;;;4017918034429;;
 Phoenix Contact FRONT-MSTB 2,5/16-ST – PCB connector;PHX.1777934;Phoenix Contact;1777934;;;1;pcs;Connector;;;FRONT-MSTB 2,5/16-ST;Plugs;;;;;;;;;;;4017918039806;;
-Phoenix Contact FKC 2,5/16-ST – PCB connector;PHX.1910490;Phoenix Contact;1910490;;;1;pcs;Connector;;;FKC 2,5/16-ST;Plugs;;;;;;;;;;;4017918175276;;
+Phoenix Contact FKC 2,5/16-ST – PCB connector;PHX.1910490;Phoenix Contact;1910490;;;1;pcs;Connector;;;FKC 2,5/16-ST;Plugs;;;;;80.1;15;25.73;;;;4017918175276;;
 Phoenix Contact MC 1,5/18-ST-3,5 – PCB connector;PHX.1840528;Phoenix Contact;1840528;;;1;pcs;Connector;;;MC 1,5/18-ST-3,5;Plugs;;;;;63;11.1;16.1;;;;4017918102326;;
 Phoenix Contact IC 2,5/10-ST-5,08 – PCB connector;PHX.1786255;Phoenix Contact;1786255;;;1;pcs;Connector;;;IC 2,5/10-ST-5,08;Plugs;;;;;52.3;15;19.2;;;;4017918042400;;
 Phoenix Contact SACC-E-M12MST-4CON-M – device connector front wall;PHX.1424140;Phoenix Contact;1424140;;;1;pcs;Connector;;;SACC-E-M12MST-4CON-M;Plugs;;;;;;;;;;;4046356693424;;
@@ -1131,10 +1131,10 @@ Phoenix Contact SAC-2P-ASIFK/ 5,0-PU – Sensor-Aktor-cable, Bussystem-cable;PHX
 Phoenix Contact SAC-5P-M12MS/2,0-PUR – Sensor-Aktor-cable, Sensor-/Aktor-cable;PHX.1694758;Phoenix Contact;1694758;;;1;pcs;Connector;;;SAC-5P-M12MS/2,0-PUR;Plugs;;;;;;;;;;;4017918459444;;
 Phoenix Contact IFS-BT-PROG-ADAPTER – Adapter;PHX.2905872;Phoenix Contact;2905872;;;1;pcs;Connector;;;IFS-BT-PROG-ADAPTER;Plugs;;;;;;;;;;;4055626003917;;
 Phoenix Contact RC-19S1N120000 – Contact insert;PHX.1602749;Phoenix Contact;1602749;;;1;pcs;Connector;;;RC-19S1N120000;Plugs;;;;;;;;;;;4046356241359;;
-Phoenix Contact FKC 2,5/11-ST – PCB connector;PHX.1910445;Phoenix Contact;1910445;;;1;pcs;Connector;;;FKC 2,5/11-ST;Plugs;;;;;;;;;;;4017918175221;;
-Phoenix Contact FKC 2,5/10-ST – PCB connector;PHX.1910432;Phoenix Contact;1910432;;;1;pcs;Connector;;;FKC 2,5/10-ST;Plugs;;;;;;;;;;;4017918175214;;
+Phoenix Contact FKC 2,5/11-ST – PCB connector;PHX.1910445;Phoenix Contact;1910445;;;1;pcs;Connector;;;FKC 2,5/11-ST;Plugs;;;;;55.1;15;25.73;;;;4017918175221;;
+Phoenix Contact FKC 2,5/10-ST – PCB connector;PHX.1910432;Phoenix Contact;1910432;;;1;pcs;Connector;;;FKC 2,5/10-ST;Plugs;;;;;50.1;15;25.73;;;;4017918175214;;
 Phoenix Contact DMCV 1,5/ 6-G1-3,5 P – Circuit boards-Base bar;PHX.1787247;Phoenix Contact;1787247;;;1;pcs;Connector;;;DMCV 1,5/ 6-G1-3,5 P;Plugs;;;;;;;;;;;4046356596862;;
-Phoenix Contact FKC 2,5/ 5-ST – PCB connector;PHX.1910380;Phoenix Contact;1910380;;;1;pcs;Connector;;;FKC 2,5/ 5-ST;Plugs;;;;;;;;;;;4017918175160;;
+Phoenix Contact FKC 2,5/ 5-ST – PCB connector;PHX.1910380;Phoenix Contact;1910380;;;1;pcs;Connector;;;FKC 2,5/ 5-ST;Plugs;;;;;25.1;15;25.73;;;;4017918175160;;
 Phoenix Contact HC-STA-D07-CHWS-1TTP – enclosure;PHX.1419240;Phoenix Contact;1419240;;;1;pcs;Connector;;;HC-STA-D07-CHWS-1TTP;Plugs;;;;;;;;;;;4055626159737;;
 Phoenix Contact SAC-2P-MS/0,6-PUR/ZC – Sensor-/Aktor-cable;PHX.1453274;Phoenix Contact;1453274;;;1;pcs;Connector;;;SAC-2P-MS/0,6-PUR/ZC;Plugs;;;;;;;;;;;4046356550987;;
 Phoenix Contact RC-17A1N12VG00 – connector;PHX.1601178;Phoenix Contact;1601178;;;1;pcs;Connector;;;RC-17A1N12VG00;Plugs;;;;;;;;;;;4046356381161;;
@@ -2841,7 +2841,7 @@ Phoenix Contact SACC-M12FSB-2QO SH P – Datensteckverbinder;PHX.1413932;Phoenix
 Phoenix Contact NBC-M12MSD/ 1,0-93B/ – Network cable;PHX.1407499;Phoenix Contact;1407499;;;1;pcs;Connector;;;NBC-M12MSD/ 1,0-93B/;Plugs;;;;;;;;;;;4046356778091;;
 Phoenix Contact FKIC 2,5/10-STF-5,08 – PCB connector;PHX.1873582;Phoenix Contact;1873582;;;1;pcs;Connector;;;FKIC 2,5/10-STF-5,08;Plugs;;;;;;;;;;;4017918142971;;
 Phoenix Contact FRONT-MSTB 2,5/ 5-ST – PCB connector;PHX.1777837;Phoenix Contact;1777837;;;1;pcs;Connector;;;FRONT-MSTB 2,5/ 5-ST;Plugs;;;;;;;;;;;4017918039707;;
-Phoenix Contact FKC 2,5/ 3-ST – PCB connector;PHX.1910364;Phoenix Contact;1910364;;;1;pcs;Connector;;;FKC 2,5/ 3-ST;Plugs;;;;;;;;;;;4017918175146;;
+Phoenix Contact FKC 2,5/ 3-ST – PCB connector;PHX.1910364;Phoenix Contact;1910364;;;1;pcs;Connector;;;FKC 2,5/ 3-ST;Plugs;;;;;15.1;15;25.73;;;;4017918175146;;
 Phoenix Contact VS-PPC-J-1-SCRJ-MNBK – LWL-Coupler;PHX.1405206;Phoenix Contact;1405206;;;1;pcs;Connector;;;VS-PPC-J-1-SCRJ-MNBK;Plugs;;;;;;;;;;;4046356332804;;
 Phoenix Contact HC-STA-B48-HHFS-1STM – enclosure;PHX.1424862;Phoenix Contact;1424862;;;1;pcs;Connector;;;HC-STA-B48-HHFS-1STM;Plugs;;;;;;;;;;;4055626382678;;
 Phoenix Contact FMCD 1,5/ 3-ST-3,5 – PCB connector;PHX.1738814;Phoenix Contact;1738814;;;1;pcs;Connector;;;FMCD 1,5/ 3-ST-3,5;Plugs;;;;;;;;;;;4046356295116;;
@@ -3140,8 +3140,8 @@ Phoenix Contact MPT 0,5/ 4-2,54 – PCB terminal;PHX.1725672;Phoenix Contact;172
 Phoenix Contact MKKDSN 1,5/ 2-5,08 – PCB terminal;PHX.1726040;Phoenix Contact;1726040;;;1;pcs;Connector;;;MKKDSN 1,5/ 2-5,08;Plugs;;;;;;;;;;;4017918025359;;
 Phoenix Contact MSTB 2,5/19-ST – PCB connector;PHX.1754782;Phoenix Contact;1754782;;;1;pcs;Connector;;;MSTB 2,5/19-ST;Plugs;;;;;95;15;18.3;;;;4017918028954;;
 Phoenix Contact GMSTB 2,5/ 3-ST – PCB connector;PHX.1766893;Phoenix Contact;1766893;;;1;pcs;Connector;;;GMSTB 2,5/ 3-ST;Plugs;;;;;;;;;;;4017918032913;;
-Phoenix Contact MSTB 2,5/ 5-STZ-5,08 – PCB connector;PHX.1776142;Phoenix Contact;1776142;;;1;pcs;Connector;;;MSTB 2,5/ 5-STZ-5,08;Plugs;;;;;;;;;;;4017918038526;;
-Phoenix Contact MSTB 2,5/ 4-STZ-5,08 – PCB connector;PHX.1776155;Phoenix Contact;1776155;;;1;pcs;Connector;;;MSTB 2,5/ 4-STZ-5,08;Plugs;;;;;;;;;;;4017918038533;;
+Phoenix Contact MSTB 2,5/ 5-STZ-5,08 – PCB connector;PHX.1776142;Phoenix Contact;1776142;;;1;pcs;Connector;;;MSTB 2,5/ 5-STZ-5,08;Plugs;;;;;25.4;15.5;18.3;;;;4017918038526;;
+Phoenix Contact MSTB 2,5/ 4-STZ-5,08 – PCB connector;PHX.1776155;Phoenix Contact;1776155;;;1;pcs;Connector;;;MSTB 2,5/ 4-STZ-5,08;Plugs;;;;;20.32;15.5;18.3;;;;4017918038533;;
 Phoenix Contact FRONT-MSTB 2,5/ 4-ST – PCB connector;PHX.1777303;Phoenix Contact;1777303;;;1;pcs;Connector;;;FRONT-MSTB 2,5/ 4-ST;Plugs;;;;;;;;;;;4017918039455;;
 Phoenix Contact MSTBT 2,5/ 4-ST – PCB connector;PHX.1779851;Phoenix Contact;1779851;;;1;pcs;Connector;;;MSTBT 2,5/ 4-ST;Plugs;;;;;;;;;;;4017918040543;;
 Phoenix Contact KGS-MSTB 2,5/14 – Cable housing;PHX.1783834;Phoenix Contact;1783834;;;1;pcs;Connector;;;KGS-MSTB 2,5/14;Plugs;;;;;;;;;;;4017918042011;;
@@ -3173,7 +3173,7 @@ Phoenix Contact MSTB 2,5 HC/ 2-ST-5, – PCB connector;PHX.1911965;Phoenix Conta
 Phoenix Contact MSTB 2,5 HC/ 6-ST-5, – PCB connector;PHX.1912003;Phoenix Contact;1912003;;;1;pcs;Connector;;;MSTB 2,5 HC/ 6-ST-5,;Plugs;;;;;30.48;15;18.2;;;;4017918191153;;
 Phoenix Contact MSTB 2,5 HC/ 8-ST-5, – PCB connector;PHX.1912029;Phoenix Contact;1912029;;;1;pcs;Connector;;;MSTB 2,5 HC/ 8-ST-5,;Plugs;;;;;40.64;15;18.2;;;;4017918191177;;
 Phoenix Contact FRONT-SFL 2,5/F48 – Spring strip;PHX.2285603;Phoenix Contact;2285603;;;1;pcs;Connector;;;FRONT-SFL 2,5/F48;Plugs;;;;;;;;;;;4017918056001;;
-Phoenix Contact MSTB 2,5/ 3-STZ-5,08 – PCB connector;PHX.1776168;Phoenix Contact;1776168;;;1;pcs;Connector;;;MSTB 2,5/ 3-STZ-5,08;Plugs;;;;;;;;;;;4017918038540;;
+Phoenix Contact MSTB 2,5/ 3-STZ-5,08 – PCB connector;PHX.1776168;Phoenix Contact;1776168;;;1;pcs;Connector;;;MSTB 2,5/ 3-STZ-5,08;Plugs;;;;;15.24;15.5;18.3;;;;4017918038540;;
 Phoenix Contact MKDS 5N HV/ 7-ZB-6,3 – PCB terminal;PHX.1777590;Phoenix Contact;1777590;;;1;pcs;Connector;;;MKDS 5N HV/ 7-ZB-6,3;Plugs;;;;;;;;;;;4046356522472;;
 Phoenix Contact RC-12S1N8A80ZS – connector, Kabelsteckverbinder;PHX.1616882;Phoenix Contact;1616882;;;1;pcs;Connector;;;RC-12S1N8A80ZS;Plugs;;;;;;;;;;;4046356586023;;
 Phoenix Contact HC-A16-I-UT-F 17-32 – Contact insert;PHX.1585346;Phoenix Contact;1585346;;;1;pcs;Connector;;;HC-A16-I-UT-F 17-32;Plugs;;;;;;;;;;;4046356285070;;
@@ -4432,7 +4432,7 @@ Phoenix Contact SACC-E-M12MSL-4FE-M1 – device connector front wall;PHX.1415295
 Phoenix Contact HC-M-B06-MFH-B – Module support frame;PHX.1182085;Phoenix Contact;1182085;;;1;pcs;Connector;;;HC-M-B06-MFH-B;Plugs;;;;;;;;;;;4063151218737;;
 Phoenix Contact PC 4/ 7-STF-7,62 – PCB connector;PHX.1828294;Phoenix Contact;1828294;;;1;pcs;Connector;;;PC 4/ 7-STF-7,62;Plugs;;;;;68.56;18.1;30.7;;;;4017918050528;;
 Phoenix Contact DFK-PC 4/ 7-GF-7,62 – Feedthrough connector;PHX.1840609;Phoenix Contact;1840609;;;1;pcs;Connector;;;DFK-PC 4/ 7-GF-7,62;Plugs;;;;;;;;;;;4017918111755;;
-Phoenix Contact MSTB 2,5/13-STZ-5,08 – PCB connector;PHX.1764277;Phoenix Contact;1764277;;;1;pcs;Connector;;;MSTB 2,5/13-STZ-5,08;Plugs;;;;;;;;;;;4017918031701;;
+Phoenix Contact MSTB 2,5/13-STZ-5,08 – PCB connector;PHX.1764277;Phoenix Contact;1764277;;;1;pcs;Connector;;;MSTB 2,5/13-STZ-5,08;Plugs;;;;;66.04;15.5;18.3;;;;4017918031701;;
 Phoenix Contact MSTBP 2,5/ 3-ST-5,08 – PCB connector;PHX.1769023;Phoenix Contact;1769023;;;1;pcs;Connector;;;MSTBP 2,5/ 3-ST-5,08;Plugs;;;;;;;;;;;4017918034351;;
 Phoenix Contact MSTBP 2,5/ 4-ST-5,08 – PCB connector;PHX.1769036;Phoenix Contact;1769036;;;1;pcs;Connector;;;MSTBP 2,5/ 4-ST-5,08;Plugs;;;;;;;;;;;4017918034368;;
 Phoenix Contact TMSTBP 2,5/ 5-ST-5,0 – PCB connector;PHX.1853049;Phoenix Contact;1853049;;;1;pcs;Connector;;;TMSTBP 2,5/ 5-ST-5,0;Plugs;;;;;;;;;;;4017918109240;;
@@ -5988,7 +5988,7 @@ Phoenix Contact DFK-MC 1,5/ 7-GF-3,8 – Implementation base bar;PHX.1829390;Pho
 Phoenix Contact MCVU 1,5/ 4-GFD-3,81 – Direct plug-in block;PHX.1833043;Phoenix Contact;1833043;;;1;pcs;Connector;;;MCVU 1,5/ 4-GFD-3,81;Plugs;;;;;;;;;;;4017918051730;;
 Phoenix Contact MCVW 1,5/ 2-ST-3,5 – PCB connector;PHX.1862852;Phoenix Contact;1862852;;;1;pcs;Connector;;;MCVW 1,5/ 2-ST-3,5;Plugs;;;;;;;;;;;4017918120665;;
 Phoenix Contact MCVR 1,5/ 6-ST-3,5 – PCB connector;PHX.1863194;Phoenix Contact;1863194;;;1;pcs;Connector;;;MCVR 1,5/ 6-ST-3,5;Plugs;;;;;;;;;;;4017918121006;;
-Phoenix Contact FKC 2,5/ 9-ST – PCB connector;PHX.1910429;Phoenix Contact;1910429;;;1;pcs;Connector;;;FKC 2,5/ 9-ST;Plugs;;;;;;;;;;;4017918175207;;
+Phoenix Contact FKC 2,5/ 9-ST – PCB connector;PHX.1910429;Phoenix Contact;1910429;;;1;pcs;Connector;;;FKC 2,5/ 9-ST;Plugs;;;;;45.1;15;25.73;;;;4017918175207;;
 Phoenix Contact FMC 1,5/ 2-ST-3,5 – Circuit boards-connector;PHX.1952267;Phoenix Contact;1952267;;;1;pcs;Connector;;;FMC 1,5/ 2-ST-3,5;Plugs;;;;;7.75;7.75;21.9;;;;4017918942854;;
 Phoenix Contact FMC 1,5/ 2-ST-3,5 GY – Leiterplattenanschl., Circuit boards-Stec;PHX.1705942;Phoenix Contact;1705942;;;1;pcs;Connector;;;FMC 1,5/ 2-ST-3,5 GY;Plugs;;;;;;;;;;;4046356811064;;
 Phoenix Contact MSTB 2,5/22-ST – PCB connector;PHX.1754847;Phoenix Contact;1754847;;;1;pcs;Connector;;;MSTB 2,5/22-ST;Plugs;;;;;110;15;18.3;;;;4017918029012;;
@@ -7995,15 +7995,15 @@ Weidmüller HDC 06B TOLU 1M25G – enclosure Industriesteckverbinder, Kabelei;WM
 Weidmüller HDC 06B SLU 2M25G – enclosure Industriesteckverbinder, Sockelg;WM.1788130000;Weidmüller;1788130000;;;1;pcs;Connector;;;HDC 06B SLU 2M25G;Plugs;;;;;71.7;54;60;;;;4032248205578;;
 Weidmüller HDC 24B SBU 2M25G – enclosure Industriesteckverbinder, Sockelg;WM.1787870000;Weidmüller;1787870000;;;1;pcs;Connector;;;HDC 24B SBU 2M25G;Plugs;;;;;57.5;64;120;;;;4032248205318;;
 Weidmüller HDC 07A AWLU – enclosure Industriesteckverbinder, Anbauge;WM.1652420000;Weidmüller;1652420000;;;1;pcs;Connector;;;HDC 07A AWLU;Plugs;;07A;;;;;;;;;4008190402471;;
-Weidmüller HDC 64D TSBU 1M32G – enclosure Industriesteckverbinder, Kabelei;WM.1786770000;Weidmüller;1786770000;;;1;pcs;Connector;;;HDC 64D TSBU 1M32G;Plugs;;;;;;;;;;;4032248204014;;
+Weidmüller HDC 64D TSBU 1M32G – enclosure Industriesteckverbinder, Kabelei;WM.1786770000;Weidmüller;1786770000;;;1;pcs;Connector;;;HDC 64D TSBU 1M32G;Plugs;;;;;59;76;120;;;;4032248204014;;
 Weidmüller HDC 10B TSBU 1M20G – enclosure Industriesteckverbinder, Kabelei;WM.1787560000;Weidmüller;1787560000;;;1;pcs;Connector;;;HDC 10B TSBU 1M20G;Plugs;;;;;43;52;73;;;;4032248204908;;
 Weidmüller HDC 10B TOBU 1M20G – enclosure Industriesteckverbinder, Kabelei;WM.1787600000;Weidmüller;1787600000;;;1;pcs;Connector;;;HDC 10B TOBU 1M20G;Plugs;;;;;43;52;73;;;;4032248204946;;
 Weidmüller HDC 16B TSBU 1M25G – enclosure Industriesteckverbinder, Kabelei;WM.1788180000;Weidmüller;1788180000;;;1;pcs;Connector;;;HDC 16B TSBU 1M25G;Plugs;;;;;43;61;93.3;;;;4032248205714;;
 Weidmüller HDC 16B SLU 2M25G – enclosure Industriesteckverbinder, Sockelg;WM.1788250000;Weidmüller;1788250000;;;1;pcs;Connector;;;HDC 16B SLU 2M25G;Plugs;;;;;79.5;64;93.3;;;;4032248205783;;
 Weidmüller HDC 48B TOLU 1M32G – enclosure Industriesteckverbinder, Kabelei;WM.1788350000;Weidmüller;1788350000;;;1;pcs;Connector;;;HDC 48B TOLU 1M32G;Plugs;;;;;;;;;;;4032248205882;;
-Weidmüller HDC 40D SBU 1M32G – enclosure Industriesteckverbinder, Sockelg;WM.1902990000;Weidmüller;1902990000;;;1;pcs;Connector;;;HDC 40D SBU 1M32G;Plugs;;;;;;;;;;;4032248592968;;
+Weidmüller HDC 40D SBU 1M32G – enclosure Industriesteckverbinder, Sockelg;WM.1902990000;Weidmüller;1902990000;;;1;pcs;Connector;;;HDC 40D SBU 1M32G;Plugs;;;;;56.5;84;117;;;;4032248592968;;
 Weidmüller HDC 06B SLU 1M20G – enclosure Industriesteckverbinder, Sockelg;WM.1900460000;Weidmüller;1900460000;;;1;pcs;Connector;;;HDC 06B SLU 1M20G;Plugs;;;;;71.7;54;60;;;;4032248585939;;
-Weidmüller HDC 64D SBU 1M32G – enclosure Industriesteckverbinder, Sockelg;WM.1904350000;Weidmüller;1904350000;;;1;pcs;Connector;;;HDC 64D SBU 1M32G;Plugs;;;;;;;;;;;4032248585298;;
+Weidmüller HDC 64D SBU 1M32G – enclosure Industriesteckverbinder, Sockelg;WM.1904350000;Weidmüller;1904350000;;;1;pcs;Connector;;;HDC 64D SBU 1M32G;Plugs;;;;;58;84;144;;;;4032248585298;;
 Weidmüller HDC 10B SBU 1M20G – enclosure Industriesteckverbinder, Sockelg;WM.1901360000;Weidmüller;1901360000;;;1;pcs;Connector;;;HDC 10B SBU 1M20G;Plugs;;;;;53.5;57;73;;;;4032248588237;;
 Weidmüller HDC 16B TOLU 1M32G – enclosure Industriesteckverbinder, Kabelei;WM.1804630000;Weidmüller;1804630000;;;1;pcs;Connector;;;HDC 16B TOLU 1M32G;Plugs;;;;;43;61;93.3;;;;4032248267552;;
 Weidmüller HDC HD 64 MC – Contact insert (Industriesteckverbinder);WM.1601720000;Weidmüller;1601720000;;;1;pcs;Connector;;;HDC HD 64 MC;Plugs;;;;;;;;;;;4008190125073;;
@@ -8150,7 +8150,7 @@ Weidmüller HDC 24B DMDQ 4BO – enclosure Industriesteckverbinder, lid;WM.16656
 Weidmüller HDC 64D TSLU 1M32G – enclosure Industriesteckverbinder, Kabelei;WM.1786810000;Weidmüller;1786810000;;;1;pcs;Connector;;;HDC 64D TSLU 1M32G;Plugs;;;;;;;;;;;4032248204052;;
 Weidmüller HDC 64D TOBU 1M32G – enclosure Industriesteckverbinder, Kabelei;WM.1786830000;Weidmüller;1786830000;;;1;pcs;Connector;;;HDC 64D TOBU 1M32G;Plugs;;;;;;;;;;;4032248204076;;
 Weidmüller HDC 64D TOLU 1M32G – enclosure Industriesteckverbinder, Kabelei;WM.1786860000;Weidmüller;1786860000;;;1;pcs;Connector;;;HDC 64D TOLU 1M32G;Plugs;;;;;;;;;;;4032248204106;;
-Weidmüller HDC 64D SBU 2M32G – enclosure Industriesteckverbinder, Sockelg;WM.1786880000;Weidmüller;1786880000;;;1;pcs;Connector;;;HDC 64D SBU 2M32G;Plugs;;;;;;;;;;;4032248204120;;
+Weidmüller HDC 64D SBU 2M32G – enclosure Industriesteckverbinder, Sockelg;WM.1786880000;Weidmüller;1786880000;;;1;pcs;Connector;;;HDC 64D SBU 2M32G;Plugs;;;;;58;84;144;;;;4032248204120;;
 Weidmüller HDC 64D SLU 2M32G – enclosure Industriesteckverbinder, Sockelg;WM.1786900000;Weidmüller;1786900000;;;1;pcs;Connector;;;HDC 64D SLU 2M32G;Plugs;;;;;;;;;;;4032248204144;;
 Weidmüller HDC 64D SDLU 2M32G – enclosure Industriesteckverbinder, Sockelg;WM.1786940000;Weidmüller;1786940000;;;1;pcs;Connector;;;HDC 64D SDLU 2M32G;Plugs;;;;;;;;;;;4032248204182;;
 Weidmüller HDC 64D KBU 1M32G – enclosure Industriesteckverbinder, Kupplun;WM.1786960000;Weidmüller;1786960000;;;1;pcs;Connector;;;HDC 64D KBU 1M32G;Plugs;;;;;;;;;;;4032248204205;;
@@ -8159,8 +8159,8 @@ Weidmüller HDC 40D TSLU 1M32G – enclosure Industriesteckverbinder, Kabelei;WM
 Weidmüller HDC 40D TSLU 1M25G – enclosure Industriesteckverbinder, Kabelei;WM.1787050000;Weidmüller;1787050000;;;1;pcs;Connector;;;HDC 40D TSLU 1M25G;Plugs;;;;;;;;;;;4032248204298;;
 Weidmüller HDC 40D TOBU 1M25G – enclosure Industriesteckverbinder, Kabelei;WM.1787070000;Weidmüller;1787070000;;;1;pcs;Connector;;;HDC 40D TOBU 1M25G;Plugs;;;;;;;;;;;4032248204410;;
 Weidmüller HDC 40D TOLU 1M32G – enclosure Industriesteckverbinder, Kabelei;WM.1787100000;Weidmüller;1787100000;;;1;pcs;Connector;;;HDC 40D TOLU 1M32G;Plugs;;;;;;;;;;;4032248204441;;
-Weidmüller HDC 40D SBU 2M32G – enclosure Industriesteckverbinder, Sockelg;WM.1787110000;Weidmüller;1787110000;;;1;pcs;Connector;;;HDC 40D SBU 2M32G;Plugs;;;;;;;;;;;4032248204458;;
-Weidmüller HDC 40D SBU 2M25G – enclosure Industriesteckverbinder, Sockelg;WM.1787120000;Weidmüller;1787120000;;;1;pcs;Connector;;;HDC 40D SBU 2M25G;Plugs;;;;;;;;;;;4032248204465;;
+Weidmüller HDC 40D SBU 2M32G – enclosure Industriesteckverbinder, Sockelg;WM.1787110000;Weidmüller;1787110000;;;1;pcs;Connector;;;HDC 40D SBU 2M32G;Plugs;;;;;56.5;84;117;;;;4032248204458;;
+Weidmüller HDC 40D SBU 2M25G – enclosure Industriesteckverbinder, Sockelg;WM.1787120000;Weidmüller;1787120000;;;1;pcs;Connector;;;HDC 40D SBU 2M25G;Plugs;;;;;56.5;84;117;;;;4032248204465;;
 Weidmüller HDC 40D SDLU 2M32G – enclosure Industriesteckverbinder, Sockelg;WM.1787170000;Weidmüller;1787170000;;;1;pcs;Connector;;;HDC 40D SDLU 2M32G;Plugs;;;;;;;;;;;4032248204519;;
 Weidmüller HDC 40D KBU 1M32G – enclosure Industriesteckverbinder, Kupplun;WM.1787190000;Weidmüller;1787190000;;;1;pcs;Connector;;;HDC 40D KBU 1M32G;Plugs;;;;;;;;;;;4032248204533;;
 Weidmüller HDC 40D KBU 1M25G – enclosure Industriesteckverbinder, Kupplun;WM.1787200000;Weidmüller;1787200000;;;1;pcs;Connector;;;HDC 40D KBU 1M25G;Plugs;;;;;;;;;;;4032248204540;;
@@ -8493,11 +8493,11 @@ Weidmüller HDC 10B TSLU 1PG16G – enclosure Industriesteckverbinder, Kabelei;W
 Weidmüller HDC 10B SLU 2PG16G – enclosure Industriesteckverbinder, Sockelg;WM.1655470000;Weidmüller;1655470000;;;1;pcs;Connector;;;HDC 10B SLU 2PG16G;Plugs;;;;;77.7;57;73;;;;4008190408480;;
 Weidmüller HDC 10B SDLU 2PG16G – enclosure Industriesteckverbinder, Sockelg;WM.1655680000;Weidmüller;1655680000;;;1;pcs;Connector;;;HDC 10B SDLU 2PG16G;Plugs;;;;;;;;;;;4008190408701;;
 Weidmüller HDC 40D TSBU 1PG29G – enclosure Industriesteckverbinder, Kabelei;WM.1656540000;Weidmüller;1656540000;;;1;pcs;Connector;;;HDC 40D TSBU 1PG29G;Plugs;;;;;;;;;;;4008190409555;;
-Weidmüller HDC 40D SBU 1PG29G – enclosure Industriesteckverbinder, Sockelg;WM.1656830000;Weidmüller;1656830000;;;1;pcs;Connector;;;HDC 40D SBU 1PG29G;Plugs;;;;;;;;;;;4008190409845;;
+Weidmüller HDC 40D SBU 1PG29G – enclosure Industriesteckverbinder, Sockelg;WM.1656830000;Weidmüller;1656830000;;;1;pcs;Connector;;;HDC 40D SBU 1PG29G;Plugs;;;;;56.5;84;117;;;;4008190409845;;
 Weidmüller HDC 16B TSBO 1PG21G – enclosure Industriesteckverbinder, Kabelei;WM.1657380000;Weidmüller;1657380000;;;1;pcs;Connector;;;HDC 16B TSBO 1PG21G;Plugs;;;;;;;;;;;4008190410438;;
 Weidmüller HDC 40D TSBO 1PG21G – enclosure Industriesteckverbinder, Kabelei;WM.1657420000;Weidmüller;1657420000;;;1;pcs;Connector;;;HDC 40D TSBO 1PG21G;Plugs;;;;;;;;;;;4008190410476;;
 Weidmüller HDC 16B SDBO 2PG21G – enclosure Industriesteckverbinder, Sockelg;WM.1657640000;Weidmüller;1657640000;;;1;pcs;Connector;;;HDC 16B SDBO 2PG21G;Plugs;;;;;;;;;;;4008190410698;;
-Weidmüller HDC 64D SBU 2PG21G – enclosure Industriesteckverbinder, Sockelg;WM.1661590000;Weidmüller;1661590000;;;1;pcs;Connector;;;HDC 64D SBU 2PG21G;Plugs;;;;;;;;;;;4008190418144;;
+Weidmüller HDC 64D SBU 2PG21G – enclosure Industriesteckverbinder, Sockelg;WM.1661590000;Weidmüller;1661590000;;;1;pcs;Connector;;;HDC 64D SBU 2PG21G;Plugs;;;;;58;84;144;;;;4008190418144;;
 Weidmüller HDC 24B TSBO 1PG21G – enclosure Industriesteckverbinder, Kabelei;WM.1661860000;Weidmüller;1661860000;;;1;pcs;Connector;;;HDC 24B TSBO 1PG21G;Plugs;;;;;;;;;;;4008190418397;;
 Weidmüller HDC 10A TSLU 1PG16G – enclosure Industriesteckverbinder, Kabelei;WM.1663810000;Weidmüller;1663810000;;;1;pcs;Connector;;;HDC 10A TSLU 1PG16G;Plugs;;10A;;;;;;;;;4008190420505;;
 Weidmüller HDC 10A SLU 1PG16G – enclosure Industriesteckverbinder, Sockelg;WM.1664170000;Weidmüller;1664170000;;;1;pcs;Connector;;;HDC 10A SLU 1PG16G;Plugs;;10A;;;;;;;;;4008190420864;;
@@ -8505,8 +8505,8 @@ Weidmüller HDC 06B DODL 2BO – enclosure Industriesteckverbinder, lid;WM.16652
 Weidmüller HDC 06B DMDL 1LB – enclosure Industriesteckverbinder, lid;WM.1665210000;Weidmüller;1665210000;;;1;pcs;Connector;;;HDC 06B DMDL 1LB;Plugs;;;;;;;;;;;4008190421915;;
 Weidmüller HDC 10B DMDQ 2QB – enclosure Industriesteckverbinder, lid;WM.1665240000;Weidmüller;1665240000;;;1;pcs;Connector;;;HDC 10B DMDQ 2QB;Plugs;;;;;;;;;;;4008190421946;;
 Weidmüller HDC CM 5 MC – Contact insert (Industriesteckverbinder);WM.1758380000;Weidmüller;1758380000;;;1;pcs;Connector;;;HDC CM 5 MC;Plugs;;;;;;;;;;;4032248019601;;
-Weidmüller HDC 64D TSBU 1M25G – enclosure Industriesteckverbinder, Kabelei;WM.1786780000;Weidmüller;1786780000;;;1;pcs;Connector;;;HDC 64D TSBU 1M25G;Plugs;;;;;;;;;;;4032248204021;;
-Weidmüller HDC 64D SBU 2M25G – enclosure Industriesteckverbinder, Sockelg;WM.1786890000;Weidmüller;1786890000;;;1;pcs;Connector;;;HDC 64D SBU 2M25G;Plugs;;;;;;;;;;;4032248204137;;
+Weidmüller HDC 64D TSBU 1M25G – enclosure Industriesteckverbinder, Kabelei;WM.1786780000;Weidmüller;1786780000;;;1;pcs;Connector;;;HDC 64D TSBU 1M25G;Plugs;;;;;59;76;120;;;;4032248204021;;
+Weidmüller HDC 64D SBU 2M25G – enclosure Industriesteckverbinder, Sockelg;WM.1786890000;Weidmüller;1786890000;;;1;pcs;Connector;;;HDC 64D SBU 2M25G;Plugs;;;;;58;84;144;;;;4032248204137;;
 Weidmüller HDC 40D TSBU 1M32G – enclosure Industriesteckverbinder, Kabelei;WM.1787000000;Weidmüller;1787000000;;;1;pcs;Connector;;;HDC 40D TSBU 1M32G;Plugs;;;;;;;;;;;4032248204243;;
 Weidmüller HDC 40D TOBU 1M32G – enclosure Industriesteckverbinder, Kabelei;WM.1787060000;Weidmüller;1787060000;;;1;pcs;Connector;;;HDC 40D TOBU 1M32G;Plugs;;;;;;;;;;;4032248204304;;
 Weidmüller HDC 40D SDLU 2M25G – enclosure Industriesteckverbinder, Sockelg;WM.1787180000;Weidmüller;1787180000;;;1;pcs;Connector;;;HDC 40D SDLU 2M25G;Plugs;;;;;;;;;;;4032248204526;;
@@ -9108,7 +9108,7 @@ Weidmüller SAI-4/6/8-MH BLF3.5 – Passiver Sensor-/Aktor-distribution board (w
 Weidmüller SAIBGZ-M-4A-6/8-M12 – Rundsteckverbinder (feldkonfektionierbar;WM.1784740002;Weidmüller;1784740002;;;1;pcs;Connector;;;SAIBGZ-M-4A-6/8-M12;Plugs;;4A;;;;;;;;;4032248647965;;
 Weidmüller SAISWZ-M-4D-6/8-M12 – Rundsteckverbinder (feldkonfektionierbar;WM.1803930001;Weidmüller;1803930001;;;1;pcs;Connector;;;SAISWZ-M-4D-6/8-M12;Plugs;;;;;;;;;;;4032248647958;;
 Weidmüller SAIL-M12BW-4S15U – Sensor-Aktor-cable, M12, Polzahl: 4, 1;WM.1808971500;Weidmüller;1808971500;;;1;pcs;Connector;;;SAIL-M12BW-4S15U;Plugs;;;;;;;;;;;4032248384082;;
-Weidmüller HDC 64D TSBU 1M40G – enclosure Industriesteckverbinder, Kabelei;WM.1809630000;Weidmüller;1809630000;;;1;pcs;Connector;;;HDC 64D TSBU 1M40G;Plugs;;;;;;;;;;;4032248284986;;
+Weidmüller HDC 64D TSBU 1M40G – enclosure Industriesteckverbinder, Kabelei;WM.1809630000;Weidmüller;1809630000;;;1;pcs;Connector;;;HDC 64D TSBU 1M40G;Plugs;;;;;59;76;120;;;;4032248284986;;
 Weidmüller SAIL-M12BG-4S20U – Sensor-Aktor-cable, M12, Polzahl: 4, 2;WM.1812542000;Weidmüller;1812542000;;;1;pcs;Connector;;;SAIL-M12BG-4S20U;Plugs;;;;;;;;;;;4032248557936;;
 Weidmüller SAIE-M12B-5-0.5U-PG9 – Rundsteckverbinder, Installation (with cable);WM.1814890000;Weidmüller;1814890000;;;1;pcs;Connector;;;SAIE-M12B-5-0.5U-PG9;Plugs;;;;;;;;;;;4032248303120;;
 Weidmüller SAIL-M8GM8G-3-1.2U – Sensor-Aktor-cable, M8 / M8, Polzahl:;WM.1824570120;Weidmüller;1824570120;;;1;pcs;Connector;;;SAIL-M8GM8G-3-1.2U;Plugs;;;;;;;;;;;4032248521746;;
@@ -9446,7 +9446,7 @@ Weidmüller HDC C HX SM6.0AG – Contact (Industriesteckverbinder), Pen;WM.10029
 Weidmüller SAIL-M12BG-8S20U – Sensor-Aktor-cable, M12, Polzahl: 8, 2;WM.1890522000;Weidmüller;1890522000;;;1;pcs;Connector;;;SAIL-M12BG-8S20U;Plugs;;;;;;;;;;;4050118121964;;
 Weidmüller SAI-M23-SE-L-4/4 – Contact insert (Rundsteckverbinder), Cri;WM.1170380000;Weidmüller;1170380000;;;1;pcs;Connector;;;SAI-M23-SE-L-4/4;Plugs;;;;;;;;;;;4032248962518;;
 Weidmüller SAIL-M8BG-3-20U – Sensor-Aktor-cable, M8, Polzahl: 3, 20;WM.9457452000;Weidmüller;9457452000;;;1;pcs;Connector;;;SAIL-M8BG-3-20U;Plugs;;;;;;;;;;;4032248753512;;
-Weidmüller HDC 64D SBU 2M40G CS – enclosure (Industriesteckverbinder);WM.1292690000;Weidmüller;1292690000;;;1;pcs;Connector;;;HDC 64D SBU 2M40G CS;Plugs;;;;;;;;;;;4050118088977;;
+Weidmüller HDC 64D SBU 2M40G CS – enclosure (Industriesteckverbinder);WM.1292690000;Weidmüller;1292690000;;;1;pcs;Connector;;;HDC 64D SBU 2M40G CS;Plugs;;;;;58;84;144;;;;4050118088977;;
 Weidmüller HDC HEEE 40 MC – Contact insert (Industriesteckverbinder);WM.1528370000;Weidmüller;1528370000;;;1;pcs;Connector;;;HDC HEEE 40 MC;Plugs;;;;;;;;;;;4050118374292;;
 Weidmüller HDC HEEE 40 FC – Contact insert (Industriesteckverbinder);WM.1528380000;Weidmüller;1528380000;;;1;pcs;Connector;;;HDC HEEE 40 FC;Plugs;;;;;;;;;;;4050118374285;;
 Weidmüller SL 5.08HC/03/180G 3. – Leiterplattensteckverbinder (Platinenans;WM.1146750000;Weidmüller;1146750000;;;1;pcs;Connector;;;SL 5.08HC/03/180G 3.;Plugs;;;;;;;;;;;4032248108671;;
@@ -9970,7 +9970,7 @@ Weidmüller HDC-C-HE-BM0.5FE – Contact (Industriesteckverbinder), Buchs;WM.278
 Weidmüller HDC MPN 3 – module for Industriesteckverbinder (Pneum;WM.2637340000;Weidmüller;2637340000;;;1;pcs;Connector;;;HDC MPN 3;Plugs;;;;;;;;;;;4050118765823;;
 Weidmüller HDC MHE 8 FP – module for Industriesteckverbinder (Leist;WM.2748450000;Weidmüller;2748450000;;;1;pcs;Connector;;;HDC MHE 8 FP;Plugs;;;;;;;;;;;4050118890945;;
 Weidmüller HDC MHX 3/4 FC – module for Industriesteckverbinder (Leist;WM.2748370000;Weidmüller;2748370000;;;1;pcs;Connector;;;HDC MHX 3/4 FC;Plugs;;;;;;;;;;;4050118891010;;
-Weidmüller HDC 64D TSBU 1M50G – enclosure Industriesteckverbinder, Kabelei;WM.1111130000;Weidmüller;1111130000;;;1;pcs;Connector;;;HDC 64D TSBU 1M50G;Plugs;;;;;;;;;;;4032248967711;;
+Weidmüller HDC 64D TSBU 1M50G – enclosure Industriesteckverbinder, Kabelei;WM.1111130000;Weidmüller;1111130000;;;1;pcs;Connector;;;HDC 64D TSBU 1M50G;Plugs;;;;;59;76;120;;;;4032248967711;;
 Weidmüller HDC-C-HE-SM0.5FE – Contact (Industriesteckverbinder), Pen;WM.2784210000;Weidmüller;2784210000;;;1;pcs;Connector;;;HDC-C-HE-SM0.5FE;Plugs;;;;;;;;;;;4064675061144;;
 Weidmüller HDC-C-HE-BM0.5KO – Contact (Industriesteckverbinder), Buchs;WM.2784160000;Weidmüller;2784160000;;;1;pcs;Connector;;;HDC-C-HE-BM0.5KO;Plugs;;;;;;;;;;;4064675060895;;
 Weidmüller HDC MBUS HD 1 M – module for Industriesteckverbinder (Daten;WM.2748630000;Weidmüller;2748630000;;;1;pcs;Connector;;;HDC MBUS HD 1 M;Plugs;;;;;;;;;;;4050118890693;;
