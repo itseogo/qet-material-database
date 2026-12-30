@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-30T00:06:17Z",
-  "commit": "929f157",
+  "database_updated": "2026-12-30T00:13:21Z",
+  "commit": "434ecaf",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "75c2262f0ad5f4a32923d1d89175f0fe06bc7e040151730b375ff42077d33a58",
+  "all_sha256": "982fdde29c1f79405276ad60a57a4ec88f0c8a3d09bf4b0f8ca6589805ebb4a8",
   "manufacturers": [
     {
       "id": "abb",
@@ -433,7 +433,7 @@
       "name": "Hager",
       "file": "manufacturers/hager.csv",
       "items": 15534,
-      "updated": "2026-12-29T19:43:59Z",
+      "updated": "2026-12-30T00:13:21Z",
       "sha256": "7020cd384ad63ab9af9fb717936745a224937855e6e60f3d60ec9301b0a4adf0"
     },
     {
@@ -993,8 +993,8 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-29T23:59:16Z",
-      "sha256": "5217ae21b6757f74ddddceba0c69cc5f6d408fd236ec2292c10ffa0b66b7a6fd"
+      "updated": "2026-12-30T00:13:21Z",
+      "sha256": "937e7e74a2953aee3af2ba947cf6d8e02d8e61d3b4e4efd892c4daf821e132bd"
     },
     {
       "id": "sma",
