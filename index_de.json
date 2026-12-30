@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-30T02:27:25Z",
-  "commit": "3e4af91",
+  "database_updated": "2026-12-30T03:14:33Z",
+  "commit": "c99cdb5",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "678e6d3a89bfa78081aa62751d7f3da8c2a29373af898365261af14d77cd36e1",
+  "all_sha256": "b72559b4d43a7e0aa57cc51feee2a1479503fb1666ac52e66e3903dba022e174",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
-      "updated": "2026-12-30T02:27:25Z",
+      "updated": "2026-12-30T03:14:33Z",
       "sha256": "d1438c7d59121ad6bc07e9cf612ff2874b1850c813629bbe840adf2135fda17b"
     },
     {
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-30T02:08:37Z",
+      "updated": "2026-12-30T03:14:33Z",
       "sha256": "623f2a9a848f8c8104d0ecfbc1d5b2a1e37b5edb8afc7af789ec783e6c9c4f20"
     },
     {
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-30T02:27:25Z",
-      "sha256": "cf4b7a91fc34e147a07168eb6b00e63a2617eb5ef64363ae585017bda3f3a0ef"
+      "updated": "2026-12-30T03:14:33Z",
+      "sha256": "355fdef1f1eef5d4abd7dd0fd5169bab241ed7412a98082831296af8168276a3"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -945,8 +945,8 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-30T02:27:25Z",
-      "sha256": "0d3ff3d0afa1fff2b64718486c4dcb4bd85576e34c0b5d4dff67c100b084ead8"
+      "updated": "2026-12-30T03:14:33Z",
+      "sha256": "7a990482078c2d7d52f6de1c1885f0bdd2b38e2bd16dc8c009c24312d8735fcf"
     },
     {
       "id": "schuch",
@@ -993,8 +993,8 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-30T02:27:25Z",
-      "sha256": "59dba7949531f522ccbfcbea001cd20185daff999aa066ec3153f7c6595e4c20"
+      "updated": "2026-12-30T03:14:33Z",
+      "sha256": "3acac37aac859156883cde9b88c9d3574df7b48cf9f4cb06f3c2971c2fafa28a"
     },
     {
       "id": "sma",
@@ -1185,7 +1185,7 @@
       "name": "Wago",
       "file": "manufacturers_de/wago.csv",
       "items": 9024,
-      "updated": "2026-12-30T02:08:37Z",
+      "updated": "2026-12-30T03:14:33Z",
       "sha256": "02f97dfaa3344b1cf7b16bfcf2fa01d9ed2b3aedba67e8dc3ecb2ea41ca310ea"
     },
     {
