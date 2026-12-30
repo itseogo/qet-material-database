@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-30T01:16:29Z",
-  "commit": "a396faf",
+  "database_updated": "2026-12-30T01:24:27Z",
+  "commit": "36f5693",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "9ba3931667aa82cf0423ac0c3ddb2491217a7947f48b2a7b738bd467920fe796",
+  "all_sha256": "1c6b726ea0e19e8e5716d28d48069992ae58a4a7239cbe91d3387d83b207b3b6",
   "manufacturers": [
     {
       "id": "abb",
@@ -434,7 +434,7 @@
       "file": "manufacturers/hager.csv",
       "items": 15534,
       "updated": "2026-12-30T00:13:21Z",
-      "sha256": "7020cd384ad63ab9af9fb717936745a224937855e6e60f3d60ec9301b0a4adf0"
+      "sha256": "c3724c05d9b69b1f29ceae103bc3f77f7671476796b7efb6da9be730425f8b77"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-30T01:16:29Z",
-      "sha256": "1184aee0d05d54935a3b6bfb79a2cd57cb2a48ead69125327d445866ef739f37"
+      "updated": "2026-12-30T01:24:27Z",
+      "sha256": "5b381fa81f1e648da9e1332a5955fd40f927a965ab7d2edf3e15cd723baaa618"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -1209,7 +1209,7 @@
       "name": "Weidmüller",
       "file": "manufacturers/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-30T01:16:29Z",
+      "updated": "2026-12-30T01:24:27Z",
       "sha256": "2f7001f7790d8a7b7d4e3c66a3928e94a07f6ac721baa0ad04cf3ca98c326e6f"
     },
     {
