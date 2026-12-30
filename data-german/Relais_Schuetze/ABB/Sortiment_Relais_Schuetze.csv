@@ -1,7 +1,7 @@
 ﻿Artikelbeschreibung;Artikelnummer;Hersteller;Bestellnummer;Interne Nummer;Lieferant;Menge;Einheit;Funktion;Kommentar;Anmerkungen;Modell;Kategorie;Nennspannung;Nennstrom;Anlage (=);Ort (+);Breite [mm];Höhe [mm];Tiefe [mm];Hilfsblock;Anzahl Adern;Aderfarben;GTIN;Spulenspannung;Leistung
 description;designation;manufacturer;manufacturer_reference;machine_manufacturer_reference;supplier;quantity;unity;function;comment;notes;model;category;voltage_rating;current_rating;plant;location;width;height;depth;auxiliary;cores;core_colors;GTIN;coil_voltage;power_rating
-ABB NS22E-26 – Hilfsschütz, 230 V 50/60 Hz, 2S+2Ö;ABB.1SBH101001R2622;ABB;1SBH101001R2622;;;1;stk;Schaltgerät / Relais / Schütz;;;NS22E-26;Relais, Schütze;230 V;;;;;;;;;;3471523000261;;
-ABB NS40E-26 – Hilfsschütz, 230 V 50/60 Hz, 4S;ABB.1SBH101001R2640;ABB;1SBH101001R2640;;;1;stk;Schaltgerät / Relais / Schütz;;;NS40E-26;Relais, Schütze;230 V;;;;;;;;;;3471523002265;;
+ABB NS22E-26 – Hilfsschütz, 230 V 50/60 Hz, 2S+2Ö;ABB.1SBH101001R2622;ABB;1SBH101001R2622;;;1;stk;Schaltgerät / Relais / Schütz;;;NS22E-26;Relais, Schütze;230 V;;;;45;68;72.5;;;;3471523000261;;
+ABB NS40E-26 – Hilfsschütz, 230 V 50/60 Hz, 4S;ABB.1SBH101001R2640;ABB;1SBH101001R2640;;;1;stk;Schaltgerät / Relais / Schütz;;;NS40E-26;Relais, Schütze;230 V;;;;45;68;72.5;;;;3471523002265;;
 ABB VBC7-30-01-01 – Wendeschütz, 24 V DC;ABB.GJL1313901R0011;ABB;GJL1313901R0011;;;1;stk;Schaltgerät / Relais / Schütz;;;VBC7-30-01-01;Relais, Schütze;24 V DC;;;;96.2;57.5;46.7;;;;4013614191565;;
 ABB OTS125T3P – Klemmenabdeckung Schnappbefestigung tran;ABB.1SCA022491R9890;ABB;1SCA022491R9890;;;1;stk;Schaltgerät / Relais / Schütz;;;OTS125T3P;Relais, Schütze;;;;;;;;;;;6417019155371;;
 ABB KC6-31Z-F-05 – Kleinhilfsschütz, 220-240 V DC;ABB.GJH1213003R0315;ABB;GJH1213003R0315;;;1;stk;Schaltgerät / Relais / Schütz;;;KC6-31Z-F-05;Relais, Schütze;240 V DC;;;;52.5;57.5;46.5;;;;4013614231469;;
@@ -96,7 +96,7 @@ ABB OT200KAUC3TZ – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA022340R09
 ABB OT400DAUC3TZ – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA022340R2120;ABB;1SCA022340R2120;;;1;stk;Schaltgerät / Relais / Schütz;;;OT400DAUC3TZ;Relais, Schütze;;;;;;;;;;;6417019116341;;
 ABB OX6X200 – Welle Länge 200 mm Wellen- 6 mm für run;ABB.1SCA111932R1001;ABB;1SCA111932R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OX6X200;Relais, Schütze;;;;;;;;;;;6417019449517;;
 ABB AFC16-30-10-80 – Schütz, 7,5 kW, 220-230 V 50 Hz / 230-24;ABB.1SBL171001R8010;ABB;1SBL171001R8010;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC16-30-10-80;Relais, Schütze;230 V;;;;45;86;77;;;;3471523014459;;7,5 kW
-ABB NS31E-26 – Hilfsschütz, 230V 60/60Hz, 3S+1Ö;ABB.1SBH101001R2631;ABB;1SBH101001R2631;;;1;stk;Schaltgerät / Relais / Schütz;;;NS31E-26;Relais, Schütze;230V;;;;;;;;;;3471523001268;;
+ABB NS31E-26 – Hilfsschütz, 230V 60/60Hz, 3S+1Ö;ABB.1SBH101001R2631;ABB;1SBH101001R2631;;;1;stk;Schaltgerät / Relais / Schütz;;;NS31E-26;Relais, Schütze;230V;;;;45;68;72.5;;;;3471523001268;;
 ABB NFZ22E-30 – Hilfsschütz, 24 V DC / 2S + 2Ö, Low Powe;ABB.1SBH136001R3022;ABB;1SBH136001R3022;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZ22E-30;Relais, Schütze;24 V DC;;;;45;86;77;;;;3471523101791;;
 ABB NFZ40E-30 – Hilfsschütz, 24 V DC, 4S, Low Power Cons;ABB.1SBH136001R3040;ABB;1SBH136001R3040;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZ40E-30;Relais, Schütze;24 V DC;;;;45;86;77;;;;3471523101692;;
 ABB AF40-30-11-13 – Schütz, 18,5 kW, 100-250 V 50/60 Hz / DC;ABB.1SBL347001R1311;ABB;1SBL347001R1311;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40-30-11-13;Relais, Schütze;250 V;;;;55;119,5;111;;;;3471523132139;;18,5 kW
@@ -302,7 +302,7 @@ ABB BC7-30-10-F-01 – Kleinschütz, 5,5 kW, 24 V DC;ABB.GJL1313003R0101;ABB;GJL
 ABB AF16Z-40-00-30 – Schütz, 4-polig, 24 V DC, Low Power Cons;ABB.1SBL176201R3000;ABB;1SBL176201R3000;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16Z-40-00-30;Relais, Schütze;24 V DC;;;;45;86;77;;;;3471523115996;;
 ABB AF09Z-40-00-20 – Schütz, 4-polig, 12-20 V DC, Low Power C;ABB.1SBL136201R2000;ABB;1SBL136201R2000;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09Z-40-00-20;Relais, Schütze;20 V DC;;;;45;86;77;;;;3471523115804;;
 ABB AF40-30-00-12 – Schütz, 18,5 kW, 48-130 V 50/60 Hz / DC;ABB.1SBL347001R1200;ABB;1SBL347001R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40-30-00-12;Relais, Schütze;130 V;;;;55;119,5;111;;;;3471523132023;;18,5 kW
-ABB AFC26-22-00-84 – Schütz, 4-polig, 110 V 50 Hz / 110-120 V;ABB.1SBL231501R8400;ABB;1SBL231501R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-84;Relais, Schütze;110 V;;;;;;;;;;3471523014916;;
+ABB AFC26-22-00-84 – Schütz, 4-polig, 110 V 50 Hz / 110-120 V;ABB.1SBL231501R8400;ABB;1SBL231501R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-84;Relais, Schütze;110 V;;;;45;86;101;;;;3471523014916;;
 ABB OTPE80FD – Schutzerdung für OT63_-80FT3;ABB.1SCA105446R1001;ABB;1SCA105446R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTPE80FD;Relais, Schütze;;;;;;;;;;;6417019393810;;
 ABB CR-M110DC4 – Steckbares Interface-Relais 4We, A1-A2=1;ABB.1SVR405613R8000;ABB;1SVR405613R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M110DC4;Relais, Schütze;;;;;21.2;35.6;27.5;;;;4013614497872;;
 ABB OT400E03CFP – Lastumschalter 3-polig 400 A, mit Griff;ABB.1SCA106360R1001;ABB;1SCA106360R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT400E03CFP;Relais, Schütze;;400 A;;;;;;;;;6417019401645;;
@@ -312,7 +312,7 @@ ABB LT550-EK – Klemmenabdeckung, für EK550 Schütz;ABB.SK178001-LB;ABB;SK1780
 ABB CAL16-11D – Hilfskontaktblock,1S+1Ö, für EK550, EK10;ABB.SK829002-D;ABB;SK829002-D;;;1;stk;Schaltgerät / Relais / Schütz;;;CAL16-11D;Relais, Schütze;;;;;;;;;;;7320500029695;;
 ABB LT370-30D – Klemmenabdeckung, für AF265...AF370 mit;ABB.1SFN125406R1000;ABB;1SFN125406R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;LT370-30D;Relais, Schütze;;;;;;;;;;;7320500481530;;
 ABB AFC12-30-01-80 – Schütz, 5,5 kW, 220-230 V 50 Hz / 230-24;ABB.1SBL151001R8001;ABB;1SBL151001R8001;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC12-30-01-80;Relais, Schütze;230 V;;;;45;86;77;;;;3471523014114;;5,5 kW
-ABB AFC30-30-00-81 – Schütz, 15 kW, 24 V 50/60 Hz;ABB.1SBL271001R8100;ABB;1SBL271001R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-81;Relais, Schütze;24 V;;;;;;;;;;3471523014954;;15 kW
+ABB AFC30-30-00-81 – Schütz, 15 kW, 24 V 50/60 Hz;ABB.1SBL271001R8100;ABB;1SBL271001R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-81;Relais, Schütze;24 V;;;;45;86;86;;;;3471523014954;;15 kW
 ABB OTL75T6B – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA022546R1040;ABB;1SCA022546R1040;;;1;stk;Schaltgerät / Relais / Schütz;;;OTL75T6B;Relais, Schütze;;;;;;;;;;;6417019174570;;
 ABB AF116-30-00-13 – Schütz, 55 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL427001R1300;ABB;1SFL427001R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116-30-00-13;Relais, Schütze;250 V;;;;90;150;126;;;;7320500476406;;55 kW
 ABB LT140-30L – Klemmenabdeckung, für AF116...AF146 mit;ABB.1SFN124203R1000;ABB;1SFN124203R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;LT140-30L;Relais, Schütze;;;;;;;;;;;7320500482339;;
@@ -353,7 +353,7 @@ ABB OT250E04CP – Lastumschalter 4-polig 250 A, mit Griff;ABB.1SCA022775R4640;A
 ABB M XT7M 220-250 V AC/ – Motorantrieb mit Federkraftspeicher Zube;ABB.1SDA104922R1;ABB;1SDA104922R1;;;1;stk;Schaltgerät / Relais / Schütz;;;M XT7M 220-250 V AC/;Relais, Schütze;;;;;;;;;;;8015644070144;;
 ABB HTC - XT7/XT7M 3p 2p – Anschlussabdeckungen, hoch, nur für rück;ABB.1SDA105029R1;ABB;1SDA105029R1;;;1;stk;Schaltgerät / Relais / Schütz;;;HTC - XT7/XT7M 3p 2p;Relais, Schütze;;;;;;;;;;;8015644071219;;
 ABB LTC XT2 4p TERMINAL – Anschlussabdeckungen, flach, nur für rüc;ABB.1SDA066659R1;ABB;1SDA066659R1;;;1;stk;Schaltgerät / Relais / Schütz;;;LTC XT2 4p TERMINAL;Relais, Schütze;;;;;;;;;;;8015644005672;;
-ABB AFC30-30-00-88 – Schütz, 15 kW, 230-240 V 50 Hz / 240-260;ABB.1SBL271001R8800;ABB;1SBL271001R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-88;Relais, Schütze;240 V;;;;;;;;;;3471523014985;;15 kW
+ABB AFC30-30-00-88 – Schütz, 15 kW, 230-240 V 50 Hz / 240-260;ABB.1SBL271001R8800;ABB;1SBL271001R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-88;Relais, Schütze;240 V;;;;45;86;86;;;;3471523014985;;15 kW
 ABB MC1A301AT6 – Kleinschütz, 4 kW, 3S, Hiko: 1Ö, 220-230;ABB.1SAL102643R9901;ABB;1SAL102643R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A301AT6;Relais, Schütze;;;;;45;48;68;;;;4013614541445;;4 kW
 ABB MC1A400AT6 – Kleinschütz, 4-polig, 4S, 220-230 V 50/6;ABB.1SAL102991R9901;ABB;1SAL102991R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A400AT6;Relais, Schütze;230 V;;;;45;48;68;;;;4013614541551;;
 ABB RHE_H - XT5 F/P/W – Drehgriff, grau, Festeinbau, steckbar, a;ABB.1SDA104851R1;ABB;1SDA104851R1;;;1;stk;Schaltgerät / Relais / Schütz;;;RHE_H - XT5 F/P/W;Relais, Schütze;;;;;;;;;;;8056221027113;;
@@ -443,7 +443,7 @@ ABB CCL16-11E – Hilfskontaktblock,1S+1Ö, für EK550, EK10;ABB.SK829002-E;ABB;
 ABB ESB25-13N-07 – Installationsschütz 1S/3Ö, 400-415 V AC/;ABB.1SAE231111R0713;ABB;1SAE231111R0713;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB25-13N-07;Relais, Schütze;415 V AC;;;;36;85;65;;;;4013614517976;;
 ABB MS132-20T – Transformatorschutzschalter MS132 primär;ABB.1SAM340000R1013;ABB;1SAM340000R1013;;;1;stk;Schaltgerät / Relais / Schütz;;;MS132-20T;Relais, Schütze;;;;;;;;;;;4013614485039;;
 ABB AF12Z-30-01-30 – Schütz, 5,5 kW, 24 V DC, Low Power Consu;ABB.1SBL156001R3001;ABB;1SBL156001R3001;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12Z-30-01-30;Relais, Schütze;24 V DC;;;;45;86;97;;;;3471523113695;;5,5 kW
-ABB AF12ZB-30-10-22 – Schütz, 5,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL156061R2210;ABB;1SBL156061R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10-22;Relais, Schütze;130 V;;;;;;;;;;3471523123724;;5,5 kW
+ABB AF12ZB-30-10-22 – Schütz, 5,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL156061R2210;ABB;1SBL156061R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523123724;;5,5 kW
 ABB AF190-30-22-13 – Schütz, 90 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL487002R1322;ABB;1SFL487002R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF190-30-22-13;Relais, Schütze;250 V;;;;105;196;152;;;;7320500480489;;90 kW
 ABB CM-PVS.31S – Dreiphasenüberwachungsrelais 2We, Einfun;ABB.1SVR730794R1300;ABB;1SVR730794R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVS.31S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851831;;
 ABB CT-ERS.22S – Zeitrelais, ansprechverzögert 2 WE, 24-4;ABB.1SVR730100R3300;ABB;1SVR730100R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-ERS.22S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779851466;;
@@ -578,7 +578,7 @@ ABB KIT FC CuAl 1x1...95 – Anschlüsse Kupfer/Alu-Kabel 4 Stück Zube;ABB.1SDA
 ABB KIT MC CuAl 6x2.5... – Anschlüsse für Kupfer/Alukabel 3 Stück Z;ABB.1SDA066925R1;ABB;1SDA066925R1;;;1;stk;Schaltgerät / Relais / Schütz;;;KIT MC CuAl 6x2.5...;Relais, Schütze;;;;;;;;;;;8015644008291;;
 ABB GF875-20-22-53 – Schütz, 2-polig, 100-250 V 50/60 Hz / DC;ABB.1SFL617731R5322;ABB;1SFL617731R5322;;;1;stk;Schaltgerät / Relais / Schütz;;;GF875-20-22-53;Relais, Schütze;250 V;;;;;;;;;;7320500541241;;
 ABB OTL25T3B – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA022571R9230;ABB;1SCA022571R9230;;;1;stk;Schaltgerät / Relais / Schütz;;;OTL25T3B;Relais, Schütze;;;;;;;;;;;6417019184586;;
-ABB AF12ZB-30-10-21 – Schütz, 5,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL156061R2110;ABB;1SBL156061R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10-21;Relais, Schütze;60 V;;;;;;;;;;3471523123717;;5,5 kW
+ABB AF12ZB-30-10-21 – Schütz, 5,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL156061R2110;ABB;1SBL156061R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523123717;;5,5 kW
 ABB OT400U03P – Lasttrennschalter 3-polig 400 A, mit Gri;ABB.1SCA022718R9670;ABB;1SCA022718R9670;;;1;stk;Schaltgerät / Relais / Schütz;;;OT400U03P;Relais, Schütze;;400 A;;;;;;;;;6417019230542;;
 ABB OT315E40P – Lasttrennschalter 4-polig 315 A, mit Gri;ABB.1SCA022727R4010;ABB;1SCA022727R4010;;;1;stk;Schaltgerät / Relais / Schütz;;;OT315E40P;Relais, Schütze;;315 A;;;;;;;;;6417019235561;;
 ABB UVD T1..T6 - XT1..XT – Elektronische Zeitverzögerung Zubehör fü;ABB.1SDA051360R1;ABB;1SDA051360R1;;;1;stk;Schaltgerät / Relais / Schütz;;;UVD T1..T6 - XT1..XT;Relais, Schütze;;;;;;;;;;;8015644517816;;
@@ -590,7 +590,7 @@ ABB CS-ZLBM/ZHBM123-L86 – ZLBM/ZHBM123 Kabelabdeckung Länge 86mm;ABB.1SEP6192
 ABB HC-ZLBM123 – ZLBM123 Hakenklemmen Kit VPE 3;ABB.1SEP619498R0001;ABB;1SEP619498R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;HC-ZLBM123;Relais, Schütze;;;;;;;;;;;7025840089650;;
 ABB CR-M220DC4 – Steckbares Interface-Relais 4We, A1-A2=2;ABB.1SVR405613R9000;ABB;1SVR405613R9000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M220DC4;Relais, Schütze;;;;;21.2;35.6;27.5;;;;4013614497919;;
 ABB AF16Z-30-01-30 – Schütz, 7,5 kW, 24 V DC, Low Power Consu;ABB.1SBL176001R3001;ABB;1SBL176001R3001;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16Z-30-01-30;Relais, Schütze;24 V DC;;;;45;86;97;;;;3471523113992;;7,5 kW
-ABB AF09ZB-30-10RT-22 – Schütz, 4 kW, 48-130 V 50/60 Hz / DC, Ri;ABB.1SBL136060R2210;ABB;1SBL136060R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10RT-22;Relais, Schütze;130 V;;;;;;;;;;3471523127623;;4 kW
+ABB AF09ZB-30-10RT-22 – Schütz, 4 kW, 48-130 V 50/60 Hz / DC, Ri;ABB.1SBL136060R2210;ABB;1SBL136060R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10RT-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523127623;;4 kW
 ABB OT16ETMM3TE – EMV-Sicherheitsschalter im Stahlblechgeh;ABB.1SCA022734R5980;ABB;1SCA022734R5980;;;1;stk;Schaltgerät / Relais / Schütz;;;OT16ETMM3TE;Relais, Schütze;;;;;;;;;;;6417019237756;;
 ABB OT25ETMM3TE – EMV-Sicherheitsschalter im Stahlblechgeh;ABB.1SCA022734R6010;ABB;1SCA022734R6010;;;1;stk;Schaltgerät / Relais / Schütz;;;OT25ETMM3TE;Relais, Schütze;;;;;;;;;;;6417019237763;;
 ABB XT5V 400 BREAKING PA – Schalteinheit Tmax XT5, mit vorderseitig;ABB.1SDA100566R1;ABB;1SDA100566R1;;;1;stk;Schaltgerät / Relais / Schütz;;;XT5V 400 BREAKING PA;Relais, Schütze;;;;;;;;;;;8056221006422;;
@@ -898,7 +898,7 @@ ABB AF116-30-00-14 – Schütz, 55 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL427001R1
 ABB NFZB22E-22 – Hilfsschütz, 48-130 V 50/60 Hz / DC, 2S+;ABB.1SBH136061R2222;ABB;1SBH136061R2222;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZB22E-22;Relais, Schütze;130 V;;;;;;;;;;3471523105522;;
 ABB CR-M230AC2L – Steckbares Interface-Relais 2We, A1-A2=2;ABB.1SVR405611R3100;ABB;1SVR405611R3100;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M230AC2L;Relais, Schütze;;;;;21.2;35.6;27.5;;;;4013614497278;;
 ABB RB121G-230VUC – Interface-Relais R600 1We,A1-A2=230V AC/;ABB.1SNA645008R1200;ABB;1SNA645008R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;RB121G-230VUC;Relais, Schütze;230V AC;;;;;;;;;;4013614507793;;
-ABB AF09ZB-30-10-23 – Schütz, 4 kW, 100-250 V 50/60 Hz / DC, m;ABB.1SBL136061R2310;ABB;1SBL136061R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10-23;Relais, Schütze;250 V;;;;;;;;;;3471523123533;;4 kW
+ABB AF09ZB-30-10-23 – Schütz, 4 kW, 100-250 V 50/60 Hz / DC, m;ABB.1SBL136061R2310;ABB;1SBL136061R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523123533;;4 kW
 ABB CM-ENS.13S – Niveauüberwachungsrelais 1We, Empfindlic;ABB.1SVR730850R2100;ABB;1SVR730850R2100;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-ENS.13S;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4013614502903;;
 ABB NFZB22E-21 – Hilfsschütz, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBH136061R2122;ABB;1SBH136061R2122;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZB22E-21;Relais, Schütze;60 V;;;;;;;;;;3471523105515;;
 ABB CR-M024DC4LS42V – Interface-Relais komplett, log. Sockel,;ABB.1SVR405613R1011;ABB;1SVR405613R1011;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M024DC4LS42V;Relais, Schütze;;;;;21.2;35.6;27.5;;;;4013614403149;;
@@ -1026,7 +1026,7 @@ ABB LTC XT1 3p TERMINAL – Anschlussabdeckungen, flach, nur für rüc;ABB.1SDA0
 ABB MIR-P x XT1 F – Platte MIR-P für 1Stk XT1 Festeinbau Zub;ABB.1SDA066639R1;ABB;1SDA066639R1;;;1;stk;Schaltgerät / Relais / Schütz;;;MIR-P x XT1 F;Relais, Schütze;;;;;;;;;;;8015644693688;;
 ABB MIR-HR XT1..XT4 – Rahmen horizontal für 2 Schalter XT1 bis;ABB.1SDA066637R1;ABB;1SDA066637R1;;;1;stk;Schaltgerät / Relais / Schütz;;;MIR-HR XT1..XT4;Relais, Schütze;;;;;;;;;;;8015644693671;;
 ABB LS33P13B11 – Standard-Positionsschalter Kunststoff-Ge;ABB.1SBV012213R1211;ABB;1SBV012213R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;LS33P13B11;Relais, Schütze;;;;;;;;;;;3471522006936;;
-ABB AF09ZB-30-10-21 – Schütz, 4 kW, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBL136061R2110;ABB;1SBL136061R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10-21;Relais, Schütze;60 V;;;;;;;;;;3471523123519;;4 kW
+ABB AF09ZB-30-10-21 – Schütz, 4 kW, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBL136061R2110;ABB;1SBL136061R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523123519;;4 kW
 ABB AF38ZB-40-00-21 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL296261R2100;ABB;1SBL296261R2100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38ZB-40-00-21;Relais, Schütze;60 V;;;;45;86;101;;;;3471523124714;;
 ABB ESB20-02N-01 – Installationsschütz 20 A, 0S/2Ö, 24 V AC;ABB.1SBE121111R0102;ABB;1SBE121111R0102;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB20-02N-01;Relais, Schütze;24 V AC;20 A;;;18;85;65;;;;3471523007338;;
 ABB ESB25-22N-06 – Installationsschütz 2S/2Ö, 230-240 V AC/;ABB.1SAE231111R0622;ABB;1SAE231111R0622;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB25-22N-06;Relais, Schütze;240 V AC;;;;36;85;65;;;;4013614517921;;
@@ -1153,12 +1153,12 @@ ABB LT460-AL – Klemmenabdeckung, lang, für AF400, (G)AF;ABB.1SFN125703R1000;A
 ABB KIT FC CuAl 1x35...1 – Anschlüsse Kupfer/Alu-Kabel 4 Stück Zube;ABB.1SDA066275R1;ABB;1SDA066275R1;;;1;stk;Schaltgerät / Relais / Schütz;;;KIT FC CuAl 1x35...1;Relais, Schütze;;;;;;;;;;;8015644691974;;
 ABB MC2A310AT1 – Kleinschütz, 5,5 kW, 3S, Hiko: 1S, 24 V;ABB.1SAL103577R9902;ABB;1SAL103577R9902;;;1;stk;Schaltgerät / Relais / Schütz;;;MC2A310AT1;Relais, Schütze;24 V;;;;45;48;68;;;;4013614544088;;5,5 kW
 ABB OTDC630FV02 – DC-Lasttrennschalter 2-polig 630 A, ohne;ABB.1SCA158248R1001;ABB;1SCA158248R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTDC630FV02;Relais, Schütze;;630 A;;;;;;;;;6417019873534;;
-ABB AF52B-30-00-12 – Schütz, 22 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL367061R1200;ABB;1SBL367061R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-00-12;Relais, Schütze;130 V;;;;;;;;;;3471523024984;;22 kW
+ABB AF52B-30-00-12 – Schütz, 22 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL367061R1200;ABB;1SBL367061R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-00-12;Relais, Schütze;130 V;;;;55;125.5;111;;;;3471523024984;;22 kW
 ABB ESB25-31N-04 – Installationsschütz 3S/1Ö, 110-120 V AC/;ABB.1SAE231111R0431;ABB;1SAE231111R0431;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB25-31N-04;Relais, Schütze;120 V AC;;;;36;85;65;;;;4013614517877;;
 ABB LS33P11B11 – Standard-Positionsschalter Kunststoff-Ge;ABB.1SBV012211R1211;ABB;1SBV012211R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;LS33P11B11;Relais, Schütze;;;;;;;;;;;3471522006912;;
 ABB MGR-XR-200 – XR Führungsschienen Länge 200mm;ABB.NHP 200947R0002;ABB;NHP 200947R0002;;;1;stk;Schaltgerät / Relais / Schütz;;;MGR-XR-200;Relais, Schütze;;;;;;;;;;;7025840006244;;
 ABB MGR-XR-400 – XR Führungsschienen Länge 400mm;ABB.NHP 200947R0003;ABB;NHP 200947R0003;;;1;stk;Schaltgerät / Relais / Schütz;;;MGR-XR-400;Relais, Schütze;;;;;;;;;;;7025840006251;;
-ABB AF16ZB-30-10-22 – Schütz, 7,5 kW, 48-130V 50/60 Hz / DC, m;ABB.1SBL176061R2210;ABB;1SBL176061R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10-22;Relais, Schütze;130V;;;;;;;;;;3471523123922;;7,5 kW
+ABB AF16ZB-30-10-22 – Schütz, 7,5 kW, 48-130V 50/60 Hz / DC, m;ABB.1SBL176061R2210;ABB;1SBL176061R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10-22;Relais, Schütze;130V;;;;45;86;77;;;;3471523123922;;7,5 kW
 ABB OHBS9 – Knebelgriff schwarz 72 mm Direktmontage;ABB.1SCA108665R1001;ABB;1SCA108665R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OHBS9;Relais, Schütze;;;;;;;;;;;6417019424101;;
 ABB K6-40E-85 – Kleinhilfsschütz, 380-415 V 40-450 Hz;ABB.GJH1211001R8405;ABB;GJH1211001R8405;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-40E-85;Relais, Schütze;415 V;;;;52.5;57.5;46.5;;;;4013614186042;;
 ABB OT600U03 – Lasttrennschalter 3-polig 600 A, ohne Gr;ABB.1SCA022798R0730;ABB;1SCA022798R0730;;;1;stk;Schaltgerät / Relais / Schütz;;;OT600U03;Relais, Schütze;;600 A;;;;;;;;;6417019264103;;
@@ -1183,7 +1183,7 @@ ABB CM-MSE – Thermistor-Motorschutzrelais 1S, 220-240;ABB.1SVR550801R9300;ABB;
 ABB CM-PVE – Phasenüberwachungsrelais 1S, L1,2,3-N=18;ABB.1SVR550870R9400;ABB;1SVR550870R9400;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-PVE;Relais, Schütze;;;;;;;;;;;4013614348105;;
 ABB OHBS2/1 – Knebelgriff schwarz 40 mm Direktmontage;ABB.1SCA109090R1001;ABB;1SCA109090R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OHBS2/1;Relais, Schütze;;;;;;;;;;;6417019423074;;
 ABB OHRS2/1 – Knebelgriff rot 40 mm Direktmontage absc;ABB.1SCA108599R1001;ABB;1SCA108599R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OHRS2/1;Relais, Schütze;;;;;;;;;;;6417019418797;;
-ABB AF09ZB-30-01-21 – Schütz, 4 kW, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBL136061R2101;ABB;1SBL136061R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01-21;Relais, Schütze;60 V;;;;;;;;;;3471523123618;;4 kW
+ABB AF09ZB-30-01-21 – Schütz, 4 kW, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBL136061R2101;ABB;1SBL136061R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523123618;;4 kW
 ABB OT800U03 – Lasttrennschalter 3-polig 800 A, ohne Gr;ABB.1SCA105635R1001;ABB;1SCA105635R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT800U03;Relais, Schütze;;800 A;;;;;;;;;6417019395586;;
 ABB AF116-30-11-12 – Schütz, 55 kW, 48-130 V 50/60 Hz / DC, K;ABB.1SFL427001R1211;ABB;1SFL427001R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116-30-11-12;Relais, Schütze;130 V;;;;90;150;126;;;;7320500476369;;55 kW
 ABB CT-MFC.21 – Zeitrelais, multifunktional 2We, 12-240V;ABB.1SVR508020R1100;ABB;1SVR508020R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MFC.21;Relais, Schütze;240V;;;;;;;;;;4013614534324;;
@@ -1202,7 +1202,7 @@ ABB ASKI SWext energy da – ASKI Energie-Daten Erweiterung um je ein;ABB.1SDA12
 ABB NFZ22EK-23 – Hilfsschütz, 100-250 V 50/60 Hz / DC, 2S;ABB.1SBH136005R2322;ABB;1SBH136005R2322;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZ22EK-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523153332;;
 ABB KIT EF FP XT5 630 3p – Vorderseitig verlängertes Anschlusszubeh;ABB.1SDA104766R1;ABB;1SDA104766R1;;;1;stk;Schaltgerät / Relais / Schütz;;;KIT EF FP XT5 630 3p;Relais, Schütze;;;;;;;;;;;8015644068585;;
 ABB NFZB44E-21 – Hilfsschütz, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBH136061R2144;ABB;1SBH136061R2144;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZB44E-21;Relais, Schütze;60 V;;;;;;;;;;3471523105911;;
-ABB AF09ZB-30-10K-21 – Schütz, 4 kW, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBL136063R2110;ABB;1SBL136063R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10K-21;Relais, Schütze;60 V;;;;;;;;;;3471523008625;;4 kW
+ABB AF09ZB-30-10K-21 – Schütz, 4 kW, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBL136063R2110;ABB;1SBL136063R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10K-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523008625;;4 kW
 ABB ASKI ProfiC Load/Ene – Controller für Energie- und Lastmanageme;ABB.1SDA127044R1;ABB;1SDA127044R1;;;1;stk;Schaltgerät / Relais / Schütz;;;ASKI ProfiC Load/Ene;Relais, Schütze;;;;;;;;;;;8056221285612;;
 ABB TAL9-40-00 17-32V DC – Schütz, 4-polig, 17-32 V DC, mit Bahnzul;ABB.1SBL143261R5100;ABB;1SBL143261R5100;;;1;stk;Schaltgerät / Relais / Schütz;;;TAL9-40-00 17-32V DC;Relais, Schütze;32 V DC;;;;;;;;;;3471522311511;;
 ABB OTR63T3B – Sicherheitsschalter im Edelstahlgehäuse;ABB.1SCA022572R0410;ABB;1SCA022572R0410;;;1;stk;Schaltgerät / Relais / Schütz;;;OTR63T3B;Relais, Schütze;;;;;;;;;;;6417019184647;;
@@ -1290,8 +1290,8 @@ ABB NFZB62EK-21 – Hilfsschütz, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBH136063R2162
 ABB NFZB80EK-21 – Hilfsschütz, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBH136063R2180;ABB;1SBH136063R2180;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZB80EK-21;Relais, Schütze;60 V;;;;;;;;;;3471523010697;;
 ABB AF26ZB-30-00K-21 – Schütz, 11 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL236063R2100;ABB;1SBL236063R2100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF26ZB-30-00K-21;Relais, Schütze;60 V;;;;45;86;101;;;;3471523009875;;11 kW
 ABB AF38ZB-30-00K-21 – Schütz, 18,5 kW, 24-60 V 50/60 Hz / 20-6;ABB.1SBL296063R2100;ABB;1SBL296063R2100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38ZB-30-00K-21;Relais, Schütze;60 V;;;;45;86;101;;;;3471523010406;;18,5 kW
-ABB AF52B-30-00-11 – Schütz, 22 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL367061R1100;ABB;1SBL367061R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-00-11;Relais, Schütze;60 V;;;;;;;;;;3471523024960;;22 kW
-ABB AF52B-40-00-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL367261R1100;ABB;1SBL367261R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-40-00-11;Relais, Schütze;60 V;;;;;;;;;;3471523025042;;
+ABB AF52B-30-00-11 – Schütz, 22 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL367061R1100;ABB;1SBL367061R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-00-11;Relais, Schütze;60 V;;;;55;125.5;111;;;;3471523024960;;22 kW
+ABB AF52B-40-00-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL367261R1100;ABB;1SBL367261R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-40-00-11;Relais, Schütze;60 V;;;;70;125.5;113;;;;3471523025042;;
 ABB AF30-30-22-12 – Schütz, 15 kW, 48-130 V 50/60 Hz / DC;ABB.1SBL277001R1222;ABB;1SBL277001R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF30-30-22-12;Relais, Schütze;130 V;;;;45;86;86;;;;3471523111424;;15 kW
 ABB OT630E12P – Lasttrennschalter 3-polig 630 A, mit Gri;ABB.1SCA022753R4790;ABB;1SCA022753R4790;;;1;stk;Schaltgerät / Relais / Schütz;;;OT630E12P;Relais, Schütze;;630 A;;;;;;;;;6417019245072;;
 ABB OT200KFCC3A – Sicherheitsschalter im Kunststoffgehäuse;ABB.1SCA022278R1340;ABB;1SCA022278R1340;;;1;stk;Schaltgerät / Relais / Schütz;;;OT200KFCC3A;Relais, Schütze;;;;;;;;;;;6417019064376;;
@@ -1303,7 +1303,7 @@ ABB M4M 30 BACNET – Netzanalysegerät, BACNET Umfassende Funk;ABB.2CSG202451R4
 ABB ASKI Visualization-U – Visualisierungs-Update der EMS aus . au;ABB.1SDA127084R1;ABB;1SDA127084R1;;;1;stk;Schaltgerät / Relais / Schütz;;;ASKI Visualization-U;Relais, Schütze;;;;;;;;;;;8056221286015;;
 ABB ASKI SWext Cloud-Mon – MY-ASKI Portal basic Laufzeit 3 Jahre fü;ABB.1SDA127080R1;ABB;1SDA127080R1;;;1;stk;Schaltgerät / Relais / Schütz;;;ASKI SWext Cloud-Mon;Relais, Schütze;;;;;;;;;;;8056221285971;;
 ABB ASKI SWext Cloud-Mon – MY-ASKI Portal basic Laufzeit 1 Jahr für;ABB.1SDA127078R1;ABB;1SDA127078R1;;;1;stk;Schaltgerät / Relais / Schütz;;;ASKI SWext Cloud-Mon;Relais, Schütze;;;;;;;;;;;8056221285957;;
-ABB AFC30-30-00-84 – Schütz, 15 kW, 110 V 50 Hz / 110-120 V 6;ABB.1SBL271001R8400;ABB;1SBL271001R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-84;Relais, Schütze;110 V;;;;;;;;;;3471523014961;;15 kW
+ABB AFC30-30-00-84 – Schütz, 15 kW, 110 V 50 Hz / 110-120 V 6;ABB.1SBL271001R8400;ABB;1SBL271001R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-84;Relais, Schütze;110 V;;;;45;86;86;;;;3471523014961;;15 kW
 ABB S3C-MOD230 – Motorantrieb mit Fern-Ein- und Ausschalt;ABB.2CSS202998R0033;ABB;2CSS202998R0033;;;1;stk;Schaltgerät / Relais / Schütz;;;S3C-MOD230;Relais, Schütze;;;;;;;;;;;8012542539353;;
 ABB OHB274J12 – Pistolengriff schwarz 274 mm Wellen- 12;ABB.1SCA115920R1001;ABB;1SCA115920R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OHB274J12;Relais, Schütze;;;;;;;;;;;6417019481913;;
 ABB OSV800DK – Direktgriff schwarz 145 mm inklusiv Well;ABB.1SCA107794R1001;ABB;1SCA107794R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OSV800DK;Relais, Schütze;;;;;;;;;;;6417019422701;;
@@ -1318,7 +1318,7 @@ ABB NFZB62EK-22 – Hilfsschütz, 48-130 V 50/60 Hz / DC, Pus;ABB.1SBH136063R226
 ABB NFZB80EK-22 – Hilfsschütz, 48-130 V 50/60 Hz / DC, Pus;ABB.1SBH136063R2280;ABB;1SBH136063R2280;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZB80EK-22;Relais, Schütze;130 V;;;;;;;;;;3471523010758;;
 ABB NFZB22EK-23 – Hilfsschütz, 100-250 V 50/60 Hz / DC, Pu;ABB.1SBH136063R2322;ABB;1SBH136063R2322;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZB22EK-23;Relais, Schütze;250 V;;;;;;;;;;3471523009660;;
 ABB NFZB40EK-23 – Hilfsschütz, 100-250 V 50/60 Hz / DC, Pu;ABB.1SBH136063R2340;ABB;1SBH136063R2340;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZB40EK-23;Relais, Schütze;250 V;;;;;;;;;;3471523010765;;
-ABB AF09ZB-30-01K-23 – Schütz, 4 kW, 100-250 V 50/60 Hz / DC, P;ABB.1SBL136063R2301;ABB;1SBL136063R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01K-23;Relais, Schütze;250 V;;;;;;;;;;3471523008670;;4 kW
+ABB AF09ZB-30-01K-23 – Schütz, 4 kW, 100-250 V 50/60 Hz / DC, P;ABB.1SBL136063R2301;ABB;1SBL136063R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01K-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523008670;;4 kW
 ABB CA4-22NK – Hilfskontaktblock, 4-polig, 2S+2Ö, front;ABB.1SBN010146R1222;ABB;1SBN010146R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;CA4-22NK;Relais, Schütze;;;;;;;;;;;3471523131347;;
 ABB CA4-31NK – Hilfskontaktblock, 4-polig, 3S+1Ö, front;ABB.1SBN010146R1231;ABB;1SBN010146R1231;;;1;stk;Schaltgerät / Relais / Schütz;;;CA4-31NK;Relais, Schütze;;;;;;;;;;;3471523131354;;
 ABB AF38ZB-40-00-22 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL296261R2200;ABB;1SBL296261R2200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38ZB-40-00-22;Relais, Schütze;130 V;;;;45;86;101;;;;3471523124721;;
@@ -1327,7 +1327,7 @@ ABB AF38ZB-40-00-23 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SBL296261
 ABB XT4V 250 BREAKING PA – Schalteinheit Tmax XT4, mit vorderseitig;ABB.1SDA100262R1;ABB;1SDA100262R1;;;1;stk;Schaltgerät / Relais / Schütz;;;XT4V 250 BREAKING PA;Relais, Schütze;;;;;;;;;;;8056221003162;;
 ABB TMA 250-2500 XT4 3p – Thermomagnetischer Schutzauslöser, XT4 E;ABB.1SDA067390R1;ABB;1SDA067390R1;;;1;stk;Schaltgerät / Relais / Schütz;;;TMA 250-2500 XT4 3p;Relais, Schütze;;;;;;;;;;;8015644012908;;
 ABB WA4-13 – Mechanische Verklinkung, 100-250 V 50/60;ABB.1SBN040100R1013;ABB;1SBN040100R1013;;;1;stk;Schaltgerät / Relais / Schütz;;;WA4-13;Relais, Schütze;250 V;;;;;;;;;;3471523131088;;
-ABB AF80B-30-11-11 – Schütz, 37 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL397061R1111;ABB;1SBL397061R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-11-11;Relais, Schütze;60 V;;;;;;;;;;3471523025349;;37 kW
+ABB AF80B-30-11-11 – Schütz, 37 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL397061R1111;ABB;1SBL397061R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-11-11;Relais, Schütze;60 V;;;;82;125.5;116;;;;3471523025349;;37 kW
 ABB INS-PS-1 – InSite Spannungsversorgung für SCU200, 1;ABB.2CCG001160R0001;ABB;2CCG001160R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;INS-PS-1;Relais, Schütze;;;;;;;;;;;7612271516406;;
 ABB KOT61007 – Kabelflansch für Edelstahlgehäuse Durchm;ABB.1SCA101607R1001;ABB;1SCA101607R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;KOT61007;Relais, Schütze;;;;;;;;;;;6417019465272;;
 ABB OTS400G1S/4 – Schließer/4 Klemmenabdeckung Schnappbefe;ABB.1SCA022736R9650;ABB;1SCA022736R9650;;;1;stk;Schaltgerät / Relais / Schütz;;;OTS400G1S/4;Relais, Schütze;;;;;;;;;;;6417019238678;;
@@ -1354,7 +1354,7 @@ ABB OTR25A3B – Sicherheitsschalter im Edelstahlgehäuse;ABB.1SCA022575R7590;AB
 ABB OTR36A3B – Sicherheitsschalter im Edelstahlgehäuse;ABB.1SCA022575R7670;ABB;1SCA022575R7670;;;1;stk;Schaltgerät / Relais / Schütz;;;OTR36A3B;Relais, Schütze;;;;;;;;;;;6417019186160;;
 ABB OTL45B3M – Lasttrennschalter im Gehäuse 3-polig 63;ABB.1SCA022562R4790;ABB;1SCA022562R4790;;;1;stk;Schaltgerät / Relais / Schütz;;;OTL45B3M;Relais, Schütze;;;;;;;;;;;6417019180281;;
 ABB CT-MKC.31 – Zeitrelais, multifunktional kontaktlos,;ABB.1SVR508010R1300;ABB;1SVR508010R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MKC.31;Relais, Schütze;;;;;;;;;;;4013614555626;;
-ABB AF16ZB-30-10K-22 – Schütz, 7,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL176063R2210;ABB;1SBL176063R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10K-22;Relais, Schütze;130 V;;;;;;;;;;3471523009387;;7,5 kW
+ABB AF16ZB-30-10K-22 – Schütz, 7,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL176063R2210;ABB;1SBL176063R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10K-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523009387;;7,5 kW
 ABB CR-U230AC3 – Steckbares Interface-Relais CR-U, 3We, A;ABB.1SVR405622R3000;ABB;1SVR405622R3000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-U230AC3;Relais, Schütze;;;;;;;;;;;4013614498619;;
 ABB VM750H – Mechanische Verriegelung, passend für AF;ABB.1SFN035700R1000;ABB;1SFN035700R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;VM750H;Relais, Schütze;;;;;;;;;;;7320500222102;;
 ABB MC1A310AT1 – Kleinschütz, 4 kW, 3S, Hiko: 1S, 24 V 50;ABB.1SAL102617R9901;ABB;1SAL102617R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A310AT1;Relais, Schütze;24 V;;;;45;48;68;;;;4013614541315;;4 kW
@@ -1370,7 +1370,7 @@ ABB OTDC100U11 – DC-Lasttrennschalter 2-polig 100 A, ohne;ABB.1SCA123957R1001;
 ABB BEA16-4KF – Direkt-Verbinder, für MS132K und AF09..K;ABB.1SBN081325T1000;ABB;1SBN081325T1000;;;1;stk;Schaltgerät / Relais / Schütz;;;BEA16-4KF;Relais, Schütze;;;;;;;;;;;3471523019034;;
 ABB CE-XR2/3-185-3P – XR2/3 Kontaktverlängerung für 185mm 3-po;ABB.NHP 100886R0001;ABB;NHP 100886R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;CE-XR2/3-185-3P;Relais, Schütze;;;;;;;;;;;7025840006039;;
 ABB OTR25T3M – Sicherheitsschalter im Edelstahlgehäuse;ABB.1SCA022613R3910;ABB;1SCA022613R3910;;;1;stk;Schaltgerät / Relais / Schütz;;;OTR25T3M;Relais, Schütze;;;;;;;;;;;6417019199832;;
-ABB AF16ZB-30-01-21 – Schütz, 7,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL176061R2101;ABB;1SBL176061R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01-21;Relais, Schütze;60 V;;;;;;;;;;3471523124011;;7,5 kW
+ABB AF16ZB-30-01-21 – Schütz, 7,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL176061R2101;ABB;1SBL176061R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523124011;;7,5 kW
 ABB OTV800EK – Direktgriff schwarz 125 mm inklusiv Well;ABB.1SCA022804R6340;ABB;1SCA022804R6340;;;1;stk;Schaltgerät / Relais / Schütz;;;OTV800EK;Relais, Schütze;;;;;;;;;;;6417019286754;;
 ABB OTDC16F4 – DC-Lasttrennschalter 4-polig 16A mit sch;ABB.1SCA121461R1001;ABB;1SCA121461R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTDC16F4;Relais, Schütze;;16A;;;;;;;;;6417019526164;;
 ABB AF09ZB-22-00-22 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL136561R2200;ABB;1SBL136561R2200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-22-00-22;Relais, Schütze;130 V;;;;;;;;;;3471523124820;;
@@ -1400,7 +1400,7 @@ ABB ZL265 – Hauptkontaktsatz, 3-polig, für AF265 Sch;ABB.1SFN165403R1000;ABB;
 ABB GF1325-20-22-53 – Schütz, 2-polig, 100-250 V 50/60 Hz / DC;ABB.1SFL647731R5322;ABB;1SFL647731R5322;;;1;stk;Schaltgerät / Relais / Schütz;;;GF1325-20-22-53;Relais, Schütze;250 V;;;;;;;;;;7320500541135;;
 ABB CR-M220DC4LG – Steckbares Interface-Relais 4We, A1-A2=2;ABB.1SVR405618R9100;ABB;1SVR405618R9100;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M220DC4LG;Relais, Schütze;;;;;21.2;35.6;27.5;;;;4013614498114;;
 ABB AF1650T-30-11 230-24 – Schütz FRT 560 kW, 230-240 V 50/60 Hz, o;ABB.1SFL677001R9104;ABB;1SFL677001R9104;;;1;stk;Schaltgerät / Relais / Schütz;;;AF1650T-30-11 230-24;Relais, Schütze;240 V;;;;;;;;;;7320500480366;;560 kW
-ABB AF09ZB-30-10K-22 – Schütz, 4 kW, 48-130 V 50/60 Hz / DC, Pu;ABB.1SBL136063R2210;ABB;1SBL136063R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10K-22;Relais, Schütze;130 V;;;;;;;;;;3471523008656;;4 kW
+ABB AF09ZB-30-10K-22 – Schütz, 4 kW, 48-130 V 50/60 Hz / DC, Pu;ABB.1SBL136063R2210;ABB;1SBL136063R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10K-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523008656;;4 kW
 ABB AF146-30-22-14 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL467001R1422;ABB;1SFL467001R1422;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-22-14;Relais, Schütze;500 V;;;;90;150;126;;;;7320500478356;;75 kW
 ABB M4M 2X MODBUS PQ2+RT – Netzanalysegerät für Hutschiene PQ2+RTS;ABB.2CSG239115R4051;ABB;2CSG239115R4051;;;1;stk;Schaltgerät / Relais / Schütz;;;M4M 2X MODBUS PQ2+RT;Relais, Schütze;;;;;;;;;;;8012542391159;;
 ABB RC5-1/50 – Löschglied, 24-50 V 50/60 Hz, RC-Typ, fü;ABB.1SBN050100R1000;ABB;1SBN050100R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;RC5-1/50;Relais, Schütze;50 V;;;;;;;;;;3471522121240;;
@@ -1476,7 +1476,7 @@ ABB OTL25T3M – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA022612R9990;A
 ABB OTL36T3M – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA022613R0060;ABB;1SCA022613R0060;;;1;stk;Schaltgerät / Relais / Schütz;;;OTL36T3M;Relais, Schütze;;;;;;;;;;;6417019199443;;
 ABB OTL75T3U – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA022718R4520;ABB;1SCA022718R4520;;;1;stk;Schaltgerät / Relais / Schütz;;;OTL75T3U;Relais, Schütze;;;;;;;;;;;6417019230351;;
 ABB OT125GAUC3TZ – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA148440R1001;ABB;1SCA148440R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT125GAUC3TZ;Relais, Schütze;;;;;;;;;;;6417019779164;;
-ABB AF12ZB-30-10K-22 – Schütz, 5,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL156063R2210;ABB;1SBL156063R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10K-22;Relais, Schütze;130 V;;;;;;;;;;3471523008953;;5,5 kW
+ABB AF12ZB-30-10K-22 – Schütz, 5,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL156063R2210;ABB;1SBL156063R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10K-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523008953;;5,5 kW
 ABB M4M 30 ROGOWSKI – Netzanalysegerät Umfassende Energiemanag;ABB.2CSG202461R4051;ABB;2CSG202461R4051;;;1;stk;Schaltgerät / Relais / Schütz;;;M4M 30 ROGOWSKI;Relais, Schütze;;;;;;;;;;;8012542024613;;
 ABB E260-16-20 – Elektronischer Stromstoßschalter 16 A, 2;ABB.2CCG000972R0001;ABB;2CCG000972R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E260-16-20;Relais, Schütze;;16 A;;;;;;;;;7612271514716;;
 ABB KIT F XT2 3pcs – Vorderseitige Anschlüsse 3 Stück Zubehör;ABB.1SDA066853R1;ABB;1SDA066853R1;;;1;stk;Schaltgerät / Relais / Schütz;;;KIT F XT2 3pcs;Relais, Schütze;;;;;;;;;;;8015644005962;;
@@ -1559,47 +1559,47 @@ ABB AF140B-40-22-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SFL447263
 ABB AF140-40-22B-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SFL447102R1122;ABB;1SFL447102R1122;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140-40-22B-11;Relais, Schütze;60 V;;;;120;150;128;;;;7320500505250;;
 ABB BC6-21-10-P-01 – Kleinschütz, 4 kW, 24 V DC;ABB.GJL1213109R0101;ABB;GJL1213109R0101;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-21-10-P-01;Relais, Schütze;24 V DC;;;;47.5;45.2;47.7;;;;4013614291036;;4 kW
 ABB BC-XLP1/3 – XLP1 Brückenklemme Kabelquerschnitt 16-9;ABB.1SEP407733R0002;ABB;1SEP407733R0002;;;1;stk;Schaltgerät / Relais / Schütz;;;BC-XLP1/3;Relais, Schütze;;;;;;;;;;;7025840054597;;
-ABB AF40B-22-00-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL347561R1200;ABB;1SBL347561R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-22-00-12;Relais, Schütze;130 V;;;;;;;;;;3471523024939;;
+ABB AF40B-22-00-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL347561R1200;ABB;1SBL347561R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-22-00-12;Relais, Schütze;130 V;;;;70;125.5;113;;;;3471523024939;;
 ABB AF140B-30-22-12 – Schütz, 75 kW, 48-130 V 50/60 Hz / DC, S;ABB.1SFL447063R1222;ABB;1SFL447063R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140B-30-22-12;Relais, Schütze;130 V;;;;;;;;;;7320500511411;;75 kW
 ABB BBA-XLP1-D60H85-B – Adapter unten, 3P, 5 oder 10 mm Abgang u;ABB.1SEP201456R0001;ABB;1SEP201456R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;BBA-XLP1-D60H85-B;Relais, Schütze;;;;;;;;;;;7025840016519;;
 ABB AF140B-40-22-13 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SFL447263R1322;ABB;1SFL447263R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140B-40-22-13;Relais, Schütze;250 V;;;;;;;;;;7320500511367;;
-ABB AF40B-30-00-12 – Schütz, 18,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL347061R1200;ABB;1SBL347061R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-00-12;Relais, Schütze;130 V;;;;;;;;;;3471523024786;;18,5 kW
+ABB AF40B-30-00-12 – Schütz, 18,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL347061R1200;ABB;1SBL347061R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-00-12;Relais, Schütze;130 V;;;;55;125.5;111;;;;3471523024786;;18,5 kW
 ABB AF140B-30-22-13 – Schütz, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL447063R1322;ABB;1SFL447063R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140B-30-22-13;Relais, Schütze;250 V;;;;;;;;;;7320500511404;;75 kW
 ABB AF140B-40-22-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SFL447263R1222;ABB;1SFL447263R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140B-40-22-12;Relais, Schütze;130 V;;;;;;;;;;7320500511374;;
-ABB AF40B-30-00-13 – Schütz, 18,5 kW, 100-250 V 50/60 Hz / DC;ABB.1SBL347061R1300;ABB;1SBL347061R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-00-13;Relais, Schütze;250 V;;;;;;;;;;3471523024809;;18,5 kW
-ABB AF40B-40-00-13 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SBL347261R1300;ABB;1SBL347261R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-40-00-13;Relais, Schütze;250 V;;;;;;;;;;3471523024861;;
+ABB AF40B-30-00-13 – Schütz, 18,5 kW, 100-250 V 50/60 Hz / DC;ABB.1SBL347061R1300;ABB;1SBL347061R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-00-13;Relais, Schütze;250 V;;;;55;125.5;111;;;;3471523024809;;18,5 kW
+ABB AF40B-40-00-13 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SBL347261R1300;ABB;1SBL347261R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-40-00-13;Relais, Schütze;250 V;;;;70;125.5;113;;;;3471523024861;;
 ABB CAL5-11 – Hilfskontaktblock, 2-polig, 1S+1Ö, seitl;ABB.1SBN010020W1011;ABB;1SBN010020W1011;;;1;stk;Schaltgerät / Relais / Schütz;;;CAL5-11;Relais, Schütze;;;;;;;;;;;3471522121561;;
-ABB AF40B-22-00-13 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SBL347561R1300;ABB;1SBL347561R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-22-00-13;Relais, Schütze;250 V;;;;;;;;;;3471523024946;;
+ABB AF40B-22-00-13 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SBL347561R1300;ABB;1SBL347561R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-22-00-13;Relais, Schütze;250 V;;;;70;125.5;113;;;;3471523024946;;
 ABB BC6-22-00-07 – Kleinschütz, 4-polig, 12 V DC;ABB.GJL1213501R0007;ABB;GJL1213501R0007;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-22-00-07;Relais, Schütze;12 V DC;;;;52,5;57,5;46,7;;;;4013614370182;;
 ABB AF146-30-00B-12 – Schütz, 75 kW, 48-130 V 50/60 Hz / DC, S;ABB.1SFL467002R1200;ABB;1SFL467002R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-00B-12;Relais, Schütze;130 V;;;;90;150;126;;;;7320500478370;;75 kW
 ABB BBA-XLP00-D60H60-A – XLP00-A60/60 Adapter für 60 mm busbar di;ABB.1SEP101910R0001;ABB;1SEP101910R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;BBA-XLP00-D60H60-A;Relais, Schütze;;;;;;;;;;;7025840014522;;
 ABB AF146-30-00-12 – Schütz, 75 kW, 48-130 V 50/60 Hz / DC, K;ABB.1SFL467001R1200;ABB;1SFL467001R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-00-12;Relais, Schütze;130 V;;;;90;150;126;;;;7320500481943;;75 kW
 ABB AF140B-30-22-14 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL447063R1422;ABB;1SFL447063R1422;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140B-30-22-14;Relais, Schütze;500 V;;;;;;;;;;7320500511398;;75 kW
 ABB AF146-30-00B-33 – Schütz, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL467002R3300;ABB;1SFL467002R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-00B-33;Relais, Schütze;250 V;;;;90;150;126;;;;7320500481004;;75 kW
-ABB AF40B-22-00-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SBL347561R1400;ABB;1SBL347561R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-22-00-14;Relais, Schütze;500 V;;;;;;;;;;3471523024953;;
-ABB AF40B-40-00-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL347261R1100;ABB;1SBL347261R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-40-00-11;Relais, Schütze;60 V;;;;;;;;;;3471523024847;;
-ABB AF40B-40-00-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SBL347261R1400;ABB;1SBL347261R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-40-00-14;Relais, Schütze;500 V;;;;;;;;;;3471523024878;;
+ABB AF40B-22-00-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SBL347561R1400;ABB;1SBL347561R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-22-00-14;Relais, Schütze;500 V;;;;70;125.5;113;;;;3471523024953;;
+ABB AF40B-40-00-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL347261R1100;ABB;1SBL347261R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-40-00-11;Relais, Schütze;60 V;;;;70;125.5;113;;;;3471523024847;;
+ABB AF40B-40-00-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SBL347261R1400;ABB;1SBL347261R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-40-00-14;Relais, Schütze;500 V;;;;70;125.5;113;;;;3471523024878;;
 ABB AF146-30-00B-14 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL467002R1400;ABB;1SFL467002R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-00B-14;Relais, Schütze;500 V;;;;90;150;126;;;;7320500478394;;75 kW
 ABB EPD24-TB-101-0.5A – Schutzgerät 1Kanal, 0,5A, 1S;ABB.2CDE601101R2905;ABB;2CDE601101R2905;;;1;stk;Schaltgerät / Relais / Schütz;;;EPD24-TB-101-0.5A;Relais, Schütze;;0,5A;;;;;;;;;4016779829960;;
-ABB AF40B-30-11-13 – Schütz, 18,5 kW, 100-250 V 50/60 Hz / DC;ABB.1SBL347061R1311;ABB;1SBL347061R1311;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-11-13;Relais, Schütze;250 V;;;;;;;;;;3471523024816;;18,5 kW
+ABB AF40B-30-11-13 – Schütz, 18,5 kW, 100-250 V 50/60 Hz / DC;ABB.1SBL347061R1311;ABB;1SBL347061R1311;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-11-13;Relais, Schütze;250 V;;;;67;125.5;111;;;;3471523024816;;18,5 kW
 ABB AF146-30-00B-34 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL467002R3400;ABB;1SFL467002R3400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-00B-34;Relais, Schütze;500 V;;;;90;150;126;;;;7320500480885;;75 kW
-ABB AF40B-22-00-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL347561R1100;ABB;1SBL347561R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-22-00-11;Relais, Schütze;60 V;;;;;;;;;;3471523024922;;
+ABB AF40B-22-00-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL347561R1100;ABB;1SBL347561R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-22-00-11;Relais, Schütze;60 V;;;;70;125.5;113;;;;3471523024922;;
 ABB AF146-30-00B-11 – Schütz, 75 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SFL467002R1100;ABB;1SFL467002R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-00B-11;Relais, Schütze;60 V;;;;90;150;126;;;;7320500478363;;75 kW
 ABB BBA-XLP1-D60H85-A – XLP1-A60/85 Adapter oben Abgang oben;ABB.1SEP201451R0001;ABB;1SEP201451R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;BBA-XLP1-D60H85-A;Relais, Schütze;;;;;;;;;;;7025840016502;;
-ABB AF40B-30-00-11 – Schütz, 18,5 kW, 24-60 V 50/60Hz / 20-60;ABB.1SBL347061R1100;ABB;1SBL347061R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-00-11;Relais, Schütze;60 V;;;;;;;;;;3471523024762;;18,5 kW
+ABB AF40B-30-00-11 – Schütz, 18,5 kW, 24-60 V 50/60Hz / 20-60;ABB.1SBL347061R1100;ABB;1SBL347061R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-00-11;Relais, Schütze;60 V;;;;55;125.5;111;;;;3471523024762;;18,5 kW
 ABB AF146-30-00-33 – Schütz, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL467001R3300;ABB;1SFL467001R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-00-33;Relais, Schütze;250 V;;;;90;150;126;;;;7320500481042;;75 kW
 ABB AF146-30-00-14 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL467001R1400;ABB;1SFL467001R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-00-14;Relais, Schütze;500 V;;;;90;150;126;;;;7320500481950;;75 kW
 ABB BC6-22-00-16 – Kleinschütz, 4-polig, 48 V DC;ABB.GJL1213501R1006;ABB;GJL1213501R1006;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-22-00-16;Relais, Schütze;48 V DC;;;;52,5;57,5;46,7;;;;4013614053658;;
-ABB AF40B-30-11-11 – Schütz, 18,5 kW, 24-60 V 50/60 Hz / 20-6;ABB.1SBL347061R1111;ABB;1SBL347061R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-11-11;Relais, Schütze;60 V;;;;;;;;;;3471523024779;;18,5 kW
+ABB AF40B-30-11-11 – Schütz, 18,5 kW, 24-60 V 50/60 Hz / 20-6;ABB.1SBL347061R1111;ABB;1SBL347061R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-11-11;Relais, Schütze;60 V;;;;67;125.5;111;;;;3471523024779;;18,5 kW
 ABB T16-0.23 – Thermisches Überlastrelais, 0.17-0.23 A,;ABB.1SAZ711201R1009;ABB;1SAZ711201R1009;;;1;stk;Schaltgerät / Relais / Schütz;;;T16-0.23;Relais, Schütze;;0.23 A;;;;;;;;;4013614397837;;
-ABB AF40B-30-11-14 – Schütz, 18,5 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL347061R1411;ABB;1SBL347061R1411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-11-14;Relais, Schütze;500 V;;;;;;;;;;3471523024830;;18,5 kW
-ABB AF40B-30-00-14 – Schütz, 18,5 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL347061R1400;ABB;1SBL347061R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-00-14;Relais, Schütze;500 V;;;;;;;;;;3471523024823;;18,5 kW
+ABB AF40B-30-11-14 – Schütz, 18,5 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL347061R1411;ABB;1SBL347061R1411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-11-14;Relais, Schütze;500 V;;;;67;125.5;111;;;;3471523024830;;18,5 kW
+ABB AF40B-30-00-14 – Schütz, 18,5 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL347061R1400;ABB;1SBL347061R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-00-14;Relais, Schütze;500 V;;;;55;125.5;111;;;;3471523024823;;18,5 kW
 ABB T16-0.17 – Thermisches Überlastrelais, 0.13-0.17 A,;ABB.1SAZ711201R1008;ABB;1SAZ711201R1008;;;1;stk;Schaltgerät / Relais / Schütz;;;T16-0.17;Relais, Schütze;;0.17 A;;;;;;;;;4013614404658;;
 ABB BC6-21-10-P-04 – Kleinschütz, 4 kW, 110-125 V DC;ABB.GJL1213109R0104;ABB;GJL1213109R0104;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-21-10-P-04;Relais, Schütze;125 V DC;;;;47.5;45.2;47.7;;;;4013614291180;;4 kW
 ABB AF146-30-00-34 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL467001R3400;ABB;1SFL467001R3400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-00-34;Relais, Schütze;500 V;;;;90;150;126;;;;7320500481059;;75 kW
 ABB AF146-30-00B-13 – Schütz, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL467002R1300;ABB;1SFL467002R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-00B-13;Relais, Schütze;250 V;;;;90;150;126;;;;7320500478387;;75 kW
 ABB BC6-22-00-05 – Kleinschütz, 4-polig, 220-240 V DC;ABB.GJL1213501R0005;ABB;GJL1213501R0005;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-22-00-05;Relais, Schütze;240 V DC;;;;52,5;57,5;46,7;;;;4013614053641;;
-ABB AF40B-40-00-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL347261R1200;ABB;1SBL347261R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-40-00-12;Relais, Schütze;130 V;;;;;;;;;;3471523024854;;
+ABB AF40B-40-00-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL347261R1200;ABB;1SBL347261R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-40-00-12;Relais, Schütze;130 V;;;;70;125.5;113;;;;3471523024854;;
 ABB E201/32G – Trennschalter 1P, 32 A, Schaltgriff grau;ABB.2CDE281001R1032;ABB;2CDE281001R1032;;;1;stk;Schaltgerät / Relais / Schütz;;;E201/32G;Relais, Schütze;;32 A;;;;;;;;;4016779645652;;
 ABB BC6-21-10-P-16 – Kleinschütz, 4 kW, 8V DC;ABB.GJL1213109R1106;ABB;GJL1213109R1106;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-21-10-P-16;Relais, Schütze;8V DC;;;;47.5;45.2;47.7;;;;4013614291258;;4 kW
 ABB BC6-21-10-P-05 – Kleinschütz, 4 kW, 220-240 V DC;ABB.GJL1213109R0105;ABB;GJL1213109R0105;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-21-10-P-05;Relais, Schütze;240 V DC;;;;47.5;45.2;47.7;;;;4013614291241;;4 kW
@@ -1611,7 +1611,7 @@ ABB AF146-30-11-34 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL467001R3
 ABB AF146-30-11-11 – Schütz, 75 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SFL467001R1111;ABB;1SFL467001R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-11-11;Relais, Schütze;60 V;;;;90;150;126;;;;7320500482056;;75 kW
 ABB CB5-01 – Impulskontaktblock, 1-polig, 1Ö, für AF0;ABB.1SBN010013R1001;ABB;1SBN010013R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;CB5-01;Relais, Schütze;;;;;;;;;;;3471522121059;;
 ABB BC6-22-00-P-2.4-51 – Kleinschütz, 4-polig, 17-32 V DC, 2,4 W;ABB.GJL1213509R5001;ABB;GJL1213509R5001;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-22-00-P-2.4-51;Relais, Schütze;32 V DC;;;;47.5;45.2;47.7;;;;4013614171529;;
-ABB AF40B-30-11-12 – Schütz, 18,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL347061R1211;ABB;1SBL347061R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-11-12;Relais, Schütze;130 V;;;;;;;;;;3471523024793;;18,5 kW
+ABB AF40B-30-11-12 – Schütz, 18,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL347061R1211;ABB;1SBL347061R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF40B-30-11-12;Relais, Schütze;130 V;;;;67;125.5;111;;;;3471523024793;;18,5 kW
 ABB BC6-30-01-1.4-85 – Kleinschütz, 4 kW, 60 V DC, 1,4W;ABB.GJL1213001R8015;ABB;GJL1213001R8015;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-30-01-1.4-85;Relais, Schütze;60 V DC;;;;52,5;57,5;46,7;;;;4013614141393;;4 kW
 ABB E201/125G – Trennschalter 1P, 125 A, Schaltgriff gra;ABB.2CDE281001R1125;ABB;2CDE281001R1125;;;1;stk;Schaltgerät / Relais / Schütz;;;E201/125G;Relais, Schütze;;125 A;;;;;;;;;4016779645775;;
 ABB AF146-30-11-14 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL467001R1411;ABB;1SFL467001R1411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-11-14;Relais, Schütze;500 V;;;;90;150;126;;;;7320500481967;;75 kW
@@ -1755,7 +1755,7 @@ ABB EK550-40-22 110V 50H – Schütz, 4-polig, 110 V 50 Hz;ABB.SK827043-AF;ABB;S
 ABB AF38-30-22-12 – Schütz, 18,5 kW, 48-130 V 50/60 Hz / DC;ABB.1SBL297001R1222;ABB;1SBL297001R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38-30-22-12;Relais, Schütze;130 V;;;;45;86;86;;;;3471523111721;;18,5 kW
 ABB AF12Z-30-22-20 – Schütz, 5,5 kW, 12-20 V DC, Low Power Co;ABB.1SBL156001R2022;ABB;1SBL156001R2022;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12Z-30-22-20;Relais, Schütze;20 V DC;;;;45;86;110.5;;;;3471523113701;;5,5 kW
 ABB AFS265-30-12-33 – SafetySchütz, 132 kW, 100-250 V 50/60 Hz;ABB.1SFL547082R3312;ABB;1SFL547082R3312;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS265-30-12-33;Relais, Schütze;250 V;;;;;;;;;;7320500540756;;132 kW
-ABB AF12ZB-30-01K-22 – Schütz, 5,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL156063R2201;ABB;1SBL156063R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01K-22;Relais, Schütze;130 V;;;;;;;;;;3471523008946;;5,5 kW
+ABB AF12ZB-30-01K-22 – Schütz, 5,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL156063R2201;ABB;1SBL156063R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01K-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523008946;;5,5 kW
 ABB EK550-40-22 220-230V – Schütz, 4-polig, 220-230 V 50 Hz;ABB.SK827043-AL;ABB;SK827043-AL;;;1;stk;Schaltgerät / Relais / Schütz;;;EK550-40-22 220-230V;Relais, Schütze;230 V;;;;;;;;;;7320500051337;;
 ABB EK550-40-21 48V DC – Schütz, 4-polig, 48 V DC;ABB.SK827041-DD;ABB;SK827041-DD;;;1;stk;Schaltgerät / Relais / Schütz;;;EK550-40-21 48V DC;Relais, Schütze;48 V DC;;;;;;;;;;7320500002223;;
 ABB AFS26Z-30-22-30 – SafetySchütz, 11 kW, 24 V DC, 3-polig, 2;ABB.1SBL236082R3022;ABB;1SBL236082R3022;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS26Z-30-22-30;Relais, Schütze;24 V DC;;;;45;86;139.5;;;;3471523158498;;11 kW
@@ -1768,7 +1768,7 @@ ABB AF38-30-11-14 – Schütz, 18,5 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL297001R1
 ABB AF38B-30-00K-14 – Schütz, 18,5 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL297063R1400;ABB;1SBL297063R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38B-30-00K-14;Relais, Schütze;500 V;;;;;;;;;;3471523010543;;18,5 kW
 ABB CA4-13MK – Hilfskontaktblock, 4-polig, 1S+3Ö, front;ABB.1SBN010146R1113;ABB;1SBN010146R1113;;;1;stk;Schaltgerät / Relais / Schütz;;;CA4-13MK;Relais, Schütze;;;;;;;;;;;3471523131323;;
 ABB CA4-40NK – Hilfskontaktblock, 4-polig, 4S, frontsei;ABB.1SBN010146R1240;ABB;1SBN010146R1240;;;1;stk;Schaltgerät / Relais / Schütz;;;CA4-40NK;Relais, Schütze;;;;;;;;;;;3471523131361;;
-ABB AF12ZB-30-01-23 – Schütz, 5,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL156061R2301;ABB;1SBL156061R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01-23;Relais, Schütze;250 V;;;;;;;;;;3471523123830;;5,5 kW
+ABB AF12ZB-30-01-23 – Schütz, 5,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL156061R2301;ABB;1SBL156061R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523123830;;5,5 kW
 ABB AF12Z-30-10K-23 – Schütz, 5,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL156005R2310;ABB;1SBL156005R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12Z-30-10K-23;Relais, Schütze;250 V;;;;45;92.3;77;;;;3471523155831;;5,5 kW
 ABB AF38-30-00K-14 – Schütz, 18,5 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL297005R1400;ABB;1SBL297005R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38-30-00K-14;Relais, Schütze;500 V;;;;45;86;86;;;;3471523155343;;18,5 kW
 ABB CA4-13NK – Hilfskontaktblock, 4-polig, 1S+3Ö, front;ABB.1SBN010146R1213;ABB;1SBN010146R1213;;;1;stk;Schaltgerät / Relais / Schütz;;;CA4-13NK;Relais, Schütze;;;;;;;;;;;3471523131378;;
@@ -1783,14 +1783,14 @@ ABB AFS370-30-12-11 – SafetySchütz, 200 kW, 24-60 V 50/60 Hz /;ABB.1SFL607082
 ABB AF38B-40-00-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SBL297261R1400;ABB;1SBL297261R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38B-40-00-14;Relais, Schütze;500 V;;;;;;;;;;3471523123045;;
 ABB AFS370-30-12-12 – SafetySchütz, 200 kW, 48-130 V 50/60 Hz;ABB.1SFL607082R1212;ABB;1SFL607082R1212;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS370-30-12-12;Relais, Schütze;130 V;;;;;;;;;;7320500541371;;200 kW
 ABB B7-40-00-02 – Kleinschütz, 4-polig, 42 V 40-450 Hz;ABB.GJL1311201R0002;ABB;GJL1311201R0002;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-40-00-02;Relais, Schütze;42 V;;;;52,5;57,5;46,7;;;;4013614190827;;
-ABB AF12ZB-30-01K-23 – Schütz, 5,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL156063R2301;ABB;1SBL156063R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01K-23;Relais, Schütze;250 V;;;;;;;;;;3471523008977;;5,5 kW
+ABB AF12ZB-30-01K-23 – Schütz, 5,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL156063R2301;ABB;1SBL156063R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01K-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523008977;;5,5 kW
 ABB EK550-40-22 230-240V – Schütz, 4-polig, 220-230 V 50 Hz;ABB.SK827043-AM;ABB;SK827043-AM;;;1;stk;Schaltgerät / Relais / Schütz;;;EK550-40-22 230-240V;Relais, Schütze;230 V;;;;;;;;;;7320500041048;;
 ABB AFS305-30-12-34 – SafetySchütz, 160 kW, 250-500 V 50/60 Hz;ABB.1SFL587082R3412;ABB;1SFL587082R3412;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS305-30-12-34;Relais, Schütze;500 V;;;;;;;;;;7320500541395;;160 kW
 ABB B7-30-10-84 – Kleinschütz, 5,5 kW, 110-127 V 40-450 Hz;ABB.GJL1311001R8104;ABB;GJL1311001R8104;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-30-10-84;Relais, Schütze;127 V;;;;52,5;57,5;46,7;;;;4013614189586;;5,5 kW
 ABB CA4-13N – Hilfskontaktblock, 4-polig, 1S+3Ö, front;ABB.1SBN010140R1213;ABB;1SBN010140R1213;;;1;stk;Schaltgerät / Relais / Schütz;;;CA4-13N;Relais, Schütze;;;;;;;;;;;3471523130272;;
 ABB AFS305-30-12-14 – SafetySchütz, 160 kW, 250-500 V 50/60 Hz;ABB.1SFL587082R1412;ABB;1SFL587082R1412;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS305-30-12-14;Relais, Schütze;500 V;;;;;;;;;;7320500541418;;160 kW
 ABB AFS305-30-12-13 – SafetySchütz, 160 kW, 100-250 V 50/60 Hz;ABB.1SFL587082R1312;ABB;1SFL587082R1312;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS305-30-12-13;Relais, Schütze;250 V;;;;;;;;;;7320500541425;;160 kW
-ABB AF12ZB-30-01K-21 – Schütz, 5,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL156063R2101;ABB;1SBL156063R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01K-21;Relais, Schütze;60 V;;;;;;;;;;3471523008915;;5,5 kW
+ABB AF12ZB-30-01K-21 – Schütz, 5,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL156063R2101;ABB;1SBL156063R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01K-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523008915;;5,5 kW
 ABB AFS30Z-30-22-30 – SafetySchütz, 15 kW, 24 V DC, 3-polig, 2;ABB.1SBL276082R3022;ABB;1SBL276082R3022;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS30Z-30-22-30;Relais, Schütze;24 V DC;;;;45;86;139.5;;;;3471523158597;;15 kW
 ABB B7-30-10-P-84 – Kleinschütz, 5,5 kW, 110-127 V 40-450 Hz;ABB.GJL1311009R8104;ABB;GJL1311009R8104;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-30-10-P-84;Relais, Schütze;127 V;;;;47.5;45.2;47.7;;;;4013614189685;;5,5 kW
 ABB AF38B-22-00-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SBL297561R1400;ABB;1SBL297561R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38B-22-00-14;Relais, Schütze;500 V;;;;;;;;;;3471523123441;;
@@ -1802,10 +1802,10 @@ ABB CA5-10 – Hilfskontakt, 1-polig, 1S, frontseitige;ABB.1SBN010010W1010;ABB;1
 ABB AF12Z-30-22-23 – Schütz, 5,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL156001R2322;ABB;1SBL156001R2322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12Z-30-22-23;Relais, Schütze;250 V;;;;45;86;110.5;;;;3471523113732;;5,5 kW
 ABB B7-40-00-P-01 – Kleinschütz, 4-polig, 24 V 40-450 Hz;ABB.GJL1311209R0001;ABB;GJL1311209R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-40-00-P-01;Relais, Schütze;24 V;;;;47.5;45.2;47.7;;;;4013614326714;;
 ABB B7-30-10-P-02 – Kleinschütz, 5,5 kW, 42 V 40-450 Hz;ABB.GJL1311009R0102;ABB;GJL1311009R0102;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-30-10-P-02;Relais, Schütze;42 V;;;;47.5;45.2;47.7;;;;4013614190902;;5,5 kW
-ABB AF12ZB-30-01-21 – Schütz, 5,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL156061R2101;ABB;1SBL156061R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01-21;Relais, Schütze;60 V;;;;;;;;;;3471523123816;;5,5 kW
-ABB AF12ZB-30-01-22 – Schütz, 5,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL156061R2201;ABB;1SBL156061R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01-22;Relais, Schütze;130 V;;;;;;;;;;3471523123823;;5,5 kW
+ABB AF12ZB-30-01-21 – Schütz, 5,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL156061R2101;ABB;1SBL156061R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523123816;;5,5 kW
+ABB AF12ZB-30-01-22 – Schütz, 5,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL156061R2201;ABB;1SBL156061R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-01-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523123823;;5,5 kW
 ABB AFS40-30-22-13 – SafetySchütz, 18,5 kW, 100-250 V 50/60 H;ABB.1SBL347082R1322;ABB;1SBL347082R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS40-30-22-13;Relais, Schütze;250 V;;;;;;;;;;3471523157637;;18,5 kW
-ABB AF12ZB-30-10K-21 – Schütz, 5,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL156063R2110;ABB;1SBL156063R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10K-21;Relais, Schütze;60 V;;;;;;;;;;3471523008922;;5,5 kW
+ABB AF12ZB-30-10K-21 – Schütz, 5,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL156063R2110;ABB;1SBL156063R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10K-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523008922;;5,5 kW
 ABB CA4-31N – Hilfskontaktblock, 4-polig, 3S+1Ö, front;ABB.1SBN010140R1231;ABB;1SBN010140R1231;;;1;stk;Schaltgerät / Relais / Schütz;;;CA4-31N;Relais, Schütze;;;;;;;;;;;3471523130258;;
 ABB AFS305-30-12-33 – SafetySchütz, 160 kW, 100-250 V 50/60 Hz;ABB.1SFL587082R3312;ABB;1SFL587082R3312;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS305-30-12-33;Relais, Schütze;250 V;;;;;;;;;;7320500541401;;160 kW
 ABB AF38-40-00-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC;ABB.1SBL297201R1200;ABB;1SBL297201R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38-40-00-12;Relais, Schütze;130 V;;;;45;86;86;;;;3471523115323;;
@@ -1820,7 +1820,7 @@ ABB B7-40-00-F-85 – Kleinschütz, 4-polig, 380-415 V 40-450 H;ABB.GJL1311203R8
 ABB AF140-30-00-12 – Schütz, 75 kW, 48-130 V 50/60 Hz / DC, K;ABB.1SFL447001R1200;ABB;1SFL447001R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140-30-00-12;Relais, Schütze;130 V;;;;90;150;126;;;;7320500477038;;75 kW
 ABB AFS370-30-12-34 – SafetySchütz, 200 kW, 250-500 V 50/60 Hz;ABB.1SFL607082R3412;ABB;1SFL607082R3412;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS370-30-12-34;Relais, Schütze;500 V;;;;;;;;;;7320500541340;;200 kW
 ABB AFS400-30-12-69 – SafetySchütz, 200 kW, 48-130 V 50/60 Hz;ABB.1SFL577081R6912;ABB;1SFL577081R6912;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS400-30-12-69;Relais, Schütze;130 V;;;;;;;;;;7320500540923;;200 kW
-ABB AF12ZB-30-10K-23 – Schütz, 5,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL156063R2310;ABB;1SBL156063R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10K-23;Relais, Schütze;250 V;;;;;;;;;;3471523008984;;5,5 kW
+ABB AF12ZB-30-10K-23 – Schütz, 5,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL156063R2310;ABB;1SBL156063R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10K-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523008984;;5,5 kW
 ABB CA5-22E-AU – Hilfskontaktblock, 4-polig, 2S+2Ö, Goldk;ABB.1SBN010043R1022;ABB;1SBN010043R1022;;;1;stk;Schaltgerät / Relais / Schütz;;;CA5-22E-AU;Relais, Schütze;;;;;;;;;;;3471522199539;;
 ABB AFS580-30-12-69 – SafetySchütz, 315 kW, 48-130 V 50/60 Hz;ABB.1SFL617081R6912;ABB;1SFL617081R6912;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS580-30-12-69;Relais, Schütze;130 V;;;;;;;;;;7320500540848;;315 kW
 ABB AF38Z-22-00-23 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SBL296501R2300;ABB;1SBL296501R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38Z-22-00-23;Relais, Schütze;250 V;;;;45;86;101;;;;3471523116931;;
@@ -1828,7 +1828,7 @@ ABB AFS580-30-12-70 – SafetySchütz, 315 kW, 100-250 V 50/60 Hz;ABB.1SFL617081
 ABB AF140-30-00B-12 – Schütz, 75 kW, 48-130 V 50/60 Hz / DC, S;ABB.1SFL447002R1200;ABB;1SFL447002R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140-30-00B-12;Relais, Schütze;130 V;;;;90;150;126;;;;7320500481363;;75 kW
 ABB CA5-01 – Hilfskontakt, 1-polig, 1Ö, frontseitige;ABB.1SBN010010W1001;ABB;1SBN010010W1001;;;1;stk;Schaltgerät / Relais / Schütz;;;CA5-01;Relais, Schütze;;;;;;;;;;;3471522121554;;
 ABB AFS52-30-22-11 – SafetySchütz, 22 kW, 24-60 V 50/60 Hz, 2;ABB.1SBL367082R1122;ABB;1SBL367082R1122;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS52-30-22-11;Relais, Schütze;60 V;;;;;;;;;;3471523157712;;22 kW
-ABB AF12ZB-30-10-23 – Schütz, 5,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL156061R2310;ABB;1SBL156061R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10-23;Relais, Schütze;250 V;;;;;;;;;;3471523123731;;5,5 kW
+ABB AF12ZB-30-10-23 – Schütz, 5,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL156061R2310;ABB;1SBL156061R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF12ZB-30-10-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523123731;;5,5 kW
 ABB CA5-22M-AU – Hilfskontaktblock, 4-polig, 2S+2Ö, Goldk;ABB.1SBN010043R1122;ABB;1SBN010043R1122;;;1;stk;Schaltgerät / Relais / Schütz;;;CA5-22M-AU;Relais, Schütze;;;;;;;;;;;3471522199300;;
 ABB B7D-40-00-05 – Kleinschütz, 5,5 kW, 4-polig, 220-240 V;ABB.GJL1317201R0005;ABB;GJL1317201R0005;;;1;stk;Schaltgerät / Relais / Schütz;;;B7D-40-00-05;Relais, Schütze;240 V;;;;;;;;;;4013614262883;;5,5 kW
 ABB B7-40-00-84 – Kleinschütz, 4-polig, 110-127 V 40-450 H;ABB.GJL1311201R8004;ABB;GJL1311201R8004;;;1;stk;Schaltgerät / Relais / Schütz;;;B7-40-00-84;Relais, Schütze;127 V;;;;52,5;57,5;46,7;;;;4013614188275;;
@@ -1870,7 +1870,7 @@ ABB AF140-30-11B-33 – Schütz, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL447002R
 ABB AFS750-30-12-70 – SafetySchütz, 400 kW, 100-250 V 50/60 Hz;ABB.1SFL637081R7012;ABB;1SFL637081R7012;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS750-30-12-70;Relais, Schütze;250 V;;;;;;;;;;7320500540794;;400 kW
 ABB AF38ZB-22-00-21 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL296561R2100;ABB;1SBL296561R2100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF38ZB-22-00-21;Relais, Schütze;60 V;;;;45;86;101;;;;3471523125117;;
 ABB AF140-30-00-34 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL447001R3400;ABB;1SFL447001R3400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140-30-00-34;Relais, Schütze;500 V;;;;90;150;126;;;;7320500480953;;75 kW
-ABB AF16ZB-30-01-22 – Schütz, 7,5 kW, 48-130V 50/60 Hz / DC, m;ABB.1SBL176061R2201;ABB;1SBL176061R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01-22;Relais, Schütze;130V;;;;;;;;;;3471523124028;;7,5 kW
+ABB AF16ZB-30-01-22 – Schütz, 7,5 kW, 48-130V 50/60 Hz / DC, m;ABB.1SBL176061R2201;ABB;1SBL176061R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01-22;Relais, Schütze;130V;;;;45;86;77;;;;3471523124028;;7,5 kW
 ABB UAFC40-30-11-85 – Kondensatorschütz, 40 kvar, 380-400 V 50;ABB.1SBL361022R8511;ABB;1SBL361022R8511;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-11-85;Relais, Schütze;400 V;;;;55;119,5;111;;;;3471525001242;;
 ABB AF140-30-11-12 – Schütz, 75 kW, 48-130 V 50/60 Hz / DC, H;ABB.1SFL447001R1211;ABB;1SFL447001R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140-30-11-12;Relais, Schütze;130 V;;;;90;150;126;;;;7320500476932;;75 kW
 ABB AF140-30-11-34 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL447001R3411;ABB;1SFL447001R3411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140-30-11-34;Relais, Schütze;500 V;;;;90;150;126;;;;7320500480946;;75 kW
@@ -1895,7 +1895,7 @@ ABB AF80B-40-00-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SBL397261R
 ABB AF09Z-22-00-30 – Schütz, 4-polig, 24 V DC, 2S+2Ö, Low Pow;ABB.1SBL136501R3000;ABB;1SBL136501R3000;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09Z-22-00-30;Relais, Schütze;24 V DC;;;;45;86;77;;;;3471523116696;;
 ABB UAFC40-30-00RA-85 – Kondensatorschütz, 40 kvar, 380-400 V 50;ABB.1SBL361024R8500;ABB;1SBL361024R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-00RA-85;Relais, Schütze;400 V;;;;55;197,7;144,5;;;;3471525001334;;
 ABB VB7-40-00-80 – Wendeschütz, 220-240 V 40-450 Hz;ABB.GJL1311901R8000;ABB;GJL1311901R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-40-00-80;Relais, Schütze;240 V;;;;96.2;57.5;46.7;;;;4013614440717;;
-ABB AF16ZB-30-01K-21 – Schütz, 7,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL176063R2101;ABB;1SBL176063R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01K-21;Relais, Schütze;60 V;;;;;;;;;;3471523009349;;7,5 kW
+ABB AF16ZB-30-01K-21 – Schütz, 7,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL176063R2101;ABB;1SBL176063R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01K-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523009349;;7,5 kW
 ABB BC7-40-00-05 – Kleinschütz, 4-polig, 220-240 V DC;ABB.GJL1313201R0005;ABB;GJL1313201R0005;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-40-00-05;Relais, Schütze;240 V DC;;;;52,5;57,5;46,7;;;;4013614326721;;
 ABB UAFC40-30-11-75 – Kondensatorschütz, 40 kvar, 200 V 50 Hz;ABB.1SBL361022R7511;ABB;1SBL361022R7511;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-11-75;Relais, Schütze;200 V;;;;55;119,5;111;;;;3471525001167;;
 ABB UAFC40-30-11-86 – Kondensatorschütz, 40 kvar, 400-415 V 50;ABB.1SBL361022R8611;ABB;1SBL361022R8611;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-11-86;Relais, Schütze;415 V;;;;55;119,5;111;;;;3471525001266;;
@@ -1905,7 +1905,7 @@ ABB ASKI SW Upgrade AVS- – Busdatenauswertung, Erw. für AVS-EVP für;ABB.1SDA
 ABB UAFC40-30-11-80 – Kondensatorschütz, 40 kvar, 220-230 V 50;ABB.1SBL361022R8011;ABB;1SBL361022R8011;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-11-80;Relais, Schütze;230 V;;;;55;119,5;111;;;;3471525001181;;
 ABB AF96B-30-00-13 – Schütz, 45 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL407061R1300;ABB;1SBL407061R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF96B-30-00-13;Relais, Schütze;250 V;;;;;;;;;;3471523025530;;45 kW
 ABB VB7A-30-01-02 – Wendeschütz, 42 V 40-450 Hz;ABB.GJL1311911R0012;ABB;GJL1311911R0012;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7A-30-01-02;Relais, Schütze;42 V;;;;96.2;57.5;46.7;;;;4013614191701;;
-ABB AF16ZB-30-10K-21 – Schütz, 7,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL176063R2110;ABB;1SBL176063R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10K-21;Relais, Schütze;60 V;;;;;;;;;;3471523009356;;7,5 kW
+ABB AF16ZB-30-10K-21 – Schütz, 7,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL176063R2110;ABB;1SBL176063R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10K-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523009356;;7,5 kW
 ABB UAFC40-30-00RA-86 – Kondensatorschütz, 40 kvar, 400-415 V 50;ABB.1SBL361024R8600;ABB;1SBL361024R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-00RA-86;Relais, Schütze;415 V;;;;55;197,7;144,5;;;;3471525001341;;
 ABB UAFC50-30-00RA-86 – Kondensatorschütz, 50 kvar, 400-415 V 50;ABB.1SBL381024R8600;ABB;1SBL381024R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC50-30-00RA-86;Relais, Schütze;415 V;;;;55;197,7;144,5;;;;3471525001556;;
 ABB UAFC50-30-00RA-88 – Kondensatorschütz, 50 kvar, 230-240 V 50;ABB.1SBL381024R8800;ABB;1SBL381024R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC50-30-00RA-88;Relais, Schütze;240 V;;;;55;197,7;144,5;;;;3471525001563;;
@@ -1916,7 +1916,7 @@ ABB VB7-40-00-84 – Wendeschütz, 110-127 V 40-450 Hz;ABB.GJL1311901R8004;ABB;G
 ABB ASKI Energy-Visual b – Energiemanagement-Software Energie-Visua;ABB.1SDA127069R1;ABB;1SDA127069R1;;;1;stk;Schaltgerät / Relais / Schütz;;;ASKI Energy-Visual b;Relais, Schütze;;;;;;;;;;;8056221285865;;
 ABB VB7A-30-10-01 – Wendeschütz, 24 V 40-450 Hz;ABB.GJL1311911R0101;ABB;GJL1311911R0101;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7A-30-10-01;Relais, Schütze;24 V;;;;96.2;57.5;46.7;;;;4013614157462;;
 ABB VB7-30-10-P-80 – Wendeschütz, 220-240 V 40-450 Hz;ABB.GJL1311909R8100;ABB;GJL1311909R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-30-10-P-80;Relais, Schütze;240 V;;;;96.2;57.5;46.7;;;;4013614191435;;
-ABB AF80B-30-11-14 – Schütz, 37 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL397061R1411;ABB;1SBL397061R1411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-11-14;Relais, Schütze;500 V;;;;;;;;;;3471523025400;;37 kW
+ABB AF80B-30-11-14 – Schütz, 37 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL397061R1411;ABB;1SBL397061R1411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-11-14;Relais, Schütze;500 V;;;;82;125.5;116;;;;3471523025400;;37 kW
 ABB VB7-40-00-01 – Wendeschütz, 24 V 40-450 Hz;ABB.GJL1311901R0001;ABB;GJL1311901R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-40-00-01;Relais, Schütze;24 V;;;;96.2;57.5;46.7;;;;4013614288814;;
 ABB AFS580-30-12-71 – SafetySchütz, 315 kW, 250-500 V 50/60 Hz;ABB.1SFL617081R7112;ABB;1SFL617081R7112;;;1;stk;Schaltgerät / Relais / Schütz;;;AFS580-30-12-71;Relais, Schütze;500 V;;;;;;;;;;7320500540824;;315 kW
 ABB BA4 – Beschriftungsschilder, Funktionsetikette;ABB.1SNA235156R2700;ABB;1SNA235156R2700;;;1;stk;Schaltgerät / Relais / Schütz;;;BA4;Relais, Schütze;;;;;;;;;;;3472592351568;;
@@ -1953,20 +1953,20 @@ ABB UAFC50-30-00RA-75 – Kondensatorschütz, 50 kvar, 200 V 50 Hz;ABB.1SBL38102
 ABB BC7-40-00-P2.4-51 – Kleinschütz, 4-polig, 17-32 V DC, 2.4W;ABB.GJL1313209R5001;ABB;GJL1313209R5001;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-40-00-P2.4-51;Relais, Schütze;32 V DC;;;;52,5;57,5;46,7;;;;4013614202261;;
 ABB VB7A-30-01-P-03 – Wendeschütz, 48 V 40-450 Hz;ABB.GJL1311919R0013;ABB;GJL1311919R0013;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7A-30-01-P-03;Relais, Schütze;48 V;;;;96.2;57.5;46.7;;;;4013614192524;;
 ABB UAFC50-30-00RA-84 – Kondensatorschütz, 50 kvar, 110 V 50 Hz;ABB.1SBL381024R8400;ABB;1SBL381024R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC50-30-00RA-84;Relais, Schütze;110 V;;;;55;197,7;144,5;;;;3471525001532;;
-ABB AF16ZB-30-01K-23 – Schütz, 7,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL176063R2301;ABB;1SBL176063R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01K-23;Relais, Schütze;250 V;;;;;;;;;;3471523009400;;7,5 kW
+ABB AF16ZB-30-01K-23 – Schütz, 7,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL176063R2301;ABB;1SBL176063R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01K-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523009400;;7,5 kW
 ABB TF140DU-142-V1000 – Thermisches Überlastrelais, 110-142 A, m;ABB.1SAZ431301R1004;ABB;1SAZ431301R1004;;;1;stk;Schaltgerät / Relais / Schütz;;;TF140DU-142-V1000;Relais, Schütze;;142 A;;;;;;;;;4013614499548;;
 ABB UAFC50-30-00-86 – Kondensatorschütz, 50 kvar, 400-415 V 50;ABB.1SBL381022R8600;ABB;1SBL381022R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC50-30-00-86;Relais, Schütze;415 V;;;;55;119,5;111;;;;3471525001464;;
 ABB AF09Z-30-10K-20 – Schütz, 4 kW, 12-20 V DC, Push-In Anschl;ABB.1SBL136005R2010;ABB;1SBL136005R2010;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09Z-30-10K-20;Relais, Schütze;20 V DC;;;;45;92.3;77;;;;3471523155503;;4 kW
 ABB AFC09-22-00-86 – Schütz, 400-415 V 50 Hz / 415-440 V 60 H;ABB.1SBL131501R8600;ABB;1SBL131501R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC09-22-00-86;Relais, Schütze;415 V;;;;45;86;77;;;;3471523014091;;
 ABB AUXGB-11 – Hilfskontakt 1 Öffner+1 Schließer, DIN-M;ABB.1SCA162594R1001;ABB;1SCA162594R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;AUXGB-11;Relais, Schütze;;;;;;;;;;;6417019926209;;
 ABB UAFC50-30-11-80 – Kondensatorschütz, 50 kvar, 220-230 V 50;ABB.1SBL381022R8011;ABB;1SBL381022R8011;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC50-30-11-80;Relais, Schütze;230 V;;;;55;119,5;111;;;;3471525001396;;
-ABB AF16ZB-30-10-23 – Schütz, 7,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL176061R2310;ABB;1SBL176061R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10-23;Relais, Schütze;250 V;;;;;;;;;;3471523123939;;7,5 kW
+ABB AF16ZB-30-10-23 – Schütz, 7,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL176061R2310;ABB;1SBL176061R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523123939;;7,5 kW
 ABB VB7A-40-00-02 – Wendeschütz, 42 V 40-450 Hz;ABB.GJL1311911R0002;ABB;GJL1311911R0002;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7A-40-00-02;Relais, Schütze;42 V;;;;;;;;;;4013614480423;;
 ABB UAFC50-30-00-85 – Kondensatorschütz, 50 kvar, 380-400 V 50;ABB.1SBL381022R8500;ABB;1SBL381022R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC50-30-00-85;Relais, Schütze;400 V;;;;55;119,5;111;;;;3471525001440;;
 ABB VB7-30-10-F-80 – Wendeschütz, 220-240 V 40-450 Hz;ABB.GJL1311903R8100;ABB;GJL1311903R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-30-10-F-80;Relais, Schütze;240 V;;;;96.2;57.5;46.7;;;;4013614191312;;
 ABB VB7A-30-01-P-80 – Wendeschütz, 220-240 V 40-450 Hz;ABB.GJL1311919R8010;ABB;GJL1311919R8010;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7A-30-01-P-80;Relais, Schütze;240 V;;;;96.2;57.5;46.7;;;;4013614189760;;
 ABB AF80B-40-00-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL397261R1200;ABB;1SBL397261R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-40-00-12;Relais, Schütze;130 V;;;;;;;;;;3471523025424;;
-ABB AF16ZB-30-10K-23 – Schütz, 7,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL176063R2310;ABB;1SBL176063R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10K-23;Relais, Schütze;250 V;;;;;;;;;;3471523009417;;7,5 kW
+ABB AF16ZB-30-10K-23 – Schütz, 7,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL176063R2310;ABB;1SBL176063R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10K-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523009417;;7,5 kW
 ABB TF42-0.13B – Thermisches Überlastrelais, 0.10-0.13 A,;ABB.1SAZ741201R1005;ABB;1SAZ741201R1005;;;1;stk;Schaltgerät / Relais / Schütz;;;TF42-0.13B;Relais, Schütze;;0.13 A;;;;;;;;;4013614517013;;
 ABB VB7A-30-01-85 – Wendeschütz, 380-415 V 40-450 Hz;ABB.GJL1311911R8015;ABB;GJL1311911R8015;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7A-30-01-85;Relais, Schütze;415 V;;;;96.2;57.5;46.7;;;;4013614188763;;
 ABB ASKI SWext Email fro – ASKI E-Mailversand aus Controller, E-Mai;ABB.1SDA127067R1;ABB;1SDA127067R1;;;1;stk;Schaltgerät / Relais / Schütz;;;ASKI SWext Email fro;Relais, Schütze;;;;;;;;;;;8056221285841;;
@@ -1983,7 +1983,7 @@ ABB ASKI SW extension fo – ASKI Energie-Anlagen Erweiterung für ein;ABB.1SDA1
 ABB ASKI SWext Online Da – Online-Dashboard SW- Erweiterungsmodul f;ABB.1SDA127074R1;ABB;1SDA127074R1;;;1;stk;Schaltgerät / Relais / Schütz;;;ASKI SWext Online Da;Relais, Schütze;;;;;;;;;;;8056221285919;;
 ABB AUXGD-11 – Hilfskontakt 1 Öffner+1 Schließer, Türmo;ABB.1SCA162595R1001;ABB;1SCA162595R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;AUXGD-11;Relais, Schütze;;;;;;;;;;;6417019926216;;
 ABB TF42-0.55B – Thermisches Überlastrelais, 0.41-0.55 A,;ABB.1SAZ741201R1017;ABB;1SAZ741201R1017;;;1;stk;Schaltgerät / Relais / Schütz;;;TF42-0.55B;Relais, Schütze;;0.55 A;;;;;;;;;4013614517068;;
-ABB AF16ZB-30-01K-22 – Schütz, 7,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL176063R2201;ABB;1SBL176063R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01K-22;Relais, Schütze;130 V;;;;;;;;;;3471523009370;;7,5 kW
+ABB AF16ZB-30-01K-22 – Schütz, 7,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL176063R2201;ABB;1SBL176063R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01K-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523009370;;7,5 kW
 ABB ESB20-20N-06 – Installationsschütz, VPE=12 20 A, 2S/0Ö,;ABB.1SBE121111M0620;ABB;1SBE121111M0620;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB20-20N-06;Relais, Schütze;;20 A;;;18;85;65;;;;3471523005112;;
 ABB ASKI SWext Online Da – Online-Dashboard 3 indiv. konfigurierbar;ABB.1SDA127075R1;ABB;1SDA127075R1;;;1;stk;Schaltgerät / Relais / Schütz;;;ASKI SWext Online Da;Relais, Schütze;;;;;;;;;;;8056221285926;;
 ABB AF96B-30-00-12 – Schütz, 45 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL407061R1200;ABB;1SBL407061R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF96B-30-00-12;Relais, Schütze;130 V;;;;;;;;;;3471523025516;;45 kW
@@ -2265,10 +2265,10 @@ ABB TF42-7.6B – Thermisches Überlastrelais, 5.70-7.60 A,;ABB.1SAZ741201R1040;
 ABB AF146B-30-22-12 – Schütz, 75 kW, 48-130 V 50/60 Hz / DC, K;ABB.1SFL467063R1222;ABB;1SFL467063R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146B-30-22-12;Relais, Schütze;130 V;;;;;;;;;;7320500511336;;75 kW
 ABB BER370-4 – Wendeverbinder, passend für AF116 ... AF;ABB.1SFN085411R1000;ABB;1SFN085411R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;BER370-4;Relais, Schütze;;;;;;;;;;;7320500494837;;
 ABB AF52-40-00-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC;ABB.1SBL367201R1200;ABB;1SBL367201R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52-40-00-12;Relais, Schütze;130 V;;;;55;119,5;111;;;;3471523133624;;
-ABB AF52B-30-11-11 – Schütz, 22 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL367061R1111;ABB;1SBL367061R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-11-11;Relais, Schütze;60 V;;;;;;;;;;3471523024977;;22 kW
+ABB AF52B-30-11-11 – Schütz, 22 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL367061R1111;ABB;1SBL367061R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-11-11;Relais, Schütze;60 V;;;;67;125.5;111;;;;3471523024977;;22 kW
 ABB AFC12-30-10K-81 – Schütz, 5,5 kW, 24 V 50/60 Hz, Push-In A;ABB.1SBL151005R8110;ABB;1SBL151005R8110;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC12-30-10K-81;Relais, Schütze;24 V;;;;45;86;77;;;;3471523014404;;5,5 kW
 ABB BER16C-3 – Wendeverbinderset, für AS(L)-Schütze;ABB.1SBN081012R1000;ABB;1SBN081012R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;BER16C-3;Relais, Schütze;;;;;;;;;;;3471523095137;;
-ABB AF52B-30-00-14 – Schütz, 22 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL367061R1400;ABB;1SBL367061R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-00-14;Relais, Schütze;500 V;;;;;;;;;;3471523025028;;22 kW
+ABB AF52B-30-00-14 – Schütz, 22 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL367061R1400;ABB;1SBL367061R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-00-14;Relais, Schütze;500 V;;;;55;125.5;111;;;;3471523025028;;22 kW
 ABB AF146-30-22B-14 – Schütz, 75 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL467002R1422;ABB;1SFL467002R1422;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-22B-14;Relais, Schütze;500 V;;;;90;150;126;;;;7320500478479;;75 kW
 ABB E260CA-16-11 – Elektronischer Stromstoßschalter 16 A, 1;ABB.2CCG000977R0001;ABB;2CCG000977R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E260CA-16-11;Relais, Schütze;;16 A;;;;;;;;;7612271514761;;
 ABB BC6-30-10-03 – Kleinschütz, 4 kW, 60 V DC;ABB.GJL1213001R0103;ABB;GJL1213001R0103;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-30-10-03;Relais, Schütze;60 V DC;;;;52,5;57,5;46,7;;;;4013614052903;;4 kW
@@ -2291,29 +2291,29 @@ ABB VB6-30-01-01 – Kleinwendeschütz, 3-polig, 3S + 1Öffner;ABB.GJL1211901R00
 ABB BC6-30-10-P-04 – Kleinschütz, 4 kW, 110-125 V DC;ABB.GJL1213009R0104;ABB;GJL1213009R0104;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-30-10-P-04;Relais, Schütze;125 V DC;;;;47.5;45.2;47.7;;;;4013614053368;;4 kW
 ABB AF205-40-00-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SFL527102R1100;ABB;1SFL527102R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF205-40-00-11;Relais, Schütze;60 V;;;;140;196;153;;;;7320500503782;;
 ABB UA110-30-00RA-84 – Kondensatorschütz, 80 kvar, 110 V 50 Hz;ABB.1SFL451024R8400;ABB;1SFL451024R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;UA110-30-00RA-84;Relais, Schütze;110 V;;;;;;;;;;7320500260555;;
-ABB AF52B-40-00-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SBL367261R1400;ABB;1SBL367261R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-40-00-14;Relais, Schütze;500 V;;;;;;;;;;3471523025073;;
+ABB AF52B-40-00-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SBL367261R1400;ABB;1SBL367261R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-40-00-14;Relais, Schütze;500 V;;;;70;125.5;113;;;;3471523025073;;
 ABB E202/63G – Trennschalter 2P, 63 A, Schaltgriff grau;ABB.2CDE282001R1063;ABB;2CDE282001R1063;;;1;stk;Schaltgerät / Relais / Schütz;;;E202/63G;Relais, Schütze;;63 A;;;;;;;;;4016779645898;;
 ABB UA110-30-00-85 – Kondensatorschütz, 75 kvar, 380-400 V 50;ABB.1SFL451022R8500;ABB;1SFL451022R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;UA110-30-00-85;Relais, Schütze;400 V;;;;;;;;;;7320500188606;;
-ABB AF52B-40-00-13 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SBL367261R1300;ABB;1SBL367261R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-40-00-13;Relais, Schütze;250 V;;;;;;;;;;3471523025066;;
+ABB AF52B-40-00-13 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SBL367261R1300;ABB;1SBL367261R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-40-00-13;Relais, Schütze;250 V;;;;70;125.5;113;;;;3471523025066;;
 ABB AF580-30-22-69 – Schütz, 315 kW, 48-130 V 50/60 Hz / DC;ABB.1SFL617001R6922;ABB;1SFL617001R6922;;;1;stk;Schaltgerät / Relais / Schütz;;;AF580-30-22-69;Relais, Schütze;130 V;;;;;;;;;;7320500222027;;315 kW
 ABB AS12-30-10S-26 – Schütz, 5,5 kW, 230 V 50/60 Hz, Federzug;ABB.1SBL111004R2610;ABB;1SBL111004R2610;;;1;stk;Schaltgerät / Relais / Schütz;;;AS12-30-10S-26;Relais, Schütze;230 V;;;;45;68;72.5;;;;3471523040267;;5,5 kW
-ABB AF52B-30-00-13 – Schütz, 22 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL367061R1300;ABB;1SBL367061R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-00-13;Relais, Schütze;250 V;;;;;;;;;;3471523025004;;22 kW
+ABB AF52B-30-00-13 – Schütz, 22 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL367061R1300;ABB;1SBL367061R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-00-13;Relais, Schütze;250 V;;;;55;125.5;111;;;;3471523025004;;22 kW
 ABB E202/125R – Trennschalter 2P, 125 A, Schaltgriff rot;ABB.2CDE282001R0125;ABB;2CDE282001R0125;;;1;stk;Schaltgerät / Relais / Schütz;;;E202/125R;Relais, Schütze;;125 A;;;;;;;;;4016779645966;;
 ABB DRS-F-02 – Fernrückstellspule, 48-60 V AC/DC;ABB.1SAX101911R1002;ABB;1SAX101911R1002;;;1;stk;Schaltgerät / Relais / Schütz;;;DRS-F-02;Relais, Schütze;60 V AC;;;;;;;;;;4013614488412;;
 ABB AF146-30-22B-12 – Schütz, 75 kW, 48-130 V 50/60 Hz / DC, S;ABB.1SFL467002R1222;ABB;1SFL467002R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF146-30-22B-12;Relais, Schütze;130 V;;;;90;150;126;;;;7320500478448;;75 kW
 ABB AS12-30-32S-26 – Schütz, 5,5 kW, 230 V 50/60 Hz, Federzug;ABB.1SBL111004R2632;ABB;1SBL111004R2632;;;1;stk;Schaltgerät / Relais / Schütz;;;AS12-30-32S-26;Relais, Schütze;230 V;;;;45;68;110.7;;;;3471523067264;;5,5 kW
 ABB ESB16-02N-14 – Installationsschütz 16 A, 0S/2Ö, 12 V AC;ABB.1SBE111111R1402;ABB;1SBE111111R1402;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB16-02N-14;Relais, Schütze;12 V AC;16 A;;;;;;;;;3471523007307;;
-ABB AF52B-30-11-13 – Schütz, 22 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL367061R1311;ABB;1SBL367061R1311;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-11-13;Relais, Schütze;250 V;;;;;;;;;;3471523025011;;22 kW
+ABB AF52B-30-11-13 – Schütz, 22 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL367061R1311;ABB;1SBL367061R1311;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-11-13;Relais, Schütze;250 V;;;;67;125.5;111;;;;3471523025011;;22 kW
 ABB AS16-30-32-26 – Schütz, 7,5 kW, 230 V 50/60 Hz;ABB.1SBL121001R2632;ABB;1SBL121001R2632;;;1;stk;Schaltgerät / Relais / Schütz;;;AS16-30-32-26;Relais, Schütze;230 V;;;;45;68;100.2;;;;3471523065260;;7,5 kW
 ABB BC6-30-10-F-2.4-51 – Kleinschütz, 4 kW, 17-32 V DC, 2,4 W;ABB.GJL1213003R5101;ABB;GJL1213003R5101;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-30-10-F-2.4-51;Relais, Schütze;32 V DC;;;;52,5;57,5;46,7;;;;4013614053238;;4 kW
 ABB UA110-30-00-83 – Kondensatorschütz, 75 kvar, 48 V 50/60 H;ABB.1SFL451022R8300;ABB;1SFL451022R8300;;;1;stk;Schaltgerät / Relais / Schütz;;;UA110-30-00-83;Relais, Schütze;48 V;;;;;;;;;;7320500188583;;
-ABB AF52B-40-00-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL367261R1200;ABB;1SBL367261R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-40-00-12;Relais, Schütze;130 V;;;;;;;;;;3471523025059;;
+ABB AF52B-40-00-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL367261R1200;ABB;1SBL367261R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-40-00-12;Relais, Schütze;130 V;;;;70;125.5;113;;;;3471523025059;;
 ABB E202/125G – Trennschalter 2P, 125 A Schaltgriff grau;ABB.2CDE282001R1125;ABB;2CDE282001R1125;;;1;stk;Schaltgerät / Relais / Schütz;;;E202/125G;Relais, Schütze;;125 A;;;;;;;;;4016779645959;;
 ABB DRS-F-01 – Fernrückstellspule, 24-30 V AC/DC;ABB.1SAX101911R1001;ABB;1SAX101911R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;DRS-F-01;Relais, Schütze;30 V AC;;;;;;;;;;4013614488306;;
-ABB AF52B-30-11-14 – Schütz, 22 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL367061R1411;ABB;1SBL367061R1411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-11-14;Relais, Schütze;500 V;;;;;;;;;;3471523025035;;22 kW
+ABB AF52B-30-11-14 – Schütz, 22 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL367061R1411;ABB;1SBL367061R1411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-11-14;Relais, Schütze;500 V;;;;67;125.5;111;;;;3471523025035;;22 kW
 ABB E202/16G – Trennschalter 2P, 16 A, Schaltgriff grau;ABB.2CDE282001R1016;ABB;2CDE282001R1016;;;1;stk;Schaltgerät / Relais / Schütz;;;E202/16G;Relais, Schütze;;16 A;;;;;;;;;4016779645799;;
 ABB UA110-30-00RA-88 – Kondensatorschütz, 80 kvar, 230-240 V 50;ABB.1SFL451024R8800;ABB;1SFL451024R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;UA110-30-00RA-88;Relais, Schütze;240 V;;;;;;;;;;7320500260883;;
-ABB AF52B-30-11-12 – Schütz, 22 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL367061R1211;ABB;1SBL367061R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-11-12;Relais, Schütze;130 V;;;;;;;;;;3471523024991;;22 kW
+ABB AF52B-30-11-12 – Schütz, 22 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL367061R1211;ABB;1SBL367061R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF52B-30-11-12;Relais, Schütze;130 V;;;;67;125.5;111;;;;3471523024991;;22 kW
 ABB AS16-30-01-26 – Schütz, 7,5 kW, 230 V 50/60 Hz;ABB.1SBL121001R2601;ABB;1SBL121001R2601;;;1;stk;Schaltgerät / Relais / Schütz;;;AS16-30-01-26;Relais, Schütze;230 V;;;;45;68;72.5;;;;3471523037267;;7,5 kW
 ABB E202/45G – Trennschalter 2P, 45 A, Schaltgriff grau;ABB.2CDE282001R1045;ABB;2CDE282001R1045;;;1;stk;Schaltgerät / Relais / Schütz;;;E202/45G;Relais, Schütze;;45 A;;;;;;;;;4016779645874;;
 ABB UAFC15-30-10RA-81 – Kondensatorschütz, 15 kvar, 24 V 50/60 H;ABB.1SBL171024R8110;ABB;1SBL171024R8110;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC15-30-10RA-81;Relais, Schütze;24 V;;;;;;;;;;3471525000634;;
@@ -2384,13 +2384,13 @@ ABB VB6-30-01-P-01 – Wendeschütz, 24 V 40-450 Hz;ABB.GJL1211909R0011;ABB;GJL1
 ABB VB6-30-10-84 – Wendeschütz, 110-127 V 40-450 Hz;ABB.GJL1211901R8104;ABB;GJL1211901R8104;;;1;stk;Schaltgerät / Relais / Schütz;;;VB6-30-10-84;Relais, Schütze;127 V;;;;96.2;57.5;46.7;;;;4013614156502;;
 ABB ESB16-20N-03 – Installationsschütz 16 A, 2S/0Ö, 48 V AC;ABB.1SBE111111R0320;ABB;1SBE111111R0320;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB16-20N-03;Relais, Schütze;48 V AC;16 A;;;;;;;;;3471523007048;;
 ABB VB6-30-01-85 – Wendeschütz, 380-415 V 40-450 Hz;ABB.GJL1211901R8015;ABB;GJL1211901R8015;;;1;stk;Schaltgerät / Relais / Schütz;;;VB6-30-01-85;Relais, Schütze;415 V;;;;96.2;57.5;46.7;;;;4013614189401;;
-ABB AF65B-30-00-12 – Schütz, 30 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL387061R1200;ABB;1SBL387061R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-00-12;Relais, Schütze;130 V;;;;;;;;;;3471523025158;;30 kW
+ABB AF65B-30-00-12 – Schütz, 30 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL387061R1200;ABB;1SBL387061R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-00-12;Relais, Schütze;130 V;;;;55;125.5;111;;;;3471523025158;;30 kW
 ABB VB6-30-10-03 – Wendeschütz, 48 V 40-450 Hz;ABB.GJL1211901R0103;ABB;GJL1211901R0103;;;1;stk;Schaltgerät / Relais / Schütz;;;VB6-30-10-03;Relais, Schütze;48 V;;;;96.2;57.5;46.7;;;;4013614052392;;
 ABB BC6-40-00-P-01 – Kleinschütz, 4-polig, 24 V DC;ABB.GJL1213209R0001;ABB;GJL1213209R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-40-00-P-01;Relais, Schütze;24 V DC;;;;47.5;45.2;47.7;;;;4013614053573;;
 ABB E204/16R – Trennschalter 4P, 16 A, Schaltgriff rot,;ABB.2CDE284001R0016;ABB;2CDE284001R0016;;;1;stk;Schaltgerät / Relais / Schütz;;;E204/16R;Relais, Schütze;;16 A;;;;;;;;;4016779646161;;
 ABB ASL16-30-10S-81 – Schütz, 7,5 kW, 24 V DC, Federzuganschlu;ABB.1SBL123004R8110;ABB;1SBL123004R8110;;;1;stk;Schaltgerät / Relais / Schütz;;;ASL16-30-10S-81;Relais, Schütze;24 V DC;;;;45;68;72.5;;;;3471523060210;;7,5 kW
 ABB VB6-30-10-P-01 – Wendeschütz, 24 V 40-450 Hz;ABB.GJL1211909R0101;ABB;GJL1211909R0101;;;1;stk;Schaltgerät / Relais / Schütz;;;VB6-30-10-P-01;Relais, Schütze;24 V;;;;96.2;57.5;47.7;;;;4013614052637;;
-ABB AF65B-30-11-12 – Schütz, 30 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL387061R1211;ABB;1SBL387061R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-11-12;Relais, Schütze;130 V;;;;;;;;;;3471523025189;;30 kW
+ABB AF65B-30-11-12 – Schütz, 30 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL387061R1211;ABB;1SBL387061R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-11-12;Relais, Schütze;130 V;;;;67;125.5;111;;;;3471523025189;;30 kW
 ABB DRS-F-EF-03 – Fernrückstellspule, 110-127 V für EOL;ABB.1SAX101911R1013;ABB;1SAX101911R1013;;;1;stk;Schaltgerät / Relais / Schütz;;;DRS-F-EF-03;Relais, Schütze;127 V;;;;;;;;;;4013614527470;;
 ABB VB6-30-01-84 – Wendeschütz, 110-127 V 40-450 Hz;ABB.GJL1211901R8014;ABB;GJL1211901R8014;;;1;stk;Schaltgerät / Relais / Schütz;;;VB6-30-01-84;Relais, Schütze;127 V;;;;96.2;57.5;46.7;;;;4013614156519;;
 ABB UAFC15-30-11RA-86 – Kondensatorschütz, 15 kvar, 400-415 V 50;ABB.1SBL171024R8611;ABB;1SBL171024R8611;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC15-30-11RA-86;Relais, Schütze;415 V;;;;;;;;;;3471525000702;;
@@ -2409,12 +2409,12 @@ ABB VB6-30-10-P-85 – Wendeschütz, 380-415 V 40-450 Hz;ABB.GJL1211909R8105;ABB
 ABB UAFC15-30-11RA-85 – Kondensatorschütz, 15 kvar, 380-400 V 50;ABB.1SBL171024R8511;ABB;1SBL171024R8511;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC15-30-11RA-85;Relais, Schütze;400 V;;;;;;;;;;3471525000689;;
 ABB DRS-F-EF-01 – Fernrückstellspule, 24-30 V für EOL;ABB.1SAX101911R1011;ABB;1SAX101911R1011;;;1;stk;Schaltgerät / Relais / Schütz;;;DRS-F-EF-01;Relais, Schütze;30 V;;;;;;;;;;4013614527456;;
 ABB AF16-30-10K-14 – Schütz, 7,5 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL177005R1410;ABB;1SBL177005R1410;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16-30-10K-14;Relais, Schütze;500 V;;;;45;86;77;;;;3471523154643;;7,5 kW
-ABB AF65B-30-00-11 – Schütz, 30 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL387061R1100;ABB;1SBL387061R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-00-11;Relais, Schütze;60 V;;;;;;;;;;3471523025127;;30 kW
+ABB AF65B-30-00-11 – Schütz, 30 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL387061R1100;ABB;1SBL387061R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-00-11;Relais, Schütze;60 V;;;;55;125.5;111;;;;3471523025127;;30 kW
 ABB ESB16-11N-07 – Installationsschütz 16 A, 1S/1Ö, 400 V A;ABB.1SBE111111R0711;ABB;1SBE111111R0711;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB16-11N-07;Relais, Schütze;400 V;16 A;;;;;;;;;3471523007185;;
 ABB VB6-40-00-01 – Kleinwendeschütz, 4-polig, 24 V 40-450 H;ABB.GJL1211901R0001;ABB;GJL1211901R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;VB6-40-00-01;Relais, Schütze;24 V;;;;96.2;57.5;46.7;;;;4013614212291;;
-ABB AF65B-30-11-11 – Schütz, 30 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL387061R1111;ABB;1SBL387061R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-11-11;Relais, Schütze;60 V;;;;;;;;;;3471523025141;;30 kW
+ABB AF65B-30-11-11 – Schütz, 30 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL387061R1111;ABB;1SBL387061R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-11-11;Relais, Schütze;60 V;;;;67;125.5;111;;;;3471523025141;;30 kW
 ABB UAFC15-30-10RA-88 – Kondensatorschütz, 15 kvar, 230-240 V 50;ABB.1SBL171024R8810;ABB;1SBL171024R8810;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC15-30-10RA-88;Relais, Schütze;240 V;;;;;;;;;;3471525000719;;
-ABB AF65B-30-00-14 – Schütz, 30 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL387061R1400;ABB;1SBL387061R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-00-14;Relais, Schütze;500 V;;;;;;;;;;3471523025318;;30 kW
+ABB AF65B-30-00-14 – Schütz, 30 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL387061R1400;ABB;1SBL387061R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-00-14;Relais, Schütze;500 V;;;;55;125.5;111;;;;3471523025318;;30 kW
 ABB AF16-30-01K-14 – Schütz, 7,5 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL177005R1401;ABB;1SBL177005R1401;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16-30-01K-14;Relais, Schütze;500 V;;;;45;86;77;;;;3471523154742;;7,5 kW
 ABB VB6A-30-10-02 – Wendeschütz, 42 V 40-450 Hz;ABB.GJL1211911R0102;ABB;GJL1211911R0102;;;1;stk;Schaltgerät / Relais / Schütz;;;VB6A-30-10-02;Relais, Schütze;42 V;;;;;;;;;;4013614052712;;
 ABB AUE 2 CONTACTS OPEN – 2 Öffner in Drehantrieb RHx, Festeinbau,;ABB.1SDA067118R1;ABB;1SDA067118R1;;;1;stk;Schaltgerät / Relais / Schütz;;;AUE 2 CONTACTS OPEN;Relais, Schütze;;;;;;;;;;;8015644010256;;
@@ -2426,7 +2426,7 @@ ABB BC6-40-00-07 – Kleinschütz, 4-polig, 12 V DC;ABB.GJL1213201R0007;ABB;GJL1
 ABB BC7-22-00-01 – Kleinschütz, 4-polig, 24 V DC;ABB.GJL1313501R0001;ABB;GJL1313501R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-22-00-01;Relais, Schütze;24 V DC;;;;52,5;57,5;46,7;;;;4013614157301;;
 ABB BC6-40-00-04 – Kleinschütz, 4-polig, 110-125 V DC;ABB.GJL1213201R0004;ABB;GJL1213201R0004;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-40-00-04;Relais, Schütze;125 V DC;;;;52,5;57,5;46,7;;;;4013614053474;;
 ABB TAL26-22-00 17-32V D – Schütz, 4-polig, 17-32 V DC, mit Bahnzul;ABB.1SBL243561R5100;ABB;1SBL243561R5100;;;1;stk;Schaltgerät / Relais / Schütz;;;TAL26-22-00 17-32V D;Relais, Schütze;32 V DC;;;;;;;;;;3471522322517;;
-ABB AF65B-30-00-13 – Schütz, 30 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL387061R1300;ABB;1SBL387061R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-00-13;Relais, Schütze;250 V;;;;;;;;;;3471523025196;;30 kW
+ABB AF65B-30-00-13 – Schütz, 30 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL387061R1300;ABB;1SBL387061R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-00-13;Relais, Schütze;250 V;;;;55;125.5;111;;;;3471523025196;;30 kW
 ABB AUE 2 CONTACTS IN CH – 2 Schließer in Drehantrieb RHx, Festeinb;ABB.1SDA066454R1;ABB;1SDA066454R1;;;1;stk;Schaltgerät / Relais / Schütz;;;AUE 2 CONTACTS IN CH;Relais, Schütze;;;;;;;;;;;8015644692797;;
 ABB UAFC20-30-10RA-81 – Kondensatorschütz, 20 kvar, 24 V 50/60 H;ABB.1SBL231024R8110;ABB;1SBL231024R8110;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC20-30-10RA-81;Relais, Schütze;24 V;;;;;;;;;;3471525000825;;
 ABB CEL18-01 – Hilfskontaktblock, 1Ö, mit Mikroschalter;ABB.1SFN010716R1001;ABB;1SFN010716R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;CEL18-01;Relais, Schütze;;;;;;;;;;;7320500258606;;
@@ -2464,7 +2464,7 @@ ABB E204/45R – Trennschalter 4P, 45 A, Schaltgriff rot,;ABB.2CDE284001R0045;AB
 ABB AF16B-30-01K-14 – Schütz, 7,5 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL177063R1401;ABB;1SBL177063R1401;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16B-30-01K-14;Relais, Schütze;500 V;;;;;;;;;;3471523009547;;7,5 kW
 ABB AF16-40-00L-14 – LampenSchütz, 4-polig, 250-500 V 50/60 H;ABB.1SBL177281R1400;ABB;1SBL177281R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16-40-00L-14;Relais, Schütze;500 V;;;;45;86;77;;;;3471523135741;;
 ABB BC7-30-01-04 – Kleinschütz, 5,5 kW, 110-125 V DC;ABB.GJL1313001R0014;ABB;GJL1313001R0014;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-01-04;Relais, Schütze;125 V DC;;;;52,5;57,5;46,7;;;;4013614189821;;5,5 kW
-ABB AF65B-30-11-14 – Schütz, 30 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL387061R1411;ABB;1SBL387061R1411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-11-14;Relais, Schütze;500 V;;;;;;;;;;3471523025325;;30 kW
+ABB AF65B-30-11-14 – Schütz, 30 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL387061R1411;ABB;1SBL387061R1411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-11-14;Relais, Schütze;500 V;;;;67;125.5;111;;;;3471523025325;;30 kW
 ABB VB6A-30-01-85 – Wendeschütz, 380-415 V 40-450 Hz;ABB.GJL1211911R8015;ABB;GJL1211911R8015;;;1;stk;Schaltgerät / Relais / Schütz;;;VB6A-30-01-85;Relais, Schütze;415 V;;;;;;;;;;4013614189494;;
 ABB AF09-30-01K-14 – Schütz, 4 kW, 250-500 V 50/60 Hz / DC, P;ABB.1SBL137005R1401;ABB;1SBL137005R1401;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09-30-01K-14;Relais, Schütze;500 V;;;;45;86;77;;;;3471523154148;;4 kW
 ABB BC6-40-00-05 – Kleinschütz, 4-polig, 220-240 V DC;ABB.GJL1213201R0005;ABB;GJL1213201R0005;;;1;stk;Schaltgerät / Relais / Schütz;;;BC6-40-00-05;Relais, Schütze;240 V DC;;;;52,5;57,5;46,7;;;;4013614053481;;
@@ -2493,7 +2493,7 @@ ABB AF09-30-10K-12 – Schütz, 4 kW, 48-130 V 50/60 Hz / DC, Pu;ABB.1SBL137005R
 ABB VB6A-40-00-01 – Wendeschütz, 24 V 40-450 Hz;ABB.GJL1211911R0001;ABB;GJL1211911R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;VB6A-40-00-01;Relais, Schütze;24 V;;;;;;;;;;4013614212284;;
 ABB BC7-30-01-P-1.4-81 – Kleinschütz, 5,5 kW, 24 V DC, 1,4 W;ABB.GJL1313009R8011;ABB;GJL1313009R8011;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-01-P-1.4-81;Relais, Schütze;24 V DC;;;;47.5;45.2;47.7;;;;4013614191664;;5,5 kW
 ABB BC7-30-01-P-04 – Kleinschütz, 5,5 kW, 110-125 V DC;ABB.GJL1313009R0014;ABB;GJL1313009R0014;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-01-P-04;Relais, Schütze;125 V DC;;;;47.5;45.2;47.7;;;;4013614191206;;5,5 kW
-ABB AF65B-30-11-13 – Schütz, 30 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL387061R1311;ABB;1SBL387061R1311;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-11-13;Relais, Schütze;250 V;;;;;;;;;;3471523025301;;30 kW
+ABB AF65B-30-11-13 – Schütz, 30 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL387061R1311;ABB;1SBL387061R1311;;;1;stk;Schaltgerät / Relais / Schütz;;;AF65B-30-11-13;Relais, Schütze;250 V;;;;67;125.5;111;;;;3471523025301;;30 kW
 ABB TAL12-30-01 17-32V D – Schütz, 5,5 kW, 17-32 V DC, mit Bahnzula;ABB.1SBL163061R5101;ABB;1SBL163061R5101;;;1;stk;Schaltgerät / Relais / Schütz;;;TAL12-30-01 17-32V D;Relais, Schütze;32 V DC;;;;;;;;;;3471522314512;;5,5 kW
 ABB BC7-30-01-P-07 – Kleinschütz, 5,5 kW, 12 V DC;ABB.GJL1313009R0017;ABB;GJL1313009R0017;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-01-P-07;Relais, Schütze;12 V DC;;;;47.5;45.2;47.7;;;;4013614378911;;5,5 kW
 ABB UAFC20-30-00-81 – Kondensatorschütz, 20 kvar, 24 V 50/60 H;ABB.1SBL231022R8100;ABB;1SBL231022R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC20-30-00-81;Relais, Schütze;24 V;;;;;;;;;;3471525000757;;
@@ -2565,7 +2565,7 @@ ABB TBC7-22-00-68 – Kleinschütz, 4-polig, 140-260 V DC;ABB.GJL1313561R6008;AB
 ABB AF80-40-00-12 – Schütz, 4-polig, 48-130V 50/60 Hz / DC,;ABB.1SBL397201R1200;ABB;1SBL397201R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80-40-00-12;Relais, Schütze;130V;;;;90;125.5;116;;;;3471523133723;;
 ABB ESB20-11N-05 – Installationsschütz 20 A, 1S/1Ö, 240 V A;ABB.1SBE121111R0511;ABB;1SBE121111R0511;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB20-11N-05;Relais, Schütze;240 V;20 A;;;18;85;65;;;;3471523007468;;
 ABB UAFC30-30-00-84 – Kondensatorschütz, 30 kvar, 110 V 50 Hz;ABB.1SBL291022R8400;ABB;1SBL291022R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC30-30-00-84;Relais, Schütze;110 V;;;;45;86;86;;;;3471525001044;;
-ABB AF80B-30-11-12 – Schütz, 37 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL397061R1211;ABB;1SBL397061R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-11-12;Relais, Schütze;130 V;;;;;;;;;;3471523025363;;37 kW
+ABB AF80B-30-11-12 – Schütz, 37 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL397061R1211;ABB;1SBL397061R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-11-12;Relais, Schütze;130 V;;;;82;125.5;116;;;;3471523025363;;37 kW
 ABB UAFC25-30-10RA-86 – Kondensatorschütz, 25 kvar, 400-415 V 50;ABB.1SBL271024R8610;ABB;1SBL271024R8610;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC25-30-10RA-86;Relais, Schütze;415 V;;;;;;;;;;3471525000993;;
 ABB ESB20-11N-04 – Installationsschütz 20 A, 1S/1Ö, 110 V A;ABB.1SBE121111R0411;ABB;1SBE121111R0411;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB20-11N-04;Relais, Schütze;110 V;20 A;;;18;85;65;;;;3471523007437;;
 ABB UAFC30-30-00-80 – Kondensatorschütz, 30 kvar, 220-230 V 50;ABB.1SBL291022R8000;ABB;1SBL291022R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC30-30-00-80;Relais, Schütze;230 V;;;;45;86;86;;;;3471525001020;;
@@ -2581,7 +2581,7 @@ ABB AF16Z-40-00-22 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL176201R
 ABB AF16Z-30-01K-22 – Schütz, 7,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL176005R2201;ABB;1SBL176005R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16Z-30-01K-22;Relais, Schütze;130 V;;;;45;92.3;77;;;;3471523156227;;7,5 kW
 ABB BC7-30-10-P-02 – Kleinschütz, 5,5 kW, 42 V DC;ABB.GJL1313009R0102;ABB;GJL1313009R0102;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-10-P-02;Relais, Schütze;42 V DC;;;;47.5;45.2;47.7;;;;4013614191114;;5,5 kW
 ABB MC1A310ATJ – Kleinschütz, 4 kW, 3S, Hiko: 1S, 110-115;ABB.1SAL100213R9901;ABB;1SAL100213R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A310ATJ;Relais, Schütze;;;;;45;48;68;;;;4013614541360;;4 kW
-ABB AF80B-30-00-12 – Schütz, 37 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL397061R1200;ABB;1SBL397061R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-00-12;Relais, Schütze;130 V;;;;;;;;;;3471523025356;;37 kW
+ABB AF80B-30-00-12 – Schütz, 37 kW, 48-130 V 50/60 Hz / DC, m;ABB.1SBL397061R1200;ABB;1SBL397061R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-00-12;Relais, Schütze;130 V;;;;70;125.5;116;;;;3471523025356;;37 kW
 ABB VB7-30-01-P-01 – Wendeschütz, 24 V 40-450 Hz;ABB.GJL1311909R0011;ABB;GJL1311909R0011;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-30-01-P-01;Relais, Schütze;24 V;;;;96.2;57.5;46.7;;;;4013614191459;;
 ABB VB7-30-10-02 – Wendeschütz, 42 V 40-450 Hz;ABB.GJL1311901R0102;ABB;GJL1311901R0102;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-30-10-02;Relais, Schütze;42 V;;;;96.2;57.5;46.7;;;;4013614191237;;
 ABB BC7-30-10-P-07 – Kleinschütz, 5,5 kW, 12 V DC;ABB.GJL1313009R0107;ABB;GJL1313009R0107;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-10-P-07;Relais, Schütze;12 V DC;;;;47.5;45.2;47.7;;;;4013614223921;;5,5 kW
@@ -2592,24 +2592,24 @@ ABB VB7-30-10-85 – Wendeschütz, 380-415 V 40-450 Hz;ABB.GJL1311901R8105;ABB;G
 ABB AF80-30-22-12 – Schütz, 37 kW, 48-130 V 50/60 Hz / DC;ABB.1SBL397001R1222;ABB;1SBL397001R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80-30-22-12;Relais, Schütze;130 V;;;;70;125.5;149;;;;3471523133129;;37 kW
 ABB UAFC40-30-00-81 – Kondensatorschütz, 40 kvar, 24 V 50/60 H;ABB.1SBL361022R8100;ABB;1SBL361022R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-00-81;Relais, Schütze;24 V;;;;55;119,5;111;;;;3471525001198;;
 ABB BC7-30-01-P-16 – Kleinschütz, 5,5 kW, 48 V DC;ABB.GJL1313009R1016;ABB;GJL1313009R1016;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-01-P-16;Relais, Schütze;48 V DC;;;;47.5;45.2;47.7;;;;4013614191183;;5,5 kW
-ABB AF80B-30-11-13 – Schütz, 37 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL397061R1311;ABB;1SBL397061R1311;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-11-13;Relais, Schütze;250 V;;;;;;;;;;3471523025387;;37 kW
+ABB AF80B-30-11-13 – Schütz, 37 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL397061R1311;ABB;1SBL397061R1311;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-11-13;Relais, Schütze;250 V;;;;82;125.5;116;;;;3471523025387;;37 kW
 ABB TBC7-31-00-68 – Kleinschütz, 4-polig, 140-260 V DC;ABB.GJL1313461R6008;ABB;GJL1313461R6008;;;1;stk;Schaltgerät / Relais / Schütz;;;TBC7-31-00-68;Relais, Schütze;260 V DC;;;;;;;;;;4013614264290;;
 ABB BC7-30-10-F-07 – Kleinschütz, 5,5 kW, 12 V DC;ABB.GJL1313003R0107;ABB;GJL1313003R0107;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-10-F-07;Relais, Schütze;12 V DC;;;;52,5;57,5;46,7;;;;4013614191039;;5,5 kW
 ABB ESB20-02N-07 – Installationsschütz 20 A, 0S/2Ö, 400 V A;ABB.1SBE121111R0702;ABB;1SBE121111R0702;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB20-02N-07;Relais, Schütze;400 V;20 A;;;18;85;65;;;;3471523007512;;
 ABB VB7-30-10-84 – Wendeschütz, 110-127 V 40-450 Hz;ABB.GJL1311901R8104;ABB;GJL1311901R8104;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-30-10-84;Relais, Schütze;127 V;;;;96.2;57.5;46.7;;;;4013614155260;;
 ABB ESB20-11N-07 – Installationsschütz 20 A, 1S/1Ö, 400 V A;ABB.1SBE121111R0711;ABB;1SBE121111R0711;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB20-11N-07;Relais, Schütze;400 V;20 A;;;18;85;65;;;;3471523007529;;
 ABB VB7-30-01-P-80 – Wendeschütz, 220-240 V 40-450 Hz;ABB.GJL1311909R8010;ABB;GJL1311909R8010;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-30-01-P-80;Relais, Schütze;240 V;;;;96.2;57.5;46.7;;;;4013614191497;;
-ABB AF80B-30-00-14 – Schütz, 37 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL397061R1400;ABB;1SBL397061R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-00-14;Relais, Schütze;500 V;;;;;;;;;;3471523025394;;37 kW
+ABB AF80B-30-00-14 – Schütz, 37 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL397061R1400;ABB;1SBL397061R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-00-14;Relais, Schütze;500 V;;;;70;125.5;116;;;;3471523025394;;37 kW
 ABB UAFC40-30-00RA-80 – Kondensatorschütz, 40 kvar, 220-230 V 50;ABB.1SBL361024R8000;ABB;1SBL361024R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-00RA-80;Relais, Schütze;230 V;;;;55;197,7;144,5;;;;3471525001303;;
 ABB AF265-40-00-11 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SFL547102R1100;ABB;1SFL547102R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-40-00-11;Relais, Schütze;60 V;;;;184;225;180;;;;7320500503775;;
-ABB AF80B-30-00-13 – Schütz, 37 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL397061R1300;ABB;1SBL397061R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-00-13;Relais, Schütze;250 V;;;;;;;;;;3471523025370;;37 kW
+ABB AF80B-30-00-13 – Schütz, 37 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL397061R1300;ABB;1SBL397061R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-00-13;Relais, Schütze;250 V;;;;70;125.5;116;;;;3471523025370;;37 kW
 ABB BC7-30-10-F-05 – Kleinschütz, 5,5 kW, 220-240 V DC;ABB.GJL1313003R0105;ABB;GJL1313003R0105;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-10-F-05;Relais, Schütze;240 V DC;;;;52,5;57,5;46,7;;;;4013614191046;;5,5 kW
 ABB MC1A310AT9 – Kleinschütz, 4 kW, 3S, Hiko: 1S, 48 V 50;ABB.1SAL100298R9901;ABB;1SAL100298R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A310AT9;Relais, Schütze;48 V;;;;45;48;68;;;;4013614541353;;4 kW
 ABB UAFC40-30-00RA-84 – Kondensatorschütz, 40 kvar, 110 V 50 Hz;ABB.1SBL361024R8400;ABB;1SBL361024R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-00RA-84;Relais, Schütze;110 V;;;;55;197,7;144,5;;;;3471525001327;;
 ABB VB7-30-01-P-84 – Wendeschütz, 110-127 V 40-450 Hz;ABB.GJL1311909R8014;ABB;GJL1311909R8014;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-30-01-P-84;Relais, Schütze;127 V;;;;96.2;57.5;46.7;;;;4013614191480;;
 ABB MC1A310AT4 – Kleinschütz, 4 kW, 3S, Hiko: 1S, 120 V 5;ABB.1SAL102620R9901;ABB;1SAL102620R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A310AT4;Relais, Schütze;120 V;;;;45;48;68;;;;4013614541322;;4 kW
 ABB AUX-C 3Q L 250Vac/dc – 3 Meldekontakte verdrahtet, Festeinbau,;ABB.1SDA066427R1;ABB;1SDA066427R1;;;1;stk;Schaltgerät / Relais / Schütz;;;AUX-C 3Q L 250Vac/dc;Relais, Schütze;;;;;;;;;;;8015644003326;;
-ABB AFC38-30-00K-88 – Schütz, 18,5 kW, 230-240 V 50 Hz / 240-2;ABB.1SBL291005R8800;ABB;1SBL291005R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-88;Relais, Schütze;240 V;;;;;;;;;;3471523015142;;18,5 kW
+ABB AFC38-30-00K-88 – Schütz, 18,5 kW, 230-240 V 50 Hz / 240-2;ABB.1SBL291005R8800;ABB;1SBL291005R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-88;Relais, Schütze;240 V;;;;45;86;86;;;;3471523015142;;18,5 kW
 ABB AF16Z-30-22-22 – Schütz, 7,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL176001R2222;ABB;1SBL176001R2222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16Z-30-22-22;Relais, Schütze;130 V;;;;45;86;110.5;;;;3471523114029;;7,5 kW
 ABB AF09B-30-01K-14 – Schütz, 4 kW, 250-500 V 50/60 Hz / DC, P;ABB.1SBL137063R1401;ABB;1SBL137063R1401;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09B-30-01K-14;Relais, Schütze;500 V;;;;;;;;;;3471523008823;;4 kW
 ABB MC1A310AT6 – Kleinschütz, 4 kW, 3S, Hiko: 1S, 220-230;ABB.1SAL102622R9901;ABB;1SAL102622R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A310AT6;Relais, Schütze;;;;;45;48;68;;;;4013614541339;;4 kW
@@ -2617,7 +2617,7 @@ ABB UAFC40-30-00-88 – Kondensatorschütz, 40 kvar, 230-240 V 50;ABB.1SBL361022
 ABB AF265-40-00-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SFL547102R1200;ABB;1SFL547102R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-40-00-12;Relais, Schütze;130 V;;;;184;225;180;;;;7320500505526;;
 ABB KSE380GTPN – Wartungsschalter, 3-polig 415V AC23 80A,;ABB.1SCA164379R1001;ABB;1SCA164379R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;KSE380GTPN;Relais, Schütze;415V;80A;;;;;;;;;6417019936192;;
 ABB AF16Z-30-10K-22 – Schütz, 7,5 kW, 48-130 V 50/60 Hz / DC,;ABB.1SBL176005R2210;ABB;1SBL176005R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16Z-30-10K-22;Relais, Schütze;130 V;;;;45;92.3;77;;;;3471523156128;;7,5 kW
-ABB AFC38-30-00K-84 – Schütz, 18,5 kW, 110 V 50 Hz / 110-120 V;ABB.1SBL291005R8400;ABB;1SBL291005R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-84;Relais, Schütze;110 V;;;;;;;;;;3471523015111;;18,5 kW
+ABB AFC38-30-00K-84 – Schütz, 18,5 kW, 110 V 50 Hz / 110-120 V;ABB.1SBL291005R8400;ABB;1SBL291005R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-84;Relais, Schütze;110 V;;;;45;86;86;;;;3471523015111;;18,5 kW
 ABB AF265-30-22-34 – Schütz, 132 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL547002R3422;ABB;1SFL547002R3422;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-30-22-34;Relais, Schütze;500 V;;;;140;225;180;;;;7320500504673;;132 kW
 ABB AF265B-30-22-11 – Schütz, 132 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SFL547063R1122;ABB;1SFL547063R1122;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265B-30-22-11;Relais, Schütze;60 V;;;;;;;;;;7320500511145;;132 kW
 ABB AF80B-22-00-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SBL397561R1400;ABB;1SBL397561R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-22-00-14;Relais, Schütze;500 V;;;;;;;;;;3471523025486;;
@@ -2626,13 +2626,13 @@ ABB MC1A310ARJ – Kleinschütz, 4 kW, 3S, Hiko: 1S, 110-115;ABB.1SAL100182R9901
 ABB UAFC30-30-10RA-86 – Kondensatorschütz, 30 kvar, 400-415 V 50;ABB.1SBL291024R8610;ABB;1SBL291024R8610;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC30-30-10RA-86;Relais, Schütze;415 V;;;;;;;;;;3471525001136;;
 ABB VB7-30-01-P-85 – Wendeschütz, 380-415 V 40-450 Hz;ABB.GJL1311909R8015;ABB;GJL1311909R8015;;;1;stk;Schaltgerät / Relais / Schütz;;;VB7-30-01-P-85;Relais, Schütze;415 V;;;;96.2;57.5;46.7;;;;4013614191503;;
 ABB UAFC40-30-00-84 – Kondensatorschütz, 40 kvar, 110 V 50 Hz;ABB.1SBL361022R8400;ABB;1SBL361022R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-00-84;Relais, Schütze;110 V;;;;55;119,5;111;;;;3471525001211;;
-ABB AF80B-30-00-11 – Schütz, 37 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL397061R1100;ABB;1SBL397061R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-00-11;Relais, Schütze;60 V;;;;;;;;;;3471523025332;;37 kW
+ABB AF80B-30-00-11 – Schütz, 37 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL397061R1100;ABB;1SBL397061R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF80B-30-00-11;Relais, Schütze;60 V;;;;70;125.5;116;;;;3471523025332;;37 kW
 ABB TBC7-31-00-62 – Kleinschütz, 4-polig, 77-143 V DC;ABB.GJL1313461R6002;ABB;GJL1313461R6002;;;1;stk;Schaltgerät / Relais / Schütz;;;TBC7-31-00-62;Relais, Schütze;143 V DC;;;;;;;;;;4013614264283;;
 ABB MC1A310ATM – Kleinschütz, 4 kW, 3S, Hiko: 1S, 208-220;ABB.1SAL102611R9901;ABB;1SAL102611R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A310ATM;Relais, Schütze;;;;;45;48;68;;;;4013614541377;;4 kW
 ABB UAFC40-30-00-86 – Kondensatorschütz, 40 kvar, 400-415 V 50;ABB.1SBL361022R8600;ABB;1SBL361022R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-00-86;Relais, Schütze;415 V;;;;55;119,5;111;;;;3471525001259;;
 ABB NFZ44EK-21 – Hilfsschütz, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBH136005R2144;ABB;1SBH136005R2144;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZ44EK-21;Relais, Schütze;60 V;;;;45;86;110,5;;;;3471523153912;;
 ABB K6-31Z-27 – Kleinhilfsschütz, 100 V 40-450 Hz;ABB.GJH1211001R2317;ABB;GJH1211001R2317;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-31Z-27;Relais, Schütze;100 V;;;;52.5;57.5;46.5;;;;4013614049187;;
-ABB AFC38-30-00K-86 – Schütz, 18,5 kW, 400-415 V 50 Hz / 415-4;ABB.1SBL291005R8600;ABB;1SBL291005R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-86;Relais, Schütze;415 V;;;;;;;;;;3471523015128;;18,5 kW
+ABB AFC38-30-00K-86 – Schütz, 18,5 kW, 400-415 V 50 Hz / 415-4;ABB.1SBL291005R8600;ABB;1SBL291005R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-86;Relais, Schütze;415 V;;;;45;86;86;;;;3471523015128;;18,5 kW
 ABB K6-31E-01 – Kleinhilfsschütz, 24 V 40-450 Hz;ABB.GJH1211051R0311;ABB;GJH1211051R0311;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-31E-01;Relais, Schütze;24 V;;;;52.5;57.5;46.5;;;;4013614049620;;
 ABB BC7-30-10-F-04 – Kleinschütz, 5,5 kW, 110-125 V DC;ABB.GJL1313003R0104;ABB;GJL1313003R0104;;;1;stk;Schaltgerät / Relais / Schütz;;;BC7-30-10-F-04;Relais, Schütze;125 V DC;;;;52,5;57,5;46,7;;;;4013614191022;;5,5 kW
 ABB MC1AA00ARJ – Kleinschütz, 4-polig, 4Ö, 110-115 V 50 H;ABB.1SAL102170R9901;ABB;1SAL102170R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1AA00ARJ;Relais, Schütze;115 V;;;;45;48;68;;;;4013614543784;;
@@ -2640,7 +2640,7 @@ ABB K6-31Z-P-84 – Kleinhilfsschütz, 110-127 V 40-450 Hz;ABB.GJH1211009R8314;A
 ABB AF265-40-22-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SFL547102R1222;ABB;1SFL547102R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-40-22-12;Relais, Schütze;130 V;;;;184;225;180;;;;7320500505144;;
 ABB MC1A310AR6 – Kleinschütz, 4 kW, 3S, Hiko: 1S, 220-230;ABB.1SAL102157R9901;ABB;1SAL102157R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A310AR6;Relais, Schütze;;;;;45;48;68;;;;4013614543685;;4 kW
 ABB UAFC30-30-10RA-88 – Kondensatorschütz, 30 kvar, 230-240 V 50;ABB.1SBL291024R8810;ABB;1SBL291024R8810;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC30-30-10RA-88;Relais, Schütze;240 V;;;;;;;;;;3471525001143;;
-ABB AFC38-30-00K-80 – Schütz, 18,5 kW, 220-230 V 50 Hz / 230-2;ABB.1SBL291005R8000;ABB;1SBL291005R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-80;Relais, Schütze;230 V;;;;;;;;;;3471523015098;;18,5 kW
+ABB AFC38-30-00K-80 – Schütz, 18,5 kW, 220-230 V 50 Hz / 230-2;ABB.1SBL291005R8000;ABB;1SBL291005R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-80;Relais, Schütze;230 V;;;;45;86;86;;;;3471523015098;;18,5 kW
 ABB K6-31Z-F-01 – Kleinhilfsschütz, 24 V 40-450 Hz;ABB.GJH1211003R0311;ABB;GJH1211003R0311;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-31Z-F-01;Relais, Schütze;24 V;;;;52.5;57.5;46.5;;;;4013614049286;;
 ABB K6-31Z-02 – Kleinhilfsschütz, 42 V 40-450 Hz;ABB.GJH1211001R0312;ABB;GJH1211001R0312;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-31Z-02;Relais, Schütze;42 V;;;;52.5;57.5;46.5;;;;4013614049002;;
 ABB MC1A310AT7 – Kleinschütz, 4 kW, 3S, Hiko: 1S, 240 V 5;ABB.1SAL102623R9901;ABB;1SAL102623R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A310AT7;Relais, Schütze;240 V;;;;45;48;68;;;;4013614541346;;4 kW
@@ -2649,7 +2649,7 @@ ABB K6-31Z-03 – Kleinhilfsschütz, 48 V 40-450 Hz;ABB.GJH1211001R0313;ABB;GJH1
 ABB AF265-30-22-12 – Schütz, 132 kW, 48-130 V 50/60 Hz / DC;ABB.1SFL547002R1222;ABB;1SFL547002R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-30-22-12;Relais, Schütze;130 V;;;;140;225;180;;;;7320500481127;;132 kW
 ABB MC1AA00AT1 – Kleinschütz, 4-polig, 4Ö, 24 V 50/60 Hz,;ABB.1SAL103028R9901;ABB;1SAL103028R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1AA00AT1;Relais, Schütze;24 V;;;;45;48;68;;;;4013614541643;;
 ABB UAFC40-30-00-75 – Kondensatorschütz, 40 kvar, 200 V 50 Hz;ABB.1SBL361022R7500;ABB;1SBL361022R7500;;;1;stk;Schaltgerät / Relais / Schütz;;;UAFC40-30-00-75;Relais, Schütze;200 V;;;;55;119,5;111;;;;3471525001150;;
-ABB AFC38-30-00K-85 – Schütz, 18,5 kW, 380-400 V 50 Hz / 400-4;ABB.1SBL291005R8500;ABB;1SBL291005R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-85;Relais, Schütze;400 V;;;;;;;;;;3471523022454;;18,5 kW
+ABB AFC38-30-00K-85 – Schütz, 18,5 kW, 380-400 V 50 Hz / 400-4;ABB.1SBL291005R8500;ABB;1SBL291005R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-85;Relais, Schütze;400 V;;;;45;86;86;;;;3471523022454;;18,5 kW
 ABB MC1A310ATY – Kleinschütz, 4 kW, 3S, Hiko: 1S, 500 V 5;ABB.1SAL102616R9901;ABB;1SAL102616R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A310ATY;Relais, Schütze;500 V;;;;45;48;68;;;;4013614541414;;4 kW
 ABB K6-31Z-F-84 – Kleinhilfsschütz, 110-127 V 40-450 Hz;ABB.GJH1211003R8314;ABB;GJH1211003R8314;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-31Z-F-84;Relais, Schütze;127 V;;;;52.5;57.5;46.5;;;;4013614187803;;
 ABB K6-31Z-P-03 – Kleinhilfsschütz, 48 V 40-450 Hz;ABB.GJH1211009R0313;ABB;GJH1211009R0313;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-31Z-P-03;Relais, Schütze;48 V;;;;52.5;57.5;46.5;;;;4013614049484;;
@@ -2668,7 +2668,7 @@ ABB KSE480GTPSN – Wartungsschalter, 4-polig 415V AC23 80A,;ABB.1SCA164381R1001
 ABB MC1A400AR6 – Kleinschütz, 4-polig, 4S, 220-230 V 50/6;ABB.1SAL102164R9901;ABB;1SAL102164R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A400AR6;Relais, Schütze;230 V;;;;45;48;68;;;;4013614543746;;
 ABB AF265B-30-22-12 – Schütz, 132 kW, 48-130 V 50/60 Hz / DC,;ABB.1SFL547063R1222;ABB;1SFL547063R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265B-30-22-12;Relais, Schütze;130 V;;;;;;;;;;7320500511138;;132 kW
 ABB NFZ51/11-23 – Hilfsschütz, 100-250 V 50/60 Hz / DC, 5S;ABB.1SBH136001R2359;ABB;1SBH136001R2359;;;1;stk;Schaltgerät / Relais / Schütz;;;NFZ51/11-23;Relais, Schütze;250 V;;;;;;;;;;3471523107939;;
-ABB AFC38-30-00-88 – Schütz, 18,5 kW, 230-240 V 50 Hz / 240-2;ABB.1SBL291001R8800;ABB;1SBL291001R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-88;Relais, Schütze;240 V;;;;;;;;;;3471523015081;;18,5 kW
+ABB AFC38-30-00-88 – Schütz, 18,5 kW, 230-240 V 50 Hz / 240-2;ABB.1SBL291001R8800;ABB;1SBL291001R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-88;Relais, Schütze;240 V;;;;45;86;86;;;;3471523015081;;18,5 kW
 ABB MC1AB00AR6 – Kleinschütz, 4-polig, 2S+2Ö, 220-230 V 5;ABB.1SAL102173R9901;ABB;1SAL102173R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1AB00AR6;Relais, Schütze;230 V;;;;45;48;68;;;;4013614543807;;
 ABB AF26Z-22-00-20 – Schütz, 4-polig, 12-20 V DC, Low Power C;ABB.1SBL236501R2000;ABB;1SBL236501R2000;;;1;stk;Schaltgerät / Relais / Schütz;;;AF26Z-22-00-20;Relais, Schütze;20 V DC;;;;45;86;101;;;;3471523116801;;
 ABB K6-40E-F-80 – Kleinhilfsschütz, 220-240 V 40-450 Hz;ABB.GJH1211003R8400;ABB;GJH1211003R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-40E-F-80;Relais, Schütze;240 V;;;;52.5;57.5;46.5;;;;4013614153310;;
@@ -2677,7 +2677,7 @@ ABB MC1A310AR1 – Kleinschütz, 4 kW, 3S, Hiko: 1S, 24 V 50;ABB.1SAL103386R9901
 ABB K6-31Z-22 – Kleinhilfsschütz, 60 V 40-450 Hz;ABB.GJH1211001R2312;ABB;GJH1211001R2312;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-31Z-22;Relais, Schütze;60 V;;;;52.5;57.5;46.5;;;;4013614049170;;
 ABB MC1A400AT7 – Kleinschütz, 4-polig, 4S, 240 V 50/60 Hz;ABB.1SAL103101R9901;ABB;1SAL103101R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A400AT7;Relais, Schütze;240 V;;;;45;48;68;;;;4013614541568;;
 ABB MC1AA00AT6 – Kleinschütz, 4-polig, 4Ö, 220-230 V 50/6;ABB.1SAL103033R9901;ABB;1SAL103033R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1AA00AT6;Relais, Schütze;230 V;;;;45;48;68;;;;4013614541667;;
-ABB AFC38-30-00K-81 – Schütz, 18,5 kW, 24 V 50/60 Hz, Push-In;ABB.1SBL291005R8100;ABB;1SBL291005R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-81;Relais, Schütze;24 V;;;;;;;;;;3471523015104;;18,5 kW
+ABB AFC38-30-00K-81 – Schütz, 18,5 kW, 24 V 50/60 Hz, Push-In;ABB.1SBL291005R8100;ABB;1SBL291005R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00K-81;Relais, Schütze;24 V;;;;45;86;86;;;;3471523015104;;18,5 kW
 ABB AF265B-30-22-13 – Schütz, 132 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL547063R1322;ABB;1SFL547063R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265B-30-22-13;Relais, Schütze;250 V;;;;;;;;;;7320500511121;;132 kW
 ABB K6-40E-F-85 – Kleinhilfsschütz, 380-415 V 40-450 Hz;ABB.GJH1211003R8405;ABB;GJH1211003R8405;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-40E-F-85;Relais, Schütze;415 V;;;;52.5;57.5;46.5;;;;4013614189890;;
 ABB AF265-40-22-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SFL547102R1422;ABB;1SFL547102R1422;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-40-22-14;Relais, Schütze;500 V;;;;184;225;180;;;;7320500505083;;
@@ -3036,20 +3036,20 @@ ABB TM-I 250/115-230 P – Steuer/Trenntrafo Einphasig, 250 VA, Sek;ABB.2CSM2045
 ABB TM-C 250/115-230 – Steuertransformator Einphasig, 250 VA, S;ABB.2CSM207153R0801;ABB;2CSM207153R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-C 250/115-230;Relais, Schütze;;;;;;;;;;;8012542071532;;
 ABB AFC16-40-00-80HT – Schütz, 4-polig, 220-230 V 50/60 Hz, erf;ABB.1SBL171234T8000;ABB;1SBL171234T8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC16-40-00-80HT;Relais, Schütze;230 V;;;;45;86;77;;;;3471525000306;;
 ABB BS2-3 – Berührungsschutz-Abdeckung für Leerplatz;ABB.1SAM401921R1001;ABB;1SAM401921R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;BS2-3;Relais, Schütze;;;;;;;;;;;4013614501968;;
-ABB AFC26-22-00-81 – Schütz, 4-polig, 24 V 50/60 Hz;ABB.1SBL231501R8100;ABB;1SBL231501R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-81;Relais, Schütze;24 V;;;;;;;;;;3471523014909;;
-ABB AFC26-30-00-84 – Schütz, 11 kW, 110 V 50 Hz / 110-120 V 6;ABB.1SBL231001R8400;ABB;1SBL231001R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-84;Relais, Schütze;110 V;;;;;;;;;;3471523014763;;11 kW
+ABB AFC26-22-00-81 – Schütz, 4-polig, 24 V 50/60 Hz;ABB.1SBL231501R8100;ABB;1SBL231501R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-81;Relais, Schütze;24 V;;;;45;86;101;;;;3471523014909;;
+ABB AFC26-30-00-84 – Schütz, 11 kW, 110 V 50 Hz / 110-120 V 6;ABB.1SBL231001R8400;ABB;1SBL231001R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-84;Relais, Schütze;110 V;;;;45;86;86;;;;3471523014763;;11 kW
 ABB AF26-30-00K-12 – Schütz, 11 kW, 48-130 V 50/60 Hz / DC, P;ABB.1SBL237005R1200;ABB;1SBL237005R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF26-30-00K-12;Relais, Schütze;130 V;;;;45;86;86;;;;3471523154926;;11 kW
 ABB TM-C 50/12-24 – Steuertransformator Einphasig, 50 VA, Se;ABB.2CSM207113R0801;ABB;2CSM207113R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-C 50/12-24;Relais, Schütze;;;;;;;;;;;8012542071136;;
 ABB TM-C 2500/115-230 – Steuertransformator Einphasig, 2500 VA,;ABB.2CSM207173R0801;ABB;2CSM207173R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-C 2500/115-230;Relais, Schütze;;;;;;;;;;;8012542071730;;
 ABB TM-C 320/12-24 – Steuertransformator Einphasig, 320 VA, S;ABB.2CSM236843R0801;ABB;2CSM236843R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-C 320/12-24;Relais, Schütze;;;;;;;;;;;8012542368434;;
-ABB AFC26-30-00K-80 – Schütz, 11 kW, 220-230 V 50 Hz / 230-240;ABB.1SBL231005R8000;ABB;1SBL231005R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-80;Relais, Schütze;230 V;;;;;;;;;;3471523014794;;11 kW
+ABB AFC26-30-00K-80 – Schütz, 11 kW, 220-230 V 50 Hz / 230-240;ABB.1SBL231005R8000;ABB;1SBL231005R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-80;Relais, Schütze;230 V;;;;45;86;86;;;;3471523014794;;11 kW
 ABB BN6 – Stößel für Kleinschütze, (50VPE);ABB.GJL1201904R0001;ABB;GJL1201904R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;BN6;Relais, Schütze;;;;;;;;;;;4013614051098;;
-ABB AFC26-22-00-80 – Schütz, 4-polig, 220-230 V 50 Hz / 230-2;ABB.1SBL231501R8000;ABB;1SBL231501R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-80;Relais, Schütze;230 V;;;;;;;;;;3471523014893;;
+ABB AFC26-22-00-80 – Schütz, 4-polig, 220-230 V 50 Hz / 230-2;ABB.1SBL231501R8000;ABB;1SBL231501R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-80;Relais, Schütze;230 V;;;;45;86;101;;;;3471523014893;;
 ABB BP65-4 – Adapter, für A40 A75 auf AF40 AF65;ABB.1SBN113403T1000;ABB;1SBN113403T1000;;;1;stk;Schaltgerät / Relais / Schütz;;;BP65-4;Relais, Schütze;;;;;;;;;;;3471523130982;;
 ABB BP96-4 – Adapter, für A95, A110 auf AF80, AF96;ABB.1SBN113903T1000;ABB;1SBN113903T1000;;;1;stk;Schaltgerät / Relais / Schütz;;;BP96-4;Relais, Schütze;;;;;;;;;;;3471523130999;;
 ABB TM-C 2000/12-24 – Steuertransformator Einphasig, 2000 VA,;ABB.2CSM292853R0801;ABB;2CSM292853R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-C 2000/12-24;Relais, Schütze;;;;;;;;;;;8012542928539;;
 ABB BPR65-4 – Befestigungsriegel für Schütze, AF40 A;ABB.1SBN113405R1000;ABB;1SBN113405R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;BPR65-4;Relais, Schütze;;;;;;;;;;;3471523131163;;
-ABB AFC26-30-00K-80H – Schütz, 11 kW, 220-230 V 50/60 Hz, mit P;ABB.1SBL231035R8000;ABB;1SBL231035R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-80H;Relais, Schütze;230 V;;;;;;;;;;3471525000337;;11 kW
+ABB AFC26-30-00K-80H – Schütz, 11 kW, 220-230 V 50/60 Hz, mit P;ABB.1SBL231035R8000;ABB;1SBL231035R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-80H;Relais, Schütze;230 V;;;;45;86;86;;;;3471525000337;;11 kW
 ABB VM300/460V – Mechanische Verriegelung, passend für A(;ABB.1SFN035101R1000;ABB;1SFN035101R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;VM300/460V;Relais, Schütze;;;;;;;;;;;7320500222119;;
 ABB TM-I 200/115-230 P – Steuer/Trenntrafo Einphasig, 200 VA, Sek;ABB.2CSM204513R0801;ABB;2CSM204513R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-I 200/115-230 P;Relais, Schütze;;;;;;;;;;;8012542045137;;
 ABB VM300/460H – Mechanische Verriegelung, passend für A(;ABB.1SFN035100R1000;ABB;1SFN035100R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;VM300/460H;Relais, Schütze;;;;;;;;;;;7320500222096;;
@@ -3057,50 +3057,50 @@ ABB BP38-4 – Adapter, bei Umbau von A- auf AF-Schütze;ABB.1SBN112303T1000;ABB
 ABB VM205/265 – Mechanische Verriegelung, passend für AF;ABB.1SFN035203R1000;ABB;1SFN035203R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;VM205/265;Relais, Schütze;;;;;;;;;;;7320500494813;;
 ABB E290-32-20/230-60 – Stromstoßschalter 60 Hz, 2 Schließer, 32;ABB.2TAZ362000R2012;ABB;2TAZ362000R2012;;;1;stk;Schaltgerät / Relais / Schütz;;;E290-32-20/230-60;Relais, Schütze;;;;;;;;;;;7612271504519;;
 ABB WA4-10 – Mechanische Verklinkung, 24 V DC, für AF;ABB.1SBN040100R1010;ABB;1SBN040100R1010;;;1;stk;Schaltgerät / Relais / Schütz;;;WA4-10;Relais, Schütze;24 V DC;;;;;;;;;;3471523131057;;
-ABB AFC26-30-00-86 – Schütz, 11 kW, 400-415 V 50 Hz / 415-440;ABB.1SBL231001R8600;ABB;1SBL231001R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-86;Relais, Schütze;415 V;;;;;;;;;;3471523014770;;11 kW
-ABB AFC26-30-00-81 – Schütz, 11 kW, 24 V 50/60 Hz;ABB.1SBL231001R8100;ABB;1SBL231001R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-81;Relais, Schütze;24 V;;;;;;;;;;3471523014657;;11 kW
+ABB AFC26-30-00-86 – Schütz, 11 kW, 400-415 V 50 Hz / 415-440;ABB.1SBL231001R8600;ABB;1SBL231001R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-86;Relais, Schütze;415 V;;;;45;86;86;;;;3471523014770;;11 kW
+ABB AFC26-30-00-81 – Schütz, 11 kW, 24 V 50/60 Hz;ABB.1SBL231001R8100;ABB;1SBL231001R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-81;Relais, Schütze;24 V;;;;45;86;86;;;;3471523014657;;11 kW
 ABB TM-I 2500/115-230 P – Steuer/Trenntrafo Einphasig, 2500 VA, Se;ABB.2CSM204363R0801;ABB;2CSM204363R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-I 2500/115-230 P;Relais, Schütze;;;;;;;;;;;8012542043638;;
 ABB TM-I 2000/115-230 P – Steuer/Trenntrafo Einphasig, 2000 VA, Se;ABB.2CSM204383R0801;ABB;2CSM204383R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-I 2000/115-230 P;Relais, Schütze;;;;;;;;;;;8012542043836;;
-ABB AFC26-22-00-88 – Schütz, 4-polig, 230-240 V 50 Hz / 240-2;ABB.1SBL231501R8800;ABB;1SBL231501R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-88;Relais, Schütze;240 V;;;;;;;;;;3471523014930;;
-ABB AFC26-40-00-88 – Schütz, 4-polig, 230-240 V 50 Hz / 240-2;ABB.1SBL231201R8800;ABB;1SBL231201R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-88;Relais, Schütze;240 V;;;;;;;;;;3471523014886;;
+ABB AFC26-22-00-88 – Schütz, 4-polig, 230-240 V 50 Hz / 240-2;ABB.1SBL231501R8800;ABB;1SBL231501R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-88;Relais, Schütze;240 V;;;;45;86;101;;;;3471523014930;;
+ABB AFC26-40-00-88 – Schütz, 4-polig, 230-240 V 50 Hz / 240-2;ABB.1SBL231201R8800;ABB;1SBL231201R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-88;Relais, Schütze;240 V;;;;45;86;101;;;;3471523014886;;
 ABB TM-I 320/115-230 P – Steuer/Trenntrafo Einphasig, 320 VA, Sek;ABB.2CSM204493R0801;ABB;2CSM204493R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-I 320/115-230 P;Relais, Schütze;;;;;;;;;;;8012542044932;;
 ABB TM-I 1000/115-230 P – Steuer/Trenntrafo Einphasig, 1000 VA, Se;ABB.2CSM204413R0801;ABB;2CSM204413R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-I 1000/115-230 P;Relais, Schütze;;;;;;;;;;;8012542044130;;
-ABB AFC26-40-00-86 – Schütz, 4-polig, 400-415 V 50 Hz / 415-4;ABB.1SBL231201R8600;ABB;1SBL231201R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-86;Relais, Schütze;415 V;;;;;;;;;;3471523014879;;
+ABB AFC26-40-00-86 – Schütz, 4-polig, 400-415 V 50 Hz / 415-4;ABB.1SBL231201R8600;ABB;1SBL231201R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-86;Relais, Schütze;415 V;;;;45;86;101;;;;3471523014879;;
 ABB TM-C 250/12-24 – Steuertransformator Einphasig, 250 VA, S;ABB.2CSM207093R0801;ABB;2CSM207093R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-C 250/12-24;Relais, Schütze;;;;;;;;;;;8012542070931;;
-ABB AFC26-30-00-80H – Schütz, 11 kW, 220-230 V 50/60 Hz, erfül;ABB.1SBL231034R8000;ABB;1SBL231034R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-80H;Relais, Schütze;230 V;;;;;;;;;;3471525000320;;11 kW
-ABB AFC26-30-00-85 – Schütz, 11 kW, 380-400 V 50 Hz / 400-415;ABB.1SBL231001R8500;ABB;1SBL231001R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-85;Relais, Schütze;400 V;;;;;;;;;;3471523022386;;11 kW
+ABB AFC26-30-00-80H – Schütz, 11 kW, 220-230 V 50/60 Hz, erfül;ABB.1SBL231034R8000;ABB;1SBL231034R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-80H;Relais, Schütze;230 V;;;;45;86;86;;;;3471525000320;;11 kW
+ABB AFC26-30-00-85 – Schütz, 11 kW, 380-400 V 50 Hz / 400-415;ABB.1SBL231001R8500;ABB;1SBL231001R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-85;Relais, Schütze;400 V;;;;45;86;86;;;;3471523022386;;11 kW
 ABB WA4-14 – Mechanische Verklinkung, 250-500 V 50/60;ABB.1SBN040100R1014;ABB;1SBN040100R1014;;;1;stk;Schaltgerät / Relais / Schütz;;;WA4-14;Relais, Schütze;500 V;;;;;;;;;;3471523131095;;
 ABB E291S-16-20/24 – Serien-Stromstoßschalter Spule 24 V AC/1;ABB.2TAZ313000R2042;ABB;2TAZ313000R2042;;;1;stk;Schaltgerät / Relais / Schütz;;;E291S-16-20/24;Relais, Schütze;24 V AC;;;;;;;;;;7612270939930;24 V AC;
 ABB TM-I 1600/115-230 P – Steuer/Trenntrafo Einphasig, 1600 VA, Se;ABB.2CSM204403R0801;ABB;2CSM204403R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-I 1600/115-230 P;Relais, Schütze;;;;;;;;;;;8012542044031;;
 ABB MARN220AR – Hilfskontaktblock 2S, frontseitig anbaub;ABB.1SAL103349R9906;ABB;1SAL103349R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MARN220AR;Relais, Schütze;;;;;;;;;;;4013614550287;;
 ABB MARN404AT – Hilfskontaktblock 4Ö, Schraubanschluss,;ABB.1SAL100987R9906;ABB;1SAL100987R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MARN404AT;Relais, Schütze;;;;;;;;;;;4013614550218;;
-ABB AFC26-30-00K-86 – Schütz, 11 kW, 400-415 V 50 Hz / 415-440;ABB.1SBL231005R8600;ABB;1SBL231005R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-86;Relais, Schütze;415 V;;;;;;;;;;3471523014824;;11 kW
+ABB AFC26-30-00K-86 – Schütz, 11 kW, 400-415 V 50 Hz / 415-440;ABB.1SBL231005R8600;ABB;1SBL231005R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-86;Relais, Schütze;415 V;;;;45;86;86;;;;3471523014824;;11 kW
 ABB MARN211AR – Hilfskontaktblock 1S/1Ö, frontseitig anb;ABB.1SAL103350R9906;ABB;1SAL103350R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MARN211AR;Relais, Schütze;;;;;;;;;;;4013614550294;;
-ABB AFC26-40-00-84 – Schütz, 4-polig, 110 V 50 Hz / 110-120 V;ABB.1SBL231201R8400;ABB;1SBL231201R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-84;Relais, Schütze;110 V;;;;;;;;;;3471523014862;;
+ABB AFC26-40-00-84 – Schütz, 4-polig, 110 V 50 Hz / 110-120 V;ABB.1SBL231201R8400;ABB;1SBL231201R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-84;Relais, Schütze;110 V;;;;45;86;101;;;;3471523014862;;
 ABB FLD XT2-XT4 F/P – Verriegelung in AUS-Position mit PLL, Fe;ABB.1SDA066635R1;ABB;1SDA066635R1;;;1;stk;Schaltgerät / Relais / Schütz;;;FLD XT2-XT4 F/P;Relais, Schütze;;;;;;;;;;;8015644693664;;
-ABB AFC26-40-00-80 – Schütz, 4-polig, 220-230 V 50 Hz / 230-2;ABB.1SBL231201R8000;ABB;1SBL231201R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-80;Relais, Schütze;230 V;;;;;;;;;;3471523014848;;
+ABB AFC26-40-00-80 – Schütz, 4-polig, 220-230 V 50 Hz / 230-2;ABB.1SBL231201R8000;ABB;1SBL231201R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-80;Relais, Schütze;230 V;;;;45;86;101;;;;3471523014848;;
 ABB AF26-30-11-14 – Schütz, 11 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL237001R1411;ABB;1SBL237001R1411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF26-30-11-14;Relais, Schütze;500 V;;;;45;86;86;;;;3471523111042;;11 kW
 ABB TM-C 630/12-24 – Steuertransformator Einphasig, 630 VA, S;ABB.2CSM236813R0801;ABB;2CSM236813R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-C 630/12-24;Relais, Schütze;;;;;;;;;;;8012542368137;;
-ABB AFC26-22-00-86 – Schütz, 4-polig, 400-415 V 50 Hz / 415-4;ABB.1SBL231501R8600;ABB;1SBL231501R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-86;Relais, Schütze;415 V;;;;;;;;;;3471523014923;;
-ABB AFC26-30-00K-81 – Schütz, 11 kW, 24 V 50/60 Hz, Push-In An;ABB.1SBL231005R8100;ABB;1SBL231005R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-81;Relais, Schütze;24 V;;;;;;;;;;3471523014800;;11 kW
+ABB AFC26-22-00-86 – Schütz, 4-polig, 400-415 V 50 Hz / 415-4;ABB.1SBL231501R8600;ABB;1SBL231501R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-86;Relais, Schütze;415 V;;;;45;86;101;;;;3471523014923;;
+ABB AFC26-30-00K-81 – Schütz, 11 kW, 24 V 50/60 Hz, Push-In An;ABB.1SBL231005R8100;ABB;1SBL231005R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-81;Relais, Schütze;24 V;;;;45;86;86;;;;3471523014800;;11 kW
 ABB MARN220AT – Hilfskontaktblock 2S, Schraubanschluss,;ABB.1SAL100994R9906;ABB;1SAL100994R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MARN220AT;Relais, Schütze;;;;;;;;;;;4013614550171;;
 ABB AF265-30-00-11 – Schütz, 132 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SFL547002R1100;ABB;1SFL547002R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-30-00-11;Relais, Schütze;60 V;;;;140;225;180;;;;7320500481134;;132 kW
-ABB AFC26-30-00K-84 – Schütz, 11 kW, 110 V 50 Hz / 110-120 V 6;ABB.1SBL231005R8400;ABB;1SBL231005R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-84;Relais, Schütze;110 V;;;;;;;;;;3471523014817;;11 kW
+ABB AFC26-30-00K-84 – Schütz, 11 kW, 110 V 50 Hz / 110-120 V 6;ABB.1SBL231005R8400;ABB;1SBL231005R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-84;Relais, Schütze;110 V;;;;45;86;86;;;;3471523014817;;11 kW
 ABB WA4-12 – Mechanische Verklinkung, 48-130 V 50/60;ABB.1SBN040100R1012;ABB;1SBN040100R1012;;;1;stk;Schaltgerät / Relais / Schütz;;;WA4-12;Relais, Schütze;130 V;;;;;;;;;;3471523131071;;
-ABB AFC26-22-00-85 – Schütz, 4-polig, 380-400 V 50 Hz / 400-4;ABB.1SBL231501R8500;ABB;1SBL231501R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-85;Relais, Schütze;400 V;;;;;;;;;;3471523022416;;
+ABB AFC26-22-00-85 – Schütz, 4-polig, 380-400 V 50 Hz / 400-4;ABB.1SBL231501R8500;ABB;1SBL231501R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-22-00-85;Relais, Schütze;400 V;;;;45;86;101;;;;3471523022416;;
 ABB MARN413AR – Hilfskontaktblock 1S/3Ö, frontseitig anb;ABB.1SAL103355R9906;ABB;1SAL103355R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MARN413AR;Relais, Schütze;;;;;;;;;;;4013614550386;;
-ABB AFC26-40-00-85 – Schütz, 4-polig, 380-400 V 50 Hz / 400-4;ABB.1SBL231201R8500;ABB;1SBL231201R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-85;Relais, Schütze;400 V;;;;;;;;;;3471523022409;;
+ABB AFC26-40-00-85 – Schütz, 4-polig, 380-400 V 50 Hz / 400-4;ABB.1SBL231201R8500;ABB;1SBL231201R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-85;Relais, Schütze;400 V;;;;45;86;101;;;;3471523022409;;
 ABB MARN440AT – Hilfskontaktblock 4S, Schraubanschluss,;ABB.1SAL100991R9906;ABB;1SAL100991R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MARN440AT;Relais, Schütze;;;;;;;;;;;4013614550256;;
 ABB AF265-30-00-12 – Schütz, 132 kW, 48-130 V 50/60 Hz / DC;ABB.1SFL547002R1200;ABB;1SFL547002R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-30-00-12;Relais, Schütze;130 V;;;;140;225;180;;;;7320500482186;;132 kW
 ABB TM-C-DIN – Montagelasche für Din-Schiene, max. 160;ABB.2CSM201033R0801;ABB;2CSM201033R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-C-DIN;Relais, Schütze;;;;;;;;;;;8012542010333;;
 ABB MC1A301ARJ – Kleinschütz, 4 kW, 3S, Hiko: 1Ö, 110-115;ABB.1SAL100175R9901;ABB;1SAL100175R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A301ARJ;Relais, Schütze;;;;;45;48;68;;;;4013614543722;;4 kW
 ABB ASKI Gateway industr – ASKI Industrial NAT GW/Firewall 1x WAN/;ABB.1SDA127144R1;ABB;1SDA127144R1;;;1;stk;Schaltgerät / Relais / Schütz;;;ASKI Gateway industr;Relais, Schütze;;;;;;;;;;;8056221286619;;
-ABB AFC30-30-00K-85 – Schütz, 15 kW, 380-400 V 50 Hz / 400-415;ABB.1SBL271005R8500;ABB;1SBL271005R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-85;Relais, Schütze;400 V;;;;;;;;;;3471523022430;;15 kW
-ABB AFC26-40-00-81 – Schütz, 4-polig, 24 V 50/60 Hz;ABB.1SBL231201R8100;ABB;1SBL231201R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-81;Relais, Schütze;24 V;;;;;;;;;;3471523014855;;
+ABB AFC30-30-00K-85 – Schütz, 15 kW, 380-400 V 50 Hz / 400-415;ABB.1SBL271005R8500;ABB;1SBL271005R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-85;Relais, Schütze;400 V;;;;45;86;86;;;;3471523022430;;15 kW
+ABB AFC26-40-00-81 – Schütz, 4-polig, 24 V 50/60 Hz;ABB.1SBL231201R8100;ABB;1SBL231201R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-40-00-81;Relais, Schütze;24 V;;;;45;86;101;;;;3471523014855;;
 ABB MARN404AR – Hilfskontaktblock 4Ö, frontseitig anbaub;ABB.1SAL103300R9906;ABB;1SAL103300R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MARN404AR;Relais, Schütze;;;;;;;;;;;4013614550348;;
-ABB AFC30-30-00K-80 – Schütz, 15 kW, 220-230 V 50 Hz / 230-240;ABB.1SBL271005R8000;ABB;1SBL271005R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-80;Relais, Schütze;230 V;;;;;;;;;;3471523014992;;15 kW
+ABB AFC30-30-00K-80 – Schütz, 15 kW, 220-230 V 50 Hz / 230-240;ABB.1SBL271005R8000;ABB;1SBL271005R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-80;Relais, Schütze;230 V;;;;45;86;86;;;;3471523014992;;15 kW
 ABB AF26-30-00L-14 – LampenSchütz, 11 kW, 250-500 V 50/60 Hz;ABB.1SBL237081R1400;ABB;1SBL237081R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF26-30-00L-14;Relais, Schütze;500 V;;;;45;86;86;;;;3471523135840;;11 kW
-ABB AFC30-30-00K-84 – Schütz, 15 kW, 110 V 50 Hz / 110-120 V 6;ABB.1SBL271005R8400;ABB;1SBL271005R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-84;Relais, Schütze;110 V;;;;;;;;;;3471523015012;;15 kW
+ABB AFC30-30-00K-84 – Schütz, 15 kW, 110 V 50 Hz / 110-120 V 6;ABB.1SBL271005R8400;ABB;1SBL271005R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-84;Relais, Schütze;110 V;;;;45;86;86;;;;3471523015012;;15 kW
 ABB TM-I 50/115-230 P – Steuer-/Trenntrafo Einphasig, 50 VA, Sek;ABB.2CSM204583R0801;ABB;2CSM204583R0801;;;1;stk;Schaltgerät / Relais / Schütz;;;TM-I 50/115-230 P;Relais, Schütze;;;;;;;;;;;8012542045830;;
 ABB WA4-11 – Mechanische Verklinkung, 24-60 V 50/60 H;ABB.1SBN040100R1011;ABB;1SBN040100R1011;;;1;stk;Schaltgerät / Relais / Schütz;;;WA4-11;Relais, Schütze;60 V;;;;;;;;;;3471523131064;;
 ABB AF265-30-11-14 – Schütz, 132 kW, 250-500V 50-60Hz / DC;ABB.1SFL547002R1411;ABB;1SFL547002R1411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-30-11-14;Relais, Schütze;500V;;;;140;225;180;;;;7320500481219;;132 kW
@@ -3109,18 +3109,18 @@ ABB MC1A301AR1 – Kleinschütz, 4 kW, 3S, Hiko: 1Ö, 24 V 50;ABB.1SAL103399R990
 ABB K6-22Z-27 – Kleinhilfsschütz, 100 V 40-450 Hz;ABB.GJH1211001R2227;ABB;GJH1211001R2227;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-22Z-27;Relais, Schütze;100 V;;;;52.5;57.5;46.5;;;;4013614049163;;
 ABB MC1A301ATW – Kleinschütz, 4 kW, 3S, Hiko: 1Ö, 415-440;ABB.1SAL102636R9901;ABB;1SAL102636R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A301ATW;Relais, Schütze;;;;;45;48;68;;;;4013614541513;;4 kW
 ABB WRB-1000 – Bowdenzug, Länge 1000 mm, (100VPE);ABB.1SAZ701903L1013;ABB;1SAZ701903L1013;;;1;stk;Schaltgerät / Relais / Schütz;;;WRB-1000;Relais, Schütze;;;;;;;;;;;4013614493317;;
-ABB AFC30-30-00K-86 – Schütz, 15 kW, 400-415 V 50 Hz / 415-440;ABB.1SBL271005R8600;ABB;1SBL271005R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-86;Relais, Schütze;415 V;;;;;;;;;;3471523015029;;15 kW
-ABB AFC30-30-00-86 – Schütz, 15 kW, 400-415 V 50 Hz / 415-440;ABB.1SBL271001R8600;ABB;1SBL271001R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-86;Relais, Schütze;415 V;;;;;;;;;;3471523014978;;15 kW
+ABB AFC30-30-00K-86 – Schütz, 15 kW, 400-415 V 50 Hz / 415-440;ABB.1SBL271005R8600;ABB;1SBL271005R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-86;Relais, Schütze;415 V;;;;45;86;86;;;;3471523015029;;15 kW
+ABB AFC30-30-00-86 – Schütz, 15 kW, 400-415 V 50 Hz / 415-440;ABB.1SBL271001R8600;ABB;1SBL271001R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-86;Relais, Schütze;415 V;;;;45;86;86;;;;3471523014978;;15 kW
 ABB K6-22Z-22 – Kleinhilfsschütz, 60 V 40-450 Hz;ABB.GJH1211001R2222;ABB;GJH1211001R2222;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-22Z-22;Relais, Schütze;60 V;;;;52.5;57.5;46.5;;;;4013614049156;;
 ABB WA4-96-11 – Mechanische Verklinkung, 24-60 V 50/60 H;ABB.1SBN040200R1011;ABB;1SBN040200R1011;;;1;stk;Schaltgerät / Relais / Schütz;;;WA4-96-11;Relais, Schütze;60 V;;;;;;;;;;3471523131101;;
-ABB AFC26-30-00K-85 – Schütz, 11 kW, 380-400 V 50 Hz / 400-415;ABB.1SBL231005R8500;ABB;1SBL231005R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-85;Relais, Schütze;400 V;;;;;;;;;;3471523022393;;11 kW
+ABB AFC26-30-00K-85 – Schütz, 11 kW, 380-400 V 50 Hz / 400-415;ABB.1SBL231005R8500;ABB;1SBL231005R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-85;Relais, Schütze;400 V;;;;45;86;86;;;;3471523022393;;11 kW
 ABB AF26-30-22-14 – Schütz, 11 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL237001R1422;ABB;1SBL237001R1422;;;1;stk;Schaltgerät / Relais / Schütz;;;AF26-30-22-14;Relais, Schütze;500 V;;;;45;86;86;;;;3471523111141;;11 kW
 ABB MARN211AT – Hilfskontaktblock 1S/1Ö, Schraubanschlus;ABB.1SAL100993R9906;ABB;1SAL100993R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MARN211AT;Relais, Schütze;;;;;;;;;;;4013614550164;;
 ABB AF26-30-00L-13 – LampenSchütz, 11 kW, 100-250 V 50/60 Hz;ABB.1SBL237081R1300;ABB;1SBL237081R1300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF26-30-00L-13;Relais, Schütze;250 V;;;;45;86;86;;;;3471523135833;;11 kW
-ABB AFC26-30-00K-88 – Schütz, 11 kW, 230-240 V 50 Hz / 240-260;ABB.1SBL231005R8800;ABB;1SBL231005R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-88;Relais, Schütze;240 V;;;;;;;;;;3471523014831;;11 kW
+ABB AFC26-30-00K-88 – Schütz, 11 kW, 230-240 V 50 Hz / 240-260;ABB.1SBL231005R8800;ABB;1SBL231005R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00K-88;Relais, Schütze;240 V;;;;45;86;86;;;;3471523014831;;11 kW
 ABB AFC38-22-00-88 – Schütz, 4-polig, 230-240 V 50 Hz / 240-2;ABB.1SBL291501R8800;ABB;1SBL291501R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-22-00-88;Relais, Schütze;240 V;;;;;;;;;;3471523016392;;
 ABB TM15/12 – Klingeltransformator 15 VA, 12 V AC;ABB.2CSM228735R0802;ABB;2CSM228735R0802;;;1;stk;Schaltgerät / Relais / Schütz;;;TM15/12;Relais, Schütze;12 V AC;;;;;;;;;;8012542287353;;
-ABB AFC38-30-00-86 – Schütz, 18,5 kW, 400-415 V 50 Hz / 415-4;ABB.1SBL291001R8600;ABB;1SBL291001R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-86;Relais, Schütze;415 V;;;;;;;;;;3471523015074;;18,5 kW
+ABB AFC38-30-00-86 – Schütz, 18,5 kW, 400-415 V 50 Hz / 415-4;ABB.1SBL291001R8600;ABB;1SBL291001R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-86;Relais, Schütze;415 V;;;;45;86;86;;;;3471523015074;;18,5 kW
 ABB AF265-30-11-12 – Schütz, 132 kW, 48-130 V 50/60 Hz / DC;ABB.1SFL547002R1211;ABB;1SFL547002R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-30-11-12;Relais, Schütze;130 V;;;;140;225;180;;;;7320500481165;;132 kW
 ABB WA4-96-14 – Mechanische Verklinkung, 250-500 V 50/60;ABB.1SBN040200R1014;ABB;1SBN040200R1014;;;1;stk;Schaltgerät / Relais / Schütz;;;WA4-96-14;Relais, Schütze;500 V;;;;;;;;;;3471523131132;;
 ABB MC1A301ATY – Kleinschütz, 4 kW, 3S, Hiko: 1Ö, 500 V 5;ABB.1SAL102637R9901;ABB;1SAL102637R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A301ATY;Relais, Schütze;500 V;;;;45;48;68;;;;4013614541520;;4 kW
@@ -3128,11 +3128,11 @@ ABB AFC38-22-00-80 – Schütz, 4-polig, 220-230 V 50 Hz / 230-2;ABB.1SBL291501R
 ABB MARN413AT – Hilfskontaktblock 1S/3Ö, Schraubanschlus;ABB.1SAL100988R9906;ABB;1SAL100988R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MARN413AT;Relais, Schütze;;;;;;;;;;;4013614550225;;
 ABB WA4-96-12 – Mechanische Verklinkung, 48-130 V 50/60;ABB.1SBN040200R1012;ABB;1SBN040200R1012;;;1;stk;Schaltgerät / Relais / Schütz;;;WA4-96-12;Relais, Schütze;130 V;;;;;;;;;;3471523131118;;
 ABB AF265-30-00-33 – Schütz, 132 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL547002R3300;ABB;1SFL547002R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-30-00-33;Relais, Schütze;250 V;;;;140;225;180;;;;7320500504727;;132 kW
-ABB AFC30-30-00K-81 – Schütz, 15 kW, 24 V 50/60 Hz, Push-In An;ABB.1SBL271005R8100;ABB;1SBL271005R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-81;Relais, Schütze;24 V;;;;;;;;;;3471523015005;;15 kW
+ABB AFC30-30-00K-81 – Schütz, 15 kW, 24 V 50/60 Hz, Push-In An;ABB.1SBL271005R8100;ABB;1SBL271005R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-81;Relais, Schütze;24 V;;;;45;86;86;;;;3471523015005;;15 kW
 ABB MC1A301ATN – Kleinschütz, 4 kW, 3S, Hiko: 1Ö, 220-240;ABB.1SAL100224R9901;ABB;1SAL100224R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A301ATN;Relais, Schütze;;;;;45;48;68;;;;4013614541490;;4 kW
 ABB MC1A301AR6 – Kleinschütz, 4 kW, 3S, Hiko: 1Ö, 220-230;ABB.1SAL102158R9901;ABB;1SAL102158R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A301AR6;Relais, Schütze;;;;;45;48;68;;;;4013614543715;;4 kW
 ABB WRB-400 – Bowdenzug, Länge 400 mm, (100VPE);ABB.1SAZ701903L1011;ABB;1SAZ701903L1011;;;1;stk;Schaltgerät / Relais / Schütz;;;WRB-400;Relais, Schütze;;;;;;;;;;;4013614493331;;
-ABB AFC30-30-00-80H – Schütz, 15 kW, 220-230 V 50/60 Hz, erfül;ABB.1SBL271034R8000;ABB;1SBL271034R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-80H;Relais, Schütze;230 V;;;;;;;;;;3471525000344;;15 kW
+ABB AFC30-30-00-80H – Schütz, 15 kW, 220-230 V 50/60 Hz, erfül;ABB.1SBL271034R8000;ABB;1SBL271034R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-80H;Relais, Schütze;230 V;;;;45;86;86;;;;3471525000344;;15 kW
 ABB MC1A301ATM – Kleinschütz, 4 kW, 3S, Hiko: 1Ö, 208-220;ABB.1SAL220348R9901;ABB;1SAL220348R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A301ATM;Relais, Schütze;;;;;;;;;;;4013614541483;;4 kW
 ABB AF26-40-00-12 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC;ABB.1SBL237201R1200;ABB;1SBL237201R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF26-40-00-12;Relais, Schütze;130 V;;;;45;86;86;;;;3471523115224;;
 ABB K6-22Z-F-84 – Kleinhilfsschütz, 110-127 V 40-450 Hz;ABB.GJH1211003R8224;ABB;GJH1211003R8224;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-22Z-F-84;Relais, Schütze;127 V;;;;52.5;57.5;46.5;;;;4013614187797;;
@@ -3140,11 +3140,11 @@ ABB K6-22Z-F-85 – Kleinhilfsschütz, 380-415 V 40-450 Hz;ABB.GJH1211003R8225;A
 ABB MO132-4.0B – Kurzschlussschutzschalter MO132, für Bah;ABB.1SAM360200R1008;ABB;1SAM360200R1008;;;1;stk;Schaltgerät / Relais / Schütz;;;MO132-4.0B;Relais, Schütze;;;;;;;;;;;4013614521553;;
 ABB MC1A301AT9 – Kleinschütz, 4 kW, 3S, Hiko: 1Ö, 48 V 50;ABB.1SAL100320R9901;ABB;1SAL100320R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A301AT9;Relais, Schütze;48 V;;;;45;48;68;;;;4013614541469;;4 kW
 ABB AFC38-22-00-81 – Schütz, 4-polig, 24 V 50/60 Hz;ABB.1SBL291501R8100;ABB;1SBL291501R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-22-00-81;Relais, Schütze;24 V;;;;;;;;;;3471523015180;;
-ABB AFC38-30-00-84 – Schütz, 18,5 kW, 110 V 50 Hz / 110-120 V;ABB.1SBL291001R8400;ABB;1SBL291001R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-84;Relais, Schütze;110 V;;;;;;;;;;3471523015067;;18,5 kW
-ABB AFC30-30-00K-88 – Schütz, 15 kW, 230-240 V 50 Hz / 240-260;ABB.1SBL271005R8800;ABB;1SBL271005R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-88;Relais, Schütze;240 V;;;;;;;;;;3471523015036;;15 kW
+ABB AFC38-30-00-84 – Schütz, 18,5 kW, 110 V 50 Hz / 110-120 V;ABB.1SBL291001R8400;ABB;1SBL291001R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-84;Relais, Schütze;110 V;;;;45;86;86;;;;3471523015067;;18,5 kW
+ABB AFC30-30-00K-88 – Schütz, 15 kW, 230-240 V 50 Hz / 240-260;ABB.1SBL271005R8800;ABB;1SBL271005R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00K-88;Relais, Schütze;240 V;;;;45;86;86;;;;3471523015036;;15 kW
 ABB AF265-30-11-34 – Schütz, 132 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL547002R3411;ABB;1SFL547002R3411;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-30-11-34;Relais, Schütze;500 V;;;;140;225;180;;;;7320500504680;;132 kW
 ABB K6-22Z-F-01 – Kleinhilfsschütz, 24 V 40-450 Hz;ABB.GJH1211003R0221;ABB;GJH1211003R0221;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-22Z-F-01;Relais, Schütze;24 V;;;;52.5;57.5;46.5;;;;4013614049231;;
-ABB AFC30-30-00-85 – Schütz, 15 kW, 380-400 V 50 Hz / 400-415;ABB.1SBL271001R8500;ABB;1SBL271001R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-85;Relais, Schütze;400 V;;;;;;;;;;3471523022423;;15 kW
+ABB AFC30-30-00-85 – Schütz, 15 kW, 380-400 V 50 Hz / 400-415;ABB.1SBL271001R8500;ABB;1SBL271001R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-85;Relais, Schütze;400 V;;;;45;86;86;;;;3471523022423;;15 kW
 ABB MC1A301ATJ – Kleinschütz, 4 kW, 3S, Hiko: 1Ö, 110-115;ABB.1SAL100223R9901;ABB;1SAL100223R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A301ATJ;Relais, Schütze;;;;;45;48;68;;;;4013614541476;;4 kW
 ABB AF265-30-00-14 – Schütz, 132 kW, 250-500V 50-60Hz / DC;ABB.1SFL547002R1400;ABB;1SFL547002R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-30-00-14;Relais, Schütze;500V;;;;140;225;180;;;;7320500481202;;132 kW
 ABB LS32P52B11 – Standard-Positionsschalter Kunststoff-Ge;ABB.1SBV010352R1211;ABB;1SBV010352R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;LS32P52B11;Relais, Schütze;;;;;;;;;;;3471522614865;;
@@ -3152,7 +3152,7 @@ ABB AF265-30-11-33 – Schütz, 132 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL547002R
 ABB MARN422AR – Hilfskontaktblock 2S/2Ö, frontseitig anb;ABB.1SAL103354R9906;ABB;1SAL103354R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MARN422AR;Relais, Schütze;;;;;;;;;;;4013614550379;;
 ABB AFC38-22-00-85 – Schütz, 4-polig, 380-400 V 50 Hz / 400-4;ABB.1SBL291501R8500;ABB;1SBL291501R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-22-00-85;Relais, Schütze;400 V;;;;;;;;;;3471523022478;;
 ABB MARN440AR – Hilfskontaktblock 4S, frontseitig anbaub;ABB.1SAL103352R9906;ABB;1SAL103352R9906;;;1;stk;Schaltgerät / Relais / Schütz;;;MARN440AR;Relais, Schütze;;;;;;;;;;;4013614550355;;
-ABB AFC38-30-00-80H – Schütz, 18,5 kW, 220-230 V 50 Hz / 230-2;ABB.1SBL291034R8000;ABB;1SBL291034R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-80H;Relais, Schütze;230 V;;;;;;;;;;3471525000351;;18,5 kW
+ABB AFC38-30-00-80H – Schütz, 18,5 kW, 220-230 V 50 Hz / 230-2;ABB.1SBL291034R8000;ABB;1SBL291034R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-80H;Relais, Schütze;230 V;;;;45;86;86;;;;3471525000351;;18,5 kW
 ABB AF265-30-11-11 – Schütz, 132 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SFL547002R1111;ABB;1SFL547002R1111;;;1;stk;Schaltgerät / Relais / Schütz;;;AF265-30-11-11;Relais, Schütze;60 V;;;;140;225;180;;;;7320500481141;;132 kW
 ABB LS32P31B11 – Standard-Positionsschalter Kunststoff-Ge;ABB.1SBV010331R1211;ABB;1SBV010331R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;LS32P31B11;Relais, Schütze;;;;;;;;;;;3471522000415;;
 ABB K6-22Z-P-84 – Kleinhilfsschütz, 110-127 V 40-450 Hz;ABB.GJH1211009R8224;ABB;GJH1211009R8224;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-22Z-P-84;Relais, Schütze;127 V;;;;52.5;57.5;46.5;;;;4013614189142;;
@@ -3168,9 +3168,9 @@ ABB AFC38-22-00-86 – Schütz, 4-polig, 400-415 V 50 Hz / 415-4;ABB.1SBL291501R
 ABB K6-22E-80 – Kleinhilfsschütz, 220-240 V 40-450 Hz;ABB.GJH1211051R8220;ABB;GJH1211051R8220;;;1;stk;Schaltgerät / Relais / Schütz;;;K6-22E-80;Relais, Schütze;240 V;;;;52.5;57.5;46.5;;;;4013614153488;;
 ABB MC2C301ATB – Kleinschütz, 5,5 kW, 3S, Hiko: 1Ö, 12 V;ABB.1SAL103589R9902;ABB;1SAL103589R9902;;;1;stk;Schaltgerät / Relais / Schütz;;;MC2C301ATB;Relais, Schütze;12 V;;;;45;48;68;;;;4013614545177;;5,5 kW
 ABB LS32P51B11 – Standard-Positionsschalter Kunststoff-Ge;ABB.1SBV010351R1211;ABB;1SBV010351R1211;;;1;stk;Schaltgerät / Relais / Schütz;;;LS32P51B11;Relais, Schütze;;;;;;;;;;;3471522000453;;
-ABB AFC38-30-00-85 – Schütz, 18,5 kW, 380-400 V 50 Hz / 400-4;ABB.1SBL291001R8500;ABB;1SBL291001R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-85;Relais, Schütze;400 V;;;;;;;;;;3471523022447;;18,5 kW
+ABB AFC38-30-00-85 – Schütz, 18,5 kW, 380-400 V 50 Hz / 400-4;ABB.1SBL291001R8500;ABB;1SBL291001R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-85;Relais, Schütze;400 V;;;;45;86;86;;;;3471523022447;;18,5 kW
 ABB HK1-02K – Hilfsschalter 2Ö mit Push-In Klemmen, re;ABB.1SAM201902R1203;ABB;1SAM201902R1203;;;1;stk;Schaltgerät / Relais / Schütz;;;HK1-02K;Relais, Schütze;;;;;;;;;;;4013614523335;;
-ABB AFC38-30-00-81 – Schütz, 18,5 kW, 24 V 50/60 Hz;ABB.1SBL291001R8100;ABB;1SBL291001R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-81;Relais, Schütze;24 V;;;;;;;;;;3471523015050;;18,5 kW
+ABB AFC38-30-00-81 – Schütz, 18,5 kW, 24 V 50/60 Hz;ABB.1SBL291001R8100;ABB;1SBL291001R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-81;Relais, Schütze;24 V;;;;45;86;86;;;;3471523015050;;18,5 kW
 ABB WRH-F – Halter TF + EF, (100VPE);ABB.1SAZ701903L1001;ABB;1SAZ701903L1001;;;1;stk;Schaltgerät / Relais / Schütz;;;WRH-F;Relais, Schütze;;;;;;;;;;;4013614493348;;
 ABB MC1A301ATU – Kleinschütz, 4 kW, 3S, Hiko: 1Ö, 380-400;ABB.1SAL100225R9901;ABB;1SAL100225R9901;;;1;stk;Schaltgerät / Relais / Schütz;;;MC1A301ATU;Relais, Schütze;;;;;45;48;68;;;;4013614541506;;4 kW
 ABB NSL80E-81 – Hilfsschütz, 24 V DC, 8S;ABB.1SBH103001R8180;ABB;1SBH103001R8180;;;1;stk;Schaltgerät / Relais / Schütz;;;NSL80E-81;Relais, Schütze;24 V DC;;;;;;;;;;3471523056312;;
@@ -3644,7 +3644,7 @@ ABB MCRC022ATWD – Kleinhilfsschütz, 2S+2Ö, 24 V DC, Weitsp;ABB.1SAH220408R99
 ABB NF22EK-12 – Hilfsschütz, 48-130 V 50/60 Hz / DC, 2S+;ABB.1SBH137005R1222;ABB;1SBH137005R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;NF22EK-12;Relais, Schütze;130 V;;;;45;86;77;;;;3471523152526;;
 ABB MCRC013ATWJ – Kleinhilfsschütz, 1S+3Ö, 110 V DC, Weits;ABB.1SAH220446R9900;ABB;1SAH220446R9900;;;1;stk;Schaltgerät / Relais / Schütz;;;MCRC013ATWJ;Relais, Schütze;110 V DC;;;;;;;;;;4013614547218;;
 ABB NF31EK-12 – Hilfsschütz, 48-130 V 50/60 Hz / DC, 3S+;ABB.1SBH137005R1231;ABB;1SBH137005R1231;;;1;stk;Schaltgerät / Relais / Schütz;;;NF31EK-12;Relais, Schütze;130 V;;;;45;86;77;;;;3471523152625;;
-ABB NSL40E-81 – Hilfsschütz, 24 V DC, 4S;ABB.1SBH103001R8140;ABB;1SBH103001R8140;;;1;stk;Schaltgerät / Relais / Schütz;;;NSL40E-81;Relais, Schütze;24 V DC;;;;;;;;;;3471523056213;;
+ABB NSL40E-81 – Hilfsschütz, 24 V DC, 4S;ABB.1SBH103001R8140;ABB;1SBH103001R8140;;;1;stk;Schaltgerät / Relais / Schütz;;;NSL40E-81;Relais, Schütze;24 V DC;;;;45;68;72.5;;;;3471523056213;;
 ABB OT125G3-3DS – Lasttrennschalter OT Plus 125 A, Baugröß;ABB.1SCA162531R1001;ABB;1SCA162531R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OT125G3-3DS;Relais, Schütze;;125 A;;;;;;;;;6417019925646;;
 ABB LS21P45B11-U01 – Positionsschalter Kunststoff-Geh. grau I;ABB.1SBV016045R3801;ABB;1SBV016045R3801;;;1;stk;Schaltgerät / Relais / Schütz;;;LS21P45B11-U01;Relais, Schütze;;;;;;;;;;;3471522641717;;
 ABB MCRC022ATD – Kleinhilfsschütz, 2S+2Ö, 24 V DC, Schrau;ABB.1SAH100026R9900;ABB;1SAH100026R9900;;;1;stk;Schaltgerät / Relais / Schütz;;;MCRC022ATD;Relais, Schütze;24 V DC;;;;45;48;68;;;;4013614547102;;
@@ -3660,7 +3660,7 @@ ABB HF2.4-DOLE-24VDC – Elektronischer Kompaktstarter HF2.4-DOLE;ABB.1SAT123000
 ABB MCRC013ATWL – Kleinhilfsschütz, 1S+3Ö, 125 V DC, Weits;ABB.1SAH220447R9900;ABB;1SAH220447R9900;;;1;stk;Schaltgerät / Relais / Schütz;;;MCRC013ATWL;Relais, Schütze;125 V DC;;;;;;;;;;4013614547225;;
 ABB MC2A400ATM – Kleinschütz, 4-polig, 4S, 208-220 V 60 H;ABB.1SAL101912R9902;ABB;1SAL101912R9902;;;1;stk;Schaltgerät / Relais / Schütz;;;MC2A400ATM;Relais, Schütze;220 V;;;;45;48;68;;;;4013614544361;;
 ABB MCRC022ARWJD-RAIL – Kleinhilfsschütz, 2S+2Ö, 110 V DC, Ringk;ABB.1SAH102146R9910;ABB;1SAH102146R9910;;;1;stk;Schaltgerät / Relais / Schütz;;;MCRC022ARWJD-RAIL;Relais, Schütze;110 V DC;;;;45;48;68;;;;4013614549526;;
-ABB NSL22E-81 – Hilfsschütz, 24 V DC, 2S+2Ö;ABB.1SBH103001R8122;ABB;1SBH103001R8122;;;1;stk;Schaltgerät / Relais / Schütz;;;NSL22E-81;Relais, Schütze;24 V DC;;;;;;;;;;3471523056015;;
+ABB NSL22E-81 – Hilfsschütz, 24 V DC, 2S+2Ö;ABB.1SBH103001R8122;ABB;1SBH103001R8122;;;1;stk;Schaltgerät / Relais / Schütz;;;NSL22E-81;Relais, Schütze;24 V DC;;;;45;68;72.5;;;;3471523056015;;
 ABB MO132-0.4 – Kurzschlussschutzschalter MO132, 0.4A;ABB.1SAM360000R1003;ABB;1SAM360000R1003;;;1;stk;Schaltgerät / Relais / Schütz;;;MO132-0.4;Relais, Schütze;;0.4A;;;;;;;;;4013614400186;;
 ABB MCRC013ATWN – Kleinhilfsschütz, 1S+3Ö, 220 V DC, Weits;ABB.1SAH220448R9900;ABB;1SAH220448R9900;;;1;stk;Schaltgerät / Relais / Schütz;;;MCRC013ATWN;Relais, Schütze;220 V DC;;;;;;;;;;4013614547232;;
 ABB NF31EK-14 – Hilfsschütz, 250-500 V 50/60 Hz / DC, 3S;ABB.1SBH137005R1431;ABB;1SBH137005R1431;;;1;stk;Schaltgerät / Relais / Schütz;;;NF31EK-14;Relais, Schütze;500 V;;;;45;86;77;;;;3471523152649;;
@@ -4471,7 +4471,7 @@ ABB OTC125G3-3BS – Lastumschalter OT+ 3-polig 125 A, mit Di;ABB.1SCA162749R100
 ABB AF305-30-00-14 – Schütz, 160 kW, 250-500V 50-60Hz / DC;ABB.1SFL587002R1400;ABB;1SFL587002R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF305-30-00-14;Relais, Schütze;500V;;;;140;225;180;;;;7320500481790;;160 kW
 ABB OTC30G3-3BS – Lastumschalter OT+ 3-polig 30 A, mit Dir;ABB.1SCA162739R1001;ABB;1SCA162739R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTC30G3-3BS;Relais, Schütze;;30 A;;;;;;;;;6417019928074;;
 ABB AFC52-30-00-86 – Schütz, 22 kW, 400-415 V 50 Hz / 415-440;ABB.1SBL361001R8600;ABB;1SBL361001R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC52-30-00-86;Relais, Schütze;415 V;;;;;;;;;;3471523023406;;22 kW
-ABB AF09ZB-30-10K-23 – Schütz, 4 kW, 100-250 V 50/60 Hz / DC, P;ABB.1SBL136063R2310;ABB;1SBL136063R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10K-23;Relais, Schütze;250 V;;;;;;;;;;3471523008687;;4 kW
+ABB AF09ZB-30-10K-23 – Schütz, 4 kW, 100-250 V 50/60 Hz / DC, P;ABB.1SBL136063R2310;ABB;1SBL136063R2310;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10K-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523008687;;4 kW
 ABB B6-22-00-84 – Kleinschütz, 4-polig, 110-127 V 40-450 H;ABB.GJL1211501R8004;ABB;GJL1211501R8004;;;1;stk;Schaltgerät / Relais / Schütz;;;B6-22-00-84;Relais, Schütze;127 V;;;;52,5;57,5;46,7;;;;4013614189265;;
 ABB AF116-30-00-12 – Schütz, 55 kW, 48-130 V 50/60 Hz / DC, K;ABB.1SFL427001R1200;ABB;1SFL427001R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116-30-00-12;Relais, Schütze;130 V;;;;90;150;126;;;;7320500476390;;55 kW
 ABB AF30-30-22-14 – Schütz, 15 kW, 250-500 V 50/60 Hz / DC;ABB.1SBL277001R1422;ABB;1SBL277001R1422;;;1;stk;Schaltgerät / Relais / Schütz;;;AF30-30-22-14;Relais, Schütze;500 V;;;;45;86;86;;;;3471523111448;;15 kW
@@ -4494,7 +4494,7 @@ ABB B6-30-01-84 – Kleinschütz, 4 kW, 110-127 V 40-450 Hz;ABB.GJL1211001R8014;
 ABB AF305-40-22-13 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SFL587102R1322;ABB;1SFL587102R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF305-40-22-13;Relais, Schütze;250 V;;;;184;225;180;;;;7320500504994;;
 ABB AF116-30-00B-11 – Schütz, 55 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SFL427002R1100;ABB;1SFL427002R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116-30-00B-11;Relais, Schütze;60 V;;;;90;150;126;;;;7320500476499;;55 kW
 ABB AF305-40-22-14 – Schütz, 4-polig, 250-500 V 50/60 Hz / DC;ABB.1SFL587102R1422;ABB;1SFL587102R1422;;;1;stk;Schaltgerät / Relais / Schütz;;;AF305-40-22-14;Relais, Schütze;500 V;;;;184;225;180;;;;7320500504963;;
-ABB AFC40-30-11-88 – Schütz, 18,5 kW, 230-240 V 50 Hz / 240-2;ABB.1SBL341001R8811;ABB;1SBL341001R8811;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-88;Relais, Schütze;240 V;;;;;;;;;;3471523018822;;18,5 kW
+ABB AFC40-30-11-88 – Schütz, 18,5 kW, 230-240 V 50 Hz / 240-2;ABB.1SBL341001R8811;ABB;1SBL341001R8811;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-88;Relais, Schütze;240 V;;;;67;125.5;111;;;;3471523018822;;18,5 kW
 ABB AF116-30-00-34 – Schütz, 55 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL427001R3400;ABB;1SFL427001R3400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116-30-00-34;Relais, Schütze;500 V;;;;90;150;126;;;;7320500510353;;55 kW
 ABB AF116-30-00B-12 – Schütz, 55 kW, 48-130 V 50/60 Hz / DC, S;ABB.1SFL427002R1200;ABB;1SFL427002R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116-30-00B-12;Relais, Schütze;130 V;;;;90;150;126;;;;7320500476505;;55 kW
 ABB AF116-30-00B-14 – Schütz, 55 kW, 250-500 V 50/60 Hz / DC,;ABB.1SFL427002R1400;ABB;1SFL427002R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF116-30-00B-14;Relais, Schütze;500 V;;;;90;150;126;;;;7320500476529;;55 kW
@@ -4673,35 +4673,35 @@ ABB AF09Z-40-00-30 – Schütz, 4-polig, 24 V DC, Low Power Cons;ABB.1SBL136201R
 ABB AFC38-40-00-88 – Schütz, 4-polig, 230-240 V 50 Hz / 240-2;ABB.1SBL291201R8800;ABB;1SBL291201R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-40-00-88;Relais, Schütze;240 V;;;;;;;;;;3471523016361;;
 ABB AFC38-40-00-81 – Schütz, 4-polig, 24 V 50/60 Hz;ABB.1SBL291201R8100;ABB;1SBL291201R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-40-00-81;Relais, Schütze;24 V;;;;;;;;;;3471523016330;;
 ABB AF30-30-00K-14 – Schütz, 15 kW, 250-500 V 50/60 Hz / DC,;ABB.1SBL277005R1400;ABB;1SBL277005R1400;;;1;stk;Schaltgerät / Relais / Schütz;;;AF30-30-00K-14;Relais, Schütze;500 V;;;;45;86;86;;;;3471523155145;;15 kW
-ABB AFC40-30-11-80 – Schütz, 18,5 kW, 220-230 V 50 Hz / 230-2;ABB.1SBL341001R8011;ABB;1SBL341001R8011;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-80;Relais, Schütze;230 V;;;;;;;;;;3471523018747;;18,5 kW
+ABB AFC40-30-11-80 – Schütz, 18,5 kW, 220-230 V 50 Hz / 230-2;ABB.1SBL341001R8011;ABB;1SBL341001R8011;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-80;Relais, Schütze;230 V;;;;67;125.5;111;;;;3471523018747;;18,5 kW
 ABB AF09Z-30-22-23 – Schütz, 4 kW, 100-250 V 50/60 Hz / DC, L;ABB.1SBL136001R2322;ABB;1SBL136001R2322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09Z-30-22-23;Relais, Schütze;250 V;;;;45;86;110.5;;;;3471523113435;;4 kW
 ABB AF2850-30-11-70 – Schütz, 100-250 V 50/60 Hz / DC, 3-polig;ABB.1SFL687001R7011;ABB;1SFL687001R7011;;;1;stk;Schaltgerät / Relais / Schütz;;;AF2850-30-11-70;Relais, Schütze;250 V;;;;;;;;;;7320500515440;;
 ABB AF09Z-40-00-22 – Schütz, 4-polig, 48-130 V 50/60 Hz / DC,;ABB.1SBL136201R2200;ABB;1SBL136201R2200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09Z-40-00-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523115828;;
 ABB E292-16-001 – Hauptkontaktmodul 1 Wechsel, 16 A, 250 V;ABB.2CCA704302R0001;ABB;2CCA704302R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E292-16-001;Relais, Schütze;250 V;16 A;;;;;;;;;7612270939527;;
-ABB AFC40-30-11-85 – Schütz, 18,5 kW, 380-400 V 50 Hz / 400-4;ABB.1SBL341001R8511;ABB;1SBL341001R8511;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-85;Relais, Schütze;400 V;;;;;;;;;;3471523018808;;18,5 kW
+ABB AFC40-30-11-85 – Schütz, 18,5 kW, 380-400 V 50 Hz / 400-4;ABB.1SBL341001R8511;ABB;1SBL341001R8511;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-85;Relais, Schütze;400 V;;;;67;125.5;111;;;;3471523018808;;18,5 kW
 ABB AF2850-30-22-70 – Schütz, 100-250 V 50/60 Hz / DC, 3-polig;ABB.1SFL687001R7022;ABB;1SFL687001R7022;;;1;stk;Schaltgerät / Relais / Schütz;;;AF2850-30-22-70;Relais, Schütze;250 V;;;;;;;;;;7320500515105;;
-ABB AFC40-30-11-84 – Schütz, 18,5 kW, 110 V 50 Hz / 110-120 V;ABB.1SBL341001R8411;ABB;1SBL341001R8411;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-84;Relais, Schütze;110 V;;;;;;;;;;3471523018785;;18,5 kW
-ABB AFC40-30-11-86 – Schütz, 18,5 kW, 400-415 V 50 Hz / 415-4;ABB.1SBL341001R8611;ABB;1SBL341001R8611;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-86;Relais, Schütze;415 V;;;;;;;;;;3471523023338;;18,5 kW
+ABB AFC40-30-11-84 – Schütz, 18,5 kW, 110 V 50 Hz / 110-120 V;ABB.1SBL341001R8411;ABB;1SBL341001R8411;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-84;Relais, Schütze;110 V;;;;67;125.5;111;;;;3471523018785;;18,5 kW
+ABB AFC40-30-11-86 – Schütz, 18,5 kW, 400-415 V 50 Hz / 415-4;ABB.1SBL341001R8611;ABB;1SBL341001R8611;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-86;Relais, Schütze;415 V;;;;67;125.5;111;;;;3471523023338;;18,5 kW
 ABB AF30-30-00K-12 – Schütz, 15 kW, 48-130 V 50/60 Hz / DC, P;ABB.1SBL277005R1200;ABB;1SBL277005R1200;;;1;stk;Schaltgerät / Relais / Schütz;;;AF30-30-00K-12;Relais, Schütze;130 V;;;;45;86;86;;;;3471523155121;;15 kW
 ABB E292-16-11-60 – Hauptkontaktmodul 1 Öffner + 1 Schließer;ABB.2CCA704306R0001;ABB;2CCA704306R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E292-16-11-60;Relais, Schütze;;;;;;;;;;;7612271503017;;
 ABB AF26ZB-30-00K-23 – Schütz, 11 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL236063R2300;ABB;1SBL236063R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF26ZB-30-00K-23;Relais, Schütze;250 V;;;;45;86;101;;;;3471523009912;;11 kW
 ABB E295-PS – Dauersignalmodul 250 V AC, 1A, 18 mm;ABB.2TAZ312005R1003;ABB;2TAZ312005R1003;;;1;stk;Schaltgerät / Relais / Schütz;;;E295-PS;Relais, Schütze;250 V AC;1A;;;;;;;;;7612270939459;;
 ABB AF09ZB-22-00-23 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SBL136561R2300;ABB;1SBL136561R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-22-00-23;Relais, Schütze;250 V;;;;;;;;;;3471523124837;;
-ABB AF09ZB-30-01K-22 – Schütz, 4 kW, 48-130 V 50/60 Hz / DC, Pu;ABB.1SBL136063R2201;ABB;1SBL136063R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01K-22;Relais, Schütze;130 V;;;;;;;;;;3471523008649;;4 kW
-ABB AFC40-30-00-86 – Schütz, 18,5 kW, 400-415 V 50 Hz / 415-4;ABB.1SBL341001R8600;ABB;1SBL341001R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-86;Relais, Schütze;415 V;;;;;;;;;;3471523023321;;18,5 kW
+ABB AF09ZB-30-01K-22 – Schütz, 4 kW, 48-130 V 50/60 Hz / DC, Pu;ABB.1SBL136063R2201;ABB;1SBL136063R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01K-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523008649;;4 kW
+ABB AFC40-30-00-86 – Schütz, 18,5 kW, 400-415 V 50 Hz / 415-4;ABB.1SBL341001R8600;ABB;1SBL341001R8600;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-86;Relais, Schütze;415 V;;;;55;125.5;111;;;;3471523023321;;18,5 kW
 ABB AFC38-40-00-85 – Schütz, 4-polig, 380-400 V 50 Hz / 400-4;ABB.1SBL291201R8500;ABB;1SBL291201R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-40-00-85;Relais, Schütze;400 V;;;;;;;;;;3471523022461;;
-ABB AFC40-30-00-88 – Schütz, 18,5 kW, 230-240 V 50 Hz / 240-2;ABB.1SBL341001R8800;ABB;1SBL341001R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-88;Relais, Schütze;240 V;;;;;;;;;;3471523018815;;18,5 kW
-ABB AF09ZB-30-01K-21 – Schütz, 4 kW, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBL136063R2101;ABB;1SBL136063R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01K-21;Relais, Schütze;60 V;;;;;;;;;;3471523008618;;4 kW
-ABB AFC40-30-00-81 – Schütz, 18,5 kW, 24 V 50/60 Hz;ABB.1SBL341001R8100;ABB;1SBL341001R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-81;Relais, Schütze;24 V;;;;;;;;;;3471523018754;;18,5 kW
-ABB AFC40-30-00-85 – Schütz, 18,5 kW, 380-400 V 50 Hz / 400-4;ABB.1SBL341001R8500;ABB;1SBL341001R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-85;Relais, Schütze;400 V;;;;;;;;;;3471523018792;;18,5 kW
+ABB AFC40-30-00-88 – Schütz, 18,5 kW, 230-240 V 50 Hz / 240-2;ABB.1SBL341001R8800;ABB;1SBL341001R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-88;Relais, Schütze;240 V;;;;55;125.5;111;;;;3471523018815;;18,5 kW
+ABB AF09ZB-30-01K-21 – Schütz, 4 kW, 24-60 V 50/60 Hz / 20-60 V;ABB.1SBL136063R2101;ABB;1SBL136063R2101;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01K-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523008618;;4 kW
+ABB AFC40-30-00-81 – Schütz, 18,5 kW, 24 V 50/60 Hz;ABB.1SBL341001R8100;ABB;1SBL341001R8100;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-81;Relais, Schütze;24 V;;;;55;125.5;111;;;;3471523018754;;18,5 kW
+ABB AFC40-30-00-85 – Schütz, 18,5 kW, 380-400 V 50 Hz / 400-4;ABB.1SBL341001R8500;ABB;1SBL341001R8500;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-85;Relais, Schütze;400 V;;;;55;125.5;111;;;;3471523018792;;18,5 kW
 ABB E295-GM – Gruppenmodul 250 V AC, 1A, 18 mm;ABB.2TAZ310002R1000;ABB;2TAZ310002R1000;;;1;stk;Schaltgerät / Relais / Schütz;;;E295-GM;Relais, Schütze;250 V AC;1A;;;;;;;;;7612270939466;;
 ABB RHL XT1..XT4 KEY LOC – Verriegelung in AUS-Position, Ronis Schl;ABB.1SDA066618R1;ABB;1SDA066618R1;;;1;stk;Schaltgerät / Relais / Schütz;;;RHL XT1..XT4 KEY LOC;Relais, Schütze;;;;;;;;;;;8015644693572;;
-ABB AFC40-30-11-81 – Schütz, 18,5 kW, 24 V 50/60 Hz;ABB.1SBL341001R8111;ABB;1SBL341001R8111;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-81;Relais, Schütze;24 V;;;;;;;;;;3471523018761;;18,5 kW
-ABB AF09ZB-30-01-23 – Schütz, 4 kW, 100-250 V 50/60 Hz / DC, m;ABB.1SBL136061R2301;ABB;1SBL136061R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01-23;Relais, Schütze;250 V;;;;;;;;;;3471523123632;;4 kW
-ABB AFC40-30-00-84 – Schütz, 18,5 kW, 110 V 50 Hz / 110-120 V;ABB.1SBL341001R8400;ABB;1SBL341001R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-84;Relais, Schütze;110 V;;;;;;;;;;3471523018778;;18,5 kW
-ABB AFC40-30-00-80 – Schütz, 18,5 kW, 220-230 V 50 Hz / 230-2;ABB.1SBL341001R8000;ABB;1SBL341001R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-80;Relais, Schütze;230 V;;;;;;;;;;3471523018730;;18,5 kW
+ABB AFC40-30-11-81 – Schütz, 18,5 kW, 24 V 50/60 Hz;ABB.1SBL341001R8111;ABB;1SBL341001R8111;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-11-81;Relais, Schütze;24 V;;;;67;125.5;111;;;;3471523018761;;18,5 kW
+ABB AF09ZB-30-01-23 – Schütz, 4 kW, 100-250 V 50/60 Hz / DC, m;ABB.1SBL136061R2301;ABB;1SBL136061R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523123632;;4 kW
+ABB AFC40-30-00-84 – Schütz, 18,5 kW, 110 V 50 Hz / 110-120 V;ABB.1SBL341001R8400;ABB;1SBL341001R8400;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-84;Relais, Schütze;110 V;;;;55;125.5;111;;;;3471523018778;;18,5 kW
+ABB AFC40-30-00-80 – Schütz, 18,5 kW, 220-230 V 50 Hz / 230-2;ABB.1SBL341001R8000;ABB;1SBL341001R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC40-30-00-80;Relais, Schütze;230 V;;;;55;125.5;111;;;;3471523018730;;18,5 kW
 ABB E292-16-001-60 – Hauptkontaktmodul 1 Wechsel, 16 A, 250 V;ABB.2CCA704307R0001;ABB;2CCA704307R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;E292-16-001-60;Relais, Schütze;250 V;16 A;;;;;;;;;7612271503000;;
-ABB AF09ZB-30-01-22 – Schütz, 4 kW, 48-130 V 50/60 Hz / DC, mi;ABB.1SBL136061R2201;ABB;1SBL136061R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01-22;Relais, Schütze;130 V;;;;;;;;;;3471523123625;;4 kW
+ABB AF09ZB-30-01-22 – Schütz, 4 kW, 48-130 V 50/60 Hz / DC, mi;ABB.1SBL136061R2201;ABB;1SBL136061R2201;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-01-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523123625;;4 kW
 ABB MIR-P x XT3 F – Platte MIR-P für 1Stk XT3 Festeinbau Zub;ABB.1SDA066643R1;ABB;1SDA066643R1;;;1;stk;Schaltgerät / Relais / Schütz;;;MIR-P x XT3 F;Relais, Schütze;;;;;;;;;;;8015644693701;;
 ABB E201/25G – Trennschalter 1P, 25 A, Schaltgriff grau;ABB.2CDE281001R1025;ABB;2CDE281001R1025;;;1;stk;Schaltgerät / Relais / Schütz;;;E201/25G;Relais, Schütze;;25 A;;;;;;;;;4016779645638;;
 ABB E201/63G – Trennschalter 1P, 63 A, Schaltgriff grau;ABB.2CDE281001R1063;ABB;2CDE281001R1063;;;1;stk;Schaltgerät / Relais / Schütz;;;E201/63G;Relais, Schütze;;63 A;;;;;;;;;4016779645713;;
@@ -4912,7 +4912,7 @@ ABB KIT FC CuAl 1x1...15 – Anschlüsse Kupfer/Alu-Kabel 4 Stück Zube;ABB.1SDA
 ABB OZXB2 – Anschlussklemme für Al- und Cu-Kabel VPE;ABB.1SCA022119R7610;ABB;1SCA022119R7610;;;1;stk;Schaltgerät / Relais / Schütz;;;OZXB2;Relais, Schütze;;;;;;;;;;;6417019128962;;
 ABB SOR XT1..XT4 220...2 – Arbeitsstromauslöser, unverdrahtet 220;ABB.1SDA066317R1;ABB;1SDA066317R1;;;1;stk;Schaltgerät / Relais / Schütz;;;SOR XT1..XT4 220...2;Relais, Schütze;;;;;;;;;;;8015644002251;;
 ABB OT630E04CP – Lastumschalter 4-polig 630 A, mit Griff;ABB.1SCA022785R6130;ABB;1SCA022785R6130;;;1;stk;Schaltgerät / Relais / Schütz;;;OT630E04CP;Relais, Schütze;;630 A;;;;;;;;;6417019255972;;
-ABB AF16ZB-30-01-23 – Schütz, 7,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL176061R2301;ABB;1SBL176061R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01-23;Relais, Schütze;250 V;;;;;;;;;;3471523124035;;7,5 kW
+ABB AF16ZB-30-01-23 – Schütz, 7,5 kW, 100-250 V 50/60 Hz / DC,;ABB.1SBL176061R2301;ABB;1SBL176061R2301;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-01-23;Relais, Schütze;250 V;;;;45;86;77;;;;3471523124035;;7,5 kW
 ABB OHZX11 – Wellenführung schwarz für Selektorgriffe;ABB.1SCA022708R3170;ABB;1SCA022708R3170;;;1;stk;Schaltgerät / Relais / Schütz;;;OHZX11;Relais, Schütze;;;;;;;;;;;6417019233550;;
 ABB EPD24-TB-101-6A – Schutzgerät 1Kanal, 6A, 1S;ABB.2CDE601101R2006;ABB;2CDE601101R2006;;;1;stk;Schaltgerät / Relais / Schütz;;;EPD24-TB-101-6A;Relais, Schütze;;6A;;;;;;;;;4016779830065;;
 ABB EPD-BB500 – Stromschiene 500mm;ABB.2CDE605100R0500;ABB;2CDE605100R0500;;;1;stk;Schaltgerät / Relais / Schütz;;;EPD-BB500;Relais, Schütze;;;;;;;;;;;4016779830140;;
@@ -5024,7 +5024,7 @@ ABB BC6-30-01-F-01 – Kleinschütz, 4 kW, 24 V DC;ABB.GJL1213003R0011;ABB;GJL12
 ABB OBIC0100-5-12VDC – Optokoppler R600 100mA,A1-A2=5-12VDC,Tra;ABB.1SNA645047R0000;ABB;1SNA645047R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;OBIC0100-5-12VDC;Relais, Schütze;12VDC;100mA;;;;;;;;;4013614508035;;
 ABB CM-MPS.41P – Dreiphasenüberwachungsrelais 2We, Multif;ABB.1SVR740884R3300;ABB;1SVR740884R3300;;;1;stk;Schaltgerät / Relais / Schütz;;;CM-MPS.41P;Relais, Schütze;;;;;22,5;85,6;103,7;;;;4016779852043;;
 ABB AF140-30-22B-13 – Schütz, 75 kW, 100-250 V 50/60 Hz / DC,;ABB.1SFL447002R1322;ABB;1SFL447002R1322;;;1;stk;Schaltgerät / Relais / Schütz;;;AF140-30-22B-13;Relais, Schütze;250 V;;;;90;150;126;;;;7320500482018;;75 kW
-ABB NSL31E-81 – Hilfsschütz, 24 V DC, 3S+1Ö;ABB.1SBH103001R8131;ABB;1SBH103001R8131;;;1;stk;Schaltgerät / Relais / Schütz;;;NSL31E-81;Relais, Schütze;24 V DC;;;;;;;;;;3471523056114;;
+ABB NSL31E-81 – Hilfsschütz, 24 V DC, 3S+1Ö;ABB.1SBH103001R8131;ABB;1SBH103001R8131;;;1;stk;Schaltgerät / Relais / Schütz;;;NSL31E-81;Relais, Schütze;24 V DC;;;;45;68;72.5;;;;3471523056114;;
 ABB RC B Type x XT3 4 p – RC Sel Fehlerstroms., Festeinbau, steckb;ABB.1SDA067132R1;ABB;1SDA067132R1;;;1;stk;Schaltgerät / Relais / Schütz;;;RC B Type x XT3 4 p;Relais, Schütze;;;;;;;;;;;8015644010393;;
 ABB XLP00-A60/60-B-3BC-b – Sich. Lasttrennsch.160A m. 3 Brückenklem;ABB.1SEP101916R0001;ABB;1SEP101916R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;XLP00-A60/60-B-3BC-b;Relais, Schütze;;160A;;;;;;;;;7025840015635;;
 ABB XLP00-A40/75-B-3BC-b – Sich. Lasttrennsch. 160 A m. 3 Brückenkl;ABB.1SEP101898R0002;ABB;1SEP101898R0002;;;1;stk;Schaltgerät / Relais / Schütz;;;XLP00-A40/75-B-3BC-b;Relais, Schütze;;160 A;;;;;;;;;7025840016403;;
@@ -5891,15 +5891,15 @@ ABB ASL12-30-32-81 – Schütz, 5,5 kW, 24 V DC;ABB.1SBL113001R8132;ABB;1SBL1130
 ABB CE-XR1-50-3P – XR1 Kontaktverlängerung für 50mm 3-polig;ABB.1SEP102128R0001;ABB;1SEP102128R0001;;;1;stk;Schaltgerät / Relais / Schütz;;;CE-XR1-50-3P;Relais, Schütze;;;;;;;;;;;7025840065418;;
 ABB AF09ZB-40-00-21 – Schütz, 4-polig, 24-60 V 50/60 Hz / 20-6;ABB.1SBL136261R2100;ABB;1SBL136261R2100;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-40-00-21;Relais, Schütze;60 V;;;;;;;;;;3471523124417;;
 ABB AF26ZB-40-00-23 – Schütz, 4-polig, 100-250 V 50/60 Hz / DC;ABB.1SBL236261R2300;ABB;1SBL236261R2300;;;1;stk;Schaltgerät / Relais / Schütz;;;AF26ZB-40-00-23;Relais, Schütze;250 V;;;;45;86;101;;;;3471523124639;;
-ABB AF16ZB-30-10-21 – Schütz, 7,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL176061R2110;ABB;1SBL176061R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10-21;Relais, Schütze;60 V;;;;;;;;;;3471523123915;;7,5 kW
+ABB AF16ZB-30-10-21 – Schütz, 7,5 kW, 24-60 V 50/60 Hz / 20-60;ABB.1SBL176061R2110;ABB;1SBL176061R2110;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16ZB-30-10-21;Relais, Schütze;60 V;;;;45;86;77;;;;3471523123915;;7,5 kW
 ABB CR-M230AC2 – Steckbares Interface-Relais 2We, A1-A2=2;ABB.1SVR405611R3000;ABB;1SVR405611R3000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-M230AC2;Relais, Schütze;;;;;21.2;35.6;27.5;;;;4013614497261;;
 ABB CR-P/M 42 – Steckmodul Diode und LED rot für CR-P/M,;ABB.1SVR405652R0000;ABB;1SVR405652R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-P/M 42;Relais, Schütze;;;;;;;;;;;4013614528712;;
 ABB CR-P/M 92CV – Steckmodul Varistor und LED grün für CR-;ABB.1SVR405655R1100;ABB;1SVR405655R1100;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-P/M 92CV;Relais, Schütze;;;;;;;;;;;4013614528873;;
 ABB EK1000-40-11 230-240 – Schütz, 4-polig, 230-240 V 50 Hz;ABB.SK827044-AM;ABB;SK827044-AM;;;1;stk;Schaltgerät / Relais / Schütz;;;EK1000-40-11 230-240;Relais, Schütze;240 V;;;;;;;;;;7320500194256;;
-ABB AFC26-30-00-80 – Schütz, 11 kW, 220-230 V 50 Hz / 230-240;ABB.1SBL231001R8000;ABB;1SBL231001R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-80;Relais, Schütze;230 V;;;;;;;;;;3471523014640;;11 kW
-ABB AFC30-30-00-80 – Schütz, 15 kW, 220-230 V 50 Hz / 230-240;ABB.1SBL271001R8000;ABB;1SBL271001R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-80;Relais, Schütze;230 V;;;;;;;;;;3471523014947;;15 kW
+ABB AFC26-30-00-80 – Schütz, 11 kW, 220-230 V 50 Hz / 230-240;ABB.1SBL231001R8000;ABB;1SBL231001R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-80;Relais, Schütze;230 V;;;;45;86;86;;;;3471523014640;;11 kW
+ABB AFC30-30-00-80 – Schütz, 15 kW, 220-230 V 50 Hz / 230-240;ABB.1SBL271001R8000;ABB;1SBL271001R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC30-30-00-80;Relais, Schütze;230 V;;;;45;86;86;;;;3471523014947;;15 kW
 ABB AFC16-30-01-80 – Schütz, 7,5 kW, 220-230 V 50 Hz / 230-24;ABB.1SBL171001R8001;ABB;1SBL171001R8001;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC16-30-01-80;Relais, Schütze;230 V;;;;45;86;77;;;;3471523014442;;7,5 kW
-ABB AFC38-30-00-80 – Schütz, 18,5 kW, 220-230 V 50 Hz / 230-2;ABB.1SBL291001R8000;ABB;1SBL291001R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-80;Relais, Schütze;230 V;;;;;;;;;;3471523015043;;18,5 kW
+ABB AFC38-30-00-80 – Schütz, 18,5 kW, 220-230 V 50 Hz / 230-2;ABB.1SBL291001R8000;ABB;1SBL291001R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC38-30-00-80;Relais, Schütze;230 V;;;;45;86;86;;;;3471523015043;;18,5 kW
 ABB OT250KAUC3TZ – Sicherheitsschalter im Stahlblechgehäuse;ABB.1SCA022340R1310;ABB;1SCA022340R1310;;;1;stk;Schaltgerät / Relais / Schütz;;;OT250KAUC3TZ;Relais, Schütze;;;;;;;;;;;6417019116051;;
 ABB ESB16-11N-01 – Installationsschütz 16 A, 1S/1Ö, 24 V AC;ABB.1SBE111111R0111;ABB;1SBE111111R0111;;;1;stk;Schaltgerät / Relais / Schütz;;;ESB16-11N-01;Relais, Schütze;24 V AC;16 A;;;;;;;;;3471523006973;;
 ABB XLP00-A40/120-B-3BC- – Sich. Lasttrennsch. 160 A m. 3 Brückenkl;ABB.1SEP101899R0002;ABB;1SEP101899R0002;;;1;stk;Schaltgerät / Relais / Schütz;;;XLP00-A40/120-B-3BC-;Relais, Schütze;;160 A;;;;;;;;;7025840016427;;
@@ -6183,7 +6183,7 @@ ABB OT160EVSUR6TZ – Sicherheitsschalter im Edelstahlgehäuse;ABB.1SCA125650R10
 ABB OHRS12/1 – Knebelgriff rot 37 mm Direktmontage absc;ABB.1SCA109097R1001;ABB;1SCA109097R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OHRS12/1;Relais, Schütze;;;;;;;;;;;6417019424842;;
 ABB E203/32R – Trennschalter 3P, 32 A, Schaltgriff rot;ABB.2CDE283001R0032;ABB;2CDE283001R0032;;;1;stk;Schaltgerät / Relais / Schütz;;;E203/32R;Relais, Schütze;;32 A;;;;;;;;;4016779646024;;
 ABB OTP25T6M – Sicherheitsschalter im Kunststoffgehäuse;ABB.1SCA022401R1810;ABB;1SCA022401R1810;;;1;stk;Schaltgerät / Relais / Schütz;;;OTP25T6M;Relais, Schütze;;;;;;;;;;;6417019131030;;
-ABB AFC26-30-00-88 – Schütz, 11 kW, 230-240 V 50 Hz / 240-260;ABB.1SBL231001R8800;ABB;1SBL231001R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-88;Relais, Schütze;240 V;;;;;;;;;;3471523014787;;11 kW
+ABB AFC26-30-00-88 – Schütz, 11 kW, 230-240 V 50 Hz / 240-260;ABB.1SBL231001R8800;ABB;1SBL231001R8800;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC26-30-00-88;Relais, Schütze;240 V;;;;45;86;86;;;;3471523014787;;11 kW
 ABB AF16Z-30-10-30 – Schütz, 7,5 kW, 24 V DC, Low Power Consu;ABB.1SBL176001R3010;ABB;1SBL176001R3010;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16Z-30-10-30;Relais, Schütze;24 V DC;;;;45;86;97;;;;3471523113893;;7,5 kW
 ABB TF140DU-90 – Thermisches Überlastrelais, 66-90 A, Aus;ABB.1SAZ431201R1001;ABB;1SAZ431201R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;TF140DU-90;Relais, Schütze;;90 A;;;;;;;;;4013614446818;;
 ABB CR-P/M 42CV – Steckmodul Diode und LED grün für CR-P/M;ABB.1SVR405652R9100;ABB;1SVR405652R9100;;;1;stk;Schaltgerät / Relais / Schütz;;;CR-P/M 42CV;Relais, Schütze;;;;;;;;;;;4013614528743;;
@@ -6198,7 +6198,7 @@ ABB AFC16-30-10-84 – Schütz, 7,5 kW, 110 V 50 Hz / 110-120 V;ABB.1SBL171001R8
 ABB OTM40F4C21D400C – Automatischer Umschalter 4-polig 40 A, 2;ABB.1SCA151253R1001;ABB;1SCA151253R1001;;;1;stk;Schaltgerät / Relais / Schütz;;;OTM40F4C21D400C;Relais, Schütze;;40 A;;;;;;;;;6417019815664;;
 ABB AF16-30-22-12 – Schütz, 7,5 kW, 48-130 V 50/60 Hz / DC;ABB.1SBL177001R1222;ABB;1SBL177001R1222;;;1;stk;Schaltgerät / Relais / Schütz;;;AF16-30-22-12;Relais, Schütze;130 V;;;;45;86;77;;;;3471523110823;;7,5 kW
 ABB OA1L11 – Hilfskontakt 1 Schließer+1 Öffner;ABB.1SCA022555R9870;ABB;1SCA022555R9870;;;1;stk;Schaltgerät / Relais / Schütz;;;OA1L11;Relais, Schütze;;;;;;;;;;;6417019177465;;
-ABB AF09ZB-30-10-22 – Schütz, 4 kW, 48-130 V 50/60 Hz / DC, mi;ABB.1SBL136061R2210;ABB;1SBL136061R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10-22;Relais, Schütze;130 V;;;;;;;;;;3471523123526;;4 kW
+ABB AF09ZB-30-10-22 – Schütz, 4 kW, 48-130 V 50/60 Hz / DC, mi;ABB.1SBL136061R2210;ABB;1SBL136061R2210;;;1;stk;Schaltgerät / Relais / Schütz;;;AF09ZB-30-10-22;Relais, Schütze;130 V;;;;45;86;77;;;;3471523123526;;4 kW
 ABB AFC16-40-00-80 – Schütz, 4-polig, 220-230 V 50 Hz / 230-2;ABB.1SBL171201R8000;ABB;1SBL171201R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC16-40-00-80;Relais, Schütze;230 V;;;;45;86;77;;;;3471523014664;;
 ABB CT-MFC.12 – Zeitrelais, multifunktional 1We, 24-48VD;ABB.1SVR508020R0000;ABB;1SVR508020R0000;;;1;stk;Schaltgerät / Relais / Schütz;;;CT-MFC.12;Relais, Schütze;;;;;;;;;;;4013614534331;;
 ABB AFC09-22-00-80 – Schütz, 220-230 V 50 Hz / 230-240 V 60 H;ABB.1SBL131501R8000;ABB;1SBL131501R8000;;;1;stk;Schaltgerät / Relais / Schütz;;;AFC09-22-00-80;Relais, Schütze;230 V;;;;45;86;77;;;;3471523013810;;
