@@ -38,10 +38,10 @@ Schneider Electric TM3DI16 – Digitales Eingangsmodul, Modicon TM3, 16;SE.TM3DI
 Schneider Electric TM241CE40T – SPS-Steuerung, Modicon M241, 40 E/A, Eth;SE.TM241CE40T;Schneider Electric;TM241CE40T;;;1;stk;SPS / Steuerung / HMI;;;TM241CE40T;SPS;;;;;190;90;95;;;;3606480611209;;
 Schneider Electric MCSESU083FN0 – Modicon Unmanaged Switch, 8 Ports für Ku;SE.MCSESU083FN0;Schneider Electric;MCSESU083FN0;;;1;stk;SPS / Steuerung / HMI;;;MCSESU083FN0;SPS;;;;;;;;;;;3606481029553;;
 Schneider Electric 9001K51 – Abschlussplatte, für Befehls- u. Meldege;SE.9001K51;Schneider Electric;9001K51;;;1;stk;SPS / Steuerung / HMI;;;9001K51;SPS;;;;;;;;;;;0785901793908;;
-Schneider Electric METSEPM8240 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8240;Schneider Electric;METSEPM8240;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8240;SPS;;;;;;;;;;;3606480701931;;
-Schneider Electric METSEPM8244 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8244;Schneider Electric;METSEPM8244;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8244;SPS;;;;;;;;;;;3606480701979;;
+Schneider Electric METSEPM8240 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8240;Schneider Electric;METSEPM8240;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8240;SPS;;;;;96;96;77.5;;;;3606480701931;;
+Schneider Electric METSEPM8244 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8244;Schneider Electric;METSEPM8244;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8244;SPS;;;;;96;96;77.5;;;;3606480701979;;
 Schneider Electric METSEPM5563RD – Universalmessgerät PM5563RD, 2 Ethernet,;SE.METSEPM5563RD;Schneider Electric;METSEPM5563RD;;;1;stk;SPS / Steuerung / HMI;;;METSEPM5563RD;SPS;;;;;96;96;72;;;;3606480761416;;
-Schneider Electric METSEPM8243 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8243;Schneider Electric;METSEPM8243;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8243;SPS;;;;;;;;;;;3606480701962;;
+Schneider Electric METSEPM8243 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8243;Schneider Electric;METSEPM8243;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8243;SPS;;;;;96;96;77.5;;;;3606480701962;;
 Schneider Electric BMXDDI3232 – Modicon X80-E/A-Modul, 32 digitale Eingä;SE.BMXDDI3232;Schneider Electric;BMXDDI3232;;;1;stk;SPS / Steuerung / HMI;;;BMXDDI3232;SPS;;;;;32;134.6;86;;;;3606481946706;;
 Schneider Electric BMXDRA0815 – Modicon X80-E/A-Modul, 8 Schließer-Relai;SE.BMXDRA0815;Schneider Electric;BMXDRA0815;;;1;stk;SPS / Steuerung / HMI;;;BMXDRA0815;SPS;;;;;32;100;86;;;;3606481275608;;
 Schneider Electric BMXDDO3202 – Modicon X80-E/A-Modul, 32 Transistorausg;SE.BMXDDO3202;Schneider Electric;BMXDDO3202;;;1;stk;SPS / Steuerung / HMI;;;BMXDDO3202;SPS;;;;;32;134.6;86;;;;3606482177963;;
@@ -349,8 +349,8 @@ Schneider Electric VW3A9535 – EMV-Konformitätskit für Frequenzumrichte;SE.VW
 Schneider Electric VW3A9536 – EMV-Konformitätskit für Frequenzumrichte;SE.VW3A9536;Schneider Electric;VW3A9536;;;1;stk;SPS / Steuerung / HMI;;;VW3A9536;SPS;;;;;;;;;;;3606489571641;;
 Schneider Electric BMXCPS3500 – X80-Netzteil, 100-240 V AC, 36 W;SE.BMXCPS3500;Schneider Electric;BMXCPS3500;;;1;stk;SPS / Steuerung / HMI;;;BMXCPS3500;SPS;240 V AC;;;;67.6;103.7;93;;;;3595863908978;;
 Schneider Electric BMXXBE2005 – Modicon X80-Kit, Länge 0,8m, für Modultr;SE.BMXXBE2005;Schneider Electric;BMXXBE2005;;;1;stk;SPS / Steuerung / HMI;;;BMXXBE2005;SPS;;;;;;;;;;;3595863999693;;
-Schneider Electric METSEPM8213 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8213;Schneider Electric;METSEPM8213;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8213;SPS;;;;;;;;;;;3606481384553;;
-Schneider Electric METSEPM8210 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8210;Schneider Electric;METSEPM8210;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8210;SPS;;;;;;;;;;;3606481384546;;
+Schneider Electric METSEPM8213 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8213;Schneider Electric;METSEPM8213;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8213;SPS;;;;;96;96;77.5;;;;3606481384553;;
+Schneider Electric METSEPM8210 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8210;Schneider Electric;METSEPM8210;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8210;SPS;;;;;96;96;77.5;;;;3606481384546;;
 Schneider Electric METSE9HWK – PowerLogic ION9000, Hardware Kit - Ersat;SE.METSE9HWK;Schneider Electric;METSE9HWK;;;1;stk;SPS / Steuerung / HMI;;;METSE9HWK;SPS;;;;;;;;;;;3606481352385;;
 Schneider Electric METSE9B2BMA – PowerLogic ION9000, Anschlussadapter für;SE.METSE9B2BMA;Schneider Electric;METSE9B2BMA;;;1;stk;SPS / Steuerung / HMI;;;METSE9B2BMA;SPS;;;;;;;;;;;3606481352408;;
 Schneider Electric METSE9CTHWK – PowerLogic ION9000, Stromeingang Hardwar;SE.METSE9CTHWK;Schneider Electric;METSE9CTHWK;;;1;stk;SPS / Steuerung / HMI;;;METSE9CTHWK;SPS;;;;;;;;;;;3606489743659;;
@@ -360,7 +360,7 @@ Schneider Electric METSE7X4MAK – PowerLogic ION9000, Nachrüstadaptersatz;SE.M
 Schneider Electric METSEION92040 – Netzanalysator PowerLogic ION92040, 1A/5;SE.METSEION92040;Schneider Electric;METSEION92040;;;1;stk;SPS / Steuerung / HMI;;;METSEION92040;SPS;;1A;;;;;;;;;3606481352316;;
 Schneider Electric METSEION92030 – Netzanalysator PowerLogic ION92030, 1A/5;SE.METSEION92030;Schneider Electric;METSEION92030;;;1;stk;SPS / Steuerung / HMI;;;METSEION92030;SPS;;1A;;;;;;;;;3606481352309;;
 Schneider Electric METSE9USBK – PowerLogic ION9000, USB Abdeckung Hardwa;SE.METSE9USBK;Schneider Electric;METSE9USBK;;;1;stk;SPS / Steuerung / HMI;;;METSE9USBK;SPS;;;;;;;;;;;3606489743666;;
-Schneider Electric METSEPM8214 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8214;Schneider Electric;METSEPM8214;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8214;SPS;;;;;;;;;;;3606481384560;;
+Schneider Electric METSEPM8214 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM8214;Schneider Electric;METSEPM8214;;;1;stk;SPS / Steuerung / HMI;;;METSEPM8214;SPS;;;;;96;96;77.5;;;;3606481384560;;
 Schneider Electric 47465 – MCH Motorantrieb 100/130 VAC für den Mas;SE.47465;Schneider Electric;47465;;;1;stk;SPS / Steuerung / HMI;;;47465;SPS;100/130 VAC;;;;;;;;;;3303430474654;;
 Schneider Electric VW3A4707 – EMV-Funkentstörfilter, für Frequenzumric;SE.VW3A4707;Schneider Electric;VW3A4707;;;1;stk;SPS / Steuerung / HMI;;;VW3A4707;SPS;;;;;;;;;;;3606480736568;;
 Schneider Electric VW3A3424 – HTL-Encoder-Schnittstellenmodul;SE.VW3A3424;Schneider Electric;VW3A3424;;;1;stk;SPS / Steuerung / HMI;;;VW3A3424;SPS;;;;;;;;;;;3606481211491;;
@@ -452,7 +452,7 @@ Schneider Electric CEXSPUCZXSPAZZ – Lizenz Single (1), EcoStruxure Control E;S
 Schneider Electric CEXSPMCZXSPAZZ – Lizenz Single (1), EcoStruxure Control E;SE.CEXSPMCZXSPAZZ;Schneider Electric;CEXSPMCZXSPAZZ;;;1;stk;SPS / Steuerung / HMI;;;CEXSPMCZXSPAZZ;SPS;;;;;;;;;;;3606482236615;;
 Schneider Electric BMXCRA31210 – Modicon X80-RIO-Kopfadapter für X-Bus-Mo;SE.BMXCRA31210;Schneider Electric;BMXCRA31210;;;1;stk;SPS / Steuerung / HMI;;;BMXCRA31210;SPS;;;;;;;;;;;3595864132464;;
 Schneider Electric MCSESM203F4LG0 – Modicon Managed Switch, 16 Ports für Kup;SE.MCSESM203F4LG0;Schneider Electric;MCSESM203F4LG0;;;1;stk;SPS / Steuerung / HMI;;;MCSESM203F4LG0;SPS;;;;;;;;;;;3606481075826;;
-Schneider Electric METSEPM82401 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM82401;Schneider Electric;METSEPM82401;;;1;stk;SPS / Steuerung / HMI;;;METSEPM82401;SPS;;;;;;;;;;;3606480701948;;
+Schneider Electric METSEPM82401 – Netzanalysator ION Klasse S, PowerLogic;SE.METSEPM82401;Schneider Electric;METSEPM82401;;;1;stk;SPS / Steuerung / HMI;;;METSEPM82401;SPS;;;;;96;96;77.5;;;;3606480701948;;
 Schneider Electric TM221C40T – SPS-Steuerung, Modicon M221, Kompaktform;SE.TM221C40T;Schneider Electric;TM221C40T;;;1;stk;SPS / Steuerung / HMI;;;TM221C40T;SPS;;;;;160;90;70;;;;3606480648748;;
 Schneider Electric TM221C40R – SPS-Steuerung, Modicon M221, Kompaktform;SE.TM221C40R;Schneider Electric;TM221C40R;;;1;stk;SPS / Steuerung / HMI;;;TM221C40R;SPS;;;;;160;90;70;;;;3606480648731;;
 Schneider Electric PFXSP5B412 – Pro-face SP5000 Open Box Windows 10, ink;SE.PFXSP5B412;Schneider Electric;PFXSP5B412;;;1;stk;SPS / Steuerung / HMI;;;PFXSP5B412;SPS;;;;;;;;;;;3606481058737;;
@@ -2028,7 +2028,7 @@ Schneider Electric PFXSTW6400WAD – Pro-face STW6000 7&quot,W Basic Web Pane;SE
 Schneider Electric PFXSTW6500WAD – Pro-face STW6000 10&quot,W Basic Web Pan;SE.PFXSTW6500WAD;Schneider Electric;PFXSTW6500WAD;;;1;stk;SPS / Steuerung / HMI;;;PFXSTW6500WAD;SPS;;;;;;;;;;;3606489915087;;
 Schneider Electric PFXSTM6B – Pro-face STM6000 Recheneinheit, Basic HM;SE.PFXSTM6B;Schneider Electric;PFXSTM6B;;;1;stk;SPS / Steuerung / HMI;;;PFXSTM6B;SPS;;;;;;;;;;;3606481856449;;
 Schneider Electric PFXST6200WADE – Pro-face ST6000E 4&quot, Basic HMI Touch;SE.PFXST6200WADE;Schneider Electric;PFXST6200WADE;;;1;stk;SPS / Steuerung / HMI;;;PFXST6200WADE;SPS;;;;;;;;;;;3606482038677;;
-Schneider Electric METSEPM5760 – Universalmessgerät PM5760, 2 Ethernet, b;SE.METSEPM5760;Schneider Electric;METSEPM5760;;;1;stk;SPS / Steuerung / HMI;;;METSEPM5760;SPS;;;;;;;;;;;3606489869748;;
+Schneider Electric METSEPM5760 – Universalmessgerät PM5760, 2 Ethernet, b;SE.METSEPM5760;Schneider Electric;METSEPM5760;;;1;stk;SPS / Steuerung / HMI;;;METSEPM5760;SPS;;;;;96;96;72;;;;3606489869748;;
 Schneider Electric PFXSTM6400WAD – Pro-face STM6000 7 W Touch-Panel, Basic;SE.PFXSTM6400WAD;Schneider Electric;PFXSTM6400WAD;;;1;stk;SPS / Steuerung / HMI;;;PFXSTM6400WAD;SPS;;;;;;;;;;;3606481856401;;
 Schneider Electric PFXSTW6200WAD – Pro-face STW6000 4&quot,W Basic Web Pane;SE.PFXSTW6200WAD;Schneider Electric;PFXSTW6200WAD;;;1;stk;SPS / Steuerung / HMI;;;PFXSTW6200WAD;SPS;;;;;;;;;;;3606489915063;;
 Schneider Electric METSEPM5660 – Universalmessgerät PM5660, 2 Ethernet, b;SE.METSEPM5660;Schneider Electric;METSEPM5660;;;1;stk;SPS / Steuerung / HMI;;;METSEPM5660;SPS;;;;;;;;;;;3606489869724;;
@@ -2649,7 +2649,7 @@ Schneider Electric LVS08723 – PrismaSeT-P, Sockel, Breite=300mm,Höhe=1;SE.LVS
 Schneider Electric LVS08961 – PrismaSeT-P, Reperaturlack, mit Pinsel,R;SE.LVS08961;Schneider Electric;LVS08961;;;1;stk;SPS / Steuerung / HMI;;;LVS08961;SPS;;;;;;;;;;;3606481883063;;
 Schneider Electric LVS08964 – PrismaSeT-P, Schaltschranklampe, 8W 220/;SE.LVS08964;Schneider Electric;LVS08964;;;1;stk;SPS / Steuerung / HMI;;;LVS08964;SPS;;;;;;;;;;;3606481869623;;
 Schneider Electric LVS08713 – PrismaSeT-P, Eckverbindungs-Satz, für ho;SE.LVS08713;Schneider Electric;LVS08713;;;1;stk;SPS / Steuerung / HMI;;;LVS08713;SPS;;;;;;;;;;;3606481879684;;
-Schneider Electric METSEPM5761 – Universalmessgerät PM5761, 2 Ethernet,MI;SE.METSEPM5761;Schneider Electric;METSEPM5761;;;1;stk;SPS / Steuerung / HMI;;;METSEPM5761;SPS;;;;;;;;;;;3606489869755;;
+Schneider Electric METSEPM5761 – Universalmessgerät PM5761, 2 Ethernet,MI;SE.METSEPM5761;Schneider Electric;METSEPM5761;;;1;stk;SPS / Steuerung / HMI;;;METSEPM5761;SPS;;;;;96;96;72;;;;3606489869755;;
 Schneider Electric TM1STNTCRN5201P – Temperatursensor, Modicon M171/M172, NTC;SE.TM1STNTCRN5201P;Schneider Electric;TM1STNTCRN5201P;;;1;stk;SPS / Steuerung / HMI;;;TM1STNTCRN5201P;SPS;;;;;;;;;;;3606481340931;;
 Schneider Electric PFXZCM6SM10 – 10m Remote Display Kabel Pro-face STM600;SE.PFXZCM6SM10;Schneider Electric;PFXZCM6SM10;;;1;stk;SPS / Steuerung / HMI;;;PFXZCM6SM10;SPS;;;;;;;;;;;3606481856562;;
 Schneider Electric TM1STNTCTN6201P – Temperatursensor, Modicon M171/M172, NTC;SE.TM1STNTCTN6201P;Schneider Electric;TM1STNTCTN6201P;;;1;stk;SPS / Steuerung / HMI;;;TM1STNTCTN6201P;SPS;;;;;;;;;;;3606481341044;;
