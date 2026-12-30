@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-30T00:58:39Z",
-  "commit": "3b82a8e",
+  "database_updated": "2026-12-30T01:07:20Z",
+  "commit": "d7e6530",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "ab2c7f9f82019c177046f53fc19ea92117e0afd421e82ff8d250e7ead97a4574",
+  "all_sha256": "8ab8d9b0de66b5c4b874fe258f931c99d607e85d20b4581c991a02171a604865",
   "manufacturers": [
     {
       "id": "abb",
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_fr/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-30T00:58:39Z",
-      "sha256": "e6ecf8581835a7552bbd90b90f2b58d50682090f3910e74c1b03c46a02ce2da9"
+      "updated": "2026-12-30T01:07:20Z",
+      "sha256": "1e4884d541ba810ab7f04926646f4693ff5bf1670d546be152e1b757d383a937"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -1209,8 +1209,8 @@
       "name": "Weidmüller",
       "file": "manufacturers_fr/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-30T00:58:39Z",
-      "sha256": "5a887e24a39208fb062f534f75a6247f4e98fd211e616402b14399bf86b88b94"
+      "updated": "2026-12-30T01:07:20Z",
+      "sha256": "ef133fd1f7ac2b0452023417ab7cd76c52a4d7b8617c64175a65c3811c56dd6d"
     },
     {
       "id": "weinzierl",
