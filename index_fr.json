@@ -1,8 +1,8 @@
 {
-  "database_updated": "2026-12-30T00:26:30Z",
-  "commit": "e142db4",
+  "database_updated": "2026-12-30T00:38:47Z",
+  "commit": "a533c88",
   "all_csv": "qet_material_list_fr.csv",
-  "all_sha256": "82b59b407c527f3019c5039bba1ab9a4f7c1c3b9008d796ffa1fe72d78caf91d",
+  "all_sha256": "1266398493adde9f084b68a4fa37c0db5937b5f961e9278777f4b8640ab684bb",
   "manufacturers": [
     {
       "id": "abb",
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_fr/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-30T00:26:30Z",
+      "updated": "2026-12-30T00:38:47Z",
       "sha256": "6f937ac6bc01488d864d00396e8339b5a89dfacea2fe694045f6e55ecaa83f3b"
     },
     {
@@ -946,7 +946,7 @@
       "file": "manufacturers_fr/schneider_electric.csv",
       "items": 27437,
       "updated": "2026-12-30T00:26:30Z",
-      "sha256": "fe737c1647c971cb884879fd7b1ef84da1e76252e59dbd8d571696d6f2233ee9"
+      "sha256": "a2bc901887dd44af7afaf749454c758c20a0d6ee4760e7cfe22c9b279ea4879f"
     },
     {
       "id": "schuch",
