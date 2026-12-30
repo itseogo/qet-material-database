@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-30T03:16:25Z",
-  "commit": "b8dd37d",
+  "database_updated": "2026-12-30T03:28:39Z",
+  "commit": "a6fbf49",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "93220bda5c9a372c45f9efc04513d0b6aa9e3fd00f6acafdc62bfc3d1aab76d0",
+  "all_sha256": "6bd3b0940644e2849f985bbf8c3dd0bdd0328a9f92f3b8f41fb434eab6476e52",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers/abb.csv",
       "items": 14982,
-      "updated": "2026-12-30T03:14:33Z",
-      "sha256": "0198fccf43da5ba3e7520012e32690f761f0642c2eb3a01511348e549a48b888"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "8b71acaaa4bc9069ca446d907b67281e8c4922c85ceca8154ab5b47ae392bb54"
     },
     {
       "id": "abl",
@@ -257,8 +257,8 @@
       "name": "Eaton",
       "file": "manufacturers/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-30T03:14:33Z",
-      "sha256": "8412f9c5607a5180ec20e86d9155d8454b15165b4ac46ba1bbda07235f8ae927"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "c9b2d4b8b367e2910ca8ead6522b277d03616a0b67705a38ffcf691d20324530"
     },
     {
       "id": "efb_elektronik",
@@ -433,8 +433,8 @@
       "name": "Hager",
       "file": "manufacturers/hager.csv",
       "items": 15534,
-      "updated": "2026-12-30T02:27:25Z",
-      "sha256": "74d3836cfd754dc8b01cb983989e9b07122d97ee1ba4550c64f74b63628e4b77"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "3b6737c77258fa92fe5874c5153de937f43c66262009cd86782149a299a9b4fc"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -633,8 +633,8 @@
       "name": "Legrand",
       "file": "manufacturers/legrand.csv",
       "items": 3036,
-      "updated": "2026-12-30T02:08:37Z",
-      "sha256": "0fb4b86a0fd705085e2244388f30a6aa9df7bf267c9ddc07c1d0318050f178c8"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "934b6c2f4246cf60bc7a9e215ac6db756d6ad74c83c86c8e67167091902f9216"
     },
     {
       "id": "leuze_electronic_gmbh_co_kg",
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-30T03:16:25Z",
-      "sha256": "f110cad71c58eb3f8070e4f5544a44f270a073f6a08c19d555f0990dcf916199"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "2deee6f0392bcbb2fd75555950647abf1173a68abc47cd153414ba2bb2694d18"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -945,8 +945,8 @@
       "name": "Schneider Electric",
       "file": "manufacturers/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-30T03:16:25Z",
-      "sha256": "476585711b36479e8dac7b6e4188e2228639a6a2d65d195227c54877703ee52d"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "78eb10893f46852f62bb33795a993e1de5c65204a528effec488cb216c8b1b82"
     },
     {
       "id": "schuch",
@@ -993,8 +993,8 @@
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-30T03:16:25Z",
-      "sha256": "444179782fbd3fb8c0256d705a4dea416b84be788b12917bb02d2793441926c4"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "54ff6dd4488a9c64e401d06d340d225d21e883b720b270f701c93b9d8d7a26eb"
     },
     {
       "id": "sma",
@@ -1185,8 +1185,8 @@
       "name": "Wago",
       "file": "manufacturers/wago.csv",
       "items": 9024,
-      "updated": "2026-12-30T03:14:33Z",
-      "sha256": "ec6fdc9efde3f9f4841b139a37dfe7721b71a0768f438c16322c1641a3e3aa64"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "a4bd42d435289b82b187386b9b3f360cb5efab57ce93dff6716a691fd1bd6f07"
     },
     {
       "id": "walther_werke",
@@ -1209,8 +1209,8 @@
       "name": "Weidmüller",
       "file": "manufacturers/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-30T02:27:25Z",
-      "sha256": "5977733d28227d56433243d429be5be3d16a273cb14e9e961dc8f49f078cf6e0"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "b2f549868fade70f1b19602f977755c77d13deebb2852911f48530fb72ee4f9a"
     },
     {
       "id": "weinzierl",

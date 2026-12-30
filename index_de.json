@@ -1,16 +1,16 @@
 {
-  "database_updated": "2026-12-30T03:16:25Z",
-  "commit": "b8dd37d",
+  "database_updated": "2026-12-30T03:28:39Z",
+  "commit": "a6fbf49",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "594e4380d9d333ccffdd8f817f0c63b109126aa662bae3600cc556fe1ea223f7",
+  "all_sha256": "e8cd18956a50d9d8565ffe1ad6ab13b3be260c9d5f8ff914b2e1d5cbe350ef55",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
-      "updated": "2026-12-30T03:14:33Z",
-      "sha256": "959b8cbb3537c408c321c060ad8b3329df0769a2b805bb3b463becc3962aef3d"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "87d435599a2398ec5cac9208df3d8bf011aae0a075f12c3aff8d1aaa1457c973"
     },
     {
       "id": "abl",
@@ -257,8 +257,8 @@
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-30T03:14:33Z",
-      "sha256": "b662a4d601fdfb493c882ad180cf4d1e2ab86763bc0d6fd567b631498dc738f9"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "2f16b37ca60135a3f1c5cb6a064a20311729e6f94ac23ffb9f32fbf7892ba36a"
     },
     {
       "id": "efb_elektronik",
@@ -433,8 +433,8 @@
       "name": "Hager",
       "file": "manufacturers_de/hager.csv",
       "items": 15534,
-      "updated": "2026-12-30T02:27:25Z",
-      "sha256": "1caa16dfa5106637d145222c147b87b061958e87dd970e924dfad17353a80c80"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "bba95299efe9bd4a9132fbf434c718e1ae10d533eab7f8a8a0b4f9aacf4378bb"
     },
     {
       "id": "hans_turck_gmbh_co_kg",
@@ -633,8 +633,8 @@
       "name": "Legrand",
       "file": "manufacturers_de/legrand.csv",
       "items": 3036,
-      "updated": "2026-12-30T02:08:37Z",
-      "sha256": "9c984d220dd5c47c379e49f320867c0115f95ed6cb598920c5d9177dc36b8230"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "47723cac967d6d4e2edf8d7cc0068a2f59fd9b432be4f59ed3840d56d454b26e"
     },
     {
       "id": "leuze_electronic_gmbh_co_kg",
@@ -849,8 +849,8 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-30T03:16:25Z",
-      "sha256": "026549bc29a0573d703c0388da78beb47675c0b28b3a9237f2b4a61e250ccddb"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "df89b8524b046003c0438b54964f7c456922f4e09aff8beab218c09c81504679"
     },
     {
       "id": "pilz_gmbh_co_kg",
@@ -945,8 +945,8 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-30T03:16:25Z",
-      "sha256": "0057a8d3a2d86cd59f62e126670350ad2ed7bf8ad3e31b74bb9ba931a77857cd"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "ce9644fab735b5e0b161db6686c0b6b479beed527ff5d02cbe5a446dcf22a2a2"
     },
     {
       "id": "schuch",
@@ -993,8 +993,8 @@
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
       "items": 44618,
-      "updated": "2026-12-30T03:16:25Z",
-      "sha256": "3f6f6e5aec065b49e00072aac976112038dca6c6664356b7ba917a52de053bec"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "4b8ee81c155c650069600c751ddbe668e5e4cba592f9633135c840846a8cdf8b"
     },
     {
       "id": "sma",
@@ -1185,8 +1185,8 @@
       "name": "Wago",
       "file": "manufacturers_de/wago.csv",
       "items": 9024,
-      "updated": "2026-12-30T03:14:33Z",
-      "sha256": "35efbeb10b27a0f436d5ae76a59b92108ebd59c1e0c8e0e63e4be56b8c8b14c8"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "3b2f56b3170f4a938f4df0fc6872ea2d1a94b71a662b778cccfe75c6dfb77f37"
     },
     {
       "id": "walther_werke",
@@ -1209,8 +1209,8 @@
       "name": "Weidmüller",
       "file": "manufacturers_de/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-30T02:27:25Z",
-      "sha256": "3d1c362c180ff03e43cff2db2edb5e62d819772f3c28bc73b30c63826a601de5"
+      "updated": "2026-12-30T03:28:39Z",
+      "sha256": "2fefbb522105ffc535b7d8ea4890c554631c24a01ec3aa6426db5c93a9bb5f2d"
     },
     {
       "id": "weinzierl",

@@ -90,7 +90,7 @@ Phoenix Contact UT 4-PE/L/TG – Multi-level terminal;PHX.3214365;Phoenix Contac
 Phoenix Contact PT 4-PE/L/TG – Disconnect terminal;PHX.3002618;Phoenix Contact;3002618;;;1;pcs;Serial terminal / Connection terminal;;;PT 4-PE/L/TG;Terminals;;;;;6.2;119.5;56;;;;4055626370316;;
 Phoenix Contact FUSE 10,3X38 25A PV – fuse;PHX.3061364;Phoenix Contact;3061364;;;1;pcs;Serial terminal / Connection terminal;;;FUSE 10,3X38 25A PV;Terminals;;;;;;;;;;;4055626200811;;
 Phoenix Contact PTC 4-HESILED 60 (5X – Fuse terminal block;PHX.3270205;Phoenix Contact;3270205;;;1;pcs;Serial terminal / Connection terminal;;;PTC 4-HESILED 60 (5X;Terminals;;;;;;;;;;;4055626045481;;
-Phoenix Contact CD-HF 80X100 BU – Wiring channel;PHX.3240602;Phoenix Contact;3240602;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 80X100 BU;Terminals;;;;;;;;;;;4046356624404;;
+Phoenix Contact CD-HF 80X100 BU – Wiring channel;PHX.3240602;Phoenix Contact;3240602;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 80X100 BU;Terminals;;;;;80;100;2000;;;;4046356624404;;
 Phoenix Contact D-XTV 6 – End cover;PHX.1329515;Phoenix Contact;1329515;;;1;pcs;Serial terminal / Connection terminal;;;D-XTV 6;Terminals;;;;;;;;;;;4063151623166;;
 Phoenix Contact UK 5 N BN – Feed-through terminal;PHX.3007330;Phoenix Contact;3007330;;;1;pcs;Serial terminal / Connection terminal;;;UK 5 N BN;Terminals;;;;;6.2;42.5;47;;;;4017918371838;;
 Phoenix Contact UK 5 N BK – Feed-through terminal;PHX.711344;Phoenix Contact;711344;;;1;pcs;Serial terminal / Connection terminal;;;UK 5 N BK;Terminals;;;;;6.2;42.5;47;;;;4017918463069;;
@@ -244,8 +244,8 @@ Phoenix Contact PLD E 409 W 350 MS – LED-Enclosure light;PHX.1319573;Phoenix C
 Phoenix Contact EML (40X8)R YE – Label;PHX.803712;Phoenix Contact;803712;;;1;pcs;Serial terminal / Connection terminal;;;EML (40X8)R YE;Terminals;;;;;;;;;;;4055626142104;;
 Phoenix Contact PTVFIX 2,5-3L/N/GNYE – Device terminal;PHX.1300613;Phoenix Contact;1300613;;;1;pcs;Serial terminal / Connection terminal;;;PTVFIX 2,5-3L/N/GNYE;Terminals;;;;;;;;;;;4063151545604;;
 Phoenix Contact LPS-5 – Service connector;PHX.3270521;Phoenix Contact;3270521;;;1;pcs;Serial terminal / Connection terminal;;;LPS-5;Terminals;;;;;;;;;;;4063151252984;;
-Phoenix Contact CD-HF 80X100 – Wiring channel;PHX.3240360;Phoenix Contact;3240360;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 80X100;Terminals;;;;;;;;;;;4046356508452;;
-Phoenix Contact CD-HF 100X100 – Wiring channel;PHX.3240364;Phoenix Contact;3240364;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 100X100;Terminals;;;;;;;;;;;4046356508490;;
+Phoenix Contact CD-HF 80X100 – Wiring channel;PHX.3240360;Phoenix Contact;3240360;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 80X100;Terminals;;;;;80;100;2000;;;;4046356508452;;
+Phoenix Contact CD-HF 100X100 – Wiring channel;PHX.3240364;Phoenix Contact;3240364;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 100X100;Terminals;;;;;100;100;2000;;;;4046356508490;;
 Phoenix Contact DP PS-3,5 – Spacer plate;PHX.3031011;Phoenix Contact;3031011;;;1;pcs;Serial terminal / Connection terminal;;;DP PS-3,5;Terminals;;;;;;;;;;;4046356728010;;
 Phoenix Contact PTFIX 6/6X2,5-MT BU – Function distribution block;PHX.1487214;Phoenix Contact;1487214;;;1;pcs;Serial terminal / Connection terminal;;;PTFIX 6/6X2,5-MT BU;Terminals;;;;;20.8;28.6;21.7;;;;4063151930851;;
 Phoenix Contact UM2-TM (3,5X10) – Marker for terminals;PHX.830936;Phoenix Contact;830936;;;1;pcs;Serial terminal / Connection terminal;;;UM2-TM (3,5X10);Terminals;;;;;;;;;;;4046356910729;;
@@ -320,7 +320,7 @@ Phoenix Contact PTC 4-HESILED 24 (5X – Fuse terminal block;PHX.3270203;Phoenix
 Phoenix Contact D-PTC 2,5-TWIN-MT – End cover;PHX.3270100;Phoenix Contact;3270100;;;1;pcs;Serial terminal / Connection terminal;;;D-PTC 2,5-TWIN-MT;Terminals;;;;;;;;;;;4046356960571;;
 Phoenix Contact LS-EMSP-AL (170X180) – Device marker;PHX.831623;Phoenix Contact;831623;;;1;pcs;Serial terminal / Connection terminal;;;LS-EMSP-AL (170X180);Terminals;;;;;;;;;;;4046356925723;;
 Phoenix Contact LS-EMLP-V4A (140X100 – Device marker;PHX.1207052;Phoenix Contact;1207052;;;1;pcs;Serial terminal / Connection terminal;;;LS-EMLP-V4A (140X100;Terminals;;;;;;;;;;;4063151274368;;
-Phoenix Contact CD-HF 25X60 BU – Wiring channel;PHX.3240584;Phoenix Contact;3240584;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 25X60 BU;Terminals;;;;;;;;;;;4046356630023;;
+Phoenix Contact CD-HF 25X60 BU – Wiring channel;PHX.3240584;Phoenix Contact;3240584;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 25X60 BU;Terminals;;;;;25;60;2000;;;;4046356630023;;
 Phoenix Contact CD 25X80 BU – Wiring channel;PHX.3240304;Phoenix Contact;3240304;;;1;pcs;Serial terminal / Connection terminal;;;CD 25X80 BU;Terminals;;;;;25;80;2000;;;;4046356507844;;
 Phoenix Contact UCT-WMT (18X4) CUS – Leitermarker;PHX.801538;Phoenix Contact;801538;;;1;pcs;Serial terminal / Connection terminal;;;UCT-WMT (18X4) CUS;Terminals;;;;;;;;;;;4046356682831;;
 Phoenix Contact CES-SRG-BK – Blindtülle;PHX.0801670;Phoenix Contact;0801670;;;1;pcs;Serial terminal / Connection terminal;;;CES-SRG-BK;Terminals;;;;;;;;;;;4046356674768;;
@@ -1046,7 +1046,7 @@ Phoenix Contact UCT-TMF 10 – Marker for terminals;PHX.829204;Phoenix Contact;8
 Phoenix Contact PTRV 8 /RDWH – Marshalling distributor;PHX.3270137;Phoenix Contact;3270137;;;1;pcs;Serial terminal / Connection terminal;;;PTRV 8 /RDWH;Terminals;;;;;;;;;;;4046356943833;;
 Phoenix Contact ZB10,LGS:SYMBOLE L1 – Marking mounting, Marker for terminals;PHX.1053098:L1;Phoenix Contact;1053098:L1;;;1;pcs;Serial terminal / Connection terminal;;;ZB10,LGS:SYMBOLE L1;Terminals;;;;;;;;;;;4017918550899;;
 Phoenix Contact PTMED 4 – Feed-through terminal;PHX.3212141;Phoenix Contact;3212141;;;1;pcs;Serial terminal / Connection terminal;;;PTMED 4;Terminals;;;;;;;;;;;4046356512732;;
-Phoenix Contact CD-HF 60X40 – Wiring channel;PHX.3240352;Phoenix Contact;3240352;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X40;Terminals;;;;;;;;;;;4046356508377;;
+Phoenix Contact CD-HF 60X40 – Wiring channel;PHX.3240352;Phoenix Contact;3240352;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X40;Terminals;;;;;60;40;2000;;;;4046356508377;;
 Phoenix Contact STME 6-BE – Component terminal block;PHX.3035688;Phoenix Contact;3035688;;;1;pcs;Serial terminal / Connection terminal;;;STME 6-BE;Terminals;;;;;;;;;;;4046356743655;;
 Phoenix Contact P-FU 5X20 LED 250-5 – Fuse plug;PHX.3209264;Phoenix Contact;3209264;;;1;pcs;Serial terminal / Connection terminal;;;P-FU 5X20 LED 250-5;Terminals;;;;;;;;;;;4046356548366;;
 Phoenix Contact SCC 5-NS35 – terminal blocks, Shield connection terminal;PHX.1019436;Phoenix Contact;1019436;;;1;pcs;Serial terminal / Connection terminal;;;SCC 5-NS35;Terminals;;;;;;;;;;;4055626505664;;
@@ -1212,7 +1212,7 @@ Phoenix Contact ZB 5,LGS:GLEICHE ZAH – Marking mounting, Zackband;PHX.1050033:
 Phoenix Contact ZB 5,LGS:GLEICHE ZAH – Marking mounting, Zackband;PHX.1050033:0049;Phoenix Contact;1050033:0049;;;1;pcs;Serial terminal / Connection terminal;;;ZB 5,LGS:GLEICHE ZAH;Terminals;;;;;;;;;;;4017918562090;;
 Phoenix Contact WP-G PP HF M32 – Protective hose screw connection;PHX.3241000;Phoenix Contact;3241000;;;1;pcs;Serial terminal / Connection terminal;;;WP-G PP HF M32;Terminals;;;;;;;;;;;4046356711326;;
 Phoenix Contact WP-SPIRAL PVC C 36 – Marking mounting, Protective hose;PHX.3240854;Phoenix Contact;3240854;;;1;pcs;Serial terminal / Connection terminal;;;WP-SPIRAL PVC C 36;Terminals;;;;;;;;;;;4046356736800;;
-Phoenix Contact CD-HF 25X40 – Wiring channel;PHX.3240341;Phoenix Contact;3240341;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 25X40;Terminals;;;;;;;;;;;4046356507264;;
+Phoenix Contact CD-HF 25X40 – Wiring channel;PHX.3240341;Phoenix Contact;3240341;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 25X40;Terminals;;;;;25;40;2000;;;;4046356507264;;
 Phoenix Contact PTFIX 6X10/S-NS35A B – Distribution block;PHX.1082486;Phoenix Contact;1082486;;;1;pcs;Serial terminal / Connection terminal;;;PTFIX 6X10/S-NS35A B;Terminals;;;;;;;;;;;4055626815428;;
 Phoenix Contact PTFIX 6X10/S-NS35A R – Distribution block;PHX.1082481;Phoenix Contact;1082481;;;1;pcs;Serial terminal / Connection terminal;;;PTFIX 6X10/S-NS35A R;Terminals;;;;;;;;;;;4055626815671;;
 Phoenix Contact FBI 2-20-EX – Feste bridge;PHX.201113;Phoenix Contact;201113;;;1;pcs;Serial terminal / Connection terminal;;;FBI 2-20-EX;Terminals;;;;;;;;;;;4017918153489;;
@@ -2438,7 +2438,7 @@ Phoenix Contact EML (16,5X5)RL YE – Label;PHX.816126;Phoenix Contact;816126;;;
 Phoenix Contact ENLAR-M-KV-M32/M40 – Erweiterungsadapter;PHX.1647682;Phoenix Contact;1647682;;;1;pcs;Serial terminal / Connection terminal;;;ENLAR-M-KV-M32/M40;Terminals;;;;;;;;;;;4017918947095;;
 Phoenix Contact PTTBS 2,5-LA 24 RD – Component terminal block;PHX.3245969;Phoenix Contact;3245969;;;1;pcs;Serial terminal / Connection terminal;;;PTTBS 2,5-LA 24 RD;Terminals;;;;;;;;;;;4046356556132;;
 Phoenix Contact D-PTRV 4 WH 1-8 – End cover;PHX.1117529;Phoenix Contact;1117529;;;1;pcs;Serial terminal / Connection terminal;;;D-PTRV 4 WH 1-8;Terminals;;;;;;;;;;;4063151044480;;
-Phoenix Contact CD-HF 30X40 – Wiring channel;PHX.3240344;Phoenix Contact;3240344;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 30X40;Terminals;;;;;;;;;;;4046356508292;;
+Phoenix Contact CD-HF 30X40 – Wiring channel;PHX.3240344;Phoenix Contact;3240344;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 30X40;Terminals;;;;;30;40;2000;;;;4046356508292;;
 Phoenix Contact LS-EMLP (85,6X54) YE – Device marker;PHX.831752;Phoenix Contact;831752;;;1;pcs;Serial terminal / Connection terminal;;;LS-EMLP (85,6X54) YE;Terminals;;;;;;;;;;;4046356926911;;
 Phoenix Contact LS-EMLP (85,6X54) WH – Device marker;PHX.831698;Phoenix Contact;831698;;;1;pcs;Serial terminal / Connection terminal;;;LS-EMLP (85,6X54) WH;Terminals;;;;;;;;;;;4046356926416;;
 Phoenix Contact LS-EMSP-V4A (75,6X54 – Device marker;PHX.831656;Phoenix Contact;831656;;;1;pcs;Serial terminal / Connection terminal;;;LS-EMSP-V4A (75,6X54;Terminals;;;;;;;;;;;4046356925952;;
@@ -2466,7 +2466,7 @@ Phoenix Contact EO-J/PT/LED – Socket;PHX.804107;Phoenix Contact;804107;;;1;pcs
 Phoenix Contact XTTB 2,5 BU – Double level clamp;PHX.1453899;Phoenix Contact;1453899;;;1;pcs;Serial terminal / Connection terminal;;;XTTB 2,5 BU;Terminals;;;;;;;;;;;4063151841379;;
 Phoenix Contact D-XT 1,5/2,5 – terminal blocks, End cover;PHX.1343141;Phoenix Contact;1343141;;;1;pcs;Serial terminal / Connection terminal;;;D-XT 1,5/2,5;Terminals;;;;;;;;;;;4063151654818;;
 Phoenix Contact XTTB 2,5-PV – Double level clamp;PHX.1453890;Phoenix Contact;1453890;;;1;pcs;Serial terminal / Connection terminal;;;XTTB 2,5-PV;Terminals;;;;;;;;;;;4063151842758;;
-Phoenix Contact CD-HF 30X60 – Wiring channel;PHX.3240345;Phoenix Contact;3240345;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 30X60;Terminals;;;;;;;;;;;4046356508308;;
+Phoenix Contact CD-HF 30X60 – Wiring channel;PHX.3240345;Phoenix Contact;3240345;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 30X60;Terminals;;;;;30;60;2000;;;;4046356508308;;
 Phoenix Contact CD 25X60 BU – Wiring channel;PHX.3240303;Phoenix Contact;3240303;;;1;pcs;Serial terminal / Connection terminal;;;CD 25X60 BU;Terminals;;;;;25;60;2000;;;;4046356507837;;
 Phoenix Contact PTV 4-QUATTRO BU – Feed-through terminal;PHX.1088735;Phoenix Contact;1088735;;;1;pcs;Serial terminal / Connection terminal;;;PTV 4-QUATTRO BU;Terminals;;;;;6.2;69.2;47.2;;;;4055626890562;;
 Phoenix Contact PTVFIX 12X2,5 BU – Distribution block;PHX.1019573;Phoenix Contact;1019573;;;1;pcs;Serial terminal / Connection terminal;;;PTVFIX 12X2,5 BU;Terminals;;;;;;;;;;;4055626507101;;
@@ -3473,7 +3473,7 @@ Phoenix Contact KLM-A + ESL 44X7 – Terminal strips-Identification carrier;PHX.
 Phoenix Contact DS-PT 2,5-MT – Deckelsegment;PHX.1043963;Phoenix Contact;1043963;;;1;pcs;Serial terminal / Connection terminal;;;DS-PT 2,5-MT;Terminals;;;;;;;;;;;4055626611785;;
 Phoenix Contact PP-H 1,5/S/1-R – Plug;PHX.3212714;Phoenix Contact;3212714;;;1;pcs;Serial terminal / Connection terminal;;;PP-H 1,5/S/1-R;Terminals;;;;;3.5;16.5;31.3;;;;4046356565851;;
 Phoenix Contact PTPOWER 185 – high-current terminal;PHX.1054722;Phoenix Contact;1054722;;;1;pcs;Serial terminal / Connection terminal;;;PTPOWER 185;Terminals;;;;;31;116.4;116.5;;;;4055626689661;;
-Phoenix Contact CD-HF 40X40 – Wiring channel;PHX.3240348;Phoenix Contact;3240348;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X40;Terminals;;;;;;;;;;;4046356508339;;
+Phoenix Contact CD-HF 40X40 – Wiring channel;PHX.3240348;Phoenix Contact;3240348;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X40;Terminals;;;;;40;40;2000;;;;4046356508339;;
 Phoenix Contact PTFIX 4/18X1,5 GY – Distribution block;PHX.1047418;Phoenix Contact;1047418;;;1;pcs;Serial terminal / Connection terminal;;;PTFIX 4/18X1,5 GY;Terminals;;;;;41.5;21.6;17.7;;;;4055626663234;;
 Phoenix Contact PT 1,5/S RD – Feed-through terminal;PHX.3208127;Phoenix Contact;3208127;;;1;pcs;Serial terminal / Connection terminal;;;PT 1,5/S RD;Terminals;;;;;3,5;45;32;;;;4046356870023;;
 Phoenix Contact PT 1,5/S YE – Feed-through terminal;PHX.3208130;Phoenix Contact;3208130;;;1;pcs;Serial terminal / Connection terminal;;;PT 1,5/S YE;Terminals;;;;;3,5;45;32;;;;4046356870054;;
@@ -3578,7 +3578,7 @@ Phoenix Contact PTFIX 12X2,5-FE – Distribution block;PHX.3273306;Phoenix Conta
 Phoenix Contact PTFIX 12X2,5 BK – Distribution block;PHX.3273300;Phoenix Contact;3273300;;;1;pcs;Serial terminal / Connection terminal;;;PTFIX 12X2,5 BK;Terminals;;;;;31.2;28.6;21.7;;;;4055626392165;;
 Phoenix Contact PTFIX 12X2,5 GY – Distribution block;PHX.3273286;Phoenix Contact;3273286;;;1;pcs;Serial terminal / Connection terminal;;;PTFIX 12X2,5 GY;Terminals;;;;;31.2;28.6;21.7;;;;4055626392097;;
 Phoenix Contact PTFIX 1,5-NS15A – Tragschienenadapter;PHX.1049500;Phoenix Contact;1049500;;;1;pcs;Serial terminal / Connection terminal;;;PTFIX 1,5-NS15A;Terminals;;;;;;;;;;;4055626662213;;
-Phoenix Contact CD-HF 40X100 – Wiring channel;PHX.3240351;Phoenix Contact;3240351;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X100;Terminals;;;;;;;;;;;4046356508360;;
+Phoenix Contact CD-HF 40X100 – Wiring channel;PHX.3240351;Phoenix Contact;3240351;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X100;Terminals;;;;;40;100;2000;;;;4046356508360;;
 Phoenix Contact PT 6-DREHSILED 24 (5 – Fuse terminal block;PHX.3025046;Phoenix Contact;3025046;;;1;pcs;Serial terminal / Connection terminal;;;PT 6-DREHSILED 24 (5;Terminals;;;;;;;;;;;4055626379449;;
 Phoenix Contact UC-WMTBA (29X8)/PP B – Kabelmarker;PHX.1199635;Phoenix Contact;1199635;;;1;pcs;Serial terminal / Connection terminal;;;UC-WMTBA (29X8)/PP B;Terminals;;;;;;;;;;;4063151262808;;
 Phoenix Contact PTRVB 8-PV /BK – Potential distributor;PHX.3270159;Phoenix Contact;3270159;;;1;pcs;Serial terminal / Connection terminal;;;PTRVB 8-PV /BK;Terminals;;;;;;;;;;;4046356963411;;
@@ -3672,7 +3672,7 @@ Phoenix Contact UKH 150 1500V BU – high-current terminal;PHX.3247434;Phoenix C
 Phoenix Contact CD 25X60 – Wiring channel;PHX.3240191;Phoenix Contact;3240191;;;1;pcs;Serial terminal / Connection terminal;;;CD 25X60;Terminals;;;;;25;60;2000;;;;4046356459129;;
 Phoenix Contact CD 60X40 – Wiring channel;PHX.3240190;Phoenix Contact;3240190;;;1;pcs;Serial terminal / Connection terminal;;;CD 60X40;Terminals;;;;;60;40;2000;;;;4046356459174;;
 Phoenix Contact CD 80X60 – Wiring channel;PHX.3240194;Phoenix Contact;3240194;;;1;pcs;Serial terminal / Connection terminal;;;CD 80X60;Terminals;;;;;80;60;2000;;;;4046356459204;;
-Phoenix Contact CD-HF 60X80 – Wiring channel;PHX.3240354;Phoenix Contact;3240354;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X80;Terminals;;;;;;;;;;;4046356508391;;
+Phoenix Contact CD-HF 60X80 – Wiring channel;PHX.3240354;Phoenix Contact;3240354;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X80;Terminals;;;;;60;80;2000;;;;4046356508391;;
 Phoenix Contact UKH 70/4X10 BU – Potential collecting terminal;PHX.3213143;Phoenix Contact;3213143;;;1;pcs;Serial terminal / Connection terminal;;;UKH 70/4X10 BU;Terminals;;;;;;;;;;;4046356817837;;
 Phoenix Contact UCT-WMT (15X4) YE – Leitermarker;PHX.801447;Phoenix Contact;801447;;;1;pcs;Serial terminal / Connection terminal;;;UCT-WMT (15X4) YE;Terminals;;;;;;;;;;;4046356678407;;
 Phoenix Contact SD-WMTBS (CH) YE:C – Marking mounting, Markierungsmaterial;PHX.0826611:C;Phoenix Contact;0826611:C;;;1;pcs;Serial terminal / Connection terminal;;;SD-WMTBS (CH) YE:C;Terminals;;;;;;;;;;;4046356414647;;
@@ -3706,12 +3706,12 @@ Phoenix Contact ZBF 6/9,2 S8:UNBEDRU – Zackband;PHX.803447;Phoenix Contact;803
 Phoenix Contact PTMED 6-CT/1P-PE – Schutzleiter-Serial terminal;PHX.3212302;Phoenix Contact;3212302;;;1;pcs;Serial terminal / Connection terminal;;;PTMED 6-CT/1P-PE;Terminals;;;;;;;;;;;4046356623193;;
 Phoenix Contact FB 2- 8-EX – Feste bridge;PHX.3029224;Phoenix Contact;3029224;;;1;pcs;Serial terminal / Connection terminal;;;FB 2- 8-EX;Terminals;;;;;;;;;;;4017918423698;;
 Phoenix Contact PTTB 4 WH – Double level clamp;PHX.3211794;Phoenix Contact;3211794;;;1;pcs;Serial terminal / Connection terminal;;;PTTB 4 WH;Terminals;;;;;6,2;83,5;47,5;;;;4055626462103;;
-Phoenix Contact CD-HF 40X100 BU – Wiring channel;PHX.3240593;Phoenix Contact;3240593;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X100 BU;Terminals;;;;;;;;;;;4046356630115;;
-Phoenix Contact CD-HF 60X100 BU – Wiring channel;PHX.3240597;Phoenix Contact;3240597;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X100 BU;Terminals;;;;;;;;;;;4046356624398;;
-Phoenix Contact CD-HF 60X100 – Wiring channel;PHX.3240355;Phoenix Contact;3240355;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X100;Terminals;;;;;;;;;;;4046356508407;;
-Phoenix Contact CD-HF 40X80 – Wiring channel;PHX.3240350;Phoenix Contact;3240350;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X80;Terminals;;;;;;;;;;;4046356508353;;
-Phoenix Contact CD-HF 40X80 BU – Wiring channel;PHX.3240592;Phoenix Contact;3240592;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X80 BU;Terminals;;;;;;;;;;;4046356630108;;
-Phoenix Contact CD-HF 60X80 BU – Wiring channel;PHX.3240596;Phoenix Contact;3240596;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X80 BU;Terminals;;;;;;;;;;;4046356630146;;
+Phoenix Contact CD-HF 40X100 BU – Wiring channel;PHX.3240593;Phoenix Contact;3240593;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X100 BU;Terminals;;;;;40;100;2000;;;;4046356630115;;
+Phoenix Contact CD-HF 60X100 BU – Wiring channel;PHX.3240597;Phoenix Contact;3240597;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X100 BU;Terminals;;;;;60;100;2000;;;;4046356624398;;
+Phoenix Contact CD-HF 60X100 – Wiring channel;PHX.3240355;Phoenix Contact;3240355;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X100;Terminals;;;;;60;100;2000;;;;4046356508407;;
+Phoenix Contact CD-HF 40X80 – Wiring channel;PHX.3240350;Phoenix Contact;3240350;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X80;Terminals;;;;;40;80;2000;;;;4046356508353;;
+Phoenix Contact CD-HF 40X80 BU – Wiring channel;PHX.3240592;Phoenix Contact;3240592;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X80 BU;Terminals;;;;;40;80;2000;;;;4046356630108;;
+Phoenix Contact CD-HF 60X80 BU – Wiring channel;PHX.3240596;Phoenix Contact;3240596;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X80 BU;Terminals;;;;;60;80;2000;;;;4046356630146;;
 Phoenix Contact AI 0,34-10 TQ – wire ferrule;PHX.3241129;Phoenix Contact;3241129;;;1;pcs;Serial terminal / Connection terminal;;;AI 0,34-10 TQ;Terminals;;;;;;;;;;;4046356733830;;
 Phoenix Contact PTV 2,5-MT BU – knife disconnect terminal;PHX.1079064;Phoenix Contact;1079064;;;1;pcs;Serial terminal / Connection terminal;;;PTV 2,5-MT BU;Terminals;;;;;;;;;;;4055626797724;;
 Phoenix Contact C-RC 6/M4 DIN – Ringkabelschuh;PHX.3240083;Phoenix Contact;3240083;;;1;pcs;Serial terminal / Connection terminal;;;C-RC 6/M4 DIN;Terminals;;;;;;;;;;;4046356453004;;
@@ -3736,7 +3736,7 @@ Phoenix Contact C-RCI 6/M10 – Ringkabelschuh;PHX.3240031;Phoenix Contact;32400
 Phoenix Contact PT 2,5-TWIN BK – Feed-through terminal;PHX.3211252;Phoenix Contact;3211252;;;1;pcs;Serial terminal / Connection terminal;;;PT 2,5-TWIN BK;Terminals;;;;;5,2;60,5;36,5;;;;4046356504089;;
 Phoenix Contact PT 2,5 RD – Feed-through terminal;PHX.3209512;Phoenix Contact;3209512;;;1;pcs;Serial terminal / Connection terminal;;;PT 2,5 RD;Terminals;;;;;5,2;48,6;36,5;;;;4046356681803;;
 Phoenix Contact PT 4-HESI (5X20) GY/ – Fuse terminal block;PHX.1058940;Phoenix Contact;1058940;;;1;pcs;Serial terminal / Connection terminal;;;PT 4-HESI (5X20) GY/;Terminals;;;;;;;;;;;4055626702353;;
-Phoenix Contact CD-HF 30X100 – Wiring channel;PHX.3240347;Phoenix Contact;3240347;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 30X100;Terminals;;;;;;;;;;;4046356508322;;
+Phoenix Contact CD-HF 30X100 – Wiring channel;PHX.3240347;Phoenix Contact;3240347;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 30X100;Terminals;;;;;30;100;2000;;;;4046356508322;;
 Phoenix Contact PT 2,5-MT-CLT – knife disconnect terminal;PHX.1087698;Phoenix Contact;1087698;;;1;pcs;Serial terminal / Connection terminal;;;PT 2,5-MT-CLT;Terminals;;;;;;;;;;;4055626885902;;
 Phoenix Contact PSD-S AE SM8-6 102DB – Akustisches Element;PHX.2702997;Phoenix Contact;2702997;;;1;pcs;Serial terminal / Connection terminal;;;PSD-S AE SM8-6 102DB;Terminals;;;;;;;;;;;4055626492063;;
 Phoenix Contact US-EML (15X9) – Label;PHX.803811;Phoenix Contact;803811;;;1;pcs;Serial terminal / Connection terminal;;;US-EML (15X9);Terminals;;;;;;;;;;;4055626172422;;
@@ -4052,7 +4052,7 @@ Phoenix Contact A-INL-M25-P-BK – Gegenmutter;PHX.1411216;Phoenix Contact;14112
 Phoenix Contact PTFIX 4/6X1,5-G BU – Distribution block;PHX.1047479;Phoenix Contact;1047479;;;1;pcs;Serial terminal / Connection terminal;;;PTFIX 4/6X1,5-G BU;Terminals;;;;;16.6;21.6;17.7;;;;4055626665849;;
 Phoenix Contact PTFIX 4/6X1,5 GY – Distribution block;PHX.1047466;Phoenix Contact;1047466;;;1;pcs;Serial terminal / Connection terminal;;;PTFIX 4/6X1,5 GY;Terminals;;;;;16.6;21.6;17.7;;;;4055626665719;;
 Phoenix Contact UT 4-HESI (5X20) GY – Fuse terminal block;PHX.3074169;Phoenix Contact;3074169;;;1;pcs;Serial terminal / Connection terminal;;;UT 4-HESI (5X20) GY;Terminals;;;;;;;;;;;4046356345279;;
-Phoenix Contact CD-HF 80X80 – Wiring channel;PHX.3240359;Phoenix Contact;3240359;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 80X80;Terminals;;;;;;;;;;;4046356508445;;
+Phoenix Contact CD-HF 80X80 – Wiring channel;PHX.3240359;Phoenix Contact;3240359;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 80X80;Terminals;;;;;80;80;2000;;;;4046356508445;;
 Phoenix Contact UKH 70-FE – high-current terminal;PHX.3247053;Phoenix Contact;3247053;;;1;pcs;Serial terminal / Connection terminal;;;UKH 70-FE;Terminals;;;;;20.3;70.5;80;;;;4046356707190;;
 Phoenix Contact EB 3-20/PT – Insertion bridge;PHX.3260068;Phoenix Contact;3260068;;;1;pcs;Serial terminal / Connection terminal;;;EB 3-20/PT;Terminals;;;;;;;;;;;4046356997997;;
 Phoenix Contact KLM 2 – Terminal strips-Identification carrier;PHX.807575;Phoenix Contact;807575;;;1;pcs;Serial terminal / Connection terminal;;;KLM 2;Terminals;;;;;;;;;;;4017918157951;;
@@ -5600,7 +5600,7 @@ Phoenix Contact PTIO 1,5/S/3-LED 24 – Initiatoren-/Actuator terminal;PHX.32444
 Phoenix Contact PTIO 1,5/S/3-LED 24 – Initiatoren-/Actuator terminal;PHX.3244436;Phoenix Contact;3244436;;;1;pcs;Serial terminal / Connection terminal;;;PTIO 1,5/S/3-LED 24;Terminals;;;;;;;;;;;4046356735353;;
 Phoenix Contact D-PTIO 1,5/S/3 – End cover;PHX.3244575;Phoenix Contact;3244575;;;1;pcs;Serial terminal / Connection terminal;;;D-PTIO 1,5/S/3;Terminals;;;;;;;;;;;4046356735933;;
 Phoenix Contact CD 40X60 BU – Wiring channel;PHX.3240310;Phoenix Contact;3240310;;;1;pcs;Serial terminal / Connection terminal;;;CD 40X60 BU;Terminals;;;;;40;60;2000;;;;4046356507905;;
-Phoenix Contact CD-HF 40X60 – Wiring channel;PHX.3240349;Phoenix Contact;3240349;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X60;Terminals;;;;;;;;;;;4046356508346;;
+Phoenix Contact CD-HF 40X60 – Wiring channel;PHX.3240349;Phoenix Contact;3240349;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 40X60;Terminals;;;;;40;60;2000;;;;4046356508346;;
 Phoenix Contact EMLS (70X150)R SR – Security label with Spezialkleber;PHX.800351;Phoenix Contact;800351;;;1;pcs;Serial terminal / Connection terminal;;;EMLS (70X150)R SR;Terminals;;;;;;;;;;;4046356580380;;
 Phoenix Contact PTRV 4 BU/RD – Marshalling distributor;PHX.3270120;Phoenix Contact;3270120;;;1;pcs;Serial terminal / Connection terminal;;;PTRV 4 BU/RD;Terminals;;;;;;;;;;;4055626046662;;
 Phoenix Contact PTPOWER 35-3L/N/FE-F – high-current terminal;PHX.3212076;Phoenix Contact;3212076;;;1;pcs;Serial terminal / Connection terminal;;;PTPOWER 35-3L/N/FE-F;Terminals;;;;;;;;;;;4046356869812;;
@@ -5608,7 +5608,7 @@ Phoenix Contact LS-EMSP-AL (50X30) 2 – Device marker;PHX.803990;Phoenix Contac
 Phoenix Contact LS-EMSP-V4A (50X30) – Device marker;PHX.803992;Phoenix Contact;803992;;;1;pcs;Serial terminal / Connection terminal;;;LS-EMSP-V4A (50X30);Terminals;;;;;;;;;;;4055626213736;;
 Phoenix Contact LS-EMSP-V4A (26X15) – Device marker;PHX.1102324;Phoenix Contact;1102324;;;1;pcs;Serial terminal / Connection terminal;;;LS-EMSP-V4A (26X15);Terminals;;;;;;;;;;;4055626960289;;
 Phoenix Contact UCT-EMP (60X15) – Einrastschildchen;PHX.1014119;Phoenix Contact;1014119;;;1;pcs;Serial terminal / Connection terminal;;;UCT-EMP (60X15);Terminals;;;;;;;;;;;4046356783002;;
-Phoenix Contact CD-HF 60X60 – Wiring channel;PHX.3240353;Phoenix Contact;3240353;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X60;Terminals;;;;;;;;;;;4046356508384;;
+Phoenix Contact CD-HF 60X60 – Wiring channel;PHX.3240353;Phoenix Contact;3240353;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 60X60;Terminals;;;;;60;60;2000;;;;4046356508384;;
 Phoenix Contact UKH 50 1500V BU – high-current terminal;PHX.3247402;Phoenix Contact;3247402;;;1;pcs;Serial terminal / Connection terminal;;;UKH 50 1500V BU;Terminals;;;;;20;70.5;76;;;;4055626132952;;
 Phoenix Contact PT 6-T P/P HV OG – Disconnect terminal;PHX.1068179;Phoenix Contact;1068179;;;1;pcs;Serial terminal / Connection terminal;;;PT 6-T P/P HV OG;Terminals;;;;;;;;;;;4055626740607;;
 Phoenix Contact EML-RM (25,4X12,7)R – Label, removable;PHX.830534;Phoenix Contact;830534;;;1;pcs;Serial terminal / Connection terminal;;;EML-RM (25,4X12,7)R;Terminals;;;;;;;;;;;4046356720069;;
@@ -5642,7 +5642,7 @@ Phoenix Contact PTFIX 6/18X2,5-NS35A – Distribution block;PHX.3273254;Phoenix 
 Phoenix Contact PTFIX 6/18X2,5-NS35A – Distribution block;PHX.3273256;Phoenix Contact;3273256;;;1;pcs;Serial terminal / Connection terminal;;;PTFIX 6/18X2,5-NS35A;Terminals;;;;;52;28.6;21.7;;;;4055626391922;;
 Phoenix Contact UCT-TM 10 YE – Marker for terminals;PHX.829143;Phoenix Contact;829143;;;1;pcs;Serial terminal / Connection terminal;;;UCT-TM 10 YE;Terminals;;;;;;;;;;;4046356563123;;
 Phoenix Contact PTRVB 4-PV /GY – Potential distributor;PHX.1252660;Phoenix Contact;1252660;;;1;pcs;Serial terminal / Connection terminal;;;PTRVB 4-PV /GY;Terminals;;;;;;;;;;;4063151361334;;
-Phoenix Contact CD-HF 30X80 – Wiring channel;PHX.3240346;Phoenix Contact;3240346;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 30X80;Terminals;;;;;;;;;;;4046356508315;;
+Phoenix Contact CD-HF 30X80 – Wiring channel;PHX.3240346;Phoenix Contact;3240346;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 30X80;Terminals;;;;;30;80;2000;;;;4046356508315;;
 Phoenix Contact UCT-TMF 6 OG – Marker for terminals;PHX.829195;Phoenix Contact;829195;;;1;pcs;Serial terminal / Connection terminal;;;UCT-TMF 6 OG;Terminals;;;;;;;;;;;4046356595919;;
 Phoenix Contact UCT-TMF 5 OG – Marker for terminals;PHX.829190;Phoenix Contact;829190;;;1;pcs;Serial terminal / Connection terminal;;;UCT-TMF 5 OG;Terminals;;;;;;;;;;;4046356595766;;
 Phoenix Contact EML-HA (40X15)R – Label for raue surfaces;PHX.830605;Phoenix Contact;830605;;;1;pcs;Serial terminal / Connection terminal;;;EML-HA (40X15)R;Terminals;;;;;;;;;;;4046356719599;;
@@ -5762,9 +5762,9 @@ Phoenix Contact PT 4 OG – Feed-through terminal;PHX.3211758;Phoenix Contact;32
 Phoenix Contact PT 4 WH – Feed-through terminal;PHX.3211778;Phoenix Contact;3211778;;;1;pcs;Serial terminal / Connection terminal;;;PT 4 WH;Terminals;;;;;6,2;56;36,5;;;;4046356893923;;
 Phoenix Contact PT 4 BK – Feed-through terminal;PHX.3211776;Phoenix Contact;3211776;;;1;pcs;Serial terminal / Connection terminal;;;PT 4 BK;Terminals;;;;;6,2;56;36,5;;;;4046356893909;;
 Phoenix Contact PT 4 BN – Feed-through terminal;PHX.1182209;Phoenix Contact;1182209;;;1;pcs;Serial terminal / Connection terminal;;;PT 4 BN;Terminals;;;;;6,2;56;36,5;;;;4063151218898;;
-Phoenix Contact CD-HF 25X80 – Wiring channel;PHX.3240343;Phoenix Contact;3240343;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 25X80;Terminals;;;;;;;;;;;4046356508285;;
-Phoenix Contact CD-HF 100X80 – Wiring channel;PHX.3240363;Phoenix Contact;3240363;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 100X80;Terminals;;;;;;;;;;;4046356508483;;
-Phoenix Contact CD-HF 120X80 – Wiring channel;PHX.3240366;Phoenix Contact;3240366;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 120X80;Terminals;;;;;;;;;;;4046356508513;;
+Phoenix Contact CD-HF 25X80 – Wiring channel;PHX.3240343;Phoenix Contact;3240343;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 25X80;Terminals;;;;;25;80;2000;;;;4046356508285;;
+Phoenix Contact CD-HF 100X80 – Wiring channel;PHX.3240363;Phoenix Contact;3240363;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 100X80;Terminals;;;;;100;80;2000;;;;4046356508483;;
+Phoenix Contact CD-HF 120X80 – Wiring channel;PHX.3240366;Phoenix Contact;3240366;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 120X80;Terminals;;;;;120;80;2000;;;;4046356508513;;
 Phoenix Contact AI 2,5 -10 BU – wire ferrule;PHX.3202533;Phoenix Contact;3202533;;;1;pcs;Serial terminal / Connection terminal;;;AI 2,5 -10 BU;Terminals;;;;;;;;;;;4017918157159;;
 Phoenix Contact AI-TWIN 2X 0,5-10 W – wire ferrule;PHX.3203309;Phoenix Contact;3203309;;;1;pcs;Serial terminal / Connection terminal;;;AI-TWIN 2X 0,5-10 W;Terminals;;;;;;;;;;;4046356345798;;
 Phoenix Contact C-RCI 2,5/M8 – Ringkabelschuh;PHX.3240026;Phoenix Contact;3240026;;;1;pcs;Serial terminal / Connection terminal;;;C-RCI 2,5/M8;Terminals;;;;;;;;;;;4046356452038;;
@@ -6071,7 +6071,7 @@ Phoenix Contact PTRV 8 BU/BU – Marshalling distributor;PHX.3270136;Phoenix Con
 Phoenix Contact PP-H 2,5/ 4 (1GNYE/3 – Plug;PHX.3209896;Phoenix Contact;3209896;;;1;pcs;Serial terminal / Connection terminal;;;PP-H 2,5/ 4 (1GNYE/3;Terminals;;;;;20.8;15.8;40.2;;;;4046356892469;;
 Phoenix Contact EB 4- 8 – Insertion bridge;PHX.202142;Phoenix Contact;202142;;;1;pcs;Serial terminal / Connection terminal;;;EB 4- 8;Terminals;;;;;;;;;;;4046356750028;;
 Phoenix Contact G-INS-M50-L68L-PNES- – Cable gland;PHX.1417657;Phoenix Contact;1417657;;;1;pcs;Serial terminal / Connection terminal;;;G-INS-M50-L68L-PNES-;Terminals;;;;;;;;;;;4055626121604;;
-Phoenix Contact CD-HF 25X60 – Wiring channel;PHX.3240342;Phoenix Contact;3240342;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 25X60;Terminals;;;;;;;;;;;4046356508278;;
+Phoenix Contact CD-HF 25X60 – Wiring channel;PHX.3240342;Phoenix Contact;3240342;;;1;pcs;Serial terminal / Connection terminal;;;CD-HF 25X60;Terminals;;;;;25;60;2000;;;;4046356508278;;
 Phoenix Contact LS-WMTB-V4A (100X15) – Kabelmarker;PHX.831519;Phoenix Contact;831519;;;1;pcs;Serial terminal / Connection terminal;;;LS-WMTB-V4A (100X15);Terminals;;;;;;;;;;;4046356925297;;
 Phoenix Contact PT 2,5-QUATTRO GN – Feed-through terminal;PHX.3209582;Phoenix Contact;3209582;;;1;pcs;Serial terminal / Connection terminal;;;PT 2,5-QUATTRO GN;Terminals;;;;;5,2;72,2;36,5;;;;4055626064444;;
 Phoenix Contact PML-W101 (25X25) – Warning sign;PHX.830433;Phoenix Contact;830433;;;1;pcs;Serial terminal / Connection terminal;;;PML-W101 (25X25);Terminals;;;;;;;;;;;4046356717571;;
