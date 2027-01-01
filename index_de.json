@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-30T04:18:32Z",
-  "commit": "67fdd7a",
+  "database_updated": "2026-12-30T04:34:08Z",
+  "commit": "3f093f2",
   "all_csv": "qet_material_list_de.csv",
-  "all_sha256": "cd99bc2bc8309e16e832299192f16a3c5a0b9dd6bd32a890e5c1b5b08fb737a6",
+  "all_sha256": "1cd79b4f79504cd5653a1652b5d9070195fc100bae9d8b31cac2835f4a4dcbd1",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers_de/abb.csv",
       "items": 14982,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "8fc4080fdc3ba5808bb087632c98b1124ea5a022c6be37c3048f9606a69801f4"
     },
     {
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers_de/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "9688cc51aafe5d66d1de5ab07adf1b65818f57c633c5d379cee920b57d3938a4"
     },
     {
@@ -433,7 +433,7 @@
       "name": "Hager",
       "file": "manufacturers_de/hager.csv",
       "items": 15534,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "deb8c8fa899d9a8f1a6301ebb19d4a1790e9039d239268d11b2bf1b20e317d89"
     },
     {
@@ -633,7 +633,7 @@
       "name": "Legrand",
       "file": "manufacturers_de/legrand.csv",
       "items": 3036,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "10c10307b586016a9d7408906f0c34e7f2abd27b3d282dbaa5194e2aa12cd84d"
     },
     {
@@ -705,7 +705,7 @@
       "name": "Mersen",
       "file": "manufacturers_de/mersen.csv",
       "items": 37,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "4855d9fc3f30cbc01ba244840b3cba865d7cdacfc574a8a8641d606e2a2e6d1b"
     },
     {
@@ -849,7 +849,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers_de/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "406a13aa1b71bf4d1417b53807b9b5de62a3b1ce48b184ab705bce9835aaa087"
     },
     {
@@ -913,7 +913,7 @@
       "name": "Rittal",
       "file": "manufacturers_de/rittal.csv",
       "items": 4612,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "f58cf5f5bd304e88c09f5195ccca8fa6b8a4f8d29fe4b66c88285b0508dc314f"
     },
     {
@@ -945,7 +945,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers_de/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "97b8d74da2a33c3228d8e3ecc2d2f284ba60f308cf1552557fe0b9109e7bb54a"
     },
     {
@@ -992,9 +992,9 @@
       "id": "siemens",
       "name": "Siemens",
       "file": "manufacturers_de/siemens.csv",
-      "items": 44618,
-      "updated": "2026-12-30T04:18:32Z",
-      "sha256": "bf2e2715db4ecffebb6f3591df6d982e4d6172fa5111409ad010235fe8ec2849"
+      "items": 44582,
+      "updated": "2026-12-30T04:34:08Z",
+      "sha256": "d28f9b07d43015dd47b0b7ba76aa46c12e7265c294bf1818cf55f846df9a1128"
     },
     {
       "id": "sma",
@@ -1009,7 +1009,7 @@
       "name": "Socomec",
       "file": "manufacturers_de/socomec.csv",
       "items": 51,
-      "updated": "2026-12-29T19:31:04Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "bfb4febdca5fcb31a6e1960cb500594c5cb5d0126c8e5176721e3ea04bb8a480"
     },
     {
@@ -1185,7 +1185,7 @@
       "name": "Wago",
       "file": "manufacturers_de/wago.csv",
       "items": 9024,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "8ece38df26c8e1c5012418208f6baa4459f67c9ef5fadba80c0c9f727176cbf0"
     },
     {
@@ -1209,7 +1209,7 @@
       "name": "Weidmüller",
       "file": "manufacturers_de/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "3573c279a3290befdbe414fe11272be22315fc31398bb51463980afe52d3ad69"
     },
     {

@@ -1,15 +1,15 @@
 {
-  "database_updated": "2026-12-30T04:18:32Z",
-  "commit": "67fdd7a",
+  "database_updated": "2026-12-30T04:34:08Z",
+  "commit": "3f093f2",
   "all_csv": "qet_material_list.csv",
-  "all_sha256": "96cff42a037bd80881de41ba68f36a4d154b43466b02513eae24e13625135b36",
+  "all_sha256": "c2e9035a4bed91d584497b7a859734beaacddc451741f0563dee1ccac3aa4063",
   "manufacturers": [
     {
       "id": "abb",
       "name": "ABB",
       "file": "manufacturers/abb.csv",
       "items": 14982,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "037601040b5287ea0baba54776656652997471b6a1c062b238b53f5405c02ac9"
     },
     {
@@ -257,7 +257,7 @@
       "name": "Eaton",
       "file": "manufacturers/eaton.csv",
       "items": 14040,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "7e3b187bc8cb12852b3fc909d4d5079b7e0e98c4559a906b836dd1edfeaaacd7"
     },
     {
@@ -433,7 +433,7 @@
       "name": "Hager",
       "file": "manufacturers/hager.csv",
       "items": 15534,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "73eeb4fa61210331a20c3db7c04b074592ec552ac907aaf813e517e1068543df"
     },
     {
@@ -633,7 +633,7 @@
       "name": "Legrand",
       "file": "manufacturers/legrand.csv",
       "items": 3036,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "4ae1e18ee0adfd1e79b4c2f7b5894307e85012b62d32244c37d3710661b476a3"
     },
     {
@@ -705,7 +705,7 @@
       "name": "Mersen",
       "file": "manufacturers/mersen.csv",
       "items": 37,
-      "updated": "2026-12-28T17:51:00Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "1d9ecaaed03f6a44b3b08f9d87f60bac59ea86e18da72ff66ee8af6475bb430b"
     },
     {
@@ -849,7 +849,7 @@
       "name": "Phoenix Contact",
       "file": "manufacturers/phoenix_contact.csv",
       "items": 17044,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "8fcd81322cee394a396dd7183a6a6eb14a7cfa736d6934cfc2231e386f6f83bb"
     },
     {
@@ -913,7 +913,7 @@
       "name": "Rittal",
       "file": "manufacturers/rittal.csv",
       "items": 4612,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "9085299ea61c36cd0f31246825be7fdbf3c037c3ae8d1b40755890b05329011a"
     },
     {
@@ -945,7 +945,7 @@
       "name": "Schneider Electric",
       "file": "manufacturers/schneider_electric.csv",
       "items": 27437,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "5507fc5ade95a71590608fa61f4e703fd8916ac372e3c72eb348df84090547f3"
     },
     {
@@ -992,9 +992,9 @@
       "id": "siemens",
       "name": "Siemens",
       "file": "manufacturers/siemens.csv",
-      "items": 44618,
-      "updated": "2026-12-30T04:18:32Z",
-      "sha256": "2a1a73bff3a43e8108ecc424796e8997f326023850778ab34a408420104a77c4"
+      "items": 44582,
+      "updated": "2026-12-30T04:34:08Z",
+      "sha256": "0501548c4084cf1aa583572a34c1d23538121c06571851896b4c97cb07dd6bda"
     },
     {
       "id": "sma",
@@ -1009,7 +1009,7 @@
       "name": "Socomec",
       "file": "manufacturers/socomec.csv",
       "items": 51,
-      "updated": "2026-12-29T19:31:04Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "b28b01c4ad18b8ef7ef280462602cf74ef468bc4ee845ddc0fee20cb0c27818d"
     },
     {
@@ -1185,7 +1185,7 @@
       "name": "Wago",
       "file": "manufacturers/wago.csv",
       "items": 9024,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "acbe0f1ba491900c66d0afc3be02864ec4695c2f66247aa911e2470028669a0b"
     },
     {
@@ -1209,7 +1209,7 @@
       "name": "Weidmüller",
       "file": "manufacturers/weidmueller.csv",
       "items": 11799,
-      "updated": "2026-12-30T04:18:32Z",
+      "updated": "2026-12-30T04:34:08Z",
       "sha256": "f39f7c2931ff3dd4a2575b4d7adf202fe9778de3155da139f4481f24fa345d08"
     },
     {
